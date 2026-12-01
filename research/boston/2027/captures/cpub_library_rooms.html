@@ -1,0 +1,907 @@
+
+
+
+<!DOCTYPE html>
+<html lang="en" xml:lang="en" xmlns="http://www.w3.org/1999/xhtml">
+<head runat="server">
+    <title>Book a Room at the Library</title>
+
+    <meta http-equiv="Content-Type" content="text/html; charset=UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+
+    <!-- [Favicons] -->
+    <link rel="apple-touch-icon" sizes="57x57" href="/apple-icon-57x57.png" />
+    <link rel="apple-touch-icon" sizes="60x60" href="/apple-icon-60x60.png" />
+    <link rel="apple-touch-icon" sizes="72x72" href="/apple-icon-72x72.png" />
+    <link rel="apple-touch-icon" sizes="76x76" href="/apple-icon-76x76.png" />
+    <link rel="apple-touch-icon" sizes="114x114" href="/apple-icon-114x114.png" />
+    <link rel="apple-touch-icon" sizes="120x120" href="/apple-icon-120x120.png" />
+    <link rel="apple-touch-icon" sizes="144x144" href="/apple-icon-144x144.png" />
+    <link rel="apple-touch-icon" sizes="152x152" href="/apple-icon-152x152.png" />
+    <link rel="apple-touch-icon" sizes="180x180" href="/apple-icon-180x180.png" />
+    <link rel="icon" type="image/png" sizes="192x192" href="/android-icon-192x192.png" />
+    <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png" />
+    <link rel="icon" type="image/png" sizes="96x96" href="/favicon-96x96.png" />
+    <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png" />
+    <link rel="manifest" href="/manifest.json" />
+    <meta name="msapplication-TileColor" content="#ffffff" />
+    <meta name="msapplication-TileImage" content="/ms-icon-144x144.png" />
+    <meta name="theme-color" content="#ffffff" />
+
+    
+        <meta property="og:url" content="https://www.cambridgema.gov/Departments/cambridgepubliclibrary/iwantto/bookaroomatalibrary">
+        <meta property="og:title" content="Book a Room at the Library">
+        <meta property="og:description" content="The Cambridge Public Library offers meeting and programs spaces for groups of varying sizes to serve an educational, cultural or civic purpose.">
+            <meta property="og:image" content="https://www.cambridgema.gov/-/media/Images/sharedphotos/citymanaer2.jpg?mh=1080&amp;mw=1920">
+        <meta name="twitter:card" content="summary_large_image">
+        <meta name="twitter:site" content="@cambma">
+        <meta name="twitter:title" content="Book a Room at the Library">
+        <meta name="twitter:description" content="The Cambridge Public Library offers meeting and programs spaces for groups of varying sizes to serve an educational, cultural or civic purpose.">
+            <meta name="twitter:image" content="https://www.cambridgema.gov/-/media/Images/sharedphotos/citymanaer2.jpg?mh=1080&amp;mw=1920">
+
+     
+
+
+    
+    
+
+
+
+
+    
+    <link rel="stylesheet" type="text/css" href="//cdn.jsdelivr.net/npm/slick-carousel@1.8.1/slick/slick.css" />
+    <link rel="stylesheet" type="text/css" href="//cdn.jsdelivr.net/npm/slick-carousel@1.8.1/slick/slick-theme.css" />
+    <link href="/Layouts/Cambridge2016/_resources/css/normalize.2026460000.css" rel="stylesheet" />
+        <link href="/Layouts/Cambridge2016/_resources/css/main.min.2026460000.css" rel="stylesheet" />
+
+    <!-- USA Banner -->
+    <link href="/Layouts/Cambridge2016/_resources/css/usa-banner.css" rel="stylesheet" />
+
+    
+    <script src="https://use.typekit.net/ile0gqp.js" type="text/javascript"></script>
+    <script>try { Typekit.load({ async: false }); } catch (e) { }</script>
+
+    
+    <script src="https://kit.fontawesome.com/2ea135482a.js" crossorigin="anonymous"></script>
+
+    
+    <script src="//translate.google.com/translate_a/element.js?cb=googleTranslateElementInit"></script>
+    <script>
+        function googleTranslateElementInit() {
+            new google.translate.TranslateElement({
+                pageLanguage: 'en',
+                includedLanguages: 'ar,am,az,be,bg,bn,cs,da,de,el,en,es,et,fa,fr,hi,hr,ht,hu,hy,it,iw,ja,ko,lt,lv,mk,mn,ne,nl,pl,pt,ro,ru,sk,sl,sr,th,tl,tr,uk,vi,zh-CN,zh-TW',
+                layout: google.translate.TranslateElement.InlineLayout.SIMPLE,
+                autoDisplay: false
+            }, 'google_translate_element');
+        }
+    </script>
+
+    
+    <script src="https://www.google.com/recaptcha/api.js?onload=onloadCallback&render=explicit" async defer></script>
+
+    
+        <meta name="robots" content="index, follow" />
+    <script type="text/javascript" src="/Layouts/Cambridge2016/_resources/js/jquery-2.1.4.min.js"></script>
+    <script type="text/javascript" src="/Layouts/Cambridge2016/_resources/js/jquery-ui.min.js"></script>
+        <script type="text/javascript" src="/Layouts/Cambridge2016/_resources/js/universal.min.2026460000.js"></script>
+        <script type="text/javascript" src="/Layouts/Cambridge2016/_resources/js/custom.min.2026460000.js"></script>
+    <script type="text/javascript" src="//cdn.jsdelivr.net/npm/slick-carousel@1.8.1/slick/slick.min.js"></script>
+    <script type="text/javascript" src="//cdnjs.cloudflare.com/ajax/libs/jquery.tablesorter/2.31.3/js/jquery.tablesorter.min.js"></script>
+</head>
+
+<body id="bodyTag" data-mobile-menu-title="Menu" data-mobile-menu-close="Close" data-mobile-menu-back="Back">
+    <a href="#navigation" class="skipLink button">Skip to Navigation</a>
+    <a href="#mainContent" class="skipLink button">Skip to Main Content</a>
+    <a href="#footer" class="skipLink button">Skip to Footer</a>
+
+    <div id="wrapper" class="cambridge2018 iWantToDetail">
+        <section class="usa-banner" aria-label="Official government website">
+            <div class="usa-accordion">
+                <header class="usa-banner__header">
+                    <div class="usa-banner__inner">
+                        <div class="grid-col-auto">
+                            <img class="usa-banner__header-flag"
+                                 src="/images/uswds/us_flag_small.png"
+                                 alt="U.S. flag" />
+                        </div>
+                        <div class="grid-col-fill tablet:grid-col-auto">
+                            <p class="usa-banner__header-text">
+                                An official website of the United States government
+                            </p>
+                            <p class="usa-banner__header-action" aria-hidden="true">
+                                Here’s how you know
+                            </p>
+                        </div>
+                        <button type="button"
+                                class="usa-accordion__button usa-banner__button"
+                                aria-expanded="false"
+                                aria-controls="gov-banner-default-default">
+                            <span class="usa-banner__button-text">Here’s how you know</span>
+                        </button>
+                    </div>
+                </header>
+                <div class="usa-banner__content usa-accordion__content"
+                     id="gov-banner-default-default">
+                    <div class="grid-row grid-gap-lg">
+                        <div class="usa-banner__guidance tablet:grid-col-6">
+                            <img class="usa-banner__icon usa-media-block__img"
+                                 src="/images/uswds/icon-dot-gov.svg"
+                                 role="img"
+                                 alt=""
+                                 aria-hidden="true" />
+                            <div class="usa-media-block__body">
+                                <p>
+                                    <strong>Official websites use .gov</strong><br />A
+                                    <strong>.gov</strong> website belongs to an official government
+                                    organization in the United States.
+                                </p>
+                            </div>
+                        </div>
+                        <div class="usa-banner__guidance tablet:grid-col-6">
+                            <img class="usa-banner__icon usa-media-block__img"
+                                 src="/images/uswds/icon-https.svg"
+                                 role="img"
+                                 alt=""
+                                 aria-hidden="true" />
+                            <div class="usa-media-block__body">
+                                <p>
+                                    <strong>Secure .gov websites use HTTPS</strong><br />A
+                                    <strong>lock</strong> (
+                                    <span class="icon-lock">
+                                        <svg xmlns="http://www.w3.org/2000/svg"
+                                             width="52"
+                                             height="64"
+                                             viewBox="0 0 52 64"
+                                             class="usa-banner__lock-image"
+                                             role="img"
+                                             aria-labelledby="banner-lock-title-default banner-lock-description-default"
+                                             focusable="false">
+                                            <title id="banner-lock-title-default">Lock</title>
+                                            <desc id="banner-lock-description-default">A locked padlock</desc>
+                                            <path fill="#000000"
+                                                  fill-rule="evenodd"
+                                                  d="M26 0c10.493 0 19 8.507 19 19v9h3a4 4 0 0 1 4 4v28a4 4 0 0 1-4 4H4a4 4 0 0 1-4-4V32a4 4 0 0 1 4-4h3v-9C7 8.507 15.507 0 26 0zm0 8c-5.979 0-10.843 4.77-10.996 10.712L15 19v9h22v-9c0-6.075-4.925-11-11-11z" />
+                                        </svg>
+                                    </span>) or <strong>https://</strong> means you’ve safely connected to
+                                    the .gov website. Share sensitive information only on official,
+                                    secure websites.
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        
+        
+
+        
+        
+
+
+<header class="deptNav cambridgepubliclibrary">
+    
+    <div class="brand">
+        <div class="seal">
+            <a href="/"><img src="/~/media/Images/sharedimages/cityseal/cityseal?mw=1920" alt="City Seal of Cambridge" /></a>
+        </div>
+        <div class="name">
+            <div><a href="/">City of Cambridge</a></div>
+        </div>
+
+        
+        
+<div class="search">
+        <label for="searchOptions_8550" class="visually-hidden">Search Type:</label>
+        <select class="ddlCPLSearchOptions searchOptions" id="searchOptions_8550">
+            <option value="catalog">Catalog</option>
+            <option value="events">Events</option>
+            <option value="website" selected>Website</option>
+        </select>
+
+    <input type="text" placeholder="Search" class="txtQuickSearch" />
+    <input type="button" class="btnNavQuickSearch" value="Go" />
+</div>
+
+    </div>
+    <div class="logo">
+        <div class="logoContainer">
+            <h2>
+                <a href="/Departments/cambridgepubliclibrary">
+<img src="/-/media/Images/cambridgepubliclibrary/newcplwebsitepics/cpllogo.svg?h=78&amp;iar=0&amp;w=300&amp;hash=46B98E3CDB7440ADD54EE78629ADC0F2" class="desktop" alt="Cambridge Public Library logo" width="300" height="78" DisableWebEdit="True" /><img src="/-/media/Images/cambridgepubliclibrary/newcplwebsitepics/cpllogo.svg?h=58&amp;iar=0&amp;w=225&amp;hash=46B98E3CDB7440ADD54EE78629ADC0F2" class="mobile" alt="Cambridge Public Library logo" width="225" height="58" DisableWebEdit="True" />                </a>
+            </h2>
+        </div>
+    </div>
+    <div class="menu">
+        
+        <div class="top">
+            <div class="toolsMenu" id="navigation">
+                <ul>
+                    
+                    <li class="quickLinks">
+                        <a href="javascript:void(0);" class="title">Quick Links</a>
+                        <div class="subMenu quickLinksMenu">
+	<ul>
+			<li>
+				<a class="navigation" title="Boards &amp; Commissions" href="https://cambridgema.iqm2.com/Citizens/Board" target="">
+					<span>Boards &amp; Commissions</span>
+				</a>
+			</li>
+			<li>
+				<a class="calendar" title="Calendar" href="/citycalendar" target="">
+					<span>Calendar</span>
+				</a>
+			</li>
+			<li>
+				<a class="person" title="City Directory" href="/citydirectory" target="">
+					<span>City Directory</span>
+				</a>
+			</li>
+			<li>
+				<a class="person" title="Contact City Council" href="/Departments/citycouncil/members" target="">
+					<span>Contact City Council</span>
+				</a>
+			</li>
+			<li>
+				<a class="navigation" title="Department List" href="/Departments" target="">
+					<span>Department List</span>
+				</a>
+			</li>
+			<li>
+				<a class="document" title="Forms &amp; Documents" href="/publications" target="">
+					<span>Forms &amp; Documents</span>
+				</a>
+			</li>
+			<li>
+				<a class="document" title="Municipal Code" href="https://www.municode.com/library/ma/cambridge/codes/code_of_ordinances" target="_blank">
+					<span>Municipal Code</span>
+				</a>
+			</li>
+			<li>
+				<a class="computer screen" title="Open Meeting Portal" href="https://cambridgema.primegov.com/public/portal" target="_blank">
+					<span>Open Meeting Portal</span>
+				</a>
+			</li>
+			<li>
+				<a class="computer screen" title="Pay Bills Online" href="/iwantto/payabillonline" target="">
+					<span>Pay Bills Online</span>
+				</a>
+			</li>
+			<li>
+				<a class="building" title="Property Database" href="/propertydatabase" target="">
+					<span>Property Database</span>
+				</a>
+			</li>
+			<li>
+				<a class="person" title="SeeClickFix" href="/SeeClickFix" target="">
+					<span>SeeClickFix</span>
+				</a>
+			</li>
+			<li>
+				<a class="news" title="View News" href="/news" target="">
+					<span>View News</span>
+				</a>
+			</li>
+			<li>
+				<a class="video" title="Watch City Council" href="https://cambridgema.primegov.com/public/portal" target="_blank">
+					<span>Watch City Council</span>
+				</a>
+			</li>
+	</ul>
+</div>
+                    </li>
+
+                    
+                    <li class="subscribe">
+                        <a href="/Subscribe" class="title">Subscribe</a>
+                    </li>
+
+                    
+                    <li class="translate">
+                        <a href="javascript:void(0);" class="title">Translate</a>
+                        <div class="subMenu translateMenu">
+	<div id="google_translate_element">
+	</div>
+</div>
+                    </li>
+                </ul>
+            </div>
+        </div>
+        <div class="bottom">
+            <div class="logo">
+                <a href="/Departments/cambridgepubliclibrary">
+                    
+                </a>
+            </div>
+            <div>
+                
+                
+<div class="search">
+        <label for="searchOptions_4360" class="visually-hidden">Search Type:</label>
+        <select class="ddlCPLSearchOptions searchOptions" id="searchOptions_4360">
+            <option value="catalog">Catalog</option>
+            <option value="events">Events</option>
+            <option value="website" selected>Website</option>
+        </select>
+
+    <input type="text" placeholder="Search" class="txtQuickSearch" />
+    <input type="button" class="btnNavQuickSearch" value="Go" />
+</div>
+
+
+                
+
+
+
+<nav>
+	<ul>
+				<li class="services">
+					<a href="javascript:void(0);" class="title">Services</a>
+
+					<div class="subMenu">
+						<div class="subMenuContainer">
+
+									<section class="links">
+											<ul>
+														<li>
+<a href="/Departments/cambridgepubliclibrary/Locations/mainlibrary/cambridgeroom">Cambridge Room Archival and Genealogical Services</a>														</li>
+														<li>
+<a href="/Departments/cambridgepubliclibrary/Services/interlibraryloan">ComCat &amp; Interlibrary Loan</a>														</li>
+														<li>
+<a href="/Departments/cambridgepubliclibrary/Services/homedeliveryotheradultservices">Home Delivery &amp; Older Adult Services</a>														</li>
+														<li>
+<a href="/Departments/cambridgepubliclibrary/Services/taxassistanceprogram">Tax Assistance</a>														</li>
+
+											</ul>
+																					<ul class="callToActions">
+													<li>
+<a href="/Departments/cambridgepubliclibrary/Services?resultsPerPage=100">View All Library Services</a>													</li>
+											</ul>
+
+									</section>
+
+
+									<section class="linksWithImg">
+										<ul>
+												<li>
+<a href="/Departments/cambridgepubliclibrary/Services/accessibilityservices"><img src="/-/media/Images/cambridgepubliclibrary/newcplwebsitepics/bannerimagesthumbnails/accessibilitytemp.jpg?h=260&amp;iar=0&amp;mh=260&amp;mw=520&amp;w=520&amp;hash=0883F193272F425CE0F092683EC9FBC5" alt="accessibility" width="520" height="260" title="accessibility" /> <span class="text">Accessibility Services</span></a>												</li>
+												<li>
+<a href="/Departments/cambridgepubliclibrary/Services/Library-Book-a-Librarian"><img src="/-/media/Images/cambridgepubliclibrary/newcplwebsitepics/navmenuimages/bookalibrariantopnav.jpg?h=260&amp;iar=0&amp;mh=260&amp;mw=520&amp;w=520&amp;hash=5647CD255C26BF1D6F7039CBFF5147D5" alt="A Cambridge Public Library patron and librarian working on a laptop" width="520" height="260" /> <span class="text">Book a Librarian</span></a>												</li>
+												<li>
+<a href="/Departments/cambridgepubliclibrary/Services/literacyandesol"><img src="/-/media/Images/cambridgepubliclibrary/newcplwebsitepics/bannerimagesthumbnails/literacyesol2560x1280.jpg?h=260&amp;iar=0&amp;mh=260&amp;mw=520&amp;w=520&amp;hash=4399C489A945C504C96DFE3C6DB44F8D" alt="LiteracyESOL" width="520" height="260" title="LiteracyESOL" /> <span class="text">Literacy and ESOL</span></a>												</li>
+												<li>
+<a href="/Departments/cambridgepubliclibrary/Services/socialworker"><img src="/-/media/Images/cambridgepubliclibrary/newcplwebsitepics/bannerimagesthumbnails/socialservicestemp.jpg?h=260&amp;iar=0&amp;mh=260&amp;mw=520&amp;w=520&amp;hash=267538D06E42E91A37A2E67D1B617B54" alt="social services" width="520" height="260" title="social services" /> <span class="text">Social Services</span></a>												</li>
+										</ul>
+									</section>
+
+						</div>
+					</div>
+				</li>
+				<li class="iwantto">
+					<a href="javascript:void(0);" class="title">I Want To</a>
+
+					<div class="subMenu">
+						<div class="subMenuContainer">
+
+									<section class="links">
+											<ul>
+														<li>
+<a aria-label="I want to Book a room at the Library" href="/Departments/cambridgepubliclibrary/iwantto/bookaroomatalibrary">Book a Room</a>														</li>
+														<li>
+<a aria-label="I want to Discover What to Read Next" href="/Departments/cambridgepubliclibrary/whattoreadnext">Discover What to Read Next</a>														</li>
+														<li>
+<a aria-label="I want to Donate to the Library Foundation" target="_blank" rel="noopener noreferrer" href="https://www.cplfound.org/">Donate to the Library Foundation</a>														</li>
+														<li>
+<a aria-label="I want to Get a Museum Pass" href="/Departments/cambridgepubliclibrary/iwantto/getamuseumpass">Get a Museum Pass</a>														</li>
+														<li>
+<a aria-label="I want to Join a Book Group" href="/Departments/cambridgepubliclibrary/iwantto/joinabookgroup">Join a Book Group</a>														</li>
+														<li>
+<a aria-label="I want to Join the Friends of the Library" target="_blank" rel="noopener noreferrer" href="http://www.cambridgepubliclibraryfriends.org/">Join the Friends of the Library</a>														</li>
+														<li>
+<a aria-label="I want to Print Documents" href="/Departments/cambridgepubliclibrary/iwantto/uselibrarytechnology#print">Print Documents</a>														</li>
+														<li>
+<a aria-label="I want to Request an Item" href="/Departments/cambridgepubliclibrary/iwantto/requestanitem">Request an Item</a>														</li>
+														<li>
+<a aria-label="I want to View the Strategic Plan" href="/Departments/cambridgepubliclibrary/strategicplan">View the Strategic Plan</a>														</li>
+
+											</ul>
+																					<ul class="callToActions">
+													<li>
+<a aria-label="I want to View Library I Want Tos" href="/Departments/cambridgepubliclibrary/iwantto?resultsPerPage=100">View All Library I Want To&#39;s</a>													</li>
+											</ul>
+
+									</section>
+
+
+									<section class="linksWithImg">
+										<ul>
+												<li>
+<a aria-label="I want to Browse Library Collections" href="/Departments/cambridgepubliclibrary/iwantto/browselibrarycollections"><img src="/-/media/Images/cambridgepubliclibrary/newcplwebsitepics/bannerimagesthumbnails/requestanitemcropped.jpg?h=221&amp;iar=0&amp;mh=260&amp;mw=520&amp;w=520&amp;hash=E1F7E1C4F77DD3C1882262081652FBF7" alt="Request an Item Cropped" width="520" height="221" /> <span class="text">Browse Library Collections</span></a>												</li>
+												<li>
+<a aria-label="I want to Get a Library Card" href="/Departments/cambridgepubliclibrary/iwantto/iwanttogetalibrarycard"><img src="/-/media/Images/cambridgepubliclibrary/newcplwebsitepics/bannerimagesthumbnails/getalibrarycardtempthumb.jpg?h=260&amp;iar=0&amp;mh=260&amp;mw=520&amp;w=520&amp;hash=433823951C82DCE4B78C5EDDFB7DC369" alt="get a library card" width="520" height="260" title="get a library card" /> <span class="text">Get a Library Card</span></a>												</li>
+												<li>
+<a aria-label="I want to Take a Class at the Library" href="/Departments/cambridgepubliclibrary/Services/classesandworkshops"><img src="/-/media/Images/cambridgepubliclibrary/newcplwebsitepics/bannerimagesthumbnails/takeaclasstemp.jpg?h=260&amp;iar=0&amp;mh=260&amp;mw=520&amp;w=520&amp;hash=453D583C71203AF1797F53B88730B530" alt="take a class" width="520" height="260" title="take a class" /> <span class="text">Take a Class at the Library</span></a>												</li>
+												<li>
+<a aria-label="I want to Use Library Technology" href="/Departments/cambridgepubliclibrary/iwantto/uselibrarytechnology"><img src="/-/media/Images/cambridgepubliclibrary/newcplwebsitepics/bannerimagesthumbnails/Chromebook2400x1200.jpg?h=260&amp;iar=0&amp;mh=260&amp;mw=520&amp;w=520&amp;hash=A5E50EAFA5C928E63154BB383B0AB07D" alt="Chromebook" width="520" height="260" title="Chromebook" /> <span class="text">Use Library Technology</span></a>												</li>
+										</ul>
+									</section>
+
+						</div>
+					</div>
+				</li>
+				<li class="initiatives">
+					<a href="javascript:void(0);" class="title">Initiatives</a>
+
+					<div class="subMenu">
+						<div class="subMenuContainer">
+
+									<section class="links">
+											<ul>
+														<li>
+<a href="/Departments/cambridgepubliclibrary/Locations/mainlibrary/thehive">The Hive Makerspace</a>														</li>
+														<li>
+<a href="/Departments/cambridgepubliclibrary/kindergartenlibrarycardpartnership">Kindergarten Library Card Partnership</a>														</li>
+														<li>
+<a href="/Departments/cambridgepubliclibrary/Services/Library-Youth-Poetry-Awards">Youth Poetry Awards</a>														</li>
+
+											</ul>
+										
+									</section>
+
+
+									<section class="linksWithImg">
+										<ul>
+												<li>
+<a href="/Departments/cambridgepubliclibrary/Locations/mainlibrary/Kids/1000booksbeforekindergarten"><img src="/-/media/Images/cambridgepubliclibrary/newcplwebsitepics/bannerimagesthumbnails/1000books3484x1742.jpg?h=260&amp;iar=0&amp;mh=260&amp;mw=520&amp;w=520&amp;hash=934057D95EB8CA61508FA2F2B83986D6" alt="1000 Books Before Kindergarten" width="520" height="260" title="1000 Books Before Kindergarten" /> <span class="text">1000 Books Before Kindergarten</span></a>												</li>
+												<li>
+<a href="/Departments/cambridgepubliclibrary/digitalequityinitiative"><img src="/-/media/Images/cambridgepubliclibrary/digitalequity/deinitiative21ratio.jpg?h=260&amp;iar=0&amp;mh=260&amp;mw=520&amp;w=520&amp;hash=8FCE181BD359BE3E0659774406F0A9BA" alt="Digital Equity Initiative" width="520" height="260" /> <span class="text">Digital Equity</span></a>												</li>
+												<li>
+<a href="/Departments/cambridgepubliclibrary/steam"><img src="/-/media/Images/cambridgepubliclibrary/newcplwebsitepics/bannerimagesthumbnails/STEAMVR1858x929.jpg?h=260&amp;iar=0&amp;mh=260&amp;mw=520&amp;w=520&amp;hash=0C69DF0EBC33E9670DB8734EF747199F" alt="Photo of two people wearing VR goggles" width="520" height="260" /> <span class="text">STEAM at the Library</span></a>												</li>
+												<li>
+<a href="/Departments/cambridgepubliclibrary/summerreading"><img src="/-/media/Images/cambridgepubliclibrary/summerreading/2026/sr2026carousel.png?h=260&amp;iar=0&amp;mh=260&amp;mw=520&amp;w=463&amp;hash=062E9F9E2305844D4A6E4FCBED92243C" alt="summer reading carousel" width="463" height="260" /> <span class="text">Summer Reading</span></a>												</li>
+										</ul>
+									</section>
+
+						</div>
+					</div>
+				</li>
+
+	</ul>
+</nav>
+            </div>
+        </div>
+
+        
+        
+
+
+	<section class="navBar">
+			<a href="https://cambridge.minlib.net/MyAccount/Home" class="link">
+				<img src="/-/media/Images/Resources/CPL/navbar/myaccount.svg?h=128&amp;iar=0&amp;w=128&amp;hash=67050ACB81448FC6B96F02AE61D1FEE6" alt="Icon representing a user" width="128" height="128" Class="icon" />
+				<span class="title">My Account</span>
+			</a>
+			<a href="https://cambridge.minlib.net/" class="link">
+				<img src="/-/media/Images/Resources/CPL/navbar/catalog.svg?h=128&amp;iar=0&amp;w=128&amp;hash=B19CBADC06E895ADB4FD2B444559E33E" alt="Icon of a stack of books" width="128" height="128" Class="icon" />
+				<span class="title">Catalog</span>
+			</a>
+			<a href="/Departments/cambridgepubliclibrary/Locations" class="link">
+				<img src="/-/media/Images/Resources/CPL/navbar/locations.svg?h=128&amp;iar=0&amp;w=128&amp;hash=0FC66666B5DA60162B5B1B4F83B23215" alt="Map marker icon" width="128" height="128" Class="icon" />
+				<span class="title">Locations</span>
+			</a>
+	</section>
+
+    </div>
+</header>
+<script>
+	var deptSearchUrl = '/Departments/cambridgepubliclibrary';
+</script>
+
+        <main id="mainContent">
+            
+            
+
+	<div class="breadcrumbs">
+		<div class="container">
+					<a href="/Departments/cambridgepubliclibrary">Cambridge Public Library</a> &gt; 					<a href="/Departments/cambridgepubliclibrary/iwantto">I Want To</a> &gt; Book a Room at the Library		</div>
+	</div>
+
+
+            
+            
+
+            
+            
+
+
+<header >
+    <div class="leadInContent mvc   ">
+        
+            <picture class="leadInMedia">
+                <source ID="LeadInPhotoDesktopSrc" media="(min-width: 1000px)" runat="server" srcset="%2f-%2fmedia%2fImages%2fcambridgepubliclibrary%2fnewcplwebsitepics%2fbannerimages%2frossiroom.jpg?mw=1920">
+                <source ID="LeadInPhotoTabletSrc" media="(min-width: 767px)" runat="server" srcset="%2f-%2fmedia%2fImages%2fcambridgepubliclibrary%2fnewcplwebsitepics%2fbannerimages%2frossiroom.jpg?mw=1000">
+                <source ID="LeadInPhotoMobileSrc" media="(min-width: 200px)" runat="server" srcset="%2f-%2fmedia%2fImages%2fcambridgepubliclibrary%2fnewcplwebsitepics%2fbannerimages%2frossiroom.jpg?mw=767">
+                <img src="%2f-%2fmedia%2fImages%2fcambridgepubliclibrary%2fnewcplwebsitepics%2fbannerimages%2frossiroom.jpg" class="heroImageFull" alt="Rossi Room table and chairs">
+            </picture>
+
+            <div class="mainPageHeader">
+                
+                    <h1>Book a Room at the Library</h1>
+
+                
+                        <h2><a href="/Departments/cambridgepubliclibrary">Cambridge Public Library</a></h2>
+            </div>
+    </div>
+</header>
+
+
+
+<section  class="twoColContent scaffolding  ">
+	<div class="contentContainer standard">
+		<section class="content">
+			
+
+    <div class="pageContent" >
+        
+        <p>The Cambridge Public Library offers meeting and program spaces for groups of varying sizes that serve an educational, cultural, or civic purpose. Please note use of a Library space does not constitute an endorsement of the organization&rsquo;s beliefs by the Library, its staff, its Board of Trustees, or the City of Cambridge. Before booking&nbsp;a room, please read the full&nbsp;<a href="/-/media/Files/cambridgepubliclibrary/Policies/librarymeetingroompolicyupdatedjuly2026.pdf">Meeting Room Policy</a>. Please contact <a href="mailto:sdirir@cambridgama.gov ">sdirir@cambridgema.gov </a>with questions about Library room reservations<br />
+<br />
+</p>
+    </div>
+
+
+
+
+<section  class="wellContainer   ">
+	<div class="container  ">
+		
+
+
+        <section  class="wells contentWell " >
+
+                <h2>How to Start</h2>
+
+            <ol>
+    <li>
+    You can reserve a meeting room&nbsp;<a href="https://cambridgepl.libcal.com/reserve/main_public">online</a>&nbsp;or in person.&nbsp;<br />
+    <br />
+    </li>
+    <li>When submitting an online booking request, you will be directed to a screen listing the rooms, their capacity, and dates. To check the availability of rooms, click <strong>The Next Available tab</strong> below the date, this will lead you to a screen where the availability of rooms is denoted by color. <strong>Green</strong> means the room is available. <strong>Red</strong> means the room is not available. When you select a time, the time block you select appears in <strong>Orange</strong>. <span><br />
+    <br />
+    </span></li>
+    <li>You can search for available rooms by date or next available room. The default time block is one hour. To request more than one hour, use the drop-down menu in the grey box, just above &ldquo;Submit Times.&rdquo;&nbsp;&nbsp;<br />
+    <br />
+    </li>
+    <li><span>When you have identified a space that is available, and you have selected the time when you would like to reserve the space, press </span><strong>&ldquo;Submit Times".&nbsp;</strong><span>You will be directed to a page where you will&nbsp;be required to enter your:</span></li>
+</ol>
+<ul style="margin-left: 40px;">
+    <li><span>Contact information</span></li>
+    <li>Event title</li>
+    <li>Event description</li>
+    <li>Expected attendance</li>
+    <li>AV equipment needs for your event</li>
+    <li>Room setup needs from a list of options.<em> If you do not select a room setup, the room may not have seating when you arrive!&nbsp;</em></li>
+</ul>
+<p><em>
+<br />
+</em>When you have selected the setup you want, and indicated the AV equipment you need, you can <strong>submit your application</strong>. You will receive an email confirming that your application was received.</p>
+        </section>
+
+
+
+
+        <section  class="wells contentWell " >
+
+                <h2>Requirements</h2>
+
+            <ol>
+    <li>Meeting rooms are available subject to the Library&rsquo;s <a href="/-/media/Files/cambridgepubliclibrary/Policies/librarymeetingroompolicyupdatedjuly2026.pdf">meeting room policy</a>. Please review the meeting room policy prior to reserving a room.<br />
+    <br />
+    </li>
+    <li>To reserve a meeting room in the Library your organization must be a Cambridge-based 501 (c) (3) or be engaged in work that is demonstrably not for profit.<br />
+    <br />
+    </li>
+    <li>All room bookings must be submitted 7 business days prior to the first meeting. Room bookings are accepted up to two months in advance.<br />
+    <br />
+    </li>
+    <li>Rooms are available on a first come first serve basis; the Library cannot provide regular monthly/weekly meeting times for any organization. <em>Groups may book one room per quarter of the calendar year at the Main Library, one room per quarter of the calendar year at the Central Square Branch, and one room per quarter of the calendar year at the O&rsquo;Neill Branch.</em><br />
+    <br />
+    </li>
+    <li>All meeting rooms are subject to availability. Library sponsored programs have priority over all outside groups. The Library reserves the right to re-schedule confirmed reservations to accommodate Library-sponsored programs and events.<br />
+    <br />
+    </li>
+    <li>All meetings taking place in Library rooms are open and free to the public. </li>
+</ol>
+        </section>
+
+
+	</div>
+</section>
+
+
+
+<h2  class=""><span>Additional Information</span></h2>
+
+
+	<section  class="arbitraryContent ">
+		<div class="container ">
+			<p>Meeting rooms may be also be reserved in the&nbsp;Central Square Branch, the&nbsp;O&rsquo;Neill Branch&nbsp;and the&nbsp;Valente Branch. Please use the <a href="https://cambridgepl.libcal.com/allspaces">online booking system</a>.</p>
+		</div>
+	</section>
+
+		</section>
+
+		<aside class="rightRail">
+			
+
+
+<section class="relatedDepartments wells">
+    <h2>Contact</h2>
+    <div>
+            <h2>Cambridge Public Library</h2>
+                <div class="info">
+            <div class="relatedDeptContactInfo">
+                    <div aria-label="Phone Number"><img class="contactIcon" src="/images/icons8phone.svg" alt="">617-349-4040</div>
+                                    <div aria-label="Email Address">
+                        <a href="mailto:library@cambridgema.gov">
+                            <img class="contactIcon"
+                                 src="/images/icons8mail.svg" alt="">Email us
+                        </a>
+                    </div>
+                                    <div aria-label="Website Address">
+                        <a href="/Departments/cambridgepubliclibrary">
+                            <img class="contactIcon"
+                                 src="/images/icons8globe.svg" alt="">Visit Website
+                        </a>
+                    </div>
+                                    <div aria-label="Physical Address" class="physicalAddress">
+                        <img class="contactIcon" src="/images/icons8-location-pin.svg" alt="">
+                        <div>
+                            449 Broadway<br />
+                            Cambridge, MA 02138
+                        </div>
+                    </div>
+            </div>
+	<section class="hoursOfServiceList">
+		
+		<h2 class="title">Main Library</h2>
+
+		<div class="hoursList">
+				<div class="dailyHours ">
+					<span class="day">Sun:</span>
+					<span class="hours">1PM - 5PM</span>
+				</div>
+				<div class="dailyHours bold">
+					<span class="day">Mon - Thu:</span>
+					<span class="hours">9AM - 9PM</span>
+				</div>
+				<div class="dailyHours ">
+					<span class="day">Fri - Sat:</span>
+					<span class="hours">9AM - 5PM</span>
+				</div>
+		</div>
+	</section>
+        </div>
+    </div>
+</section>
+
+		</aside>
+	</div>
+</section>
+        </main>
+
+        
+        <footer>
+	
+	<section class="contact dept" itemscope="" itemtype="http://schema.org/Organization">
+    <div>
+        <h2 id="title">Contact CPL</h2>
+            <div class="deptHead"><strong>Maria McCauley</strong>, Director</div>
+
+        <div itemprop="address" itemscope="" itemtype="http://schema.org/PostalAddress">
+            <a href="https://www.google.com/maps/place/449+broadway,Cambridge,MA+02138" target="_blank">
+                <div><span class="address" itemprop="streetAddress">449 Broadway</span></div>
+                <div>
+                    <span class="address">
+                        <span itemprop="addressLocality">Cambridge</span>,
+                        <span itemprop="addressRegion">MA</span>
+                        <span itemprop="postalCode" id="postalCode">02138</span>
+                    </span>
+                </div>
+            </a>
+        </div>
+
+        <div itemprop="contactPoint" itemscope="" itemtype="http://schema.org/ContactPoint">
+            <div>
+                Ph: <span itemprop="telephone" id="telephone">617-349-4040</span>
+            </div>
+        </div>
+
+    </div>
+
+    <div class="socialLinks">
+
+
+            <a href="https://www.facebook.com/CambridgePL" target="_blank" title="Facebook logo" aria-label="Facebook logo"><i class="fa-brands fa-facebook"></i></a>
+
+
+            <a href="https://www.instagram.com/cambridgepubliclibrary/" target="_blank" title="Instagram logo" aria-label="Instagram logo"><i class="fa-brands fa-instagram"></i></a>
+
+
+    </div>
+
+</section>
+
+	
+		<section class="hoursOfServiceList">
+		
+		<h2 class="title">Main Library</h2>
+
+		<div class="hoursList">
+				<div class="dailyHours ">
+					<span class="day">Sun:</span>
+					<span class="hours">1PM - 5PM</span>
+				</div>
+				<div class="dailyHours bold">
+					<span class="day">Mon - Thu:</span>
+					<span class="hours">9AM - 9PM</span>
+				</div>
+				<div class="dailyHours ">
+					<span class="day">Fri - Sat:</span>
+					<span class="hours">9AM - 5PM</span>
+				</div>
+		</div>
+	</section>
+
+
+	
+	
+	<ul class="footerQuickLinks even">
+
+			<li>
+				<a href="/Departments/cambridgepubliclibrary/aboutus" target="" class="user group" title="About Us">
+					<span>About Us</span>
+				</a>
+			</li>
+			<li>
+				<a href="https://phe.tbe.taleo.net/phe02/ats/careers/v2/searchResults?org=CAMBRIDGEMA&amp;cws=37" target="_blank" class="briefcase" title="Apply for a Job">
+					<span>Apply for a Job</span>
+				</a>
+			</li>
+			<li>
+				<a href="/Departments/cambridgepubliclibrary/aboutus/contactinformation" target="" class="navigation" title="Contact Information">
+					<span>Contact Information</span>
+				</a>
+			</li>
+			<li>
+				<a href="https://www.cplfound.org/" target="_blank" class="donate" title="Donate">
+					<span>Donate</span>
+				</a>
+			</li>
+			<li>
+				<a href="https://visitor.r20.constantcontact.com/manage/optin?v=001xgNiOkp1RNxNYfiE119LlNpB-DwuG2iYgEH42S2If0_HnkFOCJDfno1Bm7pgFW-Zwoil7KoPLroCI68Ji7GV1a7QACDKmBjUAapaKkCZhc2TEyA0rPHcoFN8XtrlBofzOQ6KL0wuGp2z-t19OV9xvPj-KuzoihVqiikey87dF18Tuou60j9xsj9NEKfBwUN3HvvuMtRldHE%3D" target="_blank" class="subscribe" title="Subscribe">
+					<span>Subscribe</span>
+				</a>
+			</li>
+			<li>
+				<a href="/Departments/cambridgepubliclibrary/aboutus/Press" target="" class="news" title="Press">
+					<span>Press</span>
+				</a>
+			</li>
+	</ul>
+
+
+
+	
+	
+
+
+<div id="footer">
+		<ul>
+				<li><a href="/Departments/citymanagersoffice" target="" title="Yi-An Huang, City Manager">Yi-An Huang, City Manager</a></li>
+				<li><a href="/iwantto/submitapublicrecordsrequest" target="" title="Public Records Request">Public Records Request</a></li>
+				<li><a href="/disclaimer" target="" title="Disclaimer">Disclaimer</a></li>
+				<li><a href="/iwantto/applyforajobwiththecity" target="" title="Jobs">Jobs</a></li>
+				<li><a href="/privacystatement" target="" title="Privacy Statement">Privacy Statement</a></li>
+				<li><a href="/socialmedia" target="" title="Social Media">Social Media</a></li>
+				<li><a href="https://app.smartsheet.com/b/form/4ce90128af5e40229f5f3c9248aa10f6" target="_blank" title="Media Inquiries">Media Inquiries</a></li>
+				<li><a href="/citydirectory" target="" title="Contact Us">Contact Us</a></li>
+		</ul>
+
+	<p>&copy; 2026 City of Cambridge</p>
+</div>
+
+</footer>
+
+    </div>
+
+    
+    <!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-QTK0ZFS111"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+    gtag('config', 'G-QTK0ZFS111', { cookie_flags: 'secure;samesite=none' });
+</script>
+
+<script defer src="https://analytics.silktide.com/f24187b6e9c782cd445551aadba125f5.js"></script>
+<script>
+  (function (s,i,l,k,y) {
+    s[i] = s[i] || y;
+    s[l] = s[l] || [];
+    s[k] = function(e, p) { p = p || {}; p.event = e; p.time = Date.now(); s[l].push(p); };
+    s[k]('page_load');
+  })(window, 'stConfig', 'stEvents', 'silktide', {});
+</script>
+
+    
+    <a href="#" onclick="showFeedbackDialog();" id="btnFeedback" class="btnFeedback">Contact Us</a>
+
+    
+    <script>
+        var contactUsWidget;
+        function submitFeedBackHelper() {
+            wdiegtId = document.querySelectorAll('#feedback-submit').forEach(function (el) {
+                grecaptcha.render(el, {
+                    'sitekey': '6Le54kwpAAAAAMqsq6GL210byANPuAcjmKbPd90J',
+                    'callback': function (response) {
+                        submitFeedback('Xj7gW-Y9xc-ni7l-2vuPKlde3Cc50CwyzmcPhrG_LsYQ8t7VI3ttesjLH1pAYYInyhYApVQNEqKiHGYqrCw9BCV02TzUPTW97J0n8pKBLS01:PSiX1rWz5b_TnK06MvJxzu6UqCVA2vOoiq8LIHneF96UINTH59GI3s7qFcfe5yeDt8xcBSRGef7dBkHnz7sqVknMCxrZpJq1UlbB4r1VDGI1', response);
+                    },
+                });
+            });
+            contactUsWidget = wdiegtId;
+        }
+    </script>
+    <div id="atlwdg-blanket" class="atlwdg-blanket" style="display: none;" onclick="hideFeedbackDialog();"></div>
+    <div id="atlwdg-container" class="atlwdg-popup">
+        <div id="atlScriptlet">
+            <div class="aui-dialog collector-dialog">
+
+                <h2 class="dialog-title">How can we help?</h2>
+
+                <!-- [Main Form] -->
+                <div class="content-body">
+                    <div class="msg-container"></div>
+
+                    <div id="feedbackForm">
+                        <div class="aui-message info custom-msg">
+                            <span class="aui-icon icon-info"></span>
+                            <p style="margin:0;">Please provide as much detail below as possible so City staff can respond to your inquiry:</p>
+                        </div>
+                        <div class="desc-group field-group">
+                            <label for="feedback">Description:<span class="required">*</span></label>
+                            <textarea class="textarea long-field" cols="30" rows="5" id="feedback" name="feedback"></textarea>
+                        </div>
+                        <div class="desc-group field-group">
+                            <label for="feedback_name">Name:</label>
+                            <input id="feedback_name" type="text" />
+                        </div>
+                        <div class="desc-group field-group">
+                            <label for="feedback_email">Email:</label>
+                            <input id="feedback_email" type="email" />
+                        </div>
+                        <p style="margin:1em 0;">As a governmental entity, the Massachusetts Public Records Law applies to records made or received by the City. Any information received through use of this site is subject to the same provisions as information provided on paper.</p>
+                        <p style="margin:0;"><a href="https://www.cambridgema.gov/privacystatement" target="_blank">Read our complete privacy statement</a></p>
+                        <hr style="margin:1em 0;" />
+                        <h2 style="margin:0;">Service Requests</h2>
+                        <p style="margin:0;"><a href="/SeeClickFix" target="_blank">Enter a service request via SeeClickFix</a> for things like missed trash pickups, potholes, etc., click here</p>
+                    </div>
+                </div>
+                <div class="dialog-button-panel">
+                    <input id="feedback-submit" type="button" class="aui-button aui-button-primary submit-button g-recaptcha" value="Submit" />
+                    <a href="#" onclick="hideFeedbackDialog()" class="cancel">Close</a>
+                </div>
+            </div>
+        </div>
+    </div>
+    <script src="https://www.google.com/recaptcha/api.js?onload=submitFeedBackHelper&render=explicit" async defer></script>
+        <script src="/Layouts/Cambridge2016/_resources/js/uswds.min.js" type="text/javascript"></script>
+        <script src="/Layouts/Cambridge2016/_resources/js/uswds-init.min.js" type="text/javascript"></script>
+</body>
+
+
+<script type="text/javascript" src="//www.google-analytics.com/analytics.js"></script>
+<script type="text/javascript" src="/Layouts/Cambridge2016/_resources/js/google-analytics.js?t=2026460000"></script>
+</html>

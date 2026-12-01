@@ -1,0 +1,35 @@
+{
+ "city_slug": "boston-ma-us",
+ "city_name": "Boston",
+ "country": "United States",
+ "target_date": null,
+ "date_window": "2027-01-01 to 2027-12-31",
+ "target_attendance": 50,
+ "currency": "USD",
+ "currency_assumptions": [
+  "Venue prices are researched and stored in USD (cost_local_amount / cost_local_currency = USD). No foreign-exchange conversion is used in this bundle: every printed figure is already in US dollars.",
+  "US venue pages quote prices without stating tax or service charges. The recorded local amount is the printed figure exactly as published (Massachusetts meals tax at 6.25% state plus Boston's local option is not added by any captured page); a final-quote question is attached wherever the page does not state whether tax or service charges are included.",
+  "Where a venue publishes a full-day or 8-hour price it is recorded as cost_rate_unit day. Where a venue publishes only an hourly rate, the record is estimated_from_rate at the printed hourly rate x 8 hours for the 09:00-17:00 fallback window, with the multiplication stated in rate_estimate_note. No hourly rate is silently converted into a day price.",
+  "Two printed rates exceed the USD 5,000 soft budget and are flagged rather than dropped: the Multicultural Arts Center's commercial Friday/Saturday rate is $6,900 per 8-hour day (the non-profit rate used in the record is $2,200) and The Foundry's full-building private rate is $8,000 for a 6-hour day. Neither is recorded as the room's cost.",
+  "Scoring uses the 8-hour fallback window (09:00-17:00), matching the period bundle contract that accepts only 8 or 9 hours. The scorer's --event-date is set to the research access date 2026-12-01 because no 2027 date is selected: the freshness weight then measures evidence age at research time, not at an event. No 2027 date is selected, ranked or recommended."
+ ],
+ "workflow_phase": "venue",
+ "budget_usd": 5000.0,
+ "research_completed_on": "2026-12-01",
+ "holiday_and_school_context_note": "Only the US (federal public), US-MA (Massachusetts state public) and US-MA:bps (Boston Public Schools) rows in the plan-event registry edition 05197ef1 are used for date context; no other source supplies a holiday date in this package. The US layer and the US-MA layer each attest 2027-01-01..2028-01-07 in one coverage row. Evacuation Day (2027-03-17) and Bunker Hill Day (2027-06-17) are Suffolk County days only and are carried with that label. The BPS school layer attests 2027-01-01..2027-06-30 from the SY26-27 calendar (winter recess through 1 January, February recess 16-19 February, Good Friday 26 March, Patriots' Day 19 April, spring recess 20-23 April, Memorial Day 31 May, Juneteenth observed 18 June, last day 22 June); its 2027-07-01..2028-06-30 coverage row is marked pending because no 2027-28 calendar is posted, so the summer recess and all SY27-28 breaks are unknown and declared as a gap. No candidate window is selected, ranked or recommended.",
+ "open_questions": [
+  "No date is selected, ranked or recommended in this run. The whole 2027 calendar year was swept and the venue set is date-independent; every venue carries its own 2027 availability and 09:00-21:00 window question.",
+  "28 rooms were assessed: 10 print a price or a free-use rule (three of them free), 5 are 8-hour estimates from a printed hourly rate, and 13 publish none. The priced set runs from USD 0.00 (Cambridge Public Library Valente room, Boston Public Library community room, Microsoft NERD) to USD 2,200.00 (Multicultural Arts Center Theater non-profit day); the largest estimate is USD 2,800.00 (District Hall Full Assembly and Lounge at $350/hour x 8). No recorded room price exceeds the USD 5,000 soft budget; the over-budget figures are the CMAC commercial weekend rate ($6,900) and the Foundry full-building rate ($8,000), both flagged in the gaps.",
+  "Transit is the strongest single differentiator in Boston and it is only partial: 12 of 28 rooms name a station on one of their own pages (CIC Cambridge at Kendall, CCAE at Harvard Square, the NonProfit Center at South Station, the Armory at Davis and Magoun Squares, The Foundry at Kendall/MIT and Lechmere, Workbar Back Bay at Arlington). The other 16 are explicit transit unknowns with a location question and are graded leads rather than shortlist options; The Foundry is a lead on its alcohol question, not on transit.",
+  "Alcohol is answered as a venue route on 7 records only (the Armory's beer-and-wine house licence, Hampshire House's in-house bar, District Hall's in-house bar service); the other 21 are unknown. The Massachusetts one-day special permit route is recorded in reviewed-inputs.json with fees and the three-week filing window.",
+  "Food delivery is unanswered on 28 of 28 records. Catering is answered where the operator prints it: outside professional catering at The Foundry and the Armory, in-house only at MIT Samberg (printed F&B minimums), District Hall (Briar Events) and Hampshire House, and in-house catering available at the BPL's McKim B and Orientation Room (The Catered Affair).",
+  "Screen is confirmed on 14 rooms and Wi-Fi on 11; recording is not confirmed anywhere. The Boston Public Library's room pages name furniture and sound systems but not a projector for McKim B or the Orientation Room.",
+  "None of the 28 records is a booking, a hold or a partner commitment; every price is a published rate or a rate estimate, never a written quote.",
+  "The community map is uneven: 4 active in-person groups, 7 intermittent and 1 dormant; 9 of 12 carry a stored public contact route. None publishes co-host or venue-partnership language on the captured pages, so no record claims co-host openness.",
+  "Six organiser-dated 2027 city events are recorded; no 2027 Web3 or fintech date is asserted because the organisers publish only a month (Boston Fintech Week) or a 2026 edition (Boston Blockchain Week)."
+ ],
+ "recommendation": {
+  "selected_venue": null,
+  "rationale": "Run A evidence package only. No venue is selected and no date is proposed; Joe decides both from the evidence. The scorer's tiers are recorded in venues.shortlist.json at the 8-hour fallback window."
+ }
+}
