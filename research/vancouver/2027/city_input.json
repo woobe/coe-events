@@ -1,0 +1,32 @@
+{
+ "city_slug": "vancouver-ca",
+ "city_name": "Vancouver",
+ "country": "Canada",
+ "target_date": null,
+ "date_window": "2027-01-01 to 2027-12-31",
+ "target_attendance": 50,
+ "currency": "CAD",
+ "currency_assumptions": [
+  "Venue prices are researched and stored in CAD (cost_local_amount / cost_local_currency = CAD). Every USD figure uses the Bank of Canada daily average exchange rate for 30 November 2026 (the latest business day published when the bundle was built on 2026-12-01): USD 1 = CAD 1.4275, i.e. CAD 1 = USD 0.7005 (captures/fx_boc_2026-12-01_range.xml). The ECB reference rates dated 2026-12-01 (captures/fx_ecb_2026-12-01.xml) imply a cross rate of USD 1 = CAD 1.4257, 0.13% away; both are recorded and the Bank of Canada figure is used. See fx_evidence_2026-12-01.md for hand recomputations.",
+  "Canadian venue pages quote prices 'plus GST' or with tax unstated. The recorded local amount is the printed figure exactly as published; no tax is added or removed by this research. Where a page prints 'plus GST' or '+TAX', the record says so and a final-quote question is attached.",
+  "Where a venue publishes a full-day price it is recorded as cost_rate_unit day (CDM Classrooms A&B, Heritage Hall Saturday). Where a venue publishes only an hourly rate, the record is an estimated_from_rate at the printed hourly rate x 8 hours for the 09:00-17:00 fallback window, with the multiplication stated in rate_estimate_note. No hourly rate is silently converted into a day price.",
+  "Scoring uses the 8-hour fallback window (09:00-17:00), matching the period bundle contract that accepts only 8 or 9 hours. The scorer's --event-date is set to the research access date 2026-12-01 because no 2027 date is selected: the freshness weight then measures evidence age at research time, not at an event. No 2027 date is selected, ranked or recommended."
+ ],
+ "workflow_phase": "venue",
+ "budget_usd": 5000.0,
+ "research_completed_on": "2026-12-01",
+ "holiday_and_school_context_note": "Only the CA (national public), CA-BC (provincial public) and CA-BC:vsb (Vancouver School Board school) rows in the plan-event registry edition a573c1a2 are used for date context; no Canadian, BC or Vancouver holiday date is stated in this package from any other source. The CA public layer has a coverage gap on 2027-10-11 (coverage ends 2027-10-10 and resumes 2027-10-12), but the CA-BC layer covers 2027-10-11 with a Thanksgiving row, so the day is not unknown. The CA-BC:vsb school coverage is 2027-01-01..2028-01-07 except 2027-07-01..2027-09-05, whose coverage row is flagged needs_human_verify (the summer bound is drawn from two calendars). No Saturday is selected, ranked or recommended.",
+ "open_questions": [
+  "No date is selected, ranked or recommended in this run. The whole 2027 calendar year was swept and the venue set is date-independent; every venue carries its own Saturday and 09:00-21:00 availability question.",
+  "27 rooms from 10 operators were assessed: 22 publish a printed hourly or day rate and 5 publish none. At the 8-hour fallback the priced set runs from USD 224.17 (Kitsilano Community Centre — Multipurpose Room, CAD 320.00) to USD 2,409.81 (Heritage Hall — Ballroom, CAD 3,440.00); no record exceeds the USD 5,000 soft budget.",
+  "Transit is the weakest field: 5 of 27 rooms, at 2 venues, name a station on their own pages (SFU Harbour Centre and Coal Harbour Community Centre both name Waterfront Station); the other 22 nearest stops are unknown rather than inferred from the address.",
+  "Alcohol is answered on 11 records (a permit or licence route is printed), refused during operating hours on 3 Hillcrest records, and unknown on the other 13. No record prints a yes/no food-delivery permission (Heritage Hall adds only that deliveries are the renter's responsibility); catering is answered on 19.",
+  "Screen is confirmed on 11 rooms and Wi-Fi on only 5 (the CDM rooms and the three SFU rooms); recording is unknown on all 27.",
+  "None of the 27 records is a booking, a hold or a partner commitment; every price is a published rate, never a written quote.",
+  "The community map is small and uneven: 2 active in-person groups, 6 intermittent (online-first), 3 dormant; all 11 carry a public contact route, and none publishes co-host or sponsorship language, so no record claims co-host openness."
+ ],
+ "recommendation": {
+  "selected_venue": null,
+  "rationale": "Run A evidence package only. No venue is selected and no date is proposed; Joe decides both from the evidence. The scorer's tiers are recorded in venues.shortlist.json with the Bank of Canada USD costs at the 8-hour fallback window."
+ }
+}

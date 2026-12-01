@@ -1,0 +1,1571 @@
+<!doctype html>
+<html lang="en-US" prefix="og: https://ogp.me/ns#">
+<head>
+	
+	<meta charset="UTF-8">
+<script>
+var gform;gform||(document.addEventListener("gform_main_scripts_loaded",function(){gform.scriptsLoaded=!0}),document.addEventListener("gform/theme/scripts_loaded",function(){gform.themeScriptsLoaded=!0}),window.addEventListener("DOMContentLoaded",function(){gform.domLoaded=!0}),gform={domLoaded:!1,scriptsLoaded:!1,themeScriptsLoaded:!1,isFormEditor:()=>"function"==typeof InitializeEditor,callIfLoaded:function(o){return!(!gform.domLoaded||!gform.scriptsLoaded||!gform.themeScriptsLoaded&&!gform.isFormEditor()||(gform.isFormEditor()&&console.warn("The use of gform.initializeOnLoaded() is deprecated in the form editor context and will be removed in Gravity Forms 3.1."),o(),0))},initializeOnLoaded:function(o){gform.callIfLoaded(o)||(document.addEventListener("gform_main_scripts_loaded",()=>{gform.scriptsLoaded=!0,gform.callIfLoaded(o)}),document.addEventListener("gform/theme/scripts_loaded",()=>{gform.themeScriptsLoaded=!0,gform.callIfLoaded(o)}),window.addEventListener("DOMContentLoaded",()=>{gform.domLoaded=!0,gform.callIfLoaded(o)}))},hooks:{action:{},filter:{}},addAction:function(o,r,e,t){gform.addHook("action",o,r,e,t)},addFilter:function(o,r,e,t){gform.addHook("filter",o,r,e,t)},doAction:function(o){gform.doHook("action",o,arguments)},applyFilters:function(o){return gform.doHook("filter",o,arguments)},removeAction:function(o,r){gform.removeHook("action",o,r)},removeFilter:function(o,r,e){gform.removeHook("filter",o,r,e)},addHook:function(o,r,e,t,n){null==gform.hooks[o][r]&&(gform.hooks[o][r]=[]);var d=gform.hooks[o][r];null==n&&(n=r+"_"+d.length),gform.hooks[o][r].push({tag:n,callable:e,priority:t=null==t?10:t})},doHook:function(r,o,e){var t;if(e=Array.prototype.slice.call(e,1),null!=gform.hooks[r][o]&&((o=gform.hooks[r][o]).sort(function(o,r){return o.priority-r.priority}),o.forEach(function(o){"function"!=typeof(t=o.callable)&&(t=window[t]),"action"==r?t.apply(null,e):e[0]=t.apply(null,e)})),"filter"==r)return e[0]},removeHook:function(o,r,t,n){var e;null!=gform.hooks[o][r]&&(e=(e=gform.hooks[o][r]).filter(function(o,r,e){return!!(null!=n&&n!=o.tag||null!=t&&t!=o.priority)}),gform.hooks[o][r]=e)}});
+</script>
+
+	<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=5, viewport-fit=cover">
+	<link rel="profile" href="https://gmpg.org/xfn/11">
+
+	
+
+<style type="text/css">@font-face {font-family:'DM Sans';font-style:normal;font-weight:100 1000;src:url(/cf-fonts/v/dm-sans/5.2.8/latin/opsz/normal.woff2);unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;font-display:swap;}@font-face {font-family:'DM Sans';font-style:normal;font-weight:100 1000;src:url(/cf-fonts/v/dm-sans/5.2.8/latin-ext/opsz/normal.woff2);unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF;font-display:swap;}@font-face {font-family:'DM Sans';font-style:italic;font-weight:100 1000;src:url(/cf-fonts/v/dm-sans/5.2.8/latin-ext/opsz/italic.woff2);unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF;font-display:swap;}@font-face {font-family:'DM Sans';font-style:italic;font-weight:100 1000;src:url(/cf-fonts/v/dm-sans/5.2.8/latin/opsz/italic.woff2);unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;font-display:swap;}@font-face {font-family:'Space Mono';font-style:normal;font-weight:400;src:url(/cf-fonts/s/space-mono/5.2.9/vietnamese/400/normal.woff2);unicode-range:U+0102-0103,U+0110-0111,U+0128-0129,U+0168-0169,U+01A0-01A1,U+01AF-01B0,U+0300-0301,U+0303-0304,U+0308-0309,U+0323,U+0329,U+1EA0-1EF9,U+20AB;font-display:swap;}@font-face {font-family:'Space Mono';font-style:normal;font-weight:400;src:url(/cf-fonts/s/space-mono/5.2.9/latin/400/normal.woff2);unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;font-display:swap;}@font-face {font-family:'Space Mono';font-style:normal;font-weight:400;src:url(/cf-fonts/s/space-mono/5.2.9/latin-ext/400/normal.woff2);unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF;font-display:swap;}@font-face {font-family:'Space Mono';font-style:normal;font-weight:700;src:url(/cf-fonts/s/space-mono/5.2.9/latin/700/normal.woff2);unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;font-display:swap;}@font-face {font-family:'Space Mono';font-style:normal;font-weight:700;src:url(/cf-fonts/s/space-mono/5.2.9/latin-ext/700/normal.woff2);unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF;font-display:swap;}@font-face {font-family:'Space Mono';font-style:normal;font-weight:700;src:url(/cf-fonts/s/space-mono/5.2.9/vietnamese/700/normal.woff2);unicode-range:U+0102-0103,U+0110-0111,U+0128-0129,U+0168-0169,U+01A0-01A1,U+01AF-01B0,U+0300-0301,U+0303-0304,U+0308-0309,U+0323,U+0329,U+1EA0-1EF9,U+20AB;font-display:swap;}</style>
+<!-- Google Tag Manager -->
+<script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+})(window,document,'script','dataLayer','GTM-PPWMTBP5');</script>
+<!-- End Google Tag Manager -->
+
+<!-- Search Engine Optimization by Rank Math - https://rankmath.com/ -->
+<title>Venue Rental Rates 2026 | The Beaumont Studios Vancouver</title>
+<meta name="description" content="Clear 2026 rental rates for The Beaumont&#039;s spaces, from intimate rooms to the whole building for up to 400 guests. Compare options for events, weddings, and workshops."/>
+<meta name="robots" content="index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large"/>
+<link rel="canonical" href="https://thebeaumontstudios.com/venue-pricing/" />
+<meta property="og:locale" content="en_US" />
+<meta property="og:type" content="article" />
+<meta property="og:title" content="Venue Rental Rates 2026 | The Beaumont Studios Vancouver" />
+<meta property="og:description" content="Clear 2026 rental rates for The Beaumont&#039;s spaces, from intimate rooms to the whole building for up to 400 guests. Compare options for events, weddings, and workshops." />
+<meta property="og:url" content="https://thebeaumontstudios.com/venue-pricing/" />
+<meta property="og:site_name" content="The Beaumont Studios" />
+<meta property="og:updated_time" content="2026-11-26T02:44:05-07:00" />
+<meta property="og:image" content="https://thebeaumontstudios.com/wp-content/uploads/364409514_952744662493008_6055439162524149903_n.jpg" />
+<meta property="og:image:secure_url" content="https://thebeaumontstudios.com/wp-content/uploads/364409514_952744662493008_6055439162524149903_n.jpg" />
+<meta property="og:image:width" content="1440" />
+<meta property="og:image:height" content="1080" />
+<meta property="og:image:alt" content="venue-pricing-2026" />
+<meta property="og:image:type" content="image/jpeg" />
+<meta name="twitter:card" content="summary" />
+<meta name="twitter:title" content="Venue Rental Rates 2026 | The Beaumont Studios Vancouver" />
+<meta name="twitter:description" content="Clear 2026 rental rates for The Beaumont&#039;s spaces, from intimate rooms to the whole building for up to 400 guests. Compare options for events, weddings, and workshops." />
+<meta name="twitter:image" content="https://thebeaumontstudios.com/wp-content/uploads/364409514_952744662493008_6055439162524149903_n.jpg" />
+<script type="application/ld+json" class="rank-math-schema">{"@context":"https://schema.org","@graph":[{"@type":"BreadcrumbList","@id":"https://thebeaumontstudios.com/venue-pricing/#breadcrumb","itemListElement":[{"@type":"ListItem","position":"1","item":{"@id":"https://thebeaumontstudios.com/venue-pricing/","name":"venue-pricing-2026"}}]}]}</script>
+<!-- /Rank Math WordPress SEO plugin -->
+
+<link rel="alternate" type="application/rss+xml" title="The Beaumont Studios &raquo; Feed" href="https://thebeaumontstudios.com/feed/" />
+<link rel="alternate" type="application/rss+xml" title="The Beaumont Studios &raquo; Comments Feed" href="https://thebeaumontstudios.com/comments/feed/" />
+<link rel="alternate" type="text/calendar" title="The Beaumont Studios &raquo; iCal Feed" href="https://thebeaumontstudios.com/events/?ical=1" />
+<script>
+window.dataLayer = window.dataLayer || [];
+function gtag(){dataLayer.push(arguments);}
+gtag('js', new Date());
+gtag('config', 'G-QWQ8L5HHL1');
+/* The library loads once the page has painted, not in the head: on a slow phone it was 1.3 s of
+   main-thread work in front of the hero (PageSpeed, 2026-09-14). Everything queued through gtag()
+   before it arrives, the config and any conversion event, is delivered when it does. */
+(function(){
+  function load(){ var s = document.createElement('script'); s.async = true; s.src = 'https://www.googletagmanager.com/gtag/js?id=G-QWQ8L5HHL1'; document.head.appendChild(s); }
+  if (document.readyState === 'complete') load(); else window.addEventListener('load', load);
+})();
+</script>
+<link rel="alternate" title="oEmbed (JSON)" type="application/json+oembed" href="https://thebeaumontstudios.com/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fthebeaumontstudios.com%2Fvenue-pricing%2F" />
+<link rel="alternate" title="oEmbed (XML)" type="text/xml+oembed" href="https://thebeaumontstudios.com/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fthebeaumontstudios.com%2Fvenue-pricing%2F&#038;format=xml" />
+<style id='wp-img-auto-sizes-contain-inline-css'>
+img:is([sizes=auto i],[sizes^="auto," i]){contain-intrinsic-size:3000px 1500px}
+/*# sourceURL=wp-img-auto-sizes-contain-inline-css */
+</style>
+<link rel='stylesheet' id='wp-block-library-css' href='https://thebeaumontstudios.com/wp-includes/css/dist/block-library/style.min.css?ver=6.9.4' media='all' />
+
+<style id='global-styles-inline-css'>
+:root{--wp--preset--aspect-ratio--square: 1;--wp--preset--aspect-ratio--4-3: 4/3;--wp--preset--aspect-ratio--3-4: 3/4;--wp--preset--aspect-ratio--3-2: 3/2;--wp--preset--aspect-ratio--2-3: 2/3;--wp--preset--aspect-ratio--16-9: 16/9;--wp--preset--aspect-ratio--9-16: 9/16;--wp--preset--color--black: #000000;--wp--preset--color--cyan-bluish-gray: #abb8c3;--wp--preset--color--white: #ffffff;--wp--preset--color--pale-pink: #f78da7;--wp--preset--color--vivid-red: #cf2e2e;--wp--preset--color--luminous-vivid-orange: #ff6900;--wp--preset--color--luminous-vivid-amber: #fcb900;--wp--preset--color--light-green-cyan: #7bdcb5;--wp--preset--color--vivid-green-cyan: #00d084;--wp--preset--color--pale-cyan-blue: #8ed1fc;--wp--preset--color--vivid-cyan-blue: #0693e3;--wp--preset--color--vivid-purple: #9b51e0;--wp--preset--color--palette-color-1: var(--theme-palette-color-1, #2872fa);--wp--preset--color--palette-color-2: var(--theme-palette-color-2, #1559ed);--wp--preset--color--palette-color-3: var(--theme-palette-color-3, #3A4F66);--wp--preset--color--palette-color-4: var(--theme-palette-color-4, #192a3d);--wp--preset--color--palette-color-5: var(--theme-palette-color-5, #e1e8ed);--wp--preset--color--palette-color-6: var(--theme-palette-color-6, #f2f5f7);--wp--preset--color--palette-color-7: var(--theme-palette-color-7, #FAFBFC);--wp--preset--color--palette-color-8: var(--theme-palette-color-8, #ffffff);--wp--preset--gradient--vivid-cyan-blue-to-vivid-purple: linear-gradient(135deg,rgb(6,147,227) 0%,rgb(155,81,224) 100%);--wp--preset--gradient--light-green-cyan-to-vivid-green-cyan: linear-gradient(135deg,rgb(122,220,180) 0%,rgb(0,208,130) 100%);--wp--preset--gradient--luminous-vivid-amber-to-luminous-vivid-orange: linear-gradient(135deg,rgb(252,185,0) 0%,rgb(255,105,0) 100%);--wp--preset--gradient--luminous-vivid-orange-to-vivid-red: linear-gradient(135deg,rgb(255,105,0) 0%,rgb(207,46,46) 100%);--wp--preset--gradient--very-light-gray-to-cyan-bluish-gray: linear-gradient(135deg,rgb(238,238,238) 0%,rgb(169,184,195) 100%);--wp--preset--gradient--cool-to-warm-spectrum: linear-gradient(135deg,rgb(74,234,220) 0%,rgb(151,120,209) 20%,rgb(207,42,186) 40%,rgb(238,44,130) 60%,rgb(251,105,98) 80%,rgb(254,248,76) 100%);--wp--preset--gradient--blush-light-purple: linear-gradient(135deg,rgb(255,206,236) 0%,rgb(152,150,240) 100%);--wp--preset--gradient--blush-bordeaux: linear-gradient(135deg,rgb(254,205,165) 0%,rgb(254,45,45) 50%,rgb(107,0,62) 100%);--wp--preset--gradient--luminous-dusk: linear-gradient(135deg,rgb(255,203,112) 0%,rgb(199,81,192) 50%,rgb(65,88,208) 100%);--wp--preset--gradient--pale-ocean: linear-gradient(135deg,rgb(255,245,203) 0%,rgb(182,227,212) 50%,rgb(51,167,181) 100%);--wp--preset--gradient--electric-grass: linear-gradient(135deg,rgb(202,248,128) 0%,rgb(113,206,126) 100%);--wp--preset--gradient--midnight: linear-gradient(135deg,rgb(2,3,129) 0%,rgb(40,116,252) 100%);--wp--preset--gradient--juicy-peach: linear-gradient(to right, #ffecd2 0%, #fcb69f 100%);--wp--preset--gradient--young-passion: linear-gradient(to right, #ff8177 0%, #ff867a 0%, #ff8c7f 21%, #f99185 52%, #cf556c 78%, #b12a5b 100%);--wp--preset--gradient--true-sunset: linear-gradient(to right, #fa709a 0%, #fee140 100%);--wp--preset--gradient--morpheus-den: linear-gradient(to top, #30cfd0 0%, #330867 100%);--wp--preset--gradient--plum-plate: linear-gradient(135deg, #667eea 0%, #764ba2 100%);--wp--preset--gradient--aqua-splash: linear-gradient(15deg, #13547a 0%, #80d0c7 100%);--wp--preset--gradient--love-kiss: linear-gradient(to top, #ff0844 0%, #ffb199 100%);--wp--preset--gradient--new-retrowave: linear-gradient(to top, #3b41c5 0%, #a981bb 49%, #ffc8a9 100%);--wp--preset--gradient--plum-bath: linear-gradient(to top, #cc208e 0%, #6713d2 100%);--wp--preset--gradient--high-flight: linear-gradient(to right, #0acffe 0%, #495aff 100%);--wp--preset--gradient--teen-party: linear-gradient(-225deg, #FF057C 0%, #8D0B93 50%, #321575 100%);--wp--preset--gradient--fabled-sunset: linear-gradient(-225deg, #231557 0%, #44107A 29%, #FF1361 67%, #FFF800 100%);--wp--preset--gradient--arielle-smile: radial-gradient(circle 248px at center, #16d9e3 0%, #30c7ec 47%, #46aef7 100%);--wp--preset--gradient--itmeo-branding: linear-gradient(180deg, #2af598 0%, #009efd 100%);--wp--preset--gradient--deep-blue: linear-gradient(to right, #6a11cb 0%, #2575fc 100%);--wp--preset--gradient--strong-bliss: linear-gradient(to right, #f78ca0 0%, #f9748f 19%, #fd868c 60%, #fe9a8b 100%);--wp--preset--gradient--sweet-period: linear-gradient(to top, #3f51b1 0%, #5a55ae 13%, #7b5fac 25%, #8f6aae 38%, #a86aa4 50%, #cc6b8e 62%, #f18271 75%, #f3a469 87%, #f7c978 100%);--wp--preset--gradient--purple-division: linear-gradient(to top, #7028e4 0%, #e5b2ca 100%);--wp--preset--gradient--cold-evening: linear-gradient(to top, #0c3483 0%, #a2b6df 100%, #6b8cce 100%, #a2b6df 100%);--wp--preset--gradient--mountain-rock: linear-gradient(to right, #868f96 0%, #596164 100%);--wp--preset--gradient--desert-hump: linear-gradient(to top, #c79081 0%, #dfa579 100%);--wp--preset--gradient--ethernal-constance: linear-gradient(to top, #09203f 0%, #537895 100%);--wp--preset--gradient--happy-memories: linear-gradient(-60deg, #ff5858 0%, #f09819 100%);--wp--preset--gradient--grown-early: linear-gradient(to top, #0ba360 0%, #3cba92 100%);--wp--preset--gradient--morning-salad: linear-gradient(-225deg, #B7F8DB 0%, #50A7C2 100%);--wp--preset--gradient--night-call: linear-gradient(-225deg, #AC32E4 0%, #7918F2 48%, #4801FF 100%);--wp--preset--gradient--mind-crawl: linear-gradient(-225deg, #473B7B 0%, #3584A7 51%, #30D2BE 100%);--wp--preset--gradient--angel-care: linear-gradient(-225deg, #FFE29F 0%, #FFA99F 48%, #FF719A 100%);--wp--preset--gradient--juicy-cake: linear-gradient(to top, #e14fad 0%, #f9d423 100%);--wp--preset--gradient--rich-metal: linear-gradient(to right, #d7d2cc 0%, #304352 100%);--wp--preset--gradient--mole-hall: linear-gradient(-20deg, #616161 0%, #9bc5c3 100%);--wp--preset--gradient--cloudy-knoxville: linear-gradient(120deg, #fdfbfb 0%, #ebedee 100%);--wp--preset--gradient--soft-grass: linear-gradient(to top, #c1dfc4 0%, #deecdd 100%);--wp--preset--gradient--saint-petersburg: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%);--wp--preset--gradient--everlasting-sky: linear-gradient(135deg, #fdfcfb 0%, #e2d1c3 100%);--wp--preset--gradient--kind-steel: linear-gradient(-20deg, #e9defa 0%, #fbfcdb 100%);--wp--preset--gradient--over-sun: linear-gradient(60deg, #abecd6 0%, #fbed96 100%);--wp--preset--gradient--premium-white: linear-gradient(to top, #d5d4d0 0%, #d5d4d0 1%, #eeeeec 31%, #efeeec 75%, #e9e9e7 100%);--wp--preset--gradient--clean-mirror: linear-gradient(45deg, #93a5cf 0%, #e4efe9 100%);--wp--preset--gradient--wild-apple: linear-gradient(to top, #d299c2 0%, #fef9d7 100%);--wp--preset--gradient--snow-again: linear-gradient(to top, #e6e9f0 0%, #eef1f5 100%);--wp--preset--gradient--confident-cloud: linear-gradient(to top, #dad4ec 0%, #dad4ec 1%, #f3e7e9 100%);--wp--preset--gradient--glass-water: linear-gradient(to top, #dfe9f3 0%, white 100%);--wp--preset--gradient--perfect-white: linear-gradient(-225deg, #E3FDF5 0%, #FFE6FA 100%);--wp--preset--font-size--small: 13px;--wp--preset--font-size--medium: 20px;--wp--preset--font-size--large: clamp(22px, 1.375rem + ((1vw - 3.2px) * 0.625), 30px);--wp--preset--font-size--x-large: clamp(30px, 1.875rem + ((1vw - 3.2px) * 1.563), 50px);--wp--preset--font-size--xx-large: clamp(45px, 2.813rem + ((1vw - 3.2px) * 2.734), 80px);--wp--preset--spacing--20: 0.44rem;--wp--preset--spacing--30: 0.67rem;--wp--preset--spacing--40: 1rem;--wp--preset--spacing--50: 1.5rem;--wp--preset--spacing--60: 2.25rem;--wp--preset--spacing--70: 3.38rem;--wp--preset--spacing--80: 5.06rem;--wp--preset--shadow--natural: 6px 6px 9px rgba(0, 0, 0, 0.2);--wp--preset--shadow--deep: 12px 12px 50px rgba(0, 0, 0, 0.4);--wp--preset--shadow--sharp: 6px 6px 0px rgba(0, 0, 0, 0.2);--wp--preset--shadow--outlined: 6px 6px 0px -3px rgb(255, 255, 255), 6px 6px rgb(0, 0, 0);--wp--preset--shadow--crisp: 6px 6px 0px rgb(0, 0, 0);}:root { --wp--style--global--content-size: var(--theme-block-max-width);--wp--style--global--wide-size: var(--theme-block-wide-max-width); }:where(body) { margin: 0; }.wp-site-blocks > .alignleft { float: left; margin-right: 2em; }.wp-site-blocks > .alignright { float: right; margin-left: 2em; }.wp-site-blocks > .aligncenter { justify-content: center; margin-left: auto; margin-right: auto; }:where(.wp-site-blocks) > * { margin-block-start: var(--theme-content-spacing); margin-block-end: 0; }:where(.wp-site-blocks) > :first-child { margin-block-start: 0; }:where(.wp-site-blocks) > :last-child { margin-block-end: 0; }:root { --wp--style--block-gap: var(--theme-content-spacing); }:root :where(.is-layout-flow) > :first-child{margin-block-start: 0;}:root :where(.is-layout-flow) > :last-child{margin-block-end: 0;}:root :where(.is-layout-flow) > *{margin-block-start: var(--theme-content-spacing);margin-block-end: 0;}:root :where(.is-layout-constrained) > :first-child{margin-block-start: 0;}:root :where(.is-layout-constrained) > :last-child{margin-block-end: 0;}:root :where(.is-layout-constrained) > *{margin-block-start: var(--theme-content-spacing);margin-block-end: 0;}:root :where(.is-layout-flex){gap: var(--theme-content-spacing);}:root :where(.is-layout-grid){gap: var(--theme-content-spacing);}.is-layout-flow > .alignleft{float: left;margin-inline-start: 0;margin-inline-end: 2em;}.is-layout-flow > .alignright{float: right;margin-inline-start: 2em;margin-inline-end: 0;}.is-layout-flow > .aligncenter{margin-left: auto !important;margin-right: auto !important;}.is-layout-constrained > .alignleft{float: left;margin-inline-start: 0;margin-inline-end: 2em;}.is-layout-constrained > .alignright{float: right;margin-inline-start: 2em;margin-inline-end: 0;}.is-layout-constrained > .aligncenter{margin-left: auto !important;margin-right: auto !important;}.is-layout-constrained > :where(:not(.alignleft):not(.alignright):not(.alignfull)){max-width: var(--wp--style--global--content-size);margin-left: auto !important;margin-right: auto !important;}.is-layout-constrained > .alignwide{max-width: var(--wp--style--global--wide-size);}body .is-layout-flex{display: flex;}.is-layout-flex{flex-wrap: wrap;align-items: center;}.is-layout-flex > :is(*, div){margin: 0;}body .is-layout-grid{display: grid;}.is-layout-grid > :is(*, div){margin: 0;}body{padding-top: 0px;padding-right: 0px;padding-bottom: 0px;padding-left: 0px;}:root :where(.wp-element-button, .wp-block-button__link){font-style: inherit;font-weight: inherit;letter-spacing: inherit;text-transform: inherit;}.has-black-color{color: var(--wp--preset--color--black) !important;}.has-cyan-bluish-gray-color{color: var(--wp--preset--color--cyan-bluish-gray) !important;}.has-white-color{color: var(--wp--preset--color--white) !important;}.has-pale-pink-color{color: var(--wp--preset--color--pale-pink) !important;}.has-vivid-red-color{color: var(--wp--preset--color--vivid-red) !important;}.has-luminous-vivid-orange-color{color: var(--wp--preset--color--luminous-vivid-orange) !important;}.has-luminous-vivid-amber-color{color: var(--wp--preset--color--luminous-vivid-amber) !important;}.has-light-green-cyan-color{color: var(--wp--preset--color--light-green-cyan) !important;}.has-vivid-green-cyan-color{color: var(--wp--preset--color--vivid-green-cyan) !important;}.has-pale-cyan-blue-color{color: var(--wp--preset--color--pale-cyan-blue) !important;}.has-vivid-cyan-blue-color{color: var(--wp--preset--color--vivid-cyan-blue) !important;}.has-vivid-purple-color{color: var(--wp--preset--color--vivid-purple) !important;}.has-palette-color-1-color{color: var(--wp--preset--color--palette-color-1) !important;}.has-palette-color-2-color{color: var(--wp--preset--color--palette-color-2) !important;}.has-palette-color-3-color{color: var(--wp--preset--color--palette-color-3) !important;}.has-palette-color-4-color{color: var(--wp--preset--color--palette-color-4) !important;}.has-palette-color-5-color{color: var(--wp--preset--color--palette-color-5) !important;}.has-palette-color-6-color{color: var(--wp--preset--color--palette-color-6) !important;}.has-palette-color-7-color{color: var(--wp--preset--color--palette-color-7) !important;}.has-palette-color-8-color{color: var(--wp--preset--color--palette-color-8) !important;}.has-black-background-color{background-color: var(--wp--preset--color--black) !important;}.has-cyan-bluish-gray-background-color{background-color: var(--wp--preset--color--cyan-bluish-gray) !important;}.has-white-background-color{background-color: var(--wp--preset--color--white) !important;}.has-pale-pink-background-color{background-color: var(--wp--preset--color--pale-pink) !important;}.has-vivid-red-background-color{background-color: var(--wp--preset--color--vivid-red) !important;}.has-luminous-vivid-orange-background-color{background-color: var(--wp--preset--color--luminous-vivid-orange) !important;}.has-luminous-vivid-amber-background-color{background-color: var(--wp--preset--color--luminous-vivid-amber) !important;}.has-light-green-cyan-background-color{background-color: var(--wp--preset--color--light-green-cyan) !important;}.has-vivid-green-cyan-background-color{background-color: var(--wp--preset--color--vivid-green-cyan) !important;}.has-pale-cyan-blue-background-color{background-color: var(--wp--preset--color--pale-cyan-blue) !important;}.has-vivid-cyan-blue-background-color{background-color: var(--wp--preset--color--vivid-cyan-blue) !important;}.has-vivid-purple-background-color{background-color: var(--wp--preset--color--vivid-purple) !important;}.has-palette-color-1-background-color{background-color: var(--wp--preset--color--palette-color-1) !important;}.has-palette-color-2-background-color{background-color: var(--wp--preset--color--palette-color-2) !important;}.has-palette-color-3-background-color{background-color: var(--wp--preset--color--palette-color-3) !important;}.has-palette-color-4-background-color{background-color: var(--wp--preset--color--palette-color-4) !important;}.has-palette-color-5-background-color{background-color: var(--wp--preset--color--palette-color-5) !important;}.has-palette-color-6-background-color{background-color: var(--wp--preset--color--palette-color-6) !important;}.has-palette-color-7-background-color{background-color: var(--wp--preset--color--palette-color-7) !important;}.has-palette-color-8-background-color{background-color: var(--wp--preset--color--palette-color-8) !important;}.has-black-border-color{border-color: var(--wp--preset--color--black) !important;}.has-cyan-bluish-gray-border-color{border-color: var(--wp--preset--color--cyan-bluish-gray) !important;}.has-white-border-color{border-color: var(--wp--preset--color--white) !important;}.has-pale-pink-border-color{border-color: var(--wp--preset--color--pale-pink) !important;}.has-vivid-red-border-color{border-color: var(--wp--preset--color--vivid-red) !important;}.has-luminous-vivid-orange-border-color{border-color: var(--wp--preset--color--luminous-vivid-orange) !important;}.has-luminous-vivid-amber-border-color{border-color: var(--wp--preset--color--luminous-vivid-amber) !important;}.has-light-green-cyan-border-color{border-color: var(--wp--preset--color--light-green-cyan) !important;}.has-vivid-green-cyan-border-color{border-color: var(--wp--preset--color--vivid-green-cyan) !important;}.has-pale-cyan-blue-border-color{border-color: var(--wp--preset--color--pale-cyan-blue) !important;}.has-vivid-cyan-blue-border-color{border-color: var(--wp--preset--color--vivid-cyan-blue) !important;}.has-vivid-purple-border-color{border-color: var(--wp--preset--color--vivid-purple) !important;}.has-palette-color-1-border-color{border-color: var(--wp--preset--color--palette-color-1) !important;}.has-palette-color-2-border-color{border-color: var(--wp--preset--color--palette-color-2) !important;}.has-palette-color-3-border-color{border-color: var(--wp--preset--color--palette-color-3) !important;}.has-palette-color-4-border-color{border-color: var(--wp--preset--color--palette-color-4) !important;}.has-palette-color-5-border-color{border-color: var(--wp--preset--color--palette-color-5) !important;}.has-palette-color-6-border-color{border-color: var(--wp--preset--color--palette-color-6) !important;}.has-palette-color-7-border-color{border-color: var(--wp--preset--color--palette-color-7) !important;}.has-palette-color-8-border-color{border-color: var(--wp--preset--color--palette-color-8) !important;}.has-vivid-cyan-blue-to-vivid-purple-gradient-background{background: var(--wp--preset--gradient--vivid-cyan-blue-to-vivid-purple) !important;}.has-light-green-cyan-to-vivid-green-cyan-gradient-background{background: var(--wp--preset--gradient--light-green-cyan-to-vivid-green-cyan) !important;}.has-luminous-vivid-amber-to-luminous-vivid-orange-gradient-background{background: var(--wp--preset--gradient--luminous-vivid-amber-to-luminous-vivid-orange) !important;}.has-luminous-vivid-orange-to-vivid-red-gradient-background{background: var(--wp--preset--gradient--luminous-vivid-orange-to-vivid-red) !important;}.has-very-light-gray-to-cyan-bluish-gray-gradient-background{background: var(--wp--preset--gradient--very-light-gray-to-cyan-bluish-gray) !important;}.has-cool-to-warm-spectrum-gradient-background{background: var(--wp--preset--gradient--cool-to-warm-spectrum) !important;}.has-blush-light-purple-gradient-background{background: var(--wp--preset--gradient--blush-light-purple) !important;}.has-blush-bordeaux-gradient-background{background: var(--wp--preset--gradient--blush-bordeaux) !important;}.has-luminous-dusk-gradient-background{background: var(--wp--preset--gradient--luminous-dusk) !important;}.has-pale-ocean-gradient-background{background: var(--wp--preset--gradient--pale-ocean) !important;}.has-electric-grass-gradient-background{background: var(--wp--preset--gradient--electric-grass) !important;}.has-midnight-gradient-background{background: var(--wp--preset--gradient--midnight) !important;}.has-juicy-peach-gradient-background{background: var(--wp--preset--gradient--juicy-peach) !important;}.has-young-passion-gradient-background{background: var(--wp--preset--gradient--young-passion) !important;}.has-true-sunset-gradient-background{background: var(--wp--preset--gradient--true-sunset) !important;}.has-morpheus-den-gradient-background{background: var(--wp--preset--gradient--morpheus-den) !important;}.has-plum-plate-gradient-background{background: var(--wp--preset--gradient--plum-plate) !important;}.has-aqua-splash-gradient-background{background: var(--wp--preset--gradient--aqua-splash) !important;}.has-love-kiss-gradient-background{background: var(--wp--preset--gradient--love-kiss) !important;}.has-new-retrowave-gradient-background{background: var(--wp--preset--gradient--new-retrowave) !important;}.has-plum-bath-gradient-background{background: var(--wp--preset--gradient--plum-bath) !important;}.has-high-flight-gradient-background{background: var(--wp--preset--gradient--high-flight) !important;}.has-teen-party-gradient-background{background: var(--wp--preset--gradient--teen-party) !important;}.has-fabled-sunset-gradient-background{background: var(--wp--preset--gradient--fabled-sunset) !important;}.has-arielle-smile-gradient-background{background: var(--wp--preset--gradient--arielle-smile) !important;}.has-itmeo-branding-gradient-background{background: var(--wp--preset--gradient--itmeo-branding) !important;}.has-deep-blue-gradient-background{background: var(--wp--preset--gradient--deep-blue) !important;}.has-strong-bliss-gradient-background{background: var(--wp--preset--gradient--strong-bliss) !important;}.has-sweet-period-gradient-background{background: var(--wp--preset--gradient--sweet-period) !important;}.has-purple-division-gradient-background{background: var(--wp--preset--gradient--purple-division) !important;}.has-cold-evening-gradient-background{background: var(--wp--preset--gradient--cold-evening) !important;}.has-mountain-rock-gradient-background{background: var(--wp--preset--gradient--mountain-rock) !important;}.has-desert-hump-gradient-background{background: var(--wp--preset--gradient--desert-hump) !important;}.has-ethernal-constance-gradient-background{background: var(--wp--preset--gradient--ethernal-constance) !important;}.has-happy-memories-gradient-background{background: var(--wp--preset--gradient--happy-memories) !important;}.has-grown-early-gradient-background{background: var(--wp--preset--gradient--grown-early) !important;}.has-morning-salad-gradient-background{background: var(--wp--preset--gradient--morning-salad) !important;}.has-night-call-gradient-background{background: var(--wp--preset--gradient--night-call) !important;}.has-mind-crawl-gradient-background{background: var(--wp--preset--gradient--mind-crawl) !important;}.has-angel-care-gradient-background{background: var(--wp--preset--gradient--angel-care) !important;}.has-juicy-cake-gradient-background{background: var(--wp--preset--gradient--juicy-cake) !important;}.has-rich-metal-gradient-background{background: var(--wp--preset--gradient--rich-metal) !important;}.has-mole-hall-gradient-background{background: var(--wp--preset--gradient--mole-hall) !important;}.has-cloudy-knoxville-gradient-background{background: var(--wp--preset--gradient--cloudy-knoxville) !important;}.has-soft-grass-gradient-background{background: var(--wp--preset--gradient--soft-grass) !important;}.has-saint-petersburg-gradient-background{background: var(--wp--preset--gradient--saint-petersburg) !important;}.has-everlasting-sky-gradient-background{background: var(--wp--preset--gradient--everlasting-sky) !important;}.has-kind-steel-gradient-background{background: var(--wp--preset--gradient--kind-steel) !important;}.has-over-sun-gradient-background{background: var(--wp--preset--gradient--over-sun) !important;}.has-premium-white-gradient-background{background: var(--wp--preset--gradient--premium-white) !important;}.has-clean-mirror-gradient-background{background: var(--wp--preset--gradient--clean-mirror) !important;}.has-wild-apple-gradient-background{background: var(--wp--preset--gradient--wild-apple) !important;}.has-snow-again-gradient-background{background: var(--wp--preset--gradient--snow-again) !important;}.has-confident-cloud-gradient-background{background: var(--wp--preset--gradient--confident-cloud) !important;}.has-glass-water-gradient-background{background: var(--wp--preset--gradient--glass-water) !important;}.has-perfect-white-gradient-background{background: var(--wp--preset--gradient--perfect-white) !important;}.has-small-font-size{font-size: var(--wp--preset--font-size--small) !important;}.has-medium-font-size{font-size: var(--wp--preset--font-size--medium) !important;}.has-large-font-size{font-size: var(--wp--preset--font-size--large) !important;}.has-x-large-font-size{font-size: var(--wp--preset--font-size--x-large) !important;}.has-xx-large-font-size{font-size: var(--wp--preset--font-size--xx-large) !important;}
+/*# sourceURL=global-styles-inline-css */
+</style>
+
+<link rel='stylesheet' id='blocksy-parent-css' href='https://thebeaumontstudios.com/wp-content/themes/blocksy/style.css?ver=6.9.4' media='all' />
+<link rel='stylesheet' id='ct-main-styles-css' href='https://thebeaumontstudios.com/wp-content/themes/blocksy/static/bundle/main.min.css?ver=2.1.35' media='all' />
+<link rel='stylesheet' id='ct-page-title-styles-css' href='https://thebeaumontstudios.com/wp-content/themes/blocksy/static/bundle/page-title.min.css?ver=2.1.35' media='all' />
+<link rel="https://api.w.org/" href="https://thebeaumontstudios.com/wp-json/" /><link rel="alternate" title="JSON" type="application/json" href="https://thebeaumontstudios.com/wp-json/wp/v2/pages/34645" /><link rel="EditURI" type="application/rsd+xml" title="RSD" href="https://thebeaumontstudios.com/xmlrpc.php?rsd" />
+<meta name="generator" content="WordPress 6.9.4" />
+<link rel='shortlink' href='https://thebeaumontstudios.com/?p=34645' />
+<meta name="tec-api-version" content="v1"><meta name="tec-api-origin" content="https://thebeaumontstudios.com"><link rel="alternate" href="https://thebeaumontstudios.com/wp-json/tribe/events/v1/" /><noscript><link rel='stylesheet' href='https://thebeaumontstudios.com/wp-content/themes/blocksy/static/bundle/no-scripts.min.css' type='text/css'></noscript>
+<style id="ct-main-styles-inline-css">[data-header*="type-1"] .ct-header [data-id="logo"] .site-title {--theme-font-weight:700;--theme-font-size:25px;--theme-line-height:1.5;--theme-link-initial-color:var(--theme-palette-color-4);} [data-header*="type-1"] .ct-header [data-id="menu"] > ul > li > a {--theme-font-weight:700;--theme-text-transform:uppercase;--theme-font-size:12px;--theme-line-height:1.3;--theme-link-initial-color:#ffffff;--theme-link-hover-color:var(--theme-palette-color-5);} [data-header*="type-1"] .ct-header [data-id="menu"] .sub-menu .ct-menu-link {--theme-link-initial-color:var(--theme-palette-color-8);--theme-font-weight:500;--theme-font-size:12px;} [data-header*="type-1"] .ct-header [data-id="menu"] .sub-menu {--dropdown-divider:1px dashed rgba(255, 255, 255, 0.1);--theme-box-shadow:0px 10px 20px rgba(41, 51, 61, 0.1);--theme-border-radius:0px 0px 2px 2px;} [data-header*="type-1"] .ct-header [data-row*="middle"] {--height:100px;background-color:#000000;background-image:none;--theme-border-top:none;--theme-border-bottom:none;--theme-box-shadow:none;} [data-header*="type-1"] .ct-header [data-row*="middle"] > div {--theme-border-top:none;--theme-border-bottom:none;} [data-header*="type-1"] [data-id="mobile-menu"] {--theme-font-weight:700;--theme-font-size:20px;--theme-link-initial-color:#ffffff;--mobile-menu-divider:none;} [data-header*="type-1"] #offcanvas {--theme-box-shadow:0px 0px 70px rgba(0, 0, 0, 0.35);--side-panel-width:500px;--panel-content-height:100%;} [data-header*="type-1"] #offcanvas .ct-panel-inner {background-color:rgba(18, 21, 25, 0.98);} [data-header*="type-1"] #search-modal .ct-search-results {--theme-font-weight:500;--theme-font-size:14px;--theme-line-height:1.4;} [data-header*="type-1"] #search-modal .ct-search-form {--theme-link-initial-color:#ffffff;--theme-form-text-initial-color:#ffffff;--theme-form-text-focus-color:#ffffff;--theme-form-field-border-initial-color:rgba(255, 255, 255, 0.2);--theme-button-text-initial-color:rgba(255, 255, 255, 0.7);--theme-button-text-hover-color:#ffffff;--theme-button-background-initial-color:var(--theme-palette-color-1);--theme-button-background-hover-color:var(--theme-palette-color-1);} [data-header*="type-1"] #search-modal {background-color:rgba(18, 21, 25, 0.98);} [data-header*="type-1"] [data-id="trigger"] {--theme-icon-size:24px;--theme-icon-color:#FFFFFF;--theme-icon-hover-color:#00AEEF;--secondColor:rgba(255,255,255,0);--secondColorHover:rgba(255,255,255,0);--toggle-button-radius:3px;} [data-header*="type-1"] [data-id="trigger"]:not([data-design="simple"]) {--toggle-button-padding:10px;} [data-header*="type-1"] {--header-height:100px;} [data-header*="type-1"] .ct-header {background-image:none;} [data-footer*="type-1"] .ct-footer {background-color:var(--theme-palette-color-6);}:root {--theme-font-family:var(--theme-font-stack-default);--theme-font-weight:400;--theme-text-transform:none;--theme-text-decoration:none;--theme-font-size:16px;--theme-line-height:1.65;--theme-letter-spacing:0em;--theme-button-font-weight:500;--theme-button-font-size:15px;--has-classic-forms:var(--true);--has-modern-forms:var(--false);--theme-form-field-border-initial-color:var(--theme-border-color);--theme-form-field-border-focus-color:var(--theme-palette-color-1);--theme-form-selection-field-initial-color:var(--theme-border-color);--theme-form-selection-field-active-color:var(--theme-palette-color-1);--theme-palette-color-1:#2872fa;--theme-palette-color-2:#1559ed;--theme-palette-color-3:#3A4F66;--theme-palette-color-4:#192a3d;--theme-palette-color-5:#e1e8ed;--theme-palette-color-6:#f2f5f7;--theme-palette-color-7:#FAFBFC;--theme-palette-color-8:#ffffff;--theme-text-color:var(--theme-palette-color-3);--theme-link-initial-color:var(--theme-palette-color-1);--theme-link-hover-color:var(--theme-palette-color-2);--theme-selection-text-color:#ffffff;--theme-selection-background-color:var(--theme-palette-color-1);--theme-border-color:var(--theme-palette-color-5);--theme-headings-color:var(--theme-palette-color-4);--theme-content-spacing:1.5em;--theme-button-min-height:40px;--theme-button-shadow:none;--theme-button-transform:none;--theme-button-text-initial-color:#ffffff;--theme-button-text-hover-color:#ffffff;--theme-button-background-initial-color:var(--theme-palette-color-1);--theme-button-background-hover-color:var(--theme-palette-color-2);--theme-button-border:none;--theme-button-padding:5px 20px;--theme-normal-container-max-width:1290px;--theme-content-vertical-spacing:60px;--theme-container-edge-spacing:90vw;--theme-narrow-container-max-width:750px;--theme-wide-offset:130px;}h1 {--theme-font-weight:700;--theme-font-size:40px;--theme-line-height:1.5;}h2 {--theme-font-weight:700;--theme-font-size:35px;--theme-line-height:1.5;}h3 {--theme-font-weight:700;--theme-font-size:30px;--theme-line-height:1.5;}h4 {--theme-font-weight:700;--theme-font-size:25px;--theme-line-height:1.5;}h5 {--theme-font-weight:700;--theme-font-size:20px;--theme-line-height:1.5;}h6 {--theme-font-weight:700;--theme-font-size:16px;--theme-line-height:1.5;}.wp-block-pullquote {--theme-font-family:Georgia;--theme-font-weight:600;--theme-font-size:25px;}pre, code, samp, kbd {--theme-font-family:monospace;--theme-font-weight:400;--theme-font-size:16px;}figcaption {--theme-font-size:14px;}.ct-sidebar .widget-title {--theme-font-size:20px;}.ct-breadcrumbs {--theme-font-weight:600;--theme-text-transform:uppercase;--theme-font-size:12px;}body {background-color:var(--theme-palette-color-7);background-image:none;} [data-prefix="single_blog_post"] .entry-header .page-title {--theme-font-size:30px;} [data-prefix="single_blog_post"] .entry-header .entry-meta {--theme-font-weight:600;--theme-text-transform:uppercase;--theme-font-size:12px;--theme-line-height:1.3;} [data-prefix="categories"] .entry-header .page-title {--theme-font-size:30px;} [data-prefix="categories"] .entry-header .entry-meta {--theme-font-weight:600;--theme-text-transform:uppercase;--theme-font-size:12px;--theme-line-height:1.3;} [data-prefix="search"] .entry-header .page-title {--theme-font-size:30px;} [data-prefix="search"] .entry-header .entry-meta {--theme-font-weight:600;--theme-text-transform:uppercase;--theme-font-size:12px;--theme-line-height:1.3;} [data-prefix="author"] .entry-header .page-title {--theme-font-size:30px;} [data-prefix="author"] .entry-header .entry-meta {--theme-font-weight:600;--theme-text-transform:uppercase;--theme-font-size:12px;--theme-line-height:1.3;} [data-prefix="author"] .hero-section[data-type="type-2"] {background-color:var(--theme-palette-color-6);background-image:none;--container-padding:50px 0px;} [data-prefix="single_page"] .entry-header .page-title {--theme-font-size:30px;} [data-prefix="single_page"] .entry-header .entry-meta {--theme-font-weight:600;--theme-text-transform:uppercase;--theme-font-size:12px;--theme-line-height:1.3;} [data-prefix="tribe_events_single"] .entry-header .page-title {--theme-font-size:30px;} [data-prefix="tribe_events_single"] .entry-header .entry-meta {--theme-font-weight:600;--theme-text-transform:uppercase;--theme-font-size:12px;--theme-line-height:1.3;} [data-prefix="tribe_events_archive"] .entry-header .page-title {--theme-font-size:30px;} [data-prefix="tribe_events_archive"] .entry-header .entry-meta {--theme-font-weight:600;--theme-text-transform:uppercase;--theme-font-size:12px;--theme-line-height:1.3;} [data-prefix="blog"] .entries {--grid-template-columns:repeat(3, minmax(0, 1fr));} [data-prefix="blog"] .entry-card .entry-title {--theme-font-size:20px;--theme-line-height:1.3;} [data-prefix="blog"] .entry-card .entry-meta {--theme-font-weight:600;--theme-text-transform:uppercase;--theme-font-size:12px;} [data-prefix="blog"] .entry-card {background-color:var(--theme-palette-color-8);--theme-box-shadow:0px 12px 18px -6px rgba(34, 56, 101, 0.04);} [data-prefix="categories"] .entries {--grid-template-columns:repeat(3, minmax(0, 1fr));} [data-prefix="categories"] .entry-card .entry-title {--theme-font-size:20px;--theme-line-height:1.3;} [data-prefix="categories"] .entry-card .entry-meta {--theme-font-weight:600;--theme-text-transform:uppercase;--theme-font-size:12px;} [data-prefix="categories"] .entry-card {background-color:var(--theme-palette-color-8);--theme-box-shadow:0px 12px 18px -6px rgba(34, 56, 101, 0.04);} [data-prefix="author"] .entries {--grid-template-columns:repeat(3, minmax(0, 1fr));} [data-prefix="author"] .entry-card .entry-title {--theme-font-size:20px;--theme-line-height:1.3;} [data-prefix="author"] .entry-card .entry-meta {--theme-font-weight:600;--theme-text-transform:uppercase;--theme-font-size:12px;} [data-prefix="author"] .entry-card {background-color:var(--theme-palette-color-8);--theme-box-shadow:0px 12px 18px -6px rgba(34, 56, 101, 0.04);} [data-prefix="search"] .entries {--grid-template-columns:repeat(3, minmax(0, 1fr));} [data-prefix="search"] .entry-card .entry-title {--theme-font-size:20px;--theme-line-height:1.3;} [data-prefix="search"] .entry-card .entry-meta {--theme-font-weight:600;--theme-text-transform:uppercase;--theme-font-size:12px;} [data-prefix="search"] .entry-card {background-color:var(--theme-palette-color-8);--theme-box-shadow:0px 12px 18px -6px rgba(34, 56, 101, 0.04);}form textarea {--theme-form-field-height:170px;}.ct-sidebar {--theme-link-initial-color:var(--theme-text-color);} [data-prefix="single_blog_post"] [class*="ct-container"] > article[class*="post"] {--has-boxed:var(--false);--has-wide:var(--true);} [data-prefix="single_page"] [class*="ct-container"] > article[class*="post"] {--has-boxed:var(--false);--has-wide:var(--true);} [data-prefix="tribe_events_single"] [class*="ct-container"] > article[class*="post"] {--has-boxed:var(--false);--has-wide:var(--true);} [data-prefix="tribe_events_archive"] [class*="ct-container"] > article[class*="post"] {--has-boxed:var(--false);--has-wide:var(--true);}@media (max-width: 999.98px) {[data-header*="type-1"] #offcanvas {--side-panel-width:65vw;} [data-prefix="blog"] .entries {--grid-template-columns:repeat(2, minmax(0, 1fr));} [data-prefix="categories"] .entries {--grid-template-columns:repeat(2, minmax(0, 1fr));} [data-prefix="author"] .entries {--grid-template-columns:repeat(2, minmax(0, 1fr));} [data-prefix="search"] .entries {--grid-template-columns:repeat(2, minmax(0, 1fr));}}@media (max-width: 689.98px) {[data-header*="type-1"] #offcanvas {--side-panel-width:90vw;} [data-prefix="blog"] .entries {--grid-template-columns:repeat(1, minmax(0, 1fr));} [data-prefix="blog"] .entry-card .entry-title {--theme-font-size:18px;} [data-prefix="categories"] .entries {--grid-template-columns:repeat(1, minmax(0, 1fr));} [data-prefix="categories"] .entry-card .entry-title {--theme-font-size:18px;} [data-prefix="author"] .entries {--grid-template-columns:repeat(1, minmax(0, 1fr));} [data-prefix="author"] .entry-card .entry-title {--theme-font-size:18px;} [data-prefix="search"] .entries {--grid-template-columns:repeat(1, minmax(0, 1fr));} [data-prefix="search"] .entry-card .entry-title {--theme-font-size:18px;}:root {--theme-content-vertical-spacing:50px;--theme-container-edge-spacing:88vw;}}</style>
+<script type="application/ld+json">{"@context":"https:\/\/schema.org","@type":"EventVenue","name":"The Beaumont Studios","url":"https:\/\/thebeaumontstudios.com\/venue\/","image":"https:\/\/thebeaumontstudios.com\/wp-content\/uploads\/Beaumont-Halloween-2024-9264-NfQgjn.jpg","address":{"@type":"PostalAddress","streetAddress":"316 West 5th Avenue","addressLocality":"Vancouver","addressRegion":"BC","postalCode":"V5Y 3K4","addressCountry":"CA"},"maximumAttendeeCapacity":500}</script>
+<link rel="icon" href="https://thebeaumontstudios.com/wp-content/uploads/cropped-Beaumont-social-yellow-32x32.png" sizes="32x32" />
+<link rel="icon" href="https://thebeaumontstudios.com/wp-content/uploads/cropped-Beaumont-social-yellow-192x192.png" sizes="192x192" />
+<link rel="apple-touch-icon" href="https://thebeaumontstudios.com/wp-content/uploads/cropped-Beaumont-social-yellow-180x180.png" />
+<meta name="msapplication-TileImage" content="https://thebeaumontstudios.com/wp-content/uploads/cropped-Beaumont-social-yellow-270x270.png" />
+		<style id="wp-custom-css">
+			
+/* Keep Upcoming Events consistent with the white submenu labels. */
+.menu-item-35539 > a.ct-menu-link { color: #ffffff !important; }
+		</style>
+			<link rel='stylesheet' id='gravity_forms_theme_reset-css' href='https://thebeaumontstudios.com/wp-content/plugins/gravityforms/assets/css/dist/gravity-forms-theme-reset.min.css?ver=2.9.30' media='all' />
+<link rel='stylesheet' id='gravity_forms_theme_foundation-css' href='https://thebeaumontstudios.com/wp-content/plugins/gravityforms/assets/css/dist/gravity-forms-theme-foundation.min.css?ver=2.9.30' media='all' />
+<link rel='stylesheet' id='gravity_forms_theme_framework-css' href='https://thebeaumontstudios.com/wp-content/plugins/gravityforms/assets/css/dist/gravity-forms-theme-framework.min.css?ver=2.9.30' media='all' />
+<link rel='stylesheet' id='gravity_forms_orbital_theme-css' href='https://thebeaumontstudios.com/wp-content/plugins/gravityforms/assets/css/dist/gravity-forms-orbital-theme.min.css?ver=2.9.30' media='all' />
+
+</head>
+
+
+<body class="wp-singular page-template page-template-page-venue-pricing page-template-page-venue-pricing-php page page-id-34645 wp-custom-logo wp-embed-responsive wp-theme-blocksy wp-child-theme-blocksy-child tribe-no-js page-template-blocksy-child" data-link="type-2" data-prefix="single_page" data-header="type-1" data-footer="type-1" itemscope="itemscope" itemtype="https://schema.org/WebPage">
+
+<!-- Google Tag Manager (noscript) -->
+<noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-PPWMTBP5"
+height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+<!-- End Google Tag Manager (noscript) -->
+<a class="skip-link screen-reader-text" href="#main">Skip to content</a><div class="ct-drawer-canvas" data-location="start">
+		<div id="search-modal" class="ct-panel" data-behaviour="modal" role="dialog" aria-label="Search modal" inert>
+			<div class="ct-panel-actions">
+				<button class="ct-toggle-close" data-type="type-1" aria-label="Close search modal">
+					<svg class="ct-icon" width="12" height="12" viewBox="0 0 15 15"><path d="M1 15a1 1 0 01-.71-.29 1 1 0 010-1.41l5.8-5.8-5.8-5.8A1 1 0 011.7.29l5.8 5.8 5.8-5.8a1 1 0 011.41 1.41l-5.8 5.8 5.8 5.8a1 1 0 01-1.41 1.41l-5.8-5.8-5.8 5.8A1 1 0 011 15z"/></svg>				</button>
+			</div>
+
+			<div class="ct-panel-content">
+				
+
+<form role="search" method="get" class="ct-search-form"  action="https://thebeaumontstudios.com/" aria-haspopup="listbox" data-live-results="thumbs">
+
+	<input
+		type="search" class="modal-field"		placeholder="Search"
+		value=""
+		name="s"
+		autocomplete="off"
+		title="Search for..."
+		aria-label="Search for..."
+			>
+
+	<div class="ct-search-form-controls">
+		
+		<button type="submit" class="wp-element-button" data-button="icon" aria-label="Search button">
+			<svg class="ct-icon ct-search-button-content" aria-hidden="true" width="15" height="15" viewBox="0 0 15 15"><path d="M14.8,13.7L12,11c0.9-1.2,1.5-2.6,1.5-4.2c0-3.7-3-6.8-6.8-6.8S0,3,0,6.8s3,6.8,6.8,6.8c1.6,0,3.1-0.6,4.2-1.5l2.8,2.8c0.1,0.1,0.3,0.2,0.5,0.2s0.4-0.1,0.5-0.2C15.1,14.5,15.1,14,14.8,13.7z M1.5,6.8c0-2.9,2.4-5.2,5.2-5.2S12,3.9,12,6.8S9.6,12,6.8,12S1.5,9.6,1.5,6.8z"/></svg>
+			<span class="ct-ajax-loader">
+				<svg viewBox="0 0 24 24">
+					<circle cx="12" cy="12" r="10" opacity="0.2" fill="none" stroke="currentColor" stroke-miterlimit="10" stroke-width="2"/>
+
+					<path d="m12,2c5.52,0,10,4.48,10,10" fill="none" stroke="currentColor" stroke-linecap="round" stroke-miterlimit="10" stroke-width="2">
+						<animateTransform
+							attributeName="transform"
+							attributeType="XML"
+							type="rotate"
+							dur="0.6s"
+							from="0 12 12"
+							to="360 12 12"
+							repeatCount="indefinite"
+						/>
+					</path>
+				</svg>
+			</span>
+		</button>
+
+		
+					<input type="hidden" name="ct_post_type" value="post:page">
+		
+		
+
+			</div>
+
+			<div class="screen-reader-text" aria-live="polite" role="status">
+			No results		</div>
+	
+</form>
+
+
+			</div>
+		</div>
+
+		<div id="offcanvas" class="ct-panel ct-header" data-behaviour="right-side" role="dialog" aria-label="Offcanvas modal" inert=""><div class="ct-panel-inner">
+		<div class="ct-panel-actions">
+			
+			<button class="ct-toggle-close" data-type="type-1" aria-label="Close drawer">
+				<svg class="ct-icon" width="12" height="12" viewBox="0 0 15 15"><path d="M1 15a1 1 0 01-.71-.29 1 1 0 010-1.41l5.8-5.8-5.8-5.8A1 1 0 011.7.29l5.8 5.8 5.8-5.8a1 1 0 011.41 1.41l-5.8 5.8 5.8 5.8a1 1 0 01-1.41 1.41l-5.8-5.8-5.8 5.8A1 1 0 011 15z"/></svg>
+			</button>
+		</div>
+		<div class="ct-panel-content" data-device="desktop"><div class="ct-panel-content-inner"></div></div><div class="ct-panel-content" data-device="mobile"><div class="ct-panel-content-inner">
+<nav
+	class="mobile-menu menu-container has-submenu"
+	data-id="mobile-menu" data-interaction="click" data-toggle-type="type-1" data-submenu-dots="yes"	aria-label="Main Menu">
+
+	<ul id="menu-main-menu-1" class=""><li class="menu-item menu-item-type-custom menu-item-object-custom menu-item-has-children menu-item-24702"><span class="ct-sub-menu-parent"><a href="#" class="ct-menu-link">ABOUT</a><button class="ct-toggle-dropdown-mobile" aria-label="Expand dropdown menu" aria-haspopup="true" aria-expanded="false"><svg class="ct-icon toggle-icon-1" width="15" height="15" viewBox="0 0 15 15" aria-hidden="true"><path d="M3.9,5.1l3.6,3.6l3.6-3.6l1.4,0.7l-5,5l-5-5L3.9,5.1z"/></svg></button></span>
+<ul class="sub-menu">
+	<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-24703"><a href="https://thebeaumontstudios.com/beaumont-studios-artist-society/" class="ct-menu-link">Our Mission &#038; Values</a></li>
+	<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-33809"><a href="https://thebeaumontstudios.com/team/" class="ct-menu-link">Our Team &amp; Board</a></li>
+	<li class="menu-item menu-item-type-custom menu-item-object-custom menu-item-34935"><a href="https://annual-report.thebeaumontstudios.com/" class="ct-menu-link">Annual Report</a></li>
+	<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-35729"><a href="https://thebeaumontstudios.com/case-for-support/" class="ct-menu-link">Case for Support</a></li>
+	<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-13424"><a href="https://thebeaumontstudios.com/tenant-directory/" class="ct-menu-link">Tenant Directory</a></li>
+	<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-13422"><a href="https://thebeaumontstudios.com/studios-rent/" class="ct-menu-link">Studios for rent</a></li>
+	<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-20150"><a href="https://thebeaumontstudios.com/contact/" class="ct-menu-link">Contact Us</a></li>
+</ul>
+</li>
+<li class="menu-item menu-item-type-custom menu-item-object-custom menu-item-has-children menu-item-13463"><span class="ct-sub-menu-parent"><a href="#" class="ct-menu-link">DONATE</a><button class="ct-toggle-dropdown-mobile" aria-label="Expand dropdown menu" aria-haspopup="true" aria-expanded="false"><svg class="ct-icon toggle-icon-1" width="15" height="15" viewBox="0 0 15 15" aria-hidden="true"><path d="M3.9,5.1l3.6,3.6l3.6-3.6l1.4,0.7l-5,5l-5-5L3.9,5.1z"/></svg></button></span>
+<ul class="sub-menu">
+	<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-25799"><a href="https://thebeaumontstudios.com/contribute/" class="ct-menu-link">Donate</a></li>
+	<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-26464"><a href="https://thebeaumontstudios.com/volunteer/" class="ct-menu-link">Volunteer</a></li>
+	<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-34858"><a href="https://thebeaumontstudios.com/sponsorship/" class="ct-menu-link">Sponsorship</a></li>
+	<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-34995"><a href="https://thebeaumontstudios.com/leadership-giving/" class="ct-menu-link">Leadership Giving</a></li>
+</ul>
+</li>
+<li class="menu-item menu-item-type-custom menu-item-object-custom current-menu-ancestor current-menu-parent menu-item-has-children menu-item-28075"><span class="ct-sub-menu-parent"><a href="#" class="ct-menu-link">VENUE RENTAL</a><button class="ct-toggle-dropdown-mobile" aria-label="Expand dropdown menu" aria-haspopup="true" aria-expanded="false"><svg class="ct-icon toggle-icon-1" width="15" height="15" viewBox="0 0 15 15" aria-hidden="true"><path d="M3.9,5.1l3.6,3.6l3.6-3.6l1.4,0.7l-5,5l-5-5L3.9,5.1z"/></svg></button></span>
+<ul class="sub-menu">
+	<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-34859"><a href="https://thebeaumontstudios.com/live-events/" class="ct-menu-link">Live Events</a></li>
+	<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-34653"><a href="https://thebeaumontstudios.com/corporate-events/" class="ct-menu-link">Corporate Events</a></li>
+	<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-24706"><a href="https://thebeaumontstudios.com/wedding-venue/" class="ct-menu-link">Weddings</a></li>
+	<li class="menu-item menu-item-type-post_type menu-item-object-page current-menu-item page_item page-item-34645 current_page_item menu-item-34656"><a href="https://thebeaumontstudios.com/venue-pricing/" aria-current="page" class="ct-menu-link">Rental Rates</a></li>
+	<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-18043"><a href="https://thebeaumontstudios.com/venue/" class="ct-menu-link">Book with us</a></li>
+</ul>
+</li>
+<li class="menu-item menu-item-type-custom menu-item-object-custom menu-item-has-children menu-item-28076"><span class="ct-sub-menu-parent"><a href="#" class="ct-menu-link">GALLERY</a><button class="ct-toggle-dropdown-mobile" aria-label="Expand dropdown menu" aria-haspopup="true" aria-expanded="false"><svg class="ct-icon toggle-icon-1" width="15" height="15" viewBox="0 0 15 15" aria-hidden="true"><path d="M3.9,5.1l3.6,3.6l3.6-3.6l1.4,0.7l-5,5l-5-5L3.9,5.1z"/></svg></button></span>
+<ul class="sub-menu">
+	<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-28092"><a href="https://thebeaumontstudios.com/b1-gallery/" class="ct-menu-link">The B1 Gallery</a></li>
+	<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-14179"><a href="https://thebeaumontstudios.com/artist-submission/" class="ct-menu-link">Artist Submission form</a></li>
+</ul>
+</li>
+<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-21738"><a href="https://thebeaumontstudios.com/bside-radio/" class="ct-menu-link">BSIDE RADIO</a></li>
+<li class="menu-item menu-item-type-custom menu-item-object-custom menu-item-has-children menu-item-26419"><span class="ct-sub-menu-parent"><a href="#" class="ct-menu-link">EVENTS</a><button class="ct-toggle-dropdown-mobile" aria-label="Expand dropdown menu" aria-haspopup="true" aria-expanded="false"><svg class="ct-icon toggle-icon-1" width="15" height="15" viewBox="0 0 15 15" aria-hidden="true"><path d="M3.9,5.1l3.6,3.6l3.6-3.6l1.4,0.7l-5,5l-5-5L3.9,5.1z"/></svg></button></span>
+<ul class="sub-menu">
+	<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-30761"><a href="https://thebeaumontstudios.com/open-studios/" class="ct-menu-link">Open Studios Program</a></li>
+	<li class="menu-item menu-item-type-custom menu-item-object-custom menu-item-35539"><a href="https://thebeaumontstudios.com/events/" class="ct-menu-link">Upcoming Events</a></li>
+	<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-30733"><a href="https://thebeaumontstudios.com/immersive-theatre/" class="ct-menu-link">Fall Immersive Theatre</a></li>
+	<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-35869"><a href="https://thebeaumontstudios.com/art-incognito/" class="ct-menu-link">Art Incognito</a></li>
+</ul>
+</li>
+<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-29078"><a href="https://thebeaumontstudios.com/tours/" class="ct-menu-link">ART TOURS</a></li>
+<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-34862"><a href="https://thebeaumontstudios.com/beaumont-vintage/" class="ct-menu-link">V!NTAGE</a></li>
+</ul></nav>
+
+</div></div></div></div></div>
+<div id="main-container">
+	<header id="header" class="ct-header" data-id="type-1" itemscope="" itemtype="https://schema.org/WPHeader"><div data-device="desktop"><div data-row="middle" data-column-set="2"><div class="ct-container"><div data-column="start" data-placements="1"><div data-items="primary">
+<div	class="site-branding"
+	data-id="logo"		itemscope="itemscope" itemtype="https://schema.org/Organization">
+
+			<a href="https://thebeaumontstudios.com/" class="site-logo-container" rel="home" itemprop="url" ><img width="1470" height="455" src="https://thebeaumontstudios.com/wp-content/uploads/B20-Logo.png" class="default-logo" alt="The Beaumont Studios" decoding="async" fetchpriority="high" srcset="https://thebeaumontstudios.com/wp-content/uploads/B20-Logo.png 1470w, https://thebeaumontstudios.com/wp-content/uploads/B20-Logo-300x93.png 300w, https://thebeaumontstudios.com/wp-content/uploads/B20-Logo-1024x317.png 1024w, https://thebeaumontstudios.com/wp-content/uploads/B20-Logo-768x238.png 768w" sizes="(max-width: 1470px) 100vw, 1470px" /></a>	
+	</div>
+
+</div></div><div data-column="end" data-placements="1"><div data-items="primary">
+<nav
+	id="header-menu-1"
+	class="header-menu-1 menu-container"
+	data-id="menu" data-interaction="hover"	data-menu="type-1"
+	data-dropdown="type-1:simple"		data-responsive="no"	itemscope="" itemtype="https://schema.org/SiteNavigationElement"	aria-label="Main Menu">
+
+	<ul id="menu-main-menu" class="menu"><li id="menu-item-24702" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-has-children menu-item-24702 animated-submenu-block"><a href="#" class="ct-menu-link">ABOUT<span class="ct-toggle-dropdown-desktop"><svg class="ct-icon" width="8" height="8" viewBox="0 0 15 15" aria-hidden="true"><path d="M2.1,3.2l5.4,5.4l5.4-5.4L15,4.3l-7.5,7.5L0,4.3L2.1,3.2z"/></svg></span></a><button class="ct-toggle-dropdown-desktop-ghost" aria-label="Expand dropdown menu" aria-haspopup="true" aria-expanded="false"></button>
+<ul class="sub-menu">
+	<li id="menu-item-24703" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-24703"><a href="https://thebeaumontstudios.com/beaumont-studios-artist-society/" class="ct-menu-link">Our Mission &#038; Values</a></li>
+	<li id="menu-item-33809" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-33809"><a href="https://thebeaumontstudios.com/team/" class="ct-menu-link">Our Team &amp; Board</a></li>
+	<li id="menu-item-34935" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-34935"><a href="https://annual-report.thebeaumontstudios.com/" class="ct-menu-link">Annual Report</a></li>
+	<li id="menu-item-35729" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-35729"><a href="https://thebeaumontstudios.com/case-for-support/" class="ct-menu-link">Case for Support</a></li>
+	<li id="menu-item-13424" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-13424"><a href="https://thebeaumontstudios.com/tenant-directory/" class="ct-menu-link">Tenant Directory</a></li>
+	<li id="menu-item-13422" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-13422"><a href="https://thebeaumontstudios.com/studios-rent/" class="ct-menu-link">Studios for rent</a></li>
+	<li id="menu-item-20150" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-20150"><a href="https://thebeaumontstudios.com/contact/" class="ct-menu-link">Contact Us</a></li>
+</ul>
+</li>
+<li id="menu-item-13463" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-has-children menu-item-13463 animated-submenu-block"><a href="#" class="ct-menu-link">DONATE<span class="ct-toggle-dropdown-desktop"><svg class="ct-icon" width="8" height="8" viewBox="0 0 15 15" aria-hidden="true"><path d="M2.1,3.2l5.4,5.4l5.4-5.4L15,4.3l-7.5,7.5L0,4.3L2.1,3.2z"/></svg></span></a><button class="ct-toggle-dropdown-desktop-ghost" aria-label="Expand dropdown menu" aria-haspopup="true" aria-expanded="false"></button>
+<ul class="sub-menu">
+	<li id="menu-item-25799" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-25799"><a href="https://thebeaumontstudios.com/contribute/" class="ct-menu-link">Donate</a></li>
+	<li id="menu-item-26464" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-26464"><a href="https://thebeaumontstudios.com/volunteer/" class="ct-menu-link">Volunteer</a></li>
+	<li id="menu-item-34858" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-34858"><a href="https://thebeaumontstudios.com/sponsorship/" class="ct-menu-link">Sponsorship</a></li>
+	<li id="menu-item-34995" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-34995"><a href="https://thebeaumontstudios.com/leadership-giving/" class="ct-menu-link">Leadership Giving</a></li>
+</ul>
+</li>
+<li id="menu-item-28075" class="menu-item menu-item-type-custom menu-item-object-custom current-menu-ancestor current-menu-parent menu-item-has-children menu-item-28075 animated-submenu-block"><a href="#" class="ct-menu-link">VENUE RENTAL<span class="ct-toggle-dropdown-desktop"><svg class="ct-icon" width="8" height="8" viewBox="0 0 15 15" aria-hidden="true"><path d="M2.1,3.2l5.4,5.4l5.4-5.4L15,4.3l-7.5,7.5L0,4.3L2.1,3.2z"/></svg></span></a><button class="ct-toggle-dropdown-desktop-ghost" aria-label="Expand dropdown menu" aria-haspopup="true" aria-expanded="false"></button>
+<ul class="sub-menu">
+	<li id="menu-item-34859" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-34859"><a href="https://thebeaumontstudios.com/live-events/" class="ct-menu-link">Live Events</a></li>
+	<li id="menu-item-34653" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-34653"><a href="https://thebeaumontstudios.com/corporate-events/" class="ct-menu-link">Corporate Events</a></li>
+	<li id="menu-item-24706" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-24706"><a href="https://thebeaumontstudios.com/wedding-venue/" class="ct-menu-link">Weddings</a></li>
+	<li id="menu-item-34656" class="menu-item menu-item-type-post_type menu-item-object-page current-menu-item page_item page-item-34645 current_page_item menu-item-34656"><a href="https://thebeaumontstudios.com/venue-pricing/" aria-current="page" class="ct-menu-link">Rental Rates</a></li>
+	<li id="menu-item-18043" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-18043"><a href="https://thebeaumontstudios.com/venue/" class="ct-menu-link">Book with us</a></li>
+</ul>
+</li>
+<li id="menu-item-28076" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-has-children menu-item-28076 animated-submenu-block"><a href="#" class="ct-menu-link">GALLERY<span class="ct-toggle-dropdown-desktop"><svg class="ct-icon" width="8" height="8" viewBox="0 0 15 15" aria-hidden="true"><path d="M2.1,3.2l5.4,5.4l5.4-5.4L15,4.3l-7.5,7.5L0,4.3L2.1,3.2z"/></svg></span></a><button class="ct-toggle-dropdown-desktop-ghost" aria-label="Expand dropdown menu" aria-haspopup="true" aria-expanded="false"></button>
+<ul class="sub-menu">
+	<li id="menu-item-28092" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-28092"><a href="https://thebeaumontstudios.com/b1-gallery/" class="ct-menu-link">The B1 Gallery</a></li>
+	<li id="menu-item-14179" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-14179"><a href="https://thebeaumontstudios.com/artist-submission/" class="ct-menu-link">Artist Submission form</a></li>
+</ul>
+</li>
+<li id="menu-item-21738" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-21738"><a href="https://thebeaumontstudios.com/bside-radio/" class="ct-menu-link">BSIDE RADIO</a></li>
+<li id="menu-item-26419" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-has-children menu-item-26419 animated-submenu-block"><a href="#" class="ct-menu-link">EVENTS<span class="ct-toggle-dropdown-desktop"><svg class="ct-icon" width="8" height="8" viewBox="0 0 15 15" aria-hidden="true"><path d="M2.1,3.2l5.4,5.4l5.4-5.4L15,4.3l-7.5,7.5L0,4.3L2.1,3.2z"/></svg></span></a><button class="ct-toggle-dropdown-desktop-ghost" aria-label="Expand dropdown menu" aria-haspopup="true" aria-expanded="false"></button>
+<ul class="sub-menu">
+	<li id="menu-item-30761" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-30761"><a href="https://thebeaumontstudios.com/open-studios/" class="ct-menu-link">Open Studios Program</a></li>
+	<li id="menu-item-35539" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-35539"><a href="https://thebeaumontstudios.com/events/" class="ct-menu-link">Upcoming Events</a></li>
+	<li id="menu-item-30733" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-30733"><a href="https://thebeaumontstudios.com/immersive-theatre/" class="ct-menu-link">Fall Immersive Theatre</a></li>
+	<li id="menu-item-35869" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-35869"><a href="https://thebeaumontstudios.com/art-incognito/" class="ct-menu-link">Art Incognito</a></li>
+</ul>
+</li>
+<li id="menu-item-29078" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-29078"><a href="https://thebeaumontstudios.com/tours/" class="ct-menu-link">ART TOURS</a></li>
+<li id="menu-item-34862" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-34862"><a href="https://thebeaumontstudios.com/beaumont-vintage/" class="ct-menu-link">V!NTAGE</a></li>
+</ul></nav>
+
+
+<button
+	class="ct-header-search ct-toggle "
+	data-toggle-panel="#search-modal"
+	aria-controls="search-modal"
+	aria-label="Search"
+	data-label="left"
+	data-id="search">
+
+	<span class="ct-label ct-hidden-sm ct-hidden-md ct-hidden-lg" aria-hidden="true">Search</span>
+
+	<svg class="ct-icon" aria-hidden="true" width="15" height="15" viewBox="0 0 15 15"><path d="M14.8,13.7L12,11c0.9-1.2,1.5-2.6,1.5-4.2c0-3.7-3-6.8-6.8-6.8S0,3,0,6.8s3,6.8,6.8,6.8c1.6,0,3.1-0.6,4.2-1.5l2.8,2.8c0.1,0.1,0.3,0.2,0.5,0.2s0.4-0.1,0.5-0.2C15.1,14.5,15.1,14,14.8,13.7z M1.5,6.8c0-2.9,2.4-5.2,5.2-5.2S12,3.9,12,6.8S9.6,12,6.8,12S1.5,9.6,1.5,6.8z"/></svg></button>
+</div></div></div></div></div><div data-device="mobile"><div data-row="middle" data-column-set="2"><div class="ct-container"><div data-column="start" data-placements="1"><div data-items="primary">
+<div	class="site-branding"
+	data-id="logo"		>
+
+			<a href="https://thebeaumontstudios.com/" class="site-logo-container" rel="home" itemprop="url" ><img width="1470" height="455" src="https://thebeaumontstudios.com/wp-content/uploads/B20-Logo.png" class="default-logo" alt="The Beaumont Studios" decoding="async" srcset="https://thebeaumontstudios.com/wp-content/uploads/B20-Logo.png 1470w, https://thebeaumontstudios.com/wp-content/uploads/B20-Logo-300x93.png 300w, https://thebeaumontstudios.com/wp-content/uploads/B20-Logo-1024x317.png 1024w, https://thebeaumontstudios.com/wp-content/uploads/B20-Logo-768x238.png 768w" sizes="(max-width: 1470px) 100vw, 1470px" /></a>	
+	</div>
+
+</div></div><div data-column="end" data-placements="1"><div data-items="primary">
+<button
+	class="ct-header-trigger ct-toggle "
+	data-toggle-panel="#offcanvas"
+	aria-controls="offcanvas"
+	data-design="outline"
+	data-label="right"
+	aria-label="Menu"
+	data-id="trigger">
+
+	<span class="ct-label ct-hidden-sm ct-hidden-md ct-hidden-lg" aria-hidden="true">Menu</span>
+
+	<svg class="ct-icon" width="18" height="14" viewBox="0 0 18 14" data-type="type-1" aria-hidden="true">
+		<rect y="0.00" width="18" height="1.7" rx="1"/>
+		<rect y="6.15" width="18" height="1.7" rx="1"/>
+		<rect y="12.3" width="18" height="1.7" rx="1"/>
+	</svg></button>
+</div></div></div></div></div></header>
+	<main id="main" class="site-main hfeed">
+
+		
+<style>
+
+:root {
+  --black: #0A0A0A;
+  --white: #FFFFFF;
+  --charcoal: #1A1A1A;
+  --mid-gray: #2A2A2A;
+  --stone: #8A8580;
+  --electric: #00AEEF;
+  --hot: #FF3366;
+  /* darker versions for small text on white (sweep S8, Nov 2026); the bright ones stay for borders, fills and big type */
+  --electric-ink: #0077A8;
+  --stone-ink: #6B6762;
+  --hot-ink: #D6204E;
+  --gold: #C5A55A;
+  --sans: 'DM Sans', sans-serif;
+  --mono: 'Space Mono', monospace;
+  --pad: clamp(24px, 5vw, 80px);
+}
+
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+.ct-footer, #footer { display: none !important; }
+
+.vp {
+  font-family: var(--sans);
+  font-size: 16px;
+  line-height: 1.7;
+  color: var(--charcoal);
+  background: var(--white);
+  -webkit-font-smoothing: antialiased;
+  overflow-x: hidden;
+}
+.vp a { color: inherit; }
+.vp img { max-width: 100%; display: block; }
+
+.vp [data-reveal] {
+  opacity: 0;
+  transform: translateY(32px);
+  transition: opacity 0.7s cubic-bezier(0.23, 1, 0.32, 1), transform 0.7s cubic-bezier(0.23, 1, 0.32, 1);
+}
+.vp [data-reveal].is-visible { opacity: 1; transform: translateY(0); }
+
+/* ── HERO ── */
+.vp-hero {
+  position: relative;
+  height: 80vh;
+  min-height: 520px;
+  overflow: hidden;
+  background: var(--black);
+}
+.vp-hero__img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center 40%;
+  opacity: 0.5;
+  transform: scale(1.02);
+  animation: heroZoom 20s ease-out forwards;
+}
+@keyframes heroZoom { to { transform: scale(1); } }
+.vp-hero::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(to top, rgba(10,10,10,0.85) 0%, transparent 60%);
+  pointer-events: none;
+}
+.vp-hero__text {
+  position: absolute;
+  bottom: clamp(48px, 8vh, 100px);
+  left: var(--pad);
+  right: var(--pad);
+  z-index: 2;
+}
+.vp-hero__eyebrow {
+  font-family: var(--mono);
+  font-size: 13px;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+  color: var(--electric);
+  margin-bottom: 16px;
+}
+.vp-hero__text h1 {
+  font-family: var(--sans);
+  font-size: clamp(56px, 9vw, 120px);
+  font-weight: 800;
+  line-height: 0.95;
+  letter-spacing: -2px;
+  text-transform: uppercase;
+  color: var(--white);
+}
+.vp-hero__text h1 span { color: var(--electric); }
+.vp-hero__rule {
+  width: 80px;
+  height: 3px;
+  background: var(--hot);
+  margin-top: 24px;
+}
+.vp-hero__sub {
+  font-size: 18px;
+  color: rgba(255,255,255,0.7);
+  margin-top: 16px;
+  max-width: 600px;
+}
+
+/* ── QUICK RATES (like a stats bar) ── */
+.vp-quick {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  border-bottom: 3px solid var(--black);
+}
+.vp-quick__item {
+  padding: 32px 20px;
+  text-align: center;
+  border-right: 1px solid rgba(0,0,0,0.1);
+  transition: background 0.3s ease;
+}
+.vp-quick__item:last-child { border-right: none; }
+.vp-quick__item:hover { background: #f8f8f8; }
+.vp-quick__price {
+  font-family: var(--sans);
+  font-size: clamp(24px, 3vw, 36px);
+  font-weight: 800;
+  color: var(--black);
+  line-height: 1;
+}
+.vp-quick__price span {
+  font-size: 14px;
+  font-weight: 400;
+  color: var(--stone-ink);
+}
+.vp-quick__name {
+  font-family: var(--sans);
+  font-size: 14px;
+  font-weight: 700;
+  text-transform: uppercase;
+  color: var(--black);
+  margin: 8px 0 4px;
+}
+.vp-quick__detail {
+  font-family: var(--mono);
+  font-size: 12px;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  color: var(--stone-ink);
+  line-height: 1.5;
+}
+
+/* ── RATE SECTIONS (alternating splits) ── */
+.vp-rate {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 0;
+  min-height: 400px;
+  border-bottom: 3px solid var(--black);
+}
+.vp-rate:nth-child(even) .vp-rate__info { order: 2; }
+.vp-rate:nth-child(even) .vp-rate__details { order: 1; }
+.vp-rate__info {
+  padding: clamp(40px, 5vw, 64px) var(--pad);
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+.vp-rate__eyebrow {
+  font-family: var(--mono);
+  font-size: 12px;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+  color: var(--electric-ink);
+  margin-bottom: 16px;
+}
+.vp-rate__info h2 {
+  font-family: var(--sans);
+  font-size: clamp(28px, 3.5vw, 44px);
+  font-weight: 800;
+  line-height: 1.05;
+  letter-spacing: -1px;
+  text-transform: uppercase;
+  color: var(--black);
+  margin-bottom: 12px;
+}
+.vp-rate__info h2 span { color: var(--electric); }
+.vp-rate__desc {
+  font-size: 16px;
+  line-height: 1.8;
+  color: #444;
+  margin-bottom: 20px;
+  max-width: 480px;
+}
+.vp-rate__price-tag {
+  display: inline-block;
+  border: 3px solid var(--black);
+  padding: 16px 28px;
+  align-self: flex-start;
+}
+.vp-rate__price-num {
+  font-family: var(--sans);
+  font-size: 36px;
+  font-weight: 800;
+  color: var(--black);
+  line-height: 1;
+}
+.vp-rate__price-num span {
+  font-size: 16px;
+  font-weight: 400;
+  color: var(--stone-ink);
+}
+.vp-rate__price-min {
+  font-family: var(--mono);
+  font-size: 12px;
+  color: var(--stone-ink);
+  margin-top: 4px;
+}
+.vp-rate__price-label {
+  font-family: var(--mono);
+  font-size: 12px;
+  text-transform: uppercase;
+  letter-spacing: 1.5px;
+  color: var(--electric-ink);
+  margin-bottom: 4px;
+}
+.vp-rate__btn {
+  display: inline-block;
+  font-family: var(--mono);
+  font-size: 12px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+  background: var(--white);
+  color: var(--black);
+  border: 3px solid var(--black);
+  padding: 14px 32px;
+  text-decoration: none;
+  transition: all 0.3s ease;
+  align-self: flex-start;
+  margin-top: 20px;
+}
+.vp-rate__btn:hover {
+  background: var(--electric);
+  border-color: var(--electric);
+  color: var(--black);
+  box-shadow: 4px 4px 0 var(--black);
+  transform: translate(-2px, -2px);
+}
+.vp-rate--dark .vp-rate__btn {
+  background: transparent;
+  color: var(--white);
+  border-color: rgba(255,255,255,0.4);
+}
+.vp-rate--dark .vp-rate__btn:hover {
+  background: var(--electric);
+  border-color: var(--electric);
+  color: var(--black);
+  box-shadow: 4px 4px 0 rgba(0,174,239,0.3);
+}
+
+/* ── FORM SECTION ── */
+.vp-form {
+  background: var(--white);
+  padding: clamp(60px, 8vw, 120px) var(--pad);
+  border-top: 3px solid var(--black);
+}
+.vp-form__header {
+  text-align: center;
+  margin-bottom: 60px;
+}
+.vp-form__eyebrow {
+  font-family: var(--mono);
+  font-size: 12px;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+  color: var(--electric-ink);
+  margin-bottom: 20px;
+}
+.vp-form__header h2 {
+  font-family: var(--sans);
+  font-size: clamp(28px, 3.5vw, 44px);
+  font-weight: 800;
+  line-height: 1.05;
+  letter-spacing: -1px;
+  text-transform: uppercase;
+  color: var(--black);
+  margin-bottom: 16px;
+}
+.vp-form__header p {
+  font-size: 17px;
+  color: #666;
+  max-width: 600px;
+  margin: 0 auto;
+}
+.vp-form__wrap {
+  max-width: 800px;
+  margin: 0 auto;
+}
+/* Gravity Form brutalist styling */
+.vp-form__wrap .gform_wrapper { font-family: var(--sans) !important; }
+.vp-form__wrap .gform_wrapper .gform_title,
+.vp-form__wrap .gform_wrapper .gform_description { display: none !important; }
+.vp-form__wrap .gform_wrapper .gsection {
+  border-bottom: 3px solid var(--black) !important;
+  padding-bottom: 12px !important;
+  margin-top: 48px !important;
+  margin-bottom: 32px !important;
+}
+.vp-form__wrap .gform_wrapper .gsection .gsection_title {
+  font-family: var(--sans) !important;
+  font-size: 22px !important;
+  font-weight: 800 !important;
+  text-transform: uppercase !important;
+  letter-spacing: -0.5px !important;
+  color: var(--black) !important;
+}
+.vp-form__wrap .gform_wrapper .gfield_label,
+.vp-form__wrap .gform_wrapper .gfield_header_item--label {
+  font-family: var(--mono) !important;
+  font-size: 12px !important;
+  font-weight: 700 !important;
+  text-transform: uppercase !important;
+  letter-spacing: 1.5px !important;
+  color: var(--black) !important;
+  margin-bottom: 8px !important;
+}
+.vp-form__wrap .gform_wrapper input[type="text"],
+.vp-form__wrap .gform_wrapper input[type="email"],
+.vp-form__wrap .gform_wrapper input[type="tel"],
+.vp-form__wrap .gform_wrapper input[type="url"],
+.vp-form__wrap .gform_wrapper input[type="number"],
+.vp-form__wrap .gform_wrapper input[type="date"],
+.vp-form__wrap .gform_wrapper textarea,
+.vp-form__wrap .gform_wrapper select {
+  font-family: var(--sans) !important;
+  font-size: 16px !important;
+  padding: 14px 16px !important;
+  border: 2px solid var(--black) !important;
+  border-radius: 0 !important;
+  background: var(--white) !important;
+  color: var(--black) !important;
+  transition: border-color 0.2s ease, box-shadow 0.2s ease !important;
+  width: 100% !important;
+  -webkit-appearance: none !important;
+}
+.vp-form__wrap .gform_wrapper select {
+  min-height: 54px !important;
+  height: auto !important;
+  line-height: 1.4 !important;
+  padding: 14px 44px 14px 16px !important;
+  color: var(--black) !important;
+  background-color: var(--white) !important;
+  background-image: linear-gradient(45deg, transparent 50%, var(--black) 50%), linear-gradient(135deg, var(--black) 50%, transparent 50%) !important;
+  background-position: calc(100% - 22px) 50%, calc(100% - 16px) 50% !important;
+  background-size: 6px 6px, 6px 6px !important;
+  background-repeat: no-repeat !important;
+  -webkit-appearance: none !important;
+  appearance: none !important;
+}
+.vp-form__wrap .gform_wrapper input:focus,
+.vp-form__wrap .gform_wrapper textarea:focus,
+.vp-form__wrap .gform_wrapper select:focus {
+  outline: none !important;
+  border-color: var(--electric) !important;
+  box-shadow: 4px 4px 0 var(--electric) !important;
+}
+.vp-form__wrap .gform_wrapper textarea { min-height: 120px !important; resize: vertical !important; }
+.vp-form__wrap .gform_wrapper input::placeholder,
+.vp-form__wrap .gform_wrapper textarea::placeholder { color: var(--stone) !important; font-style: italic !important; }
+.vp-form__wrap .gform_wrapper .gfield_radio .gchoice,
+.vp-form__wrap .gform_wrapper .gfield_checkbox .gchoice {
+  display: flex !important; align-items: center !important; gap: 12px !important;
+  padding: 10px 16px !important; margin-bottom: 6px !important;
+  border: 2px solid #ddd !important; transition: all 0.2s ease !important; cursor: pointer !important;
+}
+.vp-form__wrap .gform_wrapper .gfield_radio .gchoice:hover,
+.vp-form__wrap .gform_wrapper .gfield_checkbox .gchoice:hover {
+  border-color: var(--electric) !important; background: rgba(0,174,239,0.04) !important;
+}
+.vp-form__wrap .gform_wrapper .gfield_radio input[type="radio"],
+.vp-form__wrap .gform_wrapper .gfield_checkbox input[type="checkbox"] {
+  -webkit-appearance: none !important; appearance: none !important;
+  width: 20px !important; height: 20px !important; min-width: 20px !important;
+  border: 3px solid var(--black) !important; background: var(--white) !important;
+  cursor: pointer !important; position: relative !important; padding: 0 !important;
+}
+.vp-form__wrap .gform_wrapper .gfield_radio input[type="radio"] { border-radius: 50% !important; }
+.vp-form__wrap .gform_wrapper .gfield_radio input[type="radio"]:checked { border-color: var(--electric) !important; }
+.vp-form__wrap .gform_wrapper .gfield_radio input[type="radio"]:checked::after {
+  content: '' !important; position: absolute !important; width: 8px !important; height: 8px !important;
+  background: var(--electric) !important; border-radius: 50% !important;
+  top: 50% !important; left: 50% !important; transform: translate(-50%,-50%) !important;
+}
+.vp-form__wrap .gform_wrapper .gfield_checkbox input[type="checkbox"]:checked {
+  background: var(--electric) !important; border-color: var(--electric) !important;
+}
+.vp-form__wrap .gform_wrapper .gfield_checkbox input[type="checkbox"]:checked::after {
+  content: '\2713' !important; position: absolute !important; color: var(--white) !important;
+  font-size: 14px !important; font-weight: 900 !important;
+  top: 50% !important; left: 50% !important; transform: translate(-50%,-50%) !important;
+}
+.vp-form__wrap .gform_wrapper .gfield_radio label,
+.vp-form__wrap .gform_wrapper .gfield_checkbox label {
+  font-family: var(--sans) !important; font-size: 15px !important; color: var(--charcoal) !important; cursor: pointer !important;
+}
+.vp-form__wrap .gform_wrapper .gform_footer input[type="submit"],
+.vp-form__wrap .gform_wrapper .gform_footer button[type="submit"] {
+  font-family: var(--mono) !important; font-size: 14px !important; font-weight: 700 !important;
+  text-transform: uppercase !important; letter-spacing: 2px !important;
+  background: var(--black) !important; color: var(--white) !important;
+  border: 3px solid var(--black) !important; padding: 18px 48px !important;
+  cursor: pointer !important; transition: all 0.3s ease !important;
+  width: 100% !important; margin-top: 24px !important;
+}
+.vp-form__wrap .gform_wrapper .gform_footer input[type="submit"]:hover,
+.vp-form__wrap .gform_wrapper .gform_footer button[type="submit"]:hover {
+  background: var(--electric) !important; border-color: var(--electric) !important;
+  box-shadow: 6px 6px 0 var(--black) !important; transform: translate(-3px,-3px) !important;
+}
+.vp-form__wrap .gform_wrapper .gfield_error input,
+.vp-form__wrap .gform_wrapper .gfield_error textarea { border-color: var(--hot) !important; }
+.vp-form__wrap .gform_wrapper .gfield_error .gfield_label { color: var(--hot-ink) !important; }
+.vp-form__wrap .gform_wrapper .validation_message {
+  font-family: var(--mono) !important; font-size: 12px !important; color: var(--hot-ink) !important;
+  text-transform: uppercase !important; letter-spacing: 1px !important;
+}
+.vp-form__wrap .gform_wrapper .gfield_required { color: var(--hot-ink) !important; }
+
+.vp-rate__details {
+  background: var(--off-white, #f8f8f8);
+  padding: clamp(40px, 5vw, 64px) var(--pad);
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 24px;
+}
+.vp-detail__label {
+  font-family: var(--mono);
+  font-size: 12px;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+  color: var(--electric-ink);
+  margin-bottom: 12px;
+}
+.vp-detail ul {
+  list-style: none;
+}
+.vp-detail ul li {
+  position: relative;
+  padding-left: 16px;
+  font-size: 14px;
+  line-height: 1.8;
+  color: #444;
+}
+.vp-detail ul li::before {
+  content: '';
+  position: absolute;
+  left: 0;
+  top: 10px;
+  width: 5px;
+  height: 5px;
+  background: var(--electric);
+}
+.vp-detail ul li strong { color: var(--black); }
+
+/* Dark variant for alternating */
+.vp-rate--dark {
+  background: var(--charcoal);
+}
+.vp-rate--dark .vp-rate__info h2 { color: var(--white); }
+.vp-rate--dark .vp-rate__desc { color: rgba(255,255,255,0.6); }
+.vp-rate--dark .vp-rate__price-tag { border-color: rgba(255,255,255,0.3); }
+.vp-rate--dark .vp-rate__price-num { color: var(--white); }
+.vp-rate--dark .vp-rate__details { background: var(--mid-gray); }
+.vp-rate--dark .vp-detail ul li { color: rgba(255,255,255,0.6); }
+/* dark panels keep the bright colour (it passes on black; the darker one does not) */
+.vp-rate--dark .vp-rate__eyebrow, .vp-rate--dark .vp-rate__price-label, .vp-rate--dark .vp-detail__label { color: var(--electric); }
+.vp-rate--dark .vp-rate__price-num span, .vp-rate--dark .vp-rate__price-min { color: var(--stone); }
+.vp-rate--dark .vp-detail ul li strong { color: var(--white); }
+
+/* Tiered pricing */
+.vp-tiers {
+  display: flex;
+  gap: 12px;
+  margin-bottom: 20px;
+}
+.vp-tier-card {
+  border: 2px solid rgba(0,0,0,0.1);
+  padding: 16px 20px;
+  text-align: center;
+  flex: 1;
+}
+.vp-tier-card__size {
+  font-family: var(--mono);
+  font-size: 12px;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  color: var(--stone);
+  margin-bottom: 4px;
+}
+.vp-tier-card__price {
+  font-size: 24px;
+  font-weight: 800;
+  color: var(--black);
+}
+.vp-tier-card__price span {
+  font-size: 12px;
+  font-weight: 400;
+  color: var(--stone);
+}
+
+/* ── NOTES ── */
+.vp-notes {
+  background: var(--black);
+  padding: clamp(60px, 8vw, 80px) var(--pad);
+}
+.vp-notes__grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 32px;
+  max-width: 1100px;
+  margin: 0 auto;
+}
+.vp-note {
+  border-left: 3px solid var(--electric);
+  padding-left: 24px;
+}
+.vp-note__label {
+  font-family: var(--mono);
+  font-size: 12px;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+  color: var(--electric);
+  margin-bottom: 12px;
+}
+.vp-note p {
+  font-size: 15px;
+  line-height: 1.8;
+  color: rgba(255,255,255,0.6);
+}
+
+/* ── CTA ── */
+.vp-cta {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 0;
+  min-height: 360px;
+}
+.vp-cta__image {
+  position: relative;
+  overflow: hidden;
+  min-height: 300px;
+}
+.vp-cta__image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  filter: grayscale(100%);
+  transition: filter 0.6s ease;
+}
+.vp-cta__image:hover img { filter: grayscale(0%); }
+.vp-cta__content {
+  padding: clamp(48px, 6vw, 80px) var(--pad);
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+.vp-cta__eyebrow {
+  font-family: var(--mono);
+  font-size: 12px;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+  color: var(--electric);
+  margin-bottom: 20px;
+}
+.vp-cta__content h2 {
+  font-family: var(--sans);
+  font-size: clamp(28px, 3.5vw, 44px);
+  font-weight: 800;
+  line-height: 1.05;
+  letter-spacing: -1px;
+  text-transform: uppercase;
+  color: var(--black);
+  margin-bottom: 16px;
+}
+.vp-cta__content h2 span { color: var(--electric); }
+.vp-cta__content p {
+  font-size: 17px;
+  color: #666;
+  margin-bottom: 24px;
+  max-width: 440px;
+}
+.vp-cta__btn {
+  display: inline-block;
+  font-family: var(--mono);
+  font-size: 12px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+  background: var(--white);
+  color: var(--black);
+  border: 3px solid var(--black);
+  padding: 14px 32px;
+  text-decoration: none;
+  transition: all 0.3s ease;
+  align-self: flex-start;
+}
+.vp-cta__btn:hover {
+  background: var(--electric);
+  border-color: var(--electric);
+  color: var(--black);
+  box-shadow: 4px 4px 0 var(--black);
+  transform: translate(-2px, -2px);
+}
+
+/* ── FOOTER ── */
+
+/* ── RESPONSIVE ── */
+@media (max-width: 1024px) {
+  .vp-quick { grid-template-columns: repeat(3, 1fr); }
+}
+@media (max-width: 768px) {
+  .vp-quick { grid-template-columns: repeat(2, 1fr); }
+  .vp-rate { grid-template-columns: 1fr; }
+  .vp-rate:nth-child(even) .vp-rate__info { order: unset; }
+  .vp-rate:nth-child(even) .vp-rate__details { order: unset; }
+  .vp-tiers { flex-direction: column; }
+  .vp-notes__grid { grid-template-columns: 1fr; }
+  .vp-cta { grid-template-columns: 1fr; }
+  .vp-cta__image { min-height: 250px; }
+}
+@media (max-width: 480px) {
+  .vp-quick { grid-template-columns: 1fr; }
+}
+</style>
+
+<div class="vp">
+
+<!-- HERO -->
+<section class="vp-hero">
+  <img fetchpriority="high" class="vp-hero__img" src="/wp-content/uploads/364409514_952744662493008_6055439162524149903_n.jpg" alt="Event at The Beaumont Studios" width="1440" height="1080">
+  <div class="vp-hero__text">
+    <div class="vp-hero__eyebrow">// Transparent Pricing</div>
+    <h1>2026<br><span>RENTAL RATES</span></h1>
+    <div class="vp-hero__rule"></div>
+    <p class="vp-hero__sub">Straightforward pricing for every type of event. Custom packages available for corporate bookings.</p>
+  </div>
+</section>
+
+<!-- QUICK RATES -->
+<section class="vp-quick" data-reveal>
+  <div class="vp-quick__item">
+    <div class="vp-quick__price">$75–150<span>/hr</span></div>
+    <div class="vp-quick__name">Main Hall</div>
+    <div class="vp-quick__detail">Up to 225</div>
+  </div>
+  <div class="vp-quick__item">
+    <div class="vp-quick__price">$40–75<span>/hr</span></div>
+    <div class="vp-quick__name">B1 Gallery</div>
+    <div class="vp-quick__detail">60 standing · 40 seated</div>
+  </div>
+  <div class="vp-quick__item">
+    <div class="vp-quick__price">$100<span>/hr</span></div>
+    <div class="vp-quick__name">Courtyard</div>
+    <div class="vp-quick__detail">Outdoor</div>
+  </div>
+</section>
+
+<!-- THE MAIN HALL -->
+<div class="vp-rate" data-reveal>
+  <div class="vp-rate__info">
+    <div class="vp-rate__eyebrow">// Up to 225 standing</div>
+    <h2>THE MAIN <span>HALL</span></h2>
+    <p class="vp-rate__desc">Our flagship space for concerts, parties, celebrations, workshops, and everything in between. Professional PK sound system, projector, microphones, adaptable lighting, and built-in bar.</p>
+    <div style="display:flex;gap:16px;flex-wrap:wrap;">
+      <div class="vp-rate__price-tag">
+        <div class="vp-rate__price-label">Events & Nightlife</div>
+        <div class="vp-rate__price-num">$150<span>/hr</span></div>
+        <div class="vp-rate__price-min">5-hr min Fri/Sat</div>
+      </div>
+      <div class="vp-rate__price-tag">
+        <div class="vp-rate__price-label">Classes & Workshops</div>
+        <div class="vp-rate__price-num"><span>from </span>$75<span>/hr</span></div>
+        <div class="vp-rate__price-min">4-hr min · Tiered by size</div>
+      </div>
+    </div>
+    <a href="#enquiry" class="vp-rate__btn">Get a Quote</a>
+  </div>
+  <div class="vp-rate__details">
+    <div class="vp-detail">
+      <div class="vp-detail__label">// Workshop Tiers (by group size)</div>
+      <ul>
+        <li><strong>Up to 30 people</strong> $75/hr</li>
+        <li><strong>31–60 people</strong> $100/hr</li>
+        <li><strong>61+ people</strong> $125/hr</li>
+      </ul>
+    </div>
+    <div class="vp-detail">
+      <div class="vp-detail__label">// What's Included</div>
+      <ul>
+        <li>1 hour setup + 1 hour takedown</li>
+        <li>Extra setup time at 50% rate</li>
+        <li>PK sound system + projector</li>
+      </ul>
+    </div>
+    <div class="vp-detail">
+      <div class="vp-detail__label">// Staffing</div>
+      <ul>
+        <li><strong>Venue Manager</strong> $40/hr</li>
+        <li><strong>Security</strong> $40/hr</li>
+        <li><strong>Sound Tech</strong> $40/hr</li>
+        <li><strong>Busser</strong> $25/hr</li>
+      </ul>
+    </div>
+    <div class="vp-detail">
+      <div class="vp-detail__label">// Additional Fees</div>
+      <ul>
+        <li><strong>Cleaning fee</strong> $300 (events)</li>
+        <li><strong>Catered event</strong> $200 / $50 (workshops)</li>
+        <li><strong>Semi-catered</strong> $100</li>
+      </ul>
+    </div>
+  </div>
+</div>
+
+<!-- THE B1 GALLERY -->
+<div class="vp-rate vp-rate--dark" data-reveal>
+  <div class="vp-rate__info">
+    <div class="vp-rate__eyebrow">// 60 standing · 40 seated</div>
+    <h2>THE B1 <span>GALLERY</span></h2>
+    <p class="vp-rate__desc">Intimate gallery space with rotating exhibitions. Ideal for cocktail receptions, private parties, workshops, photo shoots, and small group sessions.</p>
+    <div style="display:flex;gap:16px;flex-wrap:wrap;">
+      <div class="vp-rate__price-tag">
+        <div class="vp-rate__price-label">Events & Nightlife</div>
+        <div class="vp-rate__price-num">$75<span>/hr</span></div>
+        <div class="vp-rate__price-min">4-hr minimum</div>
+      </div>
+      <div class="vp-rate__price-tag">
+        <div class="vp-rate__price-label">Classes & Workshops</div>
+        <div class="vp-rate__price-num">$40<span>/hr</span></div>
+        <div class="vp-rate__price-min">3-hr minimum</div>
+      </div>
+    </div>
+    <a href="#enquiry" class="vp-rate__btn">Get a Quote</a>
+  </div>
+  <div class="vp-rate__details">
+    <div class="vp-detail">
+      <div class="vp-detail__label">// What's Included</div>
+      <ul>
+        <li>Rotating art exhibition backdrop</li>
+        <li>Up to 60 standing / 40 seated</li>
+      </ul>
+    </div>
+    <div class="vp-detail">
+      <div class="vp-detail__label">// Staffing</div>
+      <ul>
+        <li><strong>Venue Manager</strong> $40/hr</li>
+        <li><strong>Security</strong> $40/hr (events)</li>
+        <li><strong>Bartender</strong> $25/hr (events)</li>
+      </ul>
+    </div>
+    <div class="vp-detail">
+      <div class="vp-detail__label">// Additional Fees</div>
+      <ul>
+        <li><strong>Cleaning fee</strong> $150 (events)</li>
+        <li><strong>Catered event</strong> $200 / $100 (workshops)</li>
+        <li><strong>Semi-catered</strong> $100</li>
+      </ul>
+    </div>
+  </div>
+</div>
+
+<!-- THE COURTYARD -->
+<div class="vp-rate" data-reveal>
+  <div class="vp-rate__info">
+    <div class="vp-rate__eyebrow">// Outdoor</div>
+    <h2>THE <span>COURTYARD</span></h2>
+    <p class="vp-rate__desc">Outdoor oasis with configurable stage and multiple patio levels. Perfect for daytime events, BBQs, and gatherings under the Vancouver sky.</p>
+    <div class="vp-rate__price-tag">
+      <div class="vp-rate__price-label">Daytime Rentals</div>
+      <div class="vp-rate__price-num">$100<span>/hr</span></div>
+      <div class="vp-rate__price-min">5-hr minimum</div>
+    </div>
+    <a href="#enquiry" class="vp-rate__btn">Get a Quote</a>
+  </div>
+  <div class="vp-rate__details">
+    <div class="vp-detail">
+      <div class="vp-detail__label">// What's Included</div>
+      <ul>
+        <li>1 hour setup + 1 hour takedown</li>
+        <li>Multiple patio levels</li>
+        <li>Extra setup time at 50% rate</li>
+      </ul>
+    </div>
+    <div class="vp-detail">
+      <div class="vp-detail__label">// Staffing + Fees</div>
+      <ul>
+        <li><strong>Venue Manager</strong> $40/hr</li>
+        <li><strong>Sound Tech</strong> $40/hr</li>
+        <li><strong>Busser</strong> $25/hr</li>
+        <li><strong>Catered event</strong> $200</li>
+        <li><strong>Semi-catered</strong> $100</li>
+      </ul>
+    </div>
+  </div>
+</div>
+
+<!-- NOTES -->
+<section class="vp-notes" data-reveal>
+  <div class="vp-notes__grid">
+    <div class="vp-note">
+      <div class="vp-note__label">// Catering</div>
+      <p>We provide full bar service for evening events. Our team handles all bar setup and service. Outside catering welcome with applicable surcharges.</p>
+    </div>
+    <div class="vp-note">
+      <div class="vp-note__label">// Multi-Space</div>
+      <p>Book multiple spaces for larger events and receive custom package pricing. Main Hall + Courtyard is our most popular combo.</p>
+    </div>
+    <div class="vp-note">
+      <div class="vp-note__label">// Corporate</div>
+      <p>Custom packages available for team offsites, product launches, holiday parties, and multi-day bookings.</p>
+    </div>
+  </div>
+</section>
+
+<!-- FLOOR PLANS -->
+<style>
+.bfp { --bfp-accent: var(--electric); --bfp-accent-text: var(--electric-ink, #0077A8); background: var(--white); padding: clamp(60px,8vw,100px) var(--pad); border-bottom: 3px solid var(--black); font-family: var(--sans); }
+.bfp__header { text-align: center; margin-bottom: 36px; }
+.bfp__eyebrow { font-family: var(--mono); font-size: 12px; text-transform: uppercase; letter-spacing: 2px; color: var(--bfp-accent-text); margin-bottom: 20px; }
+.bfp__header h2 { font-size: clamp(28px,3.5vw,44px); font-weight: 800; line-height: 1.05; letter-spacing: -1px; text-transform: uppercase; color: var(--black); margin-bottom: 16px; }
+.bfp__header h2 span { color: var(--bfp-accent); }
+.bfp__header p { font-size: 17px; color: #555; max-width: 600px; margin: 0 auto; }
+.bfp__tabs { display: flex; flex-wrap: wrap; justify-content: center; gap: 8px; margin: 0 auto 24px; max-width: 1000px; }
+.bfp__tab { font-family: var(--mono); font-size: 12px; font-weight: 700; text-transform: uppercase; letter-spacing: 1.5px; background: var(--white); color: var(--black); border: 2px solid var(--black); padding: 10px 18px; cursor: pointer; transition: background 0.2s, color 0.2s; }
+.bfp__tab:hover { border-color: var(--bfp-accent); }
+.bfp__tab[aria-selected="true"] { background: var(--black); color: var(--white); border-color: var(--black); }
+.bfp__tab:focus-visible, .bfp__plan a:focus-visible { outline: 3px solid var(--bfp-accent); outline-offset: 3px; }
+.bfp__panel { max-width: 1000px; margin: 0 auto; }
+.bfp__panel--tall { max-width: 760px; }   /* portrait sheets would otherwise run past a laptop screen */
+.bfp__panel[hidden] { display: none; }
+.bfp__plan { display: block; border: 3px solid var(--black); background: var(--white); }
+.bfp__plan img { width: 100%; height: auto; }
+.bfp__actions { display: flex; flex-wrap: wrap; gap: 12px 24px; align-items: center; justify-content: space-between; margin-top: 16px; }
+.bfp__note { font-family: var(--mono); font-size: 12px; text-transform: uppercase; letter-spacing: 1.5px; color: var(--stone-ink, #6B6762); }
+.bfp__pdf { display: inline-block; font-family: var(--mono); font-size: 12px; font-weight: 700; text-transform: uppercase; letter-spacing: 2px; background: var(--white); color: var(--black); border: 3px solid var(--black); padding: 12px 24px; text-decoration: none; transition: all 0.3s ease; }
+.bfp__pdf:hover { background: var(--bfp-accent); border-color: var(--bfp-accent); color: var(--black); box-shadow: 4px 4px 0 var(--black); transform: translate(-2px,-2px); }
+.bfp:not(.is-ready) .bfp__tabs { display: none; }
+.bfp:not(.is-ready) .bfp__panel[hidden] { display: block; margin-top: 40px; }
+</style>
+
+<section class="bfp" id="floor-plans" aria-labelledby="bfp961-h">
+  <div class="bfp__header">
+    <div class="bfp__eyebrow">// Floor Plans</div>
+    <h2 id="bfp961-h">FLOOR <span>PLANS</span></h2>
+    <p>Scaled plans of each space with capacities, power, exits and the load-in route. Download the PDF to sketch out your layout.</p>
+  </div>
+  <div class="bfp__tabs" role="tablist" aria-label="Spaces">
+        <button type="button" class="bfp__tab" role="tab" id="bfp961-t-main-hall" aria-controls="bfp961-p-main-hall" aria-selected="true" tabindex="0">Main Hall</button>
+        <button type="button" class="bfp__tab" role="tab" id="bfp961-t-courtyard" aria-controls="bfp961-p-courtyard" aria-selected="false" tabindex="-1">Courtyard</button>
+        <button type="button" class="bfp__tab" role="tab" id="bfp961-t-b1-gallery" aria-controls="bfp961-p-b1-gallery" aria-selected="false" tabindex="-1">B1 Gallery</button>
+        <button type="button" class="bfp__tab" role="tab" id="bfp961-t-gallery-boutique" aria-controls="bfp961-p-gallery-boutique" aria-selected="false" tabindex="-1">Gallery + Boutique</button>
+      </div>
+    <div class="bfp__panel" role="tabpanel" id="bfp961-p-main-hall" aria-labelledby="bfp961-t-main-hall">
+    <a class="bfp__plan" href="https://thebeaumontstudios.com/wp-content/themes/blocksy-child/images/floor-plans/main-hall.webp" target="_blank" rel="noopener" aria-label="Main Hall floor plan, full size (opens in a new tab)">
+      <img src="https://thebeaumontstudios.com/wp-content/themes/blocksy-child/images/floor-plans/main-hall-900.webp" srcset="https://thebeaumontstudios.com/wp-content/themes/blocksy-child/images/floor-plans/main-hall-900.webp 900w, https://thebeaumontstudios.com/wp-content/themes/blocksy-child/images/floor-plans/main-hall.webp 1800w" sizes="(max-width: 1060px) 100vw, 1000px" width="900" height="597" alt="Floor plan of the Main Hall: about 1,600 square feet, 130 seated or 225 standing, entrance from 5th Avenue through the lobby and an exit to the courtyard." loading="lazy" decoding="async">
+    </a>
+    <div class="bfp__actions">
+      <span class="bfp__note">Oct 2026 · tap the plan to zoom</span>
+      <a class="bfp__pdf" href="https://thebeaumontstudios.com/wp-content/themes/blocksy-child/images/floor-plans/beaumont-main-hall-floor-plan-2026.pdf" download>Download PDF</a>
+    </div>
+  </div>
+    <div class="bfp__panel bfp__panel--tall" role="tabpanel" id="bfp961-p-courtyard" aria-labelledby="bfp961-t-courtyard" hidden>
+    <a class="bfp__plan" href="https://thebeaumontstudios.com/wp-content/themes/blocksy-child/images/floor-plans/courtyard.webp" target="_blank" rel="noopener" aria-label="Courtyard floor plan, full size (opens in a new tab)">
+      <img src="https://thebeaumontstudios.com/wp-content/themes/blocksy-child/images/floor-plans/courtyard-900.webp" srcset="https://thebeaumontstudios.com/wp-content/themes/blocksy-child/images/floor-plans/courtyard-900.webp 900w, https://thebeaumontstudios.com/wp-content/themes/blocksy-child/images/floor-plans/courtyard.webp 1555w" sizes="(max-width: 1060px) 100vw, 1000px" width="900" height="1042" alt="Floor plan of the Courtyard: 2,934 square feet of lawn with a stage, a raised deck and a raised platform, 150 seated or 200 standing, with doors to the Main Hall and the B1 Gallery." loading="lazy" decoding="async">
+    </a>
+    <div class="bfp__actions">
+      <span class="bfp__note">Oct 2026 · tap the plan to zoom</span>
+      <a class="bfp__pdf" href="https://thebeaumontstudios.com/wp-content/themes/blocksy-child/images/floor-plans/beaumont-courtyard-floor-plan-2026.pdf" download>Download PDF</a>
+    </div>
+  </div>
+    <div class="bfp__panel" role="tabpanel" id="bfp961-p-b1-gallery" aria-labelledby="bfp961-t-b1-gallery" hidden>
+    <a class="bfp__plan" href="https://thebeaumontstudios.com/wp-content/themes/blocksy-child/images/floor-plans/b1-gallery.webp" target="_blank" rel="noopener" aria-label="B1 Gallery floor plan, full size (opens in a new tab)">
+      <img src="https://thebeaumontstudios.com/wp-content/themes/blocksy-child/images/floor-plans/b1-gallery-900.webp" srcset="https://thebeaumontstudios.com/wp-content/themes/blocksy-child/images/floor-plans/b1-gallery-900.webp 900w, https://thebeaumontstudios.com/wp-content/themes/blocksy-child/images/floor-plans/b1-gallery.webp 1800w" sizes="(max-width: 1060px) 100vw, 1000px" width="900" height="764" alt="Floor plan of the B1 Gallery: about 540 square feet, 40 seated or 60 standing, with an optional bar, a DJ area and an exit to the courtyard." loading="lazy" decoding="async">
+    </a>
+    <div class="bfp__actions">
+      <span class="bfp__note">Oct 2026 · tap the plan to zoom</span>
+      <a class="bfp__pdf" href="https://thebeaumontstudios.com/wp-content/themes/blocksy-child/images/floor-plans/beaumont-b1-gallery-floor-plans-2026.pdf" download>Download PDF</a>
+    </div>
+  </div>
+    <div class="bfp__panel bfp__panel--tall" role="tabpanel" id="bfp961-p-gallery-boutique" aria-labelledby="bfp961-t-gallery-boutique" hidden>
+    <a class="bfp__plan" href="https://thebeaumontstudios.com/wp-content/themes/blocksy-child/images/floor-plans/gallery-boutique.webp" target="_blank" rel="noopener" aria-label="Gallery + Boutique floor plan, full size (opens in a new tab)">
+      <img src="https://thebeaumontstudios.com/wp-content/themes/blocksy-child/images/floor-plans/gallery-boutique-900.webp" srcset="https://thebeaumontstudios.com/wp-content/themes/blocksy-child/images/floor-plans/gallery-boutique-900.webp 900w, https://thebeaumontstudios.com/wp-content/themes/blocksy-child/images/floor-plans/gallery-boutique.webp 1591w" sizes="(max-width: 1060px) 100vw, 1000px" width="900" height="1018" alt="Floor plan of the B1 Gallery together with the Boutique: 1,069 square feet in all, with an entrance to the Boutique from 5th Avenue." loading="lazy" decoding="async">
+    </a>
+    <div class="bfp__actions">
+      <span class="bfp__note">Oct 2026 · tap the plan to zoom</span>
+      <a class="bfp__pdf" href="https://thebeaumontstudios.com/wp-content/themes/blocksy-child/images/floor-plans/beaumont-b1-gallery-floor-plans-2026.pdf" download>Download PDF</a>
+    </div>
+  </div>
+  </section>
+
+<script>
+(() => {
+  const root = document.getElementById('bfp961-h').closest('.bfp');
+  const tabs = [...root.querySelectorAll('[role="tab"]')];
+  const show = (tab, focus) => {
+    tabs.forEach(t => {
+      const on = t === tab;
+      t.setAttribute('aria-selected', on ? 'true' : 'false');
+      t.tabIndex = on ? 0 : -1;
+      document.getElementById(t.getAttribute('aria-controls')).hidden = !on;
+    });
+    if (focus) tab.focus();
+  };
+  tabs.forEach((t, i) => {
+    t.addEventListener('click', () => show(t));
+    t.addEventListener('keydown', e => {
+      const step = { ArrowRight: 1, ArrowLeft: -1 }[e.key];
+      if (step) { e.preventDefault(); show(tabs[(i + step + tabs.length) % tabs.length], true); }
+      if (e.key === 'Home') { e.preventDefault(); show(tabs[0], true); }
+      if (e.key === 'End') { e.preventDefault(); show(tabs[tabs.length - 1], true); }
+    });
+  });
+  root.classList.add('is-ready');
+})();
+</script>
+  
+<!-- ENQUIRY FORM -->
+<section class="vp-form" id="enquiry" data-reveal>
+  <div class="vp-form__header">
+    <div class="vp-form__eyebrow">// Get a Quote</div>
+    <h2>TELL US ABOUT YOUR <span>EVENT</span></h2>
+    <p>Tell us what you're planning and we'll put together a custom quote. No obligation, just a conversation.</p>
+  </div>
+  <div class="vp-form__wrap">
+    
+                <div class='gf_browser_gecko gform_wrapper gform-theme gform-theme--foundation gform-theme--framework gform-theme--orbital' data-form-theme='orbital' data-form-index='0' id='gform_wrapper_78' style='display:none'><style>#gform_wrapper_78[data-form-index="0"].gform-theme,[data-parent-form="78_0"]{--gf-color-primary: #204ce5;--gf-color-primary-rgb: 32, 76, 229;--gf-color-primary-contrast: #fff;--gf-color-primary-contrast-rgb: 255, 255, 255;--gf-color-primary-darker: #001AB3;--gf-color-primary-lighter: #527EFF;--gf-color-secondary: #fff;--gf-color-secondary-rgb: 255, 255, 255;--gf-color-secondary-contrast: #112337;--gf-color-secondary-contrast-rgb: 17, 35, 55;--gf-color-secondary-darker: #F5F5F5;--gf-color-secondary-lighter: #FFFFFF;--gf-color-out-ctrl-light: rgba(17, 35, 55, 0.1);--gf-color-out-ctrl-light-rgb: 17, 35, 55;--gf-color-out-ctrl-light-darker: rgba(104, 110, 119, 0.35);--gf-color-out-ctrl-light-lighter: #F5F5F5;--gf-color-out-ctrl-dark: #585e6a;--gf-color-out-ctrl-dark-rgb: 88, 94, 106;--gf-color-out-ctrl-dark-darker: #112337;--gf-color-out-ctrl-dark-lighter: rgba(17, 35, 55, 0.65);--gf-color-in-ctrl: #fff;--gf-color-in-ctrl-rgb: 255, 255, 255;--gf-color-in-ctrl-contrast: #112337;--gf-color-in-ctrl-contrast-rgb: 17, 35, 55;--gf-color-in-ctrl-darker: #F5F5F5;--gf-color-in-ctrl-lighter: #FFFFFF;--gf-color-in-ctrl-primary: #204ce5;--gf-color-in-ctrl-primary-rgb: 32, 76, 229;--gf-color-in-ctrl-primary-contrast: #fff;--gf-color-in-ctrl-primary-contrast-rgb: 255, 255, 255;--gf-color-in-ctrl-primary-darker: #001AB3;--gf-color-in-ctrl-primary-lighter: #527EFF;--gf-color-in-ctrl-light: rgba(17, 35, 55, 0.1);--gf-color-in-ctrl-light-rgb: 17, 35, 55;--gf-color-in-ctrl-light-darker: rgba(104, 110, 119, 0.35);--gf-color-in-ctrl-light-lighter: #F5F5F5;--gf-color-in-ctrl-dark: #585e6a;--gf-color-in-ctrl-dark-rgb: 88, 94, 106;--gf-color-in-ctrl-dark-darker: #112337;--gf-color-in-ctrl-dark-lighter: rgba(17, 35, 55, 0.65);--gf-radius: 3px;--gf-font-size-secondary: 14px;--gf-font-size-tertiary: 13px;--gf-icon-ctrl-number: url("data:image/svg+xml,%3Csvg width='8' height='14' viewBox='0 0 8 14' fill='none' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath fill-rule='evenodd' clip-rule='evenodd' d='M4 0C4.26522 5.96046e-08 4.51957 0.105357 4.70711 0.292893L7.70711 3.29289C8.09763 3.68342 8.09763 4.31658 7.70711 4.70711C7.31658 5.09763 6.68342 5.09763 6.29289 4.70711L4 2.41421L1.70711 4.70711C1.31658 5.09763 0.683417 5.09763 0.292893 4.70711C-0.0976311 4.31658 -0.097631 3.68342 0.292893 3.29289L3.29289 0.292893C3.48043 0.105357 3.73478 0 4 0ZM0.292893 9.29289C0.683417 8.90237 1.31658 8.90237 1.70711 9.29289L4 11.5858L6.29289 9.29289C6.68342 8.90237 7.31658 8.90237 7.70711 9.29289C8.09763 9.68342 8.09763 10.3166 7.70711 10.7071L4.70711 13.7071C4.31658 14.0976 3.68342 14.0976 3.29289 13.7071L0.292893 10.7071C-0.0976311 10.3166 -0.0976311 9.68342 0.292893 9.29289Z' fill='rgba(17, 35, 55, 0.65)'/%3E%3C/svg%3E");--gf-icon-ctrl-select: url("data:image/svg+xml,%3Csvg width='10' height='6' viewBox='0 0 10 6' fill='none' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath fill-rule='evenodd' clip-rule='evenodd' d='M0.292893 0.292893C0.683417 -0.097631 1.31658 -0.097631 1.70711 0.292893L5 3.58579L8.29289 0.292893C8.68342 -0.0976311 9.31658 -0.0976311 9.70711 0.292893C10.0976 0.683417 10.0976 1.31658 9.70711 1.70711L5.70711 5.70711C5.31658 6.09763 4.68342 6.09763 4.29289 5.70711L0.292893 1.70711C-0.0976311 1.31658 -0.0976311 0.683418 0.292893 0.292893Z' fill='rgba(17, 35, 55, 0.65)'/%3E%3C/svg%3E");--gf-icon-ctrl-search: url("data:image/svg+xml,%3Csvg width='640' height='640' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='M256 128c-70.692 0-128 57.308-128 128 0 70.691 57.308 128 128 128 70.691 0 128-57.309 128-128 0-70.692-57.309-128-128-128zM64 256c0-106.039 85.961-192 192-192s192 85.961 192 192c0 41.466-13.146 79.863-35.498 111.248l154.125 154.125c12.496 12.496 12.496 32.758 0 45.254s-32.758 12.496-45.254 0L367.248 412.502C335.862 434.854 297.467 448 256 448c-106.039 0-192-85.962-192-192z' fill='rgba(17, 35, 55, 0.65)'/%3E%3C/svg%3E");--gf-label-space-y-secondary: var(--gf-label-space-y-md-secondary);--gf-ctrl-border-color: #686e77;--gf-ctrl-size: var(--gf-ctrl-size-md);--gf-ctrl-label-color-primary: #112337;--gf-ctrl-label-color-secondary: #112337;--gf-ctrl-choice-size: var(--gf-ctrl-choice-size-md);--gf-ctrl-checkbox-check-size: var(--gf-ctrl-checkbox-check-size-md);--gf-ctrl-radio-check-size: var(--gf-ctrl-radio-check-size-md);--gf-ctrl-btn-font-size: var(--gf-ctrl-btn-font-size-md);--gf-ctrl-btn-padding-x: var(--gf-ctrl-btn-padding-x-md);--gf-ctrl-btn-size: var(--gf-ctrl-btn-size-md);--gf-ctrl-btn-border-color-secondary: #686e77;--gf-ctrl-file-btn-bg-color-hover: #EBEBEB;--gf-field-img-choice-size: var(--gf-field-img-choice-size-md);--gf-field-img-choice-card-space: var(--gf-field-img-choice-card-space-md);--gf-field-img-choice-check-ind-size: var(--gf-field-img-choice-check-ind-size-md);--gf-field-img-choice-check-ind-icon-size: var(--gf-field-img-choice-check-ind-icon-size-md);--gf-field-pg-steps-number-color: rgba(17, 35, 55, 0.8);}</style><div id='gf_78' class='gform_anchor' tabindex='-1'></div><form method='post' enctype='multipart/form-data' target='gform_ajax_frame_78' id='gform_78'  action='/venue-pricing/#gf_78' data-formid='78' novalidate data-clarity-mask="true">
+                        <div class='gform-body gform_body'><div id='gform_fields_78' class='gform_fields top_label form_sublabel_above description_below validation_below'><div id="field_78_7" class="gfield gfield--type-section gsection field_sublabel_above gfield--no-description field_description_below field_validation_below gfield_visibility_visible"  ><h3 class="gsection_title">About You</h3></div><fieldset id="field_78_1" class="gfield gfield--type-name gfield_contains_required field_sublabel_above gfield--no-description field_description_below field_validation_below gfield_visibility_visible"  ><legend class='gfield_label gform-field-label gfield_label_before_complex' >Your Name<span class="gfield_required"><span class="gfield_required gfield_required_text">(Required)</span></span></legend><div class='ginput_complex ginput_container ginput_container--name no_prefix has_first_name no_middle_name has_last_name no_suffix gf_name_has_2 ginput_container_name gform-grid-row' id='input_78_1'>
+                            
+                            <span id='input_78_1_3_container' class='name_first gform-grid-col gform-grid-col--size-auto' >
+                                                    <label for='input_78_1_3' class='gform-field-label gform-field-label--type-sub '>First</label>
+                                                    <input type='text' name='input_1.3' id='input_78_1_3' value=''   aria-required='true'    autocomplete="given-name" />
+                                                </span>
+                            
+                            <span id='input_78_1_6_container' class='name_last gform-grid-col gform-grid-col--size-auto' >
+                                                            <label for='input_78_1_6' class='gform-field-label gform-field-label--type-sub '>Last</label>
+                                                            <input type='text' name='input_1.6' id='input_78_1_6' value=''   aria-required='true'    autocomplete="family-name" />
+                                                        </span>
+                            
+                        </div></fieldset><div id="field_78_16" class="gfield gfield--type-text gfield--width-full field_sublabel_above gfield--has-description field_description_below field_validation_below gfield_visibility_visible"  ><label class='gfield_label gform-field-label' for='input_78_16'>Company/Organization</label><div class='ginput_container ginput_container_text'><input name='input_16' id='input_78_16' type='text' value='' class='large'  aria-describedby="gfield_description_78_16"    aria-invalid="false"   /></div><div class='gfield_description' id='gfield_description_78_16'>Please enter the name of the company/organization hosting the event.  If there isn't one, you can just leave this blank</div></div><div id="field_78_10" class="gfield gfield--type-section gsection field_sublabel_above gfield--has-description field_description_below field_validation_below gfield_visibility_visible"  ><h3 class="gsection_title">How Can We Reach You?</h3><div class='gsection_description' id='gfield_description_78_10'>We would love to chat with you. How can we get in touch?</div></div><fieldset id="field_78_2" class="gfield gfield--type-email gfield_contains_required field_sublabel_above gfield--no-description field_description_below field_validation_below gfield_visibility_visible"  ><legend class='gfield_label gform-field-label gfield_label_before_complex' >Your Email Address<span class="gfield_required"><span class="gfield_required gfield_required_text">(Required)</span></span></legend><div class='ginput_complex ginput_container ginput_container_email gform-grid-row' id='input_78_2_container'>
+                                <span id='input_78_2_1_container' class='ginput_left gform-grid-col gform-grid-col--size-auto'>
+                                    <label for='input_78_2' class='gform-field-label gform-field-label--type-sub '>Enter Email</label>
+                                    <input class='' type='email' name='input_2' id='input_78_2' value=''    aria-required="true" aria-invalid="false"  autocomplete="email"/>
+                                </span>
+                                <span id='input_78_2_2_container' class='ginput_right gform-grid-col gform-grid-col--size-auto'>
+                                    <label for='input_78_2_2' class='gform-field-label gform-field-label--type-sub '>Confirm Email</label>
+                                    <input class='' type='email' name='input_2_2' id='input_78_2_2' value=''    aria-required="true" aria-invalid="false"  autocomplete="email"/>
+                                </span>
+                                <div class='gf_clear gf_clear_complex'></div>
+                            </div></fieldset><div id="field_78_5" class="gfield gfield--type-phone gfield_contains_required field_sublabel_above gfield--no-description field_description_below field_validation_below gfield_visibility_visible"  ><label class='gfield_label gform-field-label' for='input_78_5'>Your Phone<span class="gfield_required"><span class="gfield_required gfield_required_text">(Required)</span></span></label><div class='ginput_container ginput_container_phone'><input name='input_5' id='input_78_5' type='tel' value='' class='medium'   aria-required="true" aria-invalid="false"  autocomplete="tel" /></div></div><div id="field_78_8" class="gfield gfield--type-section gsection field_sublabel_above gfield--has-description field_description_below field_validation_below gfield_visibility_visible"  ><h3 class="gsection_title">About your event</h3><div class='gsection_description' id='gfield_description_78_8'>Please provide us with some basic details about the event you plan to host</div></div><div id="field_78_17" class="gfield gfield--type-select gfield--width-full gfield_contains_required field_sublabel_above gfield--no-description field_description_below field_validation_below gfield_visibility_visible"  ><label class='gfield_label gform-field-label' for='input_78_17'>What type of event are you looking to host?<span class="gfield_required"><span class="gfield_required gfield_required_text">(Required)</span></span></label><div class='ginput_container ginput_container_select'><select name='input_17' id='input_78_17' class='large gfield_select'    aria-required="true" aria-invalid="false" ><option value='Private event (Wedding/Birthday/Anniversary etc.)' >Private event (Wedding/Birthday/Anniversary etc.)</option><option value='Class/Workshop (Yoga/Meditation/Dance classes etc.)' >Class/Workshop (Yoga/Meditation/Dance classes etc.)</option><option value='Corporate event (Industry Events/Meeting/Seminars etc.)' >Corporate event (Industry Events/Meeting/Seminars etc.)</option><option value='DJ Event / Music Concert' >DJ Event / Music Concert</option><option value='Comedy/Theatre' >Comedy/Theatre</option><option value='Art/Gallery Showcase' >Art/Gallery Showcase</option><option value='Other' >Other</option></select></div></div><fieldset id="field_78_18" class="gfield gfield--type-radio gfield--type-choice gfield--width-full gfield_contains_required field_sublabel_above gfield--has-description field_description_below field_validation_below gfield_visibility_visible"  ><legend class='gfield_label gform-field-label' >Do you have a specific date in mind?<span class="gfield_required"><span class="gfield_required gfield_required_text">(Required)</span></span></legend><div class='ginput_container ginput_container_radio'><div class='gfield_radio' id='input_78_18'>
+			<div class='gchoice gchoice_78_18_0'>
+					<input class='gfield-choice-input' name='input_18' type='radio' value='Yes'  id='choice_78_18_0' onchange='gformToggleRadioOther( this )' aria-describedby="gfield_description_78_18"   />
+					<label for='choice_78_18_0' id='label_78_18_0' class='gform-field-label gform-field-label--type-inline'>Yes</label>
+			</div>
+			<div class='gchoice gchoice_78_18_1'>
+					<input class='gfield-choice-input' name='input_18' type='radio' value='No'  id='choice_78_18_1' onchange='gformToggleRadioOther( this )'    />
+					<label for='choice_78_18_1' id='label_78_18_1' class='gform-field-label gform-field-label--type-inline'>No</label>
+			</div></div></div><div class='gfield_description' id='gfield_description_78_18'>If you don't have a specific date in mind, please include some date options (or a rough idea) in the event description below</div></fieldset><fieldset id="field_78_19" class="gfield gfield--type-date gfield--input-type-datedropdown gfield--width-full field_sublabel_above gfield--no-description field_description_below field_validation_below gfield_visibility_visible"  ><legend class='gfield_label gform-field-label' >What is the date of your event?</legend><div id='input_78_19' class='ginput_container ginput_complex gform-grid-row'><div class='gfield_date_dropdown_month ginput_container ginput_container_date gform-grid-col' id='input_78_19_1_container'><label for='input_78_19_1' class='gform-field-label gform-field-label--type-sub hidden_sub_label screen-reader-text'>Month</label><select name='input_19[]' id='input_78_19_1'   aria-required='false'  ><option value=''>Month</option><option value='1' >1</option><option value='2' >2</option><option value='3' >3</option><option value='4' >4</option><option value='5' >5</option><option value='6' >6</option><option value='7' >7</option><option value='8' >8</option><option value='9' >9</option><option value='10' >10</option><option value='11' >11</option><option value='12' >12</option></select></div><div class='gfield_date_dropdown_day ginput_container ginput_container_date gform-grid-col' id='input_78_19_2_container'><label for='input_78_19_2' class='gform-field-label gform-field-label--type-sub hidden_sub_label screen-reader-text'>Day</label><select name='input_19[]' id='input_78_19_2'   aria-required='false'  ><option value=''>Day</option><option value='1' >1</option><option value='2' >2</option><option value='3' >3</option><option value='4' >4</option><option value='5' >5</option><option value='6' >6</option><option value='7' >7</option><option value='8' >8</option><option value='9' >9</option><option value='10' >10</option><option value='11' >11</option><option value='12' >12</option><option value='13' >13</option><option value='14' >14</option><option value='15' >15</option><option value='16' >16</option><option value='17' >17</option><option value='18' >18</option><option value='19' >19</option><option value='20' >20</option><option value='21' >21</option><option value='22' >22</option><option value='23' >23</option><option value='24' >24</option><option value='25' >25</option><option value='26' >26</option><option value='27' >27</option><option value='28' >28</option><option value='29' >29</option><option value='30' >30</option><option value='31' >31</option></select></div><div class='gfield_date_dropdown_year ginput_container ginput_container_date gform-grid-col' id='input_78_19_3_container'><label for='input_78_19_3' class='gform-field-label gform-field-label--type-sub hidden_sub_label screen-reader-text'>Year</label><select name='input_19[]' id='input_78_19_3'   aria-required='false'  ><option value=''>Year</option><option value='2028' >2028</option><option value='2027' >2027</option><option value='2026' >2026</option></select></div></div></fieldset><div id="field_78_20" class="gfield gfield--type-number gfield--width-full gfield_contains_required field_sublabel_above gfield--has-description field_description_below field_validation_below gfield_visibility_visible"  ><label class='gfield_label gform-field-label' for='input_78_20'>Event Rental Budget<span class="gfield_required"><span class="gfield_required gfield_required_text">(Required)</span></span></label><div class='ginput_container ginput_container_number'><input name='input_20' id='input_78_20' type='text' step='any'   value='' class='large'     aria-required="true" aria-invalid="false" aria-describedby="gfield_description_78_20" /></div><div class='gfield_description' id='gfield_description_78_20'>If you have a rental budget in mind, please enter it here.  If not you can leave this blank</div></div><div id="field_78_24" class="gfield gfield--type-text gfield--width-full gfield_contains_required field_sublabel_above gfield--has-description field_description_below field_validation_below gfield_visibility_visible"  ><label class='gfield_label gform-field-label' for='input_78_24'>Expected Attendance<span class="gfield_required"><span class="gfield_required gfield_required_text">(Required)</span></span></label><div class='ginput_container ginput_container_text'><input name='input_24' id='input_78_24' type='text' value='' class='large'  aria-describedby="gfield_description_78_24"   aria-required="true" aria-invalid="false"   /></div><div class='gfield_description' id='gfield_description_78_24'>You can provide an exact number or range</div></div><div id="field_78_3" class="gfield gfield--type-textarea gfield_contains_required field_sublabel_above gfield--has-description field_description_below field_validation_below gfield_visibility_visible"  ><label class='gfield_label gform-field-label' for='input_78_3'>Provide a brief description of your event<span class="gfield_required"><span class="gfield_required gfield_required_text">(Required)</span></span></label><div class='ginput_container ginput_container_textarea'><textarea name='input_3' id='input_78_3' class='textarea medium'  aria-describedby="gfield_description_78_3"   aria-required="true" aria-invalid="false"   rows='10' cols='50'></textarea></div><div class='gfield_description' id='gfield_description_78_3'>Please include any details that you can, including a description of the event itself, event times (if you are unsure as to an exact date), required space, approximate attendance, whether you will be bringing in catering, and any equipment and tech requirements (tables/chairs/mics/projectors etc.)</div></div><fieldset id="field_78_21" class="gfield gfield--type-radio gfield--type-choice gfield--width-full gfield_contains_required field_sublabel_above gfield--no-description field_description_below field_validation_below gfield_visibility_visible"  ><legend class='gfield_label gform-field-label' >Would you like to be added to our mailing list for upcoming events and offers?<span class="gfield_required"><span class="gfield_required gfield_required_text">(Required)</span></span></legend><div class='ginput_container ginput_container_radio'><div class='gfield_radio' id='input_78_21'>
+			<div class='gchoice gchoice_78_21_0'>
+					<input class='gfield-choice-input' name='input_21' type='radio' value='Yes'  id='choice_78_21_0' onchange='gformToggleRadioOther( this )'    />
+					<label for='choice_78_21_0' id='label_78_21_0' class='gform-field-label gform-field-label--type-inline'>Yes</label>
+			</div>
+			<div class='gchoice gchoice_78_21_1'>
+					<input class='gfield-choice-input' name='input_21' type='radio' value='No'  id='choice_78_21_1' onchange='gformToggleRadioOther( this )'    />
+					<label for='choice_78_21_1' id='label_78_21_1' class='gform-field-label gform-field-label--type-inline'>No</label>
+			</div></div></div></fieldset><div id="field_78_22" class="gfield gfield--type-captcha gfield--width-full field_sublabel_above gfield--no-description field_description_below field_validation_below gfield_visibility_visible"  ><label class='gfield_label gform-field-label' for='input_78_22'>CAPTCHA</label><div id='input_78_22' class='ginput_container ginput_recaptcha' data-sitekey='6LfXx8MrAAAAABgl3eliKJB7nGCBDPSdzvBi2GbS'  data-theme='light' data-tabindex='-1' data-size='invisible' data-badge='bottomright'></div></div><div id="field_78_25" class="gfield gfield--type-hidden bmt-track-click gform_hidden field_sublabel_above gfield--no-description field_description_below field_validation_below gfield_visibility_visible"  ><div class='ginput_container ginput_container_text'><input name='input_25' id='input_78_25' type='hidden' class='gform_hidden'  aria-invalid="false" value='' /></div></div><div id="field_78_26" class="gfield gfield--type-hidden bmt-track-campaign gform_hidden field_sublabel_above gfield--no-description field_description_below field_validation_below gfield_visibility_visible"  ><div class='ginput_container ginput_container_text'><input name='input_26' id='input_78_26' type='hidden' class='gform_hidden'  aria-invalid="false" value='' /></div></div><div id="field_78_27" class="gfield gfield--type-hidden bmt-track-source gform_hidden field_sublabel_above gfield--no-description field_description_below field_validation_below gfield_visibility_visible"  ><div class='ginput_container ginput_container_text'><input name='input_27' id='input_78_27' type='hidden' class='gform_hidden'  aria-invalid="false" value='' /></div></div><div id="field_78_28" class="gfield gfield--type-hidden bmt-track-landing gform_hidden field_sublabel_above gfield--no-description field_description_below field_validation_below gfield_visibility_visible"  ><div class='ginput_container ginput_container_text'><input name='input_28' id='input_78_28' type='hidden' class='gform_hidden'  aria-invalid="false" value='' /></div></div><div id="field_78_29" class="gfield gfield--type-hidden bmt-track-referrer gform_hidden field_sublabel_above gfield--no-description field_description_below field_validation_below gfield_visibility_visible"  ><div class='ginput_container ginput_container_text'><input name='input_29' id='input_78_29' type='hidden' class='gform_hidden'  aria-invalid="false" value='' /></div></div><div id="field_78_30" class="gfield gfield--type-hidden bmt-track-arrived gform_hidden field_sublabel_above gfield--no-description field_description_below field_validation_below gfield_visibility_visible"  ><div class='ginput_container ginput_container_text'><input name='input_30' id='input_78_30' type='hidden' class='gform_hidden'  aria-invalid="false" value='' /></div></div></div></div>
+        <div class='gform-footer gform_footer top_label'> <input type='submit' id='gform_submit_button_78' class='gform_button button' onclick='gform.submission.handleButtonClick(this);' data-submission-type='submit' value='Submit'  /> <input type='hidden' name='gform_ajax' value='form_id=78&amp;title=&amp;description=&amp;tabindex=0&amp;theme=orbital&amp;styles=[]&amp;hash=9f76e7e9b32df45f462ea73be276d20f' />
+            <input type='hidden' class='gform_hidden' name='gform_submission_method' data-js='gform_submission_method_78' value='iframe' />
+            <input type='hidden' class='gform_hidden' name='gform_theme' data-js='gform_theme_78' id='gform_theme_78' value='orbital' />
+            <input type='hidden' class='gform_hidden' name='gform_style_settings' data-js='gform_style_settings_78' id='gform_style_settings_78' value='[]' />
+            <input type='hidden' class='gform_hidden' name='is_submit_78' value='1' />
+            <input type='hidden' class='gform_hidden' name='gform_submit' value='78' />
+            
+            <input type='hidden' class='gform_hidden' name='gform_currency' data-currency='CAD' value='jH5fA5srmkecb5SKaSJas5bb2OANiBCuC7Z8hP8lB6v10T2I6QWPMLkulUjwbmKH3rHHw0ffxoC86cs1pw3sUvAwkSjATJV9EpEOmoJEoTqFits=' />
+            <input type='hidden' class='gform_hidden' name='gform_unique_id' value='' />
+            <input type='hidden' class='gform_hidden' name='state_78' value='WyJ7XCIxN1wiOltcIjg4ZWI3NTAwNTcxZDY1YTZiNjRmOWE4OWI5MThjYzhmXCIsXCI1ZDhkN2M2MzA0YmU0NjNhZTRiZTZjZjJiZjIxY2E2MlwiLFwiNzFhZmEwNTYzZTIxMjUzODQyYmJhMzQ5YmFmYmM5NWRcIixcImNjODhiMzZmMzBiYjA3MTIyNGQxN2RkNzUwMjY4ZDljXCIsXCI2MDU1ZTRlY2JhOWZhYzIwYmUzM2VjN2VjZDgzZWMwY1wiLFwiOTAwZDkwZGU2YzEwYzM3MzIxNjM1YTU3Mjc0YTY0MzdcIixcIjk5NDBhMmQxYjhkMmYyOWI4NzMzMDZjMzg4NTMzNDcxXCJdLFwiMThcIjpbXCI0Njg2YzY5MjYwYTQyNTExNWY3NDc4NzMzNDFkZDc1NVwiLFwiZmQxZjQwNTlmMjE4MGUxODFhMjJkMmQxYWMyMTVmY2ZcIl0sXCIyMVwiOltcIjQ2ODZjNjkyNjBhNDI1MTE1Zjc0Nzg3MzM0MWRkNzU1XCIsXCJmZDFmNDA1OWYyMTgwZTE4MWEyMmQyZDFhYzIxNWZjZlwiXX0iLCJlMWJkYTZiZmMyY2I0ZmJkNjNiMjQ5YWQ4YWY5NGYyYiJd' />
+            <input type='hidden' autocomplete='off' class='gform_hidden' name='gform_target_page_number_78' id='gform_target_page_number_78' value='0' />
+            <input type='hidden' autocomplete='off' class='gform_hidden' name='gform_source_page_number_78' id='gform_source_page_number_78' value='1' />
+            <input type='hidden' name='gform_field_values' value='' />
+            
+        </div>
+                        </form>
+                        </div>
+		                <iframe style='display:none;width:0px;height:0px;' src='about:blank' name='gform_ajax_frame_78' id='gform_ajax_frame_78' title='This iframe contains the logic required to handle Ajax powered Gravity Forms.'></iframe>
+		                <script>
+gform.initializeOnLoaded( function() {gformInitSpinner( 78, 'https://thebeaumontstudios.com/wp-content/plugins/gravityforms/images/spinner.svg', false );jQuery('#gform_ajax_frame_78').on('load',function(){var contents = jQuery(this).contents().find('*').html();var is_postback = contents.indexOf('GF_AJAX_POSTBACK') >= 0;if(!is_postback){return;}var form_content = jQuery(this).contents().find('#gform_wrapper_78');var is_confirmation = jQuery(this).contents().find('#gform_confirmation_wrapper_78').length > 0;var is_redirect = contents.indexOf('gformRedirect(){') >= 0;var is_form = form_content.length > 0 && ! is_redirect && ! is_confirmation;var mt = parseInt(jQuery('html').css('margin-top'), 10) + parseInt(jQuery('body').css('margin-top'), 10) + 100;if(is_form){form_content.find('form').css('opacity', 0);jQuery('#gform_wrapper_78').html(form_content.html());if(form_content.hasClass('gform_validation_error')){jQuery('#gform_wrapper_78').addClass('gform_validation_error');} else {jQuery('#gform_wrapper_78').removeClass('gform_validation_error');}setTimeout( function() { /* delay the scroll by 50 milliseconds to fix a bug in chrome */ jQuery(document).scrollTop(jQuery('#gform_wrapper_78').offset().top - mt); }, 50 );if(window['gformInitDatepicker']) {gformInitDatepicker();}if(window['gformInitPriceFields']) {gformInitPriceFields();}var current_page = jQuery('#gform_source_page_number_78').val();gformInitSpinner( 78, 'https://thebeaumontstudios.com/wp-content/plugins/gravityforms/images/spinner.svg', false );jQuery(document).trigger('gform_page_loaded', [78, current_page]);window['gf_submitting_78'] = false;}else if(!is_redirect){var confirmation_content = jQuery(this).contents().find('.GF_AJAX_POSTBACK').html();if(!confirmation_content){confirmation_content = contents;}jQuery('#gform_wrapper_78').replaceWith(confirmation_content);jQuery(document).scrollTop(jQuery('#gf_78').offset().top - mt);jQuery(document).trigger('gform_confirmation_loaded', [78]);window['gf_submitting_78'] = false;wp.a11y.speak(jQuery('#gform_confirmation_message_78').text());}else{jQuery('#gform_78').append(contents);if(window['gformRedirect']) {gformRedirect();}}jQuery(document).trigger("gform_pre_post_render", [{ formId: "78", currentPage: "current_page", abort: function() { this.preventDefault(); } }]);        if (event && event.defaultPrevented) {                return;        }        const gformWrapperDiv = document.getElementById( "gform_wrapper_78" );        if ( gformWrapperDiv ) {            const visibilitySpan = document.createElement( "span" );            visibilitySpan.id = "gform_visibility_test_78";            gformWrapperDiv.insertAdjacentElement( "afterend", visibilitySpan );        }        const visibilityTestDiv = document.getElementById( "gform_visibility_test_78" );        let postRenderFired = false;        function triggerPostRender() {            if ( postRenderFired ) {                return;            }            postRenderFired = true;            gform.core.triggerPostRenderEvents( 78, current_page );            if ( visibilityTestDiv ) {                visibilityTestDiv.parentNode.removeChild( visibilityTestDiv );            }        }        function debounce( func, wait, immediate ) {            var timeout;            return function() {                var context = this, args = arguments;                var later = function() {                    timeout = null;                    if ( !immediate ) func.apply( context, args );                };                var callNow = immediate && !timeout;                clearTimeout( timeout );                timeout = setTimeout( later, wait );                if ( callNow ) func.apply( context, args );            };        }        const debouncedTriggerPostRender = debounce( function() {            triggerPostRender();        }, 200 );        if ( visibilityTestDiv && visibilityTestDiv.offsetParent === null ) {            const observer = new MutationObserver( ( mutations ) => {                mutations.forEach( ( mutation ) => {                    if ( mutation.type === 'attributes' && visibilityTestDiv.offsetParent !== null ) {                        debouncedTriggerPostRender();                        observer.disconnect();                    }                });            });            observer.observe( document.body, {                attributes: true,                childList: false,                subtree: true,                attributeFilter: [ 'style', 'class' ],            });        } else {            triggerPostRender();        }    } );} );
+</script>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<style id="bmt-site-footer-css">
+.ct-footer, #footer { display: none !important; }
+.bmt-footer { font-family: 'DM Sans', sans-serif; -webkit-font-smoothing: antialiased; color: #FFFFFF; text-align: left; }
+.bmt-footer *, .bmt-footer *::before, .bmt-footer *::after { box-sizing: border-box; }
+.bmt-footer p, .bmt-footer ul { margin: 0; padding: 0; }
+.bmt-footer ul { list-style: none; }
+.bmt-footer-main { background: #0A0A0A; padding: 60px clamp(24px, 5vw, 80px) 48px; border-top: 3px solid #00AEEF; }
+.bmt-footer-main-inner { max-width: 1140px; margin: 0 auto; display: grid; grid-template-columns: 1.4fr 1fr 1fr 1fr 1fr; gap: 40px; }
+.bmt-footer-brand strong { font-size: 14px; font-weight: 700; letter-spacing: 0.08em; color: #FFFFFF; display: block; margin-bottom: 4px; }
+.bmt-footer-brand .bmt-tagline { font-family: 'Space Mono', monospace; font-size: 12px; letter-spacing: 0.12em; color: #8A8580; margin-bottom: 16px; }
+.bmt-footer-social { display: flex; flex-wrap: wrap; gap: 8px 16px; margin-bottom: 20px; }
+.bmt-footer-social a { font-family: 'Space Mono', monospace; font-size: 12px; letter-spacing: 0.04em; color: #8A8580; text-decoration: none; transition: color 0.2s; }
+.bmt-footer-social a:hover { color: #00AEEF; }
+.bmt-footer .bmt-footer-newsletter { display: inline-block; font-family: 'Space Mono', monospace; font-size: 12px; letter-spacing: 0.08em; text-transform: uppercase; color: #FFFFFF; background: transparent; border: 2px solid #00AEEF; padding: 10px 20px; text-decoration: none; transition: background 0.2s, color 0.2s; margin-bottom: 20px; cursor: pointer; }
+.bmt-footer .bmt-footer-newsletter:hover { background: #00AEEF; color: #0A0A0A; }
+.bmt-footer-brand .copyright { font-size: 12px; color: rgba(255,255,255,0.55); line-height: 1.6; }
+.bmt-footer .bmt-footer-title { font-family: 'Space Mono', monospace; font-size: 12px; font-weight: 700; letter-spacing: 0.14em; text-transform: uppercase; color: #00AEEF; margin-bottom: 16px; }
+.bmt-footer-col li { margin-bottom: 10px; }
+.bmt-footer-col li a { font-size: 14px; color: rgba(255,255,255,0.6); text-decoration: none; transition: color 0.2s; }
+.bmt-footer-col li a:hover, .bmt-footer-col li a[aria-current="page"] { color: #FFFFFF; }
+.bmt-footer-land { background: #0A0A0A; padding: 40px clamp(24px, 5vw, 80px); text-align: center; border-top: 1px solid rgba(255,255,255,0.06); }
+.bmt-footer-land p { font-size: 14px; font-style: italic; color: rgba(255,255,255,0.55); line-height: 1.7; max-width: 1000px; margin: 0 auto; }
+.bmt-footer-funders { background: #0A0A0A; padding: 32px clamp(24px, 5vw, 80px) 48px; text-align: center; border-top: 1px solid rgba(255,255,255,0.06); }
+.bmt-footer-funders-inner { display: flex; justify-content: center; align-items: center; gap: 48px; flex-wrap: wrap; }
+.bmt-footer-funders-inner a { display: inline-flex; align-items: center; opacity: 0.5; transition: opacity 0.3s; filter: grayscale(100%) invert(1); }
+.bmt-footer-funders-inner a:hover { opacity: 0.9; }
+@media (max-width: 768px) { .bmt-footer-main-inner { grid-template-columns: 1fr 1fr; gap: 32px; } .bmt-footer-brand { grid-column: 1 / -1; } }
+@media (max-width: 480px) { .bmt-footer-main-inner { grid-template-columns: 1fr; } }
+</style>
+<footer class="bmt-footer">
+  <div class="bmt-footer-main">
+    <div class="bmt-footer-main-inner">
+      <div class="bmt-footer-brand">
+        <strong>THE BEAUMONT STUDIOS</strong>
+        <div class="bmt-tagline">GALLERY &middot; VENUE &middot; STUDIOS</div>
+        <div class="bmt-footer-social">
+          <a href="https://www.youtube.com/channel/UCLNfoQghp1DPYPmff6L2NMw" target="_blank" rel="noopener noreferrer">YouTube</a>
+          <a href="https://www.facebook.com/BeaumontStudiosVan/" target="_blank" rel="noopener noreferrer">Facebook</a>
+          <a href="https://www.x.com/thebeaumontyvr" target="_blank" rel="noopener noreferrer">X</a>
+          <a href="https://www.instagram.com/thebeaumontstudios" target="_blank" rel="noopener noreferrer">Instagram</a>
+        </div>
+        <a class="bmt-footer-newsletter" href="https://connect.mailerlite.com/forms/22159/93427400999699837/share">Join Our Mailing List</a>
+        <div class="copyright">&copy; 2026 The Beaumont Studios Artist Society.<br>326 West 5th Ave, Vancouver, BC V5Y 3K4.<br>All rights reserved.</div>
+      </div>
+      <div class="bmt-footer-col"><p class="bmt-footer-title">About Us</p><ul>
+        <li><a href="/beaumont-studios-artist-society/">Our mission and values</a></li><li><a href="/volunteer/">Volunteer</a></li><li><a href="/contribute/">Contribute</a></li><li><a href="/team/">BSAS Board</a></li><li><a href="/contact/">Contact Us</a></li><li><a href="/privacy-policy/">Privacy Policy</a></li><li><a href="/terms-of-use/">Terms of Use</a></li>      </ul></div>
+      <div class="bmt-footer-col"><p class="bmt-footer-title">Studios &amp; Venue</p><ul>
+        <li><a href="/tenant-directory/">Resident Artists</a></li><li><a href="/studios-rent/">Studio Rentals</a></li><li><a href="/venue/">Our Venues</a></li><li><a href="/venue/">Rent a venue space</a></li><li><a href="/venue-pricing/" aria-current="page">2026 Rental Pricing</a></li>      </ul></div>
+      <div class="bmt-footer-col"><p class="bmt-footer-title">What We Do</p><ul>
+        <li><a href="/bside-radio/">bside radio</a></li><li><a href="/b1-gallery/">B1 Gallery</a></li><li><a href="/classes-workshops-new/">Workshops</a></li><li><a href="/tours/">Art Tours</a></li><li><a href="/tenant-directory/">Artist Directory</a></li>      </ul></div>
+      <div class="bmt-footer-col"><p class="bmt-footer-title">Useful Links</p><ul>
+        <li><a href="https://www.vancouver.ca" target="_blank" rel="noopener noreferrer">The City of Vancouver</a></li><li><a href="https://www.bcartscouncil.ca" target="_blank" rel="noopener noreferrer">BC Arts Council</a></li><li><a href="https://www.creativebc.com" target="_blank" rel="noopener noreferrer">Creative BC</a></li><li><a href="https://musicbc.org" target="_blank" rel="noopener noreferrer">Music BC</a></li><li><a href="https://www2.gov.bc.ca/gov/content/employment-business/business/liquor-regulation-licensing/liquor-licence-permits/apply-for-liquor-licence-permit/apply-for-liquor-special-event-permit" target="_blank" rel="noopener noreferrer">Special Events Licensing</a></li>      </ul></div>
+    </div>
+  </div>
+  <div class="bmt-footer-land"><p>As an organization, we recognize that the land on which we operate has been home to Indigenous peoples since time immemorial. We acknowledge with respect the history, culture, and traditions of the xʷməθkʷəy̓əm (Musqueam), Sḵwx̱wú7mesh (Squamish), and Sel̓íl̓witulh (Tsleil-Waututh) Nations, who have cared for these lands and waters for generations. We are committed to building a meaningful relationship with these Nations based on mutual respect, trust, and understanding as we strive towards creating a better future together.</p></div>
+  <div class="bmt-footer-funders"><div class="bmt-footer-funders-inner">
+    <a href="https://www.canada.ca/en/canadian-heritage/services/funding.html" target="_blank" rel="noopener noreferrer"><img src="/wp-content/uploads/brizy/imgs/mot_reconnaissance_bil_2_bil_text_wordmark_2-eng-293x78x0x8x293x62x1709359393.jpg" alt="Government of Canada" style="height:40px;width:auto;" width="280" height="59" loading="lazy"></a>
+    <a href="https://www.bcartscouncil.ca" target="_blank" rel="noopener noreferrer"><img src="/wp-content/uploads/brizy/imgs/ArtsCouncil-BCID-lockup-rgb-pos-1-1024x202-1-318x63x0x0x318x48x1709359322.png" alt="BC Arts Council" style="height:32px;width:auto;" width="318" height="48" loading="lazy"></a>
+    <a href="https://www.vancouver.ca" target="_blank" rel="noopener noreferrer"><img src="/wp-content/uploads/brizy/imgs/van-emblem-cmyk-163x63x0x1x163x62x1709359342.jpg" alt="City of Vancouver" style="height:40px;width:auto;" width="163" height="62" loading="lazy"></a>
+  </div></div>
+</footer>
+
+</div>
+
+<script>
+document.addEventListener('DOMContentLoaded', () => {
+  const obs = new IntersectionObserver((entries) => {
+    entries.forEach(e => { if (e.isIntersecting) { e.target.classList.add('is-visible'); obs.unobserve(e.target); } });
+  }, { threshold: 0.15 });
+  document.querySelectorAll('.vp [data-reveal]').forEach(el => obs.observe(el));
+});
+</script>
+
+	</main>
+
+	<footer id="footer" class="ct-footer" data-id="type-1" itemscope="" itemtype="https://schema.org/WPFooter"></footer></div>
+
+<script type="speculationrules">
+{"prefetch":[{"source":"document","where":{"and":[{"href_matches":"/*"},{"not":{"href_matches":["/wp-*.php","/wp-admin/*","/wp-content/uploads/*","/wp-content/*","/wp-content/plugins/*","/wp-content/themes/blocksy-child/*","/wp-content/themes/blocksy/*","/*\\?(.+)"]}},{"not":{"selector_matches":"a[rel~=\"nofollow\"]"}},{"not":{"selector_matches":".no-prefetch, .no-prefetch a"}}]},"eagerness":"conservative"}]}
+</script>
+		<script>
+		( function ( body ) {
+			'use strict';
+			body.className = body.className.replace( /\btribe-no-js\b/, 'tribe-js' );
+		} )( document.body );
+		</script>
+		<script> /* <![CDATA[ */var tribe_l10n_datatables = {"aria":{"sort_ascending":": activate to sort column ascending","sort_descending":": activate to sort column descending"},"length_menu":"Show _MENU_ entries","empty_table":"No data available in table","info":"Showing _START_ to _END_ of _TOTAL_ entries","info_empty":"Showing 0 to 0 of 0 entries","info_filtered":"(filtered from _MAX_ total entries)","zero_records":"No matching records found","search":"Search:","all_selected_text":"All items on this page were selected. ","select_all_link":"Select all pages","clear_selection":"Clear Selection.","pagination":{"all":"All","next":"Next","previous":"Previous"},"select":{"rows":{"0":"","_":": Selected %d rows","1":": Selected 1 row"}},"datepicker":{"dayNames":["Sunday","Monday","Tuesday","Wednesday","Thursday","Friday","Saturday"],"dayNamesShort":["Sun","Mon","Tue","Wed","Thu","Fri","Sat"],"dayNamesMin":["S","M","T","W","T","F","S"],"monthNames":["January","February","March","April","May","June","July","August","September","October","November","December"],"monthNamesShort":["January","February","March","April","May","June","July","August","September","October","November","December"],"monthNamesMin":["Jan","Feb","Mar","Apr","May","Jun","Jul","Aug","Sep","Oct","Nov","Dec"],"nextText":"Next","prevText":"Prev","currentText":"Today","closeText":"Done","today":"Today","clear":"Clear"}};/* ]]> */ </script><script id="ct-scripts-js-extra">
+var ct_localizations = {"ajax_url":"https://thebeaumontstudios.com/wp-admin/admin-ajax.php","public_url":"https://thebeaumontstudios.com/wp-content/themes/blocksy/static/bundle/","rest_url":"https://thebeaumontstudios.com/wp-json/","search_url":"https://thebeaumontstudios.com/search/QUERY_STRING/","show_more_text":"Show more","more_text":"More","search_live_results":"Search results","search_live_no_results":"No results","search_live_no_result":"No results","search_live_one_result":"You got %s result. Please press Tab to select it.","search_live_many_results":"You got %s results. Please press Tab to select one.","search_live_stock_status_texts":{"instock":"In stock","outofstock":"Out of stock"},"clipboard_copied":"Copied!","clipboard_failed":"Failed to Copy","expand_submenu":"Expand dropdown menu","collapse_submenu":"Collapse dropdown menu","dynamic_js_chunks":[{"id":"blocksy_sticky_header","selector":"header [data-sticky]","url":"https://thebeaumontstudios.com/wp-content/plugins/blocksy-companion/static/bundle/sticky.js?ver=2.1.35","version":"2.1.35"}],"dynamic_styles":{"lazy_load":"https://thebeaumontstudios.com/wp-content/themes/blocksy/static/bundle/non-critical-styles.min.css?ver=2.1.35","search_lazy":"https://thebeaumontstudios.com/wp-content/themes/blocksy/static/bundle/non-critical-search-styles.min.css?ver=2.1.35","back_to_top":"https://thebeaumontstudios.com/wp-content/themes/blocksy/static/bundle/back-to-top.min.css?ver=2.1.35"},"dynamic_styles_selectors":[{"selector":".ct-header-cart, #woo-cart-panel","url":"https://thebeaumontstudios.com/wp-content/themes/blocksy/static/bundle/cart-header-element-lazy.min.css?ver=2.1.35"},{"selector":".flexy","url":"https://thebeaumontstudios.com/wp-content/themes/blocksy/static/bundle/flexy.min.css?ver=2.1.35"},{"selector":"#account-modal","url":"https://thebeaumontstudios.com/wp-content/plugins/blocksy-companion/static/bundle/header-account-modal-lazy.min.css?ver=2.1.35"},{"selector":".ct-header-account","url":"https://thebeaumontstudios.com/wp-content/plugins/blocksy-companion/static/bundle/header-account-dropdown-lazy.min.css?ver=2.1.35"}],"login_generic_error_msg":"An unexpected error occurred. Please try again later."};
+//# sourceURL=ct-scripts-js-extra
+</script>
+<script src="https://thebeaumontstudios.com/wp-content/themes/blocksy/static/bundle/main.js?ver=2.1.35" id="ct-scripts-js"></script>
+<script src="https://thebeaumontstudios.com/wp-includes/js/dist/dom-ready.min.js?ver=f77871ff7694fffea381" id="wp-dom-ready-js"></script>
+<script src="https://thebeaumontstudios.com/wp-includes/js/dist/hooks.min.js?ver=dd5603f07f9220ed27f1" id="wp-hooks-js"></script>
+<script src="https://thebeaumontstudios.com/wp-includes/js/dist/i18n.min.js?ver=c26c3dc7bed366793375" id="wp-i18n-js"></script>
+<script id="wp-i18n-js-after">
+wp.i18n.setLocaleData( { 'text direction\u0004ltr': [ 'ltr' ] } );
+//# sourceURL=wp-i18n-js-after
+</script>
+<script src="https://thebeaumontstudios.com/wp-includes/js/dist/a11y.min.js?ver=cb460b4676c94bd228ed" id="wp-a11y-js"></script>
+<script src="https://thebeaumontstudios.com/wp-includes/js/jquery/jquery.min.js?ver=3.7.1" id="jquery-core-js"></script>
+<script src="https://thebeaumontstudios.com/wp-includes/js/jquery/jquery-migrate.min.js?ver=3.4.1" id="jquery-migrate-js"></script>
+<script defer='defer' src="https://thebeaumontstudios.com/wp-content/plugins/gravityforms/js/jquery.json.min.js?ver=2.9.30" id="gform_json-js"></script>
+<script id="gform_gravityforms-js-extra">
+var gform_i18n = {"datepicker":{"days":{"monday":"Mo","tuesday":"Tu","wednesday":"We","thursday":"Th","friday":"Fr","saturday":"Sa","sunday":"Su"},"months":{"january":"January","february":"February","march":"March","april":"April","may":"May","june":"June","july":"July","august":"August","september":"September","october":"October","november":"November","december":"December"},"firstDay":1,"iconText":"Select date"}};
+var gf_legacy_multi = [];
+var gform_gravityforms = {"strings":{"invalid_file_extension":"This type of file is not allowed. Must be one of the following:","delete_file":"Delete this file","in_progress":"in progress","file_exceeds_limit":"File exceeds size limit","illegal_extension":"This type of file is not allowed.","max_reached":"Maximum number of files reached","unknown_error":"There was a problem while saving the file on the server","currently_uploading":"Please wait for the uploading to complete","cancel":"Cancel","cancel_upload":"Cancel this upload","cancelled":"Cancelled","error":"Error","message":"Message"},"vars":{"images_url":"https://thebeaumontstudios.com/wp-content/plugins/gravityforms/images"}};
+var gf_global = {"gf_currency_config":{"name":"Canadian Dollar","symbol_left":"$","symbol_right":"CAD","symbol_padding":" ","thousand_separator":",","decimal_separator":".","decimals":2,"code":"CAD"},"base_url":"https://thebeaumontstudios.com/wp-content/plugins/gravityforms","number_formats":[],"spinnerUrl":"https://thebeaumontstudios.com/wp-content/plugins/gravityforms/images/spinner.svg","version_hash":"d036acf0f863014a29ead4bdda2fa1e4","strings":{"newRowAdded":"New row added.","rowRemoved":"Row removed","formSaved":"The form has been saved.  The content contains the link to return and complete the form."}};
+//# sourceURL=gform_gravityforms-js-extra
+</script>
+<script defer='defer' src="https://thebeaumontstudios.com/wp-content/plugins/gravityforms/js/gravityforms.min.js?ver=2.9.30" id="gform_gravityforms-js"></script>
+<script id="gform_conditional_logic-js-extra">
+var gf_legacy = {"is_legacy":""};
+//# sourceURL=gform_conditional_logic-js-extra
+</script>
+<script defer='defer' src="https://thebeaumontstudios.com/wp-content/plugins/gravityforms/js/conditional_logic.min.js?ver=2.9.30" id="gform_conditional_logic-js"></script>
+<script defer='defer' src="https://www.google.com/recaptcha/api.js?hl=en&amp;ver=6.9.4#038;render=explicit" id="gform_recaptcha-js"></script>
+<script defer='defer' src="https://thebeaumontstudios.com/wp-content/plugins/gravityforms/js/jquery.maskedinput.min.js?ver=2.9.30" id="gform_masked_input-js"></script>
+<script defer='defer' src="https://thebeaumontstudios.com/wp-content/plugins/gravityforms/js/placeholders.jquery.min.js?ver=2.9.30" id="gform_placeholder-js"></script>
+<script defer='defer' src="https://thebeaumontstudios.com/wp-content/plugins/gravityforms/assets/js/dist/utils.min.js?ver=3f278756f0a3032bed328ff6a9f6c01d" id="gform_gravityforms_utils-js"></script>
+<script defer='defer' src="https://thebeaumontstudios.com/wp-content/plugins/gravityforms/assets/js/dist/vendor-theme.min.js?ver=4f8b3915c1c1e1a6800825abd64b03cb" id="gform_gravityforms_theme_vendors-js"></script>
+<script id="gform_gravityforms_theme-js-extra">
+var gform_theme_config = {"common":{"form":{"honeypot":{"version_hash":"d036acf0f863014a29ead4bdda2fa1e4"},"ajax":{"ajaxurl":"https://thebeaumontstudios.com/wp-admin/admin-ajax.php","ajax_submission_nonce":"9b07374504","i18n":{"step_announcement":"Step %1$s of %2$s, %3$s","unknown_error":"There was an unknown error processing your request. Please try again."}}}},"hmr_dev":"","public_path":"https://thebeaumontstudios.com/wp-content/plugins/gravityforms/assets/js/dist/","config_nonce":"9f2b87320a"};
+//# sourceURL=gform_gravityforms_theme-js-extra
+</script>
+<script defer='defer' src="https://thebeaumontstudios.com/wp-content/plugins/gravityforms/assets/js/dist/scripts-theme.min.js?ver=4cdd00b8d55dcd30063e139991315d3e" id="gform_gravityforms_theme-js"></script>
+<script>
+(function(){
+  try {
+    var KEY = 'bmt_adclick_v1', DAYS = 90, NOW = Date.now();
+    var CLICKS = ['gclid', 'gbraid', 'wbraid'];
+    /* Record field => the parameter name Gravity Forms fills that field from, if any. */
+    var FIELDS = { click: 'gclid', campaign: 'utm_campaign', source: 'utm_source', landing: '', referrer: '', arrived: '' };
+    var q = new URLSearchParams(window.location.search);
+
+    function cut(v, n){ return String(v == null ? '' : v).trim().slice(0, n); }
+    function arg(k, n){ return cut(q.get(k), n || 200); }
+    function pad(n){ return (n < 10 ? '0' : '') + n; }
+    function stamp(d){   /* local time with its offset, e.g. 2026-11-16T14:05:09-08:00 */
+      var o = -d.getTimezoneOffset(), s = o < 0 ? '-' : '+'; o = Math.abs(o);
+      return d.getFullYear() + '-' + pad(d.getMonth() + 1) + '-' + pad(d.getDate()) + 'T' + pad(d.getHours()) + ':' +
+        pad(d.getMinutes()) + ':' + pad(d.getSeconds()) + s + pad(Math.floor(o / 60)) + ':' + pad(o % 60);
+    }
+    var SECURE = window.location.protocol === 'https:' ? '; Secure' : '';
+    function drop(){
+      try { window.localStorage.removeItem(KEY); } catch (e) {}
+      try { document.cookie = KEY + '=; path=/; max-age=0; SameSite=Lax' + SECURE; } catch (e) {}
+    }
+    function load(){
+      var raw = '', r = null;
+      try { raw = window.localStorage.getItem(KEY) || ''; } catch (e) {}
+      if (!raw) { try { var m = document.cookie.match(/(?:^|;\s*)bmt_adclick_v1=([^;]*)/); raw = m ? decodeURIComponent(m[1]) : ''; } catch (e) {} }
+      if (!raw) return null;
+      try { r = JSON.parse(raw); } catch (e) {}
+      if (!r || typeof r !== 'object' || !(Number(r.expires) > NOW)) { drop(); return null; }
+      return r;
+    }
+    function save(r){
+      var s = JSON.stringify(r);
+      try { window.localStorage.setItem(KEY, s); } catch (e) {}
+      try { document.cookie = KEY + '=' + encodeURIComponent(s) + '; path=/; max-age=' + (DAYS * 86400) + '; SameSite=Lax' + SECURE; } catch (e) {}
+    }
+
+    var tagged = false;
+    q.forEach(function(v, k){ k = String(k).toLowerCase(); if (v && (k.indexOf('utm_') === 0 || CLICKS.indexOf(k) > -1 || k === 'gad_campaignid')) tagged = true; });
+
+    var rec = load(), landing = cut(window.location.pathname + window.location.search, 300);
+    /* A reload, or the form coming back from a failed send on the landing page, is the same visit: keep its record. */
+    if (tagged && !(rec && rec.landing === landing)) {
+      var click = '', ref = '';
+      for (var i = 0; i < CLICKS.length && !click; i++) { if (arg(CLICKS[i])) click = CLICKS[i] + ':' + arg(CLICKS[i]); }
+      try { ref = document.referrer ? new URL(document.referrer).hostname : ''; } catch (e) {}
+      rec = {
+        click: click,
+        campaign: arg('utm_campaign', 150) || arg('gad_campaignid', 150),
+        source: [arg('utm_source', 70), arg('utm_medium', 70)].filter(Boolean).join(' / '),
+        landing: landing,
+        referrer: cut(ref, 120),
+        arrived: stamp(new Date(NOW)),
+        expires: NOW + DAYS * 864e5
+      };
+      save(rec);   /* if storage is blocked, rec still fills this page's form */
+    }
+
+    function fill(){
+      try {
+        if (!rec) return;
+        for (var name in FIELDS) {
+          var els = document.querySelectorAll('.bmt-track-' + name + ' input');
+          for (var j = 0; j < els.length; j++) {
+            var el = els[j], p = FIELDS[name];
+            /* Leave a value Gravity Forms already has, unless it's just its bare copy of this address's tag
+               (ours also says which click code it is, and adds the medium). */
+            if (el.value && !(p && el.value === arg(p))) continue;
+            if (rec[name]) el.value = cut(rec[name], 300);
+          }
+        }
+      } catch (e) {}
+    }
+    function listen(){
+      try { if (window.jQuery) window.jQuery(document).on('gform_post_render', function(e, formId){ if (String(formId) === '78') fill(); }); } catch (e) {}
+    }
+
+    fill();
+    if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', fill);
+    if (window.jQuery) listen(); else document.addEventListener('DOMContentLoaded', listen);
+  } catch (e) {}
+})();
+</script>
+<script>
+(function(){
+  var eventMap = {"78":"venue_rental_enquiry","4":"studio_rental_enquiry"};
+  var internal = {"62":1,"79":1,"82":1};
+  function fireForm(formId){
+    if (internal[String(formId)]) return;
+    if (typeof gtag !== 'function') return;
+    gtag('event', eventMap[String(formId)] || 'form_submit', { form_id: String(formId) });
+  }
+  if (window.jQuery) {
+    jQuery(document).on('gform_confirmation_loaded', function(e, formId){ fireForm(formId); });
+  }
+  document.addEventListener('click', function(e){
+    var a = e.target.closest ? e.target.closest('a[href^="mailto:"]') : null;
+    if (a && typeof gtag === 'function') gtag('event', 'email_link_click', { link_url: a.getAttribute('href') });
+  });
+})();
+</script>
+<script>
+gform.initializeOnLoaded( function() { jQuery(document).on('gform_post_render', function(event, formId, currentPage){if(formId == 78) {gf_global["number_formats"][78] = {"7":{"price":false,"value":false},"1":{"price":false,"value":false},"16":{"price":false,"value":false},"10":{"price":false,"value":false},"2":{"price":false,"value":false},"5":{"price":false,"value":false},"8":{"price":false,"value":false},"17":{"price":false,"value":false},"18":{"price":false,"value":false},"19":{"price":false,"value":false},"20":{"price":false,"value":"currency"},"24":{"price":false,"value":false},"3":{"price":false,"value":false},"21":{"price":false,"value":false},"22":{"price":false,"value":false},"25":{"price":false,"value":false},"26":{"price":false,"value":false},"27":{"price":false,"value":false},"28":{"price":false,"value":false},"29":{"price":false,"value":false},"30":{"price":false,"value":false}};if(window['jQuery']){if(!window['gf_form_conditional_logic'])window['gf_form_conditional_logic'] = new Array();window['gf_form_conditional_logic'][78] = { logic: { 19: {"field":{"enabled":true,"actionType":"show","logicType":"all","rules":[{"fieldId":"18","operator":"is","value":"Yes"}]},"nextButton":null,"section":""} }, dependents: { 19: [19] }, animation: 0, defaults: {"1":{"1.2":"","1.3":"","1.4":"","1.6":"","1.8":""},"2":{"2":"","2.2":""},"19":{"m":"","d":"","y":""}}, fields: {"7":[],"1":[],"16":[],"10":[],"2":[],"5":[],"8":[],"17":[],"18":[19],"19":[],"20":[],"24":[],"3":[],"21":[],"22":[],"25":[],"26":[],"27":[],"28":[],"29":[],"30":[]} }; if(!window['gf_number_format'])window['gf_number_format'] = 'decimal_dot';jQuery(document).ready(function(){gform.utils.trigger({ event: 'gform/conditionalLogic/init/start', native: false, data: { formId: 78, fields: null, isInit: true } });window['gformInitPriceFields']();gf_apply_rules(78, [19], true);jQuery('#gform_wrapper_78').show();jQuery('#gform_wrapper_78 form').css('opacity', '');jQuery(document).trigger('gform_post_conditional_logic', [78, null, true]);gform.utils.trigger({ event: 'gform/conditionalLogic/init/end', native: false, data: { formId: 78, fields: null, isInit: true } });} );} gformInitCurrencyFormatFields('#input_78_20');if(typeof Placeholders != 'undefined'){
+                        Placeholders.enable();
+                    }jQuery('#input_78_5').mask('(999) 999-9999').bind('keypress', function(e){if(e.which == 13){jQuery(this).blur();} } );} } );jQuery(document).on('gform_post_conditional_logic', function(event, formId, fields, isInit){} ) } );
+</script>
+<script>
+gform.initializeOnLoaded( function() {jQuery(document).trigger("gform_pre_post_render", [{ formId: "78", currentPage: "1", abort: function() { this.preventDefault(); } }]);        if (event && event.defaultPrevented) {                return;        }        const gformWrapperDiv = document.getElementById( "gform_wrapper_78" );        if ( gformWrapperDiv ) {            const visibilitySpan = document.createElement( "span" );            visibilitySpan.id = "gform_visibility_test_78";            gformWrapperDiv.insertAdjacentElement( "afterend", visibilitySpan );        }        const visibilityTestDiv = document.getElementById( "gform_visibility_test_78" );        let postRenderFired = false;        function triggerPostRender() {            if ( postRenderFired ) {                return;            }            postRenderFired = true;            gform.core.triggerPostRenderEvents( 78, 1 );            if ( visibilityTestDiv ) {                visibilityTestDiv.parentNode.removeChild( visibilityTestDiv );            }        }        function debounce( func, wait, immediate ) {            var timeout;            return function() {                var context = this, args = arguments;                var later = function() {                    timeout = null;                    if ( !immediate ) func.apply( context, args );                };                var callNow = immediate && !timeout;                clearTimeout( timeout );                timeout = setTimeout( later, wait );                if ( callNow ) func.apply( context, args );            };        }        const debouncedTriggerPostRender = debounce( function() {            triggerPostRender();        }, 200 );        if ( visibilityTestDiv && visibilityTestDiv.offsetParent === null ) {            const observer = new MutationObserver( ( mutations ) => {                mutations.forEach( ( mutation ) => {                    if ( mutation.type === 'attributes' && visibilityTestDiv.offsetParent !== null ) {                        debouncedTriggerPostRender();                        observer.disconnect();                    }                });            });            observer.observe( document.body, {                attributes: true,                childList: false,                subtree: true,                attributeFilter: [ 'style', 'class' ],            });        } else {            triggerPostRender();        }    } );
+</script>
+
+</body>
+</html>
+<!--
+Performance optimized by Redis Object Cache. Learn more: https://wprediscache.com
+
+Retrieved 6723 objects (12 MB) from Redis using Predis (v2.4.0).
+-->
