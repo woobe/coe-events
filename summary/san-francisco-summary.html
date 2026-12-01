@@ -1574,6 +1574,24 @@ catch (error) { /* deliberately silent: every disclosure and every pair still wo
       // hold a name at the floor is admitted rather than hidden behind `+N`.
       var perLane = 9 * 0.88 + 2.0;
       var shown = Math.max(1, Math.min(count, Math.floor((area + 0.5) / perLane)));
+      // A withheld lane is legal only for 3+ cell segments: the day cell's `+N`
+      // badge names those. A 1-2 cell segment has to paint the visible marker,
+      // and a marker needs a lane of its own, so a lane that the height budget
+      // would withhold but that holds a short segment is admitted instead - but
+      // only while the extra lane still leaves the 9 px marker floor. Every bar
+      // then re-measures in the shorter lane and walks the ladder (pair ->
+      // english-only -> marker -> omitted); a bar left in a still-withheld lane
+      // is recorded as `omitted` below, never left with a paint mode whose label
+      // the reader cannot see.
+      for (var wl = shown; wl < count; wl++) {
+        if (area / (wl + 1) < 9) { break; }
+        var shortBars = laneNodes[wl].querySelectorAll(".calv2-bar");
+        for (var sb = 0; sb < shortBars.length; sb++) {
+          var sbStart = parseInt(shortBars[sb].getAttribute("data-column-start"), 10) || 1;
+          var sbEnd = parseInt(shortBars[sb].getAttribute("data-column-end"), 10) || sbStart;
+          if (sbEnd - sbStart + 1 <= 2) { shown = wl + 1; break; }
+        }
+      }
       var lane = area / shown;
       var lines = Math.max(Math.floor(lane / (1.4 * font)),
                            Math.min(2, Math.floor(lane / (1.27 * font))));
@@ -1706,7 +1724,11 @@ catch (error) { /* deliberately silent: every disclosure and every pair still wo
           var marker = '<span class="calv2-marker-glyph"><a class="calv2-bar-marker" href="#calv2-entry-'
             + esc(bar.getAttribute("data-entry") || "") + '" aria-label="' + esc(markerLabel)
             + '">↗</a></span>';
-          var markerSize = Math.max(9, Math.min(14, font));
+          // The glyph is clamped to the lane it paints in: an 11 px arrow in a
+          // 9 px lane is a clipped marker, which is the blank cell this whole
+          // branch exists to prevent. 9 px is the ladder's own floor and the
+          // size the marker's fit proof is measured at.
+          var markerSize = Math.max(9, Math.min(14, font, room - 0.5));
           text.style.fontSize = markerSize + "px";
           text.style.lineHeight = "1";
           text.style.webkitLineClamp = "1";
@@ -1741,6 +1763,40 @@ catch (error) { /* deliberately silent: every disclosure and every pair still wo
           bar.setAttribute("title", labelText(record));
           if (sr) { bar.removeChild(sr); }
         }
+        }
+      }
+      // A lane the height budget still withholds holds only 3+ cell segments
+      // (a lane with a short segment is admitted above). Its bars are hidden by
+      // the lane, so none of them may keep the markup's paint mode: record the
+      // omission the day cells' `+N` badge proves. Without this a painted cell
+      // carried a name mode nobody could see - the Montreal defect at a width
+      // the per-bar loop never reached.
+      for (var hb = shown; hb < count; hb++) {
+        var withheldBars = laneNodes[hb].querySelectorAll(".calv2-bar");
+        for (var hq = 0; hq < withheldBars.length; hq++) {
+          var withheld = withheldBars[hq];
+          if (!withheld.getAttribute("data-name")) { continue; }
+          withheld.setAttribute("data-label-mode", "omitted");
+          withheld.setAttribute("data-label-reason", "lane-overflow");
+          withheld.setAttribute("data-label-anchor",
+            withheld.getAttribute("data-segment-start") || "");
+          withheld.setAttribute("data-fit-size", "0.00");
+          withheld.removeAttribute("data-text");
+          withheld.removeAttribute("data-shrunk");
+          withheld.removeAttribute("data-short");
+          withheld.removeAttribute("data-english-only");
+          withheld.setAttribute("title", labelText({
+            name: withheld.getAttribute("data-name") || "",
+            english: withheld.getAttribute("data-english") || ""
+          }));
+          var withheldText = withheld.querySelector(".calv2-bar-text");
+          if (withheldText) {
+            withheldText.innerHTML = "";
+            withheldText.__html = "";
+            withheldText.removeAttribute("aria-hidden");
+          }
+          var withheldSr = withheld.querySelector(".calv2-bar-sr");
+          if (withheldSr) { withheld.removeChild(withheldSr); }
         }
       }
       // The +N badge counts the entries covering this day that the row hid.
