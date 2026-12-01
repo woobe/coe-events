@@ -1,0 +1,2889 @@
+{
+  "meta": {
+    "generator": "score_venues.py",
+    "schema_version": "2.4",
+    "budget_usd": 5000.0,
+    "target_attendance": 50,
+    "event_date": "2026-12-01",
+    "event_duration_hours": 8,
+    "weights": {
+      "budget_efficiency": 0.2,
+      "capacity_fit": 0.2,
+      "catering_flexibility": 0.15,
+      "recording_suitability": 0.15,
+      "booking_path": 0.1,
+      "evidence_freshness": 0.1,
+      "technical_readiness": 0.05,
+      "event_window_fit": 0.05
+    },
+    "tier_order": [
+      "eligible",
+      "shortlist_ready",
+      "lead"
+    ]
+  },
+  "eligible": [],
+  "shortlist_ready": [
+    {
+      "name": "mindwarehouse — Full Floor Space",
+      "address": "111 NE 1st Street, Floor 8, Miami, FL 33132",
+      "capacity_comfortable": 60,
+      "capacity_basis": "venue_claim",
+      "screen_status": "unknown",
+      "wifi_status": "confirmed",
+      "catering_policy": "outside_allowed",
+      "recording_suitability": "unknown",
+      "estimated_cost_usd": 1400.0,
+      "cost_basis": "estimated_from_rate",
+      "cost_local_amount": 1400.0,
+      "cost_local_currency": "USD",
+      "hourly_rate_usd": 175.0,
+      "estimated_hours": 8,
+      "rate_estimate_note": "Saturday/Sunday rate of $175 per hour x 8 hours for the Full Floor Space; four-hour minimum. Projector is a $25 flat add-on per day; insurance, security and cleaning are excluded.",
+      "hourly_rate_local": 175.0,
+      "rate_currency": "USD",
+      "booking_url": "https://mindwarehouse.com/office-floor-hourly-use",
+      "cost_rate_unit": "hour",
+      "opening_hours": "Saturdays and Sundays 8:30am-6:00pm; weekdays 8:30am-5:30pm, evenings to 8:30pm",
+      "closing_time": "18:00",
+      "max_booking_hours": null,
+      "event_window_status": "allows_to_5",
+      "event_window_evidence": {
+        "url": "https://mindwarehouse.com/office-floor-hourly-use",
+        "title": "Downtown Miami Meeting Space by the Hour — mindwarehouse (fetched 2026-12-01)",
+        "accessed_on": "2026-12-01",
+        "claim": "The page prints 'Saturdays, Sundays (8:30am-6:00pm): $150 per hour' for Open Space Only and '$175 per hour' for Full Floor Space, with 'Maximum capacity 60 guests' and a four-hour minimum. The 08:30-18:00 Saturday window covers the brief's 09:00-17:00 fallback but not 09:00-21:00."
+      },
+      "latitude": 25.775243,
+      "longitude": -80.191751,
+      "verification_question_kinds": [
+        "screen",
+        "availability",
+        "booking_terms",
+        "final_quote"
+      ],
+      "verification_questions": [
+        "Confirm whether a projection screen or wall is included; the operator rents two overhead projectors at $25 per day each but prints no screen.",
+        "Confirm 2027 Saturday availability; the operator accepts requests only for dates 45 days or earlier because the floor is also offered for lease.",
+        "Confirm the insurance requirement: a $1M/$2M general liability certificate or the onsite waiver, and whether private security is required for an alcohol-free daytime event.",
+        "Confirm the all-in total including the $175/hour eight-hour fee, projector, any security and the $125 cleaning fee if the space is not left as found."
+      ],
+      "source_url": "https://mindwarehouse.com/office-floor-hourly-use",
+      "source_title": "Downtown Miami Meeting Space by the Hour — mindwarehouse (fetched 2026-12-01)",
+      "evidence": {
+        "observed_facts": "The page prints 'Full Floor Space ... Saturdays, Sundays (8:30am-6:00pm): $175 per hour', 'Maximum capacity 60 guests / Minimum 4 hours', 'Open Space Only ... $150 per hour ... Maximum capacity 25 guests', 'Projector $25 flat fee per day per projector', and 'Wi-Fi throughout'. The space-details page prints '111 NE 1st Street Miami, FL 33132', 'near Metrorail (Government Center), Metromover (First Street)', 'open catering policy', 'Food delivery services are exempt from this requirement', and 'If you chose to serve any alcoholic beverages ... Alcohol MAY NOT be sold to guests'.",
+        "inference": "A 60-capacity full floor in the downtown core with a printed weekend rate, a named Metrorail and Metromover stop, and unusually complete food and alcohol rules; the 18:00 close and 45-day booking cap are the constraints.",
+        "geo": "https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?address=111+NE+1st+St%2C+Miami%2C+FL+33132&benchmark=Public_AR_Current&format=json",
+        "decision_checks": {
+          "catering": {
+            "state": "outside_allowed",
+            "basis": "The page prints 'open catering policy' and 'you may also use a caterer of your choice', subject to a certificate of insurance."
+          },
+          "food_delivery": {
+            "state": "delivery_allowed",
+            "basis": "The space-details page prints 'Food delivery services are exempt from this requirement' (the caterer insurance requirement)."
+          },
+          "alcohol": {
+            "state": "route_only",
+            "basis": "The page prints 'If you chose to serve any alcoholic beverages, you must indicate this on your reservation forms, liability insurance forms ... Alcohol MAY NOT be sold to guests'; a caterer serving alcohol must submit a Florida liquor licence."
+          }
+        }
+      },
+      "city_slug": "miami-fl-us",
+      "accessed_on": "2026-12-01",
+      "needs_human_verify": true,
+      "venue_tier": "shortlist_ready",
+      "tier_reasons": [],
+      "venue_flags": [
+        "screen_unknown",
+        "availability_unconfirmed",
+        "final_quote_required"
+      ],
+      "score": 0.769,
+      "score_breakdown": {
+        "budget_efficiency": {
+          "factor": 0.72,
+          "weight": 0.2,
+          "contribution": 0.144
+        },
+        "capacity_fit": {
+          "factor": 1.0,
+          "weight": 0.2,
+          "contribution": 0.2
+        },
+        "catering_flexibility": {
+          "factor": 1.0,
+          "weight": 0.15,
+          "contribution": 0.15
+        },
+        "recording_suitability": {
+          "factor": 0.0,
+          "weight": 0.15,
+          "contribution": 0.0
+        },
+        "booking_path": {
+          "factor": 1.0,
+          "weight": 0.1,
+          "contribution": 0.1
+        },
+        "evidence_freshness": {
+          "factor": 1.0,
+          "weight": 0.1,
+          "contribution": 0.1
+        },
+        "technical_readiness": {
+          "factor": 0.5,
+          "weight": 0.05,
+          "contribution": 0.025
+        },
+        "event_window_fit": {
+          "factor": 1.0,
+          "weight": 0.05,
+          "contribution": 0.05
+        },
+        "total": 0.769
+      }
+    },
+    {
+      "name": "ICONIC Workspaces — XL Theater",
+      "address": "150 SE 2nd Avenue, 3rd Floor, Miami, FL 33131",
+      "capacity_comfortable": 60,
+      "capacity_basis": "venue_claim",
+      "screen_status": "confirmed",
+      "wifi_status": "confirmed",
+      "catering_policy": "in_house_available",
+      "recording_suitability": "unknown",
+      "estimated_cost_usd": 999.0,
+      "cost_basis": "published_rate",
+      "cost_local_amount": 999.0,
+      "cost_local_currency": "USD",
+      "hourly_rate_usd": null,
+      "estimated_hours": null,
+      "rate_estimate_note": null,
+      "hourly_rate_local": null,
+      "rate_currency": null,
+      "booking_url": "https://connect.iconicworkspaces.com/meeting-rooms",
+      "cost_rate_unit": "day",
+      "opening_hours": "Monday-Friday 9:00am-5:00pm; after-hours and weekend bookings by appointment with a four-hour minimum",
+      "closing_time": "17:00",
+      "max_booking_hours": null,
+      "event_window_status": "allows_to_5",
+      "event_window_evidence": {
+        "url": "https://connect.iconicworkspaces.com/meeting-rooms",
+        "title": "Meeting Rooms in Downtown Miami & Aventura — ICONIC Workspaces (fetched 2026-12-01)",
+        "accessed_on": "2026-12-01",
+        "claim": "The page prints 'ICONIC Workspaces is open Monday to Friday, from 9:00 AM to 5:00 PM', which supports a weekday event ending at 17:00. Weekend and after-hours bookings are by appointment with a four-hour minimum, so a Saturday 09:00-17:00 window remains an inquiry item."
+      },
+      "latitude": 25.772999,
+      "longitude": -80.19025,
+      "verification_question_kinds": [
+        "event_window",
+        "availability",
+        "booking_terms",
+        "final_quote"
+      ],
+      "verification_questions": [
+        "Confirm Saturday access: the operator prints Monday-Friday 9:00-17:00 and says weekend bookings are by appointment with a four-hour minimum, so no Saturday window is published.",
+        "Confirm 2027 availability for the XL Theater at 60 people.",
+        "Confirm the $999 day rate is all-in for eight hours and whether the $50/hour after-hours charge applies to a Saturday.",
+        "Confirm the room's screen and AV setup for a 50-person talk; the page lists TVs and whiteboards across the rooms rather than per room."
+      ],
+      "source_url": "https://connect.iconicworkspaces.com/meeting-rooms",
+      "source_title": "Meeting Rooms in Downtown Miami & Aventura — ICONIC Workspaces (fetched 2026-12-01)",
+      "evidence": {
+        "observed_facts": "The page prints 'XL THEATER UP to 60 people from $249 /hr or $999 /day', 'HIGH SPEED INTERNET', 'ROOMS WITH TV's and Whiteboards', 'CATERING SERVICE', 'ICONIC Workspaces is open Monday to Friday, from 9:00 AM to 5:00 PM', 'After Hours and weekends bookings must be booked 1 week prior ... there is a 4-hour minimum for weekend bookings', and a '$50 per hour' after-hours fee. The Downtown address printed in the page data is '150 SE 2nd Ave, 3rd floor. Downtown Miami, FL 33131'. No station is named.",
+        "inference": "A 60-capacity theater room at a published $999 day rate in the downtown legal/financial district, with Wi-Fi and screen stated; weekend operation is discretionary and needs a written arrangement.",
+        "geo": "https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?address=150+SE+2nd+Ave%2C+Miami%2C+FL+33131&benchmark=Public_AR_Current&format=json",
+        "decision_checks": {
+          "catering": {
+            "state": "in_house_available",
+            "basis": "The page prints 'We can provide coffee breaks or catering options. We work with our neighbor's restaurants and coffee shops'."
+          },
+          "food_delivery": {
+            "state": "unknown",
+            "basis": "No captured page prints a delivery rule."
+          },
+          "alcohol": {
+            "state": "unknown",
+            "basis": "No captured page prints an alcohol rule."
+          }
+        }
+      },
+      "city_slug": "miami-fl-us",
+      "accessed_on": "2026-12-01",
+      "needs_human_verify": true,
+      "venue_tier": "shortlist_ready",
+      "tier_reasons": [],
+      "venue_flags": [
+        "availability_unconfirmed",
+        "final_quote_required"
+      ],
+      "score": 0.765,
+      "score_breakdown": {
+        "budget_efficiency": {
+          "factor": 0.8002,
+          "weight": 0.2,
+          "contribution": 0.16
+        },
+        "capacity_fit": {
+          "factor": 1.0,
+          "weight": 0.2,
+          "contribution": 0.2
+        },
+        "catering_flexibility": {
+          "factor": 0.7,
+          "weight": 0.15,
+          "contribution": 0.105
+        },
+        "recording_suitability": {
+          "factor": 0.0,
+          "weight": 0.15,
+          "contribution": 0.0
+        },
+        "booking_path": {
+          "factor": 1.0,
+          "weight": 0.1,
+          "contribution": 0.1
+        },
+        "evidence_freshness": {
+          "factor": 1.0,
+          "weight": 0.1,
+          "contribution": 0.1
+        },
+        "technical_readiness": {
+          "factor": 1.0,
+          "weight": 0.05,
+          "contribution": 0.05
+        },
+        "event_window_fit": {
+          "factor": 1.0,
+          "weight": 0.05,
+          "contribution": 0.05
+        },
+        "total": 0.765
+      }
+    },
+    {
+      "name": "Rubell Museum — Research Library",
+      "address": "1100 NW 23rd Street, Miami, FL 33127",
+      "capacity_comfortable": 75,
+      "capacity_basis": "venue_claim",
+      "screen_status": "unknown",
+      "wifi_status": "confirmed",
+      "catering_policy": "outside_allowed",
+      "recording_suitability": "unknown",
+      "estimated_cost_usd": null,
+      "cost_basis": "unknown",
+      "cost_local_amount": null,
+      "cost_local_currency": null,
+      "hourly_rate_usd": null,
+      "estimated_hours": null,
+      "rate_estimate_note": null,
+      "hourly_rate_local": null,
+      "rate_currency": null,
+      "booking_url": "https://rubellmuseum.org/plan-your-private-event",
+      "cost_rate_unit": "unknown",
+      "opening_hours": null,
+      "closing_time": null,
+      "max_booking_hours": null,
+      "event_window_status": "unknown",
+      "event_window_evidence": null,
+      "latitude": 25.798978,
+      "longitude": -80.213341,
+      "verification_question_kinds": [
+        "cost_unknown",
+        "screen",
+        "event_window",
+        "availability",
+        "final_quote",
+        "availability"
+      ],
+      "verification_questions": [
+        "Confirm the Research Library rental fee; the museum prints capacities and an inquiry route but no rate.",
+        "Confirm whether a screen or monitor is available in the library.",
+        "Confirm event hire hours and a 09:00 load-in; the museum prints site-visit hours only.",
+        "Confirm the library's 75-seat theater capacity and whether food is permitted there.",
+        "Confirm the all-in quote including staff, cleaning (a required cleaning company) and any security.",
+        "Confirm the nearest Metrorail or Metromover stop to Research Library; the captured operator page prints no station name, so the stop is unknown rather than inferred."
+      ],
+      "source_url": "https://rubellmuseum.org/plan-your-private-event",
+      "source_title": "Plan Your Private Event — Rubell Museum (fetched 2026-12-01)",
+      "evidence": {
+        "observed_facts": "The page prints 'Research Library ... 1,728 sq. ft ... can accommodate 75 guests seated theater style', 'Does the museum and East Wing have wi-fi? Yes, it does', 'No, we do not [have an exclusivity arrangement with a catering company], you are welcome to use the caterer of your choosing', and the address '1100 NW 23 ST Miami, FL 33127'. No rate or event window is printed; a cleaning company is mandatory. The operator page prints no station name; the nearest transit stop is unknown, not inferred.",
+        "inference": "A 75-seat art-library room with Wi-Fi and an open catering rule in the Wynwood/Allapattah museum cluster; price and event hours are inquiry-only.",
+        "geo": "https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?address=1100+NW+23rd+St%2C+Miami%2C+FL+33127&benchmark=Public_AR_Current&format=json",
+        "decision_checks": {
+          "catering": {
+            "state": "outside_allowed",
+            "basis": "The FAQ prints 'No, we do not [have exclusivity], you are welcome to use the caterer of your choosing'."
+          },
+          "food_delivery": {
+            "state": "unknown",
+            "basis": "No captured Rubell page prints a delivery rule."
+          },
+          "alcohol": {
+            "state": "unknown",
+            "basis": "No captured Rubell page prints an alcohol rule; red wine is restricted inside galleries, which is a room rule rather than a licence."
+          }
+        }
+      },
+      "city_slug": "miami-fl-us",
+      "accessed_on": "2026-12-01",
+      "needs_human_verify": true,
+      "venue_tier": "shortlist_ready",
+      "tier_reasons": [],
+      "venue_flags": [
+        "cost_unknown",
+        "screen_unknown",
+        "availability_unconfirmed",
+        "final_quote_required",
+        "duration_unconfirmed"
+      ],
+      "score": 0.7,
+      "score_breakdown": {
+        "budget_efficiency": {
+          "factor": 0.5,
+          "weight": 0.2,
+          "contribution": 0.1
+        },
+        "capacity_fit": {
+          "factor": 1.0,
+          "weight": 0.2,
+          "contribution": 0.2
+        },
+        "catering_flexibility": {
+          "factor": 1.0,
+          "weight": 0.15,
+          "contribution": 0.15
+        },
+        "recording_suitability": {
+          "factor": 0.0,
+          "weight": 0.15,
+          "contribution": 0.0
+        },
+        "booking_path": {
+          "factor": 1.0,
+          "weight": 0.1,
+          "contribution": 0.1
+        },
+        "evidence_freshness": {
+          "factor": 1.0,
+          "weight": 0.1,
+          "contribution": 0.1
+        },
+        "technical_readiness": {
+          "factor": 0.5,
+          "weight": 0.05,
+          "contribution": 0.025
+        },
+        "event_window_fit": {
+          "factor": 0.5,
+          "weight": 0.05,
+          "contribution": 0.025
+        },
+        "total": 0.7
+      }
+    },
+    {
+      "name": "The LAB Miami — Dock Flex Space",
+      "address": "400 NW 26th Street, Miami, FL 33127",
+      "capacity_comfortable": 50,
+      "capacity_basis": "venue_claim",
+      "screen_status": "unknown",
+      "wifi_status": "confirmed",
+      "catering_policy": "in_house_available",
+      "recording_suitability": "unknown",
+      "estimated_cost_usd": null,
+      "cost_basis": "unknown",
+      "cost_local_amount": null,
+      "cost_local_currency": null,
+      "hourly_rate_usd": null,
+      "estimated_hours": null,
+      "rate_estimate_note": null,
+      "hourly_rate_local": null,
+      "rate_currency": null,
+      "booking_url": "https://thelabmiami.com/host",
+      "cost_rate_unit": "unknown",
+      "opening_hours": null,
+      "closing_time": null,
+      "max_booking_hours": null,
+      "event_window_status": "unknown",
+      "event_window_evidence": null,
+      "latitude": 25.801328,
+      "longitude": -80.202153,
+      "verification_question_kinds": [
+        "cost_unknown",
+        "screen",
+        "event_window",
+        "availability",
+        "final_quote",
+        "availability"
+      ],
+      "verification_questions": [
+        "Confirm the Dock Flex Space rate; no price is printed.",
+        "Confirm whether a screen and projector are included.",
+        "Confirm Saturday hire hours and a 09:00 load-in.",
+        "Confirm the exact 50-person layout and whether the space is private or shares the hall.",
+        "Confirm the all-in quote including AV and staffing.",
+        "Confirm the nearest Metrorail or Metromover stop to Dock Flex Space; the captured operator page prints no station name, so the stop is unknown rather than inferred."
+      ],
+      "source_url": "https://thelabmiami.com/host",
+      "source_title": "Host an Event — The LAB Miami (fetched 2026-12-01)",
+      "evidence": {
+        "observed_facts": "The host page prints '50 people DOCK FLEX SPACE' and 'An adaptable space that transforms to meet your needs ... breakout sessions, team collaborations, and intimate presentations'. The contact page prints 'THE DOCK 400 NW 26th St Miami, FL 33127'. No rate or window is printed. The operator page prints no station name; the nearest transit stop is unknown, not inferred.",
+        "inference": "The only LAB room at the brief's exact size, in the Wynwood tech campus; the price, privacy and AV are the open questions.",
+        "geo": "https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?address=400+NW+26th+St%2C+Miami%2C+FL+33127&benchmark=Public_AR_Current&format=json",
+        "decision_checks": {
+          "catering": {
+            "state": "in_house_available",
+            "basis": "The host page prints 'catering partnerships'."
+          },
+          "food_delivery": {
+            "state": "unknown",
+            "basis": "No captured LAB page prints a delivery rule."
+          },
+          "alcohol": {
+            "state": "unknown",
+            "basis": "No captured LAB page prints an alcohol rule."
+          }
+        }
+      },
+      "city_slug": "miami-fl-us",
+      "accessed_on": "2026-12-01",
+      "needs_human_verify": true,
+      "venue_tier": "shortlist_ready",
+      "tier_reasons": [],
+      "venue_flags": [
+        "cost_unknown",
+        "screen_unknown",
+        "availability_unconfirmed",
+        "final_quote_required",
+        "duration_unconfirmed"
+      ],
+      "score": 0.655,
+      "score_breakdown": {
+        "budget_efficiency": {
+          "factor": 0.5,
+          "weight": 0.2,
+          "contribution": 0.1
+        },
+        "capacity_fit": {
+          "factor": 1.0,
+          "weight": 0.2,
+          "contribution": 0.2
+        },
+        "catering_flexibility": {
+          "factor": 0.7,
+          "weight": 0.15,
+          "contribution": 0.105
+        },
+        "recording_suitability": {
+          "factor": 0.0,
+          "weight": 0.15,
+          "contribution": 0.0
+        },
+        "booking_path": {
+          "factor": 1.0,
+          "weight": 0.1,
+          "contribution": 0.1
+        },
+        "evidence_freshness": {
+          "factor": 1.0,
+          "weight": 0.1,
+          "contribution": 0.1
+        },
+        "technical_readiness": {
+          "factor": 0.5,
+          "weight": 0.05,
+          "contribution": 0.025
+        },
+        "event_window_fit": {
+          "factor": 0.5,
+          "weight": 0.05,
+          "contribution": 0.025
+        },
+        "total": 0.655
+      }
+    },
+    {
+      "name": "The LAB Miami — LAB Living Room",
+      "address": "2750 NW 3rd Avenue, Suite 24, Miami, FL 33127",
+      "capacity_comfortable": 75,
+      "capacity_basis": "venue_claim",
+      "screen_status": "unknown",
+      "wifi_status": "confirmed",
+      "catering_policy": "in_house_available",
+      "recording_suitability": "unknown",
+      "estimated_cost_usd": null,
+      "cost_basis": "unknown",
+      "cost_local_amount": null,
+      "cost_local_currency": null,
+      "hourly_rate_usd": null,
+      "estimated_hours": null,
+      "rate_estimate_note": null,
+      "hourly_rate_local": null,
+      "rate_currency": null,
+      "booking_url": "https://thelabmiami.com/host",
+      "cost_rate_unit": "unknown",
+      "opening_hours": null,
+      "closing_time": null,
+      "max_booking_hours": null,
+      "event_window_status": "unknown",
+      "event_window_evidence": null,
+      "latitude": 25.802301,
+      "longitude": -80.201218,
+      "verification_question_kinds": [
+        "cost_unknown",
+        "screen",
+        "event_window",
+        "availability",
+        "final_quote",
+        "availability"
+      ],
+      "verification_questions": [
+        "Confirm the Living Room rental fee; no rate is printed.",
+        "Confirm whether a screen and projector are included in the Living Room.",
+        "Confirm Saturday hire hours and a 09:00 load-in.",
+        "Confirm the Living Room's 75-person layout for a 50-person talk.",
+        "Confirm the all-in quote including AV and staffing.",
+        "Confirm the nearest Metrorail or Metromover stop to LAB Living Room; the captured operator page prints no station name, so the stop is unknown rather than inferred."
+      ],
+      "source_url": "https://thelabmiami.com/host",
+      "source_title": "Host an Event — The LAB Miami (fetched 2026-12-01)",
+      "evidence": {
+        "observed_facts": "The host page prints '75 people LAB LIVING ROOM' and describes it as 'Where connections happen naturally. This warm, inviting space creates the perfect atmosphere for networking, intimate gatherings, and community events', with 'High-speed WiFi, professional AV systems'. The contact page prints the 2750 NW 3rd Ave address. No rate or window is printed. The operator page prints no station name; the nearest transit stop is unknown, not inferred.",
+        "inference": "A 75-capacity lounge one size above the brief in the same building as the 250-seat hall; price and AV remain inquiry items.",
+        "geo": "https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?address=2750+NW+3rd+Ave%2C+Miami%2C+FL+33127&benchmark=Public_AR_Current&format=json",
+        "decision_checks": {
+          "catering": {
+            "state": "in_house_available",
+            "basis": "The host page prints 'catering partnerships'."
+          },
+          "food_delivery": {
+            "state": "unknown",
+            "basis": "No captured LAB page prints a delivery rule."
+          },
+          "alcohol": {
+            "state": "unknown",
+            "basis": "No captured LAB page prints an alcohol rule."
+          }
+        }
+      },
+      "city_slug": "miami-fl-us",
+      "accessed_on": "2026-12-01",
+      "needs_human_verify": true,
+      "venue_tier": "shortlist_ready",
+      "tier_reasons": [],
+      "venue_flags": [
+        "cost_unknown",
+        "screen_unknown",
+        "availability_unconfirmed",
+        "final_quote_required",
+        "duration_unconfirmed"
+      ],
+      "score": 0.655,
+      "score_breakdown": {
+        "budget_efficiency": {
+          "factor": 0.5,
+          "weight": 0.2,
+          "contribution": 0.1
+        },
+        "capacity_fit": {
+          "factor": 1.0,
+          "weight": 0.2,
+          "contribution": 0.2
+        },
+        "catering_flexibility": {
+          "factor": 0.7,
+          "weight": 0.15,
+          "contribution": 0.105
+        },
+        "recording_suitability": {
+          "factor": 0.0,
+          "weight": 0.15,
+          "contribution": 0.0
+        },
+        "booking_path": {
+          "factor": 1.0,
+          "weight": 0.1,
+          "contribution": 0.1
+        },
+        "evidence_freshness": {
+          "factor": 1.0,
+          "weight": 0.1,
+          "contribution": 0.1
+        },
+        "technical_readiness": {
+          "factor": 0.5,
+          "weight": 0.05,
+          "contribution": 0.025
+        },
+        "event_window_fit": {
+          "factor": 0.5,
+          "weight": 0.05,
+          "contribution": 0.025
+        },
+        "total": 0.655
+      }
+    },
+    {
+      "name": "Newman Alumni Center — Bruce and Robbi Toll Alumni Library",
+      "address": "6200 San Amaro Drive, Suite 200, Coral Gables, FL 33146",
+      "capacity_comfortable": 60,
+      "capacity_basis": "venue_claim",
+      "screen_status": "unknown",
+      "wifi_status": "unknown",
+      "catering_policy": "in_house_only",
+      "recording_suitability": "unknown",
+      "estimated_cost_usd": 650.0,
+      "cost_basis": "published_rate",
+      "cost_local_amount": 650.0,
+      "cost_local_currency": "USD",
+      "hourly_rate_usd": null,
+      "estimated_hours": null,
+      "rate_estimate_note": null,
+      "hourly_rate_local": null,
+      "rate_currency": null,
+      "booking_url": "https://www.newmanalumnicenter.com/",
+      "cost_rate_unit": "event",
+      "opening_hours": null,
+      "closing_time": null,
+      "max_booking_hours": null,
+      "event_window_status": "unknown",
+      "event_window_evidence": null,
+      "latitude": 25.712307,
+      "longitude": -80.283272,
+      "verification_question_kinds": [
+        "event_window",
+        "wifi",
+        "screen",
+        "availability",
+        "booking_terms",
+        "availability"
+      ],
+      "verification_questions": [
+        "Confirm Saturday hire hours and a 09:00 load-in.",
+        "Confirm guest Wi-Fi availability.",
+        "Confirm whether a screen and projector are included.",
+        "Confirm 2027 availability and whether the community rate ($650) applies.",
+        "Confirm the 15% catering surcharge and authorized-caterer rule.",
+        "Confirm the nearest Metrorail or Metromover stop to Bruce and Robbi Toll Alumni Library; the captured operator page prints no station name, so the stop is unknown rather than inferred."
+      ],
+      "source_url": "https://www.alumni.miami.edu/_assets/pdf/new-capacity-and-rate-sheet-060125.pdf",
+      "source_title": "Newman Alumni Center — Rental Facilities Room Capacity and Rates (accessed 2026-12-01)",
+      "evidence": {
+        "observed_facts": "The rate sheet prints 'Bruce and Robbi Toll Alumni Library 898 [SF] 75 [reception] 60 [theater] 50 [banquet] $650 [community] $490 [alumni/non-profit] $325 [university departments]'. It prints the flat-fee inclusion, 15% catering surcharge and authorized-caterer rule. No window or Wi-Fi statement is printed. The operator page prints no station name; the nearest transit stop is unknown, not inferred.",
+        "inference": "The room closest to a 50-60 person seated talk at a published $650 community rate; the library setting and the mandatory caterer are the main constraints.",
+        "geo": "https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?address=6200+San+Amaro+Dr%2C+Coral+Gables%2C+FL+33146&benchmark=Public_AR_Current&format=json",
+        "decision_checks": {
+          "catering": {
+            "state": "in_house_only",
+            "basis": "The rate sheet prints 'Clients must use one of the center's authorized caterers'."
+          },
+          "food_delivery": {
+            "state": "unknown",
+            "basis": "No captured page prints a delivery rule."
+          },
+          "alcohol": {
+            "state": "unknown",
+            "basis": "No captured page prints an alcohol rule."
+          }
+        }
+      },
+      "city_slug": "miami-fl-us",
+      "accessed_on": "2026-12-01",
+      "needs_human_verify": true,
+      "venue_tier": "shortlist_ready",
+      "tier_reasons": [],
+      "venue_flags": [
+        "screen_unknown",
+        "wifi_unknown",
+        "availability_unconfirmed",
+        "duration_unconfirmed"
+      ],
+      "score": 0.6365,
+      "score_breakdown": {
+        "budget_efficiency": {
+          "factor": 0.87,
+          "weight": 0.2,
+          "contribution": 0.174
+        },
+        "capacity_fit": {
+          "factor": 1.0,
+          "weight": 0.2,
+          "contribution": 0.2
+        },
+        "catering_flexibility": {
+          "factor": 0.25,
+          "weight": 0.15,
+          "contribution": 0.0375
+        },
+        "recording_suitability": {
+          "factor": 0.0,
+          "weight": 0.15,
+          "contribution": 0.0
+        },
+        "booking_path": {
+          "factor": 1.0,
+          "weight": 0.1,
+          "contribution": 0.1
+        },
+        "evidence_freshness": {
+          "factor": 1.0,
+          "weight": 0.1,
+          "contribution": 0.1
+        },
+        "technical_readiness": {
+          "factor": 0.0,
+          "weight": 0.05,
+          "contribution": 0.0
+        },
+        "event_window_fit": {
+          "factor": 0.5,
+          "weight": 0.05,
+          "contribution": 0.025
+        },
+        "total": 0.6365
+      }
+    },
+    {
+      "name": "Newman Alumni Center — Tower Room",
+      "address": "6200 San Amaro Drive, Suite 200, Coral Gables, FL 33146",
+      "capacity_comfortable": 60,
+      "capacity_basis": "venue_claim",
+      "screen_status": "unknown",
+      "wifi_status": "unknown",
+      "catering_policy": "in_house_only",
+      "recording_suitability": "unknown",
+      "estimated_cost_usd": 650.0,
+      "cost_basis": "published_rate",
+      "cost_local_amount": 650.0,
+      "cost_local_currency": "USD",
+      "hourly_rate_usd": null,
+      "estimated_hours": null,
+      "rate_estimate_note": null,
+      "hourly_rate_local": null,
+      "rate_currency": null,
+      "booking_url": "https://www.newmanalumnicenter.com/",
+      "cost_rate_unit": "event",
+      "opening_hours": null,
+      "closing_time": null,
+      "max_booking_hours": null,
+      "event_window_status": "unknown",
+      "event_window_evidence": null,
+      "latitude": 25.712307,
+      "longitude": -80.283272,
+      "verification_question_kinds": [
+        "event_window",
+        "wifi",
+        "screen",
+        "availability",
+        "booking_terms",
+        "availability"
+      ],
+      "verification_questions": [
+        "Confirm Saturday hire hours and a 09:00 load-in.",
+        "Confirm guest Wi-Fi availability.",
+        "Confirm whether a screen and projector are included.",
+        "Confirm 2027 availability and the community rate ($650).",
+        "Confirm the 15% catering surcharge and authorized-caterer rule.",
+        "Confirm the nearest Metrorail or Metromover stop to Tower Room; the captured operator page prints no station name, so the stop is unknown rather than inferred."
+      ],
+      "source_url": "https://www.alumni.miami.edu/_assets/pdf/new-capacity-and-rate-sheet-060125.pdf",
+      "source_title": "Newman Alumni Center — Rental Facilities Room Capacity and Rates (accessed 2026-12-01)",
+      "evidence": {
+        "observed_facts": "The rate sheet prints 'Tower Room 778 [SF] 75 [reception] 60 [theater] 50 [banquet] $650 [community] $490 [alumni/non-profit] $325 [university departments]'. It prints the flat-fee inclusion, 15% catering surcharge and authorized-caterer rule. No window or Wi-Fi statement is printed. The operator page prints no station name; the nearest transit stop is unknown, not inferred.",
+        "inference": "A second 60-seat room at the same $650 community rate as the Toll Library; the choice between them is a layout and light question, not a price one.",
+        "geo": "https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?address=6200+San+Amaro+Dr%2C+Coral+Gables%2C+FL+33146&benchmark=Public_AR_Current&format=json",
+        "decision_checks": {
+          "catering": {
+            "state": "in_house_only",
+            "basis": "The rate sheet prints 'Clients must use one of the center's authorized caterers'."
+          },
+          "food_delivery": {
+            "state": "unknown",
+            "basis": "No captured page prints a delivery rule."
+          },
+          "alcohol": {
+            "state": "unknown",
+            "basis": "No captured page prints an alcohol rule."
+          }
+        }
+      },
+      "city_slug": "miami-fl-us",
+      "accessed_on": "2026-12-01",
+      "needs_human_verify": true,
+      "venue_tier": "shortlist_ready",
+      "tier_reasons": [],
+      "venue_flags": [
+        "screen_unknown",
+        "wifi_unknown",
+        "availability_unconfirmed",
+        "duration_unconfirmed"
+      ],
+      "score": 0.6365,
+      "score_breakdown": {
+        "budget_efficiency": {
+          "factor": 0.87,
+          "weight": 0.2,
+          "contribution": 0.174
+        },
+        "capacity_fit": {
+          "factor": 1.0,
+          "weight": 0.2,
+          "contribution": 0.2
+        },
+        "catering_flexibility": {
+          "factor": 0.25,
+          "weight": 0.15,
+          "contribution": 0.0375
+        },
+        "recording_suitability": {
+          "factor": 0.0,
+          "weight": 0.15,
+          "contribution": 0.0
+        },
+        "booking_path": {
+          "factor": 1.0,
+          "weight": 0.1,
+          "contribution": 0.1
+        },
+        "evidence_freshness": {
+          "factor": 1.0,
+          "weight": 0.1,
+          "contribution": 0.1
+        },
+        "technical_readiness": {
+          "factor": 0.0,
+          "weight": 0.05,
+          "contribution": 0.0
+        },
+        "event_window_fit": {
+          "factor": 0.5,
+          "weight": 0.05,
+          "contribution": 0.025
+        },
+        "total": 0.6365
+      }
+    },
+    {
+      "name": "Newman Alumni Center — Multi-Purpose Room A",
+      "address": "6200 San Amaro Drive, Suite 200, Coral Gables, FL 33146",
+      "capacity_comfortable": 125,
+      "capacity_basis": "venue_claim",
+      "screen_status": "unknown",
+      "wifi_status": "unknown",
+      "catering_policy": "in_house_only",
+      "recording_suitability": "unknown",
+      "estimated_cost_usd": 750.0,
+      "cost_basis": "published_rate",
+      "cost_local_amount": 750.0,
+      "cost_local_currency": "USD",
+      "hourly_rate_usd": null,
+      "estimated_hours": null,
+      "rate_estimate_note": null,
+      "hourly_rate_local": null,
+      "rate_currency": null,
+      "booking_url": "https://www.newmanalumnicenter.com/",
+      "cost_rate_unit": "event",
+      "opening_hours": null,
+      "closing_time": null,
+      "max_booking_hours": null,
+      "event_window_status": "unknown",
+      "event_window_evidence": null,
+      "latitude": 25.712307,
+      "longitude": -80.283272,
+      "verification_question_kinds": [
+        "event_window",
+        "wifi",
+        "screen",
+        "availability",
+        "booking_terms",
+        "availability"
+      ],
+      "verification_questions": [
+        "Confirm Saturday hire hours and a 09:00 load-in; the rate sheet prints fees but no access window.",
+        "Confirm whether guest Wi-Fi is provided; the rate sheet lists audio-visual components but not Wi-Fi.",
+        "Confirm whether a screen and projector are included in the included audio-visual package.",
+        "Confirm 2027 availability for Room A at 125 theater capacity and whether the community rate ($750) applies to a free public event.",
+        "Confirm the 15% catering surcharge and whether the event must use one of the center's authorized caterers.",
+        "Confirm the nearest Metrorail or Metromover stop to Multi-Purpose Room A; the captured operator page prints no station name, so the stop is unknown rather than inferred."
+      ],
+      "source_url": "https://www.alumni.miami.edu/_assets/pdf/new-capacity-and-rate-sheet-060125.pdf",
+      "source_title": "Newman Alumni Center — Rental Facilities Room Capacity and Rates (accessed 2026-12-01)",
+      "evidence": {
+        "observed_facts": "The rate sheet prints 'Multi-purpose Room A, B, or C 1,213 [SF] 150 [reception] 125 [theater] 90 [banquet] $750 [community] $560 [alumni/non-profit] $375 [university departments]', 'Rates are based on a flat fee and include ONLY: event space, banquet chairs, banquet round tables, audio-visual components, and event staff', 'A surcharge will be added to all catered events, equal to 15% of the food and beverage sub-total', and 'Clients must use one of the center's authorized caterers'. The center's site and the University's alumni page print '6200 San Amaro Drive, Suite 200, Coral Gables, FL 33146'. No access window or Wi-Fi statement is printed. The operator page prints no station name; the nearest transit stop is unknown, not inferred.",
+        "inference": "A 125-seat university room at a published flat community rate of $750 with AV and staff included; the caterer list is mandatory and a 15% food surcharge applies.",
+        "geo": "https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?address=6200+San+Amaro+Dr%2C+Coral+Gables%2C+FL+33146&benchmark=Public_AR_Current&format=json",
+        "decision_checks": {
+          "catering": {
+            "state": "in_house_only",
+            "basis": "The rate sheet prints 'Clients must use one of the center's authorized caterers for food and beverage services'."
+          },
+          "food_delivery": {
+            "state": "unknown",
+            "basis": "No captured page prints a delivery rule."
+          },
+          "alcohol": {
+            "state": "unknown",
+            "basis": "No captured page prints an alcohol rule."
+          }
+        }
+      },
+      "city_slug": "miami-fl-us",
+      "accessed_on": "2026-12-01",
+      "needs_human_verify": true,
+      "venue_tier": "shortlist_ready",
+      "tier_reasons": [],
+      "venue_flags": [
+        "screen_unknown",
+        "wifi_unknown",
+        "availability_unconfirmed",
+        "duration_unconfirmed"
+      ],
+      "score": 0.6325,
+      "score_breakdown": {
+        "budget_efficiency": {
+          "factor": 0.85,
+          "weight": 0.2,
+          "contribution": 0.17
+        },
+        "capacity_fit": {
+          "factor": 1.0,
+          "weight": 0.2,
+          "contribution": 0.2
+        },
+        "catering_flexibility": {
+          "factor": 0.25,
+          "weight": 0.15,
+          "contribution": 0.0375
+        },
+        "recording_suitability": {
+          "factor": 0.0,
+          "weight": 0.15,
+          "contribution": 0.0
+        },
+        "booking_path": {
+          "factor": 1.0,
+          "weight": 0.1,
+          "contribution": 0.1
+        },
+        "evidence_freshness": {
+          "factor": 1.0,
+          "weight": 0.1,
+          "contribution": 0.1
+        },
+        "technical_readiness": {
+          "factor": 0.0,
+          "weight": 0.05,
+          "contribution": 0.0
+        },
+        "event_window_fit": {
+          "factor": 0.5,
+          "weight": 0.05,
+          "contribution": 0.025
+        },
+        "total": 0.6325
+      }
+    },
+    {
+      "name": "Frost Science — Conference Suite",
+      "address": "1101 Biscayne Boulevard, Miami, FL 33132",
+      "capacity_comfortable": 100,
+      "capacity_basis": "venue_claim",
+      "screen_status": "confirmed",
+      "wifi_status": "unknown",
+      "catering_policy": "in_house_only",
+      "recording_suitability": "unknown",
+      "estimated_cost_usd": null,
+      "cost_basis": "unknown",
+      "cost_local_amount": null,
+      "cost_local_currency": null,
+      "hourly_rate_usd": null,
+      "estimated_hours": null,
+      "rate_estimate_note": null,
+      "hourly_rate_local": null,
+      "rate_currency": null,
+      "booking_url": "https://www.frostscience.org/meetings-and-event-rentals/conference-suite/",
+      "cost_rate_unit": "unknown",
+      "opening_hours": null,
+      "closing_time": null,
+      "max_booking_hours": null,
+      "event_window_status": "unknown",
+      "event_window_evidence": null,
+      "latitude": 25.784875,
+      "longitude": -80.189128,
+      "verification_question_kinds": [
+        "cost_unknown",
+        "wifi",
+        "event_window",
+        "availability",
+        "final_quote"
+      ],
+      "verification_questions": [
+        "Confirm the Conference Suite room rental; the page prices AV packages ($850 and $1,540 plus labour) but no room rate.",
+        "Confirm guest Wi-Fi availability in the suite.",
+        "Confirm Saturday hire hours and whether a 09:00 load-in is possible; the museum prints public hours 10:00-18:00 but no rental window.",
+        "Confirm 2027 availability and whether the suite can be configured theater-style for 50.",
+        "Confirm the all-in cost including the room fee, AV labour, Constellation catering and any security."
+      ],
+      "source_url": "https://www.frostscience.org/meetings-and-event-rentals/conference-suite/",
+      "source_title": "Conference Suite — Phillip and Patricia Frost Museum of Science (fetched 2026-12-01)",
+      "evidence": {
+        "observed_facts": "The page prints 'With 1,082 square feet, our Conference Suite and Terrace is our largest corporate space', 'Theater 100', 'Banquet 80', 'Cocktail Reception 90', 'U-Shape 40', 'Classroom 80', 'built-in AV capabilities', and AV packages at 'Standard $850 + Labor' and 'Premium $1,540 + Labor'. It prints 'Constellation Culinary Group ... offers memorable menus' as the food partner and the address '1101 Biscayne Blvd | Miami, FL 33132'. No room rental rate or hire window is printed, and no station is named.",
+        "inference": "A 100-seat, purpose-built conference suite with in-room AV in a waterfront science museum; its price is quote-only and the caterer is the museum's own partner.",
+        "geo": "https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?address=1101+Biscayne+Blvd%2C+Miami%2C+FL+33132&benchmark=Public_AR_Current&format=json",
+        "decision_checks": {
+          "catering": {
+            "state": "in_house_only",
+            "basis": "The page presents Constellation Culinary Group as the museum's food and beverage partner and directs food inquiries to its contact; no outside-caterer option is printed."
+          },
+          "food_delivery": {
+            "state": "unknown",
+            "basis": "No captured Frost Science page prints a delivery rule."
+          },
+          "alcohol": {
+            "state": "unknown",
+            "basis": "No captured Frost Science page prints an alcohol rule."
+          }
+        }
+      },
+      "city_slug": "miami-fl-us",
+      "accessed_on": "2026-12-01",
+      "needs_human_verify": true,
+      "venue_tier": "shortlist_ready",
+      "tier_reasons": [],
+      "venue_flags": [
+        "cost_unknown",
+        "wifi_unknown",
+        "availability_unconfirmed",
+        "final_quote_required",
+        "duration_unconfirmed"
+      ],
+      "score": 0.5875,
+      "score_breakdown": {
+        "budget_efficiency": {
+          "factor": 0.5,
+          "weight": 0.2,
+          "contribution": 0.1
+        },
+        "capacity_fit": {
+          "factor": 1.0,
+          "weight": 0.2,
+          "contribution": 0.2
+        },
+        "catering_flexibility": {
+          "factor": 0.25,
+          "weight": 0.15,
+          "contribution": 0.0375
+        },
+        "recording_suitability": {
+          "factor": 0.0,
+          "weight": 0.15,
+          "contribution": 0.0
+        },
+        "booking_path": {
+          "factor": 1.0,
+          "weight": 0.1,
+          "contribution": 0.1
+        },
+        "evidence_freshness": {
+          "factor": 1.0,
+          "weight": 0.1,
+          "contribution": 0.1
+        },
+        "technical_readiness": {
+          "factor": 0.5,
+          "weight": 0.05,
+          "contribution": 0.025
+        },
+        "event_window_fit": {
+          "factor": 0.5,
+          "weight": 0.05,
+          "contribution": 0.025
+        },
+        "total": 0.5875
+      }
+    },
+    {
+      "name": "Miami-Dade Public Library System — Main Library, Arva Parks McCabe Auditorium",
+      "address": "101 West Flagler Street, Miami, FL 33130",
+      "capacity_comfortable": 120,
+      "capacity_basis": "venue_claim",
+      "screen_status": "unknown",
+      "wifi_status": "unknown",
+      "catering_policy": "unknown",
+      "recording_suitability": "unknown",
+      "estimated_cost_usd": 600.0,
+      "cost_basis": "estimated_from_rate",
+      "cost_local_amount": 600.0,
+      "cost_local_currency": "USD",
+      "hourly_rate_usd": 75.0,
+      "estimated_hours": 8,
+      "rate_estimate_note": "Large/auditorium room rate of $75 per hour for for-profit users x 8 hours. The branch page prints a 120-seat auditorium; the fee schedule prices large rooms per hour for up to four hours. Nonprofit, governmental and educational users pay no room fee, so the applicable rate depends on the applicant's status; tax and after-hours staffing are not included.",
+      "hourly_rate_local": 75.0,
+      "rate_currency": "USD",
+      "booking_url": "https://mdpls.org/miami-dade-public-library-system/room-reservation",
+      "cost_rate_unit": "hour",
+      "opening_hours": "Mon-Sat 9:30am-6:00pm; Sun closed (Main Library branch page)",
+      "closing_time": "18:00",
+      "max_booking_hours": null,
+      "event_window_status": "cannot_to_5",
+      "event_window_evidence": {
+        "url": "https://mdpls.org/miami-dade-public-library-system/branch-main",
+        "title": "Branch Main Library — Miami-Dade Public Library System (fetched 2026-12-01)",
+        "accessed_on": "2026-12-01",
+        "claim": "The branch page prints the weekly hours 'Mon, Nov 30 | 9:30AM to 6:00PM' through 'Sat, Dec 05 | 9:30AM to 6:00PM' and 'Sun, Dec 06 | Closed', and lists 'Arva Parks McCabe Auditorium Capacity 120'. A 09:00 start is therefore not available."
+      },
+      "latitude": 25.774137,
+      "longitude": -80.196143,
+      "verification_question_kinds": [
+        "screen",
+        "wifi",
+        "event_window",
+        "final_quote",
+        "availability"
+      ],
+      "verification_questions": [
+        "Confirm whether the auditorium has a projection screen and a house projector; the branch page lists the auditorium but no AV inventory.",
+        "Confirm whether guest Wi-Fi is available in the auditorium; the branch page lists computers and printing but no room Wi-Fi statement.",
+        "Confirm a Saturday booking that starts at 09:30 and runs eight hours, given the 09:30 opening.",
+        "Confirm the applicable rate: $75 per hour for for-profit users, or no charge for nonprofit, governmental and educational users under the fee schedule.",
+        "Confirm the total including any after-hours staffing, security or facility cost the library assesses beyond normal operating hours."
+      ],
+      "source_url": "https://mdpls.org/miami-dade-public-library-system/room-reservation",
+      "source_title": "Reserving Space at the Library — Miami-Dade Public Library System (fetched 2026-12-01)",
+      "evidence": {
+        "observed_facts": "The room-reservation page prints 'There are no fees or charges for use of our library spaces by nonprofit and governmental entities and educational institutions' and, for for-profit entities, 'Meeting Room (Large/Auditoriums) $75 per hour', 'Medium $50 per hour', 'Small $25 per hour'. The Main Library branch page prints 'Arva Parks McCabe Auditorium Capacity 120', the address '101 West Flagler Street Miami, FL 33130', and Saturday hours 9:30AM to 6:00PM. The page prints no station name; the nearest transit stop is unknown, not inferred.",
+        "inference": "The cheapest large room in the downtown set if the applicant qualifies as nonprofit or educational, and the only one with a 120-seat auditorium; the 09:30 Saturday opening rules out a 09:00 start and the room inventory is not published.",
+        "geo": "https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?address=101+W+Flagler+St%2C+Miami%2C+FL+33130&benchmark=Public_AR_Current&format=json",
+        "decision_checks": {
+          "catering": {
+            "state": "unknown",
+            "basis": "Neither the reservation page nor the fee schedule prints a catering rule for library meeting rooms."
+          },
+          "food_delivery": {
+            "state": "unknown",
+            "basis": "No captured library page prints a food-delivery rule."
+          },
+          "alcohol": {
+            "state": "unknown",
+            "basis": "No captured library page prints an alcohol rule; alcohol is treated as an event-licence question, not a permission."
+          }
+        }
+      },
+      "city_slug": "miami-fl-us",
+      "accessed_on": "2026-12-01",
+      "needs_human_verify": true,
+      "venue_tier": "shortlist_ready",
+      "tier_reasons": [],
+      "venue_flags": [
+        "screen_unknown",
+        "wifi_unknown",
+        "availability_unconfirmed",
+        "final_quote_required",
+        "duration_window_not_supported"
+      ],
+      "score": 0.576,
+      "score_breakdown": {
+        "budget_efficiency": {
+          "factor": 0.88,
+          "weight": 0.2,
+          "contribution": 0.176
+        },
+        "capacity_fit": {
+          "factor": 1.0,
+          "weight": 0.2,
+          "contribution": 0.2
+        },
+        "catering_flexibility": {
+          "factor": 0.0,
+          "weight": 0.15,
+          "contribution": 0.0
+        },
+        "recording_suitability": {
+          "factor": 0.0,
+          "weight": 0.15,
+          "contribution": 0.0
+        },
+        "booking_path": {
+          "factor": 1.0,
+          "weight": 0.1,
+          "contribution": 0.1
+        },
+        "evidence_freshness": {
+          "factor": 1.0,
+          "weight": 0.1,
+          "contribution": 0.1
+        },
+        "technical_readiness": {
+          "factor": 0.0,
+          "weight": 0.05,
+          "contribution": 0.0
+        },
+        "event_window_fit": {
+          "factor": 0.0,
+          "weight": 0.05,
+          "contribution": 0.0
+        },
+        "total": 0.576
+      }
+    },
+    {
+      "name": "Miami-Dade Public Library System — Miami Beach Regional Library, Large Meeting Room",
+      "address": "227 22nd Street, Miami Beach, FL 33139",
+      "capacity_comfortable": 90,
+      "capacity_basis": "venue_claim",
+      "screen_status": "unknown",
+      "wifi_status": "unknown",
+      "catering_policy": "unknown",
+      "recording_suitability": "unknown",
+      "estimated_cost_usd": 600.0,
+      "cost_basis": "estimated_from_rate",
+      "cost_local_amount": 600.0,
+      "cost_local_currency": "USD",
+      "hourly_rate_usd": 75.0,
+      "estimated_hours": 8,
+      "rate_estimate_note": "Large meeting-room rate of $75 per hour for for-profit users x 8 hours. The branch page prints a 90-seat large room. Nonprofit, governmental and educational users pay no room fee; tax and after-hours staffing are excluded.",
+      "hourly_rate_local": 75.0,
+      "rate_currency": "USD",
+      "booking_url": "https://mdpls.org/miami-dade-public-library-system/room-reservation",
+      "cost_rate_unit": "hour",
+      "opening_hours": "Mon-Thu 9:30am-8:00pm; Fri-Sat 9:30am-6:00pm; Sun closed",
+      "closing_time": "18:00",
+      "max_booking_hours": null,
+      "event_window_status": "cannot_to_5",
+      "event_window_evidence": {
+        "url": "https://mdpls.org/miami-dade-public-library-system/branch-miami-beach-regional",
+        "title": "Branch Miami Beach Regional — Miami-Dade Public Library System (fetched 2026-12-01)",
+        "accessed_on": "2026-12-01",
+        "claim": "The branch page prints 'Sat, Dec 05 | 9:30AM to 6:00PM' with Sunday closed and lists 'Meeting Room (Large) Capacity 90'. A 09:00 start is not available on Saturday."
+      },
+      "latitude": 25.797702,
+      "longitude": -80.128577,
+      "verification_question_kinds": [
+        "screen",
+        "wifi",
+        "event_window",
+        "availability",
+        "final_quote"
+      ],
+      "verification_questions": [
+        "Confirm whether the large meeting room has a screen and projector.",
+        "Confirm guest Wi-Fi availability in the meeting room.",
+        "Confirm a Saturday booking starting at 09:30 for eight hours.",
+        "Confirm the applicable rate: $75 per hour for for-profit users, or no charge for nonprofit, governmental and educational users.",
+        "Confirm the total including any after-hours staffing, security or facility cost."
+      ],
+      "source_url": "https://mdpls.org/miami-dade-public-library-system/room-reservation",
+      "source_title": "Reserving Space at the Library — Miami-Dade Public Library System (fetched 2026-12-01)",
+      "evidence": {
+        "observed_facts": "The branch page prints 'Meeting Room (Large) Capacity 90', 'Meeting Room (Small) Capacity 15', the address '227 22nd Street Miami Beach, FL 33139', Saturday hours 9:30AM to 6:00PM, and Sunday closed. The reservation page prints the for-profit fee 'Meeting Room (Large/Auditoriums) $75 per hour' and the no-charge rule for nonprofit, governmental and educational users. No station is named.",
+        "inference": "A 90-seat library room in Miami Beach at the same public fee schedule as the Main Library, with the same 09:30 Saturday opening and no published AV inventory.",
+        "geo": "https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?address=227+22nd+St%2C+Miami+Beach%2C+FL+33139&benchmark=Public_AR_Current&format=json",
+        "decision_checks": {
+          "catering": {
+            "state": "unknown",
+            "basis": "No captured library page prints a catering rule."
+          },
+          "food_delivery": {
+            "state": "unknown",
+            "basis": "No captured library page prints a delivery rule."
+          },
+          "alcohol": {
+            "state": "unknown",
+            "basis": "No captured library page prints an alcohol rule."
+          }
+        }
+      },
+      "city_slug": "miami-fl-us",
+      "accessed_on": "2026-12-01",
+      "needs_human_verify": true,
+      "venue_tier": "shortlist_ready",
+      "tier_reasons": [],
+      "venue_flags": [
+        "screen_unknown",
+        "wifi_unknown",
+        "availability_unconfirmed",
+        "final_quote_required",
+        "duration_window_not_supported"
+      ],
+      "score": 0.576,
+      "score_breakdown": {
+        "budget_efficiency": {
+          "factor": 0.88,
+          "weight": 0.2,
+          "contribution": 0.176
+        },
+        "capacity_fit": {
+          "factor": 1.0,
+          "weight": 0.2,
+          "contribution": 0.2
+        },
+        "catering_flexibility": {
+          "factor": 0.0,
+          "weight": 0.15,
+          "contribution": 0.0
+        },
+        "recording_suitability": {
+          "factor": 0.0,
+          "weight": 0.15,
+          "contribution": 0.0
+        },
+        "booking_path": {
+          "factor": 1.0,
+          "weight": 0.1,
+          "contribution": 0.1
+        },
+        "evidence_freshness": {
+          "factor": 1.0,
+          "weight": 0.1,
+          "contribution": 0.1
+        },
+        "technical_readiness": {
+          "factor": 0.0,
+          "weight": 0.05,
+          "contribution": 0.0
+        },
+        "event_window_fit": {
+          "factor": 0.0,
+          "weight": 0.05,
+          "contribution": 0.0
+        },
+        "total": 0.576
+      }
+    },
+    {
+      "name": "New World Center — Donor Lounge",
+      "address": "500 17th Street, Miami Beach, FL 33139",
+      "capacity_comfortable": 90,
+      "capacity_basis": "venue_claim",
+      "screen_status": "unknown",
+      "wifi_status": "unknown",
+      "catering_policy": "in_house_only",
+      "recording_suitability": "unknown",
+      "estimated_cost_usd": null,
+      "cost_basis": "unknown",
+      "cost_local_amount": null,
+      "cost_local_currency": null,
+      "hourly_rate_usd": null,
+      "estimated_hours": null,
+      "rate_estimate_note": null,
+      "hourly_rate_local": null,
+      "rate_currency": null,
+      "booking_url": "https://www.nws.edu/rent-nws/rent-overview/",
+      "cost_rate_unit": "unknown",
+      "opening_hours": null,
+      "closing_time": null,
+      "max_booking_hours": null,
+      "event_window_status": "unknown",
+      "event_window_evidence": null,
+      "latitude": 25.792203,
+      "longitude": -80.132343,
+      "verification_question_kinds": [
+        "cost_unknown",
+        "screen",
+        "wifi",
+        "event_window",
+        "availability"
+      ],
+      "verification_questions": [
+        "Confirm the Donor Lounge rental fee; the rent page prints a capacity chart and an inquiry form, no rate.",
+        "Confirm whether a screen or monitor is included in the Donor Lounge.",
+        "Confirm guest Wi-Fi availability.",
+        "Confirm Saturday hire hours and a 09:00 load-in.",
+        "Confirm the all-in cost including the exclusive caterer and any production charge."
+      ],
+      "source_url": "https://www.nws.edu/rent-nws/rent-overview/",
+      "source_title": "Rent Overview — New World Center (fetched 2026-12-01)",
+      "evidence": {
+        "observed_facts": "The rent page prints 'Donor Lounge 90 - Theater-style 100 - Standing reception 80 - Seated dinner, rounds 30 - Boardroom, U-shape', 'Ensemble Rooms 40 - Theater w/presenter 40 - Seated, at rounds 50 - Standing', 'Truist Pavilion 200 - Theater', the address '500 17th Street Miami Beach, FL 33139', and 'Events at the New World Center are supported by Thierry Isambert Culinary and Event Design (TICED), the Center's exclusive food and beverage partner'. No rate, hours or station is printed.",
+        "inference": "A 90-seat lounge inside a Frank Gehry concert hall, with the exclusive caterer fixed; price and access window are inquiry-only.",
+        "geo": "https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?address=500+17th+St%2C+Miami+Beach%2C+FL+33139&benchmark=Public_AR_Current&format=json",
+        "decision_checks": {
+          "catering": {
+            "state": "in_house_only",
+            "basis": "The page prints 'Events at the New World Center are supported by Thierry Isambert Culinary and Event Design (TICED), the Center's exclusive food and beverage partner'."
+          },
+          "food_delivery": {
+            "state": "unknown",
+            "basis": "No captured page prints a delivery rule."
+          },
+          "alcohol": {
+            "state": "unknown",
+            "basis": "No captured page prints an alcohol rule."
+          }
+        }
+      },
+      "city_slug": "miami-fl-us",
+      "accessed_on": "2026-12-01",
+      "needs_human_verify": true,
+      "venue_tier": "shortlist_ready",
+      "tier_reasons": [],
+      "venue_flags": [
+        "cost_unknown",
+        "screen_unknown",
+        "wifi_unknown",
+        "availability_unconfirmed",
+        "duration_unconfirmed"
+      ],
+      "score": 0.5625,
+      "score_breakdown": {
+        "budget_efficiency": {
+          "factor": 0.5,
+          "weight": 0.2,
+          "contribution": 0.1
+        },
+        "capacity_fit": {
+          "factor": 1.0,
+          "weight": 0.2,
+          "contribution": 0.2
+        },
+        "catering_flexibility": {
+          "factor": 0.25,
+          "weight": 0.15,
+          "contribution": 0.0375
+        },
+        "recording_suitability": {
+          "factor": 0.0,
+          "weight": 0.15,
+          "contribution": 0.0
+        },
+        "booking_path": {
+          "factor": 1.0,
+          "weight": 0.1,
+          "contribution": 0.1
+        },
+        "evidence_freshness": {
+          "factor": 1.0,
+          "weight": 0.1,
+          "contribution": 0.1
+        },
+        "technical_readiness": {
+          "factor": 0.0,
+          "weight": 0.05,
+          "contribution": 0.0
+        },
+        "event_window_fit": {
+          "factor": 0.5,
+          "weight": 0.05,
+          "contribution": 0.025
+        },
+        "total": 0.5625
+      }
+    },
+    {
+      "name": "CoSuite Brickell-Miami — The Lounge",
+      "address": "800 Brickell Avenue, 4th Floor, Miami, FL 33131",
+      "capacity_comfortable": 50,
+      "capacity_basis": "venue_claim",
+      "screen_status": "unknown",
+      "wifi_status": "confirmed",
+      "catering_policy": "unknown",
+      "recording_suitability": "unknown",
+      "estimated_cost_usd": null,
+      "cost_basis": "unknown",
+      "cost_local_amount": null,
+      "cost_local_currency": null,
+      "hourly_rate_usd": null,
+      "estimated_hours": null,
+      "rate_estimate_note": null,
+      "hourly_rate_local": null,
+      "rate_currency": null,
+      "booking_url": "https://cosuite.com/event-space",
+      "cost_rate_unit": "unknown",
+      "opening_hours": "Members 24/7; management hours Mon-Fri 8:30am-5:00pm; event space quoted by the Brickell team",
+      "closing_time": null,
+      "max_booking_hours": null,
+      "event_window_status": "unknown",
+      "event_window_evidence": null,
+      "latitude": 25.76614,
+      "longitude": -80.190763,
+      "verification_question_kinds": [
+        "cost_unknown",
+        "screen",
+        "event_window",
+        "availability",
+        "final_quote"
+      ],
+      "verification_questions": [
+        "Confirm the lounge rental fee; the operator prints 'Quoted by the Brickell team based on date, hours and guest count' and no rate.",
+        "Confirm whether a screen or projector is provided in the lounge.",
+        "Confirm the hire window on a Saturday: the operator prints 24/7 member access and weekday management hours but no event-space window.",
+        "Confirm the lounge capacity for a 50-person theater-style talk; the page prints 'Around 50 or more guests, depending on the layout'.",
+        "Confirm the all-in quote including any staffing, cleaning or after-hours charge."
+      ],
+      "source_url": "https://cosuite.com/event-space",
+      "source_title": "Corporate Event Space Rental in Brickell, Miami — CoSuite (fetched 2026-12-01)",
+      "evidence": {
+        "observed_facts": "The page prints 'The lounge at CoSuite Brickell-Miami is our event space', 'Around 50 or more guests, depending on the layout', 'Quoted by the Brickell team based on date, hours and guest count', and the address '800 Brickell Ave 4th Floor Miami, FL 33131'. Amenities list 'Fast Internet' and '24/7 Access'. No room rate, screen inventory or event hours are printed. No station is named; the nearest stop is unknown, not inferred.",
+        "inference": "A central-Brickell lounge at exactly the brief's size with Wi-Fi included, but every commercial term is quote-only; it is a usable central option only after a quote.",
+        "geo": "https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?address=800+Brickell+Ave%2C+Miami%2C+FL+33131&benchmark=Public_AR_Current&format=json",
+        "decision_checks": {
+          "catering": {
+            "state": "unknown",
+            "basis": "No captured CoSuite page prints a catering rule."
+          },
+          "food_delivery": {
+            "state": "unknown",
+            "basis": "No captured CoSuite page prints a delivery rule."
+          },
+          "alcohol": {
+            "state": "unknown",
+            "basis": "No captured CoSuite page prints an alcohol rule."
+          }
+        }
+      },
+      "city_slug": "miami-fl-us",
+      "accessed_on": "2026-12-01",
+      "needs_human_verify": true,
+      "venue_tier": "shortlist_ready",
+      "tier_reasons": [],
+      "venue_flags": [
+        "cost_unknown",
+        "screen_unknown",
+        "availability_unconfirmed",
+        "final_quote_required",
+        "duration_unconfirmed"
+      ],
+      "score": 0.55,
+      "score_breakdown": {
+        "budget_efficiency": {
+          "factor": 0.5,
+          "weight": 0.2,
+          "contribution": 0.1
+        },
+        "capacity_fit": {
+          "factor": 1.0,
+          "weight": 0.2,
+          "contribution": 0.2
+        },
+        "catering_flexibility": {
+          "factor": 0.0,
+          "weight": 0.15,
+          "contribution": 0.0
+        },
+        "recording_suitability": {
+          "factor": 0.0,
+          "weight": 0.15,
+          "contribution": 0.0
+        },
+        "booking_path": {
+          "factor": 1.0,
+          "weight": 0.1,
+          "contribution": 0.1
+        },
+        "evidence_freshness": {
+          "factor": 1.0,
+          "weight": 0.1,
+          "contribution": 0.1
+        },
+        "technical_readiness": {
+          "factor": 0.5,
+          "weight": 0.05,
+          "contribution": 0.025
+        },
+        "event_window_fit": {
+          "factor": 0.5,
+          "weight": 0.05,
+          "contribution": 0.025
+        },
+        "total": 0.55
+      }
+    },
+    {
+      "name": "Element by Marriott Miami Brickell — Biscayne Bay I",
+      "address": "115 SW 8th Street, Miami, FL 33130",
+      "capacity_comfortable": 50,
+      "capacity_basis": "venue_claim",
+      "screen_status": "unknown",
+      "wifi_status": "confirmed",
+      "catering_policy": "unknown",
+      "recording_suitability": "unknown",
+      "estimated_cost_usd": null,
+      "cost_basis": "unknown",
+      "cost_local_amount": null,
+      "cost_local_currency": null,
+      "hourly_rate_usd": null,
+      "estimated_hours": null,
+      "rate_estimate_note": null,
+      "hourly_rate_local": null,
+      "rate_currency": null,
+      "booking_url": "https://www.marriott.com/en-us/hotels/miaek-element-miami-brickell/events/",
+      "cost_rate_unit": "unknown",
+      "opening_hours": null,
+      "closing_time": null,
+      "max_booking_hours": null,
+      "event_window_status": "unknown",
+      "event_window_evidence": null,
+      "latitude": 25.766389,
+      "longitude": -80.196007,
+      "verification_question_kinds": [
+        "cost_unknown",
+        "screen",
+        "event_window",
+        "availability",
+        "final_quote"
+      ],
+      "verification_questions": [
+        "Confirm the meeting-room rental fee; the hotel publishes a capacity chart but no rate.",
+        "Confirm whether an in-room screen and projector are included; the hotel lists LCD projector and TV under equipment, not per room.",
+        "Confirm Saturday hire hours and whether a 09:00 start is available.",
+        "Confirm the Biscayne Bay I layout for 50 theater-style against the printed 50 maximum.",
+        "Confirm the all-in cost including any service charge, tax and AV fee."
+      ],
+      "source_url": "https://www.marriott.com/en-us/hotels/miaek-element-miami-brickell/events/",
+      "source_title": "Event & Meeting Spaces — Element by Marriott Miami Brickell (fetched 2026-12-01)",
+      "evidence": {
+        "observed_facts": "The hotel page prints 'Biscayne Bay I 32.0x21.0x13.0 757.0 Theater 50 Schoolroom 24 Conference 16 U-Shape 16 Reception 50 Banquet 50', the address '115 SW 8th Street, Miami, Florida, USA, 33130', and 'free WiFi'. It lists 'LCD Projector', 'TV', 'Video Camera' under Audio-Visual Equipment but does not assign them to the room. No rate or hire window is printed. The page says 'Miami International Airport and MetroMover provide convenience' without naming a station.",
+        "inference": "The closest Brickell hotel room to the brief at exactly 50 theater-style, with Wi-Fi stated; it is a hotel meeting room whose price, AV and Saturday access are all quote items.",
+        "geo": "https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?address=115+SW+8th+St%2C+Miami%2C+FL+33130&benchmark=Public_AR_Current&format=json",
+        "decision_checks": {
+          "catering": {
+            "state": "unknown",
+            "basis": "No captured hotel page prints a catering rule for the meeting rooms."
+          },
+          "food_delivery": {
+            "state": "unknown",
+            "basis": "No captured hotel page prints a delivery rule."
+          },
+          "alcohol": {
+            "state": "unknown",
+            "basis": "No captured hotel page prints an alcohol rule; a hotel bar is not a room permission."
+          }
+        }
+      },
+      "city_slug": "miami-fl-us",
+      "accessed_on": "2026-12-01",
+      "needs_human_verify": true,
+      "venue_tier": "shortlist_ready",
+      "tier_reasons": [],
+      "venue_flags": [
+        "cost_unknown",
+        "screen_unknown",
+        "availability_unconfirmed",
+        "final_quote_required",
+        "duration_unconfirmed"
+      ],
+      "score": 0.55,
+      "score_breakdown": {
+        "budget_efficiency": {
+          "factor": 0.5,
+          "weight": 0.2,
+          "contribution": 0.1
+        },
+        "capacity_fit": {
+          "factor": 1.0,
+          "weight": 0.2,
+          "contribution": 0.2
+        },
+        "catering_flexibility": {
+          "factor": 0.0,
+          "weight": 0.15,
+          "contribution": 0.0
+        },
+        "recording_suitability": {
+          "factor": 0.0,
+          "weight": 0.15,
+          "contribution": 0.0
+        },
+        "booking_path": {
+          "factor": 1.0,
+          "weight": 0.1,
+          "contribution": 0.1
+        },
+        "evidence_freshness": {
+          "factor": 1.0,
+          "weight": 0.1,
+          "contribution": 0.1
+        },
+        "technical_readiness": {
+          "factor": 0.5,
+          "weight": 0.05,
+          "contribution": 0.025
+        },
+        "event_window_fit": {
+          "factor": 0.5,
+          "weight": 0.05,
+          "contribution": 0.025
+        },
+        "total": 0.55
+      }
+    },
+    {
+      "name": "Element by Marriott Miami Brickell — Biscayne Bay II",
+      "address": "115 SW 8th Street, Miami, FL 33130",
+      "capacity_comfortable": 50,
+      "capacity_basis": "venue_claim",
+      "screen_status": "unknown",
+      "wifi_status": "confirmed",
+      "catering_policy": "unknown",
+      "recording_suitability": "unknown",
+      "estimated_cost_usd": null,
+      "cost_basis": "unknown",
+      "cost_local_amount": null,
+      "cost_local_currency": null,
+      "hourly_rate_usd": null,
+      "estimated_hours": null,
+      "rate_estimate_note": null,
+      "hourly_rate_local": null,
+      "rate_currency": null,
+      "booking_url": "https://www.marriott.com/en-us/hotels/miaek-element-miami-brickell/events/",
+      "cost_rate_unit": "unknown",
+      "opening_hours": null,
+      "closing_time": null,
+      "max_booking_hours": null,
+      "event_window_status": "unknown",
+      "event_window_evidence": null,
+      "latitude": 25.766389,
+      "longitude": -80.196007,
+      "verification_question_kinds": [
+        "cost_unknown",
+        "screen",
+        "event_window",
+        "availability",
+        "final_quote"
+      ],
+      "verification_questions": [
+        "Confirm the meeting-room rental fee; no rate is published.",
+        "Confirm whether a screen and projector are included in Biscayne Bay II.",
+        "Confirm Saturday hire hours and a 09:00 start.",
+        "Confirm the room's 50 theater-style maximum and whether the two Biscayne Bay rooms can be combined.",
+        "Confirm the all-in cost including service charge, tax and AV."
+      ],
+      "source_url": "https://www.marriott.com/en-us/hotels/miaek-element-miami-brickell/events/",
+      "source_title": "Event & Meeting Spaces — Element by Marriott Miami Brickell (fetched 2026-12-01)",
+      "evidence": {
+        "observed_facts": "The capacity chart prints 'Biscayne Bay II 32.0x21.0x13.0 762.0 Theater 50 Schoolroom 24 Conference 16 U-Shape 16 Reception 50 Banquet 40' at 115 SW 8th Street. 'free WiFi' is printed on the page. No rate or hire window is printed, and no station is named.",
+        "inference": "A second 50-seat Brickell hotel room of the same size class as Biscayne Bay I; the only difference is the banquet figure, so the two are alternates rather than separate offers.",
+        "geo": "https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?address=115+SW+8th+St%2C+Miami%2C+FL+33130&benchmark=Public_AR_Current&format=json",
+        "decision_checks": {
+          "catering": {
+            "state": "unknown",
+            "basis": "No captured hotel page prints a catering rule."
+          },
+          "food_delivery": {
+            "state": "unknown",
+            "basis": "No captured hotel page prints a delivery rule."
+          },
+          "alcohol": {
+            "state": "unknown",
+            "basis": "No captured hotel page prints an alcohol rule."
+          }
+        }
+      },
+      "city_slug": "miami-fl-us",
+      "accessed_on": "2026-12-01",
+      "needs_human_verify": true,
+      "venue_tier": "shortlist_ready",
+      "tier_reasons": [],
+      "venue_flags": [
+        "cost_unknown",
+        "screen_unknown",
+        "availability_unconfirmed",
+        "final_quote_required",
+        "duration_unconfirmed"
+      ],
+      "score": 0.55,
+      "score_breakdown": {
+        "budget_efficiency": {
+          "factor": 0.5,
+          "weight": 0.2,
+          "contribution": 0.1
+        },
+        "capacity_fit": {
+          "factor": 1.0,
+          "weight": 0.2,
+          "contribution": 0.2
+        },
+        "catering_flexibility": {
+          "factor": 0.0,
+          "weight": 0.15,
+          "contribution": 0.0
+        },
+        "recording_suitability": {
+          "factor": 0.0,
+          "weight": 0.15,
+          "contribution": 0.0
+        },
+        "booking_path": {
+          "factor": 1.0,
+          "weight": 0.1,
+          "contribution": 0.1
+        },
+        "evidence_freshness": {
+          "factor": 1.0,
+          "weight": 0.1,
+          "contribution": 0.1
+        },
+        "technical_readiness": {
+          "factor": 0.5,
+          "weight": 0.05,
+          "contribution": 0.025
+        },
+        "event_window_fit": {
+          "factor": 0.5,
+          "weight": 0.05,
+          "contribution": 0.025
+        },
+        "total": 0.55
+      }
+    },
+    {
+      "name": "HistoryMiami Museum — North Lobby",
+      "address": "101 West Flagler Street, Miami, FL 33130",
+      "capacity_comfortable": 75,
+      "capacity_basis": "venue_claim",
+      "screen_status": "unknown",
+      "wifi_status": "unknown",
+      "catering_policy": "unknown",
+      "recording_suitability": "unknown",
+      "estimated_cost_usd": null,
+      "cost_basis": "unknown",
+      "cost_local_amount": null,
+      "cost_local_currency": null,
+      "hourly_rate_usd": null,
+      "estimated_hours": null,
+      "rate_estimate_note": null,
+      "hourly_rate_local": null,
+      "rate_currency": null,
+      "booking_url": "https://temp.historymiami.org/corporate-non-profit/",
+      "cost_rate_unit": "unknown",
+      "opening_hours": null,
+      "closing_time": null,
+      "max_booking_hours": null,
+      "event_window_status": "unknown",
+      "event_window_evidence": null,
+      "latitude": 25.774137,
+      "longitude": -80.196143,
+      "verification_question_kinds": [
+        "cost_unknown",
+        "screen",
+        "wifi",
+        "event_window",
+        "availability"
+      ],
+      "verification_questions": [
+        "Confirm the rental fee for the North Lobby; no rate is printed on the captured museum pages.",
+        "Confirm whether a screen or projector is included in the lobby rental.",
+        "Confirm guest Wi-Fi availability in the lobby.",
+        "Confirm Saturday hire hours and a 09:00 load-in; the museum prints no rental window.",
+        "Confirm whether the lobby can be configured theater-style for 50 and still allow gallery access."
+      ],
+      "source_url": "https://www.miamidda.com/files/assets/miamidda/v/1/business-development/documents/data-amp-research/research-amp-reports/downtown_venues_jan2025.pdf",
+      "source_title": "Downtown Miami Venues — Miami Downtown Development Authority (January 2025)",
+      "evidence": {
+        "observed_facts": "The DDA guide prints 'North Lobby 1,700 SqFt 75 80 50 250' (theater 75, banquet 80, classroom 50, reception 250) at 101 W Flagler St. The museum's corporate page prints the Government Center Metrorail and Metromover proximity and the ymartinez@historymiami.org contact, but no rate or hours.",
+        "inference": "A 75-seat lobby one size above the brief, with the same transit advantage as the theater; the event configuration and price are unstated.",
+        "geo": "https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?address=101+W+Flagler+St%2C+Miami%2C+FL+33130&benchmark=Public_AR_Current&format=json",
+        "decision_checks": {
+          "catering": {
+            "state": "unknown",
+            "basis": "No captured HistoryMiami page prints a catering rule."
+          },
+          "food_delivery": {
+            "state": "unknown",
+            "basis": "No captured HistoryMiami page prints a delivery rule."
+          },
+          "alcohol": {
+            "state": "unknown",
+            "basis": "No captured HistoryMiami page prints an alcohol rule."
+          }
+        }
+      },
+      "city_slug": "miami-fl-us",
+      "accessed_on": "2026-12-01",
+      "needs_human_verify": true,
+      "venue_tier": "shortlist_ready",
+      "tier_reasons": [],
+      "venue_flags": [
+        "cost_unknown",
+        "screen_unknown",
+        "wifi_unknown",
+        "availability_unconfirmed",
+        "duration_unconfirmed"
+      ],
+      "score": 0.525,
+      "score_breakdown": {
+        "budget_efficiency": {
+          "factor": 0.5,
+          "weight": 0.2,
+          "contribution": 0.1
+        },
+        "capacity_fit": {
+          "factor": 1.0,
+          "weight": 0.2,
+          "contribution": 0.2
+        },
+        "catering_flexibility": {
+          "factor": 0.0,
+          "weight": 0.15,
+          "contribution": 0.0
+        },
+        "recording_suitability": {
+          "factor": 0.0,
+          "weight": 0.15,
+          "contribution": 0.0
+        },
+        "booking_path": {
+          "factor": 1.0,
+          "weight": 0.1,
+          "contribution": 0.1
+        },
+        "evidence_freshness": {
+          "factor": 1.0,
+          "weight": 0.1,
+          "contribution": 0.1
+        },
+        "technical_readiness": {
+          "factor": 0.0,
+          "weight": 0.05,
+          "contribution": 0.0
+        },
+        "event_window_fit": {
+          "factor": 0.5,
+          "weight": 0.05,
+          "contribution": 0.025
+        },
+        "total": 0.525
+      }
+    },
+    {
+      "name": "New World Center — Ensemble Room 3",
+      "address": "500 17th Street, Miami Beach, FL 33139",
+      "capacity_comfortable": 40,
+      "capacity_basis": "venue_claim",
+      "screen_status": "unknown",
+      "wifi_status": "unknown",
+      "catering_policy": "in_house_only",
+      "recording_suitability": "unknown",
+      "estimated_cost_usd": null,
+      "cost_basis": "unknown",
+      "cost_local_amount": null,
+      "cost_local_currency": null,
+      "hourly_rate_usd": null,
+      "estimated_hours": null,
+      "rate_estimate_note": null,
+      "hourly_rate_local": null,
+      "rate_currency": null,
+      "booking_url": "https://www.nws.edu/rent-nws/rent-overview/",
+      "cost_rate_unit": "unknown",
+      "opening_hours": null,
+      "closing_time": null,
+      "max_booking_hours": null,
+      "event_window_status": "unknown",
+      "event_window_evidence": null,
+      "latitude": 25.792203,
+      "longitude": -80.132343,
+      "verification_question_kinds": [
+        "cost_unknown",
+        "screen",
+        "wifi",
+        "event_window",
+        "availability",
+        "availability"
+      ],
+      "verification_questions": [
+        "Confirm the Ensemble Room rental fee; no rate is printed.",
+        "Confirm whether a screen or monitor is included.",
+        "Confirm guest Wi-Fi availability.",
+        "Confirm Saturday hire hours and a 09:00 load-in.",
+        "Confirm the 40-seat theater capacity is fixed and whether two ensemble rooms can be combined for 50.",
+        "Confirm the nearest Metrorail or Metromover stop to Ensemble Room 3; the captured operator page prints no station name, so the stop is unknown rather than inferred."
+      ],
+      "source_url": "https://www.nws.edu/rent-nws/rent-overview/",
+      "source_title": "Rent Overview — New World Center (fetched 2026-12-01)",
+      "evidence": {
+        "observed_facts": "The capacity chart prints 'Ensemble Rooms 40 - Theater w/presenter 40 - Seated, at rounds 50 - Standing 20 - Boardroom, rectangular' at 500 17th Street. The page prints the exclusive caterer TICED. No rate or window is printed. The operator page prints no station name; the nearest transit stop is unknown, not inferred.",
+        "inference": "The smallest New World Center room, 40 theater-style, which is below the brief's 50 but the closest room in the building; it would need a combined-room or standing configuration.",
+        "geo": "https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?address=500+17th+St%2C+Miami+Beach%2C+FL+33139&benchmark=Public_AR_Current&format=json",
+        "decision_checks": {
+          "catering": {
+            "state": "in_house_only",
+            "basis": "The rent page names TICED as the exclusive food and beverage partner."
+          },
+          "food_delivery": {
+            "state": "unknown",
+            "basis": "No captured page prints a delivery rule."
+          },
+          "alcohol": {
+            "state": "unknown",
+            "basis": "No captured page prints an alcohol rule."
+          }
+        }
+      },
+      "city_slug": "miami-fl-us",
+      "accessed_on": "2026-12-01",
+      "needs_human_verify": true,
+      "venue_tier": "shortlist_ready",
+      "tier_reasons": [],
+      "venue_flags": [
+        "capacity_40_49",
+        "cost_unknown",
+        "screen_unknown",
+        "wifi_unknown",
+        "availability_unconfirmed",
+        "duration_unconfirmed"
+      ],
+      "score": 0.5025,
+      "score_breakdown": {
+        "budget_efficiency": {
+          "factor": 0.5,
+          "weight": 0.2,
+          "contribution": 0.1
+        },
+        "capacity_fit": {
+          "factor": 0.7,
+          "weight": 0.2,
+          "contribution": 0.14
+        },
+        "catering_flexibility": {
+          "factor": 0.25,
+          "weight": 0.15,
+          "contribution": 0.0375
+        },
+        "recording_suitability": {
+          "factor": 0.0,
+          "weight": 0.15,
+          "contribution": 0.0
+        },
+        "booking_path": {
+          "factor": 1.0,
+          "weight": 0.1,
+          "contribution": 0.1
+        },
+        "evidence_freshness": {
+          "factor": 1.0,
+          "weight": 0.1,
+          "contribution": 0.1
+        },
+        "technical_readiness": {
+          "factor": 0.0,
+          "weight": 0.05,
+          "contribution": 0.0
+        },
+        "event_window_fit": {
+          "factor": 0.5,
+          "weight": 0.05,
+          "contribution": 0.025
+        },
+        "total": 0.5025
+      }
+    },
+    {
+      "name": "The LAB Miami — Dock Event Hall",
+      "address": "400 NW 26th Street, Miami, FL 33127",
+      "capacity_comfortable": 200,
+      "capacity_basis": "venue_claim",
+      "screen_status": "unknown",
+      "wifi_status": "confirmed",
+      "catering_policy": "in_house_available",
+      "recording_suitability": "unknown",
+      "estimated_cost_usd": null,
+      "cost_basis": "unknown",
+      "cost_local_amount": null,
+      "cost_local_currency": null,
+      "hourly_rate_usd": null,
+      "estimated_hours": null,
+      "rate_estimate_note": null,
+      "hourly_rate_local": null,
+      "rate_currency": null,
+      "booking_url": "https://thelabmiami.com/host",
+      "cost_rate_unit": "unknown",
+      "opening_hours": null,
+      "closing_time": null,
+      "max_booking_hours": null,
+      "event_window_status": "unknown",
+      "event_window_evidence": null,
+      "latitude": 25.801328,
+      "longitude": -80.202153,
+      "verification_question_kinds": [
+        "cost_unknown",
+        "screen",
+        "event_window",
+        "availability",
+        "final_quote",
+        "availability"
+      ],
+      "verification_questions": [
+        "Confirm the Dock Event Hall rate; no price is printed.",
+        "Confirm whether the hall has a screen and AV included.",
+        "Confirm Saturday hire hours and a 09:00 load-in.",
+        "Confirm whether the 200-capacity hall can be split or curtained for 50.",
+        "Confirm the all-in quote including AV and staffing.",
+        "Confirm the nearest Metrorail or Metromover stop to Dock Event Hall; the captured operator page prints no station name, so the stop is unknown rather than inferred."
+      ],
+      "source_url": "https://thelabmiami.com/host",
+      "source_title": "Host an Event — The LAB Miami (fetched 2026-12-01)",
+      "evidence": {
+        "observed_facts": "The host page prints '200 people DOCK EVENT HALL' and 'A versatile event space ... with modern AV capabilities and adaptable seating arrangements'. The contact page prints 'THE DOCK 400 NW 26th St Miami, FL 33127'. No rate or window is printed. The operator page prints no station name; the nearest transit stop is unknown, not inferred.",
+        "inference": "The original LAB building's 200-capacity hall; four times the brief but the closest LAB room to a mid-size conference, at an unpublished price.",
+        "geo": "https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?address=400+NW+26th+St%2C+Miami%2C+FL+33127&benchmark=Public_AR_Current&format=json",
+        "decision_checks": {
+          "catering": {
+            "state": "in_house_available",
+            "basis": "The host page prints 'catering partnerships'."
+          },
+          "food_delivery": {
+            "state": "unknown",
+            "basis": "No captured LAB page prints a delivery rule."
+          },
+          "alcohol": {
+            "state": "unknown",
+            "basis": "No captured LAB page prints an alcohol rule."
+          }
+        }
+      },
+      "city_slug": "miami-fl-us",
+      "accessed_on": "2026-12-01",
+      "needs_human_verify": true,
+      "venue_tier": "shortlist_ready",
+      "tier_reasons": [],
+      "venue_flags": [
+        "oversized_capacity",
+        "cost_unknown",
+        "screen_unknown",
+        "availability_unconfirmed",
+        "final_quote_required",
+        "duration_unconfirmed"
+      ],
+      "score": 0.455,
+      "score_breakdown": {
+        "budget_efficiency": {
+          "factor": 0.5,
+          "weight": 0.2,
+          "contribution": 0.1
+        },
+        "capacity_fit": {
+          "factor": 0.0,
+          "weight": 0.2,
+          "contribution": 0.0
+        },
+        "catering_flexibility": {
+          "factor": 0.7,
+          "weight": 0.15,
+          "contribution": 0.105
+        },
+        "recording_suitability": {
+          "factor": 0.0,
+          "weight": 0.15,
+          "contribution": 0.0
+        },
+        "booking_path": {
+          "factor": 1.0,
+          "weight": 0.1,
+          "contribution": 0.1
+        },
+        "evidence_freshness": {
+          "factor": 1.0,
+          "weight": 0.1,
+          "contribution": 0.1
+        },
+        "technical_readiness": {
+          "factor": 0.5,
+          "weight": 0.05,
+          "contribution": 0.025
+        },
+        "event_window_fit": {
+          "factor": 0.5,
+          "weight": 0.05,
+          "contribution": 0.025
+        },
+        "total": 0.455
+      }
+    },
+    {
+      "name": "The LAB Miami — LAB Event Hall",
+      "address": "2750 NW 3rd Avenue, Suite 24, Miami, FL 33127",
+      "capacity_comfortable": 250,
+      "capacity_basis": "venue_claim",
+      "screen_status": "unknown",
+      "wifi_status": "confirmed",
+      "catering_policy": "in_house_available",
+      "recording_suitability": "unknown",
+      "estimated_cost_usd": null,
+      "cost_basis": "unknown",
+      "cost_local_amount": null,
+      "cost_local_currency": null,
+      "hourly_rate_usd": null,
+      "estimated_hours": null,
+      "rate_estimate_note": null,
+      "hourly_rate_local": null,
+      "rate_currency": null,
+      "booking_url": "https://thelabmiami.com/host",
+      "cost_rate_unit": "unknown",
+      "opening_hours": null,
+      "closing_time": null,
+      "max_booking_hours": null,
+      "event_window_status": "unknown",
+      "event_window_evidence": null,
+      "latitude": 25.802301,
+      "longitude": -80.201218,
+      "verification_question_kinds": [
+        "cost_unknown",
+        "screen",
+        "event_window",
+        "availability",
+        "final_quote"
+      ],
+      "verification_questions": [
+        "Confirm the LAB Event Hall rental fee; the venue's host page prints capacities and 'SUBMIT EVENT REQUEST' but no rate.",
+        "Confirm whether the room's presentation screen and AV system are included; the host page prints 'professional AV systems' without a screen inventory.",
+        "Confirm Saturday hire hours and a 09:00 load-in; the host page prints no rental window.",
+        "Confirm 2027 availability for the 250-capacity hall and whether a smaller configuration is priced differently.",
+        "Confirm the all-in quote including AV, staffing and any catering partnership fee."
+      ],
+      "source_url": "https://thelabmiami.com/host",
+      "source_title": "Host an Event — The LAB Miami (fetched 2026-12-01)",
+      "evidence": {
+        "observed_facts": "The host page prints 'Two distinctive venues ... Six unique spaces', '250 people LAB EVENT HALL', '75 people LAB LIVING ROOM', '200 people DOCK EVENT HALL', '50 people DOCK FLEX SPACE', '40 people OUTDOOR IDEA GARDEN', 'High-speed WiFi, professional AV systems, and video conferencing capabilities', and 'catering partnerships'. The contact page prints 'THE LAB 2750 NW 3rd Ave #24 Miami, FL 33127' and 'THE DOCK 400 NW 26th St Miami, FL 33127'. No rate, hire window or station is printed.",
+        "inference": "Miami's best-known tech venue, but the 250-capacity hall is five times the brief; only the Dock Flex Space at 50 matches the room size, and every commercial term is inquiry-only.",
+        "geo": "https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?address=2750+NW+3rd+Ave%2C+Miami%2C+FL+33127&benchmark=Public_AR_Current&format=json",
+        "decision_checks": {
+          "catering": {
+            "state": "in_house_available",
+            "basis": "The host page prints 'catering partnerships' and 'Full-Service Support ... catering partnerships', but no outside-caterer rule."
+          },
+          "food_delivery": {
+            "state": "unknown",
+            "basis": "No captured LAB page prints a delivery rule."
+          },
+          "alcohol": {
+            "state": "unknown",
+            "basis": "No captured LAB page prints an alcohol rule."
+          }
+        }
+      },
+      "city_slug": "miami-fl-us",
+      "accessed_on": "2026-12-01",
+      "needs_human_verify": true,
+      "venue_tier": "shortlist_ready",
+      "tier_reasons": [],
+      "venue_flags": [
+        "oversized_capacity",
+        "cost_unknown",
+        "screen_unknown",
+        "availability_unconfirmed",
+        "final_quote_required",
+        "duration_unconfirmed"
+      ],
+      "score": 0.455,
+      "score_breakdown": {
+        "budget_efficiency": {
+          "factor": 0.5,
+          "weight": 0.2,
+          "contribution": 0.1
+        },
+        "capacity_fit": {
+          "factor": 0.0,
+          "weight": 0.2,
+          "contribution": 0.0
+        },
+        "catering_flexibility": {
+          "factor": 0.7,
+          "weight": 0.15,
+          "contribution": 0.105
+        },
+        "recording_suitability": {
+          "factor": 0.0,
+          "weight": 0.15,
+          "contribution": 0.0
+        },
+        "booking_path": {
+          "factor": 1.0,
+          "weight": 0.1,
+          "contribution": 0.1
+        },
+        "evidence_freshness": {
+          "factor": 1.0,
+          "weight": 0.1,
+          "contribution": 0.1
+        },
+        "technical_readiness": {
+          "factor": 0.5,
+          "weight": 0.05,
+          "contribution": 0.025
+        },
+        "event_window_fit": {
+          "factor": 0.5,
+          "weight": 0.05,
+          "contribution": 0.025
+        },
+        "total": 0.455
+      }
+    },
+    {
+      "name": "HistoryMiami Museum — Theater",
+      "address": "101 West Flagler Street, Miami, FL 33130",
+      "capacity_comfortable": 160,
+      "capacity_basis": "venue_claim",
+      "screen_status": "unknown",
+      "wifi_status": "unknown",
+      "catering_policy": "unknown",
+      "recording_suitability": "unknown",
+      "estimated_cost_usd": null,
+      "cost_basis": "unknown",
+      "cost_local_amount": null,
+      "cost_local_currency": null,
+      "hourly_rate_usd": null,
+      "estimated_hours": null,
+      "rate_estimate_note": null,
+      "hourly_rate_local": null,
+      "rate_currency": null,
+      "booking_url": "https://temp.historymiami.org/corporate-non-profit/",
+      "cost_rate_unit": "unknown",
+      "opening_hours": null,
+      "closing_time": null,
+      "max_booking_hours": null,
+      "event_window_status": "unknown",
+      "event_window_evidence": null,
+      "latitude": 25.774137,
+      "longitude": -80.196143,
+      "verification_question_kinds": [
+        "cost_unknown",
+        "screen",
+        "wifi",
+        "event_window",
+        "availability"
+      ],
+      "verification_questions": [
+        "Confirm the rental fee for the 160-seat theater; the museum's rental pages print a contact address but no rate.",
+        "Confirm whether the theater has a projection screen and AV package included in the rental.",
+        "Confirm whether guest Wi-Fi is provided in the theater.",
+        "Confirm Saturday hire hours and whether a 09:00 load-in is possible; the museum page prints no rental window.",
+        "Confirm 2027 availability for the theater and whether the museum closes galleries during the event."
+      ],
+      "source_url": "https://www.miamidda.com/files/assets/miamidda/v/1/business-development/documents/data-amp-research/research-amp-reports/downtown_venues_jan2025.pdf",
+      "source_title": "Downtown Miami Venues — Miami Downtown Development Authority (January 2025)",
+      "evidence": {
+        "observed_facts": "The Miami DDA's January 2025 downtown venues guide prints the HistoryMiami spec table: 'Theater 1,780 SqFt 160 80 50 150' and 'North Lobby 1,700 SqFt 75 80 50 250', with '101 W Flagler St, Miami, FL 33130'. The museum's own corporate page prints 'HistoryMiami and the Cultural Plaza are connected to the Miami-Dade Cultural Parking Garage and just steps away from the Government Center Metrorail and Metromover' and the contact 'Yusneli Martinez at ymartinez@historymiami.org'. No rental rate is printed on the captured museum pages.",
+        "inference": "A 160-seat downtown theater with a named Metrorail station at the door; the capacity comes from the DDA guide rather than a museum rate card, and the price is inquiry-only.",
+        "geo": "https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?address=101+W+Flagler+St%2C+Miami%2C+FL+33130&benchmark=Public_AR_Current&format=json",
+        "decision_checks": {
+          "catering": {
+            "state": "unknown",
+            "basis": "No captured HistoryMiami rental page prints a catering rule."
+          },
+          "food_delivery": {
+            "state": "unknown",
+            "basis": "No captured HistoryMiami page prints a food-delivery rule."
+          },
+          "alcohol": {
+            "state": "unknown",
+            "basis": "No captured HistoryMiami page prints an alcohol rule; it remains an event-licence question."
+          }
+        }
+      },
+      "city_slug": "miami-fl-us",
+      "accessed_on": "2026-12-01",
+      "needs_human_verify": true,
+      "venue_tier": "shortlist_ready",
+      "tier_reasons": [],
+      "venue_flags": [
+        "cost_unknown",
+        "screen_unknown",
+        "wifi_unknown",
+        "availability_unconfirmed",
+        "duration_unconfirmed"
+      ],
+      "score": 0.445,
+      "score_breakdown": {
+        "budget_efficiency": {
+          "factor": 0.5,
+          "weight": 0.2,
+          "contribution": 0.1
+        },
+        "capacity_fit": {
+          "factor": 0.6,
+          "weight": 0.2,
+          "contribution": 0.12
+        },
+        "catering_flexibility": {
+          "factor": 0.0,
+          "weight": 0.15,
+          "contribution": 0.0
+        },
+        "recording_suitability": {
+          "factor": 0.0,
+          "weight": 0.15,
+          "contribution": 0.0
+        },
+        "booking_path": {
+          "factor": 1.0,
+          "weight": 0.1,
+          "contribution": 0.1
+        },
+        "evidence_freshness": {
+          "factor": 1.0,
+          "weight": 0.1,
+          "contribution": 0.1
+        },
+        "technical_readiness": {
+          "factor": 0.0,
+          "weight": 0.05,
+          "contribution": 0.0
+        },
+        "event_window_fit": {
+          "factor": 0.5,
+          "weight": 0.05,
+          "contribution": 0.025
+        },
+        "total": 0.445
+      }
+    },
+    {
+      "name": "Superblue Miami — Event Space",
+      "address": "1101 NW 23rd Street, Miami, FL 33127",
+      "capacity_comfortable": 300,
+      "capacity_basis": "venue_claim",
+      "screen_status": "unknown",
+      "wifi_status": "unknown",
+      "catering_policy": "in_house_available",
+      "recording_suitability": "unknown",
+      "estimated_cost_usd": null,
+      "cost_basis": "unknown",
+      "cost_local_amount": null,
+      "cost_local_currency": null,
+      "hourly_rate_usd": null,
+      "estimated_hours": null,
+      "rate_estimate_note": null,
+      "hourly_rate_local": null,
+      "rate_currency": null,
+      "booking_url": "https://www.superblue.com/private-events",
+      "cost_rate_unit": "unknown",
+      "opening_hours": null,
+      "closing_time": null,
+      "max_booking_hours": null,
+      "event_window_status": "unknown",
+      "event_window_evidence": null,
+      "latitude": 25.799093,
+      "longitude": -80.213347,
+      "verification_question_kinds": [
+        "cost_unknown",
+        "screen",
+        "wifi",
+        "event_window",
+        "availability",
+        "availability"
+      ],
+      "verification_questions": [
+        "Confirm the event-space rental fee; the page prints 'Email us to receive a custom proposal' and no rate.",
+        "Confirm whether a screen or projection wall is available in the 5,000 sq ft event space.",
+        "Confirm guest Wi-Fi availability.",
+        "Confirm Saturday hire hours and a 09:00 load-in.",
+        "Confirm whether a 50-person event can use a smaller space and what that costs.",
+        "Confirm the nearest Metrorail or Metromover stop to Event Space; the captured operator page prints no station name, so the stop is unknown rather than inferred."
+      ],
+      "source_url": "https://www.superblue.com/private-events",
+      "source_title": "Private Events at Superblue Miami (fetched 2026-12-01)",
+      "evidence": {
+        "observed_facts": "The page prints 'Our 5,000 square foot dedicated event space accommodates more than 300 guests', 'From intimate gatherings for groups as small as 20, to sit down dinners for 150, or concerts and standing engagements for up to 400', 'The rental fee depends on the event format, spaces used, timing and day of the week. Email us to receive a custom proposal', 'We do work with a preferred caterer', 'you are not limited to those vendors', 'a prep kitchen equipped with a convection oven, refrigerator, three compartment sink, and ice machine', and the address '1101 NW 23 St, Miami, FL 33127'. No rate or window is printed. The operator page prints no station name; the nearest transit stop is unknown, not inferred.",
+        "inference": "A 5,000 sq ft immersive-art event space that can scale down to 20-150, with a prep kitchen and a non-exclusive preferred caterer; price and technical inventory are inquiry items.",
+        "geo": "https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?address=1101+NW+23rd+St%2C+Miami%2C+FL+33127&benchmark=Public_AR_Current&format=json",
+        "decision_checks": {
+          "catering": {
+            "state": "in_house_available",
+            "basis": "The page prints 'We do work with a preferred caterer that we highly recommend' and 'you are not limited to those vendors'."
+          },
+          "food_delivery": {
+            "state": "unknown",
+            "basis": "No captured Superblue page prints a delivery rule."
+          },
+          "alcohol": {
+            "state": "unknown",
+            "basis": "No captured Superblue page prints an alcohol rule."
+          }
+        }
+      },
+      "city_slug": "miami-fl-us",
+      "accessed_on": "2026-12-01",
+      "needs_human_verify": true,
+      "venue_tier": "shortlist_ready",
+      "tier_reasons": [],
+      "venue_flags": [
+        "oversized_capacity",
+        "cost_unknown",
+        "screen_unknown",
+        "wifi_unknown",
+        "availability_unconfirmed",
+        "duration_unconfirmed"
+      ],
+      "score": 0.43,
+      "score_breakdown": {
+        "budget_efficiency": {
+          "factor": 0.5,
+          "weight": 0.2,
+          "contribution": 0.1
+        },
+        "capacity_fit": {
+          "factor": 0.0,
+          "weight": 0.2,
+          "contribution": 0.0
+        },
+        "catering_flexibility": {
+          "factor": 0.7,
+          "weight": 0.15,
+          "contribution": 0.105
+        },
+        "recording_suitability": {
+          "factor": 0.0,
+          "weight": 0.15,
+          "contribution": 0.0
+        },
+        "booking_path": {
+          "factor": 1.0,
+          "weight": 0.1,
+          "contribution": 0.1
+        },
+        "evidence_freshness": {
+          "factor": 1.0,
+          "weight": 0.1,
+          "contribution": 0.1
+        },
+        "technical_readiness": {
+          "factor": 0.0,
+          "weight": 0.05,
+          "contribution": 0.0
+        },
+        "event_window_fit": {
+          "factor": 0.5,
+          "weight": 0.05,
+          "contribution": 0.025
+        },
+        "total": 0.43
+      }
+    },
+    {
+      "name": "Newman Alumni Center — Multi-Purpose Room AB/BC",
+      "address": "6200 San Amaro Drive, Suite 200, Coral Gables, FL 33146",
+      "capacity_comfortable": 250,
+      "capacity_basis": "venue_claim",
+      "screen_status": "unknown",
+      "wifi_status": "unknown",
+      "catering_policy": "in_house_only",
+      "recording_suitability": "unknown",
+      "estimated_cost_usd": 1250.0,
+      "cost_basis": "published_rate",
+      "cost_local_amount": 1250.0,
+      "cost_local_currency": "USD",
+      "hourly_rate_usd": null,
+      "estimated_hours": null,
+      "rate_estimate_note": null,
+      "hourly_rate_local": null,
+      "rate_currency": null,
+      "booking_url": "https://www.newmanalumnicenter.com/",
+      "cost_rate_unit": "event",
+      "opening_hours": null,
+      "closing_time": null,
+      "max_booking_hours": null,
+      "event_window_status": "unknown",
+      "event_window_evidence": null,
+      "latitude": 25.712307,
+      "longitude": -80.283272,
+      "verification_question_kinds": [
+        "event_window",
+        "wifi",
+        "screen",
+        "availability",
+        "booking_terms",
+        "availability"
+      ],
+      "verification_questions": [
+        "Confirm Saturday hire hours and a 09:00 load-in.",
+        "Confirm guest Wi-Fi availability.",
+        "Confirm whether a screen and projector are included.",
+        "Confirm 2027 availability and whether the community rate ($1,250) applies to a free public event.",
+        "Confirm the 15% catering surcharge and authorized-caterer rule.",
+        "Confirm the nearest Metrorail or Metromover stop to Multi-Purpose Room AB/BC; the captured operator page prints no station name, so the stop is unknown rather than inferred."
+      ],
+      "source_url": "https://www.alumni.miami.edu/_assets/pdf/new-capacity-and-rate-sheet-060125.pdf",
+      "source_title": "Newman Alumni Center — Rental Facilities Room Capacity and Rates (accessed 2026-12-01)",
+      "evidence": {
+        "observed_facts": "The rate sheet prints 'Multi-purpose Room AB or BC 2,426 [SF] 300 [reception] 250 [theater] 180 [banquet] $1,250 [community] $940 [alumni/non-profit] $625 [university departments]'. It prints the flat-fee inclusion, the 15% catering surcharge and the authorized-caterer rule. The address is 6200 San Amaro Drive, Suite 200, Coral Gables. No window or Wi-Fi statement is printed. The operator page prints no station name; the nearest transit stop is unknown, not inferred.",
+        "inference": "A 250-seat divisible room at a published $1,250 community rate; twice the brief's size and subject to the same mandatory caterer list.",
+        "geo": "https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?address=6200+San+Amaro+Dr%2C+Coral+Gables%2C+FL+33146&benchmark=Public_AR_Current&format=json",
+        "decision_checks": {
+          "catering": {
+            "state": "in_house_only",
+            "basis": "The rate sheet prints 'Clients must use one of the center's authorized caterers'."
+          },
+          "food_delivery": {
+            "state": "unknown",
+            "basis": "No captured page prints a delivery rule."
+          },
+          "alcohol": {
+            "state": "unknown",
+            "basis": "No captured page prints an alcohol rule."
+          }
+        }
+      },
+      "city_slug": "miami-fl-us",
+      "accessed_on": "2026-12-01",
+      "needs_human_verify": true,
+      "venue_tier": "shortlist_ready",
+      "tier_reasons": [],
+      "venue_flags": [
+        "oversized_capacity",
+        "screen_unknown",
+        "wifi_unknown",
+        "availability_unconfirmed",
+        "duration_unconfirmed"
+      ],
+      "score": 0.4125,
+      "score_breakdown": {
+        "budget_efficiency": {
+          "factor": 0.75,
+          "weight": 0.2,
+          "contribution": 0.15
+        },
+        "capacity_fit": {
+          "factor": 0.0,
+          "weight": 0.2,
+          "contribution": 0.0
+        },
+        "catering_flexibility": {
+          "factor": 0.25,
+          "weight": 0.15,
+          "contribution": 0.0375
+        },
+        "recording_suitability": {
+          "factor": 0.0,
+          "weight": 0.15,
+          "contribution": 0.0
+        },
+        "booking_path": {
+          "factor": 1.0,
+          "weight": 0.1,
+          "contribution": 0.1
+        },
+        "evidence_freshness": {
+          "factor": 1.0,
+          "weight": 0.1,
+          "contribution": 0.1
+        },
+        "technical_readiness": {
+          "factor": 0.0,
+          "weight": 0.05,
+          "contribution": 0.0
+        },
+        "event_window_fit": {
+          "factor": 0.5,
+          "weight": 0.05,
+          "contribution": 0.025
+        },
+        "total": 0.4125
+      }
+    },
+    {
+      "name": "New World Center — Truist Pavilion",
+      "address": "500 17th Street, Miami Beach, FL 33139",
+      "capacity_comfortable": 200,
+      "capacity_basis": "venue_claim",
+      "screen_status": "unknown",
+      "wifi_status": "unknown",
+      "catering_policy": "in_house_only",
+      "recording_suitability": "unknown",
+      "estimated_cost_usd": null,
+      "cost_basis": "unknown",
+      "cost_local_amount": null,
+      "cost_local_currency": null,
+      "hourly_rate_usd": null,
+      "estimated_hours": null,
+      "rate_estimate_note": null,
+      "hourly_rate_local": null,
+      "rate_currency": null,
+      "booking_url": "https://www.nws.edu/rent-nws/rent-overview/",
+      "cost_rate_unit": "unknown",
+      "opening_hours": null,
+      "closing_time": null,
+      "max_booking_hours": null,
+      "event_window_status": "unknown",
+      "event_window_evidence": null,
+      "latitude": 25.792203,
+      "longitude": -80.132343,
+      "verification_question_kinds": [
+        "cost_unknown",
+        "screen",
+        "wifi",
+        "event_window",
+        "availability",
+        "availability"
+      ],
+      "verification_questions": [
+        "Confirm the Truist Pavilion rental fee; no rate is printed.",
+        "Confirm whether a screen and projection are included in the pavilion.",
+        "Confirm guest Wi-Fi availability.",
+        "Confirm Saturday hire hours and a 09:00 load-in.",
+        "Confirm whether the 200-seat pavilion can be reduced for 50 and what the minimum setup is.",
+        "Confirm the nearest Metrorail or Metromover stop to Truist Pavilion; the captured operator page prints no station name, so the stop is unknown rather than inferred."
+      ],
+      "source_url": "https://www.nws.edu/rent-nws/rent-overview/",
+      "source_title": "Rent Overview — New World Center (fetched 2026-12-01)",
+      "evidence": {
+        "observed_facts": "The capacity chart prints 'Truist Pavilion 200 - Theater, rear projection ... 178 - Theater, with/without stage ... 120 - Seated dinner/meals ... 200 - Max reception' at 500 17th Street, with TICED as exclusive caterer. No rate or window is printed. The operator page prints no station name; the nearest transit stop is unknown, not inferred.",
+        "inference": "A 200-seat pavilion four times the brief in the same Gehry building; useful only if the day grows well beyond 50, at an unpublished price.",
+        "geo": "https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?address=500+17th+St%2C+Miami+Beach%2C+FL+33139&benchmark=Public_AR_Current&format=json",
+        "decision_checks": {
+          "catering": {
+            "state": "in_house_only",
+            "basis": "The rent page names TICED as the exclusive food and beverage partner."
+          },
+          "food_delivery": {
+            "state": "unknown",
+            "basis": "No captured page prints a delivery rule."
+          },
+          "alcohol": {
+            "state": "unknown",
+            "basis": "No captured page prints an alcohol rule."
+          }
+        }
+      },
+      "city_slug": "miami-fl-us",
+      "accessed_on": "2026-12-01",
+      "needs_human_verify": true,
+      "venue_tier": "shortlist_ready",
+      "tier_reasons": [],
+      "venue_flags": [
+        "oversized_capacity",
+        "cost_unknown",
+        "screen_unknown",
+        "wifi_unknown",
+        "availability_unconfirmed",
+        "duration_unconfirmed"
+      ],
+      "score": 0.3625,
+      "score_breakdown": {
+        "budget_efficiency": {
+          "factor": 0.5,
+          "weight": 0.2,
+          "contribution": 0.1
+        },
+        "capacity_fit": {
+          "factor": 0.0,
+          "weight": 0.2,
+          "contribution": 0.0
+        },
+        "catering_flexibility": {
+          "factor": 0.25,
+          "weight": 0.15,
+          "contribution": 0.0375
+        },
+        "recording_suitability": {
+          "factor": 0.0,
+          "weight": 0.15,
+          "contribution": 0.0
+        },
+        "booking_path": {
+          "factor": 1.0,
+          "weight": 0.1,
+          "contribution": 0.1
+        },
+        "evidence_freshness": {
+          "factor": 1.0,
+          "weight": 0.1,
+          "contribution": 0.1
+        },
+        "technical_readiness": {
+          "factor": 0.0,
+          "weight": 0.05,
+          "contribution": 0.0
+        },
+        "event_window_fit": {
+          "factor": 0.5,
+          "weight": 0.05,
+          "contribution": 0.025
+        },
+        "total": 0.3625
+      }
+    }
+  ],
+  "lead": [
+    {
+      "name": "1111 Lincoln Road — 7th Floor Event Space",
+      "address": "1111 Lincoln Road, Floor 7, Miami Beach, FL 33139",
+      "capacity_comfortable": 500,
+      "capacity_basis": "venue_claim",
+      "screen_status": "unknown",
+      "wifi_status": "unknown",
+      "catering_policy": "in_house_only",
+      "recording_suitability": "unknown",
+      "estimated_cost_usd": 15000.0,
+      "cost_basis": "published_rate",
+      "cost_local_amount": 15000.0,
+      "cost_local_currency": "USD",
+      "hourly_rate_usd": null,
+      "estimated_hours": null,
+      "rate_estimate_note": null,
+      "hourly_rate_local": null,
+      "rate_currency": null,
+      "booking_url": "https://1111lincolnrd.com/7th-floor-rental/",
+      "cost_rate_unit": "event",
+      "opening_hours": "Set-up from 8:00am; all events must conclude by 11:59pm",
+      "closing_time": "23:59",
+      "max_booking_hours": null,
+      "event_window_status": "allows_to_6",
+      "event_window_evidence": {
+        "url": "https://prod-partyslate.s3.amazonaws.com/prices-pdf/297/pdf-cb7a36c9-1214-40c1-8e98-96ce6dfde100.pdf",
+        "title": "Event Space at 1111 Lincoln Road — Rate Card and Event Policies (accessed 2026-12-01)",
+        "accessed_on": "2026-12-01",
+        "claim": "The rate card prints 'Set-up can start as early as 8:00 AM on the contracted date' and 'All events must conclude by 11:59 PM', so a 09:00-21:00 window fits. It also prints 'PEAK SEASON VENUE RENTAL FEE November - April ... GUEST COUNT 1 - 250 $15,000.00'."
+      },
+      "latitude": 25.790524,
+      "longitude": -80.140165,
+      "verification_question_kinds": [
+        "screen",
+        "cost",
+        "wifi",
+        "availability",
+        "booking_terms",
+        "final_quote"
+      ],
+      "verification_questions": [
+        "Confirm whether a screen or projection surface is provided; the rate card lists electrical, lighting and elevators but no screen or AV hardware beyond the exclusive AV provider.",
+        "Confirm whether the $15,000 peak-season fee for 1-250 guests is the applicable 2027 rate and whether the off-season $20,000 figure or a different tier applies; the recorded $15,000 is three times the soft budget.",
+        "Confirm guest Wi-Fi availability; the rate card lists electrical, lighting and elevators but no Wi-Fi.",
+        "Confirm 2027 availability for a 50-person event in a 500-capacity space and whether a smaller footprint changes the fee.",
+        "Confirm the mandatory vendor costs: Aver Productions as exclusive AV, one security guard per 100 guests, bathroom attendant and post-event cleaning.",
+        "Confirm which of the six pre-approved caterers can serve a daytime event and whether alcohol service is permitted under the venue agreement."
+      ],
+      "source_url": "https://1111lincolnrd.com/event-space",
+      "source_title": "Event Venue in Miami Beach — 1111 Lincoln Road (fetched 2026-12-01)",
+      "evidence": {
+        "observed_facts": "The venue page prints '25,000 SQ FT EVENT SPACE', '500 GUEST CAPACITY', and '1111 Lincoln Road, Miami Beach, FL 33139'. The operator rate card prints 'PEAK SEASON VENUE RENTAL FEE November - April ... GUEST COUNT 1 - 250 $15,000.00', 'OFF SEASON ... GUEST COUNT 1 - 250 $20,000.00', 'The Event Space has exclusivity with 6 pre-approved caterers', 'Aver Productions as the exclusive Audio Visual and Production providers', 'Set-up can start as early as 8:00 AM' and 'All events must conclude by 11:59 PM'. No Wi-Fi statement or station is printed.",
+        "inference": "An iconic 500-capacity rooftop at $15,000-$20,000 per event, far over the soft budget and ten times the brief's capacity; it is recorded as evidence of the top of the Miami Beach market, not as a practical 50-person room.",
+        "geo": "https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?address=1111+Lincoln+Rd%2C+Miami+Beach%2C+FL+33139&benchmark=Public_AR_Current&format=json",
+        "decision_checks": {
+          "catering": {
+            "state": "in_house_only",
+            "basis": "The rate card prints 'The Event Space has exclusivity with 6 pre-approved caterers, and you must move forward with one of the following caterers'."
+          },
+          "food_delivery": {
+            "state": "unknown",
+            "basis": "No captured page prints a delivery rule."
+          },
+          "alcohol": {
+            "state": "unknown",
+            "basis": "No captured page prints an alcohol rule; the approved caterers would need to hold the licence."
+          }
+        }
+      },
+      "city_slug": "miami-fl-us",
+      "accessed_on": "2026-12-01",
+      "needs_human_verify": true,
+      "venue_tier": "lead",
+      "tier_reasons": [
+        "material verification question(s): cost"
+      ],
+      "venue_flags": [
+        "oversized_capacity",
+        "over_soft_budget",
+        "screen_unknown",
+        "wifi_unknown",
+        "availability_unconfirmed",
+        "final_quote_required"
+      ],
+      "score": null,
+      "score_breakdown": null
+    }
+  ]
+}
