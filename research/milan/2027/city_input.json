@@ -1,0 +1,31 @@
+{
+  "city_slug": "milan-it",
+  "city_name": "Milan",
+  "country": "Italy",
+  "target_date": null,
+  "date_window": "2027-01-01 to 2027-12-31",
+  "target_attendance": 50,
+  "currency": "EUR",
+  "currency_assumptions": [
+    "Venue prices are researched and stored in EUR (cost_local_amount / cost_local_currency = EUR). Every USD figure uses the ECB euro foreign exchange reference rates dated 2026-11-30 and fetched 2026-12-01: EUR 1 = USD 1.0894. See fx_evidence_2026-12-01.md for the hand recomputations.",
+    "Italian venue pages quote prices either 'IVA esclusa' (VAT excluded) or 'IVA inclusa'. The recorded local amount is the printed figure exactly as published; no VAT is added or removed by this research. The VAT status of each recorded figure is stated in that record's evidence.observed_facts, and a final-quote question is attached everywhere VAT or weekend/holiday surcharges are not printed.",
+    "Where a venue publishes a full-day band it is recorded as published_rate / day. Where only an hourly rate exists (Stella33 Santa Giulia Arena publishes both an hourly and a day rate; the day rate is recorded) the printed day rate is used. Where a venue publishes 'a partire da' (from), that printed floor is recorded as published_rate and a final-quote question is attached; it is not a quote for a 50-person day.",
+    "Scoring uses the 8-hour fallback window (09:00-17:00), matching the period bundle contract that accepts only 8 or 9 hours. The preferred 09:00-21:00 window is recorded per venue as an availability question and, where the venue prints its hours, in opening_hours/closing_time. No 2027 date is selected, ranked or recommended."
+  ],
+  "workflow_phase": "venue",
+  "budget_usd": 5000.0,
+  "research_completed_on": "2026-12-01",
+  "holiday_and_school_context_note": "Only the IT public holiday rows and the IT:milano school rows in the plan-event registry edition 2026-11-28 are used for date context; no Italian or Milanese holiday date is stated in this package from any other source. The registry is read-only for this run, no candidate Saturday is selected, ranked or recommended, and the registry carries no Milan civic (patron saint) row.",
+  "open_questions": [
+    "No date is selected, ranked or recommended in this run. The whole 2027 calendar year was swept and the venue set is date-independent; every venue carries its own Saturday and 09:00-21:00 availability question.",
+    "Milan's 50-seat market is intermediated. The venue-owned pages that print a price are mostly theatres, conference centres of associations, hotel meeting rooms and business centres; the strongest coworking-event brands either publish capacity without a price (Factory Plus / ex Cariplo Factory, Impact Hub) or have retired the event-space pages that search engines still index (Talent Garden Calabiana).",
+    "Alcohol is an event-licence question, not a room amenity: not one venue page in this set publishes an alcohol permission for a rented room. Every record carries an explicit licence question, and no record claims a bar in the building is a permission.",
+    "None of the 20 records is a booking, a hold or a partner commitment; every price is a published rate or a published floor, never a written quote.",
+    "Capacity is the weakest field in this market: one record publishes area but no seat count (Zumbini 6 Auditorium, 230 mq) and is recorded as a lead with a capacity question, never as an estimate from floor area; the Fabbrica del Vapore spaces page returned HTTP 503 and no record was written for it (gap 5).",
+    "The holiday layer covers Italy nationally for 2027-01-01..2028-01-07 but the Milan school layer stops at 2027-06-08 (end of lessons); school breaks after that date, including the 2027 summer, are not in the store and are not stated here."
+  ],
+  "recommendation": {
+    "selected_venue": null,
+    "rationale": "Run A evidence package only. No venue is selected and no date is proposed; Joe decides both from the evidence. The scorer's tiers are recorded in venues.shortlist.json with the ECB-based USD costs at the 8-hour fallback window."
+  }
+}
