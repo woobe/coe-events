@@ -1,0 +1,670 @@
+{
+ "schema_version": "city-reviewed-inputs/1",
+ "city_slug": "seattle-wa-us",
+ "event_context": {
+  "attendance": 50,
+  "duration_hours": 8,
+  "preferred_duration_hours": 12,
+  "soft_budget_usd": 5000.0,
+  "start_local": "09:00"
+ },
+ "holiday_registry": {
+  "host_jurisdiction_id": "US-WA:sps",
+  "public_jurisdiction_id": "US-WA",
+  "federal_jurisdiction_id": "US",
+  "edition_note": "plan-event holiday registry edition e37cb4cc (current on 2026-12-01), read-only; US federal, US-WA state and US-WA:sps school rows only. US and US-WA each attest 2027-01-01..2028-01-07 in one coverage row. The SPS coverage is three rows: 2027-01-01..2027-06-23, 2027-06-24..2027-08-25 (flagged needs_human_verify as a complement-only summer bound) and 2027-08-26..2028-01-07."
+ },
+ "local_requirements": {
+  "alcohol": {
+   "check_status": "checked_with_gap",
+   "checked_on": "2026-12-01",
+   "language": "en",
+   "needs_human_verify": true,
+   "quote": "Alcohol is allowed with appropriate permits and service at Fremont Abbey",
+   "source_locator": "Fremont Abbey rent page, Great Hall bullet list (captures/abbey_rent.html); corroborated by SPL catering page ('All alcohol must be dispensed by bonded bartenders at an attended bar'), SPR fee schedule ('Additional fee for events with ALCOHOL (insurance also required) $100.00') and Town Hall ('Liquor liability coverage is mandatory whenever alcohol is sold')",
+   "source_title": "Rent the Abbey — Fremont Abbey Arts Center",
+   "source_url": "https://www.fremontabbey.org/rent/",
+   "value": {
+    "authority": "Washington State Liquor and Cannabis Board (state licensing), with each venue's own permission rule",
+    "licensing_route": "Every captured venue page frames alcohol as a permit or approval question rather than a room property: Seattle Parks prices an alcohol fee ($100 for community-centre rooms, $75 for the bathhouse/shelter buildings) with insurance and a rule that alcohol cannot be served during regular facility operating hours; the Central Library requires case-by-case approval, bonded bartenders, a private event and liquor liability insurance 30 days ahead; Town Hall requires mandatory liquor liability coverage; Fremont Abbey allows alcohol 'with appropriate permits and service'.",
+    "event_implication": "Alcohol at a rented room is an event-licence question, never a property of the room. A hotel bar or a brewery inside the venue is not a licensed permission for the rented space.",
+    "state": "route_only",
+    "unknown": "Which party holds the licence for each room, which LCB permit applies (banquet permit vs special occasion licence), and the current state fee and filing window — the LCB pages could not be captured.",
+    "venue_level": "route_only on 19 of 24 records; unknown on 5 (Block 41, Theatre Off Jackson, MOHAI, Meydenbauer x2). No record is an explicit yes."
+   },
+   "gap": "lcb.wa.gov refused the TLS handshake from this host on every attempt (curl error 35), so no LCB page is captured and no state fee or filing window is cited."
+  },
+  "food": {
+   "check_status": "checked_with_gap",
+   "checked_on": "2026-12-01",
+   "language": "en",
+   "needs_human_verify": true,
+   "quote": "Food business permits + Permanent food businesses Temporary food businesses Mobile food businesses Catering and home-based food businesses",
+   "source_locator": "Public Health – Seattle & King County, 'Food safety', food business permit category list (captures/claim_kc_food.html)",
+   "source_title": "Food safety — King County, Washington",
+   "source_url": "https://kingcounty.gov/en/dept/dph/health-safety/food-safety",
+   "value": {
+    "authority": "Public Health – Seattle & King County (local food-permitting authority)",
+    "observed_rule": "The county publishes separate permit lanes for permanent food businesses, temporary food businesses, mobile food businesses and catering and home-based food businesses.",
+    "event_implication": "A caterer or food truck serving at a rented room sits in one of those lanes; which lane applies is a per-vendor question and no county fee or timeline is asserted here.",
+    "state": "route_only",
+    "unknown": "Whether a temporary food establishment permit is required for the catering arrangement at each venue, and the county fee and lead time — the temporary-food detail page was not captured.",
+    "venue_level": "Unknown on 21 of 24 records; the Central Library expressly allows drop-off catering (delivery_allowed on 3 library records)."
+   }
+  }
+ },
+ "declared_gaps": [
+  "No 2027 availability, hold or quote exists anywhere in this package. Every record carries an availability question; nothing is a booking.",
+  "Seven of 24 rooms publish no price: Town Hall's Mehdi Reading Room, Block 41's Ewing Theater, MOHAI's Lakefront Pavilion, both Fremont Abbey rooms and both Meydenbauer rooms. Their cost is unknown, not zero.",
+  "Only two rooms name a station on their own captured page: University Heights names 'the U District Light Rail Station' (10-minute walk) and Town Hall names 'The Symphony Light Rail station ... a four block walk'. The other 22 records carry an explicit per-record unknown in evidence.observed_facts ('the nearest stop is unknown, not inferred'), including Theatre Off Jackson, which prints only 'steps from public transit' and names no stop; no stop is inferred from an address.",
+  "Coordinates are Census address-range interpolations on the printed street address, not doors: every one of the 24 records is at the same 'address_range_interpolation' tier and no exact-venue or building pin is claimed. Photon (Komoot) was unreachable from this host at every attempt (connection refused), and Nominatim returned HTTP 403, so a building-tier geocoder was not available.",
+  "The 09:00 start is unsupported in 10 of 24 rooms. Seattle Public Library Central opens its Saturday meeting rooms at 10:00; Ballard opens at 10:00; MOHAI runs daytime Pavilion rentals inside 10:00-17:00; University Heights closes its Saturday window at 16:00; Yesler closes at 16:30; Miller Community Center prints 'Sat/Sun: Closed'.",
+  "Three Seattle Public Library rooms carry an unresolved capacity conflict between two SPL pages: the Auditorium is 275 on the rates page and 362 on the capacity page; Level 4 Meeting Room 1 is 200 on the rates page and 160 on the capacity page; Level 4 Meeting Room 2 is 75 on the rates page and 60 on the capacity page. The lower figure is recorded and each conflict is a verification question.",
+  "Screen is confirmed on 9 of 24 records and Wi-Fi on only 4 (the three Central Library rooms plus Golden Gardens). Nineteen records publish no Wi-Fi statement at all.",
+  "Alcohol is a route rather than a permission on 19 of 24 records and unknown on 5. No venue page publishes an alcohol permission for a rented room. The Washington State Liquor and Cannabis Board pages could not be captured (lcb.wa.gov refused the TLS handshake from this host on every attempt), so no state licence fee or filing window is cited; the routes recorded are the rules the venue pages themselves print.",
+  "Food delivery is unanswered on 21 of 24 records; only the Central Library expressly contemplates drop-off catering. Catering is answered on 7 records (4 outside_allowed, 2 in_house_available, 1 in_house_only).",
+  "No closed venue was found. Theatre Off Jackson is not closed: its operator prints 'We are currently putting a pause on our rentals program', so it is kept as a live lead with an availability question rather than moved to venues.closed.json. The closed file therefore carries zero records.",
+  "The registry's US-WA:sps summer row (2027-06-24..2027-08-25) is flagged needs_human_verify: neither SPS calendar prints a summer recess row, so the span is attested only as the complement of the 23 June 2027 last make-up day and the 26 August 2027 first TRI day.",
+  "The registry records only multi-day SPS breaks. Single-day SPS closures named in the coverage evidence (1 January, 18 January, 28 January, 31 May, 18 June 2027) are not holiday rows, so they are not date context here and are declared as a known omission from the school layer.",
+  "There is no City of Seattle municipal holiday row in the registry, so no city holiday is asserted. Only US federal, US-WA state and US-WA:sps school rows are used.",
+  "The calendar is thin: four organiser-dated 2027 rows, all major_other logistics flags. No AI or Web3 2027 date is asserted, because none of the Seattle groups captured publishes a 2027 event date yet. Seattle Tech Week 2027 prints 'Dates for Seattle Tech Week 2027 are TBD'.",
+  "Fremont Foundry returned a Cloudflare challenge (HTTP 403), KCLS meeting-room pages returned HTTP 202 with no body, and the local headless Chromium crashed (core dumped) on the Square Online Impact Hub site, so the Fremont Foundry, the Bellevue library rooms and Impact Hub Seattle are missing.",
+  "Photos are thin but real: 8 operator images across 11 rooms — three interiors (SPL Auditorium, Theatre Off Jackson Main Hall, MOHAI Lakefront Pavilion) and five community-centre exteriors. Thirteen rooms have no image that identifies the room.",
+  "No aggregator evidence is used. Every record cites an operator page, an association page or an official municipal document saved in captures/."
+ ],
+ "notes": "Run A evidence package for Seattle 2027. Research only: no store, no page, no render, no publish, no git, no memory-bank edit. Every source was fetched on 2026-12-01 with curl -L and a desktop browser user agent; files are in captures/ with INDEX.md. Photon (Komoot) was unreachable and Nominatim returned 403, so coordinates come from the US Census Geocoder.",
+ "photos": {
+  "Seattle Public Library — Central Library Auditorium": [
+   {
+    "url": "https://www.spl.org/Seattle-Public-Library/images/using-the-lib/booking-requests/cen-meeting-rooms/1-18_MicrosoftAuditorium_1.jpg",
+    "source_page": "https://www.spl.org/using-the-library/reservations-and-requests/reserve-a-room/central-library-meeting-rooms/meeting-room-capacity-and-photos",
+    "alt": "Microsoft Auditorium",
+    "alt_basis": "operator page src/filename/alt; keyword match",
+    "view_kind": "interior",
+    "view_kind_basis": "keyword classification of src/filename/alt, not a visual inspection",
+    "hotlink_ok": true,
+    "verified": {
+     "status": 200,
+     "content_type": "image/jpeg",
+     "checked_on": "2026-12-01"
+    },
+    "rights": "Operator-published image; hotlinked from the operator page that offers this room, not copied into the repository and no further licence claimed",
+    "rights_basis": "operator_page",
+    "withheld": false
+   }
+  ],
+  "Theatre Off Jackson — Upstairs Main Hall": [
+   {
+    "url": "https://theatreoffjackson.org/wordpress-2018/wp-content/uploads/2026/03/103-Upstairs-SE-Corner-1200x801.jpg",
+    "source_page": "https://www.theatreoffjackson.org/rental",
+    "alt": "Upstairs from SE Corner",
+    "alt_basis": "operator page src/filename/alt; keyword match",
+    "view_kind": "interior",
+    "view_kind_basis": "keyword classification of src/filename/alt, not a visual inspection",
+    "hotlink_ok": true,
+    "verified": {
+     "status": 200,
+     "content_type": "image/jpeg",
+     "checked_on": "2026-12-01"
+    },
+    "rights": "Operator-published image; hotlinked from the operator page that offers this room, not copied into the repository and no further licence claimed",
+    "rights_basis": "operator_page",
+    "withheld": false
+   }
+  ],
+  "MOHAI — Microsoft Lakefront Pavilion": [
+   {
+    "url": "https://mohai.org/wp-content/uploads/2026/04/Lakefront-Pavilion-620x400.jpg",
+    "source_page": "https://mohai.org/support/host-an-event/",
+    "alt": "Three tables with flowers in the Lakefront Pavilion at MOHAI.",
+    "alt_basis": "operator page src/filename/alt; keyword match",
+    "view_kind": "interior",
+    "view_kind_basis": "keyword classification of src/filename/alt, not a visual inspection",
+    "hotlink_ok": true,
+    "verified": {
+     "status": 200,
+     "content_type": "image/jpeg",
+     "checked_on": "2026-12-01"
+    },
+    "rights": "Operator-published image; hotlinked from the operator page that offers this room, not copied into the repository and no further licence claimed",
+    "rights_basis": "operator_page",
+    "withheld": false
+   }
+  ],
+  "Miller Community Center — Multipurpose Room (full)": [
+   {
+    "url": "https://www.seattle.gov/images/Departments/ParksAndRecreation/CommunityCenters/Miller/Miller.jpg",
+    "source_page": "https://www.seattle.gov/parks/community-centers/miller-community-center",
+    "alt": "Playground in front of Miller Community Center",
+    "alt_basis": "operator page src/filename/alt; keyword match",
+    "view_kind": "exterior",
+    "view_kind_basis": "keyword classification of src/filename/alt, not a visual inspection",
+    "hotlink_ok": true,
+    "verified": {
+     "status": 200,
+     "content_type": "image/jpeg",
+     "checked_on": "2026-12-01"
+    },
+    "rights": "Operator-published image; hotlinked from the operator page that offers this room, not copied into the repository and no further licence claimed",
+    "rights_basis": "operator_page",
+    "withheld": false
+   }
+  ],
+  "Miller Community Center — Multipurpose Room (small half)": [
+   {
+    "url": "https://www.seattle.gov/images/Departments/ParksAndRecreation/CommunityCenters/Miller/Miller.jpg",
+    "source_page": "https://www.seattle.gov/parks/community-centers/miller-community-center",
+    "alt": "Playground in front of Miller Community Center",
+    "alt_basis": "operator page src/filename/alt; keyword match",
+    "view_kind": "exterior",
+    "view_kind_basis": "keyword classification of src/filename/alt, not a visual inspection",
+    "hotlink_ok": true,
+    "verified": {
+     "status": 200,
+     "content_type": "image/jpeg",
+     "checked_on": "2026-12-01"
+    },
+    "rights": "Operator-published image; hotlinked from the operator page that offers this room, not copied into the repository and no further licence claimed",
+    "rights_basis": "operator_page",
+    "withheld": false
+   }
+  ],
+  "Queen Anne Community Center — Room #2": [
+   {
+    "url": "https://www.seattle.gov/images/Departments/ParksAndRecreation/CommunityCenters/QueenAnne/QueenAnne.jpg",
+    "source_page": "https://www.seattle.gov/parks/community-centers/queen-anne-community-center",
+    "alt": "Exterior of Queen Anne Community Center",
+    "alt_basis": "operator page src/filename/alt; keyword match",
+    "view_kind": "exterior",
+    "view_kind_basis": "keyword classification of src/filename/alt, not a visual inspection",
+    "hotlink_ok": true,
+    "verified": {
+     "status": 200,
+     "content_type": "image/jpeg",
+     "checked_on": "2026-12-01"
+    },
+    "rights": "Operator-published image; hotlinked from the operator page that offers this room, not copied into the repository and no further licence claimed",
+    "rights_basis": "operator_page",
+    "withheld": false
+   }
+  ],
+  "Queen Anne Community Center — Room #3": [
+   {
+    "url": "https://www.seattle.gov/images/Departments/ParksAndRecreation/CommunityCenters/QueenAnne/QueenAnne.jpg",
+    "source_page": "https://www.seattle.gov/parks/community-centers/queen-anne-community-center",
+    "alt": "Exterior of Queen Anne Community Center",
+    "alt_basis": "operator page src/filename/alt; keyword match",
+    "view_kind": "exterior",
+    "view_kind_basis": "keyword classification of src/filename/alt, not a visual inspection",
+    "hotlink_ok": true,
+    "verified": {
+     "status": 200,
+     "content_type": "image/jpeg",
+     "checked_on": "2026-12-01"
+    },
+    "rights": "Operator-published image; hotlinked from the operator page that offers this room, not copied into the repository and no further licence claimed",
+    "rights_basis": "operator_page",
+    "withheld": false
+   }
+  ],
+  "Yesler Community Center — Room #2": [
+   {
+    "url": "https://www.seattle.gov/images/Departments/ParksAndRecreation/CommunityCenters/Yesler/Yesler.jpg",
+    "source_page": "https://www.seattle.gov/parks/community-centers/yesler-community-center",
+    "alt": "Exterior of Yesler Community Center",
+    "alt_basis": "operator page src/filename/alt; keyword match",
+    "view_kind": "exterior",
+    "view_kind_basis": "keyword classification of src/filename/alt, not a visual inspection",
+    "hotlink_ok": true,
+    "verified": {
+     "status": 200,
+     "content_type": "image/jpeg",
+     "checked_on": "2026-12-01"
+    },
+    "rights": "Operator-published image; hotlinked from the operator page that offers this room, not copied into the repository and no further licence claimed",
+    "rights_basis": "operator_page",
+    "withheld": false
+   }
+  ],
+  "Ballard Community Center — Sunset Room": [
+   {
+    "url": "https://www.seattle.gov/images/Departments/ParksAndRecreation/CommunityCenters/Ballard/Ballard.jpg",
+    "source_page": "https://www.seattle.gov/parks/community-centers/ballard-community-center",
+    "alt": "Ballard Community Center playground and entrance",
+    "alt_basis": "operator page src/filename/alt; keyword match",
+    "view_kind": "exterior",
+    "view_kind_basis": "keyword classification of src/filename/alt, not a visual inspection",
+    "hotlink_ok": true,
+    "verified": {
+     "status": 200,
+     "content_type": "image/jpeg",
+     "checked_on": "2026-12-01"
+    },
+    "rights": "Operator-published image; hotlinked from the operator page that offers this room, not copied into the repository and no further licence claimed",
+    "rights_basis": "operator_page",
+    "withheld": false
+   }
+  ],
+  "Ballard Community Center — Capt. Ballard Room": [
+   {
+    "url": "https://www.seattle.gov/images/Departments/ParksAndRecreation/CommunityCenters/Ballard/Ballard.jpg",
+    "source_page": "https://www.seattle.gov/parks/community-centers/ballard-community-center",
+    "alt": "Ballard Community Center playground and entrance",
+    "alt_basis": "operator page src/filename/alt; keyword match",
+    "view_kind": "exterior",
+    "view_kind_basis": "keyword classification of src/filename/alt, not a visual inspection",
+    "hotlink_ok": true,
+    "verified": {
+     "status": 200,
+     "content_type": "image/jpeg",
+     "checked_on": "2026-12-01"
+    },
+    "rights": "Operator-published image; hotlinked from the operator page that offers this room, not copied into the repository and no further licence claimed",
+    "rights_basis": "operator_page",
+    "withheld": false
+   }
+  ],
+  "International District/Chinatown Community Center — Medium Half Multipurpose Room": [
+   {
+    "url": "https://www.seattle.gov/images/Departments/ParksAndRecreation/CommunityCenters/IDChinatown/ID-Chinatown.jpg",
+    "source_page": "https://www.seattle.gov/parks/community-centers/international-districtchinatown-community-center",
+    "alt": "Entrance to International District Chinatown Community Center",
+    "alt_basis": "operator page src/filename/alt; keyword match",
+    "view_kind": "exterior",
+    "view_kind_basis": "keyword classification of src/filename/alt, not a visual inspection",
+    "hotlink_ok": true,
+    "verified": {
+     "status": 200,
+     "content_type": "image/jpeg",
+     "checked_on": "2026-12-01"
+    },
+    "rights": "Operator-published image; hotlinked from the operator page that offers this room, not copied into the repository and no further licence claimed",
+    "rights_basis": "operator_page",
+    "withheld": false
+   }
+  ]
+ },
+ "venue_coordinates": {
+  "Seattle Public Library — Central Library Auditorium": {
+   "latitude": 47.6061649,
+   "longitude": -122.3328834,
+   "tier": "address_range_interpolation",
+   "tier_note": "US Census Geocoder Public_AR_Current address-range interpolation on the printed street address; not a building or door pin.",
+   "matched_address": "1000 4TH AVE, SEATTLE, WA, 98104",
+   "query": "1000 Fourth Ave, Seattle, WA 98104",
+   "geocoder": "US Census Geocoder (https://geocoding.geo.census.gov)",
+   "response": "captures/geo/spl_central_census.json",
+   "confidence": "street"
+  },
+  "Seattle Public Library — Central Library Level 4 Meeting Room 1": {
+   "latitude": 47.6061649,
+   "longitude": -122.3328834,
+   "tier": "address_range_interpolation",
+   "tier_note": "US Census Geocoder Public_AR_Current address-range interpolation on the printed street address; not a building or door pin.",
+   "matched_address": "1000 4TH AVE, SEATTLE, WA, 98104",
+   "query": "1000 Fourth Ave, Seattle, WA 98104",
+   "geocoder": "US Census Geocoder (https://geocoding.geo.census.gov)",
+   "response": "captures/geo/spl_central_census.json",
+   "confidence": "street"
+  },
+  "Seattle Public Library — Central Library Level 4 Meeting Room 2": {
+   "latitude": 47.6061649,
+   "longitude": -122.3328834,
+   "tier": "address_range_interpolation",
+   "tier_note": "US Census Geocoder Public_AR_Current address-range interpolation on the printed street address; not a building or door pin.",
+   "matched_address": "1000 4TH AVE, SEATTLE, WA, 98104",
+   "query": "1000 Fourth Ave, Seattle, WA 98104",
+   "geocoder": "US Census Geocoder (https://geocoding.geo.census.gov)",
+   "response": "captures/geo/spl_central_census.json",
+   "confidence": "street"
+  },
+  "Queen Anne Community Center — Room #2": {
+   "latitude": 47.6360117,
+   "longitude": -122.3583814,
+   "tier": "address_range_interpolation",
+   "tier_note": "US Census Geocoder Public_AR_Current address-range interpolation on the printed street address; not a building or door pin.",
+   "matched_address": "1901 1ST AVE W, SEATTLE, WA, 98119",
+   "query": "1901 1st Ave W, Seattle, WA 98119",
+   "geocoder": "US Census Geocoder (https://geocoding.geo.census.gov)",
+   "response": "captures/geo/queenanne_cc_census.json",
+   "confidence": "street"
+  },
+  "Queen Anne Community Center — Room #3": {
+   "latitude": 47.6360117,
+   "longitude": -122.3583814,
+   "tier": "address_range_interpolation",
+   "tier_note": "US Census Geocoder Public_AR_Current address-range interpolation on the printed street address; not a building or door pin.",
+   "matched_address": "1901 1ST AVE W, SEATTLE, WA, 98119",
+   "query": "1901 1st Ave W, Seattle, WA 98119",
+   "geocoder": "US Census Geocoder (https://geocoding.geo.census.gov)",
+   "response": "captures/geo/queenanne_cc_census.json",
+   "confidence": "street"
+  },
+  "International District/Chinatown Community Center — Medium Half Multipurpose Room": {
+   "latitude": 47.5964778,
+   "longitude": -122.3225427,
+   "tier": "address_range_interpolation",
+   "tier_note": "US Census Geocoder Public_AR_Current address-range interpolation on the printed street address; not a building or door pin.",
+   "matched_address": "719 8TH AVE S, SEATTLE, WA, 98104",
+   "query": "719 8th Ave S, Seattle, WA 98104",
+   "geocoder": "US Census Geocoder (https://geocoding.geo.census.gov)",
+   "response": "captures/geo/id_cc_census.json",
+   "confidence": "street"
+  },
+  "Yesler Community Center — Room #2": {
+   "latitude": 47.6016411,
+   "longitude": -122.3204934,
+   "tier": "address_range_interpolation",
+   "tier_note": "US Census Geocoder Public_AR_Current address-range interpolation on the printed street address; not a building or door pin.",
+   "matched_address": "917 E YESLER WAY, SEATTLE, WA, 98122",
+   "query": "917 E Yesler Way, Seattle, WA 98122",
+   "geocoder": "US Census Geocoder (https://geocoding.geo.census.gov)",
+   "response": "captures/geo/yesler_cc_census.json",
+   "confidence": "street"
+  },
+  "Ballard Community Center — Sunset Room": {
+   "latitude": 47.6724943,
+   "longitude": -122.3928906,
+   "tier": "address_range_interpolation",
+   "tier_note": "US Census Geocoder Public_AR_Current address-range interpolation on the printed street address; not a building or door pin.",
+   "matched_address": "6020 28TH AVE NW, SEATTLE, WA, 98107",
+   "query": "6020 28th Ave NW, Seattle, WA 98107",
+   "geocoder": "US Census Geocoder (https://geocoding.geo.census.gov)",
+   "response": "captures/geo/ballard_cc_census.json",
+   "confidence": "street"
+  },
+  "Ballard Community Center — Capt. Ballard Room": {
+   "latitude": 47.6724943,
+   "longitude": -122.3928906,
+   "tier": "address_range_interpolation",
+   "tier_note": "US Census Geocoder Public_AR_Current address-range interpolation on the printed street address; not a building or door pin.",
+   "matched_address": "6020 28TH AVE NW, SEATTLE, WA, 98107",
+   "query": "6020 28th Ave NW, Seattle, WA 98107",
+   "geocoder": "US Census Geocoder (https://geocoding.geo.census.gov)",
+   "response": "captures/geo/ballard_cc_census.json",
+   "confidence": "street"
+  },
+  "Miller Community Center — Multipurpose Room (full)": {
+   "latitude": 47.6209899,
+   "longitude": -122.3072586,
+   "tier": "address_range_interpolation",
+   "tier_note": "US Census Geocoder Public_AR_Current address-range interpolation on the printed street address; not a building or door pin.",
+   "matched_address": "330 19TH AVE E, SEATTLE, WA, 98112",
+   "query": "330 19th Ave E, Seattle, WA 98112",
+   "geocoder": "US Census Geocoder (https://geocoding.geo.census.gov)",
+   "response": "captures/geo/miller_cc_census.json",
+   "confidence": "street"
+  },
+  "Miller Community Center — Multipurpose Room (small half)": {
+   "latitude": 47.6209899,
+   "longitude": -122.3072586,
+   "tier": "address_range_interpolation",
+   "tier_note": "US Census Geocoder Public_AR_Current address-range interpolation on the printed street address; not a building or door pin.",
+   "matched_address": "330 19TH AVE E, SEATTLE, WA, 98112",
+   "query": "330 19th Ave E, Seattle, WA 98112",
+   "geocoder": "US Census Geocoder (https://geocoding.geo.census.gov)",
+   "response": "captures/geo/miller_cc_census.json",
+   "confidence": "street"
+  },
+  "Golden Gardens Bathhouse": {
+   "latitude": 47.6905488,
+   "longitude": -122.401958,
+   "tier": "address_range_interpolation",
+   "tier_note": "US Census Geocoder Public_AR_Current address-range interpolation on the printed street address; not a building or door pin.",
+   "matched_address": "8498 SEAVIEW PL NW, SEATTLE, WA, 98117",
+   "query": "8498 Seaview Pl NW, Seattle, WA 98117",
+   "geocoder": "US Census Geocoder (https://geocoding.geo.census.gov)",
+   "response": "captures/geo/golden_gardens_census.json",
+   "confidence": "street"
+  },
+  "Dakota Place Park Building": {
+   "latitude": 47.5666376,
+   "longitude": -122.3869043,
+   "tier": "address_range_interpolation",
+   "tier_note": "US Census Geocoder Public_AR_Current address-range interpolation on the printed street address; not a building or door pin.",
+   "matched_address": "4304 SW DAKOTA ST, SEATTLE, WA, 98116",
+   "query": "4304 SW Dakota St, Seattle, WA 98116",
+   "geocoder": "US Census Geocoder (https://geocoding.geo.census.gov)",
+   "response": "captures/geo/dakota_place_census.json",
+   "confidence": "street"
+  },
+  "Alki Beach Bathhouse": {
+   "latitude": 47.5795378,
+   "longitude": -122.4094447,
+   "tier": "address_range_interpolation",
+   "tier_note": "US Census Geocoder Public_AR_Current address-range interpolation on the printed street address; not a building or door pin.",
+   "matched_address": "2701 ALKI AVE SW, SEATTLE, WA, 98116",
+   "query": "2701 Alki Ave SW, Seattle, WA 98116",
+   "geocoder": "US Census Geocoder (https://geocoding.geo.census.gov)",
+   "response": "captures/geo/alki_bathhouse_census.json",
+   "confidence": "street"
+  },
+  "Town Hall Seattle — Mehdi Reading Room": {
+   "latitude": 47.6087879,
+   "longitude": -122.3293455,
+   "tier": "address_range_interpolation",
+   "tier_note": "US Census Geocoder Public_AR_Current address-range interpolation on the printed street address; not a building or door pin.",
+   "matched_address": "1119 8TH AVE, SEATTLE, WA, 98101",
+   "query": "1119 8th Ave, Seattle, WA 98101",
+   "geocoder": "US Census Geocoder (https://geocoding.geo.census.gov)",
+   "response": "captures/geo/townhall_census.json",
+   "confidence": "street"
+  },
+  "Block 41 — The Ewing Theater": {
+   "latitude": 47.6134048,
+   "longitude": -122.3463611,
+   "tier": "address_range_interpolation",
+   "tier_note": "US Census Geocoder Public_AR_Current address-range interpolation on the printed street address; not a building or door pin.",
+   "matched_address": "115 BELL ST, SEATTLE, WA, 98121",
+   "query": "115 Bell Street, Seattle, WA 98121",
+   "geocoder": "US Census Geocoder (https://geocoding.geo.census.gov)",
+   "response": "captures/geo/block41_census.json",
+   "confidence": "street"
+  },
+  "Theatre Off Jackson — Upstairs Main Hall": {
+   "latitude": 47.5990707,
+   "longitude": -122.3238376,
+   "tier": "address_range_interpolation",
+   "tier_note": "US Census Geocoder Public_AR_Current address-range interpolation on the printed street address; not a building or door pin.",
+   "matched_address": "409 7TH AVE S, SEATTLE, WA, 98104",
+   "query": "409 7th Ave S, Seattle, WA 98104",
+   "geocoder": "US Census Geocoder (https://geocoding.geo.census.gov)",
+   "response": "captures/geo/offjackson_census.json",
+   "confidence": "street"
+  },
+  "MOHAI — Microsoft Lakefront Pavilion": {
+   "latitude": 47.6261416,
+   "longitude": -122.3382864,
+   "tier": "address_range_interpolation",
+   "tier_note": "US Census Geocoder Public_AR_Current address-range interpolation on the printed street address; not a building or door pin.",
+   "matched_address": "860 TERRY AVE N, SEATTLE, WA, 98109",
+   "query": "860 Terry Ave N, Seattle, WA 98109",
+   "geocoder": "US Census Geocoder (https://geocoding.geo.census.gov)",
+   "response": "captures/geo/mohai_census.json",
+   "confidence": "street"
+  },
+  "Fremont Abbey — Great Hall": {
+   "latitude": 47.659104,
+   "longitude": -122.3499315,
+   "tier": "address_range_interpolation",
+   "tier_note": "US Census Geocoder Public_AR_Current address-range interpolation on the printed street address; not a building or door pin.",
+   "matched_address": "4272 FREMONT AVE N, SEATTLE, WA, 98103",
+   "query": "4272 Fremont Ave N, Seattle, WA 98103",
+   "geocoder": "US Census Geocoder (https://geocoding.geo.census.gov)",
+   "response": "captures/geo/fremont_abbey_census.json",
+   "confidence": "street"
+  },
+  "Fremont Abbey — Gallery": {
+   "latitude": 47.659104,
+   "longitude": -122.3499315,
+   "tier": "address_range_interpolation",
+   "tier_note": "US Census Geocoder Public_AR_Current address-range interpolation on the printed street address; not a building or door pin.",
+   "matched_address": "4272 FREMONT AVE N, SEATTLE, WA, 98103",
+   "query": "4272 Fremont Ave N, Seattle, WA 98103",
+   "geocoder": "US Census Geocoder (https://geocoding.geo.census.gov)",
+   "response": "captures/geo/fremont_abbey_census.json",
+   "confidence": "street"
+  },
+  "Phinney Center — Room 7": {
+   "latitude": 47.6766028,
+   "longitude": -122.354276,
+   "tier": "address_range_interpolation",
+   "tier_note": "US Census Geocoder Public_AR_Current address-range interpolation on the printed street address; not a building or door pin.",
+   "matched_address": "6532 PHINNEY AVE N, SEATTLE, WA, 98103",
+   "query": "6532 Phinney Ave N, Seattle, WA 98103",
+   "geocoder": "US Census Geocoder (https://geocoding.geo.census.gov)",
+   "response": "captures/geo/phinney_census.json",
+   "confidence": "street"
+  },
+  "University Heights Center — Auditorium": {
+   "latitude": 47.6651721,
+   "longitude": -122.3131568,
+   "tier": "address_range_interpolation",
+   "tier_note": "US Census Geocoder Public_AR_Current address-range interpolation on the printed street address; not a building or door pin.",
+   "matched_address": "5031 UNIVERSITY WAY NE, SEATTLE, WA, 98105",
+   "query": "5031 University Way NE, Seattle, WA 98105",
+   "geocoder": "US Census Geocoder (https://geocoding.geo.census.gov)",
+   "response": "captures/geo/uheights_census.json",
+   "confidence": "street"
+  },
+  "Meydenbauer Center — 1,000 sq ft meeting room": {
+   "latitude": 47.6155609,
+   "longitude": -122.1922543,
+   "tier": "address_range_interpolation",
+   "tier_note": "US Census Geocoder Public_AR_Current address-range interpolation on the printed street address; not a building or door pin.",
+   "matched_address": "11100 NE 6TH ST, BELLEVUE, WA, 98004",
+   "query": "11100 NE 6th St, Bellevue, WA 98004",
+   "geocoder": "US Census Geocoder (https://geocoding.geo.census.gov)",
+   "response": "captures/geo/meydenbauer_census.json",
+   "confidence": "street"
+  },
+  "Meydenbauer Center — 2,000 sq ft meeting room": {
+   "latitude": 47.6155609,
+   "longitude": -122.1922543,
+   "tier": "address_range_interpolation",
+   "tier_note": "US Census Geocoder Public_AR_Current address-range interpolation on the printed street address; not a building or door pin.",
+   "matched_address": "11100 NE 6TH ST, BELLEVUE, WA, 98004",
+   "query": "11100 NE 6th St, Bellevue, WA 98004",
+   "geocoder": "US Census Geocoder (https://geocoding.geo.census.gov)",
+   "response": "captures/geo/meydenbauer_census.json",
+   "confidence": "street"
+  }
+ },
+ "sources": [
+  {
+   "title": "Central Library meeting-room rates and usage",
+   "url": "https://www.spl.org/using-the-library/reservations-and-requests/reserve-a-room/central-library-meeting-rooms/rates-and-usage",
+   "file": "captures/spl_rates.html"
+  },
+  {
+   "title": "Central Library meeting-room capacity and photos",
+   "url": "https://www.spl.org/using-the-library/reservations-and-requests/reserve-a-room/central-library-meeting-rooms/meeting-room-capacity-and-photos",
+   "file": "captures/spl_capacity.html"
+  },
+  {
+   "title": "Central Library catering information",
+   "url": "https://www.spl.org/using-the-library/reservations-and-requests/reserve-a-room/central-library-meeting-rooms/catering-information",
+   "file": "captures/spl_catering.html"
+  },
+  {
+   "title": "Community Center Rentals (room capacity table)",
+   "url": "https://www.seattle.gov/parks/reserve/community-center-rentals",
+   "file": "captures/parks_cc_rentals.html"
+  },
+  {
+   "title": "2025-2026 SPR Fees and Charges",
+   "url": "https://www.seattle.gov/documents/Departments/ParksAndRecreation/Reserve/Permits/2025-2026%20SPR%20Fees%20and%20Charges.pdf",
+   "file": "captures/spr_fees_2025_26.pdf"
+  },
+  {
+   "title": "Indoor Facility Rentals brochure",
+   "url": "https://www.seattle.gov/documents/departments/parksandrecreation/reserve/permits/2024_indoor_brochure.pdf",
+   "file": "captures/parks_indoor_brochure.pdf"
+  },
+  {
+   "title": "Queen Anne Community Center",
+   "url": "https://www.seattle.gov/parks/community-centers/queen-anne-community-center",
+   "file": "captures/cc_queenanne.html"
+  },
+  {
+   "title": "International District/Chinatown Community Center",
+   "url": "https://www.seattle.gov/parks/community-centers/international-districtchinatown-community-center",
+   "file": "captures/cc_id3.html"
+  },
+  {
+   "title": "Yesler Community Center",
+   "url": "https://www.seattle.gov/parks/community-centers/yesler-community-center",
+   "file": "captures/cc_yesler.html"
+  },
+  {
+   "title": "Ballard Community Center",
+   "url": "https://www.seattle.gov/parks/community-centers/ballard-community-center",
+   "file": "captures/cc_ballard.html"
+  },
+  {
+   "title": "Miller Community Center",
+   "url": "https://www.seattle.gov/parks/community-centers/miller-community-center",
+   "file": "captures/cc_miller.html"
+  },
+  {
+   "title": "Town Hall Seattle — rent a space",
+   "url": "https://townhallseattle.org/rent-a-space/",
+   "file": "captures/townhall_rent.html"
+  },
+  {
+   "title": "Town Hall Seattle — The Mehdi Reading Room",
+   "url": "https://townhallseattle.org/the-mehdi-reading-room/",
+   "file": "captures/townhall_mehdi.html"
+  },
+  {
+   "title": "Town Hall Seattle — public transit",
+   "url": "https://townhallseattle.org/public-transit/",
+   "file": "captures/townhall_transit.html"
+  },
+  {
+   "title": "Block 41",
+   "url": "https://www.block41.com/",
+   "file": "captures/block41.html"
+  },
+  {
+   "title": "Theatre Off Jackson — book our space",
+   "url": "https://www.theatreoffjackson.org/rental",
+   "file": "captures/offjackson.html"
+  },
+  {
+   "title": "MOHAI — host an event",
+   "url": "https://mohai.org/support/host-an-event/",
+   "file": "captures/mohai_host.html"
+  },
+  {
+   "title": "Fremont Abbey — rent the Abbey",
+   "url": "https://www.fremontabbey.org/rent/",
+   "file": "captures/abbey_rent.html"
+  },
+  {
+   "title": "PNA — classroom rentals (Room 7)",
+   "url": "https://phinneycenter.org/rentals/",
+   "file": "captures/phinney_rentals.html"
+  },
+  {
+   "title": "University Heights Center — the Auditorium",
+   "url": "https://uheightscenter.org/the-auditorium",
+   "file": "captures/uheights_aud.html"
+  },
+  {
+   "title": "Meydenbauer Center — meeting rooms",
+   "url": "https://www.meydenbauer.com/meeting-rooms/",
+   "file": "captures/meyden_rooms.html"
+  },
+  {
+   "title": "King County food safety (permit categories)",
+   "url": "https://kingcounty.gov/en/dept/dph/health-safety/food-safety",
+   "file": "captures/claim_kc_food.html"
+  },
+  {
+   "title": "US Census Geocoder responses",
+   "url": "https://geocoding.geo.census.gov/geocoder/locations/onelineaddress",
+   "file": "captures/geo/summary.json"
+  }
+ ]
+}

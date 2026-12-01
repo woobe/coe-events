@@ -1,0 +1,323 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title></title>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1">
+    <meta name="generator" content="Square Online">
+    <link rel="shortcut icon" type="image/x-icon" href="/square.ico">
+    <link rel="preload" href="https://cdn3.editmysite.com/app/website/css/site.752caa2cc239d4fd2480.css" as="style">
+
+    <style>
+        .loading-view {
+            width: 100vw;
+            height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            position: fixed;
+            top: 0;
+            left: 0;
+            z-index: 100;
+        }
+
+        .loading-container {
+            width: 62px;
+            height: 54px;
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            grid-gap: 12px;
+        }
+
+        @media (min-width: 840px) {
+            .loading-container {
+                width: 72px;
+                height: 54px;
+                grid-gap: 12px;
+            }
+        }
+
+        .dot-container {
+            width: 100%;
+            height: 100%;
+            background: linear-gradient(#2962ff20, #2962ff);
+            /* Base64 encoded simple circle SVG /resources/assets/js/prime/src/site/components/ui/circle.svg */
+            mask-image: url('data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9Ii0xIC0xIDIgMiI+Cgk8Y2lyY2xlIHI9IjEiLz4KPC9zdmc+Cg==');
+            -webkit-mask-image: url('data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9Ii0xIC0xIDIgMiI+Cgk8Y2lyY2xlIHI9IjEiLz4KPC9zdmc+Cg==');
+            mask-repeat: no-repeat;
+            -webkit-mask-repeat: no-repeat;
+            mask-size: 100% auto;
+            -webkit-mask-size: 100% auto;
+            mask-position: bottom;
+            -webkit-mask-position: bottom;
+            animation: loading-view-movement;
+            animation-delay: 0s;
+            animation-duration: 3750ms;
+            animation-iteration-count: infinite;
+            animation-timing-function: cubic-bezier(0.8, 0, 0.8, 1);
+        }
+
+        .dot-container:nth-of-type(2) {
+            animation-delay: 130ms;
+        }
+
+        .dot-container:nth-of-type(3) {
+            animation-delay: 260ms;
+        }
+
+        @keyframes loading-view-movement {
+            /* up and down for 3s, stop for 750ms */
+            0%, 27%, 54% {
+                mask-position: bottom;
+                -webkit-mask-position: bottom;
+            }
+
+            14%, 41%, 68% {
+                mask-position: top;
+                -webkit-mask-position: top;
+            }
+
+            27%, 54%, 81%, 100% {
+                mask-position: bottom;
+                -webkit-mask-position: bottom;
+            }
+        }
+    </style>
+
+            <link rel="manifest" href="/manifest.webmanifest">
+            <meta name="apple-mobile-web-app-capable" content="yes">
+            <meta name="apple-mobile-web-app-status-bar-style" content="default">
+            <meta name='apple-mobile-web-app-title' content='Hub Seattle LLC'>
+            <meta name='theme-color' content='#2962ff'>
+            <meta name='msapplication-TileColor' content='#2962ff'>
+            <link rel='apple-touch-icon' href='/site-icon?device=ios&size=180'>
+            <meta name='msapplication-TileImage' content='/site-icon?device=ios&size=144'>
+            <link rel='apple-touch-icon' sizes='120x120' href='/site-icon?device=ios&size=120'>
+            <link rel='apple-touch-icon' sizes='152x152' href='/site-icon?device=ios&size=152'>
+            <link rel='apple-touch-icon' sizes='167x167' href='/site-icon?device=ios&size=167'>
+            <link rel='apple-touch-icon' sizes='180x180' href='/site-icon?device=ios&size=180'>
+            <link rel='apple-touch-startup-image' href='/splash-screen?width=750&height=1334' media='(device-width: 375px) and (device-height: 667px) and (-webkit-device-pixel-ratio: 2) and (orientation: portrait)'>
+            <link rel='apple-touch-startup-image' href='/splash-screen?width=1242&height=2208' media='(device-width: 414px) and (device-height: 736px) and (-webkit-device-pixel-ratio: 3) and (orientation: portrait)'>
+            <link rel='apple-touch-startup-image' href='/splash-screen?width=1125&height=2436' media='(device-width: 375px) and (device-height: 812px) and (-webkit-device-pixel-ratio: 3) and (orientation: portrait)'>
+            <link rel='apple-touch-startup-image' href='/splash-screen?width=828&height=1792' media='(device-width: 414px) and (device-height: 896px) and (-webkit-device-pixel-ratio: 2) and (orientation: portrait)'>
+            <link rel='apple-touch-startup-image' href='/splash-screen?width=1242&height=2688' media='(device-width: 414px) and (device-height: 896px) and (-webkit-device-pixel-ratio: 3) and (orientation: portrait)'>
+            <link rel='apple-touch-startup-image' href='/splash-screen?width=1170&height=2532' media='(device-width: 390px) and (device-height: 844px) and (-webkit-device-pixel-ratio: 3) and (orientation: portrait)'>
+            <link rel='apple-touch-startup-image' href='/splash-screen?width=1284&height=2778' media='(device-width: 428px) and (device-height: 926px) and (-webkit-device-pixel-ratio: 3) and (orientation: portrait)'>
+            <link rel='apple-touch-startup-image' href='/splash-screen?width=1536&height=2048' media='(device-width: 768px) and (device-height: 1024px) and (-webkit-device-pixel-ratio: 2) and (orientation: portrait)'>
+            <link rel='apple-touch-startup-image' href='/splash-screen?width=1620&height=2160' media='(device-width: 810px) and (device-height: 1080px) and (-webkit-device-pixel-ratio: 2) and (orientation: portrait)'>
+            <link rel='apple-touch-startup-image' href='/splash-screen?width=1668&height=2224' media='(device-width: 834px) and (device-height: 1112px) and (-webkit-device-pixel-ratio: 2) and (orientation: portrait)'>
+            <link rel='apple-touch-startup-image' href='/splash-screen?width=1668&height=2388' media='(device-width: 834px) and (device-height: 1194px) and (-webkit-device-pixel-ratio: 2)'>
+            <link rel='apple-touch-startup-image' href='/splash-screen?width=2048&height=2732' media='(device-width: 1024px) and (device-height: 1366px) and (-webkit-device-pixel-ratio: 2)'>
+    
+                        
+            
+    
+        <script defer src="https://cdn3.editmysite.com/app/checkout/assets/checkout/system.c3b89b0b94f4ef0671b1.js" data-cookieconsent="ignore"></script>
+    
+    
+        <script type="systemjs-importmap" src="https://cdn3.editmysite.com/app/checkout/assets/checkout/imports.en.9e56df3b95c2af1c.js" data-cookieconsent="ignore"></script>
+    
+    
+            <script type="systemjs-importmap" src="https://cdn3.editmysite.com/app/checkout/assets/checkout/locale-imports-map.caa262048b9f6ba8.json" data-cookieconsent="ignore"></script>
+    
+    
+    <script defer type="text/javascript" src="https://cdn3.editmysite.com/app/website/js/runtime.9035c1e86dba3eb110a6.js" data-cookieconsent="ignore"></script>
+    <script defer type="text/javascript" src="https://cdn3.editmysite.com/app/website/js/vue-modules.4a41b3ba298bf4563d97.js" data-cookieconsent="ignore"></script>
+    <script defer type="text/javascript" src="https://cdn3.editmysite.com/app/website/js/languages/en.7b16f055b1e331325f58.js" data-cookieconsent="ignore"></script>
+    <script defer type="text/javascript" src="https://cdn3.editmysite.com/app/website/js/site.9f8f34ae04a6727eae75.js" data-cookieconsent="ignore"></script>
+
+    
+    <meta property="og:type" content="website" />
+    
+    <script data-cookieconsent="ignore">
+        window.dataLayer = window.dataLayer || [];
+        function gtag(){dataLayer.push(arguments);}
+        gtag('js', new Date());
+    </script>
+
+            
+    
+    <!--square-online-feature-flags-->
+<script type="application/javascript" data-cookieconsent="ignore" data-role="square-online-featureflags">
+    window.__DYNAMIC_BOOTSTRAP__ ??= {};
+
+    Object.assign(window.__DYNAMIC_BOOTSTRAP__, {
+        featureFlags: {"ecom.website.deprecated-layouts":false,"marketing-enable-drive-repeat-purchase-campaign":true,"ecom.website.facebook-food":true,"ecom.website.theme-export":false,"ecom.website.chamber-via-fastly":true,"ecom.square-online-published-catalog-cache-version":"2026-03-25","ecom.checkout.open_tabs":true,"ecom.website.photo-reviews":true,"ecom.checkout.cmi-sentry-integration":true,"ecom-checkout-cloudflare-challenge-recovery":true,"ecom.checkout.cmi.bootstrap-tracking-snowplow":true,"ecom.checkout.cmi.bootstrap-tracking-ga":true,"ecom.website.order-confirmation-page.website-redirect":true,"ecom-neighborhoods-order-confirmation-banner":true,"ecom.checkout.cmi.locale-view-splitting":true,"ecom.checkout.open_tabs_gc_coupon":true,"ecom.cmi-cart":true,"ecom.checkout.cmi.theme-fonts":false,"ecom-fulfillment-api-v-2":false,"ecom.omnichannel-discounts-frontend":true,"ecom.omnichannel-discounts-category-api":false,"ecom-improved-tipping-experience":true,"ecom.splash.loyalty":true,"ecom.website.published-site.datadog-rum":true,"ecom.website.editor.datadog-rum":true,"ecom-website-published-site-datadog-rum-bot-filter":true,"ecom-use-tracking-inventory":false,"ecom.image-controls.width-fix":true,"ecom.gradient-backgrounds":true,"ecom.website.form-fraud-blocking":true,"ecom.website.form-fraud-auto-ban":true,"ecom.website.code-editor":false,"ecom.shopping.pdp-layouts-m1":true,"ecom.chamber.subscriptions":true,"ecom.tuba.subscriptions-paid-shipping-rates":true,"ecom-cko-enhanced-logging":true,"ecom-cko-unified-logging":true,"ecom.shopping.so-coupons-sunset-integrations":true,"ecom.order-online-text-layouts":true,"ecom.appointment-improvements":true,"ecom.appointment-improvements-m2":true,"ecom.tuba.committed-inventory-m1":true,"ecom.splash-improvements":true,"ecom-themes-onboarding":true,"ecom.shopping.featured-categories-paid-layouts":true,"ecom.website.ai-text.short-form":true,"ecom.website.ai-text.long-form":true,"ecom.website.metered-request.override":false,"ecom.can_use_cart_sharing":true,"ecom.website.ai.editor-prototype":false,"ecom.website.ai.page-seo":false,"ecom.appointment-direct-booking":true,"ecom-service-cutover-fe-request-augmentations":true,"ecom.catalog.so-item-library-deprecation-3":true,"ecom.kiosk-photo-card":true,"ecom.website.system-page.cart":false,"ecom-enable-kiosk-large-catalog-layout":false,"ecom-hide-instagram":true,"ecom-hide-instagram-on-published-sites":false,"ecom-enable-kiosk-item-preloading":true,"ecom-brand-api-sync":true,"ecom.service-cutover.enable-tuba-traffic":true,"ecom-show-order-online":true,"websdk-use-new-afterpay-buttons":true,"ecom-checkout-should-check-is-decouple-checkout":true,"ecom-prime-use-store-info-v29":true,"ecom-checkout-force-pci-compliance":false,"ecom-website-hide-food-beverage-themes":false,"ecom-website-fix-dine-in-location-selection":true,"ecom-combo-slot-include-hidden-items":false,"ecom-website-fix-mixed-menu-group-tiles":false},
+    });
+</script>
+<!--end-square-online-feature-flags-->
+
+    <script type="application/javascript" data-cookieconsent="ignore">
+        window.__BOOTSTRAP_STATE__ = {"cmsContentDraftId":null,"siteData":{"site":{"id":"8e6df940-5bf0-11ea-90ff-a59a0ce515e5","properties":{"classicSiteID":"856286691858213985","catalogSiteId":"856286691858213985","selectedVertical":"other","verticalV4":"membership-org","language":"en","squareMerchantId":"7PM4VVDSGT6K4","siteCatalogVersion":"1be06444-03ea-42b9-8b0c-04ecb36fff84","appSiteCartNativePayControlGroup":false,"appSiteCartNativePayTestGroup":false,"isKioskSite":false,"squareSyncUserId":"71369ffd-df41-4b54-834b-0595ba76a905","isServiceCutoverEnabled":true,"skippedItemSync":false,"migratedSquareOnlineSiteToMenus":false,"onboarded":{"guidance":{"version":1,"complete":false,"welcomeComplete":false,"templateSwitcher":false},"onboardingComplete":true},"publishedAt":1583089938,"site_versions":{"editor":{"v0":"8e72da60-5bf0-11ea-a361-356b180a6ea5","v1":"05d979f0-b545-11ec-babe-85024891b1c8","v2":"05dea320-b545-11ec-82dc-db5a5b68a113","v3":"05e3e700-b545-11ec-97c0-2b487b154e5e","v4":"05e93f60-b545-11ec-9be8-ebacc2feb3f4","v5":"05ee4230-b545-11ec-8d3b-df6998de231f"},"published":{"v0":"91a04010-5bf0-11ea-830e-2d2cdc9f810f","v1":"b1c94890-f628-11eb-b518-e5fd131b4c75","v2":"ca0894f0-1c8b-11ec-864c-b76c27e82c58","v3":"30e00d90-579b-11ec-8f43-39812afee188","v4":"05dae920-5a1c-11ec-8ec0-a5824f74cb7e","v5":"d1151330-7fb1-11ec-84c6-6397083c926c","v6":"6c2fc520-ba1c-11ed-8dd7-dbddc9f74920","v7":"28469e00-1514-11ee-aa8c-b3e23b96ffed","v8":"2fe51710-63cb-11ee-9114-635bd8d2a176"}},"siteCountry":"US","domain":{"custom_domain":"","subdomain":"impact-hub-seattle.square.site","site_id":856286691858213985}}},"pagesMeta":[{"id":"2fe61430-63cb-11ee-86fd-ed059063558a","name":"Home","route":"home","title":"Home","featureType":null,"description":"","hidden":false}],"customPagesMeta":[],"artifactsMeta":[],"snapshot":{"id":"2fe51710-63cb-11ee-9114-635bd8d2a176","site_id":"8e6df940-5bf0-11ea-90ff-a59a0ce515e5","properties":{"logo":"https:\/\/images.editor.website\/uploads\/b\/8e6df940-5bf0-11ea-90ff-a59a0ce515e5\/1fb27da85f27939e5ddc30cf53a9ef7b.jpeg","color":{"primaryColor":"#2962ff","secondaryColors":[]},"title":"Hub Seattle LLC","social":[{"icon":"facebook","user":"impacthubseattle","selected":true},{"icon":"twitter","user":"hubsea","selected":true},{"icon":"instagram","user":"impacthubsea","selected":true}],"fontset":{"name":"karla","version":"0.1.0"},"homePage":"2fe61430-63cb-11ee-86fd-ed059063558a","routeMap":{"":"2fe61430-63cb-11ee-86fd-ed059063558a","home":"2fe61430-63cb-11ee-86fd-ed059063558a"},"styleset":{"name":"square","version":"0.1.0"},"framework":{"name":"birdseye","version":"0.1.0"},"onboarded":false,"blocksMeta":{"8e775910-5bf0-11ea-aa38-21128a6ed221":"KokVdq","8e776890-5bf0-11ea-9629-33f281047814":"IrwsJV","8e7777a0-5bf0-11ea-9f98-f15deecc88d8":"LXewmE","8e778250-5bf0-11ea-88e0-67fccf8f023d":"ZmDUuJ","8e7790c0-5bf0-11ea-8a5a-816dcd1dec6a":"fvydpk","8ec17970-5bf0-11ea-979c-a77ac4a0a2d8":"sKwEcZ","8ec183e0-5bf0-11ea-ae47-11664485cac1":"zqXoWr","8f524c40-5bf0-11ea-ae37-8b559a620f6e":"DGhCFy","8fc31790-5bf0-11ea-98fe-dd2bd685986e":"EnIgVF"},"navigation":[{"link":{"page":{"pageID":"2fe61430-63cb-11ee-86fd-ed059063558a","sectionID":"8ec17970-5bf0-11ea-979c-a77ac4a0a2d8"}},"type":"page","title":"Day Passes","children":[]}],"buttonstyle":"rounded","featuresets":[],"contentAreas":{"cart":{"id":"8e778050-5bf0-11ea-ad2d-fb68cc6bb1b6","hidden":false,"content":{"id":"8e778250-5bf0-11ea-88e0-67fccf8f023d","type":"block","layout":"cart-1","purpose":"cart@^1.1.0","elements":[{"id":"8e778570-5bf0-11ea-81b9-cb6526fd3f56","purpose":"title","properties":{}},{"id":"8e778750-5bf0-11ea-89ed-1779e99c41c8","purpose":"button","properties":{}},{"id":"8e778920-5bf0-11ea-98e4-09f1bfd62476","purpose":"text","properties":{}},{"id":"8e778b00-5bf0-11ea-b5bd-73d423ebb2e0","purpose":"image","properties":{}},{"id":"8e778d00-5bf0-11ea-a2d3-27845c08207b","purpose":"close","properties":{}}],"properties":{"shortID":"ZmDUuJ"}}},"footer":{"id":"8e7755f0-5bf0-11ea-84b4-b5bb94df1c7c","hidden":false,"content":{"id":"8e775910-5bf0-11ea-aa38-21128a6ed221","type":"block","layout":"footer-6","purpose":"footer@^1.1.0","elements":[{"id":"8e775ce0-5bf0-11ea-96d6-693de81ca07e","purpose":"logo","properties":{"type":"logo","logoDimensions":{"width":369,"height":369}}},{"id":"8e775ef0-5bf0-11ea-88e9-8d80f841f729","purpose":"text","properties":{}},{"id":"8e7760e0-5bf0-11ea-acd9-ffbba6ade8fd","purpose":"social","properties":{}},{"id":"8e7762e0-5bf0-11ea-9075-53421e4512f0","purpose":"newsletter","properties":{"type":"subscription","fields":[{"id":"8e7764c0-5bf0-11ea-be59-2bec1b42b44c","type":"action-input","label":"","required":true,"properties":{},"instructions":""}]}}],"properties":{"shortID":"KokVdq"}},"properties":{"styles":{"minHeight":"100px"}}},"header":{"id":"8e7766b0-5bf0-11ea-a28d-5937d49c32f0","hidden":false,"content":{"id":"8e776890-5bf0-11ea-9629-33f281047814","type":"block","layout":"header-3","purpose":"header@^1.1.0","elements":[{"id":"8e776bb0-5bf0-11ea-880c-e3f014fdbaa4","purpose":"logo","properties":{"type":"logo","logoDimensions":{"width":369,"height":369}}},{"id":"8e776d90-5bf0-11ea-bcb5-6bba1403f4e7","purpose":"social","properties":{}},{"id":"8e776f70-5bf0-11ea-9c61-136bb09f5158","purpose":"navigation","properties":{}},{"id":"8e777150-5bf0-11ea-b642-79053bb2e488","purpose":"hamburger","properties":{}},{"id":"8e777390-5bf0-11ea-8aeb-cde2c5a0f41f","purpose":"cart","properties":{}}],"properties":{"shortID":"IrwsJV","actionButton":{"hidden":true},"disableSearch":true}},"properties":{"styles":{"minHeight":"80px"}}},"navMobile":{"id":"8e7775c0-5bf0-11ea-83c9-fb6690386050","hidden":false,"content":{"id":"8e7777a0-5bf0-11ea-9f98-f15deecc88d8","type":"block","layout":"navigation-mobile","purpose":"nav-mobile@^1.1.0","elements":[{"id":"8e777ac0-5bf0-11ea-818b-95385568c16d","purpose":"navigation","properties":{}},{"id":"8e777ca0-5bf0-11ea-a3ef-fbf40d63c14a","purpose":"close","properties":{}},{"id":"8e777e70-5bf0-11ea-b900-95661123b3f2","purpose":"social","properties":{}}],"properties":{"shortID":"LXewmE"}}},"freeFooter":{"id":"8e778ee0-5bf0-11ea-9299-251bd4d05e49","hidden":false,"content":{"id":"8e7790c0-5bf0-11ea-8a5a-816dcd1dec6a","type":"block","layout":"free-footer-1","purpose":"free-footer@^1.0.0","elements":[],"properties":{"shortID":"fvydpk","background":{}}}}},"homePageType":"page","pageOverrides":{"product":{},"shopAll":{},"category":{},"leaveReview":{},"orderOnline":{},"instagramFeed":{},"searchResults":{}},"pageTemplates":{"product":"2fe70080-63cb-11ee-8581-25e42c206ce7","shopAll":"2fe82b00-63cb-11ee-8a82-c5004a5f1b9e","category":"2fe82b00-63cb-11ee-8a82-c5004a5f1b9e","leaveReview":"2fe78d00-63cb-11ee-bb05-eb86b8bdd191","orderOnline":"2fe8bde0-63cb-11ee-bdbf-9998a8efc45a","instagramFeed":"2fe93f20-63cb-11ee-82d8-6be8c36acddd","searchResults":"2fe82b00-63cb-11ee-8a82-c5004a5f1b9e"}},"version":8},"user":{"id":130368083,"properties":{"isSquareSyncUser":true,"country":"US"}},"billingFeatures":{"billingFeatures":{"embed_restricted_widgets":false,"com_gifting":false,"com_authorizenet_payment":false,"com_digital_products":true,"com_coupons":true,"com_product_reviews":false,"com_product_limit":-1,"popup_announcement":true,"popup_coupons":false,"popup_lead_capture":true,"community_support":true,"free_ssl_security":true,"custom_domain_connection":false,"advanced_site_stats":false,"password_protection":false,"video_backgrounds":false,"hd_video_and_audio":false,"membership_registration":false,"membership_settings":false,"online_store":true,"accept_paypal_payments":false,"product_badges":true,"product_modifiers":true,"in_store_pickup":true,"shipping_calculator":true,"chat_and_email_support":true,"phone_support":true,"priority_support":false,"advanced_ecommerce_stats":false,"seo":true,"unlimited_storage":false,"members":0,"abandoned_cart_emails":false,"integrated_shipping_labels":true,"tax_calculator":true,"no_weebly_ads":false,"site_search":false,"product_search":true,"square_gift_cards":true,"inventory_management":true,"integrated_facebook_ads":false,"real_time_shipping_calculator":false,"age_confirmation":true,"square_processing_rate_id":"ECOM_SOS_FREE","square_processing_rate_display":{"USD":[{"percent":"3.3","flat":30,"type":"all"}],"AUD":[{"percent":"2.2","flat":0,"type":"all"}],"CAD":[{"percent":"2.8","flat":30,"type":"all"}],"EUR":[{"percent":"1.4","flat":25,"type":"intra-eu"},{"percent":"2.9","flat":25,"type":"non-eu"}],"GBP":[{"percent":"1.4","flat":25,"type":"intra-eu"},{"percent":"2.5","flat":25,"type":"non-eu"}],"JPY":[{"percent":"3.6","flat":0,"type":"non-jcb"},{"percent":"3.6","flat":0,"type":"jcb"}]},"favicon_customization":true,"site_code_customization":false,"instagram_feed_tagging":true,"quick_shop":true,"scheduleEnabled":false,"smartGroupsEnabled":false,"socialAdsEnabled":true,"lifetimeEmails":2,"emailsPerMonth":2,"recipientsPerEmail":500,"recipientsPerMonth":1000,"automations":0,"automatedRecipientsPerMonth":0,"enabledLeadFormTypes":["popup"],"allowsPurchasingCredits":false,"insights_overview":false,"insights_sales":false,"insights_products":false,"custom_fonts":false,"com_shipping_settings":true,"com_manage_gift_cards":true,"com_create_shipping_label_discount":true,"customer_accounts":true,"com_stripe_payment":false,"com_product_sync":true,"com_product_variant_limit":-1,"com_shipping_labels_tier":"weebly_cpp_tier","com_transaction_fee":"0.00","form_file_upload":false,"product_scheduled_actions":false,"custom_site_icon":true,"video_uploading":0,"buyer_customer_accounts":false,"personalized_order_screen":false,"personalized_recommendations":false,"easy_reordering":true,"self_serve_ordering":false,"ecom_preorders":false,"order_text_alerts":false,"time_based_categories":true,"advanced_order_limits":false,"modifier_images":false,"free_fulfillment_meter":false,"spd_fees_amount":0,"twenty_four_seven_support":false,"advanced_design_controls":false,"order_item_quantity_limit":false,"stock_media":false,"so_buyer_subscriptions":false,"item_badge_customization":false,"shop_all_item_layouts":false,"icon_sets":false,"banner_slides":false,"priority_phone_support":false,"pdp_layouts":false,"full_height_banners":false,"scrolling_text":false,"featured_item_layouts":false,"mega_menu":false,"appts_customization":false,"premium_text_image_layout":false,"featured_category_layouts":false,"ai_generated_content":false,"image_shapes":false,"group_ordering":false,"inventory_bundles":false,"com_square_transaction_best_discount":false},"isTrial":false},"siteFeatures":{"embed_restricted_widgets":false,"com_gifting":false,"com_authorizenet_payment":false,"com_digital_products":true,"com_coupons":true,"com_product_reviews":false,"com_product_limit":-1,"popup_announcement":true,"popup_coupons":false,"popup_lead_capture":true,"community_support":true,"free_ssl_security":true,"custom_domain_connection":false,"advanced_site_stats":false,"password_protection":false,"video_backgrounds":false,"hd_video_and_audio":false,"membership_registration":false,"membership_settings":false,"online_store":true,"accept_paypal_payments":false,"product_badges":true,"product_modifiers":true,"in_store_pickup":true,"shipping_calculator":true,"chat_and_email_support":true,"phone_support":true,"priority_support":false,"advanced_ecommerce_stats":false,"seo":true,"unlimited_storage":false,"members":0,"abandoned_cart_emails":false,"integrated_shipping_labels":true,"tax_calculator":true,"no_weebly_ads":false,"site_search":false,"product_search":true,"square_gift_cards":true,"inventory_management":true,"integrated_facebook_ads":false,"real_time_shipping_calculator":false,"age_confirmation":true,"square_processing_rate_id":"ECOM_SOS_FREE","square_processing_rate_display":{"USD":[{"percent":"3.3","flat":30,"type":"all"}],"AUD":[{"percent":"2.2","flat":0,"type":"all"}],"CAD":[{"percent":"2.8","flat":30,"type":"all"}],"EUR":[{"percent":"1.4","flat":25,"type":"intra-eu"},{"percent":"2.9","flat":25,"type":"non-eu"}],"GBP":[{"percent":"1.4","flat":25,"type":"intra-eu"},{"percent":"2.5","flat":25,"type":"non-eu"}],"JPY":[{"percent":"3.6","flat":0,"type":"non-jcb"},{"percent":"3.6","flat":0,"type":"jcb"}]},"favicon_customization":true,"site_code_customization":false,"instagram_feed_tagging":true,"quick_shop":true,"scheduleEnabled":false,"smartGroupsEnabled":false,"socialAdsEnabled":true,"lifetimeEmails":2,"emailsPerMonth":2,"recipientsPerEmail":500,"recipientsPerMonth":1000,"automations":0,"automatedRecipientsPerMonth":0,"enabledLeadFormTypes":["popup"],"allowsPurchasingCredits":false,"insights_overview":false,"insights_sales":false,"insights_products":false,"custom_fonts":false,"com_shipping_settings":true,"com_manage_gift_cards":true,"com_create_shipping_label_discount":true,"customer_accounts":true,"com_stripe_payment":false,"com_product_sync":true,"com_product_variant_limit":-1,"com_shipping_labels_tier":"weebly_cpp_tier","com_transaction_fee":"0.00","form_file_upload":false,"product_scheduled_actions":false,"custom_site_icon":true,"video_uploading":0,"buyer_customer_accounts":false,"personalized_order_screen":false,"personalized_recommendations":false,"easy_reordering":true,"self_serve_ordering":false,"ecom_preorders":false,"order_text_alerts":false,"time_based_categories":true,"advanced_order_limits":false,"modifier_images":false,"free_fulfillment_meter":false,"spd_fees_amount":0,"twenty_four_seven_support":false,"advanced_design_controls":false,"order_item_quantity_limit":false,"stock_media":false,"so_buyer_subscriptions":false,"item_badge_customization":false,"shop_all_item_layouts":false,"icon_sets":false,"banner_slides":false,"priority_phone_support":false,"pdp_layouts":false,"full_height_banners":false,"scrolling_text":false,"featured_item_layouts":false,"mega_menu":false,"appts_customization":false,"premium_text_image_layout":false,"featured_category_layouts":false,"ai_generated_content":false,"image_shapes":false,"group_ordering":false,"inventory_bundles":false,"com_square_transaction_best_discount":false},"featureset":{"pages":[]},"page":{"id":"2fe61430-63cb-11ee-86fd-ed059063558a","site_snapshot_id":"2fe51710-63cb-11ee-9114-635bd8d2a176","properties":{"name":"Home","route":"home","title":"Home","description":"","contentAreas":{"banner":{"id":"8fc32350-5bf0-11ea-b9c0-0fe91c8c5c98","hidden":false,"content":{"id":"8fc31790-5bf0-11ea-98fe-dd2bd685986e","type":"block","layout":"banner-6","purpose":"banner@^1.2.2","elements":[{"id":"8f526560-5bf0-11ea-b90e-bb2bc69f1be3","purpose":"title-1","properties":{"title":{"quill":{"ops":[{"insert":"\n","attributes":{}}]}}}},{"id":"8f526670-5bf0-11ea-997c-2ffe97ef6aa0","purpose":"image-1","properties":{}},{"id":"8f526800-5bf0-11ea-9613-a71689ba5e0d","purpose":"button-1","properties":{"hidden":true}}],"properties":{"height":"small","shortID":"EnIgVF","background":{"type":"image","image":{"width":2500,"height":1668,"isDark":true,"source":"https:\/\/images.editor.website\/uploads\/b\/8e6df940-5bf0-11ea-90ff-a59a0ce515e5\/b6e5a29262b5716a4d9eb9bf43e002fd.jpeg","original":"https:\/\/images.editor.website\/uploads\/b\/8e6df940-5bf0-11ea-90ff-a59a0ce515e5\/b6e5a29262b5716a4d9eb9bf43e002fd.jpeg","attribution":{}}},"verticalsHidden":true}}},"userContent":{"id":"8fc32580-5bf0-11ea-a782-cb7f3caa42ee","hidden":false,"content":{"id":"8fc32750-5bf0-11ea-a9cf-b9871d72d1ad","type":"container","cells":[{"id":"8f525aa0-5bf0-11ea-ae2d-e9f2006d0904","type":"cell","content":{"id":"8ec17970-5bf0-11ea-979c-a77ac4a0a2d8","type":"block","layout":"featured-products-1","purpose":"featured-products@^1.0.0","elements":[{"id":"8ec15f00-5bf0-11ea-b7c5-3da69d382d89","purpose":"title","properties":{"title":{"quill":{"ops":[{"insert":"Day Passes\n","attributes":{}}]}}}},{"id":"8ec16000-5bf0-11ea-b3ce-83426f41c398","purpose":"text","properties":{}},{"id":"8ec16070-5bf0-11ea-91dc-3b696579e428","purpose":"text","properties":{}},{"id":"8ec160c0-5bf0-11ea-a56d-81d9c102518b","purpose":"text","properties":{}}],"properties":{"shortID":"sKwEcZ","products":["1"],"aspectRatio":"1_1","columnCount":1,"columnSpacing":"medium","verticalsHidden":true,"sectionDescription":{"content":{"quill":{"ops":[{"insert":"$35 - General Public\/Non-member\n","attributes":{}},{"insert":"$25 - Member (add-on)\n","attributes":{}},{"insert":"\n","attributes":{}},{"insert":"Guests of current Impact Hub members may stay for up to 2 hours; if staying longer, please purchase a Day Pass. Please select the \u0022Public\u0022 rate of $35\/day.\n","attributes":{}},{"insert":"\n","attributes":{}},{"insert":"If you are a current member and need to add an extra day to your monthly membership, please login to members.impacthubseattle.com to add a day pass to your account.\n","attributes":{}}]}}},"productPriceSettings":{"bold":false,"italic":true},"productTitleSettings":{"bold":true,"italic":false},"disableSectionDescription":false}}},{"id":"8f525b90-5bf0-11ea-85b1-5b93fb230a70","type":"cell","content":{"id":"8ec183e0-5bf0-11ea-ae47-11664485cac1","type":"block","layout":"story-4","purpose":"story@^1.1.2","elements":[{"id":"8ec17f70-5bf0-11ea-9fb7-a1ca15ffda34","purpose":"title","properties":{"title":{"quill":{"ops":[{"insert":"About\n","attributes":{}}]}}}},{"id":"8ec18020-5bf0-11ea-83cd-9b42c085ea32","purpose":"callout","properties":{"title":{"quill":{"ops":[{"insert":"ABOUT IMPACT HUB SEATTLE\n","attributes":{}}]}}}},{"id":"8ec18080-5bf0-11ea-acd4-3d7dbd83f2ff","purpose":"image","properties":{}},{"id":"8ec18160-5bf0-11ea-baf0-9d129c1fdbb5","purpose":"text","properties":{"content":{"quill":{"ops":[{"insert":"Impact Hub Seattle is a locally rooted, globally connected coworking space located in a historic building in the heart of Pioneer Square, \n","attributes":{}},{"insert":"Seattle\u2019s oldest neighborhood.\n","attributes":{}},{"insert":"\n","attributes":{}},{"insert":"At Impact Hub Seattle, you can build your social enterprise, business, non-profit or community organization alongside a diverse community of members and collaborators who will inspire, connect, and encourage your best work every step of the way.\n","attributes":{}}]}}}}],"properties":{"shortID":"zqXoWr","verticalsHidden":true}}},{"id":"8f525c30-5bf0-11ea-89f9-33f4b2734f21","type":"cell","content":{"id":"8f524c40-5bf0-11ea-ae37-8b559a620f6e","type":"block","layout":"location-hours-side-by-side","purpose":"location-hours@^1.0.0","properties":{"shortID":"DGhCFy","mapConfig":{"scale":70,"theme":"standard","location":{"lat":"37.77531","lng":"-122.41743","city":"San Francisco","region":"CA","street":"Market Street","street2":"","postal_code":"94103","country_code":"","formatted_address":"Square Inc, Market Street, San Francisco, CA 94103"}},"hoursConfig":{"content":{"quill":{"ops":[{"insert":"Monday   9:00am - 5:00pm\n","attributes":{}},{"insert":"Tuesday   9:00am - 5:00pm\n","attributes":{}},{"insert":"Wednesday   9:00am - 5:00pm\n","attributes":{}},{"insert":"Thursday   9:00am - 5:00pm\n","attributes":{}},{"insert":"Friday   9:00am - 5:00pm\n","attributes":{}},{"insert":"Saturday   9:00am - 5:00pm\n","attributes":{}},{"insert":"Sunday   Closed\n","attributes":{}}]}}},"titleConfig":{"content":"Location \u0026 Hours","fontSize":"medium"},"detailsConfig":{"content":{"quill":{"ops":[{"insert":"Square Inc\n","attributes":{}},{"insert":"Market Street\n","attributes":{}},{"insert":"San Francisco, CA 94103\n","attributes":{}},{"insert":"(555) 555-5555\n","attributes":{}},{"insert":"hi@mystore.com\n","attributes":{}}]}},"displayEmail":true,"displayPhone":true},"syncedLocation":{"lat":"47.6005134","lng":"-122.331212","city":"Seattle","email":"","hours":[{"day":"Monday","time":" 8:00am - 5:30pm"},{"day":"Tuesday","time":" 8:00am - 5:30pm"},{"day":"Wednesday","time":" 8:00am - 5:30pm"},{"day":"Thursday","time":" 8:00am - 5:30pm"},{"day":"Friday","time":" 8:00am - 5:30pm"},{"day":"Saturday","time":"Closed"},{"day":"Sunday","time":"Closed"}],"phone":"+1 206-430-6007","region":"WA","street":"220 2nd Ave S","street2":"","locationId":"11ea375025b5782da1470cc47a2aeaec","postal_code":"98104","country_code":"US","maxZoomLevel":20,"business_name":"Hub Seattle LLC","formatted_address":"220 2nd Ave S, Seattle, WA, 98104, US"},"verticalsHidden":true,"actionButtonConfig":{"presetSize":"large"}}}}]}}}}}},"storeInfo":{"merchant_id":"7PM4VVDSGT6K4","buyer_customer_accounts_enabled":false,"currency":"USD","locale":"en_US","language":"en","syncing_disabled":true,"return_policy":"No returns","shipping_policy":null,"max_donation_amount":5000,"store_mode":"cart","payment_method_support":{"visa":true,"mastercard":true,"amex":true,"discover":true,"jcb":true,"interac":false,"paypal":false,"apple_pay":true,"google_pay":true,"cash_app":true,"square_pay":true},"show_pdp_buy_now_button":true,"allowed_to_sell":true,"accepting_orders":true,"has_payment_processor":true,"can_process_payments":true,"is_group_ordering_enabled":false,"product_reviews_enabled":false,"show_on_sale_section":true,"show_low_stock_section":true,"show_out_of_stock_section":true,"shipping_location_ids":["CYW64ZN1A3Q2N"],"fulfillment_support":{"delivery":false,"pickup":false,"shipping":true,"dine_in":false,"manual":false,"digital":true},"seller_preferred_fulfillment":"delivery","locations_counts":{"pickup":0,"delivery":0,"dine_in":0,"pickup_or_delivery":0,"brick_and_mortar_fulfillment":0,"shipping":0,"total":0},"has_subscribable_items":false,"has_shippable_product":false,"has_time_based_categories":false,"product_setting_low_stock_threshold":5,"category_hierarchy_root_ids":{"site_category_id":null,"id":null}},"commerceLinks":{"products":{},"categories":{},"meta":{"pagination":{"products":[],"categories":{"per_page":2500,"current_page":1,"total_pages":1}}}},"autoNavLinks":[{"link":{"page":{"pageID":"2fe61430-63cb-11ee-86fd-ed059063558a","sectionID":"8ec17970-5bf0-11ea-979c-a77ac4a0a2d8"}},"type":"page","title":"Day Passes","children":[]}],"blogPostLinks":{},"featureFlags":{"ecom.website.deprecated-layouts":false,"marketing-enable-drive-repeat-purchase-campaign":true,"ecom.website.facebook-food":true,"ecom.website.theme-export":false,"ecom.website.chamber-via-fastly":true,"ecom.square-online-published-catalog-cache-version":"2026-03-25","ecom.checkout.open_tabs":true,"ecom.website.photo-reviews":true,"ecom.checkout.cmi-sentry-integration":true,"ecom-checkout-cloudflare-challenge-recovery":true,"ecom.checkout.cmi.bootstrap-tracking-snowplow":true,"ecom.checkout.cmi.bootstrap-tracking-ga":true,"ecom.website.order-confirmation-page.website-redirect":true,"ecom-neighborhoods-order-confirmation-banner":true,"ecom.checkout.cmi.locale-view-splitting":true,"ecom.checkout.open_tabs_gc_coupon":true,"ecom.cmi-cart":true,"ecom.checkout.cmi.theme-fonts":false,"ecom-fulfillment-api-v-2":false,"ecom.omnichannel-discounts-frontend":true,"ecom.omnichannel-discounts-category-api":false,"ecom-improved-tipping-experience":true,"ecom.splash.loyalty":true,"ecom.website.published-site.datadog-rum":true,"ecom.website.editor.datadog-rum":true,"ecom-website-published-site-datadog-rum-bot-filter":true,"ecom-use-tracking-inventory":false,"ecom.image-controls.width-fix":true,"ecom.gradient-backgrounds":true,"ecom.website.form-fraud-blocking":true,"ecom.website.form-fraud-auto-ban":true,"ecom.website.code-editor":false,"ecom.shopping.pdp-layouts-m1":true,"ecom.chamber.subscriptions":true,"ecom.tuba.subscriptions-paid-shipping-rates":true,"ecom-cko-enhanced-logging":true,"ecom-cko-unified-logging":true,"ecom.shopping.so-coupons-sunset-integrations":true,"ecom.order-online-text-layouts":true,"ecom.appointment-improvements":true,"ecom.appointment-improvements-m2":true,"ecom.tuba.committed-inventory-m1":true,"ecom.splash-improvements":true,"ecom-themes-onboarding":true,"ecom.shopping.featured-categories-paid-layouts":true,"ecom.website.ai-text.short-form":true,"ecom.website.ai-text.long-form":true,"ecom.website.metered-request.override":false,"ecom.can_use_cart_sharing":true,"ecom.website.ai.editor-prototype":false,"ecom.website.ai.page-seo":false,"ecom.appointment-direct-booking":true,"ecom-service-cutover-fe-request-augmentations":true,"ecom.catalog.so-item-library-deprecation-3":true,"ecom.kiosk-photo-card":true,"ecom.website.system-page.cart":false,"ecom-enable-kiosk-large-catalog-layout":false,"ecom-hide-instagram":true,"ecom-hide-instagram-on-published-sites":false,"ecom-enable-kiosk-item-preloading":true,"ecom-brand-api-sync":true,"ecom.service-cutover.enable-tuba-traffic":true,"ecom-show-order-online":true,"websdk-use-new-afterpay-buttons":true,"ecom-checkout-should-check-is-decouple-checkout":true,"ecom-prime-use-store-info-v29":true,"ecom-checkout-force-pci-compliance":false,"ecom-website-hide-food-beverage-themes":false,"ecom-website-fix-dine-in-location-selection":true,"ecom-combo-slot-include-hidden-items":false,"ecom-website-fix-mixed-menu-group-tiles":false},"lightning":{},"datadog":{"publishedSite":{"service":"spi-ecom-square-online-buyer-journey","applicationId":"0a9b10e6-9671-4e1d-bd0b-2f283f0d29ee","clientToken":"pubc6e7a7143c494f34f1366112ef7c1e2c","env":"production","rum":{"sampleRate":50,"sessionReplaySampleRate":20,"traceSampleRate":10}}}};
+    </script>
+
+        
+    <script type="application/javascript" data-cookieconsent="ignore">
+        window.stopSiteLoadingAnimation = () => {
+            const loadingElement = document.querySelector('.loading-view');
+            loadingElement?.remove();
+        };
+    </script>
+
+    
+    <script type="application/javascript" data-cookieconsent="ignore">
+    /**
+     * PCI Compliance Flag
+     *
+     * This flag indicates if scripts have been filtered for PCI compliance (OpenTabs SSO Checkout route).
+     * This value is set only for buyer dashboard/site view to prevent infinite loading loops.
+     *
+     * Do NOT include this file in editor-frame.blade.php as it affects seller dashboard.
+     */
+    window.IS_PCI_SCRIPTS_FILTERED = false;
+</script>
+    <script type="application/javascript" data-cookieconsent="ignore">
+    // used for editor-frame and pub site bootstrap
+    window.APP_ENV = 'production';
+    window.APP_ORIGIN = 'https://square.online';
+    window.APP_URL = 'https://www.weebly.com';
+    window.ASSET_BASE = '/app/website';
+    window.ASSETS_PUBLIC_PATH = 'https://cdn3.editmysite.com/app/website/';
+    window.CMS_API_PATH ='/app/website/cms';
+    window.DEPRECATED_IMAGE_HOST = 'https://images.editor.website';
+    window.FRAME_ORIGIN = 'https://sandbox.square.online';
+    window.GENERATE_GOOGLE_MAP_BASE = 'https://www.editmysite.com';
+    window.IMAGE_HOST = 'https://a073aaab29b7122f2d18.cdn6.editmysite.com';
+    window.IS_DRAFT = false;
+    window.IS_MAGIC_MIRROR = false;
+    window.IS_THEME_PREVIEW = false;
+    window.IS_ENHANCED_PREVIEW = false;
+    window.DRAFT_ORIGIN = 'https://drafts.editmysite.com';
+    window.DRAFT_SANDBOX_ORIGIN = 'https://draft.sandbox.weebly.com';
+    window.PUBLISHED_CMS_API_PREFIX = '/app/cms';
+    window.SENTRY_DSN = 'https://13e49d785d8d4f828038b6136f3b48ba@sentry.io/1263158';
+    window.RELEASE = 'prime-d2c6915';
+    window.URL_BASE = '';
+    window.XSRF_COOKIE_NAME = 'publishedsite-xsrf';
+    window.FASTLY_URL_BASE = 'https://cdn5.editmysite.com';
+    window.SQUARE_WEB_PAYMENTS_SDK = 'https://web.squarecdn.com/v1/square.js'
+    window.PUBLIC_SQUARE_URL_BASE = 'squareup.com';
+    window.PUBLIC_SQUARE_APPTS_URL_BASE = 'app.squareup.com';
+    window.ENABLE_FRONTEND_LOCAL_DEV_CACHE = '';
+    window.GOOGLE_TAG_DEVELOPER_ID = 'developer_id.dOTM2Yj';
+    window.IS_SQUARE_GO = false;
+
+            window.IS_PUBLISHED_MAGIC_MIRROR = false;
+    
+    // state
+    window.SUBDOMAIN_BASE = 'square.site';
+
+</script>
+
+    <!--square-online-snowplow-->
+
+<script data-cookieconsent="statistics">
+    (function (p, l, o, w, i, n, g) {
+    var id = i + '-script';
+    if (!l.getElementById(i)) {
+        n = l.createElement(o);
+        g = l.getElementsByTagName(o)[0];
+        n.id = id;
+        n.async = 1;
+        n.src = w;
+        g.parentNode.insertBefore(n, g);
+    }
+})(window, document, "script", "https://cdn3.editmysite.com/app/website/static/js/wsnbn/snowday262.js", "snowday");
+</script>
+
+
+<script data-cookieconsent="ignore" data-role="square-online-snowplow">
+
+(function (p, l, o, w, i, n, g) {
+    if (!p[i]) {
+        p.GlobalSnowplowNamespace = p.GlobalSnowplowNamespace || [];
+        p.GlobalSnowplowNamespace.push(i);
+        p[i] = function () {
+            (p[i].q = p[i].q || []).push(arguments);
+        };
+        p[i].q = p[i].q || [];
+    }
+})(window, document, '', '', "snowday");
+
+var r = [99, 104, 101, 99, 107, 111, 117, 116, 46, 40, 119, 101, 101, 98, 108, 121, 124, 101, 100, 105, 116, 109, 121, 115, 105, 116, 101, 41, 46, 99, 111, 109];
+var snPlObR = function(arr) {
+    var s = '';
+    for (var i = 0 ; i < arr.length ; i++){
+        s = s + String.fromCharCode(arr[i]);
+    }
+    return s;
+};
+var s = snPlObR(r);
+
+var regEx = new RegExp(s);
+
+window._W = {
+    Analytics: {
+        trackers: {
+            wSP: snowday,
+        },
+        user_id: '130368083',
+        site_id: '856286691858213985',
+    },
+};
+
+(function(app_id, ec_hostname, discover_root_domain) {
+    var track = window._W.Analytics.trackers.wSP;
+    if (!track) return;
+    track('newTracker', app_id, ec_hostname, {
+        appId: app_id,
+        post: true,
+        platform: 'web',
+        discoverRootDomain: discover_root_domain,
+        cookieDomain: document.location.hostname,
+        cookieName: '_snow_',
+        contexts: {
+            webPage: true,
+            performanceTiming: true,
+            gaCookies: true
+        },
+        crossDomainLinker: function (linkElement) {
+            return regEx.test(linkElement.href);
+        },
+        respectDoNotTrack: document.cookie.indexOf('gdpr-kb') === -1
+    });
+    track('trackPageView', _W.Analytics.user_id+':'+_W.Analytics.site_id);
+    track('crossDomainLinker', function (linkElement) {
+        return regEx.test(linkElement.href);
+    });
+})(
+    '_wn',
+    'ec.editmysite.com',
+    false
+);
+</script>
+<!--end-square-online-snowplow-->
+
+
+            
+        
+    
+    <link rel="stylesheet" href="https://cdn3.editmysite.com/app/website/css/site.752caa2cc239d4fd2480.css">
+</head>
+<body>
+    <div class="loading-view">
+        <div
+            class="loading-container"
+        >
+            <div
+                class="dot-container"
+            ></div>
+            <div
+                class="dot-container"
+            ></div>
+            <div
+                class="dot-container"
+            ></div>
+        </div>
+    </div>
+    <div id="app"></div>
+
+                
+        <link rel="stylesheet" type="text/css" href="https://cdn3.editmysite.com/app/checkout/assets/checkout/css/wcko.9a3fab0d08fcbce9d470.css" />
+    </body>
+</html>

@@ -1,0 +1,36 @@
+{
+ "city_slug": "seattle-wa-us",
+ "city_name": "Seattle",
+ "country": "United States",
+ "target_date": null,
+ "date_window": "2027-01-01 to 2027-12-31",
+ "target_attendance": 50,
+ "currency": "USD",
+ "currency_assumptions": [
+  "Venue prices are researched and stored in USD (cost_local_amount / cost_local_currency = USD). No foreign-exchange conversion is used: every printed figure is already in US dollars.",
+  "Seattle venue pages quote prices with tax treatment largely unstated. The recorded local amount is the printed figure exactly as published; no Washington sales tax (6.5% state plus local rates) is added or removed, and a final-quote question is attached wherever a page does not state whether tax is included. Seattle Parks' own fee schedule prices are the exception: they are the City's adopted rates.",
+  "Where a venue publishes a full-day price it is recorded as cost_rate_unit day. Where a venue publishes only an hourly rate, the record is an estimated_from_rate at the printed hourly rate x 8 hours for the 09:00-17:00 fallback window, with the multiplication stated in rate_estimate_note. No hourly rate is silently converted into a day price, and where the printed Saturday window is shorter than eight hours that is said in the same note.",
+  "Scoring uses the 8-hour fallback window (09:00-17:00), matching the period bundle contract that accepts only 8 or 9 hours. The scorer's --event-date is set to the research access date 2026-12-01 because no 2027 date is selected: the freshness weight then measures evidence age at research time, not at an event. No 2027 date is selected, ranked or recommended."
+ ],
+ "workflow_phase": "venue",
+ "budget_usd": 5000.0,
+ "research_completed_on": "2026-12-01",
+ "holiday_and_school_context_note": "Only the US (federal public), US-WA (Washington state public) and US-WA:sps (Seattle Public Schools school) rows in the plan-event registry edition e37cb4cc are used for date context; no US, Washington or Seattle holiday date is stated in this package from any other source. The US and US-WA layers each cover 2027-01-01..2028-01-07 in one row. The SPS coverage is three rows (2027-01-01..2027-06-23; 2027-06-24..2027-08-25; 2027-08-26..2028-01-07); the summer row is flagged needs_human_verify because neither SPS calendar prints a summer recess row and the span is attested only as the complement of the printed June and August bounds. There is no City of Seattle municipal row in the registry, so no city holiday is asserted. No Saturday is selected, ranked or recommended.",
+ "open_questions": [
+  "No date is selected, ranked or recommended in this run. The whole 2027 calendar year was swept and the venue set is date-independent; every venue carries its own Saturday and 09:00-21:00 availability question.",
+  "24 rooms from 10 operators were assessed: 17 publish a printed price or rate and 7 publish none. The priced set runs from USD 496.00 (Seattle Parks community-centre Class A, 8 hours at $62/hr) to USD 2,240.00 (Golden Gardens Bathhouse, 8 hours at $280/hr); no record approaches the USD 5,000 soft budget.",
+  "The 09:00 start is the binding constraint, not price: Seattle Public Library opens its Saturday rooms at 10:00, Ballard at 10:00, MOHAI's daylight Pavilion hire runs inside 10:00-17:00, University Heights closes at 16:00 and Miller Community Center is closed at weekends. Seven rooms' printed Saturday hours cover the full 09:00-17:00 window (all graded allows_to_5): Queen Anne Room #2 and Room #3, ID/Chinatown's medium half, Phinney Room 7, and the three Parks indoor buildings Dakota Place (6:00 AM-10:00 PM), Alki Beach Bathhouse and Golden Gardens Bathhouse (both 6:00 AM-9:30 PM). Only those three Parks buildings also cover the brief's preferred 09:00-21:00 window; Town Hall's Mehdi Reading Room prints a 23:30 end time with no printed start and is graded allows_to_6.",
+  "Transit is the weakest field: 2 of 24 rooms name a station on their own captured page (University Heights names the U District Light Rail Station; Town Hall's Public Transit page names the Symphony Light Rail station four blocks away). The other 22 records carry an explicit per-record unknown in evidence.observed_facts ('the nearest stop is unknown, not inferred'), including Theatre Off Jackson, which prints only 'steps from public transit'; no stop is inferred from an address.",
+  "Alcohol is answered as a route on 19 of 24 records and unknown on 5; no venue page publishes an alcohol permission for a rented room. The Washington State Liquor and Cannabis Board pages could not be captured (TLS handshake failure), so no state fee or filing window is cited.",
+  "Food delivery is unanswered on 21 of 24 records; only the Central Library expressly contemplates drop-off catering. Catering is answered on 7 records: 4 outside_allowed, 2 in_house_available and 1 in_house_only (MOHAI's locked caterer list).",
+  "Screen is confirmed on 9 rooms and Wi-Fi on only 4 (the three Central Library rooms and Golden Gardens). Nineteen records publish no Wi-Fi statement at all.",
+  "Three Seattle Public Library capacity conflicts are carried, not resolved: the Auditorium is 275 on the rates page and 362 on the capacity page; Level 4 Meeting Room 1 is 200 on the rates page and 160 on the capacity page; Level 4 Meeting Room 2 is 75 on the rates page and 60 on the capacity page. The lower figures are recorded.",
+  "No venue is closed. Theatre Off Jackson's operator prints 'We are currently putting a pause on our rentals program', so it is a live lead with an availability question, and venues.closed.json is empty.",
+  "None of the 24 records is a booking, a hold or a partner commitment; every price is a published rate, never a written quote.",
+  "The community map is uneven: 5 active in-person groups, 2 intermittent (one digital-first), 1 dormant; all 8 carry a stored public contact route, and only PyData Seattle publishes collaboration language ('always looking for help with logistics, venue coordination'), so it is the single record with cohost_open true."
+ ],
+ "recommendation": {
+  "selected_venue": null,
+  "rationale": "Run A evidence package only. No venue is selected and no date is proposed; Joe decides both from the evidence. The scorer's tiers are recorded in venues.shortlist.json at the 8-hour fallback window."
+ }
+}
