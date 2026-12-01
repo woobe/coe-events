@@ -1,0 +1,516 @@
+{
+ "schema_version": "city-reviewed-inputs/1",
+ "city_slug": "los-angeles-ca-us",
+ "event_context": {
+  "attendance": 50,
+  "duration_hours": 8,
+  "preferred_duration_hours": 12,
+  "soft_budget_usd": 5000.0,
+  "start_local": "09:00"
+ },
+ "holiday_registry": {
+  "host_jurisdiction_id": "US-CA:lausd",
+  "public_jurisdiction_id": "US-CA",
+  "edition_note": "plan-event holiday registry edition b0d07329 (current on 2026-12-01), read-only; US federal, US-CA state and US-CA:lausd school rows only. The US-CA coverage rows leave 2027-10-29 and 2027-11-25 unattested, and the LAUSD summer bound 2027-06-05..2027-08-11 is unattested; both are declared in the gap list."
+ },
+ "local_requirements": {
+  "alcohol": {
+   "check_status": "checked",
+   "checked_on": "2026-12-01",
+   "language": "en",
+   "needs_human_verify": true,
+   "quote": "Form ABC-221 must be received at least ten (10) days before the event, but should not be submitted more than thirty (30) days in advance",
+   "source_locator": "California Department of Alcoholic Beverage Control, 'Daily Licenses' (Form ABC-221 instructions), section 'Application Requirements'; captured at captures/claim_abc_daily.html",
+   "source_title": "Daily Licenses — California Alcoholic Beverage Control (ABC-221 instructions)",
+   "source_url": "https://www.abc.ca.gov/licensing/license-forms/form-abc-221-instructions/",
+   "value": {
+    "authority": "California Department of Alcoholic Beverage Control (ABC), with the local ABC district office and, where required, local police approval",
+    "licensing_route": "A qualified non-profit organisation may apply for a Daily License (Form ABC-221) to sell or serve beer, wine and distilled spirits at a one-day event; the application needs the property owner's authorisation and must reach the ABC district office 10-30 days before the event. The ABC fee schedule prints \"Daily Beer and Wine $50\", \"Daily General $75\" and \"Special Daily On-Sale $100\" per day, and any non-profit applying for a daily licence must have an RBS-certified server on site throughout service.",
+    "event_implication": "Alcohol at a rented room is an event-licence question, never a property of the room. A hotel bar, a restaurant or a brewery inside the venue is not a licensed permission for the rented space.",
+    "state": "route_only",
+    "unknown": "Who holds the licence for each room and whether the venue or the organiser files the ABC-221; the Santa Monica park rooms are an explicit no (parks rule).",
+    "venue_level": "Unknown on 13 of the 21 records; an explicit no on the six Santa Monica park rooms and the two FUMC rooms.",
+    "source_locator_fee": "California ABC, 'Application Fee Schedules', 'Non-Profit Temporary Licenses' table, effective 2026-07-01; captured at captures/claim_abc_fees.html"
+   }
+  },
+  "food": {
+   "check_status": "checked",
+   "checked_on": "2026-12-01",
+   "language": "en",
+   "needs_human_verify": true,
+   "quote": "The file, page, or address you are trying to view could not be found on publichealth.lacounty.gov.",
+   "source_locator": "Los Angeles County Department of Public Health, Environmental Health food pages; captures/claim_lacounty_food.html (HTTP 404 body) and captures/claim_lacounty_tempfood.html (HTTP 404 body)",
+   "source_title": "Los Angeles County Environmental Health — food programme page (HTTP 404 at access)",
+   "source_url": "http://publichealth.lacounty.gov/eh/food/",
+   "value": {
+    "authority": "Los Angeles County Department of Public Health, Environmental Health (the county food-permitting authority for the city of Los Angeles)",
+    "observed_rule": "No county food-permit rule could be read: the food-programme pages returned HTTP 404 bodies at access.",
+    "event_implication": "Outside food and delivery are per-venue questions and no county rule is asserted here; a temporary food-facility permit may apply if food is prepared on site, but that is not evidenced in this bundle.",
+    "state": "open_question",
+    "unknown": "Whether a temporary food-facility permit is required for the catering arrangement at each venue.",
+    "venue_level": "No captured venue page states an outside-food or delivery rule (21/21 unknown); Maxwell House prints 'Catering services - BYO', Culver Hotel requires in-house catering, and Santa Monica park rooms have no kitchen access."
+   }
+  }
+ },
+ "declared_gaps": [
+  "No 2027 availability, hold or quote exists anywhere in this package.",
+  "Six of 21 rooms publish no price at all: the JANM record, the two Culver Hotel rooms, SmogShoppe and the two FUMC rooms. The two Pasadena library rooms are priced at zero under a free-use rule that requires the event to charge no admission and not restrict admission by membership.",
+  "No room names a metro or bus stop on its own page; all 21 nearest stations are explicit unknowns.",
+  "Coordinates are geocoder products, not doors: 14 pins are building tier, 6 are park areas (the Santa Monica park rooms have no street address printed on the city page, so the coordinate is the park polygon and the address is the park name only) and 1 is street tier (Lamanda Park).",
+  "The six Santa Monica park rooms print no screen, projector or Wi-Fi information; two rooms are listed at 40 capacity, which is below the 50-person brief.",
+  "The Pasadena library rooms open at 10:00, so a 09:00 start is not possible there; the La Pintoresca page prints 48 seats while the library's own facilities PDF prints 53.",
+  "The Culver Hotel publishes a venue-wide capacity range (10 to about 350) and no room-level capacity or price for the Parisian Room or Crystal Dining Room.",
+  "The JANM Pavilion is closed for renovation until 2027-01-23 and its rental page prints no capacity or price.",
+  "The Miles Memorial Playhouse prints hourly rates but no seat count, and its rental submission window opens on 2027-05-01.",
+  "The registry's US-CA coverage leaves 2027-10-29 and 2027-11-25 unattested; the LAUSD summer bound 2027-06-05..2027-08-11 is unattested.",
+  "The calendar is thin: three organiser-dated 2027 rows. LA Tech Week 2027 (13-19 September) is visible only in a search snippet because tech-week.com served a Vercel security checkpoint on every attempt; LA Hacks 2027 prints only 'Mid-April 2027'.",
+  "The Los Angeles County Environmental Health food pages returned 404, so no county food-permit rule is cited.",
+  "The Los Angeles Public Library rental pages returned HTTP 403 to curl, so the Central Library's priced rooms are not recorded.",
+  "The City of Culver City's Parks, Recreation and Community Services rental pages (rates and room-capacity PDFs) returned HTTP 403 and the local headless browser crashed, so the city's own Culver City rooms are not recorded.",
+  "WeWork, Convene, Industrious and the Annenberg Community Beach House city pages are either blocked or unpublished for room-level rates, so no co-working or city-beach-house room is recorded.",
+  "Photos are thin but real: 10 verified operator images across 7 rooms; 14 rooms have no image that identifies the room.",
+  "Talent Garden, The Reef/Magic Box and the Huntington Library served 404/429 bodies at access, so their rooms are not recorded; The Huntington's venue page was rate-limited (HTTP 429)."
+ ],
+ "notes": "Run A evidence package for Los Angeles 2027. Research only: no store, no page, no render, no publish, no git, no memory-bank edit. Every source was fetched on 2026-12-01 with curl -L and a desktop browser user agent; files are in captures/ with INDEX.md.",
+ "photos": {
+  "La Kretz Innovation Campus — Amphitheater": [
+   {
+    "url": "https://laincubator.org/wp-content/uploads/2024/08/LKIC-Space-127.jpg",
+    "source_page": "https://laincubator.org/event-space/",
+    "alt": null,
+    "alt_basis": "operator page src/filename/alt; keyword match",
+    "view_kind": "interior",
+    "view_kind_basis": "keyword classification of src/filename/alt, not a visual inspection",
+    "hotlink_ok": true,
+    "verified": {
+     "status": 200,
+     "content_type": "image/jpeg",
+     "checked_on": "2026-12-01"
+    },
+    "rights": "Operator-published image; hotlinked from the operator page that offers this room, not copied into the repository and no further licence claimed",
+    "rights_basis": "operator_page",
+    "withheld": false
+   }
+  ],
+  "La Kretz Innovation Campus — Classroom 401": [
+   {
+    "url": "https://laincubator.org/wp-content/uploads/2025/07/classrooms-banner.png",
+    "source_page": "https://laincubator.org/event-space/",
+    "alt": null,
+    "alt_basis": "operator page src/filename/alt; keyword match",
+    "view_kind": "interior",
+    "view_kind_basis": "keyword classification of src/filename/alt, not a visual inspection",
+    "hotlink_ok": true,
+    "verified": {
+     "status": 200,
+     "content_type": "image/png",
+     "checked_on": "2026-12-01"
+    },
+    "rights": "Operator-published image; hotlinked from the operator page that offers this room, not copied into the repository and no further licence claimed",
+    "rights_basis": "operator_page",
+    "withheld": false
+   },
+   {
+    "url": "https://laincubator.org/wp-content/uploads/2024/08/LKIC-Space-401.jpg",
+    "source_page": "https://laincubator.org/event-space/",
+    "alt": null,
+    "alt_basis": "operator page src/filename/alt; keyword match",
+    "view_kind": "interior",
+    "view_kind_basis": "keyword classification of src/filename/alt, not a visual inspection",
+    "hotlink_ok": true,
+    "verified": {
+     "status": 200,
+     "content_type": "image/jpeg",
+     "checked_on": "2026-12-01"
+    },
+    "rights": "Operator-published image; hotlinked from the operator page that offers this room, not copied into the repository and no further licence claimed",
+    "rights_basis": "operator_page",
+    "withheld": false
+   }
+  ],
+  "La Kretz Innovation Campus — Board Room 136": [
+   {
+    "url": "https://laincubator.org/wp-content/uploads/2024/08/Rooms_01_Boardroom-856x571.jpg",
+    "source_page": "https://laincubator.org/event-space/",
+    "alt": null,
+    "alt_basis": "operator page src/filename/alt; keyword match",
+    "view_kind": "interior",
+    "view_kind_basis": "keyword classification of src/filename/alt, not a visual inspection",
+    "hotlink_ok": true,
+    "verified": {
+     "status": 200,
+     "content_type": "image/jpeg",
+     "checked_on": "2026-12-01"
+    },
+    "rights": "Operator-published image; hotlinked from the operator page that offers this room, not copied into the repository and no further licence claimed",
+    "rights_basis": "operator_page",
+    "withheld": false
+   }
+  ],
+  "Japanese American National Museum — rentable spaces (room not named)": [
+   {
+    "url": "https://www.janm.org/sites/default/files/styles/small_image/public/2026-09/janm-plaza-event-2.png?h=ec0f09fb&itok=lTeFjflb",
+    "source_page": "https://www.janm.org/rentals",
+    "alt": "SoCal Advancing Justice Event at JANM outdoor pavillion",
+    "alt_basis": "operator page src/filename/alt; keyword match",
+    "view_kind": "exterior",
+    "view_kind_basis": "keyword classification of src/filename/alt, not a visual inspection",
+    "hotlink_ok": true,
+    "verified": {
+     "status": 200,
+     "content_type": "image/png",
+     "checked_on": "2026-12-01"
+    },
+    "rights": "Operator-published image; hotlinked from the operator page that offers this room, not copied into the repository and no further licence claimed",
+    "rights_basis": "operator_page",
+    "withheld": false
+   },
+   {
+    "url": "https://www.janm.org/sites/default/files/styles/popup_image/public/2026-08/janm-barracks-gallery-rendering.png?h=c71d0c67&itok=QPrDrfIf",
+    "source_page": "https://www.janm.org/rentals",
+    "alt": null,
+    "alt_basis": "operator page src/filename/alt; keyword match",
+    "view_kind": "interior",
+    "view_kind_basis": "keyword classification of src/filename/alt, not a visual inspection",
+    "hotlink_ok": true,
+    "verified": {
+     "status": 200,
+     "content_type": "image/png",
+     "checked_on": "2026-12-01"
+    },
+    "rights": "Operator-published image; hotlinked from the operator page that offers this room, not copied into the repository and no further licence claimed",
+    "rights_basis": "operator_page",
+    "withheld": false
+   }
+  ],
+  "Marine Park — Auditorium": [
+   {
+    "url": "https://cityofsantamonica.getbynder.com/asset/f11fda9a-47dd-41f9-a870-4c0a731c26f8/Desktop-Header/Marine-Park-Auditorium-Meeting-Room.jpg",
+    "source_page": "https://www.santamonica.gov/process-explainers/how-to-reserve-a-community-meeting-room",
+    "alt": null,
+    "alt_basis": "operator page src/filename/alt; keyword match",
+    "view_kind": "interior",
+    "view_kind_basis": "keyword classification of src/filename/alt, not a visual inspection",
+    "hotlink_ok": true,
+    "verified": {
+     "status": 200,
+     "content_type": "image/jpeg",
+     "checked_on": "2026-12-01"
+    },
+    "rights": "Operator-published image; hotlinked from the operator page that offers this room, not copied into the repository and no further licence claimed",
+    "rights_basis": "operator_page",
+    "withheld": false
+   }
+  ],
+  "The Culver Hotel — Parisian Room": [
+   {
+    "url": "https://symphony.cdn.tambourine.com/the-culver-hotel/media/theparisian-6203d6b3a4df3.jpeg",
+    "source_page": "https://www.culverhotel.com/culver-city-meeting-space",
+    "alt": "Array",
+    "alt_basis": "operator page src/filename/alt; keyword match",
+    "view_kind": "interior",
+    "view_kind_basis": "keyword classification of src/filename/alt, not a visual inspection",
+    "hotlink_ok": true,
+    "verified": {
+     "status": 200,
+     "content_type": "image/jpeg",
+     "checked_on": "2026-12-01"
+    },
+    "rights": "Operator-published image; hotlinked from the operator page that offers this room, not copied into the repository and no further licence claimed",
+    "rights_basis": "operator_page",
+    "withheld": false
+   }
+  ],
+  "Pasadena Public Library — La Pintoresca Branch Meeting Room": [
+   {
+    "url": "https://www.cityofpasadena.net/library/wp-content/uploads/sites/11/LaPintoresca-full-e1773516350399.jpg",
+    "source_page": "https://cityofpasadena.net/library/branches/la-pintoresca-branch",
+    "alt": "La Pintoresca Branch Library",
+    "alt_basis": "operator page src/filename/alt; keyword match",
+    "view_kind": "unknown",
+    "view_kind_basis": "keyword classification of src/filename/alt, not a visual inspection",
+    "hotlink_ok": true,
+    "verified": {
+     "status": 200,
+     "content_type": "image/jpeg",
+     "checked_on": "2026-12-01"
+    },
+    "rights": "Operator-published image; hotlinked from the operator page that offers this room, not copied into the repository and no further licence claimed",
+    "rights_basis": "operator_page",
+    "withheld": false
+   },
+   {
+    "url": "https://www.cityofpasadena.net/library/wp-content/uploads/sites/11/Day-of-the-Dead-Altar-20201104-300x200.jpg",
+    "source_page": "https://cityofpasadena.net/library/branches/la-pintoresca-branch",
+    "alt": "Table with decorated with papel picado, purple cloth, Day of the Dead calaveras, and paper flowers, with photos of loved ones inside La Pintoresca Branch Library",
+    "alt_basis": "operator page src/filename/alt; keyword match",
+    "view_kind": "interior",
+    "view_kind_basis": "keyword classification of src/filename/alt, not a visual inspection",
+    "hotlink_ok": true,
+    "verified": {
+     "status": 200,
+     "content_type": "image/jpeg",
+     "checked_on": "2026-12-01"
+    },
+    "rights": "Operator-published image; hotlinked from the operator page that offers this room, not copied into the repository and no further licence claimed",
+    "rights_basis": "operator_page",
+    "withheld": false
+   }
+  ]
+ },
+ "venue_coordinates": {
+  "La Kretz Innovation Campus — Amphitheater": {
+   "latitude": 34.0409706,
+   "longitude": -118.2355157,
+   "tier": "building",
+   "geo_source": "https://photon.komoot.io/api/?limit=1&q=525%20S%20Hewitt%20Street%2C%20Los%20Angeles%2C%20CA%2090013"
+  },
+  "La Kretz Innovation Campus — Classroom 401": {
+   "latitude": 34.0409706,
+   "longitude": -118.2355157,
+   "tier": "building",
+   "geo_source": "https://photon.komoot.io/api/?limit=1&q=525%20S%20Hewitt%20Street%2C%20Los%20Angeles%2C%20CA%2090013"
+  },
+  "La Kretz Innovation Campus — Board Room 136": {
+   "latitude": 34.0409706,
+   "longitude": -118.2355157,
+   "tier": "building",
+   "geo_source": "https://photon.komoot.io/api/?limit=1&q=525%20S%20Hewitt%20Street%2C%20Los%20Angeles%2C%20CA%2090013"
+  },
+  "Japanese American National Museum — rentable spaces (room not named)": {
+   "latitude": 34.0496133,
+   "longitude": -118.238612,
+   "tier": "building",
+   "geo_source": "https://photon.komoot.io/api/?limit=1&q=100%20N%20Central%20Avenue%2C%20Los%20Angeles%2C%20CA%2090012"
+  },
+  "Joslyn Park — Craft Room": {
+   "latitude": 34.0084063,
+   "longitude": -118.4814437,
+   "tier": "park_area",
+   "geo_source": "https://photon.komoot.io/api/?limit=1&q=Joslyn%20Park%2C%20Santa%20Monica%2C%20CA"
+  },
+  "Joslyn Park — Auditorium": {
+   "latitude": 34.0084063,
+   "longitude": -118.4814437,
+   "tier": "park_area",
+   "geo_source": "https://photon.komoot.io/api/?limit=1&q=Joslyn%20Park%2C%20Santa%20Monica%2C%20CA"
+  },
+  "Marine Park — Auditorium": {
+   "latitude": 34.0055966,
+   "longitude": -118.4655971,
+   "tier": "park_area",
+   "geo_source": "https://photon.komoot.io/api/?limit=1&q=Marine%20Park%2C%20Santa%20Monica%2C%20CA"
+  },
+  "Reed Park — Auditorium Half": {
+   "latitude": 34.0224981,
+   "longitude": -118.4958243,
+   "tier": "park_area",
+   "geo_source": "https://photon.komoot.io/api/?limit=1&q=Reed%20Park%2C%20Santa%20Monica%2C%20CA"
+  },
+  "Reed Park — Auditorium Full": {
+   "latitude": 34.0224981,
+   "longitude": -118.4958243,
+   "tier": "park_area",
+   "geo_source": "https://photon.komoot.io/api/?limit=1&q=Reed%20Park%2C%20Santa%20Monica%2C%20CA"
+  },
+  "Memorial Park — Craft Room": {
+   "latitude": 34.0211476,
+   "longitude": -118.4804986,
+   "tier": "park_area",
+   "geo_source": "https://photon.komoot.io/api/?limit=1&q=Memorial%20Park%2C%20Santa%20Monica%2C%20CA"
+  },
+  "Miles Memorial Playhouse": {
+   "latitude": 34.0226678,
+   "longitude": -118.4957074,
+   "tier": "building",
+   "geo_source": "https://photon.komoot.io/api/?limit=1&q=Miles%20Memorial%20Playhouse%2C%20Santa%20Monica%2C%20CA"
+  },
+  "SmogShoppe — Grand Hall and Courtyard": {
+   "latitude": 34.0337409,
+   "longitude": -118.3769358,
+   "tier": "building",
+   "geo_source": "https://photon.komoot.io/api/?limit=1&q=SmogShoppe%2C%20Culver%20City"
+  },
+  "The Culver Hotel — Parisian Room": {
+   "latitude": 34.0237827,
+   "longitude": -118.3942011,
+   "tier": "building",
+   "geo_source": "https://photon.komoot.io/api/?limit=1&q=9400%20Culver%20Blvd%2C%20Culver%20City%2C%20CA%2090232"
+  },
+  "The Culver Hotel — Crystal Dining Room": {
+   "latitude": 34.0237827,
+   "longitude": -118.3942011,
+   "tier": "building",
+   "geo_source": "https://photon.komoot.io/api/?limit=1&q=9400%20Culver%20Blvd%2C%20Culver%20City%2C%20CA%2090232"
+  },
+  "The Maxwell House — Dining Room": {
+   "latitude": 34.1447245,
+   "longitude": -118.162137,
+   "tier": "building",
+   "geo_source": "https://photon.komoot.io/api/?limit=1&q=55%20S%20Grand%20Ave%2C%20Pasadena%2C%20CA%2091105"
+  },
+  "The Maxwell House — Living Room": {
+   "latitude": 34.1447245,
+   "longitude": -118.162137,
+   "tier": "building",
+   "geo_source": "https://photon.komoot.io/api/?limit=1&q=55%20S%20Grand%20Ave%2C%20Pasadena%2C%20CA%2091105"
+  },
+  "The Maxwell House — Entire First Floor": {
+   "latitude": 34.1447245,
+   "longitude": -118.162137,
+   "tier": "building",
+   "geo_source": "https://photon.komoot.io/api/?limit=1&q=55%20S%20Grand%20Ave%2C%20Pasadena%2C%20CA%2091105"
+  },
+  "Pasadena Public Library — La Pintoresca Branch Meeting Room": {
+   "latitude": 34.1692855,
+   "longitude": -118.1496026,
+   "tier": "building",
+   "geo_source": "https://photon.komoot.io/api/?limit=1&q=1355%20N%20Raymond%20Ave%2C%20Pasadena%2C%20CA%2091103"
+  },
+  "Pasadena Public Library — Lamanda Park Branch Meeting Room": {
+   "latitude": 34.1434844,
+   "longitude": -118.0983209,
+   "tier": "street",
+   "geo_source": "https://photon.komoot.io/api/?limit=1&q=140%20S%20Altadena%20Drive%2C%20Pasadena%2C%20CA%2091107"
+  },
+  "First United Methodist Church Pasadena — Church Lounge": {
+   "latitude": 34.1451982,
+   "longitude": -118.1401168,
+   "tier": "building",
+   "geo_source": "https://photon.komoot.io/api/?limit=1&q=500%20E%20Colorado%20Blvd%2C%20Pasadena%2C%20CA%2091101"
+  },
+  "First United Methodist Church Pasadena — Fellowship Hall": {
+   "latitude": 34.1451982,
+   "longitude": -118.1401168,
+   "tier": "building",
+   "geo_source": "https://photon.komoot.io/api/?limit=1&q=500%20E%20Colorado%20Blvd%2C%20Pasadena%2C%20CA%2091101"
+  }
+ },
+ "sources": [
+  {
+   "url": "https://cityofpasadena.net/library/branches/la-pintoresca-branch",
+   "title": "La Pintoresca Branch — Pasadena Public Library (fetched 2026-12-01)",
+   "accessed_on": "2026-12-01"
+  },
+  {
+   "url": "https://cityofpasadena.net/library/wp-content/uploads/sites/11/Facilities-List-20250228.pdf",
+   "title": "Pasadena Public Library Facilities List (PDF, fetched 2026-12-01)",
+   "accessed_on": "2026-12-01"
+  },
+  {
+   "url": "https://cityofsmculturalaffairs.smapply.us/prog/miles_memorial_playhouse_rental_submission_form/",
+   "title": "Miles Memorial Playhouse Rental Submission Form — City of Santa Monica Cultural Affairs (fetched 2026-12-01)",
+   "accessed_on": "2026-12-01"
+  },
+  {
+   "url": "https://la.aitinkerers.org/",
+   "title": "AI Tinkerers Los Angeles — AI Meetups, Events, and Builder Demos (fetched 2026-12-01)",
+   "accessed_on": "2026-12-01"
+  },
+  {
+   "url": "https://laincubator.org/event-space/",
+   "title": "Event Space — La Kretz Innovation Campus, LACI (fetched 2026-12-01)",
+   "accessed_on": "2026-12-01"
+  },
+  {
+   "url": "https://laincubator.org/wp-content/uploads/LACI-RENTAL-SERVICES-LIST.pdf",
+   "title": "LACI Rental Services List (PDF, fetched 2026-12-01)",
+   "accessed_on": "2026-12-01"
+  },
+  {
+   "url": "https://photon.komoot.io/api/",
+   "title": null,
+   "accessed_on": "2026-12-01"
+  },
+  {
+   "url": "https://tournamentofroses.com/events/rose-parade/",
+   "title": "Rose Parade presented by Honda — organiser site, 1 January 2027 with published route closures (fetched 2026-12-01)",
+   "accessed_on": "2026-12-01"
+  },
+  {
+   "url": "https://www.abc.ca.gov/licensing/license-fees/application-fee-schedules/",
+   "title": null,
+   "accessed_on": "2026-12-01"
+  },
+  {
+   "url": "https://www.abc.ca.gov/licensing/license-forms/form-abc-221-instructions/",
+   "title": null,
+   "accessed_on": "2026-12-01"
+  },
+  {
+   "url": "https://www.anime-expo.org/",
+   "title": "Anime Expo — organiser site, 2027 edition dated July 2-5, 2027 (fetched 2026-12-01)",
+   "accessed_on": "2026-12-01"
+  },
+  {
+   "url": "https://www.culverhotel.com/culver-city-meeting-space",
+   "title": "Culver City Meeting Spaces — The Culver Hotel (fetched 2026-12-01)",
+   "accessed_on": "2026-12-01"
+  },
+  {
+   "url": "https://www.fumcpasadena.org/facility-rental",
+   "title": "Facility Rental — First United Methodist Church, Pasadena (fetched 2026-12-01)",
+   "accessed_on": "2026-12-01"
+  },
+  {
+   "url": "https://www.janm.org/rentals",
+   "title": "Rent the Venue — Japanese American National Museum (fetched 2026-12-01)",
+   "accessed_on": "2026-12-01"
+  },
+  {
+   "url": "https://www.joinai.la/",
+   "title": "AI LA Community — LA's largest tech community (fetched 2026-12-01)",
+   "accessed_on": "2026-12-01"
+  },
+  {
+   "url": "https://www.lamarathon.com/",
+   "title": "ASICS Los Angeles Marathon — organiser site, 2027 race dated 7 March 2027 (fetched 2026-12-01)",
+   "accessed_on": "2026-12-01"
+  },
+  {
+   "url": "https://www.maxwellhousepasadena.com/non-profit",
+   "title": "Non-profit Rentals — The Maxwell House, Pasadena (fetched 2026-12-01)",
+   "accessed_on": "2026-12-01"
+  },
+  {
+   "url": "https://www.meetup.com/aittg-la/",
+   "title": "LA AI Developer Group | Meetup (2,691 members, dated 2026 sessions) — fetched 2026-12-01",
+   "accessed_on": "2026-12-01"
+  },
+  {
+   "url": "https://www.meetup.com/crypto-mondays-l-a/",
+   "title": "L.A. Crypto Network — CryptoMondays LA | Meetup (3,624 members, 2026 editions) — fetched 2026-12-01",
+   "accessed_on": "2026-12-01"
+  },
+  {
+   "url": "https://www.meetup.com/los-angeles-data-science-machine-learning-ai/",
+   "title": "Los Angeles Data Science, Machine Learning, AI | Meetup (2,216 members) — fetched 2026-12-01",
+   "accessed_on": "2026-12-01"
+  },
+  {
+   "url": "https://www.meetup.com/pydata-socal/",
+   "title": "PyData SoCal | Meetup (2,115 members; no recent LA edition) — fetched 2026-12-01",
+   "accessed_on": "2026-12-01"
+  },
+  {
+   "url": "https://www.santamonica.gov/process-explainers/how-to-reserve-a-community-meeting-room",
+   "title": "How To Reserve a Community Meeting Room — City of Santa Monica (fetched 2026-12-01)",
+   "accessed_on": "2026-12-01"
+  },
+  {
+   "url": "https://www.smogshoppe.com/",
+   "title": "SmogShoppe — Culver City Arts District (Marvimon, fetched 2026-12-01)",
+   "accessed_on": "2026-12-01"
+  },
+  {
+   "url": "https://www.startupgrind.com/los-angeles/",
+   "title": "Startup Grind Los Angeles chapter (fetched 2026-12-01)",
+   "accessed_on": "2026-12-01"
+  },
+  {
+   "url": "https://www.thecontaineryard.com/",
+   "title": "The Container Yard — TCYDTLA (operator site, fetched 2026-12-01)",
+   "accessed_on": "2026-12-01"
+  }
+ ]
+}
