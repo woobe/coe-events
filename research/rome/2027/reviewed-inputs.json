@@ -1,0 +1,762 @@
+{
+ "schema_version": "city-reviewed-inputs/1",
+ "city_slug": "rome-it",
+ "event_context": {
+  "attendance": 50,
+  "duration_hours": 8,
+  "preferred_duration_hours": 12,
+  "soft_budget_usd": 5000.0,
+  "start_local": "09:00"
+ },
+ "holiday_registry": {
+  "host_jurisdiction_id": null,
+  "public_jurisdiction_id": "IT",
+  "edition_note": "plan-event registry edition b0d07329 (sha256 prefix of references/school_holidays.json at access). IT public rows only; no IT:rome school scope exists, declared as a gap."
+ },
+ "local_requirements": {
+  "language": {
+   "check_status": "checked",
+   "checked_on": "2026-12-01",
+   "language": "it",
+   "needs_human_verify": true,
+   "quote": "La lingua ufficiale della Repubblica è l'italiano.",
+   "source_locator": "Legge 15 dicembre 1999, n. 482, articolo 1; captured at captures/normattiva_482",
+   "source_title": "Legge 15 dicembre 1999, n. 482 — Norme in materia di tutela delle minoranze linguistiche storiche",
+   "source_url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:1999;482",
+   "value": {
+    "authority": "Repubblica Italiana — legge 482/1999, art. 1",
+    "observed_rule": "The law states that the official language of the Republic is Italian.",
+    "event_implication": "This is a rule about the State, not a duty on a private community event: no captured page obliges an organiser to publish its programme, signage or menus in Italian.",
+    "state": "open_question",
+    "unknown": "Whether each venue can supply attendee-facing signage and staff in English for a 50-person event.",
+    "venue_level": "No assessed venue page publishes an English-language service."
+   }
+  },
+  "alcohol": {
+   "check_status": "checked",
+   "checked_on": "2026-12-01",
+   "needs_human_verify": true,
+   "quote": "Segnalazione certificata di inizio attività (S.C.I.A.) temporanea di somministrazione di alimenti e bevande in occasione di sagre, fiere, manifestazioni religiose, tradizionali e culturali o eventi locali straordinari.",
+   "source_locator": "Roma Capitale, scheda servizi \"SCIA somministrazione in occasione di sagre fiere manifestazioni o eventi locali (temporanea)\"; captured at captures/romacapitale_scia_temporanea",
+   "source_title": "SCIA somministrazione in occasione di sagre fiere manifestazioni o eventi locali (temporanea) — Roma Capitale",
+   "source_url": "https://www.comune.roma.it/web/it/scheda-servizi.page?contentId=INF44858&pagina=3",
+   "value": {
+    "authority": "Roma Capitale — SUAP (Sportello Unico Attività Produttive)",
+    "observed_rule": "A temporary SCIA covers food and drink service during fairs, festivals and local events; it also prints that \"La durata della somministrazione temporanea non può essere superiore a quella della manifestazione\".",
+    "event_implication": "Alcohol at a private community day is an event-licence question routed through a temporary SCIA, never a property of the room; no venue page in this bundle states that a licence is held or obtainable.",
+    "state": "route_only",
+    "unknown": "Who holds the licence for each room and whether the venue or the organiser files the SCIA.",
+    "venue_level": "Unknown for all rooms; recorded as a verification question on every record."
+   }
+  },
+  "food": {
+   "check_status": "checked",
+   "checked_on": "2026-12-01",
+   "needs_human_verify": true,
+   "quote": "La durata della somministrazione temporanea non può essere superiore a quella della manifestazione.",
+   "source_locator": "same Roma Capitale scheda, temporary-food-service section; captured at captures/romacapitale_scia_temporanea",
+   "source_title": "SCIA somministrazione in occasione di sagre fiere manifestazioni o eventi locali (temporanea) — Roma Capitale",
+   "source_url": "https://www.comune.roma.it/web/it/scheda-servizi.page?contentId=INF44858&pagina=3",
+   "value": {
+    "authority": "Roma Capitale — SUAP",
+    "observed_rule": "Temporary food service during an event is filed through the same SCIA route and cannot run longer than the event itself.",
+    "event_implication": "Outside catering or delivery is a per-venue rule plus, where the venue does not run the kitchen, a temporary SCIA; the two are separate questions.",
+    "state": "route_only",
+    "unknown": "Whether each venue allows an outside caterer and whether it requires the organiser to hold the SCIA.",
+    "venue_level": "Unknown for all rooms except where an in-house kitchen is printed (Palazzo Panisperna, WeGil, Frentani, Casa del Cinema, Cattolica)."
+   }
+  }
+ },
+ "declared_gaps": [
+  {
+   "kind": "availability",
+   "verified_at": "2026-12-01",
+   "text": "No 2027 availability, hold or quote exists anywhere in this package. Every one of the 26 records carries an availability question and nothing is a booking."
+  },
+  {
+   "kind": "cost",
+   "verified_at": "2026-12-01",
+   "text": "19 of 26 rooms publish no price on their own pages. Their cost is unknown, not zero, and each carries a cost_unknown question."
+  },
+  {
+   "kind": "transit",
+   "verified_at": "2026-12-01",
+   "text": "Five of 26 room records, at 3 venues, name a station on their own pages (Diadema: Pietralata, two rooms; Acquario Romano: Termini, two rooms; Cattolica: Gemelli). The other 21 are unknown, not inferred from the address."
+  },
+  {
+   "kind": "hours",
+   "verified_at": "2026-12-01",
+   "text": "Only 3 records evidence a hire window (Sala Santa Rita 08:00-20:00; the two Diadema spaces 09:00-17:30 weekday reception). No room publishes the 09:00-21:00 preferred interval."
+  },
+  {
+   "kind": "alcohol",
+   "verified_at": "2026-12-01",
+   "text": "Alcohol permission is unknown on every record; the route is a temporary SCIA with Roma Capitale and no venue claims a licence."
+  },
+  {
+   "kind": "catering",
+   "verified_at": "2026-12-01",
+   "text": "Outside food and delivery are unknown on every record; in-house catering is printed on 13 rooms but no page states an outside-caterer rule."
+  },
+  {
+   "kind": "recording",
+   "verified_at": "2026-12-01",
+   "text": "Recording is confirmed on 3 Frentani rooms and likely on 8 more; on the rest it is unknown."
+  },
+  {
+   "kind": "geocoding",
+   "verified_at": "2026-12-01",
+   "text": "Coordinates come from Photon (Komoot), not Nominatim; 17 addresses were queried and 16 are used by the 26 records, all of which carry a numeric coordinate (9 building tier, 17 street tier). Street tier includes Via Panisperna 207, where the geocoder returned the adjacent church block, and Via del Poggio Laurentino 118, which resolved to the street."
+  },
+  {
+   "kind": "holiday",
+   "verified_at": "2026-12-01",
+   "text": "The registry holds no IT:rome (or Lazio) school scope, so Roman school holidays in 2027 are unknown for the whole year. It also holds no Rome civic holiday row (29 June, Santi Pietro e Paolo)."
+  },
+  {
+   "kind": "calendar",
+   "verified_at": "2026-12-01",
+   "text": "The 2027 calendar is thin on organiser-dated pages as at access: Rome Future Week (20-26 September) and the Rome Marathon (14 March) are captured. Maker Faire Rome 2027 and the Festa del Cinema di Roma 2027 (19-31 October per the organiser's social bio) could not be captured from an organiser page and are not recorded."
+  },
+  {
+   "kind": "platforms",
+   "verified_at": "2026-12-01",
+   "text": "Platform lanes are closed, not used: the plan-event venue-platform registry has no Rome coverage, Tagvenue and Peerspace Rome paths were not usable, and no record cites a platform listing."
+  },
+  {
+   "kind": "photos",
+   "verified_at": "2026-12-01",
+   "text": "19 operator images are kept across 14 rooms; 12 rooms have no image that identifies the room because their pages load galleries through JavaScript or carry site chrome only."
+  },
+  {
+   "kind": "capacity",
+   "verified_at": "2026-12-01",
+   "text": "One record has no published capacity (Sapienza Aula Multimediale, lead tier with a material capacity question); Cattolica publishes a 20-330 room range carried as 330 venue_claim and scores shortlist_ready (0.5375) with a room_assignment question asking which room a 50-person booking receives. Neither capacity is inflated to 50."
+  },
+  {
+   "kind": "closed_venues",
+   "verified_at": "2026-12-01",
+   "text": "No Rome venue in this run was evidenced as closed, so venues.closed.json is an empty array rather than an omitted file. A closed-venue lane (Binario F, WeWork Rome) was searched but no closure statement from an operator page was captured."
+  }
+ ],
+ "notes": [
+  "Built from the Rome 2027 research bundle: 26 venue records (24 shortlist_ready, 2 lead, 0 eligible), 12 communities (6 active, 4 intermittent, 2 dormant), 2 organiser-dated 2027 calendar rows, 0 separated closed venues.",
+  "Holiday registry: edition b0d07329, pruned to IT (public) only; the registry has no IT:rome school scope, and that absence is declared, not filled.",
+  "Paired brief: 50 people, 09:00 start, 8-hour floor (09:00-17:00), 12-hour preferred (09:00-21:00), soft USD 5,000, calendar year 2027, no recommended date.",
+  "Coordinates: derived through Photon from each venue's printed address; 17 queries saved under captures/geo/ (16 used by the 26 records; the Sina Bernini Bristol query was dropped with the hotel room), every query and response mapped in captures/INDEX.md. Nominatim was not used for this city.",
+  "Photos: 19 operator images kept across 14 rooms, hotlinked, none copied into the repository; the thinness is declared in the evidence summary and the gap list.",
+  "Local requirements: the Italian official-language rule (legge 482/1999 art. 1) and the Roma Capitale temporary food-and-drink SCIA route were read on 2026-12-01 from captures/claim pages; they state the route and the competent authority, never a per-venue permission."
+ ],
+ "photos": {
+  "Palazzo Panisperna — Opzione Monti": [
+   {
+    "url": "https://www.cgroma.it/img/monti/monti-2.webp",
+    "source_page": "https://www.cgroma.it/sala/opzione-monti/",
+    "alt": "Reception esclusiva",
+    "alt_basis": "operator room page or filename",
+    "view_kind": "interior",
+    "view_kind_basis": "operator filename or alt names the room/space; keyword classification, not a visual inspection",
+    "hotlink_ok": true,
+    "verified": {
+     "status": "200",
+     "content_type": "image/webp",
+     "checked_on": "2026-12-01"
+    },
+    "rights": "Operator-published image; hotlinked from the operator page that offers this room, not copied into the repository and no further licence claimed",
+    "rights_basis": "operator_page",
+    "withheld": false
+   },
+   {
+    "url": "https://www.cgroma.it/img/monti/monti-3.webp",
+    "source_page": "https://www.cgroma.it/sala/opzione-monti/",
+    "alt": "Galleria",
+    "alt_basis": "operator room page or filename",
+    "view_kind": "interior",
+    "view_kind_basis": "operator filename or alt names the room/space; keyword classification, not a visual inspection",
+    "hotlink_ok": true,
+    "verified": {
+     "status": "200",
+     "content_type": "image/webp",
+     "checked_on": "2026-12-01"
+    },
+    "rights": "Operator-published image; hotlinked from the operator page that offers this room, not copied into the repository and no further licence claimed",
+    "rights_basis": "operator_page",
+    "withheld": false
+   }
+  ],
+  "Palazzo Panisperna — Opzione Panisperna (Piano Nobile)": [
+   {
+    "url": "https://www.cgroma.it/img/panisperna/panisperna-4.webp",
+    "source_page": "https://www.cgroma.it/sala/esclusiva-piano-nobile/",
+    "alt": "Sala Rosa",
+    "alt_basis": "operator room page or filename",
+    "view_kind": "interior",
+    "view_kind_basis": "operator filename or alt names the room/space; keyword classification, not a visual inspection",
+    "hotlink_ok": true,
+    "verified": {
+     "status": "200",
+     "content_type": "image/webp",
+     "checked_on": "2026-12-01"
+    },
+    "rights": "Operator-published image; hotlinked from the operator page that offers this room, not copied into the repository and no further licence claimed",
+    "rights_basis": "operator_page",
+    "withheld": false
+   },
+   {
+    "url": "https://www.cgroma.it/img/panisperna/panisperna-5.webp",
+    "source_page": "https://www.cgroma.it/sala/esclusiva-piano-nobile/",
+    "alt": "Salone del Trono",
+    "alt_basis": "operator room page or filename",
+    "view_kind": "interior",
+    "view_kind_basis": "operator filename or alt names the room/space; keyword classification, not a visual inspection",
+    "hotlink_ok": true,
+    "verified": {
+     "status": "200",
+     "content_type": "image/webp",
+     "checked_on": "2026-12-01"
+    },
+    "rights": "Operator-published image; hotlinked from the operator page that offers this room, not copied into the repository and no further licence claimed",
+    "rights_basis": "operator_page",
+    "withheld": false
+   }
+  ],
+  "Palazzo Panisperna — Opzione Passarini": [
+   {
+    "url": "https://www.cgroma.it/img/passarini/passarini-2.webp",
+    "source_page": "https://www.cgroma.it/le-sale/",
+    "alt": "Opzione Passarini",
+    "alt_basis": "operator room page or filename",
+    "view_kind": "interior",
+    "view_kind_basis": "operator filename or alt names the room/space; keyword classification, not a visual inspection",
+    "hotlink_ok": true,
+    "verified": {
+     "status": "200",
+     "content_type": "image/webp",
+     "checked_on": "2026-12-01"
+    },
+    "rights": "Operator-published image; hotlinked from the operator page that offers this room, not copied into the repository and no further licence claimed",
+    "rights_basis": "operator_page",
+    "withheld": false
+   }
+  ],
+  "WEGIL — Sala Conferenze": [
+   {
+    "url": "https://wegil.it/app/uploads/2026/05/sala-conferenze-1024x576.jpg",
+    "source_page": "https://wegil.it/gli-spazi/",
+    "alt": "",
+    "alt_basis": "operator room page or filename",
+    "view_kind": "interior",
+    "view_kind_basis": "operator filename or alt names the room/space; keyword classification, not a visual inspection",
+    "hotlink_ok": true,
+    "verified": {
+     "status": "200",
+     "content_type": "image/jpeg",
+     "checked_on": "2026-12-01"
+    },
+    "rights": "Operator-published image; hotlinked from the operator page that offers this room, not copied into the repository and no further licence claimed",
+    "rights_basis": "operator_page",
+    "withheld": false
+   }
+  ],
+  "MAXXI — Sala Graziella Lonardi Buontempo": [
+   {
+    "url": "https://www.maxxi.art/wp-content/uploads/2024/09/SalaBuontempo_2.jpg",
+    "source_page": "https://www.maxxi.art/en/organizza-il-tuo-evento",
+    "alt": "",
+    "alt_basis": "operator room page or filename",
+    "view_kind": "interior",
+    "view_kind_basis": "operator filename or alt names the room/space; keyword classification, not a visual inspection",
+    "hotlink_ok": true,
+    "verified": {
+     "status": "200",
+     "content_type": "image/jpeg",
+     "checked_on": "2026-12-01"
+    },
+    "rights": "Operator-published image; hotlinked from the operator page that offers this room, not copied into the repository and no further licence claimed",
+    "rights_basis": "operator_page",
+    "withheld": false
+   }
+  ],
+  "MAXXI — Sala Carlo Scarpa": [
+   {
+    "url": "https://www.maxxi.art/wp-content/uploads/2022/03/sala_carlo_scarpa_organizza_il_tuo_evento_2-1024x576.jpg",
+    "source_page": "https://www.maxxi.art/en/organizza-il-tuo-evento",
+    "alt": "",
+    "alt_basis": "operator room page or filename",
+    "view_kind": "interior",
+    "view_kind_basis": "operator filename or alt names the room/space; keyword classification, not a visual inspection",
+    "hotlink_ok": true,
+    "verified": {
+     "status": "200",
+     "content_type": "image/jpeg",
+     "checked_on": "2026-12-01"
+    },
+    "rights": "Operator-published image; hotlinked from the operator page that offers this room, not copied into the repository and no further licence claimed",
+    "rights_basis": "operator_page",
+    "withheld": false
+   }
+  ],
+  "Casa del Cinema — Sala Fellini": [
+   {
+    "url": "https://www.casadelcinema.it/wp-content/uploads/2023/05/Sala-Fellini-1.jpg",
+    "source_page": "https://casadelcinema.it/it/struttura",
+    "alt": "",
+    "alt_basis": "operator room page or filename",
+    "view_kind": "interior",
+    "view_kind_basis": "operator filename or alt names the room/space; keyword classification, not a visual inspection",
+    "hotlink_ok": true,
+    "verified": {
+     "status": "200",
+     "content_type": "image/jpeg",
+     "checked_on": "2026-12-01"
+    },
+    "rights": "Operator-published image; hotlinked from the operator page that offers this room, not copied into the repository and no further licence claimed",
+    "rights_basis": "operator_page",
+    "withheld": false
+   }
+  ],
+  "Casa del Cinema — Sala Gian Maria Volontè": [
+   {
+    "url": "https://www.casadelcinema.it/wp-content/uploads/2023/05/Sala-Volonte-1.jpg",
+    "source_page": "https://casadelcinema.it/it/struttura",
+    "alt": "",
+    "alt_basis": "operator room page or filename",
+    "view_kind": "interior",
+    "view_kind_basis": "operator filename or alt names the room/space; keyword classification, not a visual inspection",
+    "hotlink_ok": true,
+    "verified": {
+     "status": "200",
+     "content_type": "image/jpeg",
+     "checked_on": "2026-12-01"
+    },
+    "rights": "Operator-published image; hotlinked from the operator page that offers this room, not copied into the repository and no further licence claimed",
+    "rights_basis": "operator_page",
+    "withheld": false
+   }
+  ],
+  "Casa del Cinema — Sala Cinecittà": [
+   {
+    "url": "https://www.casadelcinema.it/wp-content/uploads/2023/05/Sala-Cinecitta-1.jpg",
+    "source_page": "https://casadelcinema.it/it/struttura",
+    "alt": "",
+    "alt_basis": "operator room page or filename",
+    "view_kind": "interior",
+    "view_kind_basis": "operator filename or alt names the room/space; keyword classification, not a visual inspection",
+    "hotlink_ok": true,
+    "verified": {
+     "status": "200",
+     "content_type": "image/jpeg",
+     "checked_on": "2026-12-01"
+    },
+    "rights": "Operator-published image; hotlinked from the operator page that offers this room, not copied into the repository and no further licence claimed",
+    "rights_basis": "operator_page",
+    "withheld": false
+   }
+  ],
+  "Centro Congressi Frentani — Sala Taurini": [
+   {
+    "url": "https://www.congressifrentani.it/portal/wp-content/uploads/2026/08/sala-taurini-gallery-01.webp",
+    "source_page": "https://www.congressifrentani.it/portal/sale/sala-taurini/",
+    "alt": "",
+    "alt_basis": "operator room page or filename",
+    "view_kind": "interior",
+    "view_kind_basis": "operator filename or alt names the room/space; keyword classification, not a visual inspection",
+    "hotlink_ok": true,
+    "verified": {
+     "status": "200",
+     "content_type": "image/webp",
+     "checked_on": "2026-12-01"
+    },
+    "rights": "Operator-published image; hotlinked from the operator page that offers this room, not copied into the repository and no further licence claimed",
+    "rights_basis": "operator_page",
+    "withheld": false
+   },
+   {
+    "url": "https://www.congressifrentani.it/portal/wp-content/uploads/2026/08/sala-taurini-gallery-02.webp",
+    "source_page": "https://www.congressifrentani.it/portal/sale/sala-taurini/",
+    "alt": "",
+    "alt_basis": "operator room page or filename",
+    "view_kind": "interior",
+    "view_kind_basis": "operator filename or alt names the room/space; keyword classification, not a visual inspection",
+    "hotlink_ok": true,
+    "verified": {
+     "status": "200",
+     "content_type": "image/webp",
+     "checked_on": "2026-12-01"
+    },
+    "rights": "Operator-published image; hotlinked from the operator page that offers this room, not copied into the repository and no further licence claimed",
+    "rights_basis": "operator_page",
+    "withheld": false
+   }
+  ],
+  "Centro Congressi Frentani — Sala Latini": [
+   {
+    "url": "https://www.congressifrentani.it/portal/wp-content/uploads/2026/08/sala-latini-gallery-01.webp",
+    "source_page": "https://www.congressifrentani.it/portal/sale/sala-latini/",
+    "alt": "",
+    "alt_basis": "operator room page or filename",
+    "view_kind": "interior",
+    "view_kind_basis": "operator filename or alt names the room/space; keyword classification, not a visual inspection",
+    "hotlink_ok": true,
+    "verified": {
+     "status": "200",
+     "content_type": "image/webp",
+     "checked_on": "2026-12-01"
+    },
+    "rights": "Operator-published image; hotlinked from the operator page that offers this room, not copied into the repository and no further licence claimed",
+    "rights_basis": "operator_page",
+    "withheld": false
+   },
+   {
+    "url": "https://www.congressifrentani.it/portal/wp-content/uploads/2026/08/sala-latini-gallery-02.webp",
+    "source_page": "https://www.congressifrentani.it/portal/sale/sala-latini/",
+    "alt": "",
+    "alt_basis": "operator room page or filename",
+    "view_kind": "interior",
+    "view_kind_basis": "operator filename or alt names the room/space; keyword classification, not a visual inspection",
+    "hotlink_ok": true,
+    "verified": {
+     "status": "200",
+     "content_type": "image/webp",
+     "checked_on": "2026-12-01"
+    },
+    "rights": "Operator-published image; hotlinked from the operator page that offers this room, not copied into the repository and no further licence claimed",
+    "rights_basis": "operator_page",
+    "withheld": false
+   }
+  ],
+  "Centro Congressi Frentani — Sala Sabelli": [
+   {
+    "url": "https://www.congressifrentani.it/portal/wp-content/uploads/2026/08/sala-sabelli-gallery-01.webp",
+    "source_page": "https://www.congressifrentani.it/portal/sale/sala-sabelli/",
+    "alt": "",
+    "alt_basis": "operator room page or filename",
+    "view_kind": "interior",
+    "view_kind_basis": "operator filename or alt names the room/space; keyword classification, not a visual inspection",
+    "hotlink_ok": true,
+    "verified": {
+     "status": "200",
+     "content_type": "image/webp",
+     "checked_on": "2026-12-01"
+    },
+    "rights": "Operator-published image; hotlinked from the operator page that offers this room, not copied into the repository and no further licence claimed",
+    "rights_basis": "operator_page",
+    "withheld": false
+   },
+   {
+    "url": "https://www.congressifrentani.it/portal/wp-content/uploads/2026/08/sala-sabelli-gallery-02.webp",
+    "source_page": "https://www.congressifrentani.it/portal/sale/sala-sabelli/",
+    "alt": "",
+    "alt_basis": "operator room page or filename",
+    "view_kind": "interior",
+    "view_kind_basis": "operator filename or alt names the room/space; keyword classification, not a visual inspection",
+    "hotlink_ok": true,
+    "verified": {
+     "status": "200",
+     "content_type": "image/webp",
+     "checked_on": "2026-12-01"
+    },
+    "rights": "Operator-published image; hotlinked from the operator page that offers this room, not copied into the repository and no further licence claimed",
+    "rights_basis": "operator_page",
+    "withheld": false
+   }
+  ],
+  "Direzionale EUR — Sala Conferenze Barberini": [
+   {
+    "url": "https://direur.it/wp-content/uploads/2019/02/DirEur-sala-barberini-845x684.jpg",
+    "source_page": "https://direur.it/centro-uffici/sala-barberini/",
+    "alt": "",
+    "alt_basis": "operator room page or filename",
+    "view_kind": "interior",
+    "view_kind_basis": "operator filename or alt names the room/space; keyword classification, not a visual inspection",
+    "hotlink_ok": true,
+    "verified": {
+     "status": "200",
+     "content_type": "image/jpeg",
+     "checked_on": "2026-12-01"
+    },
+    "rights": "Operator-published image; hotlinked from the operator page that offers this room, not copied into the repository and no further licence claimed",
+    "rights_basis": "operator_page",
+    "withheld": false
+   }
+  ],
+  "Università Cattolica — Centro Congressi Europa (sala polifunzionale)": [
+   {
+    "url": "https://roma.unicatt.it/m/Box%20Auditorium.jpg",
+    "source_page": "https://roma.unicatt.it/m/elenco-centro-congressi-europa",
+    "alt": "",
+    "alt_basis": "operator room page or filename",
+    "view_kind": "interior",
+    "view_kind_basis": "operator filename or alt names the room/space; keyword classification, not a visual inspection",
+    "hotlink_ok": true,
+    "verified": {
+     "status": "200",
+     "content_type": "image/jpeg",
+     "checked_on": "2026-12-01"
+    },
+    "rights": "Operator-published image; hotlinked from the operator page that offers this room, not copied into the repository and no further licence claimed",
+    "rights_basis": "operator_page",
+    "withheld": false
+   }
+  ]
+ },
+ "sources": [
+  {
+   "check_status": "checked",
+   "checked_on": "2026-12-01",
+   "note": "captures/normattiva_482 — articolo 1 sentence",
+   "title": "Legge 15 dicembre 1999, n. 482",
+   "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:1999;482"
+  },
+  {
+   "check_status": "checked",
+   "checked_on": "2026-12-01",
+   "note": "captures/romacapitale_scia_temporanea — temporary SCIA sentences",
+   "title": "SCIA somministrazione temporanea — Roma Capitale",
+   "url": "https://www.comune.roma.it/web/it/scheda-servizi.page?contentId=INF44858&pagina=3"
+  },
+  {
+   "check_status": "checked",
+   "checked_on": "2026-12-01",
+   "note": "captures/fx_ecb_2026-12-01.xml — EUR 1 = USD 1.0907",
+   "title": "ECB euro foreign exchange reference rates",
+   "url": "https://www.ecb.europa.eu/stats/eurofxref/eurofxref-daily.xml"
+  }
+ ],
+ "venue_coordinates": {
+  "Palazzo Panisperna — Opzione Monti": {
+   "language": "it",
+   "map_target": "Via Panisperna 207, 00184 Roma, Italy",
+   "precision": "street",
+   "quote": "Photon returned lat 41.8974122, lon 12.4932414 for 'Via Panisperna 207, 00184 Roma, Italy' (matched San Lorenzo in Panisperna, Via Cesare Balbo )",
+   "source_locator": "captures/geo/panisperna_207.json — saved Photon (Komoot) response",
+   "source_url": "https://photon.komoot.io/api/?limit=1&q=Via+Panisperna+207,+00184+Roma,+Italy",
+   "verified_at": "2026-12-01"
+  },
+  "Palazzo Panisperna — Opzione Panisperna (Piano Nobile)": {
+   "language": "it",
+   "map_target": "Via Panisperna 207, 00184 Roma, Italy",
+   "precision": "street",
+   "quote": "Photon returned lat 41.8974122, lon 12.4932414 for 'Via Panisperna 207, 00184 Roma, Italy' (matched San Lorenzo in Panisperna, Via Cesare Balbo )",
+   "source_locator": "captures/geo/panisperna_207.json — saved Photon (Komoot) response",
+   "source_url": "https://photon.komoot.io/api/?limit=1&q=Via+Panisperna+207,+00184+Roma,+Italy",
+   "verified_at": "2026-12-01"
+  },
+  "Palazzo Panisperna — Opzione Passarini": {
+   "language": "it",
+   "map_target": "Via Panisperna 207, 00184 Roma, Italy",
+   "precision": "street",
+   "quote": "Photon returned lat 41.8974122, lon 12.4932414 for 'Via Panisperna 207, 00184 Roma, Italy' (matched San Lorenzo in Panisperna, Via Cesare Balbo )",
+   "source_locator": "captures/geo/panisperna_207.json — saved Photon (Komoot) response",
+   "source_url": "https://photon.komoot.io/api/?limit=1&q=Via+Panisperna+207,+00184+Roma,+Italy",
+   "verified_at": "2026-12-01"
+  },
+  "Diadema Academy Roma — Sala Meeting Andromeda": {
+   "language": "it",
+   "map_target": "Via Pan 18, 00158 Roma, Italy",
+   "precision": "street",
+   "quote": "Photon returned lat 41.9152742, lon 12.5547781 for 'Via Pan 18, 00158 Roma, Italy' (matched Via Pan, None )",
+   "source_locator": "captures/geo/diadema_pan18.json — saved Photon (Komoot) response",
+   "source_url": "https://photon.komoot.io/api/?limit=1&q=Via+Pan+18,+00158+Roma,+Italy",
+   "verified_at": "2026-12-01"
+  },
+  "Diadema Academy Roma — Terrazza Tiburtina": {
+   "language": "it",
+   "map_target": "Via Pan 18, 00158 Roma, Italy",
+   "precision": "street",
+   "quote": "Photon returned lat 41.9152742, lon 12.5547781 for 'Via Pan 18, 00158 Roma, Italy' (matched Via Pan, None )",
+   "source_locator": "captures/geo/diadema_pan18.json — saved Photon (Komoot) response",
+   "source_url": "https://photon.komoot.io/api/?limit=1&q=Via+Pan+18,+00158+Roma,+Italy",
+   "verified_at": "2026-12-01"
+  },
+  "Sala Santa Rita (Roma Capitale)": {
+   "language": "it",
+   "map_target": "Sala Santa Rita, Via Montanara 8, Roma",
+   "precision": "street",
+   "quote": "Photon returned lat 41.8926074, lon 12.4800059 for 'Sala Santa Rita, Via Montanara 8, Roma' (matched Sala Santa Rita, Via Montanara )",
+   "source_locator": "captures/geo/santa_rita_montanara.json — saved Photon (Komoot) response",
+   "source_url": "https://photon.komoot.io/api/?limit=1&q=Sala+Santa+Rita,+Via+Montanara+8,+Roma",
+   "verified_at": "2026-12-01"
+  },
+  "WEGIL — Sala Conferenze": {
+   "language": "it",
+   "map_target": "Largo Ascianghi 5, 00153 Roma, Italy",
+   "precision": "building",
+   "quote": "Photon returned lat 41.8846619, lon 12.4720736 for 'Largo Ascianghi 5, 00153 Roma, Italy' (matched WeGil, Largo Ascianghi 5)",
+   "source_locator": "captures/geo/wegil_ascianghi.json — saved Photon (Komoot) response",
+   "source_url": "https://photon.komoot.io/api/?limit=1&q=Largo+Ascianghi+5,+00153+Roma,+Italy",
+   "verified_at": "2026-12-01"
+  },
+  "Sapienza — Aula Multimediale (Palazzo del Rettorato)": {
+   "language": "it",
+   "map_target": "Piazzale Aldo Moro 5, 00185 Roma, Italy",
+   "precision": "street",
+   "quote": "Photon returned lat 41.901462, lon 12.515295 for 'Piazzale Aldo Moro 5, 00185 Roma, Italy' (matched Biblioteca del Dipartimento di Matematica \"Guido Castelnuovo\", Piazzale Aldo Moro 5)",
+   "source_locator": "captures/geo/sapienza_aldomoro.json — saved Photon (Komoot) response",
+   "source_url": "https://photon.komoot.io/api/?limit=1&q=Piazzale+Aldo+Moro+5,+00185+Roma,+Italy",
+   "verified_at": "2026-12-01"
+  },
+  "Sapienza — Centro Congressi Via Salaria 113": {
+   "language": "it",
+   "map_target": "Via Salaria 113, 00198 Roma, Italy",
+   "precision": "building",
+   "quote": "Photon returned lat 41.9142199, lon 12.4971176 for 'Via Salaria 113, 00198 Roma, Italy' (matched Università Sapienza di Roma - Dipartimento di Comunicazione e ricerca sociale, Via Salaria 113)",
+   "source_locator": "captures/geo/sapienza_salaria.json — saved Photon (Komoot) response",
+   "source_url": "https://photon.komoot.io/api/?limit=1&q=Via+Salaria+113,+00198+Roma,+Italy",
+   "verified_at": "2026-12-01"
+  },
+  "MAXXI — Sala Graziella Lonardi Buontempo": {
+   "language": "it",
+   "map_target": "MAXXI Museo nazionale delle arti del XXI secolo, Via Guido Reni 4A, Roma",
+   "precision": "building",
+   "quote": "Photon returned lat 41.9288233, lon 12.4666714 for 'MAXXI Museo nazionale delle arti del XXI secolo, Via Guido Reni 4A, Roma' (matched MAXXI Museo nazionale delle arti del XXI secolo, Via Guido Reni 4 a)",
+   "source_locator": "captures/geo/maxxi_guido_reni.json — saved Photon (Komoot) response",
+   "source_url": "https://photon.komoot.io/api/?limit=1&q=MAXXI+Museo+nazionale+delle+arti+del+XXI+secolo,+Via+Guido+Reni+4A,+Roma",
+   "verified_at": "2026-12-01"
+  },
+  "MAXXI — Sala Carlo Scarpa": {
+   "language": "it",
+   "map_target": "MAXXI Museo nazionale delle arti del XXI secolo, Via Guido Reni 4A, Roma",
+   "precision": "building",
+   "quote": "Photon returned lat 41.9288233, lon 12.4666714 for 'MAXXI Museo nazionale delle arti del XXI secolo, Via Guido Reni 4A, Roma' (matched MAXXI Museo nazionale delle arti del XXI secolo, Via Guido Reni 4 a)",
+   "source_locator": "captures/geo/maxxi_guido_reni.json — saved Photon (Komoot) response",
+   "source_url": "https://photon.komoot.io/api/?limit=1&q=MAXXI+Museo+nazionale+delle+arti+del+XXI+secolo,+Via+Guido+Reni+4A,+Roma",
+   "verified_at": "2026-12-01"
+  },
+  "Palazzo delle Esposizioni — Sala Auditorium": {
+   "language": "it",
+   "map_target": "Via Nazionale 194, 00184 Roma, Italy",
+   "precision": "building",
+   "quote": "Photon returned lat 41.8995261, lon 12.4901928 for 'Via Nazionale 194, 00184 Roma, Italy' (matched Palazzo delle Esposizioni, Via Nazionale 194)",
+   "source_locator": "captures/geo/esposizioni_nazionale.json — saved Photon (Komoot) response",
+   "source_url": "https://photon.komoot.io/api/?limit=1&q=Via+Nazionale+194,+00184+Roma,+Italy",
+   "verified_at": "2026-12-01"
+  },
+  "Palazzo delle Esposizioni — Sala Cinema": {
+   "language": "it",
+   "map_target": "Via Nazionale 194, 00184 Roma, Italy",
+   "precision": "building",
+   "quote": "Photon returned lat 41.8995261, lon 12.4901928 for 'Via Nazionale 194, 00184 Roma, Italy' (matched Palazzo delle Esposizioni, Via Nazionale 194)",
+   "source_locator": "captures/geo/esposizioni_nazionale.json — saved Photon (Komoot) response",
+   "source_url": "https://photon.komoot.io/api/?limit=1&q=Via+Nazionale+194,+00184+Roma,+Italy",
+   "verified_at": "2026-12-01"
+  },
+  "Casa del Cinema — Sala Fellini": {
+   "language": "it",
+   "map_target": "Largo Marcello Mastroianni 1, 00197 Roma, Italy",
+   "precision": "street",
+   "quote": "Photon returned lat 41.910818, lon 12.4877725 for 'Largo Marcello Mastroianni 1, 00197 Roma, Italy'",
+   "source_locator": "captures/geo/casa_cinema_mastroianni.json — saved Photon (Komoot) response",
+   "source_url": "https://photon.komoot.io/api/?limit=1&q=Largo+Marcello+Mastroianni+1,+00197+Roma,+Italy",
+   "verified_at": "2026-12-01"
+  },
+  "Casa del Cinema — Sala Gian Maria Volontè": {
+   "language": "it",
+   "map_target": "Largo Marcello Mastroianni 1, 00197 Roma, Italy",
+   "precision": "street",
+   "quote": "Photon returned lat 41.910818, lon 12.4877725 for 'Largo Marcello Mastroianni 1, 00197 Roma, Italy'",
+   "source_locator": "captures/geo/casa_cinema_mastroianni.json — saved Photon (Komoot) response",
+   "source_url": "https://photon.komoot.io/api/?limit=1&q=Largo+Marcello+Mastroianni+1,+00197+Roma,+Italy",
+   "verified_at": "2026-12-01"
+  },
+  "Acquario Romano — Sala Corsi": {
+   "language": "it",
+   "map_target": "Piazza Manfredo Fanti 47, 00185 Roma, Italy",
+   "precision": "street",
+   "quote": "Photon returned lat 41.8975683, lon 12.5027546 for 'Piazza Manfredo Fanti 47, 00185 Roma, Italy' (matched Caffè Progetto, Piazza Manfredo Fanti 47)",
+   "source_locator": "captures/geo/acquario_fanti.json — saved Photon (Komoot) response",
+   "source_url": "https://photon.komoot.io/api/?limit=1&q=Piazza+Manfredo+Fanti+47,+00185+Roma,+Italy",
+   "verified_at": "2026-12-01"
+  },
+  "Acquario Romano — Sala Centrale": {
+   "language": "it",
+   "map_target": "Piazza Manfredo Fanti 47, 00185 Roma, Italy",
+   "precision": "street",
+   "quote": "Photon returned lat 41.8975683, lon 12.5027546 for 'Piazza Manfredo Fanti 47, 00185 Roma, Italy' (matched Caffè Progetto, Piazza Manfredo Fanti 47)",
+   "source_locator": "captures/geo/acquario_fanti.json — saved Photon (Komoot) response",
+   "source_url": "https://photon.komoot.io/api/?limit=1&q=Piazza+Manfredo+Fanti+47,+00185+Roma,+Italy",
+   "verified_at": "2026-12-01"
+  },
+  "Centro Congressi Frentani — Sala Taurini": {
+   "language": "it",
+   "map_target": "Via dei Frentani 4, 00185 Roma, Italy",
+   "precision": "building",
+   "quote": "Photon returned lat 41.9004631, lon 12.5093111 for 'Via dei Frentani 4, 00185 Roma, Italy' (matched Centro Congressi Frentani, Via dei Frentani 4)",
+   "source_locator": "captures/geo/frentani_4.json — saved Photon (Komoot) response",
+   "source_url": "https://photon.komoot.io/api/?limit=1&q=Via+dei+Frentani+4,+00185+Roma,+Italy",
+   "verified_at": "2026-12-01"
+  },
+  "Centro Congressi Frentani — Sala Latini": {
+   "language": "it",
+   "map_target": "Via dei Frentani 4, 00185 Roma, Italy",
+   "precision": "building",
+   "quote": "Photon returned lat 41.9004631, lon 12.5093111 for 'Via dei Frentani 4, 00185 Roma, Italy' (matched Centro Congressi Frentani, Via dei Frentani 4)",
+   "source_locator": "captures/geo/frentani_4.json — saved Photon (Komoot) response",
+   "source_url": "https://photon.komoot.io/api/?limit=1&q=Via+dei+Frentani+4,+00185+Roma,+Italy",
+   "verified_at": "2026-12-01"
+  },
+  "Centro Congressi Frentani — Sala Sabelli": {
+   "language": "it",
+   "map_target": "Via dei Frentani 4, 00185 Roma, Italy",
+   "precision": "building",
+   "quote": "Photon returned lat 41.9004631, lon 12.5093111 for 'Via dei Frentani 4, 00185 Roma, Italy' (matched Centro Congressi Frentani, Via dei Frentani 4)",
+   "source_locator": "captures/geo/frentani_4.json — saved Photon (Komoot) response",
+   "source_url": "https://photon.komoot.io/api/?limit=1&q=Via+dei+Frentani+4,+00185+Roma,+Italy",
+   "verified_at": "2026-12-01"
+  },
+  "Impact Hub Roma — Open Space": {
+   "language": "it",
+   "map_target": "Via Palermo 41, 00184 Roma, Italy",
+   "precision": "street",
+   "quote": "Photon returned lat 41.8985671, lon 12.4916751 for 'Via Palermo 41, 00184 Roma, Italy' (matched dolceVita Gallery, Via Palermo 41)",
+   "source_locator": "captures/geo/impacthub_palermo.json — saved Photon (Komoot) response",
+   "source_url": "https://photon.komoot.io/api/?limit=1&q=Via+Palermo+41,+00184+Roma,+Italy",
+   "verified_at": "2026-12-01"
+  },
+  "Copernico Clubhouse Barberini — Sala Ludovisi": {
+   "language": "it",
+   "map_target": "Via di San Basilio 48, 00187 Roma, Italy",
+   "precision": "street",
+   "quote": "Photon returned lat 41.9052506, lon 12.4901587 for 'Via di San Basilio 48, 00187 Roma, Italy'",
+   "source_locator": "captures/geo/copernico_sanbasilio.json — saved Photon (Komoot) response",
+   "source_url": "https://photon.komoot.io/api/?limit=1&q=Via+di+San+Basilio+48,+00187+Roma,+Italy",
+   "verified_at": "2026-12-01"
+  },
+  "Direzionale EUR — Sala Conferenze Barberini": {
+   "language": "it",
+   "map_target": "Via del Poggio Laurentino 118, 00144 Roma, Italy",
+   "precision": "street",
+   "quote": "Photon returned lat 41.8273825, lon 12.4741233 for 'Via del Poggio Laurentino 118, 00144 Roma, Italy' (matched Via del Poggio Laurentino, None )",
+   "source_locator": "captures/geo/direur_poggio.json — saved Photon (Komoot) response",
+   "source_url": "https://photon.komoot.io/api/?limit=1&q=Via+del+Poggio+Laurentino+118,+00144+Roma,+Italy",
+   "verified_at": "2026-12-01"
+  },
+  "Roma Eventi Piazza di Spagna — Sala Bernini": {
+   "language": "it",
+   "map_target": "Via Alibert 5A, 00187 Roma, Italy",
+   "precision": "street",
+   "quote": "Photon returned lat 41.907359, lon 12.4812456 for 'Via Alibert 5A, 00187 Roma, Italy' (matched Via Alibert, None )",
+   "source_locator": "captures/geo/romaeventi_alibert.json — saved Photon (Komoot) response",
+   "source_url": "https://photon.komoot.io/api/?limit=1&q=Via+Alibert+5A,+00187+Roma,+Italy",
+   "verified_at": "2026-12-01"
+  },
+  "Università Cattolica — Centro Congressi Europa (sala polifunzionale)": {
+   "language": "it",
+   "map_target": "Largo Francesco Vito 1, 00168 Roma, Italy",
+   "precision": "street",
+   "quote": "Photon returned lat 41.9331344, lon 12.4264894 for 'Largo Francesco Vito 1, 00168 Roma, Italy' (matched Largo Francesco Vito, None )",
+   "source_locator": "captures/geo/unicatt_vito.json — saved Photon (Komoot) response",
+   "source_url": "https://photon.komoot.io/api/?limit=1&q=Largo+Francesco+Vito+1,+00168+Roma,+Italy",
+   "verified_at": "2026-12-01"
+  },
+  "Casa del Cinema — Sala Cinecittà": {
+   "language": "it",
+   "map_target": "Largo Marcello Mastroianni 1, 00197 Roma, Italy",
+   "precision": "street",
+   "quote": "Photon returned lat 41.910818, lon 12.4877725 for 'Largo Marcello Mastroianni 1, 00197 Roma, Italy'",
+   "source_locator": "captures/geo/casa_cinema_mastroianni.json — saved Photon (Komoot) response",
+   "source_url": "https://photon.komoot.io/api/?limit=1&q=Largo+Marcello+Mastroianni+1,+00197+Roma,+Italy",
+   "verified_at": "2026-12-01"
+  }
+ }
+}
