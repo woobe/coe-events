@@ -1,0 +1,679 @@
+<!DOCTYPE html>
+<html class="modernizr-no-js" lang="sv">
+<head>
+<meta charset="utf-8">
+<meta content="width=device-width, initial-scale=1.0" name="viewport">
+<title>Kung Carl / Kungsgatan - Boka för ditt evenemang - Venuu.se</title>
+<meta name="description" content="Representativ konferenslokal vid Kungsgatan – ljus, rymlig och flexibel för föreläsningar, utbildningar och möten. Boka enkelt här!">
+<link rel="canonical" href="https://venuu.se/lokaler/kung-carl-kungsgatan">
+<link rel="alternate" href="https://venuu.se/fi/tilat/kung-carl-kungsgatan" hreflang="fi-SE">
+<link rel="alternate" href="https://venuu.se/lokaler/kung-carl-kungsgatan" hreflang="sv-SE">
+<link rel="alternate" href="https://venuu.se/en/venues/kung-carl-kungsgatan" hreflang="en-SE">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="sv_SE">
+<meta property="og:site_name" content="Venuu.se">
+<meta property="og:title" content="Kung Carl / Kungsgatan">
+<meta property="og:url" content="https://venuu.se/lokaler/kung-carl-kungsgatan">
+<meta property="og:image" content="https://files.venuu.se/attachments/000/319/545/3cb3dca436d2c8c19f052377d73fb284e996c8e6.jpg">
+<meta property="og:description" content="Representativ konferenslokal vid Kungsgatan – ljus, rymlig och flexibel för föreläsningar, utbildningar och möten. Boka enkelt här!">
+<link rel="icon" type="image/x-icon" href="https://assets.venuu.se/assets/v3/favicon-20fef3a4.ico" />
+<link rel="apple-touch-icon" type="image/png" href="https://assets.venuu.se/assets/v3/apple-touch-icon-152-b9f9b688.png" sizes="152x152" />
+<link rel="apple-touch-icon" type="image/png" href="https://assets.venuu.se/assets/v3/apple-touch-icon-144-627f06b1.png" sizes="144x144" />
+<link rel="apple-touch-icon" type="image/png" href="https://assets.venuu.se/assets/v3/apple-touch-icon-120-d23f7635.png" sizes="120x120" />
+<link rel="apple-touch-icon" type="image/png" href="https://assets.venuu.se/assets/v3/apple-touch-icon-114-abb3eb4d.png" sizes="114x114" />
+<link rel="apple-touch-icon" type="image/png" href="https://assets.venuu.se/assets/v3/apple-touch-icon-76-0d0c4672.png" sizes="76x76" />
+<link rel="apple-touch-icon" type="image/png" href="https://assets.venuu.se/assets/v3/apple-touch-icon-72-9c9efdb2.png" sizes="72x72" />
+<link rel="apple-touch-icon" type="image/png" href="https://assets.venuu.se/assets/v3/apple-touch-icon-57-53e305ad.png" />
+
+<link rel="stylesheet" href="https://assets.venuu.se/assets/v3/bundle/sv/rails-styles.21c6ab4f52268b1b7f97.css" media="all" />
+<link rel="stylesheet" href="https://assets.venuu.se/assets/v3/bundle/sv/js-styles.1ee52a63d0bd3a15f9be.css" media="all" />
+<link rel="stylesheet" href="https://assets.venuu.se/assets/v3/bundle/sv/tailwind-styles.c98b19107c79523fe2aa.css" media="all" />
+<script>
+  window.Venuu = {};
+  window.__ENVIRONMENT__ = "production";
+</script>
+<script>
+  (function () {
+    'use strict';
+  
+    // A form can submit natively before its React fields ever mount — the
+    // bundle is still downloading, or the field's own chunk hasn't resolved
+    // yet (VEN-1821). Layer 1 (server-rendered fallback values) makes that
+    // submit harmless once it happens, but a user who submits mid-mount
+    // still loses whatever they were about to pick in that field. This runs
+    // inline, before any bundled script, so it is armed for the whole
+    // window a slow mount can open.
+    //
+    // A mount can relate to its form two ways: the mount is a field inside
+    // the form (`data-react-class` under the form), or the mount is the
+    // form's own React-rendered wrapper (`data-react-class` around the
+    // form) — VEN-1819 and VEN-1820 are the latter.
+    var RELEASE_AFTER_MS = 15000;
+    var installedAt = Date.now();
+    var NOTICE_CLASS = 'js-pre-mount-submit-guard-notice';
+    var NOTICE_TEXT = "This form is still loading — please wait a moment and try again.";
+    var noticedForms = [];
+  
+    function blockingMount(form) {
+      return (
+        form.querySelector('[data-react-class]:not([data-react-mounted])') ||
+        form.closest('[data-react-class]:not([data-react-mounted])')
+      );
+    }
+  
+    // The notice goes next to the blocking mount, outside its subtree —
+    // React's commit replaces everything inside the mount, so anything
+    // appended inside it disappears without a trace the moment it lands.
+    function showNotice(form, mount) {
+      if (form.__preMountNotice) return;
+  
+      var notice = document.createElement('p');
+      notice.className = NOTICE_CLASS;
+      notice.setAttribute('role', 'alert');
+      notice.textContent = NOTICE_TEXT;
+      mount.parentNode.insertBefore(notice, mount.nextSibling);
+  
+      form.__preMountNotice = notice;
+      noticedForms.push(form);
+    }
+  
+    document.addEventListener(
+      'submit',
+      function (event) {
+        var form = event.target;
+        if (!form || form.tagName !== 'FORM') return;
+        // Past the release window, Layer 1's fallback values are the floor
+        // this form will submit with — better than trapping the user on a
+        // bundle that may never arrive.
+        if (Date.now() - installedAt > RELEASE_AFTER_MS) return;
+  
+        var mount = blockingMount(form);
+        if (!mount) return;
+  
+        event.preventDefault();
+        event.stopPropagation();
+        showNotice(form, mount);
+      },
+      true
+    );
+  
+    // Layer 2 marks a mount and fires this, bubbled, the instant it
+    // commits. Re-check every noticed form rather than trusting the event's
+    // own target, since a form can be waiting on more than one mount.
+    document.addEventListener('venuu:react-mounted', function () {
+      for (var i = noticedForms.length - 1; i >= 0; i--) {
+        var form = noticedForms[i];
+        if (blockingMount(form)) continue;
+  
+        form.__preMountNotice.parentNode.removeChild(form.__preMountNotice);
+        form.__preMountNotice = null;
+        noticedForms.splice(i, 1);
+      }
+    });
+  })();
+</script>
+
+<meta name="csrf-param" content="authenticity_token" />
+<meta name="csrf-token" content="pq4DkzxZpNxrvTRalkT5UwXP8XyOz5HC_wrav83um7lgluFINKXHdryrXdpIeKRht0SdelGtp-4NfbW6oGbDBg" />
+<!-- Google Tag Manager -->
+<script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+})(window,document,'script','dataLayer','GTM-WD38KXP');</script>
+<!-- End Google Tag Manager -->
+
+
+
+</head>
+<body class="venue-profile" itemscope="" itemtype="http://schema.org/WebPage">
+<div id="fb-root"></div>
+<div id="a11y-application-container">
+<a name="top"></a>
+<div aria-hidden="true" id="page-top" tabindex="-1"></div>
+<div class="m-navbar">
+<nav class="top-bar" data-options="back_text: Tillbaka" data-topbar="">
+<ul class="title-area">
+<!-- Title Area -->
+<li class="name">
+<div class="m-logo-container">
+<a title="Venuu – hitta en lokal för ditt evenemang" class="m-logo" href="/"></a>
+</div>
+</li>
+<li class="toggle-topbar menu-icon">
+<a>
+<span>Meny</span>
+</a>
+</li>
+</ul>
+<section class="top-bar-section">
+<!-- Right Nav Section -->
+
+<ul class="right">
+
+
+    <li class="">
+      <a href="/lokaler">Sök lokaler</a>
+    </li>
+
+
+    <li class="">
+      <a href="/listor">Minneslista</a>
+    </li>
+
+
+    <li class="">
+      <a data-reveal-ajax="true" data-reveal-id="login-modal" href="/login">Logga in</a>
+    </li>
+      <li class="has-dropdown">
+<a href="#"><i class="fa-solid fa-globe fa-fw b-language-selector__icon" aria-hidden="true"></i>
+Svenska
+</a><ul class="dropdown">
+<li>
+<a data-venuu-t="{&quot;Link Location&quot;:&quot;Top navigation&quot;,&quot;Target Locale&quot;:&quot;fi&quot;}" data-venuu-t-name="Changed Language" title="Suomi" href="/fi/tilat/kung-carl-kungsgatan">Suomi</a>
+</li>
+<li>
+<a data-venuu-t="{&quot;Link Location&quot;:&quot;Top navigation&quot;,&quot;Target Locale&quot;:&quot;en&quot;}" data-venuu-t-name="Changed Language" title="English" href="/en/venues/kung-carl-kungsgatan">English</a>
+</li>
+</ul>
+</li>
+
+
+
+    <li class="has-form">
+      <a class="button m-button-outline-alt" href="/lagg-till-din-lokal">Lägg till din lokal</a>
+    </li>
+</ul>
+
+</section>
+</nav>
+</div>
+
+
+
+
+
+<!-- Google Tag Manager (noscript) -->
+<noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-WD38KXP"
+height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+<!-- End Google Tag Manager (noscript) -->
+
+<div class="l-container">
+<section data-venue-id="33400" data-venue-title="Kung Carl / Kungsgatan" id="venue" itemscope="" itemtype="http://schema.org/LocalBusiness">
+<meta content="https://files.venuu.se/attachments/000/319/545/1e98f0c746c0a9fe13970d34e1f1ae65cdf5f298.jpg" itemprop="photo">
+<div class="row">
+<div class="medium-12 columns">
+<div class="b-venue-top-section">
+<div class="b-venue-top-section__links_container">
+<a class="b-venue-top-section__search_link" href="/lokaler"><i class="fa-solid fa-chevron-left b-venue-top-section__search_link__icon" aria-hidden="true"></i>
+Gå till sökningen
+</a><div class="b-venue-top-section__add-to-wishlist">
+<script>
+//<![CDATA[
+window.Venuu.REACT_PROPS = window.Venuu.REACT_PROPS || {};
+window.Venuu.REACT_PROPS["VenueWishlistButton:3eueN8DNFqUZDQ"] = {"venueId": 33400};
+
+//]]>
+</script><div data-react-class="VenueWishlistButton" data-component-id="3eueN8DNFqUZDQ"><div><button type="button" class="_45JaVY1ZZMyiYsqdAzAQQl _6SFG2DimIIV1EmmNExBRT7" tabindex="0"><i aria-hidden="true" class="fa-regular fa-heart _5cKCjQLsw1bEcRG8DpqOq6 _7ugjYXXXoAh98lbc5C9V6d"></i>Lägg till i minneslistan</button></div></div>
+</div>
+</div>
+<h1 class="b-venue-top-section__title" itemprop="name">Kung Carl / Kungsgatan</h1>
+</div>
+</div>
+</div>
+<div class="row">
+<div class="b-venue-content-section">
+<div class="b-venue-content-section__venue-details-wrapper">
+<div class="b-venue-content-section__carousel">
+<script>
+//<![CDATA[
+window.Venuu.REACT_PROPS = window.Venuu.REACT_PROPS || {};
+window.Venuu.REACT_PROPS["VenueProfileGallery:Vq4YkSp1K_fVjw"] = {"images": [{"url":"https://files.venuu.se/attachments/000/319/545/3cb3dca436d2c8c19f052377d73fb284e996c8e6.jpg","placeholder":"data:image/gif;base64,R0lGODlhAwADAPMAAEc0MmdTS3JdYXhwbZGBd5uNgJeRh5yUi9PMzAAAAAAA AAAAAAAAAAAAAAAAAAAAACH5BAAAAAAALAAAAAADAAMAQAQHsJgDBKooAgA7"},{"url":"https://files.venuu.se/attachments/000/319/544/352ffd6db51fc2e8580e07c6405f02a2fb37b85f.jpg","placeholder":"data:image/gif;base64,R0lGODlhAwADAPMAAE0oH2U8MmtWUX9rZ6KFcpCOha6ajb68t9bSzAAAAAAA AAAAAAAAAAAAAAAAAAAAACH5BAAAAAAALAAAAAADAAMAQAQHEJ1CQKghAgA7"},{"url":"https://files.venuu.se/attachments/000/319/541/7a83d8fc64c928b9bc58f146c22452fff50db966.jpg","placeholder":"data:image/gif;base64,R0lGODlhAwADAPMAADoRHEwjI1IsKlU5KlpCMV5BNWtMPYBdTIJiTgAAAAAA AAAAAAAAAAAAAAAAAAAAACH5BAAAAAAALAAAAAADAAMAQAQH0JwSBKggAgA7"},{"url":"https://files.venuu.se/attachments/000/319/542/77855bf218e15261e63985babb8855f8835d486f.jpg","placeholder":"data:image/gif;base64,R0lGODlhAwADAPMAAEw0LF1UTFtOUFpUUmpZVGxiXHpxaoR6eZKNigAAAAAA AAAAAAAAAAAAAAAAAAAAACH5BAAAAAAALAAAAAADAAMAQAQH0KAAxKgjAgA7"},{"url":"https://files.venuu.se/attachments/000/319/543/17bbdeba021c9afc8bc346bec17a5259d444cd01.jpg","placeholder":"data:image/gif;base64,R0lGODlhAwADAPMAAH9sXYBpUbKJfpaPgJWOh5+Xj7Kbi7uzq8S3swAAAAAA AAAAAAAAAAAAAAAAAAAAACH5BAAAAAAALAAAAAADAAMAQAQH0AhEQKklAgA7"}],"videos": [],"venueId": 33400,"virtualTours": [],"coordinates": {"longitude":18.0717,"latitude":59.3363}};
+
+//]]>
+</script><div data-react-class="VenueProfileGallery" data-component-id="Vq4YkSp1K_fVjw"><link rel="preload" as="image" href="https://files.venuu.se/attachments/000/319/545/3cb3dca436d2c8c19f052377d73fb284e996c8e6.jpg"/><div tabindex="0" class="_2slTth3nYS3rkOsG1eCQCT" data-rttabs="true"><ul class="ycdE2wL2FTWlGoHwwAwOv" role="tablist"><li class="_4VMnnJjoG33hraEWlUTPcw _1d6bWNrSY776CB6GLhimiA" role="tab" id="tab_Vq4YkSp1K_fVjwR_0_0" aria-selected="true" aria-disabled="false" aria-controls="panel_Vq4YkSp1K_fVjwR_0_0" tabindex="0" data-rttab="true">Bilder</li><li class="_4VMnnJjoG33hraEWlUTPcw" role="tab" id="tab_Vq4YkSp1K_fVjwR_0_1" aria-selected="false" aria-disabled="false" aria-controls="panel_Vq4YkSp1K_fVjwR_0_1" data-rttab="true">Karta</li><li class="_4VMnnJjoG33hraEWlUTPcw YXcrFd55FzQh9MVFDgn4a"><div><button type="button" class="_45JaVY1ZZMyiYsqdAzAQQl _6SFG2DimIIV1EmmNExBRT7" tabindex="0"><i aria-hidden="true" class="fa-regular fa-heart _5cKCjQLsw1bEcRG8DpqOq6 _7ugjYXXXoAh98lbc5C9V6d"></i>Lägg till i minneslistan</button></div></li></ul><div class="_3YG4WXzXgi4HVlLpRiQ2x6 w14s27RzhdqHAR8Ao1CAK" role="tabpanel" id="panel_Vq4YkSp1K_fVjwR_0_0" aria-labelledby="tab_Vq4YkSp1K_fVjwR_0_0"><div class="swiper" data-testid="venue-carousel"><div class="swiper-wrapper"><div class="swiper-slide"><img class="_68HUCTF65wCMUXOyjN9WZm" src="https://files.venuu.se/attachments/000/319/545/3cb3dca436d2c8c19f052377d73fb284e996c8e6.jpg"/></div><div class="swiper-slide"><img class="_6tOfeTjAOkCU18Q9U2eEmc _68HUCTF65wCMUXOyjN9WZm" src="data:image/gif;base64,R0lGODlhAwADAPMAAE0oH2U8MmtWUX9rZ6KFcpCOha6ajb68t9bSzAAAAAAA AAAAAAAAAAAAAAAAAAAAACH5BAAAAAAALAAAAAADAAMAQAQHEJ1CQKghAgA7"/></div><div class="swiper-slide"><img class="_6tOfeTjAOkCU18Q9U2eEmc _68HUCTF65wCMUXOyjN9WZm" src="data:image/gif;base64,R0lGODlhAwADAPMAADoRHEwjI1IsKlU5KlpCMV5BNWtMPYBdTIJiTgAAAAAA AAAAAAAAAAAAAAAAAAAAACH5BAAAAAAALAAAAAADAAMAQAQH0JwSBKggAgA7"/></div><div class="swiper-slide"><img class="_6tOfeTjAOkCU18Q9U2eEmc _68HUCTF65wCMUXOyjN9WZm" src="data:image/gif;base64,R0lGODlhAwADAPMAAEw0LF1UTFtOUFpUUmpZVGxiXHpxaoR6eZKNigAAAAAA AAAAAAAAAAAAAAAAAAAAACH5BAAAAAAALAAAAAADAAMAQAQH0KAAxKgjAgA7"/></div><div class="swiper-slide"><img class="_6tOfeTjAOkCU18Q9U2eEmc _68HUCTF65wCMUXOyjN9WZm" src="data:image/gif;base64,R0lGODlhAwADAPMAAH9sXYBpUbKJfpaPgJWOh5+Xj7Kbi7uzq8S3swAAAAAA AAAAAAAAAAAAAAAAAAAAACH5BAAAAAAALAAAAAADAAMAQAQH0AhEQKklAgA7"/></div></div><div class="swiper-button-prev"></div><div class="swiper-button-next"></div><div class="swiper-pagination"></div></div></div><div class="_3YG4WXzXgi4HVlLpRiQ2x6" role="tabpanel" id="panel_Vq4YkSp1K_fVjwR_0_1" aria-labelledby="tab_Vq4YkSp1K_fVjwR_0_1"></div></div></div>
+</div>
+<div class="b-venue-content-section__basic-information">
+<script>
+//<![CDATA[
+window.Venuu.REACT_PROPS = window.Venuu.REACT_PROPS || {};
+window.Venuu.REACT_PROPS["VenueProfileBasicInformation:zsbl6jpu3qPo1Q"] = {"capacityStanding": 45,"capacitySitting": 45,"ownAlcohol": false,"ownFood": false,"reviewsCount": 1,"reviewsAverage": 4.0,"address": "Birger Jarlsgatan 21a","city": "Stockholm","enableMapAction": true};
+
+//]]>
+</script><div data-react-class="VenueProfileBasicInformation" data-component-id="zsbl6jpu3qPo1Q"><div class="_6c1w8LY2GXayw9vtraasN9"><div class="_25HfKVJIyPMlLxa8hUNbCW"><div class="_5UfAItHvQqU8sMRuTLC7rH">Birger Jarlsgatan 21a<!-- -->, <!-- -->Stockholm</div><div class="_2k3JLe8Cp9voMxInYgN5Zs"><button class="_76FlrBTulDdf5fLepquKAV" type="button">Visa på kartan</button></div></div><div class="_7t8lJYXyifj5uwhAgtXrDo"><div class="_5UfAItHvQqU8sMRuTLC7rH"><div class="_46q8HwtQfD87RyPU9xNvBt b-profile-card__rating" data-testid="rating"><i aria-label="full star" aria-hidden="false" class="fa-solid fa-star _1s9YcpgNcWxZgJcJ0JZRXc b-profile-card__rating-star"></i><i aria-label="full star" aria-hidden="false" class="fa-solid fa-star _1s9YcpgNcWxZgJcJ0JZRXc b-profile-card__rating-star"></i><i aria-label="full star" aria-hidden="false" class="fa-solid fa-star _1s9YcpgNcWxZgJcJ0JZRXc b-profile-card__rating-star"></i><i aria-label="full star" aria-hidden="false" class="fa-solid fa-star _1s9YcpgNcWxZgJcJ0JZRXc b-profile-card__rating-star"></i><i aria-label="empty star" aria-hidden="false" class="fa-regular fa-star _49HfhYco5wjubqS2zpxLII b-profile-card__rating-star b-profile-card__rating-empty-star"></i></div></div><div class="_2k3JLe8Cp9voMxInYgN5Zs"><a href="#reviews"><u>1 recension</u></a></div></div><div class="_2iFOMZ7pU2znsKYCgnPlI"><div class="_4MiEx30N8YLg25uTpCogUu">45<!-- --> </div><div class="_6fiA2Khd761n37kARuo0xJ">sittande</div><div class="_4MiEx30N8YLg25uTpCogUu">45<!-- --> </div><div class="_6fiA2Khd761n37kARuo0xJ">stående</div></div><div class="_1FTyD0JaIEhNT7e3DoSKQN"><span class="_1aQ6xYtNflLV3Yfl5aujaJ"><span class="fa-stack"><i aria-hidden="true" class="fa-light fa-burger-fries fa-stack-1x fa-xl"></i><i aria-hidden="true" class="fa-light fa-slash fa-2xl fa-stack-1x"></i></span></span><div class="_6fiA2Khd761n37kARuo0xJ">egen mat inte tillåten</div><span class="_1aQ6xYtNflLV3Yfl5aujaJ"><span class="fa-stack"><i aria-hidden="true" class="fa-kit fa-bottle-and-can fa-stack-1x fa-2xl"></i><i aria-hidden="true" class="fa-light fa-slash fa-2xl fa-stack-1x"></i></span></span><div class="_6fiA2Khd761n37kARuo0xJ">egen dryck inte tillåten</div></div></div></div>
+</div>
+<div class="b-venue-content-section__description">
+<script>
+//<![CDATA[
+window.Venuu.REACT_PROPS = window.Venuu.REACT_PROPS || {};
+window.Venuu.REACT_PROPS["VenueProfileTranslatedDescription:gDEwCJZeQbdUVw"] = {"sourceLocale": "sv","sourceContent": {"__html":"\u003cdiv\u003eKungsgatan är en rymlig och ljus konferenslokal med stora fönster mot den välkända Kungsgatan – en central och representativ miljö för utbildningar, föreläsningar, hybridmöten och workshops. Lokalen är noggrant utrustad för att möta kraven på både fysiska och digitala möten, med teknik som möjliggör en sömlös upplevelse för samtliga deltagare.\u003c/div\u003e\u003cdiv\u003e\u003cbr\u003e\u003c/div\u003e\u003cdiv\u003eHär finns två 75-tums TV-skärmar, två kameror, portabla mikrofoner, analog whiteboard.. Lokalen kan enkelt anpassas efter era behov, oavsett om ni önskar biosittning för upp till 45 personer, styrelsesittning för 16 eller en annan möblering.\u003c/div\u003e\u003cdiv\u003e\u003cbr\u003e\u003c/div\u003e\u003cdiv\u003eKungsgatan är en del av Hotel Kung Carl – ett av Stockholms mest anrika hotell – vilket ger mötet en unik och inspirerande inramning. I den anslutande foajén finns möjlighet till pauser och samtal i en avskild miljö.\u003c/div\u003e"},"targetLocale": "sv","targetContent": null};
+
+//]]>
+</script><div data-react-class="VenueProfileTranslatedDescription" data-component-id="gDEwCJZeQbdUVw"><div><div id="venue-description" class="_4vF6TiWnjXK99WGJZlox5O" style="max-height:156px" data-testid="collapsible-container"><div><div class="_3qG44foTdKdmKX7LBjbUZz"><div>Kungsgatan är en rymlig och ljus konferenslokal med stora fönster mot den välkända Kungsgatan – en central och representativ miljö för utbildningar, föreläsningar, hybridmöten och workshops. Lokalen är noggrant utrustad för att möta kraven på både fysiska och digitala möten, med teknik som möjliggör en sömlös upplevelse för samtliga deltagare.</div><div><br></div><div>Här finns två 75-tums TV-skärmar, två kameror, portabla mikrofoner, analog whiteboard.. Lokalen kan enkelt anpassas efter era behov, oavsett om ni önskar biosittning för upp till 45 personer, styrelsesittning för 16 eller en annan möblering.</div><div><br></div><div>Kungsgatan är en del av Hotel Kung Carl – ett av Stockholms mest anrika hotell – vilket ger mötet en unik och inspirerande inramning. I den anslutande foajén finns möjlighet till pauser och samtal i en avskild miljö.</div></div></div><div class="_6Px1N8v9kHxwlB2byh3OHR"><button class="QOWy1nHRj8y4HLntn6BbX" aria-expanded="false" aria-controls="venue-description">Visa mer</button></div></div></div></div>
+</div>
+<div class="b-venue-content-section__pricing">
+<script>
+//<![CDATA[
+window.Venuu.REACT_PROPS = window.Venuu.REACT_PROPS || {};
+window.Venuu.REACT_PROPS["VenueProfilePricingSection:hhfT7FeTTDZz_Q"] = {"packageServices": [{"id":31,"name":"Lokalhyra","ordinal":1},{"id":7,"name":"Frukost","ordinal":2},{"id":26,"name":"Lunch (buffé)","ordinal":3},{"id":8,"name":"Lunch (serverad)","ordinal":4},{"id":9,"name":"Middag","ordinal":5},{"id":1,"name":"1 x fika","ordinal":6},{"id":2,"name":"2 x fika","ordinal":7},{"id":23,"name":"3 x fika","ordinal":8},{"id":24,"name":"4 x fika","ordinal":9},{"id":3,"name":"Kontinuerlig kaffeservering","ordinal":10},{"id":25,"name":"Vatten","ordinal":11},{"id":5,"name":"Förfriskningar","ordinal":12},{"id":6,"name":"Frukt","ordinal":13},{"id":4,"name":"Snacks","ordinal":14},{"id":22,"name":"Projektor / TV-skärm","ordinal":15},{"id":12,"name":"Blädderblock / whiteboard","ordinal":16},{"id":15,"name":"Anteckningsmaterial","ordinal":17},{"id":30,"name":"Trådlöst internet","ordinal":18},{"id":29,"name":"Fast internet","ordinal":19},{"id":16,"name":"Dator","ordinal":20},{"id":18,"name":"Ljudanläggning","ordinal":21},{"id":17,"name":"Mikrofon","ordinal":22},{"id":27,"name":"Garderob","ordinal":23},{"id":28,"name":"Upplevelse / aktivitet","ordinal":24},{"id":21,"name":"Bastu","ordinal":25},{"id":34,"name":"Badhandduk","ordinal":26},{"id":19,"name":"Personal","ordinal":27},{"id":33,"name":"Evenemangsvärd","ordinal":28},{"id":20,"name":"Övernattning","ordinal":29},{"id":32,"name":"Städning","ordinal":30}],"venuePackages": [{"id":"9c747538-461b-4be6-9170-a086025fad88","name":"Lokalhyra","availability":"","venueIds":[33300,33299,33302,33312,33400],"capacity":{"max":null,"min":null},"duration":{"max":null,"min":null},"description":{"__html":"\u003cdiv\u003e\u003cb\u003eIngår:\u003c/b\u003e\u003c/div\u003e\u003cdiv\u003eLokalhyra\u003c/div\u003e\u003cdiv\u003e\u003cbr\u003e\u003c/div\u003e\u003cdiv\u003e\u003cb\u003eTillval:\u003c/b\u003e\u003c/div\u003e\u003cdiv\u003eKonferenspaket\u003c/div\u003e"},"pricing":{"locale":"sv","additionalRentPerHour":null,"cleaningFee":null,"genericFixed":null,"perPerson":null,"rentFixed":6500.0,"rentPerHour":null,"salesGuarantee":null,"salesGuaranteePerHour":null,"vatIncluded":false},"position":4935,"type":"VENUE_PACKAGE","visibilityState":"published","category":"hour_based","serviceIds":[31,22,30,19]}],"meetingPackages": [{"id":"a369c3d6-8285-4f19-8bf0-ea96e7a25b70","name":"Mötespaket","availability":"","venueIds":[33312,33300,33301,33400],"capacity":{"max":null,"min":null},"duration":{"max":null,"min":null},"description":{"__html":"\u003cdiv\u003e\u003cb\u003eIngår:\u003c/b\u003e\u003c/div\u003e\u003cul\u003e\u003cli\u003eFörmiddagskaffe\u003c/li\u003e\u003cli\u003eLunch\u003c/li\u003e\u003cli\u003eEftermiddagskaffe\u003c/li\u003e\u003c/ul\u003e\u003cdiv\u003e\u003cbr\u003e\u003c/div\u003e\u003cdiv\u003e\u003cb\u003eMer information:\u003c/b\u003e\u003c/div\u003e\u003cul\u003e\u003cli\u003eLokalhyra tillkommer\u003c/li\u003e\u003c/ul\u003e"},"pricing":{"locale":"sv","additionalRentPerHour":null,"cleaningFee":null,"genericFixed":null,"perPerson":595.0,"rentFixed":null,"rentPerHour":null,"salesGuarantee":null,"salesGuaranteePerHour":null,"vatIncluded":false},"position":2273,"type":"MEETING_PACKAGE","visibilityState":"published","category":"whole_day","serviceIds":[8,2,25,4,22,12,15,30]}],"celebrationPackages": [],"experiencePackages": [],"basicPricingFrom": {"rentPerDay":null,"rentPerHour":null,"rentPerPerson":{"currency":"sv","amount":537},"salesGuarantee":null},"pricingDetails": null,"cancellationPolicy": null};
+
+//]]>
+</script><div data-react-class="VenueProfilePricingSection" data-component-id="hhfT7FeTTDZz_Q"><h2 class="_6iifEcTu0bxOFKcvFGuzXW">Prissättning</h2><div class="_7m2uwvAbyPbgOxRpiBhHXt"><div><div><div id="accordion-header-_hhfT7FeTTDZz_QR_m_" tabindex="0" role="tab" aria-expanded="false" aria-controls="accordion-segment-_hhfT7FeTTDZz_QR_m_" class="_1ZHYIS5kVXMZezmoG4oht7"><div class="_47JxntDXtAGbnwDvLUootA"><div class="_4Zgtrfw5K4UrbhR0B7p0aF"><div class="_42AuVtDKlkM7fwyOmAHRDR"><i aria-hidden="true" class="fa-kit fa-venue-package fa-lg fa-fw"></i></div><h3 class="_1PZ3J1qh2GF2x2Vi4h5da5"><span class="_48PAcP14eCOUJXRljiV6WC">Lokalhyra</span><span class="_60EjVQEtHMT69dE8AGKx2M">(<!-- -->1 st.<!-- -->)</span></h3></div><div class="_1ny1LRfYxpUWk5Xz2fewaW"><div class="_1mnmBKa4iCkc2Wcf7bEvxs">från 6 500 kr</div><div><div class="_496uo4E5oVYkDEnJHcXxLw">Visa<!-- --> <i aria-hidden="true" class="fa-solid fa-chevron-down"></i></div></div></div></div></div><section class="_1JfIfaTl2a3O4PrAN6nOdU _19TRXciNcNmljTDrcvKAId" hidden="" id="accordion-segment-_hhfT7FeTTDZz_QR_m_" aria-labelledby="accordion-header-_hhfT7FeTTDZz_QR_m_"></section></div></div><div><div><div id="accordion-header-_hhfT7FeTTDZz_QR_16_" tabindex="0" role="tab" aria-expanded="false" aria-controls="accordion-segment-_hhfT7FeTTDZz_QR_16_" class="_1ZHYIS5kVXMZezmoG4oht7"><div class="_47JxntDXtAGbnwDvLUootA"><div class="_4Zgtrfw5K4UrbhR0B7p0aF"><div class="_42AuVtDKlkM7fwyOmAHRDR"><i aria-hidden="true" class="fa-light fa-mug-hot fa-lg fa-fw"></i></div><h3 class="_1PZ3J1qh2GF2x2Vi4h5da5"><span class="_48PAcP14eCOUJXRljiV6WC">Konferenspaket</span><span class="_60EjVQEtHMT69dE8AGKx2M">(<!-- -->1 st.<!-- -->)</span></h3></div><div class="_1ny1LRfYxpUWk5Xz2fewaW"><div class="_1mnmBKa4iCkc2Wcf7bEvxs">från 595 kr / person</div><div><div class="_496uo4E5oVYkDEnJHcXxLw">Visa<!-- --> <i aria-hidden="true" class="fa-solid fa-chevron-down"></i></div></div></div></div></div><section class="_1JfIfaTl2a3O4PrAN6nOdU _19TRXciNcNmljTDrcvKAId" hidden="" id="accordion-segment-_hhfT7FeTTDZz_QR_16_" aria-labelledby="accordion-header-_hhfT7FeTTDZz_QR_16_"></section></div></div></div></div>
+</div>
+<div class="b-venue-content-section__cta-section">
+<script>
+//<![CDATA[
+window.Venuu.REACT_PROPS = window.Venuu.REACT_PROPS || {};
+window.Venuu.REACT_PROPS["VenueProfileCTASection:jeGUrS_1YFTL1A"] = {"type": "TOP","venue": "Kung Carl / Kungsgatan","venueId": 33400};
+
+//]]>
+</script><div data-react-class="VenueProfileCTASection" data-component-id="jeGUrS_1YFTL1A"><div class="_1gwZjynJ8vlgckx3sGzuUR"><p class="_4O7n6oOwf7e00bFBwNUI6e">Vill du ha mer information eller en offert?</p><div class="_7unm8xIO3tPxrmGCk5gWao"><button class="_485Dcm3kNpPR3JIACbtegr">Kontakta</button><div><button type="button" class="_45JaVY1ZZMyiYsqdAzAQQl _7BmVlL3ohrOKBmUlDLzTEY _6SFG2DimIIV1EmmNExBRT7" tabindex="0"><i aria-hidden="true" class="fa-regular fa-heart _5cKCjQLsw1bEcRG8DpqOq6 _7ugjYXXXoAh98lbc5C9V6d"></i>Lägg till i minneslistan</button></div></div></div></div>
+</div>
+<div class="b-venue-content-section__capacity">
+<div class="b-venue-capacity">
+<h2 class="b-venue-capacity__title">Kapacitet</h2>
+<div class="b-venue-capacity__items">
+<div class="b-capacity-item">
+<img class="b-capacity-item__image" alt="Kapacitet stående" src="https://assets.venuu.se/assets/v3/seating/seating-standing@2x-59f7e6e0.png" width="28" height="28" />
+<div class="b-capacity-item__title">
+45
+</div>
+<div class="b-capacity-item__description">Stående</div>
+</div>
+
+<div class="b-venue-capacity__items-divider"></div>
+<div class="b-capacity-item">
+<img class="b-capacity-item__image" alt="Kapacitet sittande" src="https://assets.venuu.se/assets/v3/seating/seating-sitting@2x-eec38dc6.png" width="28" height="28" />
+<div class="b-capacity-item__title">
+45
+</div>
+<div class="b-capacity-item__description">Sittande</div>
+</div>
+
+<div class="b-venue-capacity__items-divider"></div>
+<div class="b-capacity-item">
+<img class="b-capacity-item__image" alt="Kapacitet i klassrumsformat" src="https://assets.venuu.se/assets/v3/seating/seating-classroom@2x-fbd018cd.png" width="28" height="28" />
+<div class="b-capacity-item__title">
+30
+</div>
+<div class="b-capacity-item__description">Klassrum</div>
+</div>
+
+<div class="b-venue-capacity__items-divider"></div>
+<div class="b-capacity-item">
+<img class="b-capacity-item__image" alt="Kapacitet i teaterform" src="https://assets.venuu.se/assets/v3/seating/seating-theater@2x-cd817198.png" width="28" height="28" />
+<div class="b-capacity-item__title">
+45
+</div>
+<div class="b-capacity-item__description">Teater</div>
+</div>
+
+<div class="b-venue-capacity__items-divider"></div>
+<div class="b-capacity-item">
+<img class="b-capacity-item__image" alt="Kapacitet med bankettbord" src="https://assets.venuu.se/assets/v3/seating/seating-banquet@2x-7f717fa0.png" width="28" height="28" />
+<div class="b-capacity-item__title">
+28
+</div>
+<div class="b-capacity-item__description">Bankett</div>
+</div>
+
+<div class="b-venue-capacity__items-divider"></div>
+<div class="b-capacity-item">
+<img class="b-capacity-item__image" alt="Kapacitet med konferensbord" src="https://assets.venuu.se/assets/v3/seating/seating-conference@2x-1608912c.png" width="28" height="28" />
+<div class="b-capacity-item__title">
+16
+</div>
+<div class="b-capacity-item__description">Styrelse</div>
+</div>
+
+<div class="b-venue-capacity__items-divider"></div>
+<div class="b-capacity-item">
+<img class="b-capacity-item__image" alt="Kapacitet i U-form" src="https://assets.venuu.se/assets/v3/seating/seating-u-shape@2x-8c79efce.png" width="28" height="28" />
+<div class="b-capacity-item__title">
+20
+</div>
+<div class="b-capacity-item__description">U-form</div>
+</div>
+
+<div class="b-venue-capacity__items-divider"></div>
+<div class="b-capacity-item">
+<img class="b-capacity-item__image" alt="Lokalens golvyta" src="https://assets.venuu.se/assets/v3/seating/floor-area@2x-5d398d85.png" width="28" height="28" />
+<div class="b-capacity-item__title">
+47
+m<sup>2</sup>
+</div>
+<div class="b-capacity-item__description">Golvyta</div>
+</div>
+
+</div>
+</div>
+</div>
+<div class="b-venue-content-section__location">
+<script>
+//<![CDATA[
+window.Venuu.REACT_PROPS = window.Venuu.REACT_PROPS || {};
+window.Venuu.REACT_PROPS["VenueProfileLocation:pt6cmqJGursCPg"] = {"coordinates": {"latitude":59.3363,"longitude":18.0717},"address": "Birger Jarlsgatan 21a","postcode": "111 45","city": "Stockholm"};
+
+//]]>
+</script><div data-react-class="VenueProfileLocation" data-component-id="pt6cmqJGursCPg"><div><h2 class="rjiFy0dXpfYbBIMbB8wMT">Plats</h2><div class="_5oBlXQiCrf6Q9yoHblY6IP"></div><div class="_35QQ1kD0VgGUMqncQh3JJ7" itemProp="address" itemScope="" itemType="http://schema.org/PostalAddress"><span itemProp="streetAddress">Birger Jarlsgatan 21a</span>, <span itemProp="postalCode">111 45</span> <span itemProp="addressLocality">Stockholm</span></div></div></div>
+</div>
+<div class="b-venue-content-section__detailed-information">
+<script>
+//<![CDATA[
+window.Venuu.REACT_PROPS = window.Venuu.REACT_PROPS || {};
+window.Venuu.REACT_PROPS["VenueProfileServicesAndFacilities:25R6iJEUkHELDg"] = {"categories": [{"categoryI18nKey":"food_and_drinks","categoryName":"Mat och dryck","servicesInSite":[{"id":1,"name":"Mat via lokalen"},{"id":3,"name":"Utskänkningstillstånd"},{"id":44,"name":"Fika"}],"otherServices":[]},{"categoryI18nKey":"technology","categoryName":"Teknik","servicesInSite":[{"id":10,"name":"Ljudsystem"},{"id":61,"name":"Projektor / Skärm"},{"id":6,"name":"Wi-Fi"},{"id":54,"name":"Utrustning för videokonferens"},{"id":59,"name":"Printer"}],"otherServices":[]},{"categoryI18nKey":"venue_includes","categoryName":"I lokalen","servicesInSite":[{"id":69,"name":"Exklusiv tillgång"},{"id":57,"name":"Tillgänglighetsanpassad"},{"id":19,"name":"Övernattningsmöjlighet"}],"otherServices":[]},{"categoryI18nKey":"equipment","categoryName":"Utrustning","servicesInSite":[{"id":64,"name":"Möbler"},{"id":48,"name":"Servis"},{"id":35,"name":"Whiteboard / Blädderblock"},{"id":53,"name":"Anteckningsmaterial"}],"otherServices":[]}],"eventTypes": [{"id":31,"name":"Fest","available":false},{"id":33,"name":"Bröllop","available":false},{"id":37,"name":"Middag / Lunch","available":false},{"id":41,"name":"Möte","available":true},{"id":42,"name":"Konferens","available":true},{"id":60,"name":"Julbord / Julfest","available":false},{"id":61,"name":"Företagsevent","available":true},{"id":63,"name":"Företagsfest","available":false},{"id":65,"name":"Team building / Kick Off","available":true}],"venueTypes": [{"id":2,"name":"Anpassningsbar lokal"},{"id":61,"name":"Konferenslokal"},{"id":69,"name":"Konferenscenter"}],"activities": [],"additionalServiceCategoryDescription": null,"additionalActivities": null};
+
+//]]>
+</script><div data-react-class="VenueProfileServicesAndFacilities" data-component-id="25R6iJEUkHELDg"><div id="services-and-facilities" class="_4vF6TiWnjXK99WGJZlox5O" style="max-height:312px" data-testid="collapsible-container"><div><h2 class="_14Nh6iaTqedTaSWYRjCC2v">Tjänster och faciliteter</h2><div class="_6pgiKzPylX1sIiYYxVK49l"><div class="_6QqbLW65gAbAzHjro67Bf2"><h3 class="_6zXXLcWqTqKPi3EBKefBzr"><i aria-hidden="true" class="fa-kit fa-fork-and-glass fa-fw _7lg2pHkL11JfXM6LJhJqRI"></i>Mat och dryck</h3><ul><li class="_1H9Antp2U8t6TCzuXp47mQ"><span><i aria-hidden="true" class="fa-regular fa-check fa-fw _4rDy20sW77hWUCBll7d47f"></i></span>Mat via lokalen</li><li class="_1H9Antp2U8t6TCzuXp47mQ"><span><i aria-hidden="true" class="fa-regular fa-check fa-fw _4rDy20sW77hWUCBll7d47f"></i></span>Utskänkningstillstånd</li><li class="_1H9Antp2U8t6TCzuXp47mQ"><span><i aria-hidden="true" class="fa-regular fa-check fa-fw _4rDy20sW77hWUCBll7d47f"></i></span>Fika</li></ul></div><div class="_6QqbLW65gAbAzHjro67Bf2"><h3 class="_6zXXLcWqTqKPi3EBKefBzr"><i aria-hidden="true" class="fa-light fa-microphone-stand fa-fw _7lg2pHkL11JfXM6LJhJqRI"></i>Teknik</h3><ul><li class="_1H9Antp2U8t6TCzuXp47mQ"><span><i aria-hidden="true" class="fa-regular fa-check fa-fw _4rDy20sW77hWUCBll7d47f"></i></span>Ljudsystem</li><li class="_1H9Antp2U8t6TCzuXp47mQ"><span><i aria-hidden="true" class="fa-regular fa-check fa-fw _4rDy20sW77hWUCBll7d47f"></i></span>Projektor / Skärm</li><li class="_1H9Antp2U8t6TCzuXp47mQ"><span><i aria-hidden="true" class="fa-regular fa-check fa-fw _4rDy20sW77hWUCBll7d47f"></i></span>Wi-Fi</li><li class="_1H9Antp2U8t6TCzuXp47mQ"><span><i aria-hidden="true" class="fa-regular fa-check fa-fw _4rDy20sW77hWUCBll7d47f"></i></span>Utrustning för videokonferens</li><li class="_1H9Antp2U8t6TCzuXp47mQ"><span><i aria-hidden="true" class="fa-regular fa-check fa-fw _4rDy20sW77hWUCBll7d47f"></i></span>Printer</li></ul></div><div class="_6QqbLW65gAbAzHjro67Bf2"><h3 class="_6zXXLcWqTqKPi3EBKefBzr"><i aria-hidden="true" class="fa-light fa-shapes fa-fw _7lg2pHkL11JfXM6LJhJqRI"></i>I lokalen</h3><ul><li class="_1H9Antp2U8t6TCzuXp47mQ"><span><i aria-hidden="true" class="fa-regular fa-check fa-fw _4rDy20sW77hWUCBll7d47f"></i></span>Exklusiv tillgång</li><li class="_1H9Antp2U8t6TCzuXp47mQ"><span><i aria-hidden="true" class="fa-regular fa-check fa-fw _4rDy20sW77hWUCBll7d47f"></i></span>Tillgänglighetsanpassad</li><li class="_1H9Antp2U8t6TCzuXp47mQ"><span><i aria-hidden="true" class="fa-regular fa-check fa-fw _4rDy20sW77hWUCBll7d47f"></i></span>Övernattningsmöjlighet</li></ul></div><div class="_6QqbLW65gAbAzHjro67Bf2"><h3 class="_6zXXLcWqTqKPi3EBKefBzr"><i aria-hidden="true" class="fa-light fa-chalkboard fa-fw _7lg2pHkL11JfXM6LJhJqRI"></i>Utrustning</h3><ul><li class="_1H9Antp2U8t6TCzuXp47mQ"><span><i aria-hidden="true" class="fa-regular fa-check fa-fw _4rDy20sW77hWUCBll7d47f"></i></span>Möbler</li><li class="_1H9Antp2U8t6TCzuXp47mQ"><span><i aria-hidden="true" class="fa-regular fa-check fa-fw _4rDy20sW77hWUCBll7d47f"></i></span>Servis</li><li class="_1H9Antp2U8t6TCzuXp47mQ"><span><i aria-hidden="true" class="fa-regular fa-check fa-fw _4rDy20sW77hWUCBll7d47f"></i></span>Whiteboard / Blädderblock</li><li class="_1H9Antp2U8t6TCzuXp47mQ"><span><i aria-hidden="true" class="fa-regular fa-check fa-fw _4rDy20sW77hWUCBll7d47f"></i></span>Anteckningsmaterial</li></ul></div><div class="_6QqbLW65gAbAzHjro67Bf2"><h3 class="_6zXXLcWqTqKPi3EBKefBzr"><i aria-hidden="true" class="fa-light fa-tags fa-fw _7lg2pHkL11JfXM6LJhJqRI"></i>Evenemang</h3><ul><li class="_1KKHDjSHTvyPhoEkSXsQoc _1H9Antp2U8t6TCzuXp47mQ"><span><i aria-hidden="true" class="fa-solid fa- fa-fw _4rDy20sW77hWUCBll7d47f"></i></span>Fest</li><li class="_1KKHDjSHTvyPhoEkSXsQoc _1H9Antp2U8t6TCzuXp47mQ"><span><i aria-hidden="true" class="fa-solid fa- fa-fw _4rDy20sW77hWUCBll7d47f"></i></span>Bröllop</li><li class="_1KKHDjSHTvyPhoEkSXsQoc _1H9Antp2U8t6TCzuXp47mQ"><span><i aria-hidden="true" class="fa-solid fa- fa-fw _4rDy20sW77hWUCBll7d47f"></i></span>Middag / Lunch</li><li class="_1H9Antp2U8t6TCzuXp47mQ"><span><i aria-hidden="true" class="fa-regular fa-check fa-fw _4rDy20sW77hWUCBll7d47f"></i></span>Möte</li><li class="_1H9Antp2U8t6TCzuXp47mQ"><span><i aria-hidden="true" class="fa-regular fa-check fa-fw _4rDy20sW77hWUCBll7d47f"></i></span>Konferens</li><li class="_1KKHDjSHTvyPhoEkSXsQoc _1H9Antp2U8t6TCzuXp47mQ"><span><i aria-hidden="true" class="fa-solid fa- fa-fw _4rDy20sW77hWUCBll7d47f"></i></span>Julbord / Julfest</li><li class="_1H9Antp2U8t6TCzuXp47mQ"><span><i aria-hidden="true" class="fa-regular fa-check fa-fw _4rDy20sW77hWUCBll7d47f"></i></span>Företagsevent</li><li class="_1KKHDjSHTvyPhoEkSXsQoc _1H9Antp2U8t6TCzuXp47mQ"><span><i aria-hidden="true" class="fa-solid fa- fa-fw _4rDy20sW77hWUCBll7d47f"></i></span>Företagsfest</li><li class="_1H9Antp2U8t6TCzuXp47mQ"><span><i aria-hidden="true" class="fa-regular fa-check fa-fw _4rDy20sW77hWUCBll7d47f"></i></span>Team building / Kick Off</li></ul></div><div class="_6QqbLW65gAbAzHjro67Bf2"><h3 class="_6zXXLcWqTqKPi3EBKefBzr"><i aria-hidden="true" class="fa-light fa-house-building fa-fw _7lg2pHkL11JfXM6LJhJqRI"></i>Lokal</h3><ul><li class="_1H9Antp2U8t6TCzuXp47mQ"><span><i aria-hidden="true" class="fa-regular fa-check fa-fw _4rDy20sW77hWUCBll7d47f"></i></span>Anpassningsbar lokal</li><li class="_1H9Antp2U8t6TCzuXp47mQ"><span><i aria-hidden="true" class="fa-regular fa-check fa-fw _4rDy20sW77hWUCBll7d47f"></i></span>Konferenslokal</li><li class="_1H9Antp2U8t6TCzuXp47mQ"><span><i aria-hidden="true" class="fa-regular fa-check fa-fw _4rDy20sW77hWUCBll7d47f"></i></span>Konferenscenter</li></ul></div></div></div><div class="_6Px1N8v9kHxwlB2byh3OHR"><button class="QOWy1nHRj8y4HLntn6BbX" aria-expanded="false" aria-controls="services-and-facilities">Visa mer</button></div></div></div>
+</div>
+<div class="b-venue-content-section__virtual-tour">
+</div>
+<div class="b-venue-content-section__video">
+</div>
+<div class="b-venue-content-section__reviews">
+<script>
+//<![CDATA[
+window.Venuu.REACT_PROPS = window.Venuu.REACT_PROPS || {};
+window.Venuu.REACT_PROPS["VenueProfileReviewList:aKOARrknwoQO-g"] = {"reviewable": {"venue_id":33400,"reviews_average":4.0,"reviews":[{"approval_status":"approved","id":9279,"content":"","name":"Tina Thoned","created_at":"2025-06-18T08:04:27.000+02:00","rating":4,"response":null}]},"allowedToManageReviews": false};
+
+//]]>
+</script><div data-react-class="VenueProfileReviewList" data-component-id="aKOARrknwoQO-g"><div id="reviews"><div itemProp="aggregateRating" itemScope="" itemType="http://schema.org/AggregateRating"><div class="_3A2LjTJJ6fK6FuqPK3F6Tu"><h2>Recensioner</h2><div class="_5J5IA53RtDnuMNuiRG6Lvf" data-testid="venue-profile-rating"><div class="_46q8HwtQfD87RyPU9xNvBt b-profile-card__rating" data-testid="rating"><i aria-label="full star" aria-hidden="false" class="fa-solid fa-star _1s9YcpgNcWxZgJcJ0JZRXc b-profile-card__rating-star"></i><i aria-label="full star" aria-hidden="false" class="fa-solid fa-star _1s9YcpgNcWxZgJcJ0JZRXc b-profile-card__rating-star"></i><i aria-label="full star" aria-hidden="false" class="fa-solid fa-star _1s9YcpgNcWxZgJcJ0JZRXc b-profile-card__rating-star"></i><i aria-label="full star" aria-hidden="false" class="fa-solid fa-star _1s9YcpgNcWxZgJcJ0JZRXc b-profile-card__rating-star"></i><i aria-label="empty star" aria-hidden="false" class="fa-regular fa-star _49HfhYco5wjubqS2zpxLII b-profile-card__rating-star b-profile-card__rating-empty-star"></i></div></div></div><div class="_7AuytbN5UTqyc7YInbj0Rp"><span>Recensioner sammanlagt:<!-- --> <strong itemProp="reviewCount">1</strong>,</span> <span>Medelvärde:<!-- --> <strong itemProp="ratingValue">4.00</strong></span></div></div><div id="venue-review-list"><div class="_4MdB4sltUYh1Yvu9SVeVJb" itemProp="review" itemScope="" itemType="http://schema.org/Review" data-testid="venue-review-item"><div class="_6ssBtY1gxmxYtm7JR7g9ER"><span class="_1EEaekcVxEadhq2wkPKzOa" itemProp="reviewRating" itemScope="" itemType="http://schema.org/Rating"><meta itemProp="ratingValue" content="4"/><div class="_46q8HwtQfD87RyPU9xNvBt b-profile-card__rating" data-testid="rating"><i aria-label="full star" aria-hidden="false" class="fa-solid fa-star _1s9YcpgNcWxZgJcJ0JZRXc b-profile-card__rating-star"></i><i aria-label="full star" aria-hidden="false" class="fa-solid fa-star _1s9YcpgNcWxZgJcJ0JZRXc b-profile-card__rating-star"></i><i aria-label="full star" aria-hidden="false" class="fa-solid fa-star _1s9YcpgNcWxZgJcJ0JZRXc b-profile-card__rating-star"></i><i aria-label="full star" aria-hidden="false" class="fa-solid fa-star _1s9YcpgNcWxZgJcJ0JZRXc b-profile-card__rating-star"></i><i aria-label="empty star" aria-hidden="false" class="fa-regular fa-star _49HfhYco5wjubqS2zpxLII b-profile-card__rating-star b-profile-card__rating-empty-star"></i></div></span><span class="_1faIOhRebP5TPVWu2eNLrv" itemProp="author">Tina Thoned</span><span class="_4b5xgLmL3nmWGTXtzNq9mM">2025-06-18</span></div><div id="venue-review-9279" class="_4vF6TiWnjXK99WGJZlox5O" style="max-height:104px" data-testid="collapsible-container"><div><div class="_1Wnpwz3Dd1jRWLekX5cXVX" itemProp="reviewBody"></div></div><div class="_6Px1N8v9kHxwlB2byh3OHR"><button class="QOWy1nHRj8y4HLntn6BbX" aria-expanded="false" aria-controls="venue-review-9279">Visa mer</button></div></div></div></div><div class="_5iCRhJ9HBxb4cI8yyEJWJq"></div></div></div>
+</div>
+<div class="b-venue-content-section__cta-section">
+<script>
+//<![CDATA[
+window.Venuu.REACT_PROPS = window.Venuu.REACT_PROPS || {};
+window.Venuu.REACT_PROPS["VenueProfileCTASection:p_CHHVCN3BUH0Q"] = {"type": "BOTTOM","venue": "Kung Carl / Kungsgatan","venueId": 33400};
+
+//]]>
+</script><div data-react-class="VenueProfileCTASection" data-component-id="p_CHHVCN3BUH0Q"><div class="_1gwZjynJ8vlgckx3sGzuUR _72w5cXuTeHl53hqoDfun6o"><p class="_4O7n6oOwf7e00bFBwNUI6e">Är du intresserad av <strong>Kung Carl / Kungsgatan</strong>?</p><div class="_7unm8xIO3tPxrmGCk5gWao"><button class="_485Dcm3kNpPR3JIACbtegr">Kontakta</button><div><button type="button" class="_45JaVY1ZZMyiYsqdAzAQQl _7BmVlL3ohrOKBmUlDLzTEY _6SFG2DimIIV1EmmNExBRT7" tabindex="0"><i aria-hidden="true" class="fa-regular fa-heart _5cKCjQLsw1bEcRG8DpqOq6 _7ugjYXXXoAh98lbc5C9V6d"></i>Lägg till i minneslistan</button></div><button class="bAAJDnVynPUmohsHTot9H">Till toppen av sidan</button></div></div></div>
+</div>
+</div>
+<div class="b-venue-content-section__contact-wrapper">
+<div class="b-venue-content-section__contact">
+<div class="b-venue-contact-box__container" id="new-price-request">
+<div class="b-venue-contact-box__heading">
+Kontakta lokalen
+</div>
+<div class="b-venue-contact-box">
+<script>
+//<![CDATA[
+window.Venuu.REACT_PROPS = window.Venuu.REACT_PROPS || {};
+window.Venuu.REACT_PROPS["VenuePageInquiryFormNew:lLrDAaBIkW6Uew"] = {"inquiryFormFieldsProps": {"csrf":{"param":"authenticity_token","token":"187Q-E92FrNbA6dEMnxdJT3P-Bji6WUhC8R1KmpDlhoR9jIjR4p1GYwVzsTsQAAXj0SUHj2LUw35sxovB8vOpQ"},"eventTypes":[{"id":31,"i18n_key":"party","disabled":true},{"id":33,"i18n_key":"wedding","disabled":true},{"id":37,"i18n_key":"dinner","disabled":true},{"id":41,"i18n_key":"meeting","disabled":false},{"id":42,"i18n_key":"conference","disabled":false},{"id":60,"i18n_key":"christmas_party","disabled":true},{"id":61,"i18n_key":"business_event","disabled":false},{"id":63,"i18n_key":"company_party","disabled":true},{"id":65,"i18n_key":"team_building","disabled":false}],"maxCapacity":45,"prefilledFieldsJson":null,"venueIds":[33400],"openingHours":null},"inquiryFormSubmitButtonProps": {"confirmDuplicateSubmit":false},"inquiryReduxProviderProps": {"hasAvailabilitySource":false,"services":[{"id":31,"name":"Lokalhyra","ordinal":1},{"id":7,"name":"Frukost","ordinal":2},{"id":26,"name":"Lunch (buffé)","ordinal":3},{"id":8,"name":"Lunch (serverad)","ordinal":4},{"id":9,"name":"Middag","ordinal":5},{"id":1,"name":"1 x fika","ordinal":6},{"id":2,"name":"2 x fika","ordinal":7},{"id":23,"name":"3 x fika","ordinal":8},{"id":24,"name":"4 x fika","ordinal":9},{"id":3,"name":"Kontinuerlig kaffeservering","ordinal":10},{"id":25,"name":"Vatten","ordinal":11},{"id":5,"name":"Förfriskningar","ordinal":12},{"id":6,"name":"Frukt","ordinal":13},{"id":4,"name":"Snacks","ordinal":14},{"id":22,"name":"Projektor / TV-skärm","ordinal":15},{"id":12,"name":"Blädderblock / whiteboard","ordinal":16},{"id":15,"name":"Anteckningsmaterial","ordinal":17},{"id":30,"name":"Trådlöst internet","ordinal":18},{"id":29,"name":"Fast internet","ordinal":19},{"id":16,"name":"Dator","ordinal":20},{"id":18,"name":"Ljudanläggning","ordinal":21},{"id":17,"name":"Mikrofon","ordinal":22},{"id":27,"name":"Garderob","ordinal":23},{"id":28,"name":"Upplevelse / aktivitet","ordinal":24},{"id":21,"name":"Bastu","ordinal":25},{"id":34,"name":"Badhandduk","ordinal":26},{"id":19,"name":"Personal","ordinal":27},{"id":33,"name":"Evenemangsvärd","ordinal":28},{"id":20,"name":"Övernattning","ordinal":29},{"id":32,"name":"Städning","ordinal":30}],"bookingRequestEnabled":false,"isMobile":false},"packages": {"celebrationPackages":[],"experiencePackages":[],"meetingPackages":[{"id":"a369c3d6-8285-4f19-8bf0-ea96e7a25b70","name":"Mötespaket","availability":"","venueIds":[33312,33300,33301,33400],"capacity":{"max":null,"min":null},"duration":{"max":null,"min":null},"description":{"__html":"\u003cdiv\u003e\u003cb\u003eIngår:\u003c/b\u003e\u003c/div\u003e\u003cul\u003e\u003cli\u003eFörmiddagskaffe\u003c/li\u003e\u003cli\u003eLunch\u003c/li\u003e\u003cli\u003eEftermiddagskaffe\u003c/li\u003e\u003c/ul\u003e\u003cdiv\u003e\u003cbr\u003e\u003c/div\u003e\u003cdiv\u003e\u003cb\u003eMer information:\u003c/b\u003e\u003c/div\u003e\u003cul\u003e\u003cli\u003eLokalhyra tillkommer\u003c/li\u003e\u003c/ul\u003e"},"pricing":{"locale":"sv","additionalRentPerHour":null,"cleaningFee":null,"genericFixed":null,"perPerson":595.0,"rentFixed":null,"rentPerHour":null,"salesGuarantee":null,"salesGuaranteePerHour":null,"vatIncluded":false},"position":2273,"type":"MEETING_PACKAGE","visibilityState":"published","category":"whole_day","serviceIds":[8,2,25,4,22,12,15,30]}],"venuePackages":[{"id":"9c747538-461b-4be6-9170-a086025fad88","name":"Lokalhyra","availability":"","venueIds":[33300,33299,33302,33312,33400],"capacity":{"max":null,"min":null},"duration":{"max":null,"min":null},"description":{"__html":"\u003cdiv\u003e\u003cb\u003eIngår:\u003c/b\u003e\u003c/div\u003e\u003cdiv\u003eLokalhyra\u003c/div\u003e\u003cdiv\u003e\u003cbr\u003e\u003c/div\u003e\u003cdiv\u003e\u003cb\u003eTillval:\u003c/b\u003e\u003c/div\u003e\u003cdiv\u003eKonferenspaket\u003c/div\u003e"},"pricing":{"locale":"sv","additionalRentPerHour":null,"cleaningFee":null,"genericFixed":null,"perPerson":null,"rentFixed":6500.0,"rentPerHour":null,"salesGuarantee":null,"salesGuaranteePerHour":null,"vatIncluded":false},"position":4935,"type":"VENUE_PACKAGE","visibilityState":"published","category":"hour_based","serviceIds":[31,22,30,19]}]},"profileAnnouncementListProps": {"profileAnnouncements":[]},"reservations": [],"viewPhoneNumberLinkProps": null};
+
+//]]>
+</script><div data-react-class="VenuePageInquiryFormNew" data-component-id="lLrDAaBIkW6Uew"><form id="price-request-form" noValidate="" action="/price_requests?venue_ids%5B%5D=33400" method="POST"><input type="hidden" name="authenticity_token" value="187Q-E92FrNbA6dEMnxdJT3P-Bji6WUhC8R1KmpDlhoR9jIjR4p1GYwVzsTsQAAXj0SUHj2LUw35sxovB8vOpQ"/><div data-testid="venue-page-inquiry-form" class="_1qtZBxt3jDhxTgIXg67Ikl"><div><div><div><div><span class="_1qf2vuelOPmz9a4WfZj6yj">Välj datum</span><div class="b-availability-calendar"><div class=" date-picker" style="box-sizing:border-box"><div class="dp-header"><div class="dp-nav-table"><div class="dp-row"><div tabindex="1" role="link" class="dp-prev-nav dp-nav-cell dp-cell">‹</div><div tabindex="1" role="link" class="dp-nav-view dp-cell" colSpan="5">december 2026</div><div tabindex="1" role="link" class="dp-next-nav dp-nav-cell dp-cell">›</div></div></div></div><div class="dp-body" style="flex:1"><div class="dp-table dp-month-view"><div class="dp-row dp-week-day-names"><div class="dp-cell dp-week-day-name">mån</div><div class="dp-cell dp-week-day-name">tis</div><div class="dp-cell dp-week-day-name">ons</div><div class="dp-cell dp-week-day-name">tors</div><div class="dp-cell dp-week-day-name">fre</div><div class="dp-cell dp-week-day-name">lör</div><div class="dp-cell dp-week-day-name">sön</div></div><div class="dp-week dp-row"><div role="link" tabindex="1" class="dp-cell dp-day dp-prev dp-disabled dp-before-min">30</div><div role="link" tabindex="1" class="dp-cell dp-day dp-current is-unknown">1</div><div role="link" tabindex="1" class="dp-cell dp-day is-unknown">2</div><div role="link" tabindex="1" class="dp-cell dp-day is-unknown">3</div><div role="link" tabindex="1" class="dp-cell dp-day is-unknown">4</div><div role="link" tabindex="1" class="dp-cell dp-day is-unknown">5</div><div role="link" tabindex="1" class="dp-cell dp-day is-unknown">6</div></div><div class="dp-week dp-row"><div role="link" tabindex="1" class="dp-cell dp-day is-unknown">7</div><div role="link" tabindex="1" class="dp-cell dp-day is-unknown">8</div><div role="link" tabindex="1" class="dp-cell dp-day is-unknown">9</div><div role="link" tabindex="1" class="dp-cell dp-day is-unknown">10</div><div role="link" tabindex="1" class="dp-cell dp-day is-unknown">11</div><div role="link" tabindex="1" class="dp-cell dp-day is-unknown">12</div><div role="link" tabindex="1" class="dp-cell dp-day is-unknown">13</div></div><div class="dp-week dp-row"><div role="link" tabindex="1" class="dp-cell dp-day is-unknown">14</div><div role="link" tabindex="1" class="dp-cell dp-day is-unknown">15</div><div role="link" tabindex="1" class="dp-cell dp-day is-unknown">16</div><div role="link" tabindex="1" class="dp-cell dp-day is-unknown">17</div><div role="link" tabindex="1" class="dp-cell dp-day is-unknown">18</div><div role="link" tabindex="1" class="dp-cell dp-day is-unknown">19</div><div role="link" tabindex="1" class="dp-cell dp-day is-unknown">20</div></div><div class="dp-week dp-row"><div role="link" tabindex="1" class="dp-cell dp-day is-unknown">21</div><div role="link" tabindex="1" class="dp-cell dp-day is-unknown">22</div><div role="link" tabindex="1" class="dp-cell dp-day is-unknown">23</div><div role="link" tabindex="1" class="dp-cell dp-day is-unknown">24</div><div role="link" tabindex="1" class="dp-cell dp-day is-unknown">25</div><div role="link" tabindex="1" class="dp-cell dp-day is-unknown">26</div><div role="link" tabindex="1" class="dp-cell dp-day is-unknown">27</div></div><div class="dp-week dp-row"><div role="link" tabindex="1" class="dp-cell dp-day is-unknown">28</div><div role="link" tabindex="1" class="dp-cell dp-day is-unknown">29</div><div role="link" tabindex="1" class="dp-cell dp-day is-unknown">30</div><div role="link" tabindex="1" class="dp-cell dp-day is-unknown">31</div><div role="link" tabindex="1" class="dp-cell dp-day dp-next is-unknown">1</div><div role="link" tabindex="1" class="dp-cell dp-day dp-next is-unknown">2</div><div role="link" tabindex="1" class="dp-cell dp-day dp-next is-unknown">3</div></div><div class="dp-week dp-row"><div role="link" tabindex="1" class="dp-cell dp-day dp-next is-unknown">4</div><div role="link" tabindex="1" class="dp-cell dp-day dp-next is-unknown">5</div><div role="link" tabindex="1" class="dp-cell dp-day dp-next is-unknown">6</div><div role="link" tabindex="1" class="dp-cell dp-day dp-next is-unknown">7</div><div role="link" tabindex="1" class="dp-cell dp-day dp-next is-unknown">8</div><div role="link" tabindex="1" class="dp-cell dp-day dp-next is-unknown">9</div><div role="link" tabindex="1" class="dp-cell dp-day dp-next is-unknown">10</div></div></div></div></div></div><div class="_5wpvXXs0NCC5QCiGdgp3hy"><i aria-hidden="true" class="fa-solid fa-circle-exclamation _2kIgjRzHKHyUWGX6bfkAbl"></i>Tillgänglighet via förfrågan</div></div><section><div class="rLN0y4KWFbuOFvcUVr7e0"><div class="_4OcnWo0qdhZwe3ngzbq5L7" data-error="price_request[event_at]"><div class="aQdXBrYg3JcteiybbwJWj"><div class="_5h6qAIKPqvCq1FiVWM3Kuh"><i aria-hidden="true" class="fa-light fa-calendar-days"></i></div><div class="_1U30Rkxbd3Wja7PWZ9YiYP"><input class="_5vbfh3OcJyj14QyjRuFaRC" placeholder="åååå-mm-dd" aria-label="Datum" id="event-at-input" name="price_request[event_at]" value=""/><label class="_5ICrwMqfJR3CGzlKEyxtHT">Datum</label></div></div><input type="hidden" name="price_request[event_at]" value=""/></div><div class="_6T38insGoSiavgYd34C7eF"><label class="_5Ewkuh6XzpIu2S3BSpetAT uGCjwKNU3CjE9O0vauvsS"><input type="checkbox" name="price_request[other_dates_possible]"/><i aria-hidden="true" class="fa-regular fa-check _5tR5bPdXX15zti8NJ6XYCi uGCjwKNU3CjE9O0vauvsS"></i><span class="_44dQQcOBZEu9hGNoCz7P6I">Andra datum möjliga</span></label></div></div><div class="_1Y8UOuVCKOIhYHiLWyv3HT"><div class="_3wqj8yj0mMyFVXU72DJplV"><div class="_4OcnWo0qdhZwe3ngzbq5L7" data-error="price_request[start_time]"><input type="hidden" name="price_request[start_time]" value=""/><div class="_6vQzbNY4Ebmn8CctplpAgm" tabindex="0" data-name="price_request[start_time]"><div class="_3tknkdUSmBORTIIQKLfKd"><i aria-hidden="true" class="fa-light fa-clock"></i></div><div class="_3N4gBV4WW5VcQ0tvIKVFYE"><label class="_1XDWDTk9cc0FXtVXCuQR7k">Starttid</label></div></div></div></div><div class="_3wqj8yj0mMyFVXU72DJplV"><div class="_4OcnWo0qdhZwe3ngzbq5L7" data-error="price_request[end_time]"><input type="hidden" name="price_request[end_time]" value=""/><div class="_6vQzbNY4Ebmn8CctplpAgm" tabindex="0" data-name="price_request[end_time]"><div class="_3tknkdUSmBORTIIQKLfKd"><i aria-hidden="true" class="fa-light fa-clock"></i></div><div class="_3N4gBV4WW5VcQ0tvIKVFYE"><label class="_1XDWDTk9cc0FXtVXCuQR7k">Sluttid</label></div></div></div></div></div><div class="_4OcnWo0qdhZwe3ngzbq5L7" data-error="price_request[number_of_guests]"><div class="_4TjpJr8q2XA6NHs82hWkMy _6vxkZdEJhMGF4PdCD30LMW"><div class="_6snc0nguTOWhP3mllIcFvl"><i aria-hidden="true" class="fa-light fa-user-group"></i></div><div class="rFg3hyaYPg4CPWqsCoWvd"><input class="gUBp5mL42WSo8X5p2RMx4" type="text" id="number_of_guests" placeholder="Nummer eller ett intervall (X-XX)" inputMode="numeric" name="price_request[number_of_guests]" value=""/><label class="_2PGxusrYO5nzT9b8D7iFlX" for="number_of_guests">Antal gäster (max. 45)</label></div></div></div><div class="_4OcnWo0qdhZwe3ngzbq5L7" data-error="price_request[event_type_id]"><div class="_3xSICJ3x7tk1zelqGCyY6W"><div class="_1Le788ynmRqbRNymh3e4jV"><div class="css-xkoij5-container"><div class="_61vnVDdYZ4SMQfuBVOnXJc"><i aria-hidden="true" class="fa-light fa-tag"></i></div><span id="react-select-1583-live-region" class="css-7pg0cj-a11yText"></span><span aria-live="polite" aria-atomic="false" aria-relevant="additions text" role="log" class="css-7pg0cj-a11yText"></span><div class="react-select__control css-120dy72-control"><div class="react-select__value-container css-1ib30yb"><div class="react-select__placeholder css-1jqq78o-placeholder" id="react-select-1583-placeholder"></div><div class="react-select__input-container css-r12mid" data-value=""><input class="react-select__input" style="label:input;color:inherit;background:0;opacity:1;width:100%;grid-area:1 / 2;font:inherit;min-width:2px;border:0;margin:0;outline:0;padding:0" autoCapitalize="none" autoComplete="off" autoCorrect="off" id="eventTypeSelect" spellCheck="false" tabindex="0" type="text" aria-autocomplete="list" aria-expanded="false" aria-haspopup="true" aria-invalid="false" aria-label="Evenemangstyp" aria-required="true" role="combobox" aria-activedescendant="" aria-describedby="react-select-1583-placeholder" readOnly="" name="price_request[event_type_id]" value=""/></div></div><div class="react-select__indicators css-1wy0on6"><span class="react-select__indicator-separator css-1u9des2-indicatorSeparator"></span><div class="react-select__indicator react-select__dropdown-indicator css-1xc3v61-indicatorContainer" aria-hidden="true"><svg height="20" width="20" viewBox="0 0 20 20" aria-hidden="true" focusable="false" class="css-8mmkcg"><path d="M4.516 7.548c0.436-0.446 1.043-0.481 1.576 0l3.908 3.747 3.908-3.747c0.533-0.481 1.141-0.446 1.574 0 0.436 0.445 0.408 1.197 0 1.615-0.406 0.418-4.695 4.502-4.695 4.502-0.217 0.223-0.502 0.335-0.787 0.335s-0.57-0.112-0.789-0.335c0 0-4.287-4.084-4.695-4.502s-0.436-1.17 0-1.615z"></path></svg></div></div></div><input type="hidden" name="price_request[event_type_id]" value=""/></div><label for="eventTypeSelect" class="_5sC6tS2tTGgtzm3kqTHutu">Evenemangstyp</label></div></div></div></section></div><div class="b-venue-contact-box__primary-actions"><button class="b-venue-contact-box__price-request-toggle" type="submit"><i aria-hidden="true" class="fa-solid fa-envelope"></i> <!-- -->Skicka förfrågan</button><section class="_6ijwxDFee53asg5eJd0ZCJ">Genom att skicka en förfrågan så accepterar du villkoren i <br /><a href="/terms-of-use" target="_blank">Användaravtalet</a> (2024-10-06) och <br /><a href="/privacy-policy" target="_blank">Integritetspolicyn</a> (2021-02-17).</section><section class="Xk1yWWy1FuNab1ixXK7BI"><ul class="_4PLP3scFRWJZDNjoBjAokA"><li class="_4DBG0iguDJJCDbw0sShogq"><div class="_7D6rJ1LEcstdMS3gTdc51k"><i aria-hidden="true" class="fa-light fa-envelope"></i></div><div class="QB7GrIxDMUt7Hv71IoqgL"><p class="_5DZprii399ytDj3P6dNExO">Få svar snabbt i din mailkorg</p><p class="_2WQycL2OqgkstZDPzQmin6">Lokalen svarar vanligen inom en arbetsdag</p></div></li><li class="_4DBG0iguDJJCDbw0sShogq"><div class="_7D6rJ1LEcstdMS3gTdc51k"><i aria-hidden="true" class="fa-light fa-handshake"></i></div><div class="QB7GrIxDMUt7Hv71IoqgL"><p class="_5DZprii399ytDj3P6dNExO">Bekräfta bokningen eller fortsätt diskussionen</p><p class="_2WQycL2OqgkstZDPzQmin6">Diskutera detaljerna direkt med lokalen</p></div></li><li class="_4DBG0iguDJJCDbw0sShogq"><div class="_7D6rJ1LEcstdMS3gTdc51k"><i aria-hidden="true" class="fa-light fa-piggy-bank"></i></div><div class="QB7GrIxDMUt7Hv71IoqgL"><p class="_5DZprii399ytDj3P6dNExO">Venuu är en gratis tjänst</p><p class="_2WQycL2OqgkstZDPzQmin6">Betala direkt till lokalen utan extra avgifter</p></div></li></ul></section></div></div></div></div></form></div>
+
+<div class="b-contact-person b-contact-person--in-bottom">
+<img class="b-contact-person__image" src="https://files.venuu.se/attachments/000/033/400/a10ca7a11dd92a1e1d51b15eef6c0dc11b166e64.jpg" />
+<div class="b-contact-person__name">
+Bokningen
+<br>
+Hotel Kung Carl
+</div>
+</div>
+
+</div>
+</div>
+
+</div>
+</div>
+<div class="b-venue-content-section__other-venues-wrapper">
+<div class="b-venue-content-section__venues-group">
+<script>
+//<![CDATA[
+window.Venuu.REACT_PROPS = window.Venuu.REACT_PROPS || {};
+window.Venuu.REACT_PROPS["VenueProfileOtherSpacesInSameLocation:fGjBCyrio_3uLA"] = {"venues": [{"id":33301,"title":"Kung Carl / Engelbrektsplan","url":"/lokaler/kung-carl-engelbrektsplan","capacity_sitting":10,"capacity_standing":10,"city":"Stockholm","has_availability_data":false,"locale":"sv","rent_per_day":null,"rent_per_hour":null,"rent_per_person":537,"reviews_average":0.0,"reviews_count":0,"sales_guarantee":null,"preview_images":[{"url":"https://files.venuu.se/attachments/000/318/546/e511df0430c6abd24fd8c0270c8a4b3c35df6ffd.jpg","placeholder":"data:image/gif;base64,R0lGODlhAwADAPMAACcYFWNeWG1eZHFqYnJtZHZxaoJ3dJuWjquZigAAAAAA AAAAAAAAAAAAAAAAAAAAACH5BAAAAAAALAAAAAADAAMAQAQHkJwCBKooAgA7"},{"url":"https://files.venuu.se/attachments/000/318/545/dec322101076e813afa36ea4b3b22dcc68a32711.jpg","placeholder":"data:image/gif;base64,R0lGODlhAwADAPMAAH91aZF8a4yGfp6Pf8Sunsm0rMfBvODb2Ojk4wAAAAAA AAAAAAAAAAAAAAAAAAAAACH5BAAAAAAALAAAAAADAAMAQAQHkBQkgKkmAgA7"},{"url":"https://files.venuu.se/attachments/000/318/547/0b29e9c416b1b1c6a526a573ba88eef812868db3.jpg","placeholder":"data:image/gif;base64,R0lGODlhAwADAPMAAEw0LF1UTFtOUFpUUmpZVGxiXHpxaoR6eZKNigAAAAAA AAAAAAAAAAAAAAAAAAAAACH5BAAAAAAALAAAAAADAAMAQAQH0KAAxKgjAgA7"},{"url":"https://files.venuu.se/attachments/000/318/548/8fc6b0764e7269e2fb24b0f6a2ddc42ea04f07db.jpg","placeholder":"data:image/gif;base64,R0lGODlhAwADAPMAADoRHEwjI1IsKlU5KlpCMV5BNWtMPYBdTIJiTgAAAAAA AAAAAAAAAAAAAAAAAAAAACH5BAAAAAAALAAAAAADAAMAQAQH0JwSBKggAgA7"},{"url":"https://files.venuu.se/attachments/000/318/565/cae066eefc9ea6dbae52a0a55d3f2eac16bce81e.jpg","placeholder":"data:image/gif;base64,R0lGODlhAwADAPMAADs7K25dTl5zbJ2Ea5+KcmeOh2SQhJWpm8a+ogAAAAAA AAAAAAAAAAAAAAAAAAAAACH5BAAAAAAALAAAAAADAAMAQAQH8BQBSKghAgA7"}]},{"id":33295,"title":"Kung Carl / Takterrass","url":"/lokaler/kung-carl-takterrass","capacity_sitting":22,"capacity_standing":29,"city":"Stockholm","has_availability_data":false,"locale":"sv","rent_per_day":5000,"rent_per_hour":null,"rent_per_person":195,"reviews_average":0.0,"reviews_count":0,"sales_guarantee":10000,"preview_images":[{"url":"https://files.venuu.se/attachments/000/318/519/58a0c015451dc1bdcd8c13214e1a501b00cc53a0.jpg","placeholder":"data:image/gif;base64,R0lGODlhAwADAPMAAFRCI2pmUGppWnJ2aJyKb52OeIqivpKnvo6oxQAAAAAA AAAAAAAAAAAAAAAAAAAAACH5BAAAAAAALAAAAAADAAMAQAQH0KBDCqggAgA7"},{"url":"https://files.venuu.se/attachments/000/318/515/7b9cde26b56c83b72c8905e9c680a11ef37f4187.jpg","placeholder":"data:image/gif;base64,R0lGODlhAwADAPMAAFxNMmpgP2tmUYp1UnN9g4OPioaUkrynjMa/uwAAAAAA AAAAAAAAAAAAAAAAAAAAACH5BAAAAAAALAAAAAADAAMAQAQH0BRy0KgjAgA7"},{"url":"https://files.venuu.se/attachments/000/318/516/cff220917b1ab0a5b561d1e8d09ff40a7002e87f.jpg","placeholder":"data:image/gif;base64,R0lGODlhAwADAPMAAElLJUpIOltYPWd0SHWBbZeCWoGLb6+elM7ExAAAAAAA AAAAAAAAAAAAAAAAAAAAACH5BAAAAAAALAAAAAADAAMAQAQH0JCBTqklAgA7"},{"url":"https://files.venuu.se/attachments/000/318/517/d45ffb98615c661cf71fcda896fed094c27295d8.jpg","placeholder":"data:image/gif;base64,R0lGODlhAwADAPMAAGhaUWdjTHBqbIeDgLWtnoqaq5iktp+ssa6rpAAAAAAA AAAAAAAAAAAAAAAAAAAAACH5BAAAAAAALAAAAAADAAMAQAQH8JiCBqkkAgA7"},{"url":"https://files.venuu.se/attachments/000/318/518/f58c689e1ad6fcb67d867e84cdc521e8317b5892.jpg","placeholder":"data:image/gif;base64,R0lGODlhAwADAPMAAEQxI3diUZhtSYZwWYFxYph5YLOYfcGVcKqZjAAAAAAA AAAAAAAAAAAAAAAAAAAAACH5BAAAAAAALAAAAAADAAMAQAQH8IgCiKkmAgA7"},{"url":"https://files.venuu.se/attachments/000/318/520/58c9b644b0e908c5e8b7531a5f308c91db134464.jpg","placeholder":"data:image/gif;base64,R0lGODlhAwADAPMAAC0qFDU7IjI6Kkg8KzhAME9QSVJUS1FPUpGEigAAAAAA AAAAAAAAAAAAAAAAAAAAACH5BAAAAAAALAAAAAADAAMAQAQHUJCAzqgjAgA7"}]},{"id":33297,"title":"Kung Carl / Restaurang  La Belle Epoque ","url":"/lokaler/kung-carl-restaurang-la-belle-epoque","capacity_sitting":40,"capacity_standing":40,"city":"Stockholm","has_availability_data":false,"locale":"sv","rent_per_day":null,"rent_per_hour":null,"rent_per_person":195,"reviews_average":5.0,"reviews_count":1,"sales_guarantee":20000,"preview_images":[{"url":"https://files.venuu.se/attachments/000/318/511/b4141a81e235c07306da1ad87763cefa2eb6651c.jpg","placeholder":"data:image/gif;base64,R0lGODlhAwADAPMAACYeGicfGzQoIUQuI1tBMmtHN4RmU4dlVayglwAAAAAA AAAAAAAAAAAAAAAAAAAAACH5BAAAAAAALAAAAAADAAMAQAQHEJ0iQqghAgA7"},{"url":"https://files.venuu.se/attachments/000/318/512/8f8536b44533a094361a4c310fb5c1f32ce2b3a4.jpg","placeholder":"data:image/gif;base64,R0lGODlhAwADAPMAADowJV9MPXZcTYJYQ4NbSZJgSYRjVKR3Yqd7ZQAAAAAA AAAAAAAAAAAAAAAAAAAAACH5BAAAAAAALAAAAAADAAMAQAQHsAwg0KknAgA7"},{"url":"https://files.venuu.se/attachments/000/318/513/997aafe8cb1fa7c7d37bcec1a3c8c963fe518b2c.jpg","placeholder":"data:image/gif;base64,R0lGODlhAwADAPMAAEMwJE42J1E2JmhINWJKPGFVSnpaSJ1mS51oTgAAAAAA AAAAAAAAAAAAAAAAAAAAACH5BAAAAAAALAAAAAADAAMAQAQHsBgB0KknAgA7"},{"url":"https://files.venuu.se/attachments/000/318/514/8aac3783e2e091a9958835bc3147bb1ebb3a3d6f.jpg","placeholder":"data:image/gif;base64,R0lGODlhAwADAPMAACkiHTouJ0Q0K0s5LF1EM2JDLndXRnhgUpt0XwAAAAAA AAAAAAAAAAAAAAAAAAAAACH5BAAAAAAALAAAAAADAAMAQAQHEB0SBKggAgA7"},{"url":"https://files.venuu.se/attachments/000/318/510/2140155c0abb874f862d2efd7349046c0374e1b3.jpg","placeholder":"data:image/gif;base64,R0lGODlhAwADAPMAAC8jHjMlHzYmIDIpI0M2LmpJPHRWS5N6cKB/cgAAAAAA AAAAAAAAAAAAAAAAAAAAACH5BAAAAAAALAAAAAADAAMAQAQHkKATgKgiAgA7"}]},{"id":33298,"title":"Kung Carl / Jazzklubben","url":"/lokaler/kung-carl-jazzklubben","capacity_sitting":70,"capacity_standing":70,"city":"Stockholm","has_availability_data":false,"locale":"sv","rent_per_day":null,"rent_per_hour":null,"rent_per_person":195,"reviews_average":5.0,"reviews_count":1,"sales_guarantee":20000,"preview_images":[{"url":"https://files.venuu.se/attachments/000/318/525/5a87a802dcea20e74bcd255e22345d2283f93fdf.jpg","placeholder":"data:image/gif;base64,R0lGODlhAwADAPMAADorE0QwFVs/HlA9Llw/L3xlRXhpRoJiPYluUAAAAAAA AAAAAAAAAAAAAAAAAAAAACH5BAAAAAAALAAAAAADAAMAQAQHEB1BBqggAgA7"},{"url":"https://files.venuu.se/attachments/000/318/523/a1344f849aa48d3efdd967959dc2deb3ec589002.jpg","placeholder":"data:image/gif;base64,R0lGODlhAwADAPMAAGtCIWtJK3xSMHxVMH9WNIVZNIFZOJNrP6d0RgAAAAAA AAAAAAAAAAAAAAAAAAAAACH5BAAAAAAALAAAAAADAAMAQAQHsCABwqgjAgA7"},{"url":"https://files.venuu.se/attachments/000/318/526/a9b11c2047147009bd693d20f774915d8a285207.jpg","placeholder":"data:image/gif;base64,R0lGODlhAwADAPMAAE8xIV5PPmBLNWlPPX9UNXxdPXRYRI9dO4ZmPwAAAAAA AAAAAAAAAAAAAAAAAAAAACH5BAAAAAAALAAAAAADAAMAQAQHkBQBzKgjAgA7"},{"url":"https://files.venuu.se/attachments/000/318/524/5f9c079ce3e81dd69c735bc85fb4b4cbdd363ad4.jpg","placeholder":"data:image/gif;base64,R0lGODlhAwADAPMAABwYGyMeHyYpKUokDFlCMlxBNG1SQXJfSIhuUAAAAAAA AAAAAAAAAAAAAAAAAAAAACH5BAAAAAAALAAAAAADAAMAQAQHUIAwCqkkAgA7"},{"url":"https://files.venuu.se/attachments/000/318/521/83d75ec570b58b413ad14ce63eec87fdeacb4a02.jpg","placeholder":"data:image/gif;base64,R0lGODlhAwADAPMAADsxKFRANFtCNFpFOF9KQJtzXI52aZZ6bKV7YgAAAAAA AAAAAAAAAAAAAAAAAAAAACH5BAAAAAAALAAAAAADAAMAQAQHEIhhDqkkAgA7"},{"url":"https://files.venuu.se/attachments/000/318/522/146a27c56a20c1a741ef270b800a0518d227033c.jpg","placeholder":"data:image/gif;base64,R0lGODlhAwADAPMAADgnHUxDPV5LPnRZSn9qXo9tVot2aZd5a6KLfwAAAAAA AAAAAAAAAAAAAAAAAAAAACH5BAAAAAAALAAAAAADAAMAQAQHMIhyBqggAgA7"}]},{"id":33299,"title":"Kung Carl / Stureplan","url":"/lokaler/kung-carl-stureplan","capacity_sitting":29,"capacity_standing":40,"city":"Stockholm","has_availability_data":false,"locale":"sv","rent_per_day":5000,"rent_per_hour":null,"rent_per_person":395,"reviews_average":0.0,"reviews_count":0,"sales_guarantee":10000,"preview_images":[{"url":"https://files.venuu.se/attachments/000/318/531/0d7573538f137560469804db819c48153949aabe.jpg","placeholder":"data:image/gif;base64,R0lGODlhAwADAPMAAFU7QHViYpVwepWHg5qHh6SakqmhncLAuMjCuwAAAAAA AAAAAAAAAAAAAAAAAAAAACH5BAAAAAAALAAAAAADAAMAQAQHsBwUBKggAgA7"},{"url":"https://files.venuu.se/attachments/000/318/527/e4d23c05c6c7bc91295db133833f76a213acfafe.jpg","placeholder":"data:image/gif;base64,R0lGODlhAwADAPMAAB4IAH1uZpKGf6WfnKSfn6ufmqejo6uloqqmpwAAAAAA AAAAAAAAAAAAAAAAAAAAACH5BAAAAAAALAAAAAADAAMAQAQHEJwykKkmAgA7"},{"url":"https://files.venuu.se/attachments/000/318/530/166a935ad6922965499d36a57e727e59788d035b.jpg","placeholder":"data:image/gif;base64,R0lGODlhAwADAPMAAG5AIXtHIH9WM3xeRZWLfqickL+umryypcnArwAAAAAA AAAAAAAAAAAAAAAAAAAAACH5BAAAAAAALAAAAAADAAMAQAQHUIBwDKooAgA7"},{"url":"https://files.venuu.se/attachments/000/318/528/082da4ed12654431a0be74d8492ce52c52b588e7.jpg","placeholder":"data:image/gif;base64,R0lGODlhAwADAPMAAFpOTVlVWW5gWnJmYHxxa3pyb4Z/dpqQiKmhngAAAAAA AAAAAAAAAAAAAAAAAAAAACH5BAAAAAAALAAAAAADAAMAQAQH0JwhAqggAgA7"},{"url":"https://files.venuu.se/attachments/000/318/529/22f5a9ba59966eb006ff54dc0698667625b25779.jpg","placeholder":"data:image/gif;base64,R0lGODlhAwADAPMAAHRdSYRoUKmUgbabhLiag7Wdi72ih8OqkNK5ngAAAAAA AAAAAAAAAAAAAAAAAAAAACH5BAAAAAAALAAAAAADAAMAQAQHEIRRDqooAgA7"},{"url":"https://files.venuu.se/attachments/000/318/532/89f1f480548cc83556e588efa5f97ae294c367e0.jpg","placeholder":"data:image/gif;base64,R0lGODlhAwADAPMAAJdtX5uAgaOgm72lkrq6rMCpqtzJtt3W3Pjo4AAAAAAA AAAAAAAAAAAAAAAAAAAAACH5BAAAAAAALAAAAAADAAMAQAQHcBh0gqgiAgA7"}]},{"id":33300,"title":"Kung Carl / Birger Jarlsgatan","url":"/lokaler/kung-carl-birger-jarlsgatan","capacity_sitting":40,"capacity_standing":40,"city":"Stockholm","has_availability_data":false,"locale":"sv","rent_per_day":null,"rent_per_hour":null,"rent_per_person":537,"reviews_average":0.0,"reviews_count":0,"sales_guarantee":null,"preview_images":[{"url":"https://files.venuu.se/attachments/000/318/538/ba46f27bca01adcd5137897c4fb36ac868c9bcf9.jpg","placeholder":"data:image/gif;base64,R0lGODlhAwADAPMAADIaG0EtJW1YXGdgWXBlXnpyaoqCfI+KiKOfmwAAAAAA AAAAAAAAAAAAAAAAAAAAACH5BAAAAAAALAAAAAADAAMAQAQHEJkiQKghAgA7"},{"url":"https://files.venuu.se/attachments/000/318/346/f5157e393bf0a9192f1a1ec7372fbc36c2fd6e70.jpg","placeholder":"data:image/gif;base64,R0lGODlhAwADAPMAAJmIhJeLkaCMiKaVlK2inL21sLWwuczEv8G9xgAAAAAA AAAAAAAAAAAAAAAAAAAAACH5BAAAAAAALAAAAAADAAMAQAQHsJCDTKghAgA7"},{"url":"https://files.venuu.se/attachments/000/318/540/8305b7c0f28eae6229eabed221b0ddafceb69d2e.jpg","placeholder":"data:image/gif;base64,R0lGODlhAwADAPMAADoRHEwjI1IsKlU5KlpCMV5BNWtMPYBdTIJiTgAAAAAA AAAAAAAAAAAAAAAAAAAAACH5BAAAAAAALAAAAAADAAMAQAQH0JwSBKggAgA7"},{"url":"https://files.venuu.se/attachments/000/318/539/5d468bb27a8972ab553fed5d66d51655a414de48.jpg","placeholder":"data:image/gif;base64,R0lGODlhAwADAPMAAEw0LF1UTFtOUFpUUmpZVGxiXHpxaoR6eZKNigAAAAAA AAAAAAAAAAAAAAAAAAAAACH5BAAAAAAALAAAAAADAAMAQAQH0KAAxKgjAgA7"},{"url":"https://files.venuu.se/attachments/000/318/345/8250fe8cb5979e7b4f82fabf012a03c71e955a1a.jpg","placeholder":"data:image/gif;base64,R0lGODlhAwADAPMAAH9sXYBpUbKJfpaPgJWOh5+Xj7Kbi7uzq8S3swAAAAAA AAAAAAAAAAAAAAAAAAAAACH5BAAAAAAALAAAAAADAAMAQAQH0AhEQKklAgA7"}]},{"id":33302,"title":"Kung Carl / Humlan","url":"/lokaler/kung-carl-humlan","capacity_sitting":20,"capacity_standing":20,"city":"Stockholm","has_availability_data":false,"locale":"sv","rent_per_day":5000,"rent_per_hour":null,"rent_per_person":395,"reviews_average":0.0,"reviews_count":0,"sales_guarantee":10000,"preview_images":[{"url":"https://files.venuu.se/attachments/000/318/357/894ac5132c4265325ef3feb4a0a9807a8a3e3e59.jpg","placeholder":"data:image/gif;base64,R0lGODlhAwADAPMAAHJlXXdkYHx1dYZxaaWdnayim6GfpKunp62mpQAAAAAA AAAAAAAAAAAAAAAAAAAAACH5BAAAAAAALAAAAAADAAMAQAQH8ARgiKgiAgA7"},{"url":"https://files.venuu.se/attachments/000/318/358/bd24d337f33821c32ed46ba38b687e25600c042e.jpg","placeholder":"data:image/gif;base64,R0lGODlhAwADAPMAAHxgVodhVY5rYI1xaZNwZqGCdqeXk7unnsKspAAAAAAA AAAAAAAAAAAAAAAAAAAAACH5BAAAAAAALAAAAAADAAMAQAQHEJUAxqknAgA7"},{"url":"https://files.venuu.se/attachments/000/318/356/117382ecef8508ee935a5c64c0cb342b1c7fbe22.jpg","placeholder":"data:image/gif;base64,R0lGODlhAwADAPMAAFROVFlSV2ZfaYdwbI16doh5eo9/g6eYlLCorgAAAAAA AAAAAAAAAAAAAAAAAAAAACH5BAAAAAAALAAAAAADAAMAQAQHkIwjQKghAgA7"},{"url":"https://files.venuu.se/attachments/000/318/359/a7b418d9afb99dd398328e57b79a44580dad51ed.jpg","placeholder":"data:image/gif;base64,R0lGODlhAwADAPMAAHFUT2hXVnNdXHpdWXtpa450bpJ+dqaOgaORkwAAAAAA AAAAAAAAAAAAAAAAAAAAACH5BAAAAAAALAAAAAADAAMAQAQH0JwSiKgiAgA7"},{"url":"https://files.venuu.se/attachments/000/318/360/a097dc6787fa3e1c5b9a50396a6272c301b6c4a6.jpg","placeholder":"data:image/gif;base64,R0lGODlhAwADAPMAAFROVFlSV2ZfaYdwbI16doh5eo9/g6eYlLCorgAAAAAA AAAAAAAAAAAAAAAAAAAAACH5BAAAAAAALAAAAAADAAMAQAQHkIwjQKghAgA7"},{"url":"https://files.venuu.se/attachments/000/319/207/2421752f1bcdd49fb68aff56f246d48b49106b48.jpg","placeholder":"data:image/gif;base64,R0lGODlhAwADAPMAADoRHEwjI1IsKlU5KlpCMV5BNWtMPYBdTIJiTgAAAAAA AAAAAAAAAAAAAAAAAAAAACH5BAAAAAAALAAAAAADAAMAQAQH0JwSBKggAgA7"},{"url":"https://files.venuu.se/attachments/000/319/208/40103e60e56e30a1c2bda101d13a8c24c02ca5c3.jpg","placeholder":"data:image/gif;base64,R0lGODlhAwADAPMAAEw0LF1UTFtOUFpUUmpZVGxiXHpxaoR6eZKNigAAAAAA AAAAAAAAAAAAAAAAAAAAACH5BAAAAAAALAAAAAADAAMAQAQH0KAAxKgjAgA7"},{"url":"https://files.venuu.se/attachments/000/319/209/078fc9fd60101cdfbd01b3840afd8bfb08de9c21.jpg","placeholder":"data:image/gif;base64,R0lGODlhAwADAPMAAH91aZF8a4yGfp6Pf8Sunsm0rMfBvODb2Ojk4wAAAAAA AAAAAAAAAAAAAAAAAAAAACH5BAAAAAAALAAAAAADAAMAQAQHkBQkgKkmAgA7"}]},{"id":33294,"title":"Kung Carl / Festvåning","url":"/lokaler/kung-carl-festvaning","capacity_sitting":100,"capacity_standing":100,"city":"Stockholm","has_availability_data":false,"locale":"sv","rent_per_day":7000,"rent_per_hour":null,"rent_per_person":605,"reviews_average":0.0,"reviews_count":0,"sales_guarantee":35000,"preview_images":[{"url":"https://files.venuu.se/attachments/000/318/534/3726208e47bf0f4465b5cd0b9ddf99ecb811727e.jpg","placeholder":"data:image/gif;base64,R0lGODlhAwADAPMAAFVGSHRYSHVcUId3co9/drKZiqSRkLCjnrelowAAAAAA AAAAAAAAAAAAAAAAAAAAACH5BAAAAAAALAAAAAADAAMAQAQH8BSCDKggAgA7"},{"url":"https://files.venuu.se/attachments/000/318/535/42aeb7de6e4bf6eab5876387ff430cb9acc9589a.jpg","placeholder":"data:image/gif;base64,R0lGODlhAwADAPMAAEo8Ol5IP3RJN1RGRmVMR2dXWYVUPJtyXaF2XAAAAAAA AAAAAAAAAAAAAAAAAAAAACH5BAAAAAAALAAAAAADAAMAQAQHMAgDyqgjAgA7"},{"url":"https://files.venuu.se/attachments/000/318/533/7fc20c51b288dc1f31de394e3437a39703906130.jpg","placeholder":"data:image/gif;base64,R0lGODlhAwADAPMAAFA2K1VKR2BSTG9XTnRVSaeMdqKNe5eRi5uRjQAAAAAA AAAAAAAAAAAAAAAAAAAAACH5BAAAAAAALAAAAAADAAMAQAQHsBgSBKggAgA7"},{"url":"https://files.venuu.se/attachments/000/318/536/f9e9286d8cad7dad5f93fd61845657a6aa4c2657.jpg","placeholder":"data:image/gif;base64,R0lGODlhAwADAPMAAENAOFVENGRRSntZSo1oVIdzbdGie8GdiuvBmAAAAAAA AAAAAAAAAAAAAAAAAAAAACH5BAAAAAAALAAAAAADAAMAQAQHEJAzRKklAgA7"},{"url":"https://files.venuu.se/attachments/000/318/537/0e733d8c0dd9018733bf74a35dd6bb449100a2eb.jpg","placeholder":"data:image/gif;base64,R0lGODlhAwADAPMAACcUDlJFQpmDfaCFeqaOgqaZlqunprOpp+Lu9QAAAAAA AAAAAAAAAAAAAAAAAAAAACH5BAAAAAAALAAAAAADAAMAQAQHcBgkAqggAgA7"},{"url":"https://files.venuu.se/attachments/000/318/572/a6f4f6d34c3ecb2cfc1cd9c1fdbc32d6a410ae7c.jpg","placeholder":"data:image/gif;base64,R0lGODlhAwADAPMAAC88MUEcGVQpEVQyHkcmIkUxIjhEPHxkUJJuVQAAAAAA AAAAAAAAAAAAAAAAAAAAACH5BAAAAAAALAAAAAADAAMAQAQHEB0jAqkkAgA7"},{"url":"https://files.venuu.se/attachments/000/318/574/6d3c64930d1266679094897be10dd7146674bfe4.jpg","placeholder":"data:image/gif;base64,R0lGODlhAwADAPMAAD4/L10rHmw2IUBJO0lTRIheP4pmS5huSZNwUwAAAAAA AAAAAAAAAAAAAAAAAAAAACH5BAAAAAAALAAAAAADAAMAQAQH0KARBKggAgA7"},{"url":"https://files.venuu.se/attachments/000/318/575/884e2260feb036dea43ae726df97fffbd6c1e392.jpg","placeholder":"data:image/gif;base64,R0lGODlhAwADAPMAADoRHEwjI1IsKlU5KlpCMV5BNWtMPYBdTIJiTgAAAAAA AAAAAAAAAAAAAAAAAAAAACH5BAAAAAAALAAAAAADAAMAQAQH0JwSBKggAgA7"}]},{"id":33312,"title":"Kung Carl / Punschrummet","url":"/lokaler/kung-carl-punschrummet","capacity_sitting":8,"capacity_standing":8,"city":"Stockholm","has_availability_data":false,"locale":"sv","rent_per_day":null,"rent_per_hour":null,"rent_per_person":537,"reviews_average":0.0,"reviews_count":0,"sales_guarantee":null,"preview_images":[{"url":"https://files.venuu.se/attachments/000/319/536/f0a6de8db9b64bc71844274d67f07293a91769bd.jpg","placeholder":"data:image/gif;base64,R0lGODlhAwADAPMAAFApE2I2Hm4/JFxEMl5INXVWR25mXIRmR6F0SwAAAAAA AAAAAAAAAAAAAAAAAAAAACH5BAAAAAAALAAAAAADAAMAQAQH0JwRgKgiAgA7"},{"url":"https://files.venuu.se/attachments/000/319/537/5ff2875d8a13a41f94a401d11f91a0607b8cbd99.jpg","placeholder":"data:image/gif;base64,R0lGODlhAwADAPMAAF4vGW06HHJDKotWLIxUO5ddPJlhJoNjQJNjQQAAAAAA AAAAAAAAAAAAAAAAAAAAACH5BAAAAAAALAAAAAADAAMAQAQHUBwQzKgjAgA7"},{"url":"https://files.venuu.se/attachments/000/319/535/11afa3210837c65c574725054f97617a500d50ac.jpg","placeholder":"data:image/gif;base64,R0lGODlhAwADAPMAAFYqFGIwGXU/HXdBJW5INGxKNpZrSKBtSbN1RwAAAAAA AAAAAAAAAAAAAAAAAAAAACH5BAAAAAAALAAAAAADAAMAQAQHsJghQKghAgA7"},{"url":"https://files.venuu.se/attachments/000/319/538/9c308cd1844e3ffa94ea8a9d12aa9fb816a86e15.jpg","placeholder":"data:image/gif;base64,R0lGODlhAwADAPMAAG1dUntiUoBgR4NlUIdtV6R3XJx/Z6aBabGUfAAAAAAA AAAAAAAAAAAAAAAAAAAAACH5BAAAAAAALAAAAAADAAMAQAQHkAwDTqghAgA7"},{"url":"https://files.venuu.se/attachments/000/319/534/5228d101e54f755f776411898b23f79d09d51468.jpg","placeholder":"data:image/gif;base64,R0lGODlhAwADAPMAADwxKFY+M1JAMn5lVYVdR4NiQIdiQYNoU4pvVAAAAAAA AAAAAAAAAAAAAAAAAAAAACH5BAAAAAAALAAAAAADAAMAQAQHcBwUBKggAgA7"}]}]};
+
+//]]>
+</script><div data-react-class="VenueProfileOtherSpacesInSameLocation" data-component-id="fGjBCyrio_3uLA"></div>
+</div>
+<div class="b-venue-content-section__similar-venues">
+<script>
+//<![CDATA[
+window.Venuu.REACT_PROPS = window.Venuu.REACT_PROPS || {};
+window.Venuu.REACT_PROPS["VenueProfileSimilarVenues:709xlDgt1MxUgw"] = {"venues": [{"id":38637,"title":"Landbyska Verket","city":"Stockholm","capacity_sitting":50,"capacity_standing":70,"url":"/lokaler/landbyska-verket","rent_per_day":null,"rent_per_hour":null,"rent_per_person":null,"sales_guarantee":null,"reviews_count":0,"reviews_average":0.0,"has_availability_data":false,"preview_images":[{"url":"https://files.venuu.se/attachments/000/395/125/b5d8933a841e3ec8ed06bb963eb0247a627fe0ea.jpg","placeholder":"data:image/gif;base64,R0lGODlhAwADAPMAACwfFkgwHkQxIU82I2JMOllNR3deS8Ozpevs8AAAAAAA AAAAAAAAAAAAAAAAAAAAACH5BAAAAAAAIf8LSW1hZ2VNYWdpY2sOZ2FtbWE9 MC40NTQ1NDUALAAAAAADAAMAQAQHMBwkBqggAgA7"},{"url":"https://files.venuu.se/attachments/000/395/127/05c37a2b2fd34a2ba062a6aaea0132ca16c46a9e.jpg","placeholder":"data:image/gif;base64,R0lGODlhAwADAPMAAC8rJzwvJkEiDEg2K2tZR29ZSXJZRXhqYJaIewAAAAAA AAAAAAAAAAAAAAAAAAAAACH5BAAAAAAAIf8LSW1hZ2VNYWdpY2sOZ2FtbWE9 MC40NTQ1NDUALAAAAAADAAMAQAQHEBkBRqghAgA7"},{"url":"https://files.venuu.se/attachments/000/395/126/06de7bf0b3ddd9dae8f4daa832e53a8dc337f4e3.jpg","placeholder":"data:image/gif;base64,R0lGODlhAwADAPMAAD4sIkozJmNIL5VdJpxiJ4Bybq+hnLi2uc7b7gAAAAAA AAAAAAAAAAAAAAAAAAAAACH5BAAAAAAAIf8LSW1hZ2VNYWdpY2sOZ2FtbWE9 MC40NTQ1NDUALAAAAAADAAMAQAQHEB0CgqgiAgA7"},{"url":"https://files.venuu.se/attachments/000/395/129/666ae6c7d2780bb0bbb2720096eb61732d9e913a.jpg","placeholder":"data:image/gif;base64,R0lGODlhAwADAPMAAEs7J1RDO39ycoBtaoFzdYp7fYt+gYuEiJ+ZoAAAAAAA AAAAAAAAAAAAAAAAAAAAACH5BAAAAAAAIf8LSW1hZ2VNYWdpY2sOZ2FtbWE9 MC40NTQ1NDUALAAAAAADAAMAQAQH0KADgqgiAgA7"},{"url":"https://files.venuu.se/attachments/000/395/128/69e1fcc367aaf3281591679e6cd0b0eebe2acbba.jpg","placeholder":"data:image/gif;base64,R0lGODlhAwADAPMAAG08HUczLGNNQ4VYP4JuZIRzaKKVj7KUgNHKxAAAAAAA AAAAAAAAAAAAAAAAAAAAACH5BAAAAAAAIf8LSW1hZ2VNYWdpY2sOZ2FtbWE9 MC40NTQ1NDUALAAAAAADAAMAQAQH8KACRKghAgA7"},{"url":"https://files.venuu.se/attachments/000/395/124/4057d796bd71715cc38ff6fed317ed4079e795a0.jpg","placeholder":"data:image/gif;base64,R0lGODlhAwADAPMAAFxINWhSQWlYTZ6Ca5OAdbWejL2sncu7rNDGvQAAAAAA AAAAAAAAAAAAAAAAAAAAACH5BAAAAAAAIf8LSW1hZ2VNYWdpY2sOZ2FtbWE9 MC40NTQ1NDUALAAAAAADAAMAQAQHEJUwiKgiAgA7"},{"url":"https://files.venuu.se/attachments/000/395/130/cb969c69e0f3581c9c89ae0e142d2e8226936632.jpg","placeholder":"data:image/gif;base64,R0lGODlhAwADAPMAADYZDDMoIj8vJVY4KGxNOYmCfImFhKaZkMO/twAAAAAA AAAAAAAAAAAAAAAAAAAAACH5BAAAAAAAIf8LSW1hZ2VNYWdpY2sOZ2FtbWE9 MC40NTQ1NDUALAAAAAADAAMAQAQH8CASBKggAgA7"}],"locale":"sv"},{"id":3606,"title":"Elite Hotel Stockholm Plaza / Damberg","city":"Stockholm","capacity_sitting":50,"capacity_standing":0,"url":"/lokaler/elite-hotel-stockholm-plaza-damberg","rent_per_day":null,"rent_per_hour":null,"rent_per_person":null,"sales_guarantee":null,"reviews_count":0,"reviews_average":0.0,"has_availability_data":false,"preview_images":[{"url":"https://files.venuu.se/attachments/000/019/210/eee53893467756aad42922c2ee849f72ca355b1f.jpg","placeholder":"data:image/gif;base64,R0lGODdhAwADAPIAAN7b1ebj4NTRyjUzMz01M4V5dAAAAAAAACwAAAAAAwAD AAADBgghQ9UlAQA7"}],"locale":"sv"},{"id":34074,"title":"Oxid Bar","city":"Stockholm","capacity_sitting":50,"capacity_standing":150,"url":"/lokaler/oxid-bar-stockholm","rent_per_day":null,"rent_per_hour":null,"rent_per_person":null,"sales_guarantee":20000,"reviews_count":1,"reviews_average":5.0,"has_availability_data":false,"preview_images":[{"url":"https://files.venuu.se/attachments/000/327/908/5a609bb2b74b68a9fba5d8409efddac80725806a.jpg","placeholder":"data:image/gif;base64,R0lGODlhAwADAPMAAD0fKTkoKkg1PFQ1NTs4QCQ7UYBBOrFCQoRiWgAAAAAA AAAAAAAAAAAAAAAAAAAAACH5BAAAAAAALAAAAAADAAMAQAQHMIwDBKooAgA7"},{"url":"https://files.venuu.se/attachments/000/327/909/9bfcca1811ac02e05d5837f8385bbd28641e9651.jpg","placeholder":"data:image/gif;base64,R0lGODlhAwADAPMAADoUFFooLHIoJZ0tJIA5NKpPTLZLScxOQN1aVAAAAAAA AAAAAAAAAAAAAAAAAAAAACH5BAAAAAAALAAAAAADAAMAQAQH0KADhqgiAgA7"},{"url":"https://files.venuu.se/attachments/000/327/910/068e87bea12921f703cf3ab48bc5ec83b41df1f8.jpg","placeholder":"data:image/gif;base64,R0lGODlhAwADAPMAAEEuLkw9MGAiJKcpJoVNOa9DOKNOOrNPNcJJOwAAAAAA AAAAAAAAAAAAAAAAAAAAACH5BAAAAAAALAAAAAADAAMAQAQH0BQUyKknAgA7"},{"url":"https://files.venuu.se/attachments/000/327/911/9dacbb957ce1538461e352e5400cb80b1a523a34.jpg","placeholder":"data:image/gif;base64,R0lGODlhAwADAPMAABkTJkceJkkfKHotK48zLJU3LZ9OOdpWPv9kTgAAAAAA AAAAAAAAAAAAAAAAAAAAACH5BAAAAAAALAAAAAADAAMAQAQHEJkTBKggAgA7"},{"url":"https://files.venuu.se/attachments/000/327/912/ca4bb572397f11e6904ee31c18f5933f800e08a0.jpg","placeholder":"data:image/gif;base64,R0lGODlhAwADAPMAAF42NHw8Mn9DNn5JPHtMP29DQ5QzLKtEOohURQAAAAAA AAAAAAAAAAAAAAAAAAAAACH5BAAAAAAALAAAAAADAAMAQAQH8CBSBqggAgA7"}],"locale":"sv"},{"id":34214,"title":"The Oaken Inn","city":"Stockholm ","capacity_sitting":50,"capacity_standing":80,"url":"/lokaler/the-oaken-inn-stockholm","rent_per_day":null,"rent_per_hour":null,"rent_per_person":null,"sales_guarantee":null,"reviews_count":0,"reviews_average":0.0,"has_availability_data":false,"preview_images":[{"url":"https://files.venuu.se/attachments/000/397/811/3d35b5cc8b80dc02ea14469456d8d960e501608c.jpg","placeholder":"data:image/gif;base64,R0lGODlhAwADAPMAADArLD8yKzkvMD83Mkk0MFA7M0VDO1dAN2JTSQAAAAAA AAAAAAAAAAAAAAAAAAAAACH5BAAAAAAAIf8LSW1hZ2VNYWdpY2sOZ2FtbWE9 MC40NTQ1NDUALAAAAAADAAMAQAQH8CASBKggAgA7"},{"url":"https://files.venuu.se/attachments/000/397/812/20a9d0112c251503b94dda488f223de76f0676a8.jpg","placeholder":"data:image/gif;base64,R0lGODlhAwADAPMAADUtLSwtMj4zMU1BPFdHP1lWT29XTXBZTmlfVQAAAAAA AAAAAAAAAAAAAAAAAAAAACH5BAAAAAAAIf8LSW1hZ2VNYWdpY2sOZ2FtbWE9 MC40NTQ1NDUALAAAAAADAAMAQAQH0BAkQKghAgA7"},{"url":"https://files.venuu.se/attachments/000/397/813/92843e47d919da9716e78c63d8dd696e3a92261a.jpg","placeholder":"data:image/gif;base64,R0lGODlhAwADAPMAACwcGTUoI1tIPFVMSlFRU3BfUo+AdLGnnLi8uAAAAAAA AAAAAAAAAAAAAAAAAAAAACH5BAAAAAAAIf8LSW1hZ2VNYWdpY2sOZ2FtbWE9 MC40NTQ1NDUALAAAAAADAAMAQAQHMJQDBqkkAgA7"},{"url":"https://files.venuu.se/attachments/000/329/837/43d7f567082edd50916a60dde23be0d8754c3904.jpg","placeholder":"data:image/gif;base64,R0lGODlhAwADAPMAAA4GBRMJCR4REUAnGUkuHEgvHVE1JFtNOGpUQQAAAAAA AAAAAAAAAAAAAAAAAAAAACH5BAAAAAAALAAAAAADAAMAQAQHkJAhAqggAgA7"}],"locale":"sv"},{"id":38975,"title":"IVA Konferenscenter / Rausingrummet","city":"Stockholm","capacity_sitting":40,"capacity_standing":40,"url":"/lokaler/iva-konferenscenter-rausingrummet","rent_per_day":12900,"rent_per_hour":null,"rent_per_person":null,"sales_guarantee":null,"reviews_count":0,"reviews_average":0.0,"has_availability_data":false,"preview_images":[{"url":"https://files.venuu.se/attachments/000/397/845/534be58c22bb12bea5a556e53031e4aec1b3941b.jpg","placeholder":"data:image/gif;base64,R0lGODlhAwADAPMAAEA8QVlLQG1nbKOIcaeFgrCmncayqsy8rcfBuwAAAAAA AAAAAAAAAAAAAAAAAAAAACH5BAAAAAAAIf8LSW1hZ2VNYWdpY2sOZ2FtbWE9 MC40NTQ1NDUALAAAAAADAAMAQAQHEJkjQKghAgA7"},{"url":"https://files.venuu.se/attachments/000/397/844/d1e67274116a900622332417c8da39549fc7bfd5.jpg","placeholder":"data:image/gif;base64,R0lGODlhAwADAPMAAIRwX5iNhJ6OiaaPj6+chr6xocKvrce+uMrEuQAAAAAA AAAAAAAAAAAAAAAAAAAAACH5BAAAAAAAIf8LSW1hZ2VNYWdpY2sOZ2FtbWE9 MC40NTQ1NDUALAAAAAADAAMAQAQH0BwUCqggAgA7"},{"url":"https://files.venuu.se/attachments/000/397/846/1759fc32d589fd5ff9378e43def93158369601fd.jpg","placeholder":"data:image/gif;base64,R0lGODlhAwADAPMAAFFGQFBOVZh4YZ18eomHjbyrqcS6rsS/tcXDwQAAAAAA AAAAAAAAAAAAAAAAAAAAACH5BAAAAAAAIf8LSW1hZ2VNYWdpY2sOZ2FtbWE9 MC40NTQ1NDUALAAAAAADAAMAQAQHEBVDAqggAgA7"},{"url":"https://files.venuu.se/attachments/000/397/876/54a4d8e2e05dd882aba90fd2b6fd9d14cf19b948.jpg","placeholder":"data:image/gif;base64,R0lGODlhAwADAPMAADwzHmFZQWpaXGdiWoRlRoBxWYd8bpibo6a5ywAAAAAA AAAAAAAAAAAAAAAAAAAAACH5BAAAAAAAIf8LSW1hZ2VNYWdpY2sOZ2FtbWE9 MC40NTQ1NDUALAAAAAADAAMAQAQHkJSAjqgiAgA7"},{"url":"https://files.venuu.se/attachments/000/399/935/6a89bb8d1ecef81ae73939af4f1fe681e938f739.jpg","placeholder":"data:image/gif;base64,R0lGODlhAwADAPMAAFI8NkxBPmBOPmFfXJV3W4d2ZZWJfbeun7mwpAAAAAAA AAAAAAAAAAAAAAAAAAAAACH5BAAAAAAAIf8LSW1hZ2VNYWdpY2sOZ2FtbWE9 MC40NTQ1NDUALAAAAAADAAMAQAQHEB0DwqgjAgA7"}],"locale":"sv"},{"id":3611,"title":"Bygget Fest och Konferens – Styrelserummet","city":"Stockholm ","capacity_sitting":40,"capacity_standing":0,"url":"/lokaler/bygget-fest-och-konferens-styrelserummet","rent_per_day":null,"rent_per_hour":null,"rent_per_person":null,"sales_guarantee":null,"reviews_count":0,"reviews_average":0.0,"has_availability_data":false,"preview_images":[{"url":"https://files.venuu.se/attachments/000/260/731/6ee541a1512e86b7ae9dbc065e623fe0e3ffe069.jpg","placeholder":"data:image/gif;base64,R0lGODlhAwADAPMAADM9dGBcX2xmXmpac3BqZcGFYn97hqWdm8O0pQAAAAAA AAAAAAAAAAAAAAAAAAAAACH5BAAAAAAALAAAAAADAAMAQAQHEB0TiKgiAgA7"},{"url":"https://files.venuu.se/attachments/000/260/732/ec4cfc19e56cc27851a2763dd4615ac755d1d9a0.jpg","placeholder":"data:image/gif;base64,R0lGODlhAwADAPMAAJI8F59VNZqGe6+LfbKNfqiNhbeSgrakl7ipnQAAAAAA AAAAAAAAAAAAAAAAAAAAACH5BAAAAAAALAAAAAADAAMAQAQHkIyAjqgiAgA7"},{"url":"https://files.venuu.se/attachments/000/260/730/b07093d1df0ce7cb608088fcb53b507b5ae97a0f.jpg","placeholder":"data:image/gif;base64,R0lGODlhAwADAPMAAEQ5TMKNVnlshYN0hMikjsizpdHEstrJtcO7xAAAAAAA AAAAAAAAAAAAAAAAAAAAACH5BAAAAAAALAAAAAADAAMAQAQHkKACxKgjAgA7"},{"url":"https://files.venuu.se/attachments/000/260/729/22ee8579604bebbf5aa15701bd934f9d6ab37983.jpg","placeholder":"data:image/gif;base64,R0lGODlhAwADAPMAADIsMjU9cUA7Q1VKTV1RasKEU3BtgJSKjbujjQAAAAAA AAAAAAAAAAAAAAAAAAAAACH5BAAAAAAALAAAAAADAAMAQAQHEB0zBKggAgA7"},{"url":"https://files.venuu.se/attachments/000/260/733/812192ac8fc4b5d53018f628a88f92077d8086bc.jpg","placeholder":"data:image/gif;base64,R0lGODlhAwADAPMAABsaIxgiS05CUU9OUGFbU2RgZ51uUYd/e6SVhQAAAAAA AAAAAAAAAAAAAAAAAAAAACH5BAAAAAAALAAAAAADAAMAQAQHEJ0yCKggAgA7"},{"url":"https://files.venuu.se/attachments/000/260/734/288a9cb8a8bc1252b8645b7cbe5604aaa44c1635.jpg","placeholder":"data:image/gif;base64,R0lGODlhAwADAPMAAGgwJ2E9Nng/M3JIP3ldYI19fo6AicHBvrS5wgAAAAAA AAAAAAAAAAAAAAAAAAAAACH5BAAAAAAALAAAAAADAAMAQAQH8JRABqggAgA7"},{"url":"https://files.venuu.se/attachments/000/260/735/8d1ba9930012f9ca56b4e114010ce1a5857ae2cd.jpg","placeholder":"data:image/gif;base64,R0lGODlhAwADAPMAAB8QBh4UCTkkEkI6KkY8NW1WP2ZUQWdXQXhkVwAAAAAA AAAAAAAAAAAAAAAAAAAAACH5BAAAAAAALAAAAAADAAMAQAQHUIBAkKkmAgA7"}],"locale":"sv"}]};
+
+//]]>
+</script><div data-react-class="VenueProfileSimilarVenues" data-component-id="709xlDgt1MxUgw"></div>
+</div>
+<div class="b-venue-content-section__back-to-search">
+<a class="b-venue-back-to-search" href="/lokaler"><i class="fa-solid fa-chevron-left b-venue-back-to-search__icon" aria-hidden="true"></i>
+Sök lokaler (2400+)
+</a></div>
+</div>
+</div>
+</div>
+</section>
+<script>
+//<![CDATA[
+window.Venuu.REACT_PROPS = window.Venuu.REACT_PROPS || {};
+window.Venuu.REACT_PROPS["VenueMobileCTAs:OdN9fcTC3DhOrg"] = {"obfuscatedNumber": "","venueId": 33400,"venueLocale": "sv","defaultEmail": null,"defaultName": null,"defaultEventType": null,"experience": false,"showPhoneNumberCTA": false};
+
+//]]>
+</script><div data-react-class="VenueMobileCTAs" data-component-id="OdN9fcTC3DhOrg"><div class="_5hHIyDLez7fHOiAW5f7OXo"><a href="#new-price-request" class="_3Kpn9LeTEFM2R2drcNEzie">Skicka förfrågan</a></div></div>
+<script type="application/ld+json">
+{
+  "@context": "http://schema.org",
+  "@type": "WebPage",
+  "url": "https://venuu.se/lokaler/kung-carl-kungsgatan",
+  "name": "Kung Carl / Kungsgatan",
+  "image": "https://files.venuu.se/attachments/000/319/545/3cb3dca436d2c8c19f052377d73fb284e996c8e6.jpg",
+  "breadcrumb": {
+    "@context": "http://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      {
+        "@type": "ListItem",
+        "item": {
+          "@id": "https://venuu.se/lokaler",
+          "name": "Lokaler"
+        },
+        "position": 1
+      },
+      {
+        "@type": "ListItem",
+        "item": {
+          "@id": "https://venuu.se/lokaler?location=Stockholm",
+          "name": "Stockholm"
+        },
+        "position": 2
+      },
+      {
+        "@type": "ListItem",
+        "item": {
+          "@id": "https://venuu.se/lokaler/kung-carl-kungsgatan",
+          "name": "Kung Carl / Kungsgatan"
+        },
+        "position": 3
+      }
+    ]
+  }
+}
+</script>
+
+</div>
+<footer class="b-footer">
+<div class="row">
+<div class="b-footer__container">
+<a href="/"><img class="b-footer__logo" src="https://assets.venuu.se/assets/v3/venuu_logo_large_white-7c8b761d.png" />
+</a><div class="b-footer__languages">
+<div class="b-footer__language-option">
+<a data-venuu-t="{&quot;Link Location&quot;:&quot;Footer&quot;,&quot;Target Locale&quot;:&quot;fi&quot;}" data-venuu-t-name="Changed Language" title="Suomi" href="/fi/tilat/kung-carl-kungsgatan">Suomi</a>
+</div>
+<div class="b-footer__language-option b-footer__language-option--bold">
+<a data-venuu-t="{&quot;Link Location&quot;:&quot;Footer&quot;,&quot;Target Locale&quot;:&quot;sv&quot;}" data-venuu-t-name="Changed Language" title="Svenska" href="/lokaler/kung-carl-kungsgatan">Svenska</a>
+</div>
+<div class="b-footer__language-option">
+<a data-venuu-t="{&quot;Link Location&quot;:&quot;Footer&quot;,&quot;Target Locale&quot;:&quot;en&quot;}" data-venuu-t-name="Changed Language" title="English" href="/en/venues/kung-carl-kungsgatan">English</a>
+</div>
+</div>
+<div class="b-footer__links">
+<div class="b-footer__list">
+<h3>För leverantörer</h3>
+<ul>
+<li>
+<a data-reveal-ajax="true" data-reveal-id="register-modal" href="/register">Registrera dig</a>
+</li>
+<li>
+<a data-reveal-ajax="true" data-reveal-id="login-modal" href="/login">Logga in</a>
+</li>
+<li>
+<a href="/lagg-till-din-lokal">Lägg till din lokal</a>
+</li>
+</ul>
+</div>
+<div class="b-footer__list">
+<h3>För arrangörer</h3>
+<ul>
+<li>
+<a href="/om-foretaget/kontaktuppgifter">Kontaktinformation</a>
+</li>
+</ul>
+</div>
+<div class="b-footer__list">
+<h3>Mer</h3>
+<ul>
+<li>
+<a href="/om-foretaget">Om Venuu</a>
+</li>
+<li>
+<a href="https://blog.venuu.se">Blogg</a>
+</li>
+</ul>
+</div>
+<div class="b-footer__list country-list">
+<h3>Länder</h3>
+<ul>
+<li>
+<a href="https://venuu.com/es/es/espacios"><span class="b-footer__list-icon flag-icon flag-icon-es"></span>
+Spanien
+</a></li>
+
+<li>
+<a href="https://venuu.com/dk/da/venues"><span class="b-footer__list-icon flag-icon flag-icon-dk"></span>
+Danmark
+</a></li>
+
+<li>
+<a href="https://venuu.fi/tilat"><span class="b-footer__list-icon flag-icon flag-icon-fi"></span>
+Finland
+</a></li>
+
+<li>
+<a href="https://venuu.se/lokaler"><span class="b-footer__list-icon flag-icon flag-icon-se"></span>
+Sverige
+</a></li>
+
+<li>
+<a href="https://venuu.com/de/de/venues"><span class="b-footer__list-icon flag-icon flag-icon-de"></span>
+Tyskland
+</a></li>
+
+<li>
+<a href="https://venuu.com/int/en/venues"><i class="fa-solid fa-globe fa-fw b-footer__list-icon" aria-hidden="true"></i>
+Andra
+</a></li>
+
+</ul>
+</div>
+</div>
+<hr>
+<div class="b-footer__legal-links">
+<a class="cky-banner-element" href="#">Inställningar för cookies</a>
+<a target="_blank" href="/terms-of-use">Användarvillkor</a>
+<a target="_blank" href="/privacy-policy">Integritetspolicy</a>
+</div>
+</div>
+</div>
+</footer>
+
+<script>
+//<![CDATA[
+window.Putki = {"webpack_public_path":"https://assets.venuu.se/assets/v3/bundle/sv/","application_version":12936,"application_version_git":"7d83da92f62241420a8ad497af48582c9c9223e5","current_site":"venuu_se","enabled_features":["static_pages","missing_invoicing_details_notice","reporting_reminders","old_inquiry_recipient_persona","search_links_in_main_nav","reference_customers_banner","venue_type_search","email_marketing_consent_venues","invoicing_via_stripe","event_outcomes","external_discussions","edit_opening_hours","filter_fixed_time_options","show_opening_hours_in_calendar","new_conversation_app"],"controller":"profiles/venue_profiles","action":"show","user_tracking_data":{"email":null,"customer_type":null},"disable_external_js":false,"auth_token":null,"jitsu_domain":"cmev1onzh00002e6idy6yj9aa.d.jitsu.com","jitsu_browser_write_key":"fp1nIR6ppd4rpvrt7Q3KoiNh0YQCV8ri:sjQOWEVFKxWR7KO5VG684Q699o6LrhGg","remarketing_details":{"page":"offerdetail","id":33400},"analytics":{"Venue":"Kung Carl / Kungsgatan","Venue Availability Provider":"","Venue Capacity Sitting":45,"Venue Capacity Standing":45,"Venue City":"Stockholm","Venue Creation Date":"2025-05-11T11:57:39.000Z","Venue Description Text Length":812,"Venue Floor Area":47.0,"Venue Group Count":1,"Venue Has Phone Number":false,"Venue Has Virtual Tours":false,"Venue Allows Booking Inquiry":false,"Venue ID":33400,"Venue Image Count":5,"Venue Is Published":true,"Venue Is Rogue":false,"Venue Meeting Package Count":1,"Venue Celebration Package Count":0,"Venue Experience Package Count":0,"Venue Venue Package Count":1,"Venue Packages Count":2,"Venue Price Request Count":8,"Venue Rent Per Day":0,"Venue Rent Per Hour":0,"Venue Rent Per Person":537,"Venue Review Average":4.0,"Venue Review Count":1,"Venue Sales Guarantee":0,"Venue Sibling Count":9,"Similar Venues Count":6,"Page View UUID":"8f6f8118-0c28-4339-83b8-0b7b599058d8"},"event_types":[{"id":31,"i18n_key":"party","created_at":"2013-07-31T00:14:50.000Z","updated_at":"2015-03-04T14:21:04.000Z"},{"id":33,"i18n_key":"wedding","created_at":"2013-07-31T00:14:50.000Z","updated_at":"2015-03-04T14:21:04.000Z"},{"id":37,"i18n_key":"dinner","created_at":"2013-07-31T00:14:50.000Z","updated_at":"2015-03-04T14:21:04.000Z"},{"id":41,"i18n_key":"meeting","created_at":"2013-07-31T00:14:50.000Z","updated_at":"2015-03-04T14:21:04.000Z"},{"id":42,"i18n_key":"conference","created_at":"2013-07-31T00:14:50.000Z","updated_at":"2015-03-04T14:21:04.000Z"},{"id":60,"i18n_key":"christmas_party","created_at":"2017-07-11T11:44:34.000Z","updated_at":"2017-07-11T11:44:34.367Z"},{"id":61,"i18n_key":"business_event","created_at":"2020-12-11T14:03:54.000Z","updated_at":"2020-12-11T14:03:54.149Z"},{"id":63,"i18n_key":"company_party","created_at":"2020-12-11T14:03:54.000Z","updated_at":"2020-12-11T14:03:54.166Z"},{"id":65,"i18n_key":"team_building","created_at":"2020-12-22T14:55:41.000Z","updated_at":"2020-12-22T14:55:41.115Z"}],"venue":{"latitude":59.3363,"longitude":18.0717,"bookingInquiryEnabled":false},"added_to_wishlist":false};
+//]]>
+</script>
+<script>
+//<![CDATA[
+!function(){"use strict";var e,a,t,f,c,d,r,n,o,b,i={},u={};function l(e){var a=u[e];if(void 0!==a)return a.exports;var t=u[e]={id:e,loaded:!1,exports:{}};return i[e].call(t.exports,t,t.exports,l),t.loaded=!0,t.exports}l.m=i,e=[],l.O=function(a,t,f,c){if(t){c=c||0;for(var d=e.length;d>0&&e[d-1][2]>c;d--)e[d]=e[d-1];e[d]=[t,f,c];return}for(var r=1/0,d=0;d<e.length;d++){for(var t=e[d][0],f=e[d][1],c=e[d][2],n=!0,o=0;o<t.length;o++)(!1&c||r>=c)&&Object.keys(l.O).every(function(e){return l.O[e](t[o])})?t.splice(o--,1):(n=!1,c<r&&(r=c));if(n){e.splice(d--,1);var b=f();void 0!==b&&(a=b)}}return a},l.n=function(e){var a=e&&e.__esModule?function(){return e.default}:function(){return e};return l.d(a,{a:a}),a},t=Object.getPrototypeOf?function(e){return Object.getPrototypeOf(e)}:function(e){return e.__proto__},l.t=function(e,f){if(1&f&&(e=this(e)),8&f||"object"==typeof e&&e&&(4&f&&e.__esModule||16&f&&"function"==typeof e.then))return e;var c=Object.create(null);l.r(c);var d={};a=a||[null,t({}),t([]),t(t)];for(var r=2&f&&e;"object"==typeof r&&!~a.indexOf(r);r=t(r))Object.getOwnPropertyNames(r).forEach(function(a){d[a]=function(){return e[a]}});return d.default=function(){return e},l.d(c,d),c},l.d=function(e,a){for(var t in a)l.o(a,t)&&!l.o(e,t)&&Object.defineProperty(e,t,{enumerable:!0,get:a[t]})},l.f={},l.e=function(e){return Promise.all(Object.keys(l.f).reduce(function(a,t){return l.f[t](e,a),a},[]))},l.u=function(e){return""+(({3184:"reactPlayerHls",3743:"reactPlayerVimeo",4258:"reactPlayerMux",4439:"reactPlayerYouTube",4736:"vendor",7664:"reactPlayerPreview",7982:"js-styles",8055:"reactPlayerWistia",8443:"reactPlayerDash",8592:"common"})[e]||e)+"."+({13:"e96d7579a2782d6794ec",15:"70b3925ff1443cc9f254",126:"70b147293cb86a1c447a",191:"1199a4cfd559ed25c1e4",206:"43093ea1131bb46305e2",276:"de3e29ac3fb9be13ed5a",286:"2d402e8c8aabeb14b5ee",328:"db93a9a4c7cbc1e70710",335:"a818e99cdd705195f55e",405:"05fd75df5b6cee1e7365",517:"6856b68f04579e3a9c9c",529:"9056cf32193fb84baf9a",564:"3d877c2000214cf16c76",619:"2b00946b4e94e717e521",651:"dac797d05774f4840219",696:"ae76c0fa754497d9377c",726:"4542785e3ca896d912d8",771:"44c0dfecf25e6cff4a99",816:"c04d7da3d42e07310dd8",914:"4910d7b92125b47898c9",1185:"70fa908fffe39cffe5f2",1190:"5d4b7af5f04b755f0672",1221:"5bd93c6e9da67073cd9b",1285:"86f4a6d0ef8a00cd4ad0",1714:"baa69a45a1b76e049697",1762:"39fd159277a3e69d344f",1895:"993b94224b7148d46980",1969:"ff49aad6fb3e1c2036f3",2211:"65500a6f07ff70880b37",2302:"ca6719084f3f4a8dbba6",2534:"c0a4ab46d0e01b6ff7f1",2540:"029c123494564bed5158",2586:"062181894543d01298f0",2664:"f89e6ca4588b4a54cde6",2789:"58fc9d1feef0c98ff782",2920:"4d5de5f997d5ecc5540f",3184:"4d253b0ba1d168baec9d",3248:"8443d481492f658ba885",3263:"a5747413e6d46ab0c593",3363:"47f4fbd086d331a404d4",3453:"c1eb79df9547f142a2d2",3567:"8b6383f402ae71d84354",3743:"92dcd379cd7226808e4a",3897:"df7ad0190a3f1ce9d165",4114:"c69646dbbfb686b9690d",4212:"cb292dccc318915fdae7",4222:"e1d883f8b055975da5b6",4244:"ec03c2463489aa2329a6",4258:"5f8142e834e47a2e163f",4300:"a9ab9e4891ebb64960f4",4316:"fe86da45344f784281d9",4330:"c178fc05eeac27b4c5a2",4354:"ef17afb40569c8c80e9b",4388:"214d39b247590884c4f5",4439:"68f49897594da74e343b",4458:"b7207a2f42adc1d7e08f",4601:"89e34f37f0cdbdbc3747",4670:"77c212786de6a9815f09",4736:"d4cfc6647427df71ae1a",4829:"bc771392147715ca2757",5032:"7a58ff9e8f1c0bf70b24",5072:"5a2ac504f794cd825f97",5288:"ea2415b04ed73551485b",5356:"f261c6be8f7a532b702d",5735:"12424a0c8fdad67b0625",6216:"558a8cffc5c17d9d1af9",6223:"4d19cab8c960c7806c6e",6334:"9c81a8c79e45175d197f",6386:"c1ed116102e108278ce3",6465:"4af5b1f339494ce55ed4",6569:"826011910d341afcde22",6711:"2d3c71020e14894df2d8",6739:"9460c07eddede15bc10b",6869:"731eaa722a6b60f94857",6984:"b9b6961ff229e66dbf33",6992:"d469d09784f1daee76e9",7130:"55a7e1d9f266a558938c",7157:"4da838d799083e0643ec",7255:"12d138382c7aa4e757b4",7414:"4c58b84dad46104683d1",7664:"6974f61549246133e372",7801:"ba283bf69c87e24e712a",7803:"6c65358177fe2476877a",7823:"8677b97d393f61511688",7940:"21b57617392e4959faee",7944:"883d2972fe3492e5f82b",7982:"1ee52a63d0bd3a15f9be",8055:"c95465956a94bfd87d91",8083:"9643a58355968697009e",8140:"0bb6844d3c4658c1565e",8249:"b215c30e37d632c73f9e",8286:"dbe79ba00ea7b12e8390",8386:"6ad8f21010dae3ba0a4a",8397:"c318b3da557b3c810467",8443:"723d78dee57e7b096861",8540:"bb58be8dbe390c9bcd72",8591:"0c1c8b5eb63a6f1925a1",8592:"c76224c003392cdf827d",8652:"9ad8954459137fa4ed88",8890:"fb44dbd27cd0efcbeb4a",9096:"74daa4c6880b153dd425",9111:"79837a7df3fa7dae99d2",9116:"105d1c1b05361339a684",9169:"59fe83f9d5e9b354536f",9283:"715f4fd20841fd2a52da",9290:"4ca160341b53c37de31b",9371:"ce230b74be554def8caa",9415:"72b76c4a3b088d322cb9",9433:"19c81a1104869f9f34e2",9551:"6a600fd68632dc0816aa",9720:"dbbaad0f013ba530cde9",9727:"06c5a3234278bf4081c0",9753:"89c619fc7654ff2c17bb",9954:"e83eae9626e7fdafda1f"})[e]+".js"},l.miniCssF=function(e){return""+({368:"rails-styles",2941:"tailwind-styles",7982:"js-styles",8642:"metrics-dashboard-styles"})[e]+"."+({368:"21c6ab4f52268b1b7f97",2941:"c98b19107c79523fe2aa",7982:"1ee52a63d0bd3a15f9be",8642:"326111a1a732efdbae2c"})[e]+".css"},l.g=function(){if("object"==typeof globalThis)return globalThis;try{return this||Function("return this")()}catch(e){if("object"==typeof window)return window}}(),l.hmd=function(e){return(e=Object.create(e)).children||(e.children=[]),Object.defineProperty(e,"exports",{enumerable:!0,set:function(){throw Error("ES Modules may not assign module.exports or exports.*, Use ESM export syntax, instead: "+e.id)}}),e},l.o=function(e,a){return Object.prototype.hasOwnProperty.call(e,a)},f={},l.l=function(e,a,t,c){if(f[e])return void f[e].push(a);if(void 0!==t)for(var d,r,n=document.getElementsByTagName("script"),o=0;o<n.length;o++){var b=n[o];if(b.getAttribute("src")==e){d=b;break}}d||(r=!0,(d=document.createElement("script")).charset="utf-8",d.timeout=120,l.nc&&d.setAttribute("nonce",l.nc),d.src=e),f[e]=[a];var i=function(a,t){d.onerror=d.onload=null,clearTimeout(u);var c=f[e];if(delete f[e],d.parentNode&&d.parentNode.removeChild(d),c&&c.forEach(function(e){return e(t)}),a)return a(t)},u=setTimeout(i.bind(null,void 0,{type:"timeout",target:d}),12e4);d.onerror=i.bind(null,d.onerror),d.onload=i.bind(null,d.onload),r&&document.head.appendChild(d)},l.r=function(e){"u">typeof Symbol&&Symbol.toStringTag&&Object.defineProperty(e,Symbol.toStringTag,{value:"Module"}),Object.defineProperty(e,"__esModule",{value:!0})},l.nmd=function(e){return e.paths=[],e.children||(e.children=[]),e},l.p="",c=function(e,a,t,f){var c=document.createElement("link");return c.rel="stylesheet",c.type="text/css",c.onerror=c.onload=function(d){if(c.onerror=c.onload=null,"load"===d.type)t();else{var r=d&&("load"===d.type?"missing":d.type),n=d&&d.target&&d.target.href||a,o=Error("Loading CSS chunk "+e+" failed.\n("+n+")");o.code="CSS_CHUNK_LOAD_FAILED",o.type=r,o.request=n,c.parentNode.removeChild(c),f(o)}},c.href=a,document.head.appendChild(c),c},d=function(e,a){for(var t=document.getElementsByTagName("link"),f=0;f<t.length;f++){var c=t[f],d=c.getAttribute("data-href")||c.getAttribute("href");if("stylesheet"===c.rel&&(d===e||d===a))return c}for(var r=document.getElementsByTagName("style"),f=0;f<r.length;f++){var c=r[f],d=c.getAttribute("data-href");if(d===e||d===a)return c}},r={134:0},l.f.miniCss=function(e,a){if(r[e])a.push(r[e]);else 0!==r[e]&&({7982:1})[e]&&a.push(r[e]=new Promise(function(a,t){var f=l.miniCssF(e),r=l.p+f;if(d(f,r))return a();c(e,r,a,t)}).then(function(){r[e]=0},function(a){throw delete r[e],a}))},n={134:0},l.f.j=function(e,a){var t=l.o(n,e)?n[e]:void 0;if(0!==t)if(t)a.push(t[2]);else if(134!=e){var f=new Promise(function(a,f){t=n[e]=[a,f]});a.push(t[2]=f);var c=l.p+l.u(e),d=Error();l.l(c,function(a){if(l.o(n,e)&&(0!==(t=n[e])&&(n[e]=void 0),t)){var f=a&&("load"===a.type?"missing":a.type),c=a&&a.target&&a.target.src;d.message="Loading chunk "+e+" failed.\n("+f+": "+c+")",d.name="ChunkLoadError",d.type=f,d.request=c,t[1](d)}},"chunk-"+e,e)}else n[e]=0},l.O.j=function(e){return 0===n[e]},o=function(e,a){var t,f,c=a[0],d=a[1],r=a[2],o=0;if(c.some(function(e){return 0!==n[e]})){for(t in d)l.o(d,t)&&(l.m[t]=d[t]);if(r)var b=r(l)}for(e&&e(a);o<c.length;o++)f=c[o],l.o(n,f)&&n[f]&&n[f][0](),n[f]=0;return l.O(b)},(b=self.webpackChunk=self.webpackChunk||[]).forEach(o.bind(null,0)),b.push=o.bind(null,b.push.bind(b)),l.nc=void 0}();
+//# sourceMappingURL=chunkManifest.abea18fcb2d07517084a.js.map
+//]]>
+</script>
+<script src="https://assets.venuu.se/assets/v3/bundle/sv/vendor.d4cfc6647427df71ae1a.js">
+//<![CDATA[
+
+//]]>
+</script>
+<script src="https://assets.venuu.se/assets/v3/bundle/sv/common.c76224c003392cdf827d.js">
+//<![CDATA[
+
+//]]>
+</script>
+<script src="https://assets.venuu.se/assets/v3/bundle/sv/main.92b7681405be563e228d.js">
+//<![CDATA[
+
+//]]>
+</script>
+<script src="https://assets.venuu.se/assets/v3/bundle/sv/js-styles.1ee52a63d0bd3a15f9be.js">
+//<![CDATA[
+
+//]]>
+</script>
+<script>
+!function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;
+n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;
+t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,
+document,'script','https://connect.facebook.net/en_US/fbevents.js');
+
+function advertisementConsentGiven() {
+    const re = new RegExp("cookieyes-consent=([^;]+)");
+    const rawValue = re.exec(document.cookie);
+    const cookieValue = (rawValue != null) ? unescape(rawValue[1]) : null;
+
+    if (cookieValue) {
+        const cookiePairs = cookieValue.split(',').map((pair) => pair.trim());
+        const cookieObj = {};
+        cookiePairs.forEach((pair) => {
+            const [key, value] = pair.split(':');
+            cookieObj[key] = value;
+        });
+
+    	return cookieObj['advertisement'] === 'yes'
+    }
+    return false
+}
+
+if (advertisementConsentGiven()) {
+  fbq('consent', 'grant');
+} else {
+  fbq('consent', 'revoke');
+}
+
+fbq('init', '764413720342631');
+fbq('track', 'PageView');
+
+document.addEventListener("cookieyes_consent_update", function (eventData) {
+  const data = eventData.detail;
+  if (data.accepted.includes("advertisement")) {
+    fbq('consent', 'grant');
+  }
+});
+</script>
+<noscript><img height="1" width="1" style="display:none"
+src="https://www.facebook.com/tr?id=764413720342631&ev=PageView&noscript=1"
+/></noscript>
+
+<script>
+  fbq('track', 'ViewContent');
+</script>
+
+<dialog class="b-dialog b-dialog--small" closedby="any" id="login-modal"></dialog>
+<dialog class="b-dialog b-dialog--small" closedby="any" id="register-modal"></dialog>
+
+</div>
+<!-- Portal target DateInput renders its calendar into; without it the -->
+<!-- calendar has nowhere to mount. -->
+<div id="popper-container"></div>
+</body>
+</html>

@@ -1,0 +1,33 @@
+{
+ "city_slug": "stockholm-se",
+ "city_name": "Stockholm",
+ "country": "Sweden",
+ "target_date": null,
+ "date_window": "2027-01-01 to 2027-12-31",
+ "target_attendance": 50,
+ "currency": "SEK",
+ "currency_assumptions": [
+  "Venue prices are researched and stored in SEK (cost_local_amount / cost_local_currency = SEK). Every USD figure uses the ECB euro foreign exchange reference rates dated 2026-11-30 and fetched 2026-12-01: EUR 1 = USD 1.0894 and EUR 1 = SEK 11.2320, so SEK 1 = USD 0.096990. See fx_evidence_2026-12-01.md for the hand recomputations.",
+  "Swedish venue pages quote prices either 'ex moms' (VAT excluded) or inclusive of 25% VAT. The recorded local amount is the printed figure exactly as published; no VAT is added or removed by this research. The VAT status of each recorded figure is stated in that record's evidence.observed_facts, and a final-quote question is attached wherever VAT or a weekend surcharge is not printed.",
+  "Where a venue publishes a full-day band it is recorded as published_rate / day. Where a venue publishes only a half-day price, no day figure is inferred. Where the price is a per-person conference package rather than a room rate (the Swedish norm at hotels and conference houses), the room is recorded with cost_basis unknown and a confirm-cost question, because a per-person figure multiplied by 50 would be a derived number, not a published one.",
+  "Scoring uses the 8-hour fallback window (09:00-17:00), matching the period bundle contract that accepts only 8 or 9 hours. The scorer's --event-date is set to the research access date 2026-12-01 (the established pattern from the Milan bundle) because no 2027 date is selected: the freshness weight then measures evidence age at research time, not at an event. No 2027 date is selected, ranked or recommended."
+ ],
+ "workflow_phase": "venue",
+ "budget_usd": 5000.0,
+ "research_completed_on": "2026-12-01",
+ "holiday_and_school_context_note": "Only the SE public holiday rows and the SE:stockholm school rows in the plan-event registry edition 2026-11-28 are used for date context; no Swedish or Stockholm holiday date is stated in this package from any other source. Both SE and SE:stockholm carry a coverage row attesting 2027-01-01..2028-01-07. No Saturday is selected, ranked or recommended. The registry carries no SE row for 1 May 2027 and no Stockholm civic row; both omissions are declared gaps, not findings.",
+ "open_questions": [
+  "No date is selected, ranked or recommended in this run. The whole 2027 calendar year was swept and the venue set is date-independent; every venue carries its own Saturday and 09:00-21:00 availability question.",
+  "Stockholm's 50-seat market publishes capacity far more often than it publishes money: 10 of the 21 rooms carry a printed figure and 11 carry none, and the 10 printed figures run from USD 949.54 (Sjöfartshuset Skeppsbrorummet, SEK 9,790 weekend) to USD 3,191.00 (7A Aulan, SEK 32,900 'from'), i.e. at most 63.8% of the soft budget.",
+  "Only 8 of the 21 rooms reach shortlist_ready and 13 are leads. Eleven rooms print no metro, bus or rail stop on any page captured (Sjöfartshuset x2, SNS x2, Cecil, ABF x2, Nacka konferenscenter, Epicenter, Impact Hub, Ulfsunda), so their nearest stop is recorded as unknown with a location question rather than inferred from the address.",
+  "The 09:00-21:00 window is published by 2 rooms only (both Sjöfartshuset rooms, 08:00-17:00, which supports 09:00-17:00 and not the evening extension). The other 19 publish no hours and carry an event_window question.",
+  "Alcohol is an event-licence question, not a room amenity: not one of the 21 venue pages publishes an alcohol permission for a rented room (21/21 unknown), and no record claims a hotel bar is a permission. Food delivery from an outside caterer is equally unanswered (21/21 unknown).",
+  "Wi-Fi is confirmed on 7 rooms and screen or projector on 15; only one room (SNS Stor konferenssal) states that recording and livestream are possible. Video evidence is therefore thin, which matters for a filmed community day.",
+  "None of the 21 records is a booking, a hold or a partner commitment; every price is a published rate, never a written quote. Two rooms (Westmanska Adlersparre and Ulfsunda Rikssalen) have no coordinate because their pages print no street number or the address lookup returned no hit.",
+  "The community map is active at the top but thin in Web3: 4 active groups (Stockholm Data Science, Swedish Bitcoin Meetups, AI Labs Live, Norrsken House Stockholm), 7 intermittent and 2 dormant, all 13 with a public contact route; no group publishes co-host or sponsorship language, so no record claims co-host openness."
+ ],
+ "recommendation": {
+  "selected_venue": null,
+  "rationale": "Run A evidence package only. No venue is selected and no date is proposed; Joe decides both from the evidence. The scorer's tiers are recorded in venues.shortlist.json with the ECB-based USD costs at the 8-hour fallback window."
+ }
+}

@@ -1,0 +1,660 @@
+<!DOCTYPE html>
+<html class="modernizr-no-js" lang="sv">
+<head>
+<meta charset="utf-8">
+<meta content="width=device-width, initial-scale=1.0" name="viewport">
+<title>800+ konferenslokaler i Stockholm - Venuu.se</title>
+<meta name="description" content="Hitta 800+ konferenslokaler i Stockholm. Jämför kapacitet, områden, teknik och prisupplägg och hitta rätt lokal för er konferens.">
+<link rel="canonical" href="https://venuu.se/konferenslokal-stockholm">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="sv_SE">
+<meta property="og:site_name" content="Venuu.se">
+<meta property="og:image" content="https://assets.venuu.se/assets/v3/og-images/default-sv-1d52ecf2.jpg">
+<link rel="icon" type="image/x-icon" href="https://assets.venuu.se/assets/v3/favicon-20fef3a4.ico" />
+<link rel="apple-touch-icon" type="image/png" href="https://assets.venuu.se/assets/v3/apple-touch-icon-152-b9f9b688.png" sizes="152x152" />
+<link rel="apple-touch-icon" type="image/png" href="https://assets.venuu.se/assets/v3/apple-touch-icon-144-627f06b1.png" sizes="144x144" />
+<link rel="apple-touch-icon" type="image/png" href="https://assets.venuu.se/assets/v3/apple-touch-icon-120-d23f7635.png" sizes="120x120" />
+<link rel="apple-touch-icon" type="image/png" href="https://assets.venuu.se/assets/v3/apple-touch-icon-114-abb3eb4d.png" sizes="114x114" />
+<link rel="apple-touch-icon" type="image/png" href="https://assets.venuu.se/assets/v3/apple-touch-icon-76-0d0c4672.png" sizes="76x76" />
+<link rel="apple-touch-icon" type="image/png" href="https://assets.venuu.se/assets/v3/apple-touch-icon-72-9c9efdb2.png" sizes="72x72" />
+<link rel="apple-touch-icon" type="image/png" href="https://assets.venuu.se/assets/v3/apple-touch-icon-57-53e305ad.png" />
+
+<link rel="stylesheet" href="https://assets.venuu.se/assets/v3/bundle/sv/rails-styles.21c6ab4f52268b1b7f97.css" media="all" />
+<link rel="stylesheet" href="https://assets.venuu.se/assets/v3/bundle/sv/js-styles.1ee52a63d0bd3a15f9be.css" media="all" />
+<link rel="stylesheet" href="https://assets.venuu.se/assets/v3/bundle/sv/tailwind-styles.c98b19107c79523fe2aa.css" media="all" />
+<script>
+  window.Venuu = {};
+  window.__ENVIRONMENT__ = "production";
+</script>
+<script>
+  (function () {
+    'use strict';
+  
+    // A form can submit natively before its React fields ever mount — the
+    // bundle is still downloading, or the field's own chunk hasn't resolved
+    // yet (VEN-1821). Layer 1 (server-rendered fallback values) makes that
+    // submit harmless once it happens, but a user who submits mid-mount
+    // still loses whatever they were about to pick in that field. This runs
+    // inline, before any bundled script, so it is armed for the whole
+    // window a slow mount can open.
+    //
+    // A mount can relate to its form two ways: the mount is a field inside
+    // the form (`data-react-class` under the form), or the mount is the
+    // form's own React-rendered wrapper (`data-react-class` around the
+    // form) — VEN-1819 and VEN-1820 are the latter.
+    var RELEASE_AFTER_MS = 15000;
+    var installedAt = Date.now();
+    var NOTICE_CLASS = 'js-pre-mount-submit-guard-notice';
+    var NOTICE_TEXT = "This form is still loading — please wait a moment and try again.";
+    var noticedForms = [];
+  
+    function blockingMount(form) {
+      return (
+        form.querySelector('[data-react-class]:not([data-react-mounted])') ||
+        form.closest('[data-react-class]:not([data-react-mounted])')
+      );
+    }
+  
+    // The notice goes next to the blocking mount, outside its subtree —
+    // React's commit replaces everything inside the mount, so anything
+    // appended inside it disappears without a trace the moment it lands.
+    function showNotice(form, mount) {
+      if (form.__preMountNotice) return;
+  
+      var notice = document.createElement('p');
+      notice.className = NOTICE_CLASS;
+      notice.setAttribute('role', 'alert');
+      notice.textContent = NOTICE_TEXT;
+      mount.parentNode.insertBefore(notice, mount.nextSibling);
+  
+      form.__preMountNotice = notice;
+      noticedForms.push(form);
+    }
+  
+    document.addEventListener(
+      'submit',
+      function (event) {
+        var form = event.target;
+        if (!form || form.tagName !== 'FORM') return;
+        // Past the release window, Layer 1's fallback values are the floor
+        // this form will submit with — better than trapping the user on a
+        // bundle that may never arrive.
+        if (Date.now() - installedAt > RELEASE_AFTER_MS) return;
+  
+        var mount = blockingMount(form);
+        if (!mount) return;
+  
+        event.preventDefault();
+        event.stopPropagation();
+        showNotice(form, mount);
+      },
+      true
+    );
+  
+    // Layer 2 marks a mount and fires this, bubbled, the instant it
+    // commits. Re-check every noticed form rather than trusting the event's
+    // own target, since a form can be waiting on more than one mount.
+    document.addEventListener('venuu:react-mounted', function () {
+      for (var i = noticedForms.length - 1; i >= 0; i--) {
+        var form = noticedForms[i];
+        if (blockingMount(form)) continue;
+  
+        form.__preMountNotice.parentNode.removeChild(form.__preMountNotice);
+        form.__preMountNotice = null;
+        noticedForms.splice(i, 1);
+      }
+    });
+  })();
+</script>
+
+<meta name="csrf-param" content="authenticity_token" />
+<meta name="csrf-token" content="Fe-dK4lCq1qKr3jb85VC_aX4IBGRKHytvYt5K9fJgDtBqKsL3aOPpFyi7vSKZsdqw56o5oWM8rLjlZNsHPud5A" />
+<!-- Google Tag Manager -->
+<script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+})(window,document,'script','dataLayer','GTM-WD38KXP');</script>
+<!-- End Google Tag Manager -->
+
+
+
+</head>
+<body class="select-icon-angle-down" itemscope="" itemtype="http://schema.org/WebPage">
+<div id="fb-root"></div>
+<div id="a11y-application-container">
+
+
+
+<!-- Google Tag Manager (noscript) -->
+<noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-WD38KXP"
+height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+<!-- End Google Tag Manager (noscript) -->
+
+<div class="l-container">
+<div class="b-landing-page-hero b-landing-page-hero--conference">
+<div class="b-landing-page-topbar">
+<a class="b-landing-page-topbar__logo" title="Venuu – hitta lokal för ditt event" href="/"></a>
+</div>
+<div class="b-landing-page-hero__search-bar-container">
+<h1 class="b-landing-page-hero__heading">
+Konferenslokaler i Stockholm
+
+</h1>
+<h2 class="b-landing-page-hero__ingress">
+Hitta alla konferenslokaler i Stockholm på Venuu.se! 
+</h2>
+<div class="b-landing-page-hero__action">
+<form action="/lokaler" class="b-search-bar" id="lp-form">
+<div class="b-search-bar__filter b-search-bar__filter__event-type">
+<label for="et">Typ av evenemang</label>
+<select name="et" id="et" class="b-search-bar__dropdown"><option disabled="disabled" value="">Fest, möte, konferens...</option>
+<option value="33">Bröllop</option>
+<option value="31">Fest</option>
+<option value="61">Företagsevent</option>
+<option value="63">Företagsfest</option>
+<option value="60">Julbord / Julfest</option>
+<option selected="selected" value="42">Konferens</option>
+<option value="37">Middag / Lunch</option>
+<option value="41">Möte</option>
+<option value="65">Team building / Kick Off</option></select>
+</div>
+<div class="b-search-bar__filter b-search-bar__filter__people">
+<label for="people">Antal personer</label>
+<input class="js-people-input" id="people" inputmode="numeric" max="10000" min="1" pattern="[0-9]*" placeholder="T.ex. 50" type="text">
+<input class="js-people-search" name="people" type="hidden">
+</div>
+<div class="b-search-bar__filter b-search-bar__filter__location">
+<label for="location">Område</label>
+<input type="text" name="location" id="location" value="Stockholm" placeholder="Stad eller region" autocomplete="off" class="b-search-bar__textinput" />
+</div>
+<div class="b-search-bar__filter b-search-bar__filter__extras">
+<input type="hidden" name="vt" id="vt" />
+<input type="hidden" name="vs" id="vs" />
+</div>
+<div class="b-search-bar__filter b-search-bar__filter__search">
+<button class="b-search-bar__button">Sök</button>
+</div>
+</form>
+
+</div>
+<div class="b-landing-page-hero__body">
+<ul class="b-value-promise">
+<li class="b-value-promise__item">
+<i class="fa-solid fa-check" aria-hidden="true"></i>
+2400+ lokaler
+</li>
+<li class="b-value-promise__item">
+<i class="fa-solid fa-check" aria-hidden="true"></i>
+Snabbt och enkelt
+</li>
+<li class="b-value-promise__item">
+<i class="fa-solid fa-check" aria-hidden="true"></i>
+Gratis bokning
+</li>
+</ul>
+
+</div>
+</div>
+</div>
+<p class="b-landing-page__what-is-venuu">
+Venuu är en <a href="/lokaler">bokningstjänst</a> för att hitta lokaler att hyra för fester, bröllop och konferenser.
+</p>
+
+<section class="b-landing-page__section" role="article">
+<h2 class="b-landing-page__heading">Hyr Stockholms bästa konferenslokaler </h2>
+<div class="b-landing-page__highlights-container">
+
+<a class="b-profile-card" href="/lokaler/sven-harrys-konstmuseum-konferensrummet">
+  <div class="b-profile-card__image-container">
+      <img src="https://files.venuu.se/attachments/000/363/227/840f207b95ba7b386cdc9b900288d264104aa5b6.jpg" alt="" class="b-profile-card__image">
+  </div>
+  <div class="b-profile-card__info">
+    <div class="b-profile-card__name">Sven-Harrys konstmuseum Konferensrummet</div>
+    <p>Stockholm</p>
+    <p>Fr. kr 5 900 dagshyra</p>
+    <div class="b-profile-card__venue-details">
+      <span class="b-profile-card__venue-details-left">
+        <div class="b-profile-card__rating">
+          <div class="rating" data-testid="rating"><i class="fa-regular fa-star b-profile-card__rating-empty-star" title="empty star" aria-hidden="true"></i><i class="fa-regular fa-star b-profile-card__rating-empty-star" title="empty star" aria-hidden="true"></i><i class="fa-regular fa-star b-profile-card__rating-empty-star" title="empty star" aria-hidden="true"></i><i class="fa-regular fa-star b-profile-card__rating-empty-star" title="empty star" aria-hidden="true"></i><i class="fa-regular fa-star b-profile-card__rating-empty-star" title="empty star" aria-hidden="true"></i></div>
+        </div>
+      </span>
+      <span class="b-profile-card__venue-details-right">
+        <span class="b-profile-card__venue-details-with-separator" title="Maxkapacitet sittande">
+          <i class="fa-kit fa-sitting" aria-hidden="true"></i>
+          14
+        </span>
+        <span class="b-profile-card__venue-details-with-separator" title="Maxkapacitet stående">
+          <i class="fa-solid fa-person" aria-hidden="true"></i>
+          20
+        </span>
+      </span>
+    </div>
+    <p class="b-profile-card__description">
+      Förlägg ert nästa möte eller er konferens till den exklusiva miljön i Konferensrummet hos Sven-Harrys konstmuseum, högst upp i det ikoniska guldhuset. Här möts ni i en inspirerande atmosfär bland konst och design, med direkt tillgång till en takterrass och milsvid utsikt över Vasaparken.
+    </p>
+  </div>
+</a>
+
+<a class="b-profile-card" href="/lokaler/nice-valley-kristinahuset-konferens">
+  <div class="b-profile-card__image-container">
+      <img src="https://files.venuu.se/attachments/000/240/563/923270322e83e829fc147a1086668477720487be.jpg" alt="" class="b-profile-card__image">
+  </div>
+  <div class="b-profile-card__info">
+    <div class="b-profile-card__name">Nice Valley / Kristinahuset Konferens</div>
+    <p>Sköndal</p>
+    <p>Fr. kr 4 000 dagshyra</p>
+    <div class="b-profile-card__venue-details">
+      <span class="b-profile-card__venue-details-left">
+        <div class="b-profile-card__rating">
+          <div class="rating" data-testid="rating"><i class="fa-regular fa-star b-profile-card__rating-empty-star" title="empty star" aria-hidden="true"></i><i class="fa-regular fa-star b-profile-card__rating-empty-star" title="empty star" aria-hidden="true"></i><i class="fa-regular fa-star b-profile-card__rating-empty-star" title="empty star" aria-hidden="true"></i><i class="fa-regular fa-star b-profile-card__rating-empty-star" title="empty star" aria-hidden="true"></i><i class="fa-regular fa-star b-profile-card__rating-empty-star" title="empty star" aria-hidden="true"></i></div>
+        </div>
+      </span>
+      <span class="b-profile-card__venue-details-right">
+        <span class="b-profile-card__venue-details-with-separator" title="Maxkapacitet sittande">
+          <i class="fa-kit fa-sitting" aria-hidden="true"></i>
+          40
+        </span>
+        <span class="b-profile-card__venue-details-with-separator" title="Maxkapacitet stående">
+          <i class="fa-solid fa-person" aria-hidden="true"></i>
+          40
+        </span>
+      </span>
+    </div>
+    <p class="b-profile-card__description">
+      Ladda batterierna vid natursköna Drevviken! Här kombineras underbara promenadstråk och grönytor med fullt utrustade mötesrum för videokonferens, wi-fi, TV-skärm och whiteboard. Boka smidiga konferenspaket med mat för hel- eller halvdagar och njut av sjöutsikten. Söker ni en komplett konferens Stockholm erbjuder denna oas perfekt fokus och avkoppling från start till slut!
+    </p>
+  </div>
+</a>
+
+<a class="b-profile-card" href="/lokaler/sturegatan-15-smedjan">
+  <div class="b-profile-card__image-container">
+      <img src="https://files.venuu.se/attachments/000/300/498/33a580a49ea6f4268c31c0d9a777fbf1625fae04.jpg" alt="" class="b-profile-card__image">
+  </div>
+  <div class="b-profile-card__info">
+    <div class="b-profile-card__name">Sturegatan 15 / Smedjan</div>
+    <p>Stockholm</p>
+    <p>Fr. kr 7 200 dagshyra</p>
+    <div class="b-profile-card__venue-details">
+      <span class="b-profile-card__venue-details-left">
+        <div class="b-profile-card__rating">
+          <div class="rating" data-testid="rating"><i class="fa-regular fa-star b-profile-card__rating-empty-star" title="empty star" aria-hidden="true"></i><i class="fa-regular fa-star b-profile-card__rating-empty-star" title="empty star" aria-hidden="true"></i><i class="fa-regular fa-star b-profile-card__rating-empty-star" title="empty star" aria-hidden="true"></i><i class="fa-regular fa-star b-profile-card__rating-empty-star" title="empty star" aria-hidden="true"></i><i class="fa-regular fa-star b-profile-card__rating-empty-star" title="empty star" aria-hidden="true"></i></div>
+        </div>
+      </span>
+      <span class="b-profile-card__venue-details-right">
+        <span class="b-profile-card__venue-details-with-separator" title="Maxkapacitet sittande">
+          <i class="fa-kit fa-sitting" aria-hidden="true"></i>
+          10
+        </span>
+        <span class="b-profile-card__venue-details-with-separator" title="Maxkapacitet stående">
+          <i class="fa-solid fa-person" aria-hidden="true"></i>
+          10
+        </span>
+      </span>
+    </div>
+    <p class="b-profile-card__description">
+      Glöm stela kontorslandskap och välj istället en inspirerande miljö på Sturegatan 15. Smedjan bjuder på en rå, industriell karaktär med synligt tegel och stora fönsterpartier som ger ett fantastiskt ljusinsläpp. Det är en kreativ oas mitt i city, perfekt för teamet som vill tänka nytt. Som konferenslokal Stockholm erbjuder denna plats en unik atmosfär där historisk charm möter modern teknik.
+    </p>
+  </div>
+</a>
+
+<a class="b-profile-card" href="/lokaler/ivar-stockholm-banksalen">
+  <div class="b-profile-card__image-container">
+      <img src="https://files.venuu.se/attachments/000/014/529/10016b6998bda8b72c6eff363b09c3d5430626a4.jpg" alt="" class="b-profile-card__image">
+  </div>
+  <div class="b-profile-card__info">
+    <div class="b-profile-card__name">Ivar Stockholm / Banksalen</div>
+    <p>Stockholm</p>
+    <p>Begär en offert</p>
+    <div class="b-profile-card__venue-details">
+      <span class="b-profile-card__venue-details-left">
+        <div class="b-profile-card__rating">
+          <div class="rating" data-testid="rating"><i class="fa-regular fa-star b-profile-card__rating-empty-star" title="empty star" aria-hidden="true"></i><i class="fa-regular fa-star b-profile-card__rating-empty-star" title="empty star" aria-hidden="true"></i><i class="fa-regular fa-star b-profile-card__rating-empty-star" title="empty star" aria-hidden="true"></i><i class="fa-regular fa-star b-profile-card__rating-empty-star" title="empty star" aria-hidden="true"></i><i class="fa-regular fa-star b-profile-card__rating-empty-star" title="empty star" aria-hidden="true"></i></div>
+        </div>
+      </span>
+      <span class="b-profile-card__venue-details-right">
+        <span class="b-profile-card__venue-details-with-separator" title="Maxkapacitet sittande">
+          <i class="fa-kit fa-sitting" aria-hidden="true"></i>
+          40
+        </span>
+        <span class="b-profile-card__venue-details-with-separator" title="Maxkapacitet stående">
+          <i class="fa-solid fa-person" aria-hidden="true"></i>
+          50
+        </span>
+      </span>
+    </div>
+    <p class="b-profile-card__description">
+      För det exklusiva och fokuserade mötet, boka Banksalen i detta mytomspunna palats. Detta mötesrum andas historia och ståtlig elegans, med bevarade detaljer som sätter en sofistikerad ton på arbetsdagen. Här får ni en ljus och rofylld miljö som främjar koncentration och viktiga beslut. Ett perfekt val för en konferens där varje detalj ska kännas genomtänkt och förstklassig.
+    </p>
+  </div>
+</a>
+
+<a class="b-profile-card" href="/lokaler/westmanska-palatset-bryggarkungen">
+  <div class="b-profile-card__image-container">
+      <img src="https://files.venuu.se/attachments/000/335/839/ebc0a6c9d10d05cc3e344f56ee4bd2ea57a21986.jpg" alt="" class="b-profile-card__image">
+  </div>
+  <div class="b-profile-card__info">
+    <div class="b-profile-card__name">Westmanska Palatset / Bryggarkungen</div>
+    <p>Stockholm</p>
+    <p>Fr. kr 26 900 dagshyra</p>
+    <div class="b-profile-card__venue-details">
+      <span class="b-profile-card__venue-details-left">
+        <div class="b-profile-card__rating">
+          <div class="rating" data-testid="rating"><i class="fa-regular fa-star b-profile-card__rating-empty-star" title="empty star" aria-hidden="true"></i><i class="fa-regular fa-star b-profile-card__rating-empty-star" title="empty star" aria-hidden="true"></i><i class="fa-regular fa-star b-profile-card__rating-empty-star" title="empty star" aria-hidden="true"></i><i class="fa-regular fa-star b-profile-card__rating-empty-star" title="empty star" aria-hidden="true"></i><i class="fa-regular fa-star b-profile-card__rating-empty-star" title="empty star" aria-hidden="true"></i></div>
+        </div>
+      </span>
+      <span class="b-profile-card__venue-details-right">
+        <span class="b-profile-card__venue-details-with-separator" title="Maxkapacitet sittande">
+          <i class="fa-kit fa-sitting" aria-hidden="true"></i>
+          150
+        </span>
+        <span class="b-profile-card__venue-details-with-separator" title="Maxkapacitet stående">
+          <i class="fa-solid fa-person" aria-hidden="true"></i>
+          0
+        </span>
+      </span>
+    </div>
+    <p class="b-profile-card__description">
+      Söker ni en konferensupplevelse med historisk pondus? Här möts ni av en ljus och luftig hörsal där 1700-talsarkitektur flätas samman med modern teknik. De höga fönstren släpper in rikligt med dagsljus och skapar en vaken atmosfär perfekt för skarpa sinnen och nya idéer. Det här är platsen för viktiga beslut och inspirerande föreläsningar, mitt i stadens puls men med en rogivande inramning som andas kvalitet. En mötesplats där historiens vingslag lyfter dagens visioner.
+    </p>
+  </div>
+</a>
+
+<a class="b-profile-card" href="/lokaler/sturegatan-15-bruket">
+  <div class="b-profile-card__image-container">
+      <img src="https://files.venuu.se/attachments/000/300/504/312fbcb1a0bb507b0d8ba43f902843dafb3788ab.jpg" alt="" class="b-profile-card__image">
+  </div>
+  <div class="b-profile-card__info">
+    <div class="b-profile-card__name">Sturegatan 15 / Bruket</div>
+    <p>Stockholm</p>
+    <p>Fr. kr 8 000 dagshyra</p>
+    <div class="b-profile-card__venue-details">
+      <span class="b-profile-card__venue-details-left">
+        <div class="b-profile-card__rating">
+          <div class="rating" data-testid="rating"><i class="fa-regular fa-star b-profile-card__rating-empty-star" title="empty star" aria-hidden="true"></i><i class="fa-regular fa-star b-profile-card__rating-empty-star" title="empty star" aria-hidden="true"></i><i class="fa-regular fa-star b-profile-card__rating-empty-star" title="empty star" aria-hidden="true"></i><i class="fa-regular fa-star b-profile-card__rating-empty-star" title="empty star" aria-hidden="true"></i><i class="fa-regular fa-star b-profile-card__rating-empty-star" title="empty star" aria-hidden="true"></i></div>
+        </div>
+      </span>
+      <span class="b-profile-card__venue-details-right">
+        <span class="b-profile-card__venue-details-with-separator" title="Maxkapacitet sittande">
+          <i class="fa-kit fa-sitting" aria-hidden="true"></i>
+          30
+        </span>
+        <span class="b-profile-card__venue-details-with-separator" title="Maxkapacitet stående">
+          <i class="fa-solid fa-person" aria-hidden="true"></i>
+          30
+        </span>
+      </span>
+    </div>
+    <p class="b-profile-card__description">
+      Tänk industriromantik möter fokus och flow. Bruket är en snyggt inredd konferensmiljö där ljuset flödar och idéer får ta plats. Perfekt för workshops, diskussioner eller att bara tänka klart – med bekvämligheter och teknik som håller samma höga nivå som era ambitioner.
+    </p>
+  </div>
+</a>
+
+<a class="b-profile-card" href="/lokaler/utgangspunkten-i-gamla-stan">
+  <div class="b-profile-card__image-container">
+      <img src="https://files.venuu.se/attachments/000/234/401/9bb9bff310c8762399b08947127b30d8e1e110e5.jpg" alt="" class="b-profile-card__image">
+  </div>
+  <div class="b-profile-card__info">
+    <div class="b-profile-card__name">Utgångspunkten i Gamla Stan </div>
+    <p>Stockholm</p>
+    <p>Fr. kr 3 700 dagshyra</p>
+    <div class="b-profile-card__venue-details">
+      <span class="b-profile-card__venue-details-left">
+        <div class="b-profile-card__rating">
+          <div class="rating" data-testid="rating"><i class="fa-solid fa-star b-profile-card__rating-star" title="full star" aria-hidden="true"></i><i class="fa-solid fa-star b-profile-card__rating-star" title="full star" aria-hidden="true"></i><i class="fa-solid fa-star b-profile-card__rating-star" title="full star" aria-hidden="true"></i><i class="fa-solid fa-star b-profile-card__rating-star" title="full star" aria-hidden="true"></i><i class="fa-solid fa-star b-profile-card__rating-star" title="full star" aria-hidden="true"></i></div>
+        </div>
+          <span class="b-profile-card__review-count">
+            <i class="fa-regular fa-comment b-profile-card__review-count-icon" aria-hidden="true"></i>
+            21
+          </span>
+      </span>
+      <span class="b-profile-card__venue-details-right">
+        <span class="b-profile-card__venue-details-with-separator" title="Maxkapacitet sittande">
+          <i class="fa-kit fa-sitting" aria-hidden="true"></i>
+          12
+        </span>
+        <span class="b-profile-card__venue-details-with-separator" title="Maxkapacitet stående">
+          <i class="fa-solid fa-person" aria-hidden="true"></i>
+          20
+        </span>
+      </span>
+    </div>
+    <p class="b-profile-card__description">
+      Kliv rakt in i historiens vingslag hos Utgångspunkten, där medeltida valv möter modern innovation. Att välja rätt konferens lokal stockholm handlar om atmosfär, och här får ni rustika tegelväggar och en personlig touch som garanterat väcker kreativiteten till liv. Beläget i hjärtat av Gamla Stan erbjuder denna unika pärla en inspirerande miljö långt bortom de sterila kontorshotellens vardag.
+    </p>
+  </div>
+</a>
+</div>
+<div class="b-landing-page__cta-container">
+<a data-venuu-t="{&quot;Landing Page City&quot;:&quot;Stockholm&quot;,&quot;Landing Page Category&quot;:&quot;Konferens&quot;,&quot;Button Type&quot;:&quot;Secondary&quot;}" data-venuu-t-name="Clicked Link" class="b-landing-page__cta" href="/lokaler?et=42&amp;location=Stockholm">Visa alla konferenslokaler</a>
+</div>
+<div class="b-landing-page__reference-customers-section">
+<section class="b-reference-customers">
+<p class="b-reference-customers__ingress">
+Vi använder Venuu
+</p>
+<div class="b-reference-customers__image-container">
+<img title="Telia" class="b-reference-customers__image" src="https://assets.venuu.se/assets/v3/clients/telia-4a44900a.png" />
+<img title="SAS" class="b-reference-customers__image" src="https://assets.venuu.se/assets/v3/clients/sas-72f53195.png" />
+<img title="Nordea" class="b-reference-customers__image" src="https://assets.venuu.se/assets/v3/clients/nordea-a7648256.png" />
+<img title="ABB" class="b-reference-customers__image" src="https://assets.venuu.se/assets/v3/clients/abb-454bcc72.png" />
+<img title="Accenture" class="b-reference-customers__image" src="https://assets.venuu.se/assets/v3/clients/accenture-a4074560.png" />
+<img title="H&amp;M" class="b-reference-customers__image" src="https://assets.venuu.se/assets/v3/clients/hm-0d21ba26.png" />
+<img title="Microsoft" class="b-reference-customers__image" src="https://assets.venuu.se/assets/v3/clients/microsoft-1c9f3811.png" />
+</div>
+</section>
+
+</div>
+<section class="b-landing-page__description"><h3>Konferenslokaler i Stockholm</h3><div>Ska du boka konferenslokal i Stockholm? Här finns allt från små mötesrum för några få personer till stora konferenslokaler för hundratals deltagare. Utbudet sträcker sig från traditionella konferensanläggningar och hotell till historiska byggnader, restauranger, kreativa studios och moderna eventlokaler.</div><div><br></div><div>Det stora utbudet gör samtidigt att det är viktigt att jämföra mer än bara bilder och maximal kapacitet. Läget ska fungera för deltagarna, lokalen ska passa mötets upplägg och rätt teknik behöver finnas på plats. Priset kan dessutom vara uppbyggt på helt olika sätt beroende på om du bokar ett konferenspaket, betalar en fast lokalhyra eller kombinerar lokalen med mat och andra tjänster.</div><div><br></div><div>På Venuu kan du jämföra konferenslokaler i Stockholm och hitta alternativ utifrån bland annat storlek, område och vilken typ av möte du planerar.</div><h3>Vilken typ av konferenslokal i Stockholm behöver du?</h3><div>Börja med själva mötet. En konferenslokal som fungerar utmärkt för en presentation behöver inte vara rätt för en workshop, utbildning eller strategidag.</div><div><br></div><div>För ett mindre ledningsmöte kan ett privat konferensrum med ett gemensamt bord och bra videoteknik vara tillräckligt. Om du främst söker den typen av alternativ kan du också jämföra <a href="https://venuu.se/konferensrum-stockholm">konferensrum i Stockholm</a>.</div><div><br></div><div>En workshop kräver ofta mer flexibilitet. Deltagarna kanske ska arbeta i mindre grupper, röra sig mellan olika stationer eller sätta upp material på väggarna. För den typen av upplägg finns särskilda lokaler för <a href="https://venuu.se/workshop-stockholm">workshop i Stockholm</a>.</div><div><br></div><div>Vid större konferenser blir istället scen, mikrofoner, skärmar, registreringsyta och möjlighet att hantera många deltagare samtidigt viktigare.</div><div><br></div><div>Utgå därför från programmet innan du börjar jämföra lokaler. Det gör det enklare att sålla bort alternativ som har rätt storlek på pappret men inte fungerar för själva mötesformen.</div><h3>Jämför kapacitet och möblering – inte bara antal personer</h3><div>När du jämför konferenslokaler i Stockholm är maximal kapacitet bara en första indikation. Hur många personer som faktiskt får plats beror på hur lokalen ska möbleras.</div><div><br></div><div>Biosittning är effektivt när många deltagare ska lyssna på presentationer. Skolsittning kräver mer yta men ger deltagarna ett bord framför sig. U-sittning och styrelsesittning fungerar bättre vid mindre möten där diskussionen mellan deltagarna är central.</div><div><br></div><div>Workshops kan kräva runda bord eller flera arbetsstationer. Om deltagarna ska delas upp kan separata grupprum vara minst lika viktiga som huvudlokalens storlek.</div><div><br></div><div>För riktigt stora arrangemang kan du jämföra stora <a href="https://venuu.se/stor-konferenslokal-stockholm">konferenslokaler i Stockholm</a>.</div><div><br></div><div>Ange alltid både deltagarantal och önskad möblering när du kontaktar lokalen. Då får du en mer realistisk bild av hur många personer lokalen passar för.</div><h3>Konferenslokaler i olika delar av Stockholm</h3><div>Stockholm är stort, och rätt område beror på vilka som ska delta.</div><div><br></div><div>För grupper där många reser in med tåg kan centrala Stockholm vara praktiskt. Om läget är den viktigaste faktorn kan du jämföra <a href="https://venuu.se/konferenslokal-centrala-stockholm">konferenslokaler i centrala Stockholm</a>, med fokus på city och närhet till stora kommunikationsknutpunkter.</div><div><br></div><div>Andra grupper kan ha större nytta av en lokal närmare deltagarnas kontor eller bostadsområden. Det kan minska den sammanlagda restiden även om lokalen ligger längre från Centralstationen.</div><div><br></div><div>I norra Stockholm finns både mindre möteslokaler och större konferensanläggningar. Se även <a href="https://venuu.se/konferenslokal-norra-stockholm">konferens i norra Stockholm</a> om majoriteten av deltagarna kommer från den delen av regionen.</div><div><br></div><div>Motsvarande gäller <a href="https://venuu.se/konferenslokal-sodra-stockholm">konferens i södra Stockholm</a> för företag och grupper som vill hålla sig söder om innerstaden.</div><div><br></div><div>Fundera därför på var deltagarna faktiskt kommer ifrån innan du automatiskt väljer city.</div><h3>Konferens i city eller utanför centrala Stockholm?</h3><div>Ett centralt läge ger ofta bra kollektivtrafik och ett stort utbud av restauranger och hotell. Det kan vara särskilt användbart vid möten där deltagare kommer från flera olika platser.</div><div><br></div><div>En konferenslokal längre från city kan däremot erbjuda andra fördelar. Där finns ofta större ytor, fler parkeringsmöjligheter och ibland natur eller utomhusområden som kan användas under pauser och aktiviteter.</div><div><br></div><div>För en kort kundpresentation kan city vara det mest effektiva valet. För en heldagsworkshop där gruppen ska kunna fokusera ostört kan ett lugnare läge fungera bättre.</div><div><br></div><div>Det finns alltså ingen generell regel om vilket område som är bäst. Utgå från konferensens längd, deltagarnas resor och hur mycket ni faktiskt kommer att använda omgivningarna.</div><h3>Så skiljer sig priserna mellan konferenslokaler i Stockholm</h3><div>Priset på en konferenslokal i Stockholm kan anges på flera olika sätt.</div><div><br></div><div>Vissa lokaler har en fast hyra för ett antal timmar, en halvdag eller en heldag. Andra använder konferenspaket där lokal, kaffe, fika och lunch ingår i ett pris per person.</div><div><br></div><div>Ytterligare kostnader kan tillkomma för exempelvis:</div><div><br></div><ul><li>projektor eller större skärmar</li><li>mikrofoner och ljudteknik</li><li>extra grupprum</li><li>tekniker</li><li>kaffe och fika</li><li>lunch eller middag</li><li>personal</li><li>extra timmar</li></ul><div><br></div><div>Det är därför svårt att avgöra vilket alternativ som är billigast genom att endast jämföra den annonserade lokalhyran.</div><div><br></div><div>Be istället om ett totalpris för samma upplägg från de lokaler du är intresserad av. Ange deltagarantal, tider, mat, teknik och eventuella grupprum. Då blir jämförelsen betydligt mer rättvisande.</div><h3>Konferenspaket eller endast hyra av konferenslokal?</h3><div>Ett konferenspaket är praktiskt när du vill samla stora delar av planeringen hos samma leverantör. Lokal, kaffe, fika och lunch kan då ingå i ett gemensamt upplägg.</div><div><br></div><div>Det passar särskilt bra vid heldagskonferenser där deltagarna ska vara på samma plats under många timmar.</div><div><br></div><div>Om konferensen är kortare kanske du istället bara behöver själva lokalen. Ett tvåtimmars kundmöte behöver sällan samma service som en heldag med 80 deltagare.</div><div><br></div><div>Kontrollera därför vad som är obligatoriskt. Vissa konferensanläggningar arbetar främst med paket per person, medan andra lokaler kan hyras separat och låter dig lägga till de tjänster du behöver.</div><div><br></div><div>Det ena behöver inte vara billigare än det andra. Det beror på gruppens storlek och hur mycket service som krävs.</div><h3>Teknik att kontrollera innan du bokar konferenslokal</h3><div>Bra konferensteknik ska fungera utan att ta fokus från mötet.</div><div><br></div><div>För en vanlig presentation kan en stor skärm eller projektor, stabilt WiFi och möjlighet att ansluta en dator vara tillräckligt. Vid större konferenser kan mikrofoner, scenljud och flera skärmar behövas för att alla deltagare ska kunna följa innehållet.</div><div><br></div><div>Hybridmöten ställer högre krav. Om deltagare ska ansluta digitalt behöver du kontrollera om lokalen har kamera, konferensmikrofoner, högtalare och tillräcklig internetkapacitet.</div><div><br></div><div>Fråga även om teknisk hjälp ingår. Vid ett mindre möte är det kanske inte nödvändigt, men vid en större konferens med flera talare kan en tekniker vara värdefull.</div><div><br></div><div>Skicka gärna en lista över den teknik ni behöver redan i förfrågan. Då kan lokalen bekräfta vad som finns på plats och vad som behöver hyras in.</div><h3>Planera mat, fika och pauser under konferensen</h3><div>En heldagskonferens behöver planerade pauser. Det handlar inte bara om mat och kaffe, utan också om att ge deltagarna möjlighet att lämna sina platser och återvända med ny energi.</div><div><br></div><div>Ett vanligt upplägg kan innehålla kaffe vid ankomst, förmiddagsfika, lunch och eftermiddagsfika.</div><div><br></div><div>Fundera också på var pauserna ska hållas. Om kaffe och lunch serveras i samma rum där deltagarna har suttit hela förmiddagen får de inget riktigt miljöombyte.</div><div><br></div><div>En separat lounge, restaurang eller gemensam yta kan därför vara en fördel.</div><div><br></div><div>Om konferensen ska avslutas med middag eller mingel bör du även kontrollera om det kan arrangeras på samma venue. Det kan vara enklare än att flytta en stor grupp vidare genom Stockholm efter konferensen.</div><h3>Dagskonferens i Stockholm</h3><div>För många företag är en dagskonferens det enklaste sättet att samla teamet utan att planera övernattning.</div><div><br></div><div>Då blir läget extra viktigt eftersom alla ska resa både till och från konferensen samma dag. Ett effektivt schema kan börja med kaffe och registrering på morgonen och fortsätta med presentationer, grupparbete, lunch och en gemensam avslutning.</div><div><br></div><div>Om det är den typen av upplägg du planerar kan du jämföra lokaler för <a href="https://venuu.se/dagskonferens-stockholm">dagskonferens i Stockholm</a>.</div><div><br></div><div>Kontrollera vilka tider lokalen faktiskt är tillgänglig. Om programmet börjar klockan 09.00 behöver arrangören vanligtvis komma in tidigare för att testa tekniken och förbereda material.</div><div><br></div><div>Lägg också lite marginal efter programmets slut, eftersom frågor och diskussioner ofta fortsätter längre än planerat.</div><h3>Konferenscenter eller en mer personlig möteslokal?</h3><div>Ett konferenscenter är ofta byggt för att hantera många deltagare och flera parallella möten. Där finns vanligtvis flera rum, gemensamma ytor och etablerade lösningar för teknik och servering.</div><div><br></div><div>Om du behöver den typen av upplägg kan du jämföra <a href="https://venuu.se/konferenscenter-stockholm">konferenscenter i Stockholm</a>.</div><div><br></div><div>Men alla konferenser behöver inte hållas i en traditionell konferensanläggning.</div><div><br></div><div>Mindre grupper kan istället välja en studio, restaurang, historisk byggnad eller annan möteslokal med en mer personlig miljö. För en kreativ workshop eller strategidag kan miljöombytet i sig vara en del av poängen med att lämna kontoret.</div><div><br></div><div>Tänk därför på vilken känsla ni vill skapa. En formell branschkonferens och en intern teamdag behöver inte se likadana ut.</div><h3>Små konferensrum för möten och arbetsgrupper</h3><div>För mindre grupper är en stor konferenslokal ofta onödig. Ett välutrustat mötesrum kan ge bättre akustik, mer fokus och lägre kostnad.</div><div><br></div><div>Vid ett ledningsmöte eller kundmöte är ett stort gemensamt bord ofta viktigare än scen och avancerad eventteknik.</div><div><br></div><div>Kontrollera om rummet har skärm, whiteboard, videomötesutrustning och möjlighet att beställa kaffe eller lunch. Fråga också om rummet är helt privat och hur ljudisoleringen ser ut.</div><div><br></div><div>Om mötet bara tar några timmar kan det vara en fördel att hitta en lokal som kan bokas per timme eller halvdag istället för att betala för en full konferensdag.</div><h3>Stora konferenser kräver mer än en stor sal</h3><div>När antalet deltagare ökar blir logistiken runt själva konferenslokalen allt viktigare.</div><div><br></div><div>Registreringen ska kunna hantera många personer på kort tid. Garderob och toaletter behöver ha tillräcklig kapacitet, och det måste finnas plats för pauser utan att deltagarna behöver stå kvar i konferenssalen.</div><div><br></div><div>Vid flera parallella föreläsningar behöver deltagarna dessutom snabbt kunna hitta mellan olika rum.</div><div><br></div><div>Fundera även på hur scenen syns från de bakersta platserna. I en stor konferenslokal kan extra skärmar behövas även om alla tekniskt sett får plats i samma rum.</div><div><br></div><div>Om utställare eller sponsorer ska delta behöver det också finnas ytor för montrar utanför själva konferenssalen.</div><h3>Tillgänglighet och deltagarnas resa till konferensen</h3><div>En konferens börjar inte när den första presentationen startar, utan när deltagarna försöker ta sig till lokalen.</div><div><br></div><div>Kontrollera därför närmaste tunnelbana, pendeltåg, bussförbindelser och parkeringsmöjligheter.</div><div><br></div><div>Om deltagare kommer från andra delar av Sverige kan närhet till en järnvägsstation vara viktig. Om många kör bil kan parkering väga tyngre.</div><div><br></div><div>Kontrollera även lokalens fysiska tillgänglighet. Entré, hissar, toaletter och konferensrum bör fungera för deltagare med olika behov.</div><div><br></div><div>Genom att samla informationen i förväg kan du skicka tydliga ankomstinstruktioner tillsammans med konferensprogrammet.</div><h3>Så jämför du konferenslokaler i Stockholm</h3><div>När du har hittat några intressanta alternativ är det enklast att jämföra dem utifrån samma kriterier.</div><div><br></div><div>Börja med:</div><div><br></div><ul><li>område och kommunikationer</li><li>deltagarkapacitet</li><li>möjlig möblering</li><li>antal grupprum</li><li>teknik</li><li>mat och fika</li><li>tillgängliga tider</li><li>totalpris</li><li>eventuell parkering</li><li>tillgänglighet</li></ul><div><br></div><div>Skicka sedan samma grundläggande information till varje lokal. Beskriv datum, deltagarantal, tider, mötesformat, önskad möblering, teknik och förtäring.</div><div><br></div><div>Då får du svar som går att jämföra på ett betydligt bättre sätt än om du bara frågar vad det kostar att hyra lokalen.</div><div><br></div><div>På Venuu kan du jämföra konferenslokaler i Stockholm och hitta alternativ för både mindre möten och stora konferenser. När du hittar lokaler som passar kan du skicka en bokningsförfrågan direkt och få mer information om tillgänglighet och upplägg.</div></section>
+<div class="b-landing-page__cta-container">
+<a data-venuu-t="{&quot;Landing Page City&quot;:&quot;Stockholm&quot;,&quot;Landing Page Category&quot;:&quot;Konferens&quot;,&quot;Button Type&quot;:&quot;Secondary&quot;}" data-venuu-t-name="Clicked Link" class="b-landing-page__cta" href="/lokaler?et=42&amp;location=Stockholm">Visa alla konferenslokaler</a>
+</div>
+<section class="b-landing-page__linked-landing-pages">
+<div class="b-landing-page__linked-landing-pages-title">Se även:</div>
+<div class="b-landing-page__linked-landing-pages-links">
+<span></span>
+<a href="/festlokal-stockholm">Festlokal Stockholm</a>
+<span>|</span>
+<a href="/konferenslokal-arlanda">Konferenslokaler på Arlanda</a>
+<span>|</span>
+<a href="/konferenslokal-balsta">Konferenslokaler nära Bålsta</a>
+<span>|</span>
+<a href="/konferenslokal-centrala-stockholm">Konferenslokal i Centrala Stockholm</a>
+<span>|</span>
+<a href="/konferenslokal-djurgarden">Konferenslokal på Djurgården</a>
+<span>|</span>
+<a href="/konferenslokal-gamla-stan">Konferenslokal i Gamla Stan</a>
+<span>|</span>
+<a href="/konferenslokal-goteborg">Konferenslokaler i Göteborg</a>
+<span>|</span>
+<a href="/konferenslokal-goteborg-centralt">Konferenslokaler i Göteborg Centralt</a>
+<span>|</span>
+<a href="/moteslokal-stockholm">Möteslokaler i Stockholm</a>
+</div>
+</section>
+<div class="b-landing-page__mobile-cta">
+<a data-venuu-t="{&quot;Landing Page City&quot;:&quot;Stockholm&quot;,&quot;Landing Page Category&quot;:&quot;Konferens&quot;,&quot;Button Type&quot;:&quot;Secondary&quot;}" data-venuu-t-name="Clicked Link" class="b-landing-page__cta" href="/lokaler?et=42&amp;location=Stockholm">Visa alla konferenslokaler</a>
+</div>
+</section>
+
+</div>
+<footer class="b-footer">
+<div class="row">
+<div class="b-footer__container">
+<a href="/"><img class="b-footer__logo" src="https://assets.venuu.se/assets/v3/venuu_logo_large_white-7c8b761d.png" />
+</a><div class="b-footer__languages">
+<div class="b-footer__language-option">
+<a data-venuu-t="{&quot;Link Location&quot;:&quot;Footer&quot;,&quot;Target Locale&quot;:&quot;fi&quot;}" data-venuu-t-name="Changed Language" title="Suomi" href="/fi/konferenslokal-stockholm">Suomi</a>
+</div>
+<div class="b-footer__language-option b-footer__language-option--bold">
+<a data-venuu-t="{&quot;Link Location&quot;:&quot;Footer&quot;,&quot;Target Locale&quot;:&quot;sv&quot;}" data-venuu-t-name="Changed Language" title="Svenska" href="/konferenslokal-stockholm">Svenska</a>
+</div>
+<div class="b-footer__language-option">
+<a data-venuu-t="{&quot;Link Location&quot;:&quot;Footer&quot;,&quot;Target Locale&quot;:&quot;en&quot;}" data-venuu-t-name="Changed Language" title="English" href="/en/konferenslokal-stockholm">English</a>
+</div>
+</div>
+<div class="b-footer__links">
+<div class="b-footer__list">
+<h3>För leverantörer</h3>
+<ul>
+<li>
+<a data-reveal-ajax="true" data-reveal-id="register-modal" href="/register">Registrera dig</a>
+</li>
+<li>
+<a data-reveal-ajax="true" data-reveal-id="login-modal" href="/login">Logga in</a>
+</li>
+<li>
+<a href="/lagg-till-din-lokal">Lägg till din lokal</a>
+</li>
+</ul>
+</div>
+<div class="b-footer__list">
+<h3>För arrangörer</h3>
+<ul>
+<li>
+<a href="/om-foretaget/kontaktuppgifter">Kontaktinformation</a>
+</li>
+</ul>
+</div>
+<div class="b-footer__list">
+<h3>Mer</h3>
+<ul>
+<li>
+<a href="/om-foretaget">Om Venuu</a>
+</li>
+<li>
+<a href="https://blog.venuu.se">Blogg</a>
+</li>
+</ul>
+</div>
+<div class="b-footer__list country-list">
+<h3>Länder</h3>
+<ul>
+<li>
+<a href="https://venuu.com/es/es/espacios"><span class="b-footer__list-icon flag-icon flag-icon-es"></span>
+Spanien
+</a></li>
+
+<li>
+<a href="https://venuu.com/dk/da/venues"><span class="b-footer__list-icon flag-icon flag-icon-dk"></span>
+Danmark
+</a></li>
+
+<li>
+<a href="https://venuu.fi/tilat"><span class="b-footer__list-icon flag-icon flag-icon-fi"></span>
+Finland
+</a></li>
+
+<li>
+<a href="https://venuu.se/lokaler"><span class="b-footer__list-icon flag-icon flag-icon-se"></span>
+Sverige
+</a></li>
+
+<li>
+<a href="https://venuu.com/de/de/venues"><span class="b-footer__list-icon flag-icon flag-icon-de"></span>
+Tyskland
+</a></li>
+
+<li>
+<a href="https://venuu.com/int/en/venues"><i class="fa-solid fa-globe fa-fw b-footer__list-icon" aria-hidden="true"></i>
+Andra
+</a></li>
+
+</ul>
+</div>
+</div>
+<hr>
+<div class="b-footer__legal-links">
+<a class="cky-banner-element" href="#">Inställningar för cookies</a>
+<a target="_blank" href="/terms-of-use">Användarvillkor</a>
+<a target="_blank" href="/privacy-policy">Integritetspolicy</a>
+</div>
+</div>
+</div>
+</footer>
+
+<script>
+//<![CDATA[
+window.Putki = {"webpack_public_path":"https://assets.venuu.se/assets/v3/bundle/sv/","application_version":12936,"application_version_git":"7d83da92f62241420a8ad497af48582c9c9223e5","current_site":"venuu_se","enabled_features":["static_pages","missing_invoicing_details_notice","reporting_reminders","old_inquiry_recipient_persona","search_links_in_main_nav","reference_customers_banner","venue_type_search","email_marketing_consent_venues","invoicing_via_stripe","event_outcomes","external_discussions","edit_opening_hours","filter_fixed_time_options","show_opening_hours_in_calendar","new_conversation_app"],"controller":"landing_pages","action":"show","user_tracking_data":{"email":null,"customer_type":null},"disable_external_js":false,"auth_token":null,"jitsu_domain":"cmev1onzh00002e6idy6yj9aa.d.jitsu.com","jitsu_browser_write_key":"fp1nIR6ppd4rpvrt7Q3KoiNh0YQCV8ri:sjQOWEVFKxWR7KO5VG684Q699o6LrhGg","city":"Stockholm","category":"Konferens"};
+//]]>
+</script>
+<script>
+//<![CDATA[
+!function(){"use strict";var e,a,t,f,c,d,r,n,o,b,i={},u={};function l(e){var a=u[e];if(void 0!==a)return a.exports;var t=u[e]={id:e,loaded:!1,exports:{}};return i[e].call(t.exports,t,t.exports,l),t.loaded=!0,t.exports}l.m=i,e=[],l.O=function(a,t,f,c){if(t){c=c||0;for(var d=e.length;d>0&&e[d-1][2]>c;d--)e[d]=e[d-1];e[d]=[t,f,c];return}for(var r=1/0,d=0;d<e.length;d++){for(var t=e[d][0],f=e[d][1],c=e[d][2],n=!0,o=0;o<t.length;o++)(!1&c||r>=c)&&Object.keys(l.O).every(function(e){return l.O[e](t[o])})?t.splice(o--,1):(n=!1,c<r&&(r=c));if(n){e.splice(d--,1);var b=f();void 0!==b&&(a=b)}}return a},l.n=function(e){var a=e&&e.__esModule?function(){return e.default}:function(){return e};return l.d(a,{a:a}),a},t=Object.getPrototypeOf?function(e){return Object.getPrototypeOf(e)}:function(e){return e.__proto__},l.t=function(e,f){if(1&f&&(e=this(e)),8&f||"object"==typeof e&&e&&(4&f&&e.__esModule||16&f&&"function"==typeof e.then))return e;var c=Object.create(null);l.r(c);var d={};a=a||[null,t({}),t([]),t(t)];for(var r=2&f&&e;"object"==typeof r&&!~a.indexOf(r);r=t(r))Object.getOwnPropertyNames(r).forEach(function(a){d[a]=function(){return e[a]}});return d.default=function(){return e},l.d(c,d),c},l.d=function(e,a){for(var t in a)l.o(a,t)&&!l.o(e,t)&&Object.defineProperty(e,t,{enumerable:!0,get:a[t]})},l.f={},l.e=function(e){return Promise.all(Object.keys(l.f).reduce(function(a,t){return l.f[t](e,a),a},[]))},l.u=function(e){return""+(({3184:"reactPlayerHls",3743:"reactPlayerVimeo",4258:"reactPlayerMux",4439:"reactPlayerYouTube",4736:"vendor",7664:"reactPlayerPreview",7982:"js-styles",8055:"reactPlayerWistia",8443:"reactPlayerDash",8592:"common"})[e]||e)+"."+({13:"e96d7579a2782d6794ec",15:"70b3925ff1443cc9f254",126:"70b147293cb86a1c447a",191:"1199a4cfd559ed25c1e4",206:"43093ea1131bb46305e2",276:"de3e29ac3fb9be13ed5a",286:"2d402e8c8aabeb14b5ee",328:"db93a9a4c7cbc1e70710",335:"a818e99cdd705195f55e",405:"05fd75df5b6cee1e7365",517:"6856b68f04579e3a9c9c",529:"9056cf32193fb84baf9a",564:"3d877c2000214cf16c76",619:"2b00946b4e94e717e521",651:"dac797d05774f4840219",696:"ae76c0fa754497d9377c",726:"4542785e3ca896d912d8",771:"44c0dfecf25e6cff4a99",816:"c04d7da3d42e07310dd8",914:"4910d7b92125b47898c9",1185:"70fa908fffe39cffe5f2",1190:"5d4b7af5f04b755f0672",1221:"5bd93c6e9da67073cd9b",1285:"86f4a6d0ef8a00cd4ad0",1714:"baa69a45a1b76e049697",1762:"39fd159277a3e69d344f",1895:"993b94224b7148d46980",1969:"ff49aad6fb3e1c2036f3",2211:"65500a6f07ff70880b37",2302:"ca6719084f3f4a8dbba6",2534:"c0a4ab46d0e01b6ff7f1",2540:"029c123494564bed5158",2586:"062181894543d01298f0",2664:"f89e6ca4588b4a54cde6",2789:"58fc9d1feef0c98ff782",2920:"4d5de5f997d5ecc5540f",3184:"4d253b0ba1d168baec9d",3248:"8443d481492f658ba885",3263:"a5747413e6d46ab0c593",3363:"47f4fbd086d331a404d4",3453:"c1eb79df9547f142a2d2",3567:"8b6383f402ae71d84354",3743:"92dcd379cd7226808e4a",3897:"df7ad0190a3f1ce9d165",4114:"c69646dbbfb686b9690d",4212:"cb292dccc318915fdae7",4222:"e1d883f8b055975da5b6",4244:"ec03c2463489aa2329a6",4258:"5f8142e834e47a2e163f",4300:"a9ab9e4891ebb64960f4",4316:"fe86da45344f784281d9",4330:"c178fc05eeac27b4c5a2",4354:"ef17afb40569c8c80e9b",4388:"214d39b247590884c4f5",4439:"68f49897594da74e343b",4458:"b7207a2f42adc1d7e08f",4601:"89e34f37f0cdbdbc3747",4670:"77c212786de6a9815f09",4736:"d4cfc6647427df71ae1a",4829:"bc771392147715ca2757",5032:"7a58ff9e8f1c0bf70b24",5072:"5a2ac504f794cd825f97",5288:"ea2415b04ed73551485b",5356:"f261c6be8f7a532b702d",5735:"12424a0c8fdad67b0625",6216:"558a8cffc5c17d9d1af9",6223:"4d19cab8c960c7806c6e",6334:"9c81a8c79e45175d197f",6386:"c1ed116102e108278ce3",6465:"4af5b1f339494ce55ed4",6569:"826011910d341afcde22",6711:"2d3c71020e14894df2d8",6739:"9460c07eddede15bc10b",6869:"731eaa722a6b60f94857",6984:"b9b6961ff229e66dbf33",6992:"d469d09784f1daee76e9",7130:"55a7e1d9f266a558938c",7157:"4da838d799083e0643ec",7255:"12d138382c7aa4e757b4",7414:"4c58b84dad46104683d1",7664:"6974f61549246133e372",7801:"ba283bf69c87e24e712a",7803:"6c65358177fe2476877a",7823:"8677b97d393f61511688",7940:"21b57617392e4959faee",7944:"883d2972fe3492e5f82b",7982:"1ee52a63d0bd3a15f9be",8055:"c95465956a94bfd87d91",8083:"9643a58355968697009e",8140:"0bb6844d3c4658c1565e",8249:"b215c30e37d632c73f9e",8286:"dbe79ba00ea7b12e8390",8386:"6ad8f21010dae3ba0a4a",8397:"c318b3da557b3c810467",8443:"723d78dee57e7b096861",8540:"bb58be8dbe390c9bcd72",8591:"0c1c8b5eb63a6f1925a1",8592:"c76224c003392cdf827d",8652:"9ad8954459137fa4ed88",8890:"fb44dbd27cd0efcbeb4a",9096:"74daa4c6880b153dd425",9111:"79837a7df3fa7dae99d2",9116:"105d1c1b05361339a684",9169:"59fe83f9d5e9b354536f",9283:"715f4fd20841fd2a52da",9290:"4ca160341b53c37de31b",9371:"ce230b74be554def8caa",9415:"72b76c4a3b088d322cb9",9433:"19c81a1104869f9f34e2",9551:"6a600fd68632dc0816aa",9720:"dbbaad0f013ba530cde9",9727:"06c5a3234278bf4081c0",9753:"89c619fc7654ff2c17bb",9954:"e83eae9626e7fdafda1f"})[e]+".js"},l.miniCssF=function(e){return""+({368:"rails-styles",2941:"tailwind-styles",7982:"js-styles",8642:"metrics-dashboard-styles"})[e]+"."+({368:"21c6ab4f52268b1b7f97",2941:"c98b19107c79523fe2aa",7982:"1ee52a63d0bd3a15f9be",8642:"326111a1a732efdbae2c"})[e]+".css"},l.g=function(){if("object"==typeof globalThis)return globalThis;try{return this||Function("return this")()}catch(e){if("object"==typeof window)return window}}(),l.hmd=function(e){return(e=Object.create(e)).children||(e.children=[]),Object.defineProperty(e,"exports",{enumerable:!0,set:function(){throw Error("ES Modules may not assign module.exports or exports.*, Use ESM export syntax, instead: "+e.id)}}),e},l.o=function(e,a){return Object.prototype.hasOwnProperty.call(e,a)},f={},l.l=function(e,a,t,c){if(f[e])return void f[e].push(a);if(void 0!==t)for(var d,r,n=document.getElementsByTagName("script"),o=0;o<n.length;o++){var b=n[o];if(b.getAttribute("src")==e){d=b;break}}d||(r=!0,(d=document.createElement("script")).charset="utf-8",d.timeout=120,l.nc&&d.setAttribute("nonce",l.nc),d.src=e),f[e]=[a];var i=function(a,t){d.onerror=d.onload=null,clearTimeout(u);var c=f[e];if(delete f[e],d.parentNode&&d.parentNode.removeChild(d),c&&c.forEach(function(e){return e(t)}),a)return a(t)},u=setTimeout(i.bind(null,void 0,{type:"timeout",target:d}),12e4);d.onerror=i.bind(null,d.onerror),d.onload=i.bind(null,d.onload),r&&document.head.appendChild(d)},l.r=function(e){"u">typeof Symbol&&Symbol.toStringTag&&Object.defineProperty(e,Symbol.toStringTag,{value:"Module"}),Object.defineProperty(e,"__esModule",{value:!0})},l.nmd=function(e){return e.paths=[],e.children||(e.children=[]),e},l.p="",c=function(e,a,t,f){var c=document.createElement("link");return c.rel="stylesheet",c.type="text/css",c.onerror=c.onload=function(d){if(c.onerror=c.onload=null,"load"===d.type)t();else{var r=d&&("load"===d.type?"missing":d.type),n=d&&d.target&&d.target.href||a,o=Error("Loading CSS chunk "+e+" failed.\n("+n+")");o.code="CSS_CHUNK_LOAD_FAILED",o.type=r,o.request=n,c.parentNode.removeChild(c),f(o)}},c.href=a,document.head.appendChild(c),c},d=function(e,a){for(var t=document.getElementsByTagName("link"),f=0;f<t.length;f++){var c=t[f],d=c.getAttribute("data-href")||c.getAttribute("href");if("stylesheet"===c.rel&&(d===e||d===a))return c}for(var r=document.getElementsByTagName("style"),f=0;f<r.length;f++){var c=r[f],d=c.getAttribute("data-href");if(d===e||d===a)return c}},r={134:0},l.f.miniCss=function(e,a){if(r[e])a.push(r[e]);else 0!==r[e]&&({7982:1})[e]&&a.push(r[e]=new Promise(function(a,t){var f=l.miniCssF(e),r=l.p+f;if(d(f,r))return a();c(e,r,a,t)}).then(function(){r[e]=0},function(a){throw delete r[e],a}))},n={134:0},l.f.j=function(e,a){var t=l.o(n,e)?n[e]:void 0;if(0!==t)if(t)a.push(t[2]);else if(134!=e){var f=new Promise(function(a,f){t=n[e]=[a,f]});a.push(t[2]=f);var c=l.p+l.u(e),d=Error();l.l(c,function(a){if(l.o(n,e)&&(0!==(t=n[e])&&(n[e]=void 0),t)){var f=a&&("load"===a.type?"missing":a.type),c=a&&a.target&&a.target.src;d.message="Loading chunk "+e+" failed.\n("+f+": "+c+")",d.name="ChunkLoadError",d.type=f,d.request=c,t[1](d)}},"chunk-"+e,e)}else n[e]=0},l.O.j=function(e){return 0===n[e]},o=function(e,a){var t,f,c=a[0],d=a[1],r=a[2],o=0;if(c.some(function(e){return 0!==n[e]})){for(t in d)l.o(d,t)&&(l.m[t]=d[t]);if(r)var b=r(l)}for(e&&e(a);o<c.length;o++)f=c[o],l.o(n,f)&&n[f]&&n[f][0](),n[f]=0;return l.O(b)},(b=self.webpackChunk=self.webpackChunk||[]).forEach(o.bind(null,0)),b.push=o.bind(null,b.push.bind(b)),l.nc=void 0}();
+//# sourceMappingURL=chunkManifest.abea18fcb2d07517084a.js.map
+//]]>
+</script>
+<script src="https://assets.venuu.se/assets/v3/bundle/sv/vendor.d4cfc6647427df71ae1a.js">
+//<![CDATA[
+
+//]]>
+</script>
+<script src="https://assets.venuu.se/assets/v3/bundle/sv/common.c76224c003392cdf827d.js">
+//<![CDATA[
+
+//]]>
+</script>
+<script src="https://assets.venuu.se/assets/v3/bundle/sv/main.92b7681405be563e228d.js">
+//<![CDATA[
+
+//]]>
+</script>
+<script src="https://assets.venuu.se/assets/v3/bundle/sv/js-styles.1ee52a63d0bd3a15f9be.js">
+//<![CDATA[
+
+//]]>
+</script>
+<script>
+!function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;
+n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;
+t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,
+document,'script','https://connect.facebook.net/en_US/fbevents.js');
+
+function advertisementConsentGiven() {
+    const re = new RegExp("cookieyes-consent=([^;]+)");
+    const rawValue = re.exec(document.cookie);
+    const cookieValue = (rawValue != null) ? unescape(rawValue[1]) : null;
+
+    if (cookieValue) {
+        const cookiePairs = cookieValue.split(',').map((pair) => pair.trim());
+        const cookieObj = {};
+        cookiePairs.forEach((pair) => {
+            const [key, value] = pair.split(':');
+            cookieObj[key] = value;
+        });
+
+    	return cookieObj['advertisement'] === 'yes'
+    }
+    return false
+}
+
+if (advertisementConsentGiven()) {
+  fbq('consent', 'grant');
+} else {
+  fbq('consent', 'revoke');
+}
+
+fbq('init', '764413720342631');
+fbq('track', 'PageView');
+
+document.addEventListener("cookieyes_consent_update", function (eventData) {
+  const data = eventData.detail;
+  if (data.accepted.includes("advertisement")) {
+    fbq('consent', 'grant');
+  }
+});
+</script>
+<noscript><img height="1" width="1" style="display:none"
+src="https://www.facebook.com/tr?id=764413720342631&ev=PageView&noscript=1"
+/></noscript>
+
+
+
+</div>
+<!-- Portal target DateInput renders its calendar into; without it the -->
+<!-- calendar has nowhere to mount. -->
+<div id="popper-container"></div>
+</body>
+</html>

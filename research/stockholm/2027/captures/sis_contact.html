@@ -1,0 +1,712 @@
+
+
+
+<!DOCTYPE html>
+<html lang="sv">
+<head>
+    <meta charset="utf-8" />
+
+    <!-- Google Consent Mode -->
+    <script data-cookieconsent="ignore">
+        /*Data Layer Initialization*/
+        window.dataLayer = window.dataLayer || [];
+
+        function gtag() {
+            dataLayer.push(arguments);
+        }
+
+        gtag("consent", "default", {
+            ad_personalization: "denied",
+            ad_storage: "denied",
+            ad_user_data: "denied",
+            analytics_storage: "denied",
+            functionality_storage: "denied",
+            personalization_storage: "denied",
+            security_storage: "granted"
+        });
+
+    </script>
+    <!-- End Google Consent Mode -->
+    <!-- Google Tag Manager -->
+    <!-- (This must happen after the data layer initialization since -->
+    <!--  this script writes to the data layer) -->
+    <script data-cookieconsent="ignore">
+        (function (w, d, s, l, i) {
+            w[l] = w[l] || []; w[l].push({
+                "gtm.start":
+                    new Date().getTime(), event: "gtm.js"
+            }); var f = d.getElementsByTagName(s)[0],
+                j = d.createElement(s), dl = l != "dataLayer" ? "&l=" + l : ""; j.async = true; j.src =
+                    "https://www.googletagmanager.com/gtm.js?id=" + i + dl; f.parentNode.insertBefore(j, f);
+        })(window, document, "script", "dataLayer", "GTM-5K3Q9M2");</script>
+    <!-- End Google Tag Manager -->
+
+<script>
+    function pushDataLayer() {
+
+        var aboId = '';
+        var pageName = document.location.hostname.replace(/www./gi, '') + document.location.pathname.replace(/\//gi, '|').replace(/\.html/gi, '');
+    
+        window.dataLayer = window.dataLayer || [];
+        window.dataLayer.push({
+            'pageName': pageName,
+            'pageTitle': document.title,
+            'userId': 'E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855',
+            'userType': '0',
+            'abonnemangsId': aboId
+        });
+    }
+    function watchForConsent() {
+        var originalPush = window.dataLayer.push;
+
+        window.dataLayer.push = function () {
+            originalPush.apply(window.dataLayer, arguments);
+            var lastEvent = arguments[0];
+            if (lastEvent && lastEvent.event === "cookie_consent_update") {
+                waitForPageName(pushDataLayer);
+            }
+        };
+    }
+
+    function waitForPageName(callback) {
+        var checkTitle = setInterval(() => {
+            if (document.title && document.title.trim() !== "") {
+                clearInterval(checkTitle);
+                callback();
+            }
+        }, 100);
+
+    }
+
+    watchForConsent();
+
+        </script>
+
+    <!-- Cookiebot CMP-->
+    <script id="Cookiebot"
+            src="https://consent.cookiebot.com/uc.js"
+            data-cbid="f03196cc-3e3e-4ad6-8ca6-2eae8c57ead9"
+            data-blockingmode="auto"
+            type="text/javascript"
+            data-consentmode-defaults="disabled"></script>
+    <!-- End Cookiebot CMP -->
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta machine="EXTWEB04" />
+
+    <title>404 - Svenska institutet f&#246;r standarder, SIS </title>
+    <meta name="description" content="">
+    <meta property="og:title" content="404 - Svenska institutet f&#246;r standarder, SIS">
+    <meta property="og:description" content="">
+    <meta property="og:url" content="https://www.sis.se/error/404/">
+    <meta property="og:site_name" content="Svenska institutet för standarder, SIS">
+
+    <link rel="preload" href="/Static/fonts/lineto-akkuratmono-regular.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="preload" href="/Static/fonts/lineto-akkurat-bold.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="preload" href="/Static/fonts/lineto-akkurat-regular.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="icon" href="/favicon.ico" type="image/x-icon">
+    <link href="/Static/app/styles/bld/app-6228518d.css" rel="stylesheet">
+
+    <script>
+        !function (T, l, y) { var S = T.location, u = "script", k = "instrumentationKey", D = "ingestionendpoint", C = "disableExceptionTracking", E = "ai.device.", I = "toLowerCase", b = "crossOrigin", w = "POST", e = "appInsightsSDK", t = y.name || "appInsights"; (y.name || T[e]) && (T[e] = t); var n = T[t] || function (d) { var g = !1, f = !1, m = { initialize: !0, queue: [], sv: "4", version: 2, config: d }; function v(e, t) { var n = {}, a = "Browser"; return n[E + "id"] = a[I](), n[E + "type"] = a, n["ai.operation.name"] = S && S.pathname || "_unknown_", n["ai.internal.sdkVersion"] = "javascript:snippet_" + (m.sv || m.version), { time: function () { var e = new Date; function t(e) { var t = "" + e; return 1 === t.length && (t = "0" + t), t } return e.getUTCFullYear() + "-" + t(1 + e.getUTCMonth()) + "-" + t(e.getUTCDate()) + "T" + t(e.getUTCHours()) + ":" + t(e.getUTCMinutes()) + ":" + t(e.getUTCSeconds()) + "." + ((e.getUTCMilliseconds() / 1e3).toFixed(3) + "").slice(2, 5) + "Z" }(), iKey: e, name: "Microsoft.ApplicationInsights." + e.replace(/-/g, "") + "." + t, sampleRate: 100, tags: n, data: { baseData: { ver: 2 } } } } var h = d.url || y.src; if (h) { function a(e) { var t, n, a, i, r, o, s, c, p, l, u; g = !0, m.queue = [], f || (f = !0, t = h, s = function () { var e = {}, t = d.connectionString; if (t) for (var n = t.split(";"), a = 0; a < n.length; a++) { var i = n[a].split("="); 2 === i.length && (e[i[0][I]()] = i[1]) } if (!e[D]) { var r = e.endpointsuffix, o = r ? e.location : null; e[D] = "https://" + (o ? o + "." : "") + "dc." + (r || "services.visualstudio.com") } return e }(), c = s[k] || d[k] || "", p = s[D], l = p ? p + "/v2/track" : config.endpointUrl, (u = []).push((n = "SDK LOAD Failure: Failed to load Application Insights SDK script (See stack for details)", a = t, i = l, (o = (r = v(c, "Exception")).data).baseType = "ExceptionData", o.baseData.exceptions = [{ typeName: "SDKLoadFailed", message: n.replace(/\./g, "-"), hasFullStack: !1, stack: n + "\nSnippet failed to load [" + a + "] -- Telemetry is disabled\nHelp Link: https://go.microsoft.com/fwlink/?linkid=2128109\nHost: " + (S && S.pathname || "_unknown_") + "\nEndpoint: " + i, parsedStack: [] }], r)), u.push(function (e, t, n, a) { var i = v(c, "Message"), r = i.data; r.baseType = "MessageData"; var o = r.baseData; return o.message = 'AI (Internal): 99 message:"' + ("SDK LOAD Failure: Failed to load Application Insights SDK script (See stack for details) (" + n + ")").replace(/\"/g, "") + '"', o.properties = { endpoint: a }, i }(0, 0, t, l)), function (e, t) { if (JSON) { var n = T.fetch; if (n && !y.useXhr) n(t, { method: w, body: JSON.stringify(e), mode: "cors" }); else if (XMLHttpRequest) { var a = new XMLHttpRequest; a.open(w, t), a.setRequestHeader("Content-type", "application/json"), a.send(JSON.stringify(e)) } } }(u, l)) } function i(e, t) { f || setTimeout(function () { !t && m.core || a() }, 500) } var e = function () { var n = l.createElement(u); n.src = h; var e = y[b]; return !e && "" !== e || "undefined" == n[b] || (n[b] = e), n.onload = i, n.onerror = a, n.onreadystatechange = function (e, t) { "loaded" !== n.readyState && "complete" !== n.readyState || i(0, t) }, n }(); y.ld < 0 ? l.getElementsByTagName("head")[0].appendChild(e) : setTimeout(function () { l.getElementsByTagName(u)[0].parentNode.appendChild(e) }, y.ld || 0) } try { m.cookie = l.cookie } catch (p) { } function t(e) { for (; e.length;)!function (t) { m[t] = function () { var e = arguments; g || m.queue.push(function () { m[t].apply(m, e) }) } }(e.pop()) } var n = "track", r = "TrackPage", o = "TrackEvent"; t([n + "Event", n + "PageView", n + "Exception", n + "Trace", n + "DependencyData", n + "Metric", n + "PageViewPerformance", "start" + r, "stop" + r, "start" + o, "stop" + o, "addTelemetryInitializer", "setAuthenticatedUserContext", "clearAuthenticatedUserContext", "flush"]), m.SeverityLevel = { Verbose: 0, Information: 1, Warning: 2, Error: 3, Critical: 4 }; var s = (d.extensionConfig || {}).ApplicationInsightsAnalytics || {}; if (!0 !== d[C] && !0 !== s[C]) { method = "onerror", t(["_" + method]); var c = T[method]; T[method] = function (e, t, n, a, i) { var r = c && c(e, t, n, a, i); return !0 !== r && m["_" + method]({ message: e, url: t, lineNumber: n, columnNumber: a, error: i }), r }, d.autoExceptionInstrumented = !0 } return m }(y.cfg); (T[t] = n).queue && 0 === n.queue.length && n.trackPageView({}) }(window, document, {
+            src: "https://az416426.vo.msecnd.net/scripts/b/ai.2.min.js",
+            id: 50,
+            cfg: { instrumentationKey: "0359ef0f-1853-4b3a-874d-9c2ba3983932" }
+        });
+
+        // Remove log noise
+        appInsights.addTelemetryInitializer(function (item) {
+            if (!item || item.baseType !== "ExceptionData" || !item.baseData) {
+                return true;
+            }
+            var exception = item.baseData.exception || {};
+            var text;
+            try {
+                text = JSON.stringify(item.baseData.exceptions || []) + " " + (exception.stack || "") + " " + (exception.message || "");
+            } catch (e) {
+                return true;
+            }
+            return !/(gstatic\.com|google\.com)\/recaptcha\//i.test(text);
+        });
+    </script>
+
+    <!-- Hotjar -->
+    <script>
+        (function (h, o, t, j, a, r) {
+            h.hj = h.hj || function () { (h.hj.q = h.hj.q || []).push(arguments) };
+            h._hjSettings = { hjid: 1036557, hjsv: 6 };
+            a = o.getElementsByTagName('head')[0];
+            r = o.createElement('script'); r.async = 1;
+            r.src = t + h._hjSettings.hjid + j + h._hjSettings.hjsv;
+            a.appendChild(r);
+        })(window, document, 'https://static.hotjar.com/c/hotjar-', '.js?sv=');
+    </script>
+    <!-- End Hotjar -->
+
+
+
+    
+
+        <meta property="og:image" content="https://www.sis.se/contentassets/52956d07cf2e4fb49c8196d78311b4e1/sis5.png">
+
+    <link href="https://www.sis.se/error/404/" rel="canonical" />
+    <link href="/en/error/404/" hreflang="en" rel="alternate" /><link href="https://www.sis.se/error/404/" hreflang="sv" rel="alternate" />
+
+    
+</head>
+
+<body class="error404page">
+    <noscript>
+        <iframe src="https://www.googletagmanager.com/ns.html?id=GTM-5K3Q9M2" height="0" width="0" style="display:none;visibility:hidden"></iframe>
+    </noscript>
+    <input type="hidden" id="display-language" value="sv-SE" />
+    
+    
+        <header id="navbar" class="module-margin">
+
+            <div class="container-fluid clearfix">
+                <div class="navbar-header">
+                    <button type="button" class="navbar-toggle collapsed" data-toggle="collapse" data-target="#navbar-collapse" aria-label="Toggle mobile menu"></button>
+                    <a href="#" class="navbar-header-cart collapsed d-sm-block d-md-none" data-toggle="collapse" data-target="#shopping-cart" aria-label="Toggle mobile menu"></a>
+                    
+
+    <a title="G&#229; till Startsida" data-test="LogoLink" href="/" class="navbar-brand d-none d-md-inline-block">
+        <img src="/contentassets/52956d07cf2e4fb49c8196d78311b4e1/sis_logotype_sv_lockup_red_black_animated.svg" alt="SIS Logotyp" />
+    </a>
+    <a title="G&#229; till Startsida" data-test="LogoMobileLink" href="/" class="navbar-brand d-inline-block d-md-none">
+        <img src="/contentassets/52956d07cf2e4fb49c8196d78311b4e1/sis_logotype_sv_lockup_red_black_animated-1.svg" alt="SIS Logotyp Mobil" />
+    </a>
+
+                </div>
+                
+
+
+<nav class="quick-links d-none d-lg-block" id="navbar-desktop">
+    <a href="/nyheter-och-press/" class="quick-link" >Nyheter och Press</a>
+    <a class="quick-link" href="/en/error/404/" onclick="javascript:toggleLanguage(event);">English</a>
+        <a href="/Authentication?returnUrl=%2fError%2f404%3f404%3bhttps%3a%2f%2fwww.sis.se%3a443%2fom-sis%2fkontakta-oss%2f" class="quick-link quick-link--dark" rel="nofollow">Logga in</a>
+</nav>
+                
+
+
+
+<nav class="navbar-nav-wrapper collapse navbar-collapse" id="navbar-collapse" data-back="Tillbaka" data-prefix="G&#229; till">
+    <ul class="nav navbar-nav" id="navbar-mobile">
+    <li class="has-mega-menu   ">
+        <a href="/standarder/">
+            Standarder
+        </a>
+            <div class="mega-menu">
+                <ul class="columns-4">
+        <li>
+            <a href="/standarder/vad-ar-en-standard/">Vad &#228;r en standard?</a>
+            <ul>
+        <li><a href="/standarder/vad-ar-en-standard/nationellstandard/">Nationell standard</a></li>
+        <li><a href="/standarder/vad-ar-en-standard/eu-och-standarder/">EU och standarder</a></li>
+        <li><a href="/standarder/vad-ar-en-standard/standard-vid-export/">Standard vid export</a></li>
+        <li><a href="/standarder/vad-ar-en-standard/skolor-och-universitet/">Skolor och universitet</a></li>
+        <li><a href="/standarder/vad-ar-en-standard/Standarder-vid-upphandling/">Standarder vid upphandling</a></li>
+        <li><a href="/standarder/vad-ar-en-standard/ytterligare-information-om-standardiseringsprodukter/">Ytterligare information om standardiseringsprodukter</a></li>
+            </ul>
+        </li>
+        <li>
+            <a href="/standarder/kpenstandard/">K&#246;p en standard</a>
+            <ul>
+        <li>
+            <a href="/standarder/kpenstandard/forkopta-standarder/">F&#246;rk&#246;pta standarder</a>
+            <ul>
+        <li><a href="/standarder/kpenstandard/forkopta-standarder/menstruation-menstruell-halsa-och-klimakteriet-pa-arbetsplatsen/">Menstruation, menstruell h&#228;lsa och klimakteriet p&#229; arbetsplatsen</a></li>
+            </ul>
+        </li>
+        <li><a href="/standarder/kpenstandard/standarderfrnhelavrlden/">Standarder fr&#229;n hela v&#228;rlden</a></li>
+            </ul>
+        </li>
+        <li><a href="/standarder/ec-open-hens/">&#214;ppna harmoniserade europeiska standarder</a></li>
+        <li>
+            <a href="/standarder/sis-abonnemang/">Prenumerera p&#229; standarder</a>
+            <ul>
+        <li><a href="/standarder/sis-abonnemang/detta-ar-sis-abonnemang/">Detta &#228;r SIS Abonnemang</a></li>
+        <li><a href="/standarder/sis-abonnemang/vad-kostar-det/">Vad kostar det?</a></li>
+        <li><a href="/standarder/sis-abonnemang/din-guide-for-en-effektiv-standardhantering/">Jobba effektivt med standarder</a></li>
+        <li><a href="/standarder/sis-abonnemang/prova/">Prova SIS Abonnemang</a></li>
+            </ul>
+        </li>
+        <li><a href="/standarder/remisser/">Standardf&#246;rslag p&#229; remiss</a></li>
+        <li><a href="/standarder/omrade/">Standarder per omr&#229;de</a></li>
+        <li>
+            <a href="/standarder/verksamhetsutveckling/">Verksamhetsutveckling</a>
+            <ul>
+        <li><a href="/standarder/verksamhetsutveckling/ledningssystem/">Ledningssystem</a></li>
+        <li><a href="/standarder/verksamhetsutveckling/isos-ledningssystem-breddas-till-att-beakta-klimatforandringar/">ISO:s ledningssystem breddas till att beakta klimatf&#246;r&#228;ndringar​</a></li>
+            </ul>
+        </li>
+        <li><a href="/kommuner/">Standarder f&#246;r kommuner</a></li>
+        <li><a href="/standarder/certifiering/">Certifiering</a></li>
+        <li><a href="/standarder/validering-och-verifiering/">Validering och verifiering</a></li>
+        <li><a href="/standarder/ce-markning/">CE-m&#228;rkning</a></li>
+        <li><a href="/konstruktionochtillverkning/">Konstruktion och tillverkning</a></li>
+        <li><a href="/standarder/allmnnavillkor/">Allm&#228;nna villkor f&#246;r standarder</a></li>
+        <li><a href="/standarder/kortutfardarnummer/">Kortutf&#228;rdarnummer</a></li>
+        <li><a href="/standarder/ordlista/">Ordlista</a></li>
+                </ul>
+            </div>
+    </li>
+    <li class="has-mega-menu   ">
+        <a href="/delta-och-paverka/">
+            Delta och p&#229;verka
+        </a>
+            <div class="mega-menu">
+                <ul class="columns-3">
+        <li>
+            <a href="/delta-och-paverka/delta-i-standardiseringsarbetet/">Delta i standardiseringsarbetet</a>
+            <ul>
+        <li><a href="/delta-och-paverka/delta-i-standardiseringsarbetet/hur-gar-arbetet-till/">Hur tas en standard fram?</a></li>
+        <li><a href="/delta-och-paverka/delta-i-standardiseringsarbetet/sme-och-intresseorganisationer/">SME och intresseorganisationer</a></li>
+        <li><a href="/delta-och-paverka/delta-i-standardiseringsarbetet/myndigheter-och-standardisering/">Myndigheter och standardisering</a></li>
+        <li><a href="/delta-och-paverka/delta-i-standardiseringsarbetet/prislista/">Vad kostar det att vara med i standardiseringsarbetet?</a></li>
+            </ul>
+        </li>
+        <li>
+            <a href="/delta-och-paverka/for-dig-som-deltar-i-standardutveckling/">F&#246;r dig som deltar</a>
+            <ul>
+        <li><a href="/delta-och-paverka/for-dig-som-deltar-i-standardutveckling/regler-och-forutsattningar-for-standardutveckling/">Regler och f&#246;ruts&#228;ttningar f&#246;r standardutveckling</a></li>
+        <li><a href="/delta-och-paverka/for-dig-som-deltar-i-standardutveckling/utbildningar-seminarier-och-kurser/">Utbildningar, seminarier och kurser</a></li>
+            </ul>
+        </li>
+        <li>
+            <a href="/delta-och-paverka/arbete-i-kommitteer/">Arbete i kommitt&#233;er</a>
+            <ul>
+        <li><a href="/delta-och-paverka/arbete-i-kommitteer/kommitteer-per-omrade/">Kommitt&#233;er per omr&#229;de</a></li>
+        <li><a href="/delta-och-paverka/arbete-i-kommitteer/arbetsprogram-for-svensk-standard/">Arbetsprogram f&#246;r svensk standard</a></li>
+            </ul>
+        </li>
+        <li>
+            <a href="/delta-och-paverka/medlemskap-i-sis-forening/">Medlemskap i SIS f&#246;rening</a>
+            <ul>
+        <li><a href="/delta-och-paverka/medlemskap-i-sis-forening/blimedlem/">Bli medlem</a></li>
+        <li><a href="/delta-och-paverka/medlemskap-i-sis-forening/Medlemsaktiviteter/">Aktiviteter</a></li>
+            </ul>
+        </li>
+        <li><a href="/delta-och-paverka/foresla-ny-standard/">F&#246;resl&#229; ny standard</a></li>
+        <li><a href="/delta-och-paverka/foresla-oversattning-av-standard/">F&#246;resl&#229; &#246;vers&#228;ttning av standard</a></li>
+        <li>
+            <a href="/delta-och-paverka/intressentmoten-och-seminarium/">Intressentm&#246;ten och seminarier</a>
+            <ul>
+        <li><a href="/delta-och-paverka/intressentmoten-och-seminarium/inspelade-webbinarier/">Inspelade webbinarier</a></li>
+            </ul>
+        </li>
+        <li>
+            <a href="/delta-och-paverka/internationell-standardisering/">Internationell standardisering</a>
+            <ul>
+        <li><a href="/delta-och-paverka/internationell-standardisering/iso/">ISO</a></li>
+        <li><a href="/delta-och-paverka/internationell-standardisering/cen/">CEN</a></li>
+            </ul>
+        </li>
+        <li><a href="/delta-och-paverka/ny-standardisering/">Nya standardiseringsf&#246;rslag</a></li>
+                </ul>
+            </div>
+    </li>
+    <li class="has-mega-menu   ">
+        <a href="/Utbildning/">
+            Utbildning
+        </a>
+            <div class="mega-menu has-teaser">
+                    <div class="teaser d-none d-md-none d-lg-block">
+<a href="/Utbildning/vara-utbildningsomraden/" title="Boka din utbildning idag!">                            <div class="image-teaser">
+                                <img class="mega-menuimage" src="/contentassets/6ba069655d2b49099bcd53ca0e87cf3b/utbildningaug24-420.png?format=jpg&amp;bgcolor=white&amp;quality=80&amp;width=256&amp;upscale=false" alt="" loading="lazy" />
+                                <div class="image-teaser-text">
+                                    Boka din utbildning idag!
+                                </div>
+                            </div>
+</a>                    </div>
+                <ul class="columns-2">
+        <li><a href="/Utbildning/vara-utbildningsomraden/">V&#229;ra utbildningar</a></li>
+        <li><a href="/Utbildning/foretagsanpassadeutbildingar/">F&#246;retagsanpassade utbildningar</a></li>
+        <li>
+            <a href="/Utbildning/konsulttjnster/">Konsultst&#246;d</a>
+            <ul>
+        <li>
+            <a href="/Utbildning/konsulttjnster/sis-standardkompassen/">SIS Standardkompassen</a>
+            <ul>
+        <li><a href="/Utbildning/konsulttjnster/sis-standardkompassen/visera-om-sis-standardkompassen/">Visera om SIS Standardkompassen</a></li>
+        <li><a href="/Utbildning/konsulttjnster/sis-standardkompassen/novige-om-sis-standardkompassen/">Novige om SIS Standardkompassen</a></li>
+            </ul>
+        </li>
+            </ul>
+        </li>
+        <li><a href="/Utbildning/mot-vara-utbildningsledare/">M&#246;t v&#229;ra utbildningsledare</a></li>
+        <li><a href="/Utbildning/elisa/">Utbildning f&#246;r studenter</a></li>
+        <li><a href="/Utbildning/nyheter-medicinteknik/">Nyheter inom medicinteknik</a></li>
+        <li><a href="/Utbildning/nyheter-kma/">Nyheter inom kvalitet, milj&#246; och arbetsmilj&#246;</a></li>
+                </ul>
+            </div>
+    </li>
+    <li class="has-mega-menu   ">
+        <a href="/bckerochverktyg/">
+            B&#246;cker och verktyg
+        </a>
+            <div class="mega-menu has-teaser">
+                    <div class="teaser d-none d-md-none d-lg-block">
+<a href="/onlinetjanster/sis-solpaneler-tak/" title="SIS Solpaneler Tak">                            <div class="image-teaser">
+                                <img class="mega-menuimage" src="/contentassets/76bbd07693b0492f8a41654522bb09b6/solpanelerpuff.png?format=jpg&amp;bgcolor=white&amp;quality=80&amp;width=256&amp;upscale=false" alt="" loading="lazy" />
+                                <div class="image-teaser-text">
+                                    SIS Solpaneler Tak
+                                </div>
+                            </div>
+</a>                    </div>
+                <ul class="columns-1">
+        <li>
+            <a href="/bckerochverktyg/vara-onlinetjanster/">Onlinetj&#228;nster och digitala verktyg</a>
+            <ul>
+        <li><a href="/link/463d1ee9f644446faa84da991cff713f.aspx">SIS Aream&#228;tning</a></li>
+        <li><a href="/link/6d9f618d66b745f78d63a11817d965a1.aspx">SIS Bygghandlingar</a></li>
+        <li><a href="/link/0e34f5aa3a8a41e2858157bf0ea3fd5e.aspx">SIS CE Maskins&#228;kerhet</a></li>
+        <li><a href="/link/d77c2586c5d34642a47cc59c6f4e7dbb.aspx">SIS Materialnyckeln</a></li>
+        <li><a href="/link/d36d4b727aeb4db9a6fe5ebd4cb82361.aspx">SIS Assist</a></li>
+        <li><a href="/link/2572f6542b7e47afaafd1e8f26057de1.aspx">SIS Solpaneler Tak</a></li>
+        <li><a href="/link/2e1a2224a2a64743aa36702612ecf03e.aspx">SIS Svetsguide</a></li>
+        <li><a href="/bckerochverktyg/vara-onlinetjanster/sis-upphandlingsstod/">SIS Upphandlingsst&#246;d</a></li>
+            </ul>
+        </li>
+        <li>
+            <a href="/bckerochverktyg/kostnadsfriaseminarier/">Webbinarier</a>
+            <ul>
+        <li><a href="/bckerochverktyg/kostnadsfriaseminarier/sis-upphandlingsstod/">SIS Upphandlingsst&#246;d</a></li>
+        <li><a href="/bckerochverktyg/kostnadsfriaseminarier/SIS-Assist/">SIS Assist</a></li>
+        <li><a href="/bckerochverktyg/kostnadsfriaseminarier/sis-abonnemang--lat-standarder-effektiva-arbetsverktyg/">SIS Abonnemang - L&#229;t standarder bli effektiva arbetsverktyg</a></li>
+            </ul>
+        </li>
+        <li><a href="/bckerochverktyg/kop-en-handbok/">K&#246;p en handbok</a></li>
+        <li>
+            <a href="/bckerochverktyg/licensavtal-for-digitala-verktyg/">SIS licensavtal</a>
+            <ul>
+        <li><a href="/bckerochverktyg/licensavtal-for-digitala-verktyg/SIS-Training-partner/">SIS Training partner</a></li>
+            </ul>
+        </li>
+                </ul>
+            </div>
+    </li>
+    <li class="has-mega-menu has-mega-menu--mobile  ">
+        <a href="/abonnemang/">
+            SIS Abonnemang
+        </a>
+            <div class="mega-menu">
+                <ul class="columns-1">
+        <li><a href="/abonnemang/vara-standarder/">V&#229;ra standarder</a></li>
+        <li><a href="/abonnemang/jobba-effektivt-med-standard/">Jobba effektivt med standard</a></li>
+        <li><a href="/abonnemang/skolor-och-universitet/">Skolor och universitet</a></li>
+        <li><a href="/abonnemang/prova/">Prova SIS Abonnemang</a></li>
+                </ul>
+            </div>
+    </li>
+            <li class="has-mega-menu  d-sm-block d-lg-none ">
+        <a href="/nyheter-och-press/">
+            Nyheter och Press
+        </a>
+            <div class="mega-menu">
+                <ul class="columns-2">
+        <li><a href="/nyheter-och-press/nyheter/">Nyheter</a></li>
+        <li><a href="/nyheter-och-press/pressmeddelanden/">Pressmeddelanden</a></li>
+        <li><a href="/nyheter-och-press/debatt/">Debatt</a></li>
+        <li><a href="/nyheter-och-press/intresseanmlan-nyhetsbrev/">Nyhetsbrev</a></li>
+        <li><a href="/nyheter-och-press/magasin-sis/">Magasin SIS</a></li>
+        <li>
+            <a href="/nyheter-och-press/publikationer/">Publikationer</a>
+            <ul>
+        <li><a href="/nyheter-och-press/publikationer/Rapport-2026-Standarders-roll-for-svensk-ekonomi-och-konkurrenskraft/">Rapport 2026: Standarders roll f&#246;r svensk ekonomi och konkurrenskraft</a></li>
+        <li><a href="/nyheter-och-press/publikationer/Makroekonomiska-fordelar-med-standardisering/">Rapport 2023: Makroekonomiska f&#246;rdelar med standardisering</a></li>
+            </ul>
+        </li>
+        <li><a href="/nyheter-och-press/presskontakt-pressrum/">Presskontakt och pressrum</a></li>
+                </ul>
+            </div>
+    </li>
+                <li class="d-sm-block d-lg-none"><a class="quick-link" href="/en/error/404/" onclick="javascript:toggleLanguage(event);">English</a></li>
+    </ul>
+</nav>
+            </div>
+
+
+<section id="search-area" class="toolbox" data-searchpage="/sok/">
+    <input type="hidden" id="TrackId" name="trackId" value="" />
+    <div class="container-fluid ">
+        <div class="row">
+            <div class="col-sm-12 search-module">
+                <div class="search-container">
+                    <select name="types" id="searchTypeSelector" class="form-control search-opt">
+                        <option value="all">Alla kategorier</option>
+                        <option value="standards" >Standarder</option>
+                        <option value="books">B&#246;cker</option>
+                        
+                        <option value="educations">Utbildningar</option>
+                        <option value="packages">Paket</option>
+                        <option value="news">Nyheter</option>
+                        <option value="themepages">Tema</option>
+                        <option value="tkpages">Standardutveckling</option>
+                        <option value="other">&#214;vrigt</option>
+                    </select>
+                    <input type="search" aria-label="search" class="form-control search-box" name="q" id="SearchKeywords" placeholder="S&#246;k bland 170 000 standarder, projekt, utbildningar, b&#246;cker och verktyg">
+                    <button class="search-button" aria-label="S&#246;k"></button>
+                </div>
+                <a href="#" data-test="CartBtn" class="toolbox-cart" data-toggle="collapse" data-target="#shopping-cart" id="shopping-cart-button" title="Varukorg"></a>
+
+                <div id="autocompletediv" v-if="searchStatus==0"></div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<div class="shopping-cart collapse" id="shopping-cart" v-pre>
+    <!-- ko if: (shoppingCartArray().length > 0) -->
+    <div class="container-fluid module-margin">
+        <p class="shopping-cart-heading">
+            Varukorg <a href="#" class="shopping-cart-close" data-toggle="collapse" data-target="#shopping-cart">Minimera varukorgen</a>
+        </p>
+
+        <div data-bind="visible: shoppingCartArray()[0].cartItems().length > 0, foreach: shoppingCartArray()[0].cartItems()">
+            <div class="shopping-cart-item">
+                <div class="item-icon">
+                    <img data-bind="attr: { src: iconUrl }" alt="ikon" />
+                </div>
+                <div class="item-body">
+                    <div class="row">
+                        <div class="col-sm-7 col-md-8 col-lg-9">
+                            <a data-bind="attr: { href: productUrl}">
+                                <p class="meta-row">
+                                    <span class="badge" data-bind="text:category"></span>
+                                    <strong data-bind="visible: translatedSubCat">Handbok</strong>
+                                    <strong data-bind="ifnot: translatedSubCat()"><span data-bind="text:subCategory"></span></strong>
+                                    <!--ko if:designation--> · <!--/ko-->
+                                    <span data-bind="text:designation"></span>
+                                </p>
+                                <p class="mb-0 link-styling-list-group" data-bind="text:displayName">
+                                </p>
+                                <div class="clearfix font-smaller">
+                                    <!--ko if:langCodeList-->
+                                    <strong>Spr&#229;k:</strong>
+                                    <span class="pr-2 font-larger">
+                                        <span data-bind="foreach: langCodeList">
+                                            <span data-bind="css: $data" class="icon_lang_text"></span>
+                                        </span>
+                                    </span>
+                                    <!--/ko-->
+                                    <!--ko if:approvalDate-->
+                                    <strong>Fastst&#228;lld:</strong>
+                                    <span class="pr-2" data-bind="text:approvalDate"></span>
+                                    <!--/ko-->
+                                    <span data-bind="visible: linkToAddendum">Har kompletterande material</span>
+                                </div>
+                                <ul data-bind="foreach: includedItems">
+                                    <li>
+                                        <!--ko text: quantity--><!--/ko--> st <!--ko text: name--><!--/ko-->
+                                    </li>
+                                </ul>
+                            </a>
+                        </div>
+                        <div class="col-sm-5 col-md-4 col-lg-3">
+                            <table class="fullwidth-table mb-3">
+                                <tbody>
+                                    <tr>
+                                        <td class="text-right">
+                                            <span class="color-red" style="display:block" data-bind="visible: !$parent.showEur() && discountedUnitPrice"><!--ko text: discountedUnitPrice--><!--/ko--> SEK</span>
+                                            <span style="display:block" data-bind="visible: !$parent.showEur(), css: { 'line-through': discountedUnitPrice }"><!--ko text: unitPrice--><!--/ko--> SEK</span>
+                                            <span class="color-red" style="display:block" data-bind="visible: $parent.showEur() && discountedUnitPriceEur"><!--ko text: discountedUnitPriceEur--><!--/ko--> EUR</span>
+                                            <span style="display:block" data-bind="visible: $parent.showEur(), css: { 'line-through': discountedUnitPriceEur }"><!--ko text: unitPriceEur--><!--/ko--> EUR</span>
+                                        </td>
+                                        <td>
+                                            <button class="btn btn-link delete-shopping-cart-item" aria-label="remove from cart" data-bind="click: $parent.removeFromCart"></button>
+                                        </td>
+                                    </tr>
+                                </tbody>
+                            </table>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div data-bind="visible: shoppingCartArray()[0].cartItems().length == 0">
+            Din varukorg &#228;r tom
+        </div>
+        <div class="row justify-content-end">
+            <div class="col-sm-6 col-md-4">
+                <table class="fullwidth-table module-margin">
+                    <tbody>
+                        <tr data-bind="visible: shoppingCartArray()[0].orderDiscount() != '0' && shoppingCartArray()[0].orderDiscount() != null" class="color-red">
+                            <td>Rabatt</td>
+                            <!--ko if: showEur() -->
+                            <td class="text-right">-<!--ko text: shoppingCartArray()[0].orderDiscountEur--><!--/ko--> EUR</td>
+                            <!--/ko-->
+                            <!--ko if: !showEur() -->
+                            <td class="text-right">-<!--ko text: shoppingCartArray()[0].orderDiscount--><!--/ko--> SEK</td>
+                            <!--/ko-->
+                        </tr>
+                        <tr>
+                            <td>Summa</td>
+                            <!--ko if: showEur() -->
+                            <td class="text-right"><!--ko text: shoppingCartArray()[0].sumEur--><!--/ko--> EUR</td>
+                            <!--/ko-->
+                            <!--ko if: !showEur() -->
+                            <td class="text-right"><!--ko text: shoppingCartArray()[0].sum--><!--/ko--> SEK</td>
+                            <!--/ko-->
+                        </tr>
+                        <tr>
+                            <td>Frakt</td>
+                            <!--ko if: showEur() -->
+                            <td class="text-right"><!--ko text: shoppingCartArray()[0].shippingTotalEur--><!--/ko--> EUR</td>
+                            <!--/ko-->
+                            <!--ko if: !showEur() -->
+                            <td class="text-right"><!--ko text: shoppingCartArray()[0].shippingTotal--><!--/ko--> SEK</td>
+                            <!--/ko-->
+                        </tr>
+                        <tr>
+                            <td>Moms</td>
+                            <!--ko if: showEur() -->
+                            <td class="text-right"><!--ko text: shoppingCartArray()[0].vatEur--><!--/ko--> EUR</td>
+                            <!--/ko-->
+                            <!--ko if: !showEur() -->
+                            <td class="text-right"><!--ko text: shoppingCartArray()[0].vat--><!--/ko--> SEK</td>
+                            <!--/ko-->
+                        </tr>
+                        <tr>
+                            <td class="totals-cell">Totalt</td>
+                            <!--ko if: showEur() -->
+                            <td class="totals-cell text-right"><!--ko text: shoppingCartArray()[0].totalEur--><!--/ko--> EUR</td>
+                            <!--/ko-->
+                            <!--ko if: !showEur() -->
+                            <td class="totals-cell text-right"><!--ko text: shoppingCartArray()[0].total--><!--/ko--> SEK</td>
+                            <!--/ko-->
+                        </tr>
+                    </tbody>
+                </table>
+                <a class="btn btn-default btn-primary btn-lg pull-right module-margin" data-bind="visible: shoppingCartArray()[0].enableCheckout, click: checkout">G&#229; till kassan</a>
+            </div>
+        </div>
+        <div class="row">
+            <div class="col-sm-6">
+            </div>
+        </div>
+        <div class="row justify-content-end">
+            <div class="col-sm-6">
+                <a href="#" class="shopping-cart-close" data-toggle="collapse" data-target="#shopping-cart">Minimera varukorgen</a>
+            </div>
+        </div>
+    </div>
+    <!-- /ko -->
+</div>
+
+<section id="invalid-product-modal" class="modal fade">
+    <div class="modal-dialog">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h4 class="modal-title">Upph&#228;vd standard</h4>
+                <button type="button" class="close" data-dismiss="modal" aria-label="Close"><span aria-hidden="true">&times;</span></button>
+            </div>
+            <div class="modal-body">
+                Standarden l&#228;ggs nu i din varukorg. Observera att vald standard &#228;r upph&#228;vd.<br /><br />
+                <button class="btn btn-default btn-primary" data-dismiss="modal" aria-label="Close">D&#246;lj</button>
+            </div>
+        </div>
+    </div>
+</section>
+
+                <div class="mobile-login-menu text-center d-block d-lg-none">
+                    <a href="/Authentication?returnUrl=%2fError%2f404%3f404%3bhttps%3a%2f%2fwww.sis.se%3a443%2fom-sis%2fkontakta-oss%2f" rel="nofollow">Logga in</a>
+                </div>
+        </header>
+
+    
+<div class="container-fluid flex-fill">
+    <div class="row">
+        <div class="col-md-8">
+            <h1 >404 - Sidan hittades inte</h1>
+
+            <p>Den efterfrågade sidan kunde inte hittas. Den kan ha flyttats eller tagits bort.</p>
+<p>Ibland går det fortare att ringa. Välkommen att kontakta SIS kundservice på 08-555 523 10 alt.&nbsp;<a href="mailto:sis.sales@sis.se">kundservice@sis.se</a></p>
+
+
+            <hr class="visible-xs visible-sm">
+        </div>
+        <div class="col-md-4">
+            
+        </div>
+    </div>
+</div>
+
+    <footer class="footer">
+        <div class="container-fluid">
+            <div class="row">
+                <div class="col-md-6">
+                    <address class="footer-text">
+                        Svenska institutet för standarder<br>
+Box 45443, 104 31 Stockholm<br>
+<a href="tel:+4608-555 520 00">08-555 520 00</a><br>
+<a href="mailto:info@sis.se">info@sis.se</a><br><br>
+
+Besöksadress: Solnavägen 1E, 113 65 Stockholm
+                    </address>
+                    <nav class="footer-follow-links">
+                                <a data-test="FooterLink" href="https://www.facebook.com/svenskstandard/" target="_blank" rel="noopener" class="footer-follow-link facebook"><span class="sr-only">Facebook</span></a>
+                                <a data-test="FooterLink" href="https://www.linkedin.com/company/svenska-institutet-for-standarder/" target="_blank" rel="noopener" class="footer-follow-link linkedin"><span class="sr-only">LinkedIn</span></a>
+                                <a data-test="FooterLink" href="https://www.instagram.com/sis_standarder/" target="_blank" rel="noopener" class="footer-follow-link instagram"><span class="sr-only">Instagram</span></a>
+                    </nav>
+                </div>
+                <div class="col-md-6 linklist">
+                        <ul class="linklist-item">
+                                <li><a href="/om-sis/">Om SIS</a></li>
+                                <li><a href="/om-sis/kontaktaoss/">Kontakta oss</a></li>
+                                <li><a href="/om-sis/jobba-pa-sis/">Jobba p&#229; SIS</a></li>
+                        </ul>
+                                            <ul class="linklist-item">
+                                <li><a href="/delta-och-paverka/medlemskap-i-sis-forening/">Medlem</a></li>
+                                <li><a href="/nyheter-och-press/">Nyheter och Press</a></li>
+                                <li><a href="https://info.sis.se/siskonferensmoten/">SIS Konferens &amp; m&#246;ten</a></li>
+                        </ul>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <nav class="footer-quick-links">
+        <div class="container-fluid">
+            <div class="row">
+                <nav class="col-sm-12">
+                        <a href="/standarder/allmnnavillkor/copyright/">Copyright</a>
+                        <a href="/om-sis/allmanna-villkor/disclaimer/">Disclaimer</a>
+                        <a href="/om-sis/allmanna-villkor/Personuppgiftsbehandling/">GDPR</a>
+                        <a href="/om-sis/allmanna-villkor/cookiesochjavascript/">Cookies</a>
+                    <div class="footer-report">
+                        <a data-test="FooterReportLink" rel="nofollow" href="?Url=https%3a%2f%2fwww.sis.se%2fError%2f404%3f404%3bhttps%3a%2f%2fwww.sis.se%3a443%2fom-sis%2fkontakta-oss%2f"></a>
+                    </div>
+                </nav>
+            </div>
+        </div>
+    </nav>
+
+    <script type="text/javascript" src="https://dl.episerver.net/13.6.1/epi-util/find.js"></script>
+<script type="text/javascript">
+if(typeof FindApi === 'function'){var api = new FindApi();api.setApplicationUrl('/');api.setServiceApiBaseUrl('/find_v2/');api.processEventFromCurrentUri();api.bindWindowEvents();api.bindAClickEvent();api.sendBufferedEvents();}
+</script>
+
+
+        <div class="systembar"></div>
+    <a class="go-to-top" href="#top" title="G&#229; till toppen av sidan"></a>
+
+    <script src="/Static/scripts/libs/vue.global.prod.js"></script>
+    <script src="/Static/app/js/bld/lib.js"></script>
+    <script src="/Static/app/js/bld/app-13eab4c3.js"></script>
+
+
+
+    <script>
+        var cq = new Countquest();
+        cq.logLogin();
+    </script>
+    <script src="//rum-static.pingdom.net/pa-5adedee329ccc50006000009.js" async></script>
+        <script src="https://cdnjs.cloudflare.com/ajax/libs/bootstrap-select/1.13.8/js/i18n/defaults-sv_SE.min.js"></script>
+            <script id="hs-script-loader" async defer src="https://js.hs-scripts.com/7915342.js"></script>
+    
+    
+</body>
+</html>

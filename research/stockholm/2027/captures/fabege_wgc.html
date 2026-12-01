@@ -1,0 +1,2681 @@
+
+
+
+
+<!DOCTYPE html>
+<html lang="sv" data-locale="sv-SE" class="no-js">
+<head>
+    
+<link rel='stylesheet' type='text/css' data-f-resource='EPiServerForms.css' href='/WebResource.axd?d=s-f6ie6T4Qaxga0Un_qm8wUI4S13ycd_RNx1kVN0W--j07D_bXjY7NdDLCtHrWPKvPZxVKsNPG1e9s7kBBxqQ_OnCsX09jvXIM0fM9X_7YHd-vVUPbFEQ_PuzzgxnX44-9d4Q9Mp8t68Hlo8WcGLL_9tfOoF6KePGZi3PxOfCw41&t=637424824160000000' />
+
+<script type="text/javascript">
+var epi = epi||{}; epi.EPiServer = epi.EPiServer||{}; epi.EPiServer.Forms = epi.EPiServer.Forms||{};
+                    epi.EPiServer.Forms.InjectFormOwnJQuery = true;epi.EPiServer.Forms.OriginalJQuery = typeof jQuery !== 'undefined' ? jQuery : undefined;
+</script>
+<script type="text/javascript" src="/WebResource.axd?d=JPojowp_K0840Fqo_p-O-eEBPRL8p9cIfsdSq74pQ119bbZe89_NVf2bdjZsjhBWBl6wt6nZgXq5N2Fb0xsgBRi49aAI8mlHHRgkfdSrdm9kexA4Vd8cX7IoIHErjbSA6W8zqRzregMo8rBp-ErfAkKfmJaUB1VZAyqCsw0pyt81&t=637424824160000000"></script>
+<script type="text/javascript">
+/*
+This EPiServerForms_prerequisite.js TEMPLATE will be compiled with serverside values and injected into ViewMode page
+We reuse the existed global var epi from EPiServer CMS, if any. It will init/grab the epi object, and init epi.EPiServer.Forms object
+*/
+
+// (by default) Forms's jQuery will be injected right before this file. From now on, we refer Forms own jQuery as $$epiforms.
+// after this code, the object $ and jQuery will revert back to its original meaning in original library (Alloy jQuery or other lib).
+
+// Our clients' sites may include their own Jquery version (e.g. a higher version for some special functionalities), which leads to unexpected conflicts with ours.
+// To avoid this, we use jQuery.noConflict()  to set up $$epiforms as an allias for our jquery and then, revert Jquery allias to clients' by using
+// epi.EPiServer.Forms.OriginalJQuery whose value is set up as Jquery at the beginning in FormBlockController.
+// This also allows us to extend our own Jquery's functionalities without causing further conflicts.
+
+var $$epiforms = epi.EPiServer.Forms.InjectFormOwnJQuery ? jQuery.noConflict() : jQuery;
+if (epi.EPiServer.Forms.OriginalJQuery) {
+    jQuery = epi.EPiServer.Forms.OriginalJQuery;
+    delete epi.EPiServer.Forms.OriginalJQuery;
+}
+(function () {
+    var externalScript = [],
+        externalCss = [];
+
+    if (epi.EPiServer.Forms.ExternalScriptSources) {
+        externalScript = epi.EPiServer.Forms.ExternalScriptSources.concat(externalScript);
+        // Remove duplicate items
+        externalScript = externalScript.filter(function (value, index, self) {
+            return self.indexOf(value) === index;
+        });
+    }
+    if (epi.EPiServer.Forms.ExternalCssSources) {
+        externalCss = epi.EPiServer.Forms.ExternalCssSources.concat(externalCss);
+        // Remove duplicate items
+        externalCss = externalCss.filter(function (value, index, self) {
+            return self.indexOf(value) === index;
+        });
+    }
+
+    $$epiforms.extend(true, epi.EPiServer, {
+        CurrentPageLink: "55142351",
+        CurrentPageLanguage: "sv",
+        CurrentFormLanguage: "sv",
+        Forms: {
+            Utils: {}, Data: {}, Extension: {}, Validation: {}, Navigation: {}, Dependency: {},
+            $: $$epiforms,  // save our own link to our own jQuery
+            ThrottleTimeout: 500,  // miliseconds
+            ExternalScriptSources: externalScript,
+            ExternalCssSources: externalCss,
+            UploadExtensionBlackList: "asp,aspx,asa,ashx,asmx,bat,chm,class,cmd,com,config,dll,exe,hta,htr,htw,jse,json,lnk,mda,mdb,msc,msh,pif,printer,ps1,ps2,reg,rem,scf,scr,sct,shtm,shtml,soap,stm,svc,url,vb,vbe,vbs,vsix,ws,wsc,wsf,wsh,xamlx,htm,html,js,jar",
+            Messages: {"viewMode":{"malformStepConfiguration":"Felkonstruerade formulärsteg. Vissa steg är kopplade till sidor, andra steg är inte kopplade till sidor eller kopplade till innehåll som saknar publik URL.","commonValidationFail":"Elementvärdet är inte giltigt."},"fileUpload":{"overFileSize":"Filstorleken måste vara mindre än {0} MB.","invalidFileType":"Filformatet är inte tillåtet eller stöds inte.","postedFile":"(Tidigare skickade filer: {0})"}},
+            LocalizedResources: {"conditioncombination":{"all":"Alla","any":"Någon"},"satisfiedaction":{"hide":"Visas inte","show":"Visas"},"contenttypescomponent":{"title":"Formulärelement","description":"Visa alla innehållstyper för Episerver Forms"},"formscomponent":{"title":"Formulär","description":"Hantera formulär för webbplatsen","command":{"create":{"label":"Nytt formulär"},"viewdata":{"label":"Formulärdata"}},"messages":{"nocontent":"Den här katalogen innehåller inga formulär."}},"formdataview":{"name":"Formulärdata","description":"Visa inskickat formulärdata","heading":"Formulärdata","begindate":"Från datum","enddate":"Till datum","search":"Sök","nodata":"Data saknas","export":"Exportera som ...","exportasxml":"XML","exportasxmldesc":"Exportera formulärdata i XML-format","exportascsv":"CSV","exportascsvdesc":"Exportera formulärdata i CSV-format","exportasjson":"JSON","exportasjsondesc":"Exportera formulärdata i JSON-format","finalizedonly":"Endast slutförda","deleteselecteditems":"Ta bort","exportasxlsx":"XLSX","exportasxlsxdesc":"Exportera formulärdata i XLSX-format","selectalltooltip":"Välj alla","deselectalltooltip":"Avmarkera alla","deleteconfirmation":"Vill du ta bort alla valda objekt? Den här åtgärden går inte att ångra.","nopostid":"ID saknas för borttagning.","couldnotgetassociateform":"Det gick inte att hämta det associerade formuläret.","deletesuccessful":"Borttagningen lyckades.","accessdenied":"Du saknar rättigheter att se informationen.","submittime":"Tid","submituser":"Av användare","hostedpage":"Inskickat från","finalizedsubmission":"Slutförd","selectioninfo":"Alla <b>${0}</b> posterna är valda. ","extraselectionlink":"Välj alla <b>${0}</b> poster","clearselectionlink":"Avmarkera gjorda val","filterdata":"Filter","searchallcolumns":"Alla kolumner","exportasdecryptedcsv":"Dekrypterad CSV","exportasdecryptedcsvdesc":"Dekryptera och exportera formulärdata i CSV-format"},"formscontentarea":{"emptyactions":{"actions":{"createnewformselement":"bläddra"},"template":"Du kan släppa formulärelement här eller {createnewformselement}.","templatewithoutcreate":"Du kan släppa innehåll här."}},"fieldselector":{"title":"Välj fält som är beroende"},"submissionactors":{"episerver.forms.implementation.actors.callwebhookaftersubmissionactor":{"displayname":"Trigga webhook efter formuläret skickats"},"episerver.forms.implementation.actors.sendemailaftersubmissionactor":{"displayname":"Skicka e-post efter formuläret skickats"}},"validators":{"episerver.forms.implementation.validation.requiredvalidator":{"displayname":"Obligatoriskt","message":"Fältet är obligatoriskt."},"episerver.forms.implementation.validation.regularexpressionvalidator":{"displayname":"Reguljärt uttryck","message":"Fältet ska vara i \"{0}\"-format."},"episerver.forms.implementation.validation.captchavalidator":{"displayname":"Captcha","message":"Ange tecknen du ser i bilden."},"episerver.forms.implementation.validation.allowedextensionsvalidator":{"displayname":"Tillåtna filändelser","message":"Filformatet är inte tillåtet eller stöds inte.","allowedextensionsmessage":"Filformatet är inte tillåtet eller stöds inte. Filformatet ska vara: {0}."},"episerver.forms.implementation.validation.maxfilesizevalidator":{"displayname":"Max. tillåten filstorlek","message":"Filstorleken måste vara mindre än {0} MB."},"episerver.forms.implementation.validation.emailvalidator":{"displayname":"E-post","message":"Ange en giltig e-postadress."},"episerver.forms.implementation.validation.urlvalidator":{"displayname":"URL","message":"Ange en giltig URL."},"episerver.forms.implementation.validation.dateddmmyyyyvalidator":{"displayname":"Datum (DD/MM/ÅÅÅÅ)","message":"Ange ett datum i formatet DD/MM/ÅÅÅÅ."},"episerver.forms.implementation.validation.datemmddyyyyvalidator":{"displayname":"Datum (MM/DD/ÅÅÅÅ)","message":"Ange ett datum i formatet MM/DD/ÅÅÅÅ."},"episerver.forms.implementation.validation.dateyyyymmddvalidator":{"displayname":"Datum (ÅÅÅÅ-MM-DD)","message":"Ange ett datum i formatet ÅÅÅÅ-MM-DD."},"episerver.forms.implementation.validation.numericvalidator":{"displayname":"Numeriskt värde","message":"Ange ett giltigt värde."},"episerver.forms.implementation.validation.integervalidator":{"displayname":"Heltal","message":"Ange ett giltigt heltal."},"episerver.forms.implementation.validation.positiveintegervalidator":{"displayname":"Positivt heltal","message":"Ange ett giltigt positivt heltal."},"elementselfvalidator":{"unexpectedvalueisnotaccepted":"Ett icke förväntat värde accepteras inte."},"custommessage":{"resetbuttonlabel":"Återställ till standard","errormessagelabel":"Felmeddelande "},"fileuploadelementselfvalidator":{"multiplefilenotallowed":"Not allowed to upload multiple files."}},"visitordatasources":{"episerver.forms.implementation.visitordata.ipaddressvisitordatasource":{"displayname":"IP-address"},"episerver.forms.implementation.visitordata.geovisitordatasource":{"displayname":"Geo","properties":{"city":"Stad","country_code":"Landskod","country_name":"Land","ip":"IP","latitude":"Latitud","longitude":"Longitud","region_code":"Regionkod","region_name":"Region","time_zone":"Tidszon","zip_code":"Postnummer"}},"episerver.forms.implementation.visitordata.profilevisitordatasource":{"displayname":"Profil","properties":{"address":"Adress","zipcode":"Postnummer","locality":"Område","email":"E-post","firstname":"Förnamn","lastname":"Efternamn","language":"Språk","country":"Land","company":"Företag","title":"Titel"}},"episerver.forms.implementation.visitordata.useragentvisitordatasource":{"displayname":"Användaragent","properties":{"ismobiledevice":"Mobiltelefon","useragent":"Användaragent"}},"episerver.forms.implementation.visitordata.visitorgroupvisitordatasource":{"displayname":"Besöksgrupper","properties":{"id":"Id","name":"Namn"}},"youmustselectvalueforhiddenvisitor":"Du måste välja ett värde för den valda typen av besöksdata."},"messages":{"fileupload":{"overfilesize":"Filstorleken måste vara mindre än {0} MB.","invalidfiletype":"Filformatet är inte tillåtet eller stöds inte.","postedfile":"(Tidigare skickade filer: {0})"},"formsubmission":{"outdatedforminit":"Din aktuella session för att se formuläret har gått ut. Uppdatera sidan för att fortsätta.","requirelogin":"Du måste vara inloggad för att skicka formuläret. Om du är inloggad och ändå inte kan skicka det, se till att \"Do not track\" inte är aktiverat i din webbläsares inställningar.","denymultisubmit":"Du har redan skickat det här formuläret.","submitsuccess":"Formuläret skickat.","validationfailformat":"Validering misslyckades på \"{0}\" fält: {1}","thereisnoformguid":"Data kunde inte skickas: det finns inget unikt ID för formuläret.","couldnotgetform":"Data kunde inte skickas: det gick inte att hämta formuläret med Id = {0}.","submitcancelled":"Teknisk information: Skicka-processen avbröts. Orsak: ","sessionoff":"Möjligheten att spara data för det här formuläret har stängts av.","formisrestricted":"Det gick inte att skicka in formuläret. Du har inte tillräckliga rättigheter.","formexpired":"Det gick inte att skicka formuläret. Formuläret har gått ut.","formdeleted":"Det gick inte att skicka formuläret. Formuläret har tagits bort.","submitnotsuccess":"Det gick inte att skicka formuläret."}},"dependcondition":{"notapplicable":"Inte tillämpligt","matchregularexpression":"Matcha med reguljärt uttryck","equals":"Är lika med","notequals":"Är inte lika med","contains":"Innehåller","notcontains":"Inte innehåller"},"imagechoiceitems":{"emptyactions":{"actions":{"createnewitem":"Skapa en länk till en bild"},"template":"Släpp en bild här.<br/>Du kan också {createnewitem}."},"menutooltip":"Visa meny"},"editview":{"elementdependant":"Det här fältet är beroende av andra fält","retentionperiod":{"partial":"delvis ifyllda","finalized":"helt ifyllda","default":"Standard","keepforsomedays":"{0} dagar","customization":"Anpassat (dagar):","keepforever":"För alltid","validation":{"errormessage":{"long":"Perioden som {0} formulärdata sparas måste vara ett heltal mellan {1} och {2}","short":"Värdet måste vara ett heltal mellan {0} och {1}"}},"revision":{"warningmessage":"Minst {0} sparade formulärdata påverkas av din policyändring"}},"notconfigured":"Inte konfigurerad än","insertplaceholder":"Infoga platshållare","selectanitem":"Välj ett objekt","externalsystems":"Mappa mot fält i externt system","connecteddatasource":"Anslut till datakälla","createemailtemplate":"Skapa e-postmall","editemailtemplate":"Redigera e-postmall","addwebhook":"Lägg till webhook","editwebhook":"Redigera webhook","selectpage":"Välj sida","usemanualinput":"Använd manuell inmatning","errorconditionalstepcannotcontainrequiredelement":"Formulärsteget ska inte kopplas till andra element eftersom det innehåller obligatoriskt element [{0}].","cannotbuildformmodel":"Det går inte att rendera formuläret. Det går inte att använda formulär på egenskaper, enbart på innehållsområden.","resetconnecteddatasource":"Reset"},"viewmode":{"stepnavigation":{"previous":"Föregående steg","next":"Nästa steg","page":"Steg"},"untitled":"Namnlös","selection":{"selectanoption":"-- Välj ett alternativ --","selectoptions":"-- Välj alternativ --"},"reset":"Återställ formuläret","submit":"Skicka","refreshcaptcha":"Uppdatera captcha","captchalabel":"Ordverifiering","malformstepconfigruation":"Felkonstruerade formulärsteg. Vissa steg är kopplade till sidor, andra steg är inte kopplade till sidor eller kopplade till innehåll som saknar publik URL.","commonvalidationfail":"Elementvärdet är inte giltigt.","readonlymode":"Skrivskyddat läge. Inskickat data kommer inte sparas.","submissionactors":{"savedatatostorage":{"error":"Something went wrong. Please contact the administrator for more information."}}},"contentediting":{"fielddependency":{"condition":{"field":"Fält","operator":"Operator","value":"Värde"},"invalidcondition":"Villkoret gäller inte längre","conditiondialog":{"title":"Villkorsdetaljer"}},"optionitem":{"caption":"Val","value":"Värde","checked":"Markerat som standard","containsinvalidcharacter":"Kommatecken (,) tillåts inte."},"emailtemplateactor":{"fromemail":"Från","fromemaildescription":"Epostadress att skicka från","toemails":"Till","toemailsdescription":"Epostadress att skicka till, eller namnet på ett formulärfält som innehåller epostadress (för bekräftelseepost)","subject":"Ämne","subjectdescription":"Ämnesrad för e-post. Du kan använda #FIELDNAME# för att infoga värden från formuläret.","body":"Meddelande","bodydescription":"Meddelande. Du kan infoga värden från formuläret med #FIELDNAME# eller visa en översiktlig lista av formulärfälten med #SUMMARY#.","fromemailplaceholder":"namn@example.com","toemailsplaceholder":"adress@example.com","subjectplaceholder":"Ange ämne för e-posten"},"webhookactor":{"url":"Webhook-URL","urldescription":"Webhook-URL att skicka formulärdata till (http- eller https-protokoll).","jsonformat":"POST-data i JSON-format"},"validation":{"circulardependency":"Cirkelberoenden är inte tillåtna","greaterthanequaltoerrorformat":"{0} måste vara >= {1}.","lessthanequaltoerrorformat":"{0} måste vara <= {1}.","inrangeerrorformat":"\"{0}\" är inte ett giltigt värde för {1}. Endast siffror är tillåtna och {1} måste vara mellan [{2} - {3}].","stepinrangeerrorformat":"{0} måste vara >= 1 och <= värdet {2} - {1}.","positiveinteger":"Talet måste vara positivt."}}}
+        }
+    });
+})();
+
+</script>
+
+        <!-- Google Tag Manager -->
+        <script>
+            (function(w, d, s, l, i) {
+                w[l] = w[l] || [];
+                w[l].push({
+                    'gtm.start':
+                        new Date().getTime(),
+                    event: 'gtm.js'
+                });
+                var f = d.getElementsByTagName(s)[0],
+                    j = d.createElement(s),
+                    dl = l != 'dataLayer' ? '&l=' + l : '';
+                j.async = true;
+                j.src =
+                    'https://www.googletagmanager.com/gtm.js?id=' + i + dl;
+                f.parentNode.insertBefore(j, f);
+            })(window, document, 'script', 'dataLayer', 'GTM-P3TNZ4P');
+        </script>
+        <!-- End Google Tag Manager -->
+    <title>Wenner-Gren Center - Kontor &amp; Konferens - Fabege</title>
+    <script>
+        (function()
+        {
+            document.documentElement.className =
+                document.documentElement.className.replace(/(^|\s)no-js(\s|$)/, '$1$2') + ('js');
+        })();
+    </script>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <link href="/static/fabege/css/index.min.css?v=639312090988630877" rel="stylesheet">
+    <link rel="stylesheet" href="/Resources/styles/print.css?639312090988630877" media="print" />
+    <link href="/static/fabege/components/select2/select2.min.css?639312090988630877" rel="stylesheet">
+    <link rel="stylesheet" href="/Areas/Public/ClientApp/styles/patterns/mapItems10.css" />
+    <link rel="stylesheet" href="/Areas/Public/ClientApp/styles/patterns/mapUI10.css" />
+
+        <link href="/static/fabege/components/swiper/swiper-bundle.min.css?v=639312090988630877" rel="stylesheet">
+
+    
+
+    <script src="//fast.fonts.net/jsapi/bcb8e665-95bd-4e91-982b-ab32a7ad1001.js"></script>
+    <meta name="description" content="Hyr kontor i ikoniska Wenner-Gren Center vid Sveaplan. Moderna och flexibla kontor med service, gym, restaurang, m&#246;tesrum och fantastisk utsikt &#246;ver Stockholm. Inflyttning 2027." />
+<meta property="og:description" content="Hyr kontor i ikoniska Wenner-Gren Center vid Sveaplan. Moderna och flexibla kontor med service, gym, restaurang, mötesrum och fantastisk utsikt över Stockholm. Inflyttning 2027." />
+<meta property="og:title" content="Wenner-Gren Center - Kontor & Konferens - Fabege" />
+<meta property="og:type" content="article" />
+<meta property="og:url" content="https://www.fabege.se/lokaler/wenner-gren-center/" />
+<link href="https://www.fabege.se/lokaler/wenner-gren-center/" rel="canonical" />
+    <link rel="apple-touch-icon-precomposed" sizes="57x57" href="/areas/public/images/apple-touch-icon-57x57.png" />
+    <link rel="apple-touch-icon-precomposed" sizes="114x114" href="/areas/public/images/apple-touch-icon-114x114.png" />
+    <link rel="apple-touch-icon-precomposed" sizes="72x72" href="/areas/public/images/apple-touch-icon-72x72.png" />
+    <link rel="apple-touch-icon-precomposed" sizes="144x144" href="/areas/public/images/apple-touch-icon-144x144.png" />
+    <link rel="apple-touch-icon-precomposed" sizes="120x120" href="/areas/public/images/apple-touch-icon-120x120.png" />
+    <link rel="apple-touch-icon-precomposed" sizes="152x152" href="/areas/public/images/apple-touch-icon-152x152.png" />
+
+    <link rel="icon" type="image/png" href="/areas/public/images/favicon-32x32-light.png?v=2" sizes="32x32" media="(prefers-color-scheme: dark)" />
+    <link rel="icon" type="image/png" href="/areas/public/images/favicon-16x16-light.png?v=2" sizes="16x16" media="(prefers-color-scheme: dark)" />
+    <link rel="icon" type="image/png" href="/areas/public/images/favicon-32x32.png?v=2" sizes="32x32" media="(prefers-color-scheme: light)" />
+    <link rel="icon" type="image/png" href="/areas/public/images/favicon-16x16.png?v=2" sizes="16x16" media="(prefers-color-scheme: light)" />
+
+
+    <meta name="application-name" content="Fabege.se" />
+        <meta name="facebook-domain-verification" content="sh129ydveiayu56biq1k485giolckx" />
+<script type="text/javascript">var appInsights=window.appInsights||function(config){function t(config){i[config]=function(){var t=arguments;i.queue.push(function(){i[config].apply(i,t)})}}var i={config:config},u=document,e=window,o="script",s="AuthenticatedUserContext",h="start",c="stop",l="Track",a=l+"Event",v=l+"Page",r,f;setTimeout(function(){var t=u.createElement(o);t.src=config.url||"https://js.monitor.azure.com/scripts/a/ai.0.js";u.getElementsByTagName(o)[0].parentNode.appendChild(t)});try{i.cookie=u.cookie}catch(y){}for(i.queue=[],r=["Event","Exception","Metric","PageView","Trace","Dependency"];r.length;)t("track"+r.pop());return t("set"+s),t("clear"+s),t(h+a),t(c+a),t(h+v),t(c+v),t("flush"),config.disableExceptionTracking||(r="onerror",t("_"+r),f=e[r],e[r]=function(config,t,u,e,o){var s=f&&f(config,t,u,e,o);return s!==!0&&i["_"+r](config,t,u,e,o),s}),i}({instrumentationKey:"c9982d07-75fb-48da-bc96-80e02e6bc63c",sdkExtension:"a"});window.appInsights=appInsights;appInsights.queue&&appInsights.queue.length===0&&appInsights.trackPageView();</script></head>
+<body class="light-bg ">
+            <!-- Google Tag Manager (noscript) -->
+            <noscript>
+                <iframe src="https://www.googletagmanager.com/ns.html?id=GTM-P3TNZ4P" height="0" width="0" style="display: none; visibility: hidden"></iframe>
+            </noscript>
+            <!-- End Google Tag Manager (noscript) -->
+        <div>
+            <header class="header-v2 scroll-initial ">
+                
+<div class="bw-row">
+    <div class="bw-column bw-column-xs-12 bw-column-sm-12 bw-column-md-12 bw-column-lg-12 bw-column-xl-12 bw-column-xx-12 header-row">
+        <div class="menu-button-wrapper">
+            <div class="leftmenu-toggle-wrapper" id="leftmenubutton">
+                <button class="leftmenu-toggle-icon" type="button" id="searchmenubuttoninner" title="open the menu">
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </div>
+        <div class="header-key">
+            <a href="/" title="Lediga lokaler" aria-label="Lediga lokaler">
+                <svg id="Lager_2" data-name="Lager 2" xmlns="http://www.w3.org/2000/svg" width="34.884" height="22.49" viewBox="0 0 19.14 12.34"><g id="Lager_2-2" data-name="Lager 2"><path d="M2.12,11.5c-.66-.56-1.18-1.31-1.56-2.26s-.57-1.97-.57-3.07.19-2.12.56-3.07.89-1.7,1.56-2.26c.66-.56,1.4-.84,2.22-.84.76,0,1.45.25,2.08.74.63.49,1.14,1.16,1.52,1.99s.62,1.75.7,2.76h10.51v5.64h-1.41v-4.23h-2.82v2.82h-1.41v-2.82h-4.86c-.08.99-.31,1.9-.71,2.73-.39.83-.9,1.49-1.53,1.98-.63.49-1.32.73-2.07.73-.82,0-1.55-.28-2.21-.84ZM5.82,10.29c.44-.42.77-.99,1.01-1.72.24-.73.36-1.52.36-2.4s-.12-1.67-.36-2.4c-.24-.73-.58-1.3-1.01-1.72-.44-.42-.93-.63-1.49-.63s-1.05.21-1.49.63c-.44.42-.77.99-1.01,1.72-.24.73-.36,1.52-.36,2.4s.12,1.67.36,2.4c.24.73.58,1.3,1.01,1.72.44.42.93.63,1.49.63s1.05-.21,1.49-.63Z" /></g></svg>
+            </a>
+        </div>
+        <div class="logo">
+            <a href="/">
+                <svg width="95" height="33" viewBox="0 0 95 33" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <path d="M0.0268555 24.3777V0.539124H12.3346V3.19542H2.96704V10.8578H9.83887V13.5141H2.96704V24.3777H0.0268555ZM18.1808 24.7523C13.9073 24.7523 10.4201 21.0743 10.4201 16.5791C10.4201 12.0838 13.9073 8.40584 18.1808 8.40584C20.403 8.40584 22.4201 9.4956 23.7193 11.3686V8.78045H26.5227V24.3777H23.7193V21.7895C22.4201 23.6625 20.403 24.7523 18.1808 24.7523ZM18.5569 22.1641C21.5654 22.1641 23.9244 19.7121 23.9244 16.5791C23.9244 13.446 21.5654 10.994 18.5569 10.994C15.5483 10.994 13.1893 13.446 13.1893 16.5791C13.1893 19.7121 15.5483 22.1641 18.5569 22.1641ZM36.745 24.7523C34.5228 24.7523 32.5057 23.6625 31.2065 21.7895V24.3777H28.4031V0.539124H31.2065V11.3686C32.5057 9.4956 34.5228 8.40584 36.745 8.40584C41.0185 8.40584 44.5057 12.0838 44.5057 16.5791C44.5057 21.0743 41.0185 24.7523 36.745 24.7523ZM36.3689 22.1641C39.3775 22.1641 41.7365 19.7121 41.7365 16.5791C41.7365 13.446 39.3775 10.994 36.3689 10.994C33.3604 10.994 31.0014 13.446 31.0014 16.5791C31.0014 19.7121 33.3604 22.1641 36.3689 22.1641ZM53.4972 24.7523C48.8818 24.7523 45.463 21.0743 45.463 16.5791C45.463 12.0838 48.916 8.40584 53.1895 8.40584C58.3178 8.40584 61.2579 12.6287 60.8819 17.158H48.198C48.4374 20.0527 50.6254 22.1981 53.4972 22.1981C55.7878 22.1981 57.4289 20.904 58.3519 19.0651L60.7451 20.1889C59.4118 22.8792 56.7451 24.7523 53.4972 24.7523ZM70.3178 32.4146C65.6682 32.4146 62.4545 29.3838 62.4203 25.3312H65.1896C65.3947 27.9534 67.1041 29.8265 70.3178 29.8265C73.1896 29.8265 75.2409 27.6469 75.2409 24.7523V21.7895C73.9418 23.6625 71.9247 24.7523 69.7024 24.7523C65.4289 24.7523 61.9417 21.0743 61.9417 16.5791C61.9417 12.0838 65.4289 8.40584 69.7024 8.40584C71.9247 8.40584 73.9418 9.4956 75.2409 11.3686V8.78045H78.0444V24.7523C78.0444 29.0432 74.5913 32.4146 70.3178 32.4146ZM70.0785 22.1641C73.0871 22.1641 75.4461 19.7121 75.4461 16.5791C75.4461 13.446 73.0871 10.994 70.0785 10.994C67.0699 10.994 64.711 13.446 64.711 16.5791C64.711 19.7121 67.0699 22.1641 70.0785 22.1641ZM87.2068 24.7523C82.5914 24.7523 79.1726 21.0743 79.1726 16.5791C79.1726 12.0838 82.6256 8.40584 86.8991 8.40584C92.0273 8.40584 94.9675 12.6287 94.5915 17.158H81.9076C82.1469 20.0527 84.335 22.1981 87.2068 22.1981C89.4974 22.1981 91.1384 20.904 92.0615 19.0651L94.4547 20.1889C93.1214 22.8792 90.4547 24.7523 87.2068 24.7523ZM48.369 14.8763H58.0443C57.5998 12.2881 55.5485 10.9259 53.1895 10.9259C50.8647 10.9259 48.9844 12.5606 48.369 14.8763ZM82.0786 14.8763H91.7538C91.3094 12.2881 89.2581 10.9259 86.8991 10.9259C84.5743 10.9259 82.6939 12.5606 82.0786 14.8763Z" fill="black" />
+                </svg>
+            </a>
+        </div>
+        <div class="header-menu-item">
+            <button class="search-open" id="searchmenubutton" type="button" title="S&#246;k" aria-label="S&#246;k">
+                <svg id="Lager_2" data-name="Lager 2" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 15.4 14.29"><g id="Lager_2-2" data-name="Lager 2"><path d="M15.4,13.23l-4.99-4.35c.54-.8.89-1.71.97-2.7C11.65,3.04,9.31.28,6.18.02,3.04-.24.28,2.09.02,5.23c-.26,3.13,2.07,5.9,5.21,6.16.16.01.32.02.48.02,1.35,0,2.63-.47,3.67-1.35.04-.03.07-.08.11-.11l4.98,4.35.93-1.06ZM5.33,10.12c-2.44-.2-4.25-2.35-4.05-4.79S3.63,1.08,6.07,1.28c1.18.1,2.25.65,3.02,1.56.76.9,1.13,2.05,1.03,3.23s-.65,2.25-1.56,3.02-2.05,1.13-3.23,1.03Z" /></g></svg>
+            </button>
+        </div>
+        <div class="header-menu-item">
+                        <a href="/en/lokaler/project-wenner-gren-center/" class="header-lang" title="English" aria-label="English">
+                            <svg id="Lager_2" data-name="Lager 2" xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="7.2 6.56 14.72 14.72"><g id="Lager_2-2" data-name="Lager 2"><path d="M14.56,21.28c-4.06,0-7.36-3.3-7.36-7.36s3.3-7.36,7.36-7.36,7.36,3.3,7.36,7.36-3.3,7.36-7.36,7.36ZM14.56,7.82c-3.36,0-6.09,2.73-6.09,6.09s2.73,6.1,6.09,6.1,6.09-2.73,6.09-6.1-2.73-6.09-6.09-6.09Z" /><path d="M14.56,21.21c-2.05,0-3.13-3.67-3.13-7.29s1.07-7.29,3.13-7.29,3.13,3.67,3.13,7.29-1.07,7.29-3.13,7.29ZM14.56,7.95c-.61,0-1.8,2.1-1.8,5.96s1.19,5.96,1.8,5.96,1.8-2.1,1.8-5.96-1.19-5.96-1.8-5.96Z" /><rect x="7.83" y="13.28" width="13.46" height="1.27" /></g></svg>
+                        </a>
+        </div>
+                        <div class="header-menu-item portal-link">
+                    <a href="/Fabeges-kundservice/fabege-kundportal/" class="portal">
+                        <svg id="Lager_2" data-name="Lager 2" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 15.42 15.18"><g id="Lager_2-2" data-name="Lager 2"><g><path d="M7.71,7.76c2.14,0,3.88-1.74,3.88-3.88s-1.74-3.88-3.88-3.88-3.88,1.74-3.88,3.88,1.74,3.88,3.88,3.88ZM7.71,1.41c1.36,0,2.47,1.11,2.47,2.47s-1.11,2.47-2.47,2.47-2.47-1.11-2.47-2.47,1.11-2.47,2.47-2.47Z" /><polygon points="14.23 8.81 1.19 8.81 0 15.18 1.43 15.18 2.36 10.22 13.06 10.22 13.99 15.18 15.42 15.18 14.23 8.81" /></g></g></svg>
+                    </a>
+                </div>
+    </div>
+</div>
+<div class="search-modal">
+    <div class="bw-row">
+        <div class="bw-column bw-column-xs-12 bw-column-sm-12 bw-column-md-12 bw-column-lg-12 bw-column-xl-12 bw-column-xx-12">
+            <div class="search-input">
+                <form class="" action="/sok/" id="topsearch">
+                    <input type="search" autocorrect="off" autocapitalize="off" autocomplete="off" class="search-input-box" placeholder="S&#246;k p&#229; fabege.se" id="query" name="query">
+                    <div class="icn light search-close hidden" id="searchclose">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path fill-rule="evenodd" clip-rule="evenodd" d="M4.92893 4.92892C5.1242 4.73366 5.46871 4.76159 5.69843 4.99131L19.0087 18.3016C19.2384 18.5313 19.2663 18.8758 19.0711 19.0711C18.8758 19.2663 18.5313 19.2384 18.3016 19.0087L4.99133 5.69842C4.76161 5.4687 4.73367 5.12418 4.92893 4.92892Z"  /><path fill-rule="evenodd" clip-rule="evenodd" d="M4.92892 19.0711C4.73366 18.8759 4.76159 18.5313 4.99131 18.3016L18.3016 4.99137C18.5313 4.76165 18.8758 4.73372 19.0711 4.92898C19.2663 5.12424 19.2384 5.46876 19.0087 5.69848L5.69842 19.0087C5.4687 19.2384 5.12418 19.2664 4.92892 19.0711Z"  /></svg>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </div>
+</div>
+<div class="menu-modal" id="menu-modal">
+    <div class="menu-content">
+        <div class="menu-portal">
+                        <a href="/en/lokaler/project-wenner-gren-center/" class="menu-lang" title="English" aria-label="English">
+                            <svg id="Lager_2" data-name="Lager 2" xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="7.2 6.56 14.72 14.72"><g id="Lager_2-2" data-name="Lager 2"><path d="M14.56,21.28c-4.06,0-7.36-3.3-7.36-7.36s3.3-7.36,7.36-7.36,7.36,3.3,7.36,7.36-3.3,7.36-7.36,7.36ZM14.56,7.82c-3.36,0-6.09,2.73-6.09,6.09s2.73,6.1,6.09,6.1,6.09-2.73,6.09-6.1-2.73-6.09-6.09-6.09Z" /><path d="M14.56,21.21c-2.05,0-3.13-3.67-3.13-7.29s1.07-7.29,3.13-7.29,3.13,3.67,3.13,7.29-1.07,7.29-3.13,7.29ZM14.56,7.95c-.61,0-1.8,2.1-1.8,5.96s1.19,5.96,1.8,5.96,1.8-2.1,1.8-5.96-1.19-5.96-1.8-5.96Z" /><rect x="7.83" y="13.28" width="13.46" height="1.27" /></g></svg>
+                        </a>
+                            <a href="/Fabeges-kundservice/fabege-kundportal/" class="portal">
+                    <svg id="Lager_2" data-name="Lager 2" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 15.42 15.18"><g id="Lager_2-2" data-name="Lager 2"><g><path d="M7.71,7.76c2.14,0,3.88-1.74,3.88-3.88s-1.74-3.88-3.88-3.88-3.88,1.74-3.88,3.88,1.74,3.88,3.88,3.88ZM7.71,1.41c1.36,0,2.47,1.11,2.47,2.47s-1.11,2.47-2.47,2.47-2.47-1.11-2.47-2.47,1.11-2.47,2.47-2.47Z" /><polygon points="14.23 8.81 1.19 8.81 0 15.18 1.43 15.18 2.36 10.22 13.06 10.22 13.99 15.18 15.42 15.18 14.23 8.81" /></g></g></svg>
+                </a>
+        </div>
+        <div class="menu-scroll">
+                <div class="sublevel" title="Lediga lokaler">
+                    <div class="sublevel-inner">
+                        <div class="menu-text">
+                            <a href="/lediga-lokaler/">Lediga lokaler</a>
+                        </div>
+                            <div class="icn small rotate-none-clockwise menu float-right open-sublevel" data-sub="172">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"><path fill-rule="evenodd" clip-rule="evenodd" d="M18.3536 9.14645C18.5488 9.34171 18.5488 9.6583 18.3536 9.85356L12.3536 15.8536C12.1583 16.0488 11.8417 16.0488 11.6464 15.8536L5.64645 9.85356C5.45118 9.6583 5.45118 9.34171 5.64645 9.14645C5.84171 8.95119 6.15829 8.95119 6.35355 9.14645L12 14.7929L17.6464 9.14645C17.8417 8.95119 18.1583 8.95119 18.3536 9.14645Z" fill="black" /></svg>
+                            </div>
+
+                    </div>
+                </div>
+
+<div class="menu-sub" id="menu-sub172">
+            <div class="menu-sub-item">
+                <div class="menu-sub-item-inner">
+                    <div class="menu-sub-item-text">
+                        <a href="/lediga-lokaler/kontor/">Kontorslokaler</a>
+                    </div>
+                </div>
+            </div>
+            <div class="menu-sub-item">
+                <div class="menu-sub-item-inner">
+                    <div class="menu-sub-item-text">
+                        <a href="/lediga-lokaler/butikslokaler/">Butikslokaler</a>
+                    </div>
+                </div>
+            </div>
+            <div class="menu-sub-item">
+                <div class="menu-sub-item-inner">
+                    <div class="menu-sub-item-text">
+                        <a href="/lediga-lokaler/nyproduktion-och-utvecklingsprojekt/">Nyproduktion &amp; Utvecklingsprojekt</a>
+                    </div>
+                </div>
+            </div>
+            <div class="menu-sub-item">
+                <div class="menu-sub-item-inner">
+                    <div class="menu-sub-item-text">
+                        <a href="/lediga-lokaler/cow-coworking/">CoW - Coworking</a>
+                    </div>
+                    <div class="icn small rotate-none-clockwise menu float-right open-sub-inner" data-sub="5291166">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"><path fill-rule="evenodd" clip-rule="evenodd" d="M18.3536 9.14645C18.5488 9.34171 18.5488 9.6583 18.3536 9.85356L12.3536 15.8536C12.1583 16.0488 11.8417 16.0488 11.6464 15.8536L5.64645 9.85356C5.45118 9.6583 5.45118 9.34171 5.64645 9.14645C5.84171 8.95119 6.15829 8.95119 6.35355 9.14645L12 14.7929L17.6464 9.14645C17.8417 8.95119 18.1583 8.95119 18.3536 9.14645Z" fill="black" /></svg>
+                    </div>
+                </div>
+            </div>
+                <div class="menu-sub-child-wrapper" id="menu-sub-child-wrapper5291166">
+                        <div class="menu-sub-child">
+                            <div class="menu-sub-child-inner">
+                                <div class="menu-sub-child-text">
+                                    <a href="/lediga-lokaler/cow-coworking/cow-arenastaden/">CoW Arenastaden</a>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="menu-sub-child">
+                            <div class="menu-sub-child-inner">
+                                <div class="menu-sub-child-text">
+                                    <a href="/lediga-lokaler/cow-coworking/cow-hagastaden/">CoW Hagastaden</a>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="menu-sub-child">
+                            <div class="menu-sub-child-inner">
+                                <div class="menu-sub-child-text">
+                                    <a href="/lediga-lokaler/cow-coworking/cow-hammarby-sjostad/">CoW Hammarby Sj&#246;stad</a>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="menu-sub-child">
+                            <div class="menu-sub-child-inner">
+                                <div class="menu-sub-child-text">
+                                    <a href="/lediga-lokaler/cow-coworking/cow-alvsjo/">CoW  &#196;lvsj&#246;</a>
+                                </div>
+                            </div>
+                        </div>
+                </div>
+            <div class="menu-sub-item">
+                <div class="menu-sub-item-inner">
+                    <div class="menu-sub-item-text">
+                        <a href="/lediga-lokaler/now-fabege/">NOW - Inflyttningsklara kontor</a>
+                    </div>
+                </div>
+            </div>
+            <div class="menu-sub-item">
+                <div class="menu-sub-item-inner">
+                    <div class="menu-sub-item-text">
+                        <a href="/lediga-lokaler/rum-hyr-motesrum-enkelt/">RUM - Hyr m&#246;tesrum</a>
+                    </div>
+                    <div class="icn small rotate-none-clockwise menu float-right open-sub-inner" data-sub="720842">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"><path fill-rule="evenodd" clip-rule="evenodd" d="M18.3536 9.14645C18.5488 9.34171 18.5488 9.6583 18.3536 9.85356L12.3536 15.8536C12.1583 16.0488 11.8417 16.0488 11.6464 15.8536L5.64645 9.85356C5.45118 9.6583 5.45118 9.34171 5.64645 9.14645C5.84171 8.95119 6.15829 8.95119 6.35355 9.14645L12 14.7929L17.6464 9.14645C17.8417 8.95119 18.1583 8.95119 18.3536 9.14645Z" fill="black" /></svg>
+                    </div>
+                </div>
+            </div>
+                <div class="menu-sub-child-wrapper" id="menu-sub-child-wrapper720842">
+                        <div class="menu-sub-child">
+                            <div class="menu-sub-child-inner">
+                                <div class="menu-sub-child-text">
+                                    <a href="/lediga-lokaler/rum-hyr-motesrum-enkelt/rum-arenastaden/">RUM - Arenastaden</a>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="menu-sub-child">
+                            <div class="menu-sub-child-inner">
+                                <div class="menu-sub-child-text">
+                                    <a href="/lediga-lokaler/rum-hyr-motesrum-enkelt/rum-hagastaden/">RUM - Hagastaden</a>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="menu-sub-child">
+                            <div class="menu-sub-child-inner">
+                                <div class="menu-sub-child-text">
+                                    <a href="/lediga-lokaler/rum-hyr-motesrum-enkelt/rum-hammarby-sjostad/">RUM - Hammarby Sj&#246;stad</a>
+                                </div>
+                            </div>
+                        </div>
+                </div>
+            <div class="menu-sub-item">
+                <div class="menu-sub-item-inner">
+                    <div class="menu-sub-item-text">
+                        <a href="/lediga-lokaler/ett-enklare-arbetsliv-hos-fabege/">Ett enklare arbetsliv hos Fabege</a>
+                    </div>
+                </div>
+            </div>
+            <div class="menu-sub-item">
+                <div class="menu-sub-item-inner">
+                    <div class="menu-sub-item-text">
+                        <a href="/lediga-lokaler/kontakt-lediga-lokaler/">Kontakt</a>
+                    </div>
+                </div>
+            </div>
+</div>
+                <div class="sublevel" title="Kunskap &amp; Inspiration">
+                    <div class="sublevel-inner">
+                        <div class="menu-text">
+                            <a href="/kunskap-och-inspiration/">Kunskap &amp; Inspiration</a>
+                        </div>
+                            <div class="icn small rotate-none-clockwise menu float-right open-sublevel" data-sub="59623865">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"><path fill-rule="evenodd" clip-rule="evenodd" d="M18.3536 9.14645C18.5488 9.34171 18.5488 9.6583 18.3536 9.85356L12.3536 15.8536C12.1583 16.0488 11.8417 16.0488 11.6464 15.8536L5.64645 9.85356C5.45118 9.6583 5.45118 9.34171 5.64645 9.14645C5.84171 8.95119 6.15829 8.95119 6.35355 9.14645L12 14.7929L17.6464 9.14645C17.8417 8.95119 18.1583 8.95119 18.3536 9.14645Z" fill="black" /></svg>
+                            </div>
+
+                    </div>
+                </div>
+
+<div class="menu-sub" id="menu-sub59623865">
+            <div class="menu-sub-item">
+                <div class="menu-sub-item-inner">
+                    <div class="menu-sub-item-text">
+                        <a href="/kunskap-och-inspiration/nyheter/">Nyheter och insikter</a>
+                    </div>
+                </div>
+            </div>
+            <div class="menu-sub-item">
+                <div class="menu-sub-item-inner">
+                    <div class="menu-sub-item-text">
+                        <a href="/kunskap-och-inspiration/vara-kunder-berattar/">V&#229;ra kunder ber&#228;ttar</a>
+                    </div>
+                </div>
+            </div>
+            <div class="menu-sub-item">
+                <div class="menu-sub-item-inner">
+                    <div class="menu-sub-item-text">
+                        <a href="/kunskap-och-inspiration/eventkalender/">Eventkalender</a>
+                    </div>
+                </div>
+            </div>
+            <div class="menu-sub-item">
+                <div class="menu-sub-item-inner">
+                    <div class="menu-sub-item-text">
+                        <a href="/kunskap-och-inspiration/ikoniska-fastigheter/">V&#229;ra Ikoniska fastigheter</a>
+                    </div>
+                </div>
+            </div>
+</div>
+                <div class="sublevel" title="V&#229;ra omr&#229;den">
+                    <div class="sublevel-inner">
+                        <div class="menu-text">
+                            <a href="/vara-omraden/">V&#229;ra omr&#229;den</a>
+                        </div>
+                            <div class="icn small rotate-none-clockwise menu float-right open-sublevel" data-sub="59623876">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"><path fill-rule="evenodd" clip-rule="evenodd" d="M18.3536 9.14645C18.5488 9.34171 18.5488 9.6583 18.3536 9.85356L12.3536 15.8536C12.1583 16.0488 11.8417 16.0488 11.6464 15.8536L5.64645 9.85356C5.45118 9.6583 5.45118 9.34171 5.64645 9.14645C5.84171 8.95119 6.15829 8.95119 6.35355 9.14645L12 14.7929L17.6464 9.14645C17.8417 8.95119 18.1583 8.95119 18.3536 9.14645Z" fill="black" /></svg>
+                            </div>
+
+                    </div>
+                </div>
+
+<div class="menu-sub" id="menu-sub59623876">
+            <div class="menu-sub-item">
+                <div class="menu-sub-item-inner">
+                    <div class="menu-sub-item-text">
+                        <a href="/vara-omraden/stockholms-innerstad/">Stockholms innerstad</a>
+                    </div>
+                    <div class="icn small rotate-none-clockwise menu float-right open-sub-inner" data-sub="165">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"><path fill-rule="evenodd" clip-rule="evenodd" d="M18.3536 9.14645C18.5488 9.34171 18.5488 9.6583 18.3536 9.85356L12.3536 15.8536C12.1583 16.0488 11.8417 16.0488 11.6464 15.8536L5.64645 9.85356C5.45118 9.6583 5.45118 9.34171 5.64645 9.14645C5.84171 8.95119 6.15829 8.95119 6.35355 9.14645L12 14.7929L17.6464 9.14645C17.8417 8.95119 18.1583 8.95119 18.3536 9.14645Z" fill="black" /></svg>
+                    </div>
+                </div>
+            </div>
+                <div class="menu-sub-child-wrapper" id="menu-sub-child-wrapper165">
+                        <div class="menu-sub-child">
+                            <div class="menu-sub-child-inner">
+                                <div class="menu-sub-child-text">
+                                    <a href="/vara-omraden/stockholms-innerstad/city/">City</a>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="menu-sub-child">
+                            <div class="menu-sub-child-inner">
+                                <div class="menu-sub-child-text">
+                                    <a href="/vara-omraden/stockholms-innerstad/hagastaden/">Hagastaden</a>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="menu-sub-child">
+                            <div class="menu-sub-child-inner">
+                                <div class="menu-sub-child-text">
+                                    <a href="/vara-omraden/stockholms-innerstad/vastra-kungsholmen/">V&#228;stra Kungsholmen</a>
+                                </div>
+                            </div>
+                        </div>
+                </div>
+            <div class="menu-sub-item">
+                <div class="menu-sub-item-inner">
+                    <div class="menu-sub-item-text">
+                        <a href="/vara-omraden/norr-om-innerstaden/">Norr om innerstaden</a>
+                    </div>
+                    <div class="icn small rotate-none-clockwise menu float-right open-sub-inner" data-sub="12657301">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"><path fill-rule="evenodd" clip-rule="evenodd" d="M18.3536 9.14645C18.5488 9.34171 18.5488 9.6583 18.3536 9.85356L12.3536 15.8536C12.1583 16.0488 11.8417 16.0488 11.6464 15.8536L5.64645 9.85356C5.45118 9.6583 5.45118 9.34171 5.64645 9.14645C5.84171 8.95119 6.15829 8.95119 6.35355 9.14645L12 14.7929L17.6464 9.14645C17.8417 8.95119 18.1583 8.95119 18.3536 9.14645Z" fill="black" /></svg>
+                    </div>
+                </div>
+            </div>
+                <div class="menu-sub-child-wrapper" id="menu-sub-child-wrapper12657301">
+                        <div class="menu-sub-child">
+                            <div class="menu-sub-child-inner">
+                                <div class="menu-sub-child-text">
+                                    <a href="/vara-omraden/norr-om-innerstaden/arenastaden/">Arenastaden</a>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="menu-sub-child">
+                            <div class="menu-sub-child-inner">
+                                <div class="menu-sub-child-text">
+                                    <a href="/vara-omraden/norr-om-innerstaden/haga-norra/">Haga Norra</a>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="menu-sub-child">
+                            <div class="menu-sub-child-inner">
+                                <div class="menu-sub-child-text">
+                                    <a href="/vara-omraden/norr-om-innerstaden/solna-business-park/">Solna Business Park</a>
+                                </div>
+                                    <div class="icn small rotate-none-clockwise menu float-right open-sub-child" data-sub="57236246">
+                                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"><path fill-rule="evenodd" clip-rule="evenodd" d="M18.3536 9.14645C18.5488 9.34171 18.5488 9.6583 18.3536 9.85356L12.3536 15.8536C12.1583 16.0488 11.8417 16.0488 11.6464 15.8536L5.64645 9.85356C5.45118 9.6583 5.45118 9.34171 5.64645 9.14645C5.84171 8.95119 6.15829 8.95119 6.35355 9.14645L12 14.7929L17.6464 9.14645C17.8417 8.95119 18.1583 8.95119 18.3536 9.14645Z" fill="black" /></svg>
+                                    </div>
+                            </div>
+                        </div>
+                            <div class="menu-sub-grandchild-wrapper" id="menu-sub-grandchild-wrapper57236246">
+                                    <div class="menu-sub-grandchild">
+                                        <div class="menu-sub-grandchild-inner">
+                                            <div class="menu-sub-grandchild-text">
+                                                <a href="/vara-omraden/norr-om-innerstaden/solna-business-park/serviceutbud-solna-business-park/">Service i Solna Business Park</a>
+                                            </div>
+                                        </div>
+                                    </div>
+                            </div>
+                        <div class="menu-sub-child">
+                            <div class="menu-sub-child-inner">
+                                <div class="menu-sub-child-text">
+                                    <a href="/vara-omraden/norr-om-innerstaden/ulriksdal/">Ulriksdal</a>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="menu-sub-child">
+                            <div class="menu-sub-child-inner">
+                                <div class="menu-sub-child-text">
+                                    <a href="/vara-omraden/norr-om-innerstaden/solna-strand/">Solna Strand</a>
+                                </div>
+                            </div>
+                        </div>
+                </div>
+            <div class="menu-sub-item">
+                <div class="menu-sub-item-inner">
+                    <div class="menu-sub-item-text">
+                        <a href="/vara-omraden/soder-om-innerstaden/">S&#246;der om innerstaden</a>
+                    </div>
+                    <div class="icn small rotate-none-clockwise menu float-right open-sub-inner" data-sub="58716052">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"><path fill-rule="evenodd" clip-rule="evenodd" d="M18.3536 9.14645C18.5488 9.34171 18.5488 9.6583 18.3536 9.85356L12.3536 15.8536C12.1583 16.0488 11.8417 16.0488 11.6464 15.8536L5.64645 9.85356C5.45118 9.6583 5.45118 9.34171 5.64645 9.14645C5.84171 8.95119 6.15829 8.95119 6.35355 9.14645L12 14.7929L17.6464 9.14645C17.8417 8.95119 18.1583 8.95119 18.3536 9.14645Z" fill="black" /></svg>
+                    </div>
+                </div>
+            </div>
+                <div class="menu-sub-child-wrapper" id="menu-sub-child-wrapper58716052">
+                        <div class="menu-sub-child">
+                            <div class="menu-sub-child-inner">
+                                <div class="menu-sub-child-text">
+                                    <a href="/vara-omraden/soder-om-innerstaden/hammarby-sjostad/">Hammarby Sj&#246;stad</a>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="menu-sub-child">
+                            <div class="menu-sub-child-inner">
+                                <div class="menu-sub-child-text">
+                                    <a href="/vara-omraden/soder-om-innerstaden/alvsjo/">&#196;lvsj&#246;</a>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="menu-sub-child">
+                            <div class="menu-sub-child-inner">
+                                <div class="menu-sub-child-text">
+                                    <a href="/vara-omraden/soder-om-innerstaden/flemingsberg/">Flemingsberg</a>
+                                </div>
+                            </div>
+                        </div>
+                </div>
+</div>
+                <div class="sublevel" title="H&#229;llbarhet">
+                    <div class="sublevel-inner">
+                        <div class="menu-text">
+                            <a href="/hallbarhet/">H&#229;llbarhet</a>
+                        </div>
+                            <div class="icn small rotate-none-clockwise menu float-right open-sublevel" data-sub="8585">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"><path fill-rule="evenodd" clip-rule="evenodd" d="M18.3536 9.14645C18.5488 9.34171 18.5488 9.6583 18.3536 9.85356L12.3536 15.8536C12.1583 16.0488 11.8417 16.0488 11.6464 15.8536L5.64645 9.85356C5.45118 9.6583 5.45118 9.34171 5.64645 9.14645C5.84171 8.95119 6.15829 8.95119 6.35355 9.14645L12 14.7929L17.6464 9.14645C17.8417 8.95119 18.1583 8.95119 18.3536 9.14645Z" fill="black" /></svg>
+                            </div>
+
+                    </div>
+                </div>
+
+<div class="menu-sub" id="menu-sub8585">
+            <div class="menu-sub-item">
+                <div class="menu-sub-item-inner">
+                    <div class="menu-sub-item-text">
+                        <a href="/hallbarhet/hallbarhetsstyrning/">H&#229;llbarhetsstyrning</a>
+                    </div>
+                </div>
+            </div>
+            <div class="menu-sub-item">
+                <div class="menu-sub-item-inner">
+                    <div class="menu-sub-item-text">
+                        <a href="/hallbarhet/cirkularitet-och-resurseffektivitet/">Cirkularitet, &#229;terbruk och resurseffektivitet</a>
+                    </div>
+                </div>
+            </div>
+            <div class="menu-sub-item">
+                <div class="menu-sub-item-inner">
+                    <div class="menu-sub-item-text">
+                        <a href="/hallbarhet/klimatavtryck/">Klimatavtryck</a>
+                    </div>
+                    <div class="icn small rotate-none-clockwise menu float-right open-sub-inner" data-sub="8590">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"><path fill-rule="evenodd" clip-rule="evenodd" d="M18.3536 9.14645C18.5488 9.34171 18.5488 9.6583 18.3536 9.85356L12.3536 15.8536C12.1583 16.0488 11.8417 16.0488 11.6464 15.8536L5.64645 9.85356C5.45118 9.6583 5.45118 9.34171 5.64645 9.14645C5.84171 8.95119 6.15829 8.95119 6.35355 9.14645L12 14.7929L17.6464 9.14645C17.8417 8.95119 18.1583 8.95119 18.3536 9.14645Z" fill="black" /></svg>
+                    </div>
+                </div>
+            </div>
+                <div class="menu-sub-child-wrapper" id="menu-sub-child-wrapper8590">
+                        <div class="menu-sub-child">
+                            <div class="menu-sub-child-inner">
+                                <div class="menu-sub-child-text">
+                                    <a href="/hallbarhet/klimatavtryck/energieffektivisering/">Energieffektivisering</a>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="menu-sub-child">
+                            <div class="menu-sub-child-inner">
+                                <div class="menu-sub-child-text">
+                                    <a href="/hallbarhet/klimatavtryck/hallbar-mobilitet/">H&#229;llbar mobilitet</a>
+                                </div>
+                                    <div class="icn small rotate-none-clockwise menu float-right open-sub-child" data-sub="3794911">
+                                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"><path fill-rule="evenodd" clip-rule="evenodd" d="M18.3536 9.14645C18.5488 9.34171 18.5488 9.6583 18.3536 9.85356L12.3536 15.8536C12.1583 16.0488 11.8417 16.0488 11.6464 15.8536L5.64645 9.85356C5.45118 9.6583 5.45118 9.34171 5.64645 9.14645C5.84171 8.95119 6.15829 8.95119 6.35355 9.14645L12 14.7929L17.6464 9.14645C17.8417 8.95119 18.1583 8.95119 18.3536 9.14645Z" fill="black" /></svg>
+                                    </div>
+                            </div>
+                        </div>
+                            <div class="menu-sub-grandchild-wrapper" id="menu-sub-grandchild-wrapper3794911">
+                                    <div class="menu-sub-grandchild">
+                                        <div class="menu-sub-grandchild-inner">
+                                            <div class="menu-sub-grandchild-text">
+                                                <a href="/hallbarhet/klimatavtryck/hallbar-mobilitet/cero/">CERO - resvaneunders&#246;kning</a>
+                                            </div>
+                                        </div>
+                                    </div>
+                            </div>
+                        <div class="menu-sub-child">
+                            <div class="menu-sub-child-inner">
+                                <div class="menu-sub-child-text">
+                                    <a href="/hallbarhet/klimatavtryck/vardeskapande-certifieringar/">V&#228;rdeskapande certifieringar</a>
+                                </div>
+                            </div>
+                        </div>
+                </div>
+            <div class="menu-sub-item">
+                <div class="menu-sub-item-inner">
+                    <div class="menu-sub-item-text">
+                        <a href="/hallbarhet/klimatanpassning/">Klimatanpassning</a>
+                    </div>
+                    <div class="icn small rotate-none-clockwise menu float-right open-sub-inner" data-sub="717749">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"><path fill-rule="evenodd" clip-rule="evenodd" d="M18.3536 9.14645C18.5488 9.34171 18.5488 9.6583 18.3536 9.85356L12.3536 15.8536C12.1583 16.0488 11.8417 16.0488 11.6464 15.8536L5.64645 9.85356C5.45118 9.6583 5.45118 9.34171 5.64645 9.14645C5.84171 8.95119 6.15829 8.95119 6.35355 9.14645L12 14.7929L17.6464 9.14645C17.8417 8.95119 18.1583 8.95119 18.3536 9.14645Z" fill="black" /></svg>
+                    </div>
+                </div>
+            </div>
+                <div class="menu-sub-child-wrapper" id="menu-sub-child-wrapper717749">
+                        <div class="menu-sub-child">
+                            <div class="menu-sub-child-inner">
+                                <div class="menu-sub-child-text">
+                                    <a href="/hallbarhet/klimatanpassning/scenarioanalys/">Scenarioanalys</a>
+                                </div>
+                            </div>
+                        </div>
+                </div>
+            <div class="menu-sub-item">
+                <div class="menu-sub-item-inner">
+                    <div class="menu-sub-item-text">
+                        <a href="/hallbarhet/social-hallbarhet-och-samverkan/">Social h&#229;llbarhet och samverkan</a>
+                    </div>
+                    <div class="icn small rotate-none-clockwise menu float-right open-sub-inner" data-sub="69983">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"><path fill-rule="evenodd" clip-rule="evenodd" d="M18.3536 9.14645C18.5488 9.34171 18.5488 9.6583 18.3536 9.85356L12.3536 15.8536C12.1583 16.0488 11.8417 16.0488 11.6464 15.8536L5.64645 9.85356C5.45118 9.6583 5.45118 9.34171 5.64645 9.14645C5.84171 8.95119 6.15829 8.95119 6.35355 9.14645L12 14.7929L17.6464 9.14645C17.8417 8.95119 18.1583 8.95119 18.3536 9.14645Z" fill="black" /></svg>
+                    </div>
+                </div>
+            </div>
+                <div class="menu-sub-child-wrapper" id="menu-sub-child-wrapper69983">
+                        <div class="menu-sub-child">
+                            <div class="menu-sub-child-inner">
+                                <div class="menu-sub-child-text">
+                                    <a href="/hallbarhet/social-hallbarhet-och-samverkan/livet-mellan-husen/">Livet mellan husen</a>
+                                </div>
+                                    <div class="icn small rotate-none-clockwise menu float-right open-sub-child" data-sub="380192">
+                                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"><path fill-rule="evenodd" clip-rule="evenodd" d="M18.3536 9.14645C18.5488 9.34171 18.5488 9.6583 18.3536 9.85356L12.3536 15.8536C12.1583 16.0488 11.8417 16.0488 11.6464 15.8536L5.64645 9.85356C5.45118 9.6583 5.45118 9.34171 5.64645 9.14645C5.84171 8.95119 6.15829 8.95119 6.35355 9.14645L12 14.7929L17.6464 9.14645C17.8417 8.95119 18.1583 8.95119 18.3536 9.14645Z" fill="black" /></svg>
+                                    </div>
+                            </div>
+                        </div>
+                            <div class="menu-sub-grandchild-wrapper" id="menu-sub-grandchild-wrapper380192">
+                                    <div class="menu-sub-grandchild">
+                                        <div class="menu-sub-grandchild-inner">
+                                            <div class="menu-sub-grandchild-text">
+                                                <a href="/hallbarhet/social-hallbarhet-och-samverkan/livet-mellan-husen/17mali1park/">17 m&#229;l i 1 park</a>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div class="menu-sub-grandchild">
+                                        <div class="menu-sub-grandchild-inner">
+                                            <div class="menu-sub-grandchild-text">
+                                                <a href="/hallbarhet/social-hallbarhet-och-samverkan/livet-mellan-husen/elevverk-med-ulriksdalsskolan/">Elevverk med Ulriksdalsskolan</a>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div class="menu-sub-grandchild">
+                                        <div class="menu-sub-grandchild-inner">
+                                            <div class="menu-sub-grandchild-text">
+                                                <a href="/hallbarhet/social-hallbarhet-och-samverkan/livet-mellan-husen/laxhjalpen/">L&#228;xhj&#228;lpen</a>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div class="menu-sub-grandchild">
+                                        <div class="menu-sub-grandchild-inner">
+                                            <div class="menu-sub-grandchild-text">
+                                                <a href="/hallbarhet/social-hallbarhet-och-samverkan/livet-mellan-husen/pep-parker-solna/">Pep-parkerna i Solna</a>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div class="menu-sub-grandchild">
+                                        <div class="menu-sub-grandchild-inner">
+                                            <div class="menu-sub-grandchild-text">
+                                                <a href="/hallbarhet/social-hallbarhet-och-samverkan/livet-mellan-husen/street-gallery/">Street Gallery</a>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div class="menu-sub-grandchild">
+                                        <div class="menu-sub-grandchild-inner">
+                                            <div class="menu-sub-grandchild-text">
+                                                <a href="/hallbarhet/social-hallbarhet-och-samverkan/livet-mellan-husen/unikt-inomhuskonstverk/">Unikt inomhuskonstverk</a>
+                                            </div>
+                                        </div>
+                                    </div>
+                            </div>
+                </div>
+            <div class="menu-sub-item">
+                <div class="menu-sub-item-inner">
+                    <div class="menu-sub-item-text">
+                        <a href="/hallbarhet/mal-och-resultat/">M&#229;l och resultat</a>
+                    </div>
+                    <div class="icn small rotate-none-clockwise menu float-right open-sub-inner" data-sub="123819">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"><path fill-rule="evenodd" clip-rule="evenodd" d="M18.3536 9.14645C18.5488 9.34171 18.5488 9.6583 18.3536 9.85356L12.3536 15.8536C12.1583 16.0488 11.8417 16.0488 11.6464 15.8536L5.64645 9.85356C5.45118 9.6583 5.45118 9.34171 5.64645 9.14645C5.84171 8.95119 6.15829 8.95119 6.35355 9.14645L12 14.7929L17.6464 9.14645C17.8417 8.95119 18.1583 8.95119 18.3536 9.14645Z" fill="black" /></svg>
+                    </div>
+                </div>
+            </div>
+                <div class="menu-sub-child-wrapper" id="menu-sub-child-wrapper123819">
+                        <div class="menu-sub-child">
+                            <div class="menu-sub-child-inner">
+                                <div class="menu-sub-child-text">
+                                    <a href="/hallbarhet/mal-och-resultat/var-vag-framat/">V&#229;r v&#228;g fram&#229;t</a>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="menu-sub-child">
+                            <div class="menu-sub-child-inner">
+                                <div class="menu-sub-child-text">
+                                    <a href="/hallbarhet/mal-och-resultat/hallbarhetsredovisning/">H&#229;llbarhetsredovisning</a>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="menu-sub-child">
+                            <div class="menu-sub-child-inner">
+                                <div class="menu-sub-child-text">
+                                    <a href="/hallbarhet/mal-och-resultat/intressentdialog/">Intressentdialog och v&#228;sentlighetsanalys</a>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="menu-sub-child">
+                            <div class="menu-sub-child-inner">
+                                <div class="menu-sub-child-text">
+                                    <a href="/hallbarhet/mal-och-resultat/epra/">EPRA</a>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="menu-sub-child">
+                            <div class="menu-sub-child-inner">
+                                <div class="menu-sub-child-text">
+                                    <a href="/hallbarhet/mal-och-resultat/eu-taxonomin/">EU-taxonomin</a>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="menu-sub-child">
+                            <div class="menu-sub-child-inner">
+                                <div class="menu-sub-child-text">
+                                    <a href="/hallbarhet/mal-och-resultat/bedomning-och-ranking/">Bed&#246;mning och ranking</a>
+                                </div>
+                            </div>
+                        </div>
+                </div>
+</div>
+                <div class="sublevel" title="Kundservice">
+                    <div class="sublevel-inner">
+                        <div class="menu-text">
+                            <a href="/Fabeges-kundservice/">Kundservice</a>
+                        </div>
+                            <div class="icn small rotate-none-clockwise menu float-right open-sublevel" data-sub="9001">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"><path fill-rule="evenodd" clip-rule="evenodd" d="M18.3536 9.14645C18.5488 9.34171 18.5488 9.6583 18.3536 9.85356L12.3536 15.8536C12.1583 16.0488 11.8417 16.0488 11.6464 15.8536L5.64645 9.85356C5.45118 9.6583 5.45118 9.34171 5.64645 9.14645C5.84171 8.95119 6.15829 8.95119 6.35355 9.14645L12 14.7929L17.6464 9.14645C17.8417 8.95119 18.1583 8.95119 18.3536 9.14645Z" fill="black" /></svg>
+                            </div>
+
+                    </div>
+                </div>
+
+<div class="menu-sub" id="menu-sub9001">
+            <div class="menu-sub-item">
+                <div class="menu-sub-item-inner">
+                    <div class="menu-sub-item-text">
+                        <a href="/link/d0ccc292cb61456bb11437563fb8545d.aspx#myIframe">Serviceanm&#228;lan</a>
+                    </div>
+                </div>
+            </div>
+            <div class="menu-sub-item">
+                <div class="menu-sub-item-inner">
+                    <div class="menu-sub-item-text">
+                        <a href="/Fabeges-kundservice/vanliga-fragor/">Vanliga fr&#229;gor</a>
+                    </div>
+                </div>
+            </div>
+            <div class="menu-sub-item">
+                <div class="menu-sub-item-inner">
+                    <div class="menu-sub-item-text">
+                        <a href="/Fabeges-kundservice/brandskydd/">Brandskydd</a>
+                    </div>
+                    <div class="icn small rotate-none-clockwise menu float-right open-sub-inner" data-sub="31666418">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"><path fill-rule="evenodd" clip-rule="evenodd" d="M18.3536 9.14645C18.5488 9.34171 18.5488 9.6583 18.3536 9.85356L12.3536 15.8536C12.1583 16.0488 11.8417 16.0488 11.6464 15.8536L5.64645 9.85356C5.45118 9.6583 5.45118 9.34171 5.64645 9.14645C5.84171 8.95119 6.15829 8.95119 6.35355 9.14645L12 14.7929L17.6464 9.14645C17.8417 8.95119 18.1583 8.95119 18.3536 9.14645Z" fill="black" /></svg>
+                    </div>
+                </div>
+            </div>
+                <div class="menu-sub-child-wrapper" id="menu-sub-child-wrapper31666418">
+                        <div class="menu-sub-child">
+                            <div class="menu-sub-child-inner">
+                                <div class="menu-sub-child-text">
+                                    <a href="/Fabeges-kundservice/brandskydd/systematiskt-brandskyddsarbete/">Systematiskt brandskyddsarbete</a>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="menu-sub-child">
+                            <div class="menu-sub-child-inner">
+                                <div class="menu-sub-child-text">
+                                    <a href="/Fabeges-kundservice/brandskydd/checklista-brandskydd/">Checklista brandskydd</a>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="menu-sub-child">
+                            <div class="menu-sub-child-inner">
+                                <div class="menu-sub-child-text">
+                                    <a href="/Fabeges-kundservice/brandskydd/utrymning/">Utrymning</a>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="menu-sub-child">
+                            <div class="menu-sub-child-inner">
+                                <div class="menu-sub-child-text">
+                                    <a href="/Fabeges-kundservice/brandskydd/utbildning/">Utbildning</a>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="menu-sub-child">
+                            <div class="menu-sub-child-inner">
+                                <div class="menu-sub-child-text">
+                                    <a href="/Fabeges-kundservice/brandskydd/myndighets--och-forsakringskrav/">Myndighets- och f&#246;rs&#228;kringskrav</a>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="menu-sub-child">
+                            <div class="menu-sub-child-inner">
+                                <div class="menu-sub-child-text">
+                                    <a href="/Fabeges-kundservice/brandskydd/ovrigt-information-om-brandskydd/">&#214;vrigt information om brandskydd</a>
+                                </div>
+                            </div>
+                        </div>
+                </div>
+            <div class="menu-sub-item">
+                <div class="menu-sub-item-inner">
+                    <div class="menu-sub-item-text">
+                        <a href="/Fabeges-kundservice/parkering/">Parkering</a>
+                    </div>
+                </div>
+            </div>
+            <div class="menu-sub-item">
+                <div class="menu-sub-item-inner">
+                    <div class="menu-sub-item-text">
+                        <a href="/Fabeges-kundservice/vov-hunddagis/">VOV - Hunddagis</a>
+                    </div>
+                </div>
+            </div>
+            <div class="menu-sub-item">
+                <div class="menu-sub-item-inner">
+                    <div class="menu-sub-item-text">
+                        <a href="/Fabeges-kundservice/work-away-from-work/">WAW - Work Away from Work</a>
+                    </div>
+                </div>
+            </div>
+            <div class="menu-sub-item">
+                <div class="menu-sub-item-inner">
+                    <div class="menu-sub-item-text">
+                        <a href="/Fabeges-kundservice/rum2/">RUM - Hyr m&#246;tesrum</a>
+                    </div>
+                </div>
+            </div>
+            <div class="menu-sub-item">
+                <div class="menu-sub-item-inner">
+                    <div class="menu-sub-item-text">
+                        <a href="/Fabeges-kundservice/inomhusklimat/">Inomhusklimat</a>
+                    </div>
+                </div>
+            </div>
+            <div class="menu-sub-item">
+                <div class="menu-sub-item-inner">
+                    <div class="menu-sub-item-text">
+                        <a href="/Fabeges-kundservice/energispartips/">Energispartips</a>
+                    </div>
+                </div>
+            </div>
+            <div class="menu-sub-item">
+                <div class="menu-sub-item-inner">
+                    <div class="menu-sub-item-text">
+                        <a href="/Fabeges-kundservice/gront-hyresavtal/">Gr&#246;nt hyresavtal</a>
+                    </div>
+                </div>
+            </div>
+            <div class="menu-sub-item">
+                <div class="menu-sub-item-inner">
+                    <div class="menu-sub-item-text">
+                        <a href="/Fabeges-kundservice/trygghet-och-sakerhet-i-vardagen/">Trygghet och s&#228;kerhet i vardagen</a>
+                    </div>
+                </div>
+            </div>
+            <div class="menu-sub-item">
+                <div class="menu-sub-item-inner">
+                    <div class="menu-sub-item-text">
+                        <a href="/Fabeges-kundservice/myrspoven/">Myrspoven</a>
+                    </div>
+                </div>
+            </div>
+</div>
+                <div class="sublevel" title="Om Fabege">
+                    <div class="sublevel-inner">
+                        <div class="menu-text">
+                            <a href="/om-fabege/">Om Fabege</a>
+                        </div>
+                            <div class="icn small rotate-none-clockwise menu float-right open-sublevel" data-sub="176">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"><path fill-rule="evenodd" clip-rule="evenodd" d="M18.3536 9.14645C18.5488 9.34171 18.5488 9.6583 18.3536 9.85356L12.3536 15.8536C12.1583 16.0488 11.8417 16.0488 11.6464 15.8536L5.64645 9.85356C5.45118 9.6583 5.45118 9.34171 5.64645 9.14645C5.84171 8.95119 6.15829 8.95119 6.35355 9.14645L12 14.7929L17.6464 9.14645C17.8417 8.95119 18.1583 8.95119 18.3536 9.14645Z" fill="black" /></svg>
+                            </div>
+
+                    </div>
+                </div>
+
+<div class="menu-sub" id="menu-sub176">
+            <div class="menu-sub-item">
+                <div class="menu-sub-item-inner">
+                    <div class="menu-sub-item-text">
+                        <a href="/om-fabege/stadsutveckling/">Stadsutveckling</a>
+                    </div>
+                    <div class="icn small rotate-none-clockwise menu float-right open-sub-inner" data-sub="125092">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"><path fill-rule="evenodd" clip-rule="evenodd" d="M18.3536 9.14645C18.5488 9.34171 18.5488 9.6583 18.3536 9.85356L12.3536 15.8536C12.1583 16.0488 11.8417 16.0488 11.6464 15.8536L5.64645 9.85356C5.45118 9.6583 5.45118 9.34171 5.64645 9.14645C5.84171 8.95119 6.15829 8.95119 6.35355 9.14645L12 14.7929L17.6464 9.14645C17.8417 8.95119 18.1583 8.95119 18.3536 9.14645Z" fill="black" /></svg>
+                    </div>
+                </div>
+            </div>
+                <div class="menu-sub-child-wrapper" id="menu-sub-child-wrapper125092">
+                        <div class="menu-sub-child">
+                            <div class="menu-sub-child-inner">
+                                <div class="menu-sub-child-text">
+                                    <a href="/om-fabege/stadsutveckling/bostader2/">Bost&#228;der</a>
+                                </div>
+                            </div>
+                        </div>
+                </div>
+            <div class="menu-sub-item">
+                <div class="menu-sub-item-inner">
+                    <div class="menu-sub-item-text">
+                        <a href="/om-fabege/investerare/">Investerare</a>
+                    </div>
+                    <div class="icn small rotate-none-clockwise menu float-right open-sub-inner" data-sub="379491">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"><path fill-rule="evenodd" clip-rule="evenodd" d="M18.3536 9.14645C18.5488 9.34171 18.5488 9.6583 18.3536 9.85356L12.3536 15.8536C12.1583 16.0488 11.8417 16.0488 11.6464 15.8536L5.64645 9.85356C5.45118 9.6583 5.45118 9.34171 5.64645 9.14645C5.84171 8.95119 6.15829 8.95119 6.35355 9.14645L12 14.7929L17.6464 9.14645C17.8417 8.95119 18.1583 8.95119 18.3536 9.14645Z" fill="black" /></svg>
+                    </div>
+                </div>
+            </div>
+                <div class="menu-sub-child-wrapper" id="menu-sub-child-wrapper379491">
+                        <div class="menu-sub-child">
+                            <div class="menu-sub-child-inner">
+                                <div class="menu-sub-child-text">
+                                    <a href="/om-fabege/investerare/affarside-affarsmodell/">V&#229;r aff&#228;rsid&#233; och aff&#228;rsmodell</a>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="menu-sub-child">
+                            <div class="menu-sub-child-inner">
+                                <div class="menu-sub-child-text">
+                                    <a href="/om-fabege/investerare/strategi-for-tillvaxt/">Strategi f&#246;r h&#229;llbar tillv&#228;xt</a>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="menu-sub-child">
+                            <div class="menu-sub-child-inner">
+                                <div class="menu-sub-child-text">
+                                    <a href="/om-fabege/investerare/fastighetsforteckning/">Fastighetsf&#246;rteckning</a>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="menu-sub-child">
+                            <div class="menu-sub-child-inner">
+                                <div class="menu-sub-child-text">
+                                    <a href="/om-fabege/investerare/aktien/">Aktien</a>
+                                </div>
+                                    <div class="icn small rotate-none-clockwise menu float-right open-sub-child" data-sub="12875039">
+                                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"><path fill-rule="evenodd" clip-rule="evenodd" d="M18.3536 9.14645C18.5488 9.34171 18.5488 9.6583 18.3536 9.85356L12.3536 15.8536C12.1583 16.0488 11.8417 16.0488 11.6464 15.8536L5.64645 9.85356C5.45118 9.6583 5.45118 9.34171 5.64645 9.14645C5.84171 8.95119 6.15829 8.95119 6.35355 9.14645L12 14.7929L17.6464 9.14645C17.8417 8.95119 18.1583 8.95119 18.3536 9.14645Z" fill="black" /></svg>
+                                    </div>
+                            </div>
+                        </div>
+                            <div class="menu-sub-grandchild-wrapper" id="menu-sub-grandchild-wrapper12875039">
+                                    <div class="menu-sub-grandchild">
+                                        <div class="menu-sub-grandchild-inner">
+                                            <div class="menu-sub-grandchild-text">
+                                                <a href="/om-fabege/investerare/aktien/analytiker-som-foljer-oss/">Analytiker som f&#246;ljer oss</a>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div class="menu-sub-grandchild">
+                                        <div class="menu-sub-grandchild-inner">
+                                            <div class="menu-sub-grandchild-text">
+                                                <a href="/om-fabege/investerare/aktien/aktiehistorik/">Aktiehistorik</a>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div class="menu-sub-grandchild">
+                                        <div class="menu-sub-grandchild-inner">
+                                            <div class="menu-sub-grandchild-text">
+                                                <a href="/om-fabege/investerare/aktien/insidertransaktioner/">Insidertransaktioner</a>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div class="menu-sub-grandchild">
+                                        <div class="menu-sub-grandchild-inner">
+                                            <div class="menu-sub-grandchild-text">
+                                                <a href="/om-fabege/investerare/aktien/konsensusestimat/">Konsensusestimat</a>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div class="menu-sub-grandchild">
+                                        <div class="menu-sub-grandchild-inner">
+                                            <div class="menu-sub-grandchild-text">
+                                                <a href="/om-fabege/investerare/aktien/utdelning/">Utdelning</a>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div class="menu-sub-grandchild">
+                                        <div class="menu-sub-grandchild-inner">
+                                            <div class="menu-sub-grandchild-text">
+                                                <a href="/om-fabege/investerare/aktien/agarstruktur/">&#196;garstruktur</a>
+                                            </div>
+                                        </div>
+                                    </div>
+                            </div>
+                        <div class="menu-sub-child">
+                            <div class="menu-sub-child-inner">
+                                <div class="menu-sub-child-text">
+                                    <a href="/om-fabege/investerare/finansiering/">Finansiering</a>
+                                </div>
+                                    <div class="icn small rotate-none-clockwise menu float-right open-sub-child" data-sub="13294525">
+                                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"><path fill-rule="evenodd" clip-rule="evenodd" d="M18.3536 9.14645C18.5488 9.34171 18.5488 9.6583 18.3536 9.85356L12.3536 15.8536C12.1583 16.0488 11.8417 16.0488 11.6464 15.8536L5.64645 9.85356C5.45118 9.6583 5.45118 9.34171 5.64645 9.14645C5.84171 8.95119 6.15829 8.95119 6.35355 9.14645L12 14.7929L17.6464 9.14645C17.8417 8.95119 18.1583 8.95119 18.3536 9.14645Z" fill="black" /></svg>
+                                    </div>
+                            </div>
+                        </div>
+                            <div class="menu-sub-grandchild-wrapper" id="menu-sub-grandchild-wrapper13294525">
+                                    <div class="menu-sub-grandchild">
+                                        <div class="menu-sub-grandchild-inner">
+                                            <div class="menu-sub-grandchild-text">
+                                                <a href="/om-fabege/investerare/finansiering/gront-mtn-program/">Gr&#246;nt MTN-Program</a>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div class="menu-sub-grandchild">
+                                        <div class="menu-sub-grandchild-inner">
+                                            <div class="menu-sub-grandchild-text">
+                                                <a href="/om-fabege/investerare/finansiering/grontcertifikatprogram/">Gr&#246;nt certifikatprogram</a>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div class="menu-sub-grandchild">
+                                        <div class="menu-sub-grandchild-inner">
+                                            <div class="menu-sub-grandchild-text">
+                                                <a href="/om-fabege/investerare/finansiering/oberoende-granskning/">Oberoende granskning</a>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div class="menu-sub-grandchild">
+                                        <div class="menu-sub-grandchild-inner">
+                                            <div class="menu-sub-grandchild-text">
+                                                <a href="/om-fabege/investerare/finansiering/rating/">Rating</a>
+                                            </div>
+                                        </div>
+                                    </div>
+                            </div>
+                        <div class="menu-sub-child">
+                            <div class="menu-sub-child-inner">
+                                <div class="menu-sub-child-text">
+                                    <a href="/om-fabege/investerare/finansiella-nyckeltal/">Finansiella nyckeltal</a>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="menu-sub-child">
+                            <div class="menu-sub-child-inner">
+                                <div class="menu-sub-child-text">
+                                    <a href="/om-fabege/investerare/mal-som-styr-verksamheten/">M&#229;l som styr verksamheten</a>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="menu-sub-child">
+                            <div class="menu-sub-child-inner">
+                                <div class="menu-sub-child-text">
+                                    <a href="/om-fabege/investerare/investment-story/">Investment story</a>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="menu-sub-child">
+                            <div class="menu-sub-child-inner">
+                                <div class="menu-sub-child-text">
+                                    <a href="/om-fabege/investerare/kalender/">Kalender</a>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="menu-sub-child">
+                            <div class="menu-sub-child-inner">
+                                <div class="menu-sub-child-text">
+                                    <a href="/om-fabege/investerare/rapporter-presentationer/">Rapporter och presentationer</a>
+                                </div>
+                            </div>
+                        </div>
+                </div>
+            <div class="menu-sub-item">
+                <div class="menu-sub-item-inner">
+                    <div class="menu-sub-item-text">
+                        <a href="/om-fabege/bolagsstyrning/">Bolagsstyrning</a>
+                    </div>
+                    <div class="icn small rotate-none-clockwise menu float-right open-sub-inner" data-sub="617">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"><path fill-rule="evenodd" clip-rule="evenodd" d="M18.3536 9.14645C18.5488 9.34171 18.5488 9.6583 18.3536 9.85356L12.3536 15.8536C12.1583 16.0488 11.8417 16.0488 11.6464 15.8536L5.64645 9.85356C5.45118 9.6583 5.45118 9.34171 5.64645 9.14645C5.84171 8.95119 6.15829 8.95119 6.35355 9.14645L12 14.7929L17.6464 9.14645C17.8417 8.95119 18.1583 8.95119 18.3536 9.14645Z" fill="black" /></svg>
+                    </div>
+                </div>
+            </div>
+                <div class="menu-sub-child-wrapper" id="menu-sub-child-wrapper617">
+                        <div class="menu-sub-child">
+                            <div class="menu-sub-child-inner">
+                                <div class="menu-sub-child-text">
+                                    <a href="/om-fabege/bolagsstyrning/bolagsstyrningsrapport/">Bolagsstyrningsrapport</a>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="menu-sub-child">
+                            <div class="menu-sub-child-inner">
+                                <div class="menu-sub-child-text">
+                                    <a href="/om-fabege/bolagsstyrning/bolagsordning/">Bolagsordning</a>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="menu-sub-child">
+                            <div class="menu-sub-child-inner">
+                                <div class="menu-sub-child-text">
+                                    <a href="/om-fabege/bolagsstyrning/arsstamma/">&#197;rsst&#228;mma 2027</a>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="menu-sub-child">
+                            <div class="menu-sub-child-inner">
+                                <div class="menu-sub-child-text">
+                                    <a href="/om-fabege/bolagsstyrning/bolagsstamma/">Bolagsst&#228;mma</a>
+                                </div>
+                                    <div class="icn small rotate-none-clockwise menu float-right open-sub-child" data-sub="167192">
+                                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"><path fill-rule="evenodd" clip-rule="evenodd" d="M18.3536 9.14645C18.5488 9.34171 18.5488 9.6583 18.3536 9.85356L12.3536 15.8536C12.1583 16.0488 11.8417 16.0488 11.6464 15.8536L5.64645 9.85356C5.45118 9.6583 5.45118 9.34171 5.64645 9.14645C5.84171 8.95119 6.15829 8.95119 6.35355 9.14645L12 14.7929L17.6464 9.14645C17.8417 8.95119 18.1583 8.95119 18.3536 9.14645Z" fill="black" /></svg>
+                                    </div>
+                            </div>
+                        </div>
+                            <div class="menu-sub-grandchild-wrapper" id="menu-sub-grandchild-wrapper167192">
+                                    <div class="menu-sub-grandchild">
+                                        <div class="menu-sub-grandchild-inner">
+                                            <div class="menu-sub-grandchild-text">
+                                                <a href="/om-fabege/bolagsstyrning/bolagsstamma/tidigare-arsstammor/">Tidigare &#229;rsst&#228;mmor</a>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div class="menu-sub-grandchild">
+                                        <div class="menu-sub-grandchild-inner">
+                                            <div class="menu-sub-grandchild-text">
+                                                <a href="/om-fabege/bolagsstyrning/bolagsstamma/valberedning/">Valberedning</a>
+                                            </div>
+                                        </div>
+                                    </div>
+                            </div>
+                        <div class="menu-sub-child">
+                            <div class="menu-sub-child-inner">
+                                <div class="menu-sub-child-text">
+                                    <a href="/om-fabege/bolagsstyrning/intern-kontroll/">Intern kontroll</a>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="menu-sub-child">
+                            <div class="menu-sub-child-inner">
+                                <div class="menu-sub-child-text">
+                                    <a href="/om-fabege/bolagsstyrning/koncernledning/">Koncernledning</a>
+                                </div>
+                                    <div class="icn small rotate-none-clockwise menu float-right open-sub-child" data-sub="8567">
+                                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"><path fill-rule="evenodd" clip-rule="evenodd" d="M18.3536 9.14645C18.5488 9.34171 18.5488 9.6583 18.3536 9.85356L12.3536 15.8536C12.1583 16.0488 11.8417 16.0488 11.6464 15.8536L5.64645 9.85356C5.45118 9.6583 5.45118 9.34171 5.64645 9.14645C5.84171 8.95119 6.15829 8.95119 6.35355 9.14645L12 14.7929L17.6464 9.14645C17.8417 8.95119 18.1583 8.95119 18.3536 9.14645Z" fill="black" /></svg>
+                                    </div>
+                            </div>
+                        </div>
+                            <div class="menu-sub-grandchild-wrapper" id="menu-sub-grandchild-wrapper8567">
+                                    <div class="menu-sub-grandchild">
+                                        <div class="menu-sub-grandchild-inner">
+                                            <div class="menu-sub-grandchild-text">
+                                                <a href="/om-fabege/bolagsstyrning/koncernledning/riktlinjer-for-ersattning-till-bolagsledningen/">Riktlinjer f&#246;r ers&#228;ttning till bolagsledningen</a>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div class="menu-sub-grandchild">
+                                        <div class="menu-sub-grandchild-inner">
+                                            <div class="menu-sub-grandchild-text">
+                                                <a href="/om-fabege/bolagsstyrning/koncernledning/koncernledningens-arbete/">Koncernledningens arbete</a>
+                                            </div>
+                                        </div>
+                                    </div>
+                            </div>
+                        <div class="menu-sub-child">
+                            <div class="menu-sub-child-inner">
+                                <div class="menu-sub-child-text">
+                                    <a href="/om-fabege/bolagsstyrning/policydokument/">Policydokument</a>
+                                </div>
+                                    <div class="icn small rotate-none-clockwise menu float-right open-sub-child" data-sub="346972">
+                                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"><path fill-rule="evenodd" clip-rule="evenodd" d="M18.3536 9.14645C18.5488 9.34171 18.5488 9.6583 18.3536 9.85356L12.3536 15.8536C12.1583 16.0488 11.8417 16.0488 11.6464 15.8536L5.64645 9.85356C5.45118 9.6583 5.45118 9.34171 5.64645 9.14645C5.84171 8.95119 6.15829 8.95119 6.35355 9.14645L12 14.7929L17.6464 9.14645C17.8417 8.95119 18.1583 8.95119 18.3536 9.14645Z" fill="black" /></svg>
+                                    </div>
+                            </div>
+                        </div>
+                            <div class="menu-sub-grandchild-wrapper" id="menu-sub-grandchild-wrapper346972">
+                                    <div class="menu-sub-grandchild">
+                                        <div class="menu-sub-grandchild-inner">
+                                            <div class="menu-sub-grandchild-text">
+                                                <a href="/om-fabege/bolagsstyrning/policydokument/miljopolicy/">H&#229;llbarhets- och milj&#246;policy</a>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div class="menu-sub-grandchild">
+                                        <div class="menu-sub-grandchild-inner">
+                                            <div class="menu-sub-grandchild-text">
+                                                <a href="/om-fabege/bolagsstyrning/policydokument/skattepolicy/">Skattepolicy</a>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div class="menu-sub-grandchild">
+                                        <div class="menu-sub-grandchild-inner">
+                                            <div class="menu-sub-grandchild-text">
+                                                <a href="/om-fabege/bolagsstyrning/policydokument/upphandlings-och-inkopspolicy/">Upphandlings och ink&#246;pspolicy</a>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div class="menu-sub-grandchild">
+                                        <div class="menu-sub-grandchild-inner">
+                                            <div class="menu-sub-grandchild-text">
+                                                <a href="/om-fabege/bolagsstyrning/policydokument/lonepolicy/">L&#246;nepolicy</a>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div class="menu-sub-grandchild">
+                                        <div class="menu-sub-grandchild-inner">
+                                            <div class="menu-sub-grandchild-text">
+                                                <a href="/om-fabege/bolagsstyrning/policydokument/informationssakerhetspolicy/">Informationss&#228;kerhetspolicy</a>
+                                            </div>
+                                        </div>
+                                    </div>
+                            </div>
+                        <div class="menu-sub-child">
+                            <div class="menu-sub-child-inner">
+                                <div class="menu-sub-child-text">
+                                    <a href="/om-fabege/bolagsstyrning/revision/">Revision</a>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="menu-sub-child">
+                            <div class="menu-sub-child-inner">
+                                <div class="menu-sub-child-text">
+                                    <a href="/om-fabege/bolagsstyrning/styrelsen/">Styrelsen</a>
+                                </div>
+                                    <div class="icn small rotate-none-clockwise menu float-right open-sub-child" data-sub="123816">
+                                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"><path fill-rule="evenodd" clip-rule="evenodd" d="M18.3536 9.14645C18.5488 9.34171 18.5488 9.6583 18.3536 9.85356L12.3536 15.8536C12.1583 16.0488 11.8417 16.0488 11.6464 15.8536L5.64645 9.85356C5.45118 9.6583 5.45118 9.34171 5.64645 9.14645C5.84171 8.95119 6.15829 8.95119 6.35355 9.14645L12 14.7929L17.6464 9.14645C17.8417 8.95119 18.1583 8.95119 18.3536 9.14645Z" fill="black" /></svg>
+                                    </div>
+                            </div>
+                        </div>
+                            <div class="menu-sub-grandchild-wrapper" id="menu-sub-grandchild-wrapper123816">
+                                    <div class="menu-sub-grandchild">
+                                        <div class="menu-sub-grandchild-inner">
+                                            <div class="menu-sub-grandchild-text">
+                                                <a href="/om-fabege/bolagsstyrning/styrelsen/ersattnindutskott/">Ers&#228;ttningsutskott</a>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div class="menu-sub-grandchild">
+                                        <div class="menu-sub-grandchild-inner">
+                                            <div class="menu-sub-grandchild-text">
+                                                <a href="/om-fabege/bolagsstyrning/styrelsen/revisionsutskottet/">Revisionsutskottet</a>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div class="menu-sub-grandchild">
+                                        <div class="menu-sub-grandchild-inner">
+                                            <div class="menu-sub-grandchild-text">
+                                                <a href="/om-fabege/bolagsstyrning/styrelsen/styrelsens-arbete/">Styrelsens arbete</a>
+                                            </div>
+                                        </div>
+                                    </div>
+                            </div>
+                        <div class="menu-sub-child">
+                            <div class="menu-sub-child-inner">
+                                <div class="menu-sub-child-text">
+                                    <a href="/om-fabege/bolagsstyrning/uppforandekod/">Uppf&#246;randekod</a>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="menu-sub-child">
+                            <div class="menu-sub-child-inner">
+                                <div class="menu-sub-child-text">
+                                    <a href="/om-fabege/bolagsstyrning/visselblasarfunktion/">Visselbl&#229;sarfunktion</a>
+                                </div>
+                                    <div class="icn small rotate-none-clockwise menu float-right open-sub-child" data-sub="626">
+                                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"><path fill-rule="evenodd" clip-rule="evenodd" d="M18.3536 9.14645C18.5488 9.34171 18.5488 9.6583 18.3536 9.85356L12.3536 15.8536C12.1583 16.0488 11.8417 16.0488 11.6464 15.8536L5.64645 9.85356C5.45118 9.6583 5.45118 9.34171 5.64645 9.14645C5.84171 8.95119 6.15829 8.95119 6.35355 9.14645L12 14.7929L17.6464 9.14645C17.8417 8.95119 18.1583 8.95119 18.3536 9.14645Z" fill="black" /></svg>
+                                    </div>
+                            </div>
+                        </div>
+                            <div class="menu-sub-grandchild-wrapper" id="menu-sub-grandchild-wrapper626">
+                                    <div class="menu-sub-grandchild">
+                                        <div class="menu-sub-grandchild-inner">
+                                            <div class="menu-sub-grandchild-text">
+                                                <a href="/om-fabege/bolagsstyrning/visselblasarfunktion/riktlinjer-for-visselblasarfunktion/">Riktlinjer f&#246;r visselbl&#229;sarfunktion</a>
+                                            </div>
+                                        </div>
+                                    </div>
+                            </div>
+                </div>
+            <div class="menu-sub-item">
+                <div class="menu-sub-item-inner">
+                    <div class="menu-sub-item-text">
+                        <a href="/om-fabege/karriar/">Karri&#228;r</a>
+                    </div>
+                    <div class="icn small rotate-none-clockwise menu float-right open-sub-inner" data-sub="225241">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"><path fill-rule="evenodd" clip-rule="evenodd" d="M18.3536 9.14645C18.5488 9.34171 18.5488 9.6583 18.3536 9.85356L12.3536 15.8536C12.1583 16.0488 11.8417 16.0488 11.6464 15.8536L5.64645 9.85356C5.45118 9.6583 5.45118 9.34171 5.64645 9.14645C5.84171 8.95119 6.15829 8.95119 6.35355 9.14645L12 14.7929L17.6464 9.14645C17.8417 8.95119 18.1583 8.95119 18.3536 9.14645Z" fill="black" /></svg>
+                    </div>
+                </div>
+            </div>
+                <div class="menu-sub-child-wrapper" id="menu-sub-child-wrapper225241">
+                        <div class="menu-sub-child">
+                            <div class="menu-sub-child-inner">
+                                <div class="menu-sub-child-text">
+                                    <a href="/om-fabege/karriar/varfor-fabege/">Varf&#246;r Fabege?</a>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="menu-sub-child">
+                            <div class="menu-sub-child-inner">
+                                <div class="menu-sub-child-text">
+                                    <a href="/om-fabege/karriar/lediga-tjanster/">Lediga tj&#228;nster</a>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="menu-sub-child">
+                            <div class="menu-sub-child-inner">
+                                <div class="menu-sub-child-text">
+                                    <a href="/om-fabege/karriar/studenter/">Studenter</a>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="menu-sub-child">
+                            <div class="menu-sub-child-inner">
+                                <div class="menu-sub-child-text">
+                                    <a href="/om-fabege/karriar/vara-medarbetare/">M&#246;t v&#229;ra medarbetare</a>
+                                </div>
+                                    <div class="icn small rotate-none-clockwise menu float-right open-sub-child" data-sub="1115726">
+                                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"><path fill-rule="evenodd" clip-rule="evenodd" d="M18.3536 9.14645C18.5488 9.34171 18.5488 9.6583 18.3536 9.85356L12.3536 15.8536C12.1583 16.0488 11.8417 16.0488 11.6464 15.8536L5.64645 9.85356C5.45118 9.6583 5.45118 9.34171 5.64645 9.14645C5.84171 8.95119 6.15829 8.95119 6.35355 9.14645L12 14.7929L17.6464 9.14645C17.8417 8.95119 18.1583 8.95119 18.3536 9.14645Z" fill="black" /></svg>
+                                    </div>
+                            </div>
+                        </div>
+                            <div class="menu-sub-grandchild-wrapper" id="menu-sub-grandchild-wrapper1115726">
+                                    <div class="menu-sub-grandchild">
+                                        <div class="menu-sub-grandchild-inner">
+                                            <div class="menu-sub-grandchild-text">
+                                                <a href="/om-fabege/karriar/vara-medarbetare/martin-orsbo-fastighetschef/">Martin Orsbo, Fastighetschef</a>
+                                            </div>
+                                        </div>
+                                    </div>
+                            </div>
+                        <div class="menu-sub-child">
+                            <div class="menu-sub-child-inner">
+                                <div class="menu-sub-child-text">
+                                    <a href="/om-fabege/karriar/var-vardegrund/">V&#229;r v&#228;rdegrund</a>
+                                </div>
+                            </div>
+                        </div>
+                </div>
+            <div class="menu-sub-item">
+                <div class="menu-sub-item-inner">
+                    <div class="menu-sub-item-text">
+                        <a href="/om-fabege/pressrum/">Pressrum</a>
+                    </div>
+                    <div class="icn small rotate-none-clockwise menu float-right open-sub-inner" data-sub="175064">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"><path fill-rule="evenodd" clip-rule="evenodd" d="M18.3536 9.14645C18.5488 9.34171 18.5488 9.6583 18.3536 9.85356L12.3536 15.8536C12.1583 16.0488 11.8417 16.0488 11.6464 15.8536L5.64645 9.85356C5.45118 9.6583 5.45118 9.34171 5.64645 9.14645C5.84171 8.95119 6.15829 8.95119 6.35355 9.14645L12 14.7929L17.6464 9.14645C17.8417 8.95119 18.1583 8.95119 18.3536 9.14645Z" fill="black" /></svg>
+                    </div>
+                </div>
+            </div>
+                <div class="menu-sub-child-wrapper" id="menu-sub-child-wrapper175064">
+                        <div class="menu-sub-child">
+                            <div class="menu-sub-child-inner">
+                                <div class="menu-sub-child-text">
+                                    <a href="/om-fabege/pressrum/pressmeddelanden/">Pressmeddelanden</a>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="menu-sub-child">
+                            <div class="menu-sub-child-inner">
+                                <div class="menu-sub-child-text">
+                                    <a href="/om-fabege/pressrum/bildbank/">Bildbank</a>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="menu-sub-child">
+                            <div class="menu-sub-child-inner">
+                                <div class="menu-sub-child-text">
+                                    <a href="/om-fabege/pressrum/vara-logotyper/">V&#229;ra logotyper</a>
+                                </div>
+                            </div>
+                        </div>
+                </div>
+            <div class="menu-sub-item">
+                <div class="menu-sub-item-inner">
+                    <div class="menu-sub-item-text">
+                        <a href="/om-fabege/leverantorer/">F&#246;r leverant&#246;rer</a>
+                    </div>
+                    <div class="icn small rotate-none-clockwise menu float-right open-sub-inner" data-sub="254898">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"><path fill-rule="evenodd" clip-rule="evenodd" d="M18.3536 9.14645C18.5488 9.34171 18.5488 9.6583 18.3536 9.85356L12.3536 15.8536C12.1583 16.0488 11.8417 16.0488 11.6464 15.8536L5.64645 9.85356C5.45118 9.6583 5.45118 9.34171 5.64645 9.14645C5.84171 8.95119 6.15829 8.95119 6.35355 9.14645L12 14.7929L17.6464 9.14645C17.8417 8.95119 18.1583 8.95119 18.3536 9.14645Z" fill="black" /></svg>
+                    </div>
+                </div>
+            </div>
+                <div class="menu-sub-child-wrapper" id="menu-sub-child-wrapper254898">
+                        <div class="menu-sub-child">
+                            <div class="menu-sub-child-inner">
+                                <div class="menu-sub-child-text">
+                                    <a href="/om-fabege/leverantorer/aktuella-upphandlingar/">Aktuella upphandlingar</a>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="menu-sub-child">
+                            <div class="menu-sub-child-inner">
+                                <div class="menu-sub-child-text">
+                                    <a href="/om-fabege/leverantorer/co2-redovisning/">CO2-redovisning</a>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="menu-sub-child">
+                            <div class="menu-sub-child-inner">
+                                <div class="menu-sub-child-text">
+                                    <a href="/om-fabege/leverantorer/fakturering/">Fakturering</a>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="menu-sub-child">
+                            <div class="menu-sub-child-inner">
+                                <div class="menu-sub-child-text">
+                                    <a href="/om-fabege/leverantorer/kriterier-och-granskning-av-leverantorer/">Kriterier och granskning av leverant&#246;rer</a>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="menu-sub-child">
+                            <div class="menu-sub-child-inner">
+                                <div class="menu-sub-child-text">
+                                    <a href="/om-fabege/leverantorer/arendehantering-for-entreprenorer/">&#196;rendehantering f&#246;r entrepren&#246;rer (DeDU)</a>
+                                </div>
+                            </div>
+                        </div>
+                </div>
+            <div class="menu-sub-item">
+                <div class="menu-sub-item-inner">
+                    <div class="menu-sub-item-text">
+                        <a href="/om-fabege/kontakt/">Kontakt</a>
+                    </div>
+                </div>
+            </div>
+</div>
+        <div class="menu-footer">
+            <div class="menu-contact-wrapper">
+                <div class="menu-contact-wrapper-elment">
+                    <a href="mailto:info@fabege.se" class="">info@fabege.se
+                    </a>
+                </div>
+                <div class="menu-contact-wrapper-elment">
+                    <a href="tel:08-555 148 00" class="">08-555 148 00
+                    </a>
+                </div>
+            </div>
+            <div class="menu-contact-wrapper-device">
+                <div class="menu-contact-device-lang">
+                    <a href="/" class="menu-key" title="Lediga lokaler" aria-label="Lediga lokaler">
+                        <svg id="Lager_2" data-name="Lager 2" xmlns="http://www.w3.org/2000/svg" width="34.884" height="22.49" viewBox="0 0 19.14 12.34"><g id="Lager_2-2" data-name="Lager 2"><path d="M2.12,11.5c-.66-.56-1.18-1.31-1.56-2.26s-.57-1.97-.57-3.07.19-2.12.56-3.07.89-1.7,1.56-2.26c.66-.56,1.4-.84,2.22-.84.76,0,1.45.25,2.08.74.63.49,1.14,1.16,1.52,1.99s.62,1.75.7,2.76h10.51v5.64h-1.41v-4.23h-2.82v2.82h-1.41v-2.82h-4.86c-.08.99-.31,1.9-.71,2.73-.39.83-.9,1.49-1.53,1.98-.63.49-1.32.73-2.07.73-.82,0-1.55-.28-2.21-.84ZM5.82,10.29c.44-.42.77-.99,1.01-1.72.24-.73.36-1.52.36-2.4s-.12-1.67-.36-2.4c-.24-.73-.58-1.3-1.01-1.72-.44-.42-.93-.63-1.49-.63s-1.05.21-1.49.63c-.44.42-.77.99-1.01,1.72-.24.73-.36,1.52-.36,2.4s.12,1.67.36,2.4c.24.73.58,1.3,1.01,1.72.44.42.93.63,1.49.63s1.05-.21,1.49-.63Z" /></g></svg>
+                    </a>
+                </div>
+                <div class="menu-contact-wrapper-element">
+                    <a href="mailto:info@fabege.se" target="_blank" class="">
+                        info@fabege.se
+                    </a>
+                </div>
+                <div class="menu-contact-wrapper-element">
+                    <a href="tel:08-555 148 00" target="_blank" class="">
+                        08-555 148 00
+                    </a>
+                </div>
+
+            </div>
+            <div class="menu-social-wrapper">
+                    <div class="menu-social-wrapper-element">
+                        <a href="https://www.linkedin.com/company/fabege-ab/" class="" target="_blank">
+                            LinkedIn
+                        </a>
+                    </div>
+                                    <div class="menu-social-wrapper-element">
+                        <a href="https://www.instagram.com/fabege/" class="" target="_blank">
+                            Instagram
+                        </a>
+                    </div>
+                                    <div class="menu-social-wrapper-element">
+                        <a href="https://www.facebook.com/fabegeab/" class="" target="_blank">
+                            Facebook
+                        </a>
+                    </div>
+
+                    <div class="menu-social-wrapper-element">
+                        <a href="https://twitter.com/FabegeAB" class="" target="_blank">
+                            X
+                        </a>
+                    </div>
+                            </div>
+        </div>
+        </div>
+    </div>
+</div>
+
+
+    
+
+            </header>
+        </div>
+            <main class="main" data-module="Main">
+                
+
+        <div class="hero-v2 show ">
+                <div class="hero-v2-top-heading bg-light" style="--size: 11vw;">
+                    <h1>Wenner-Gren Center</h1>
+                </div>
+
+                <div class="hero-v2-slider-wrapper">
+                    <div class="swiper" data-duration="0">
+                        <div class="swiper-wrapper">
+
+<div class="swiper-slide">
+    <div class="slider-image-wrapper slider-image">
+        <div class="slider-image-content-wrapper align-btn-bottom">
+            <picture>
+                <source media="(max-width:465px)" srcset="/static-content/publishedmedia/hxdjnpphh4qvh7ft7ron/2020_Ormtra-sket_10_-_Wenner-Gren_Center_-_fasad_m.jpg">
+                <img src="/static-content/publishedmedia/efw0ophes8i7agnwjs17/2020_Ormtra-sket_10_-_Wenner-Gren_Center_-_fasad_m.jpg" />
+            </picture>
+        </div>
+    </div>
+</div>                        </div>
+                    </div>
+                    <div class="swiper-pagination"></div>
+                </div>
+
+        </div>
+
+
+
+
+
+<style>
+    .sub-navigation__content
+    {
+        grid-template-rows: 0fr; /* Needed because sass (minification) strips units from 0 values! */
+    }
+</style>
+
+    <div class="sub-navigation " style="--bg-color: #fa8781; --bg-color-contact: #49ddb9; --bg-color-menu: #49ddb9; " data-module="StickyNav" data-module-version="2">
+        <div class="sub-navigation__content">
+            <div>
+                    <div class="sub-navigation__contact"><p>Karl Henrik Lenneryd<br />Uthyrare Projekt<br />+46 76 894 45 25<br /><a class="contact__email__person" title="Karl-Henrik.Lenneryd@fabege.se" href="mailto:Karl-Henrik.Lenneryd@fabege.se">Karl-Henrik.Lenneryd@fabege.se</a></p></div>
+
+                <div class="sub-navigation__menu sticky-nav__container ">
+                    <nav>
+                            <a href="#omwennergrencenter" class="sticky-nav__anchor">Om Wenner-Gren Center</a>
+                            <a href="#serviceifastigheten" class="sticky-nav__anchor">Service i fastigheten</a>
+                            <a href="#kontorserbjudandet" class="sticky-nav__anchor">Kontorserbjudandet</a>
+                            <a href="#kommunikationer" class="sticky-nav__anchor">Kommunikationer</a>
+                            <a href="#omradet" class="sticky-nav__anchor">Omr&#229;det</a>
+                    </nav>
+                </div>
+
+                <div class="sub-navigation__cta">
+                        <h4>Vill du veta mer?</h4>
+                        <a href="#intresseanmalan" class="btn-outline current-color"><span class="caption">Intresseanm&#228;lan</span></a>
+                </div>
+            </div>
+        </div>
+
+        <div class="sub-navigation__main">
+            <div class="sub-navigation__logo">
+                
+            </div>
+
+                <button data-option="contact" class="sub-navigation__contact-btn">Kontakt</button>
+
+                <button data-option="menu" class="sub-navigation__menu-btn">Sidmeny</button>
+        </div>
+    </div>
+
+
+
+<div class="single-column round-and-pad block block__text " id=omwennergrencenter>
+    <div class="snap-left">
+        <div class="single-column__inner wrap wrap--narrow">
+            <div class="text">
+                <h3>1962 var Wenner-Gren Center Sveriges h&ouml;gsta byggnad. 2027 &ouml;ppnar vi &aring;terigen portarna efter en omfattande renovering av huset. Allt med bibeh&aring;llna arkitektoniska v&auml;rden och b&auml;sta vy &ouml;ver Stockholm.&nbsp;H&auml;r hittar du kontor, restaurang, reception, caf&eacute;, festv&aring;ning, gym, konferensrum och h&ouml;rsal, allt samlat p&aring; en adress, Sveav&auml;gen 166.</h3>
+<p>&nbsp;</p>
+            </div>
+        </div>
+    </div>
+</div>
+
+
+
+<div class="image-columns block wrap wrap--wide">
+    <div class="image-columns__col">
+        <div class="image image--square">
+            <div class="image__img-wrapper" >
+                    <img src="https://cdn.fabege.se/publishedmedia/x9ty2thkygo6gj3xh0cq/2017_Ormtr-sket_10_-_Wenner-Gren_Center_-_flygbild.jpg"
+                         srcset="https://cdn.fabege.se/publishedmedia/4vcf6cdyellmvu1ls264/2017_Ormtr-sket_10_-_Wenner-Gren_Center_-_flygbild.jpg 480w, https://cdn.fabege.se/publishedmedia/x9ty2thkygo6gj3xh0cq/2017_Ormtr-sket_10_-_Wenner-Gren_Center_-_flygbild.jpg 900w"
+                         alt=" " />
+            <button class="fullscreen-button fullscreen-button--hidden icn light small expand" data-module="Lightbox" data-embed="&lt;img src=&quot;https://cdn.fabege.se/publishedmedia/cdi90ki2vivce9m84ohb/2017_Ormtr-sket_10_-_Wenner-Gren_Center_-_flygbild.jpg&quot; /&gt;">
+                <svg width="19" height="19" viewBox="0 0 19 19" fill="none" xmlns="http://www.w3.org/2000/svg"><path fill-rule="evenodd" clip-rule="evenodd" d="M0.499947 12.3246C0.77609 12.3246 0.999971 12.5484 1 12.8245L1.00055 18H6.1754C6.45154 18 6.6754 18.2239 6.6754 18.5C6.6754 18.7761 6.45154 19 6.1754 19H0.5006C0.224478 19 0.0006291 18.7762 0.000599894 18.5001L2.85786e-09 12.8247C-2.92034e-05 12.5485 0.223805 12.3246 0.499947 12.3246Z" fill="white" /><path fill-rule="evenodd" clip-rule="evenodd" d="M7.10976 11.8908C7.30502 12.0861 7.30502 12.4027 7.10976 12.598L0.854157 18.8536C0.658895 19.0488 0.342312 19.0488 0.14705 18.8536C-0.0482119 18.6583 -0.0482119 18.3417 0.14705 18.1464L6.40265 11.8908C6.59791 11.6956 6.9145 11.6956 7.10976 11.8908Z" fill="white" /><path fill-rule="evenodd" clip-rule="evenodd" d="M12.3246 0.5C12.3246 0.223858 12.5485 1.49012e-08 12.8246 1.49012e-08H18.4994C18.7755 1.49012e-08 18.9994 0.223825 18.9994 0.499947L19 6.17535C19 6.45149 18.7762 6.67537 18.5001 6.6754C18.2239 6.67543 18 6.45159 18 6.17545L17.9995 1H12.8246C12.5485 1 12.3246 0.776142 12.3246 0.5Z" fill="white" /><path fill-rule="evenodd" clip-rule="evenodd" d="M18.853 0.146447C19.0482 0.341709 19.0482 0.658291 18.853 0.853553L12.5974 7.10915C12.4021 7.30442 12.0855 7.30442 11.8902 7.10915C11.695 6.91389 11.695 6.59731 11.8902 6.40205L18.1458 0.146447C18.3411 -0.0488155 18.6577 -0.0488155 18.853 0.146447Z" fill="white" /></svg>
+            </button>
+            </div>
+                <p class="image__text">
+                    Den 74 meter höga byggnaden på Sveavägen 166 uppfördes 1962 och är klassificerad som blå av Stockholms stad – den högsta kulturhistoriska&nbsp;skyddsnivån.
+                </p>
+        </div>
+    </div>
+    <div class="image-columns__col">
+        <div class="image image--square">
+            <div class="image__img-wrapper" >
+                    <img src="https://cdn.fabege.se/publishedmedia/fjce3dv3hf1oufvupf4p/WGC_historisk_redigerad_2.jpg" />
+            <button class="fullscreen-button fullscreen-button--hidden icn light small expand" data-module="Lightbox" data-embed="&lt;img src=&quot;https://cdn.fabege.se/publishedmedia/gmp844lvnvddggtefb2y/WGC_historisk_redigerad_2.jpg&quot; /&gt;">
+                <svg width="19" height="19" viewBox="0 0 19 19" fill="none" xmlns="http://www.w3.org/2000/svg"><path fill-rule="evenodd" clip-rule="evenodd" d="M0.499947 12.3246C0.77609 12.3246 0.999971 12.5484 1 12.8245L1.00055 18H6.1754C6.45154 18 6.6754 18.2239 6.6754 18.5C6.6754 18.7761 6.45154 19 6.1754 19H0.5006C0.224478 19 0.0006291 18.7762 0.000599894 18.5001L2.85786e-09 12.8247C-2.92034e-05 12.5485 0.223805 12.3246 0.499947 12.3246Z" fill="white" /><path fill-rule="evenodd" clip-rule="evenodd" d="M7.10976 11.8908C7.30502 12.0861 7.30502 12.4027 7.10976 12.598L0.854157 18.8536C0.658895 19.0488 0.342312 19.0488 0.14705 18.8536C-0.0482119 18.6583 -0.0482119 18.3417 0.14705 18.1464L6.40265 11.8908C6.59791 11.6956 6.9145 11.6956 7.10976 11.8908Z" fill="white" /><path fill-rule="evenodd" clip-rule="evenodd" d="M12.3246 0.5C12.3246 0.223858 12.5485 1.49012e-08 12.8246 1.49012e-08H18.4994C18.7755 1.49012e-08 18.9994 0.223825 18.9994 0.499947L19 6.17535C19 6.45149 18.7762 6.67537 18.5001 6.6754C18.2239 6.67543 18 6.45159 18 6.17545L17.9995 1H12.8246C12.5485 1 12.3246 0.776142 12.3246 0.5Z" fill="white" /><path fill-rule="evenodd" clip-rule="evenodd" d="M18.853 0.146447C19.0482 0.341709 19.0482 0.658291 18.853 0.853553L12.5974 7.10915C12.4021 7.30442 12.0855 7.30442 11.8902 7.10915C11.695 6.91389 11.695 6.59731 11.8902 6.40205L18.1458 0.146447C18.3411 -0.0488155 18.6577 -0.0488155 18.853 0.146447Z" fill="white" /></svg>
+            </button>
+            </div>
+                <p class="image__text">
+                    En gång Sveriges högsta byggnad med en banbrytande konstruktion som satte både Stockholm och Sverige på den internationella arkitektur- och&nbsp;ingenjörskartan.
+                </p>
+        </div>
+
+    </div>
+    <div class="image-columns__col">
+        <div class="image image--square">
+            <div class="image__img-wrapper" >
+                    <img src="https://cdn.fabege.se/publishedmedia/yzcy7aftcr5eo0letwu8/2012_Utsikt_fr-n_Wenner-Gren_Center_Sabis_191.png" />
+            <button class="fullscreen-button fullscreen-button--hidden icn light small expand" data-module="Lightbox" data-embed="&lt;img src=&quot;https://cdn.fabege.se/publishedmedia/t9nkhcu3eqa1thds1d9k/2012_Utsikt_fr-n_Wenner-Gren_Center_Sabis_191.png&quot; /&gt;">
+                <svg width="19" height="19" viewBox="0 0 19 19" fill="none" xmlns="http://www.w3.org/2000/svg"><path fill-rule="evenodd" clip-rule="evenodd" d="M0.499947 12.3246C0.77609 12.3246 0.999971 12.5484 1 12.8245L1.00055 18H6.1754C6.45154 18 6.6754 18.2239 6.6754 18.5C6.6754 18.7761 6.45154 19 6.1754 19H0.5006C0.224478 19 0.0006291 18.7762 0.000599894 18.5001L2.85786e-09 12.8247C-2.92034e-05 12.5485 0.223805 12.3246 0.499947 12.3246Z" fill="white" /><path fill-rule="evenodd" clip-rule="evenodd" d="M7.10976 11.8908C7.30502 12.0861 7.30502 12.4027 7.10976 12.598L0.854157 18.8536C0.658895 19.0488 0.342312 19.0488 0.14705 18.8536C-0.0482119 18.6583 -0.0482119 18.3417 0.14705 18.1464L6.40265 11.8908C6.59791 11.6956 6.9145 11.6956 7.10976 11.8908Z" fill="white" /><path fill-rule="evenodd" clip-rule="evenodd" d="M12.3246 0.5C12.3246 0.223858 12.5485 1.49012e-08 12.8246 1.49012e-08H18.4994C18.7755 1.49012e-08 18.9994 0.223825 18.9994 0.499947L19 6.17535C19 6.45149 18.7762 6.67537 18.5001 6.6754C18.2239 6.67543 18 6.45159 18 6.17545L17.9995 1H12.8246C12.5485 1 12.3246 0.776142 12.3246 0.5Z" fill="white" /><path fill-rule="evenodd" clip-rule="evenodd" d="M18.853 0.146447C19.0482 0.341709 19.0482 0.658291 18.853 0.853553L12.5974 7.10915C12.4021 7.30442 12.0855 7.30442 11.8902 7.10915C11.695 6.91389 11.695 6.59731 11.8902 6.40205L18.1458 0.146447C18.3411 -0.0488155 18.6577 -0.0488155 18.853 0.146447Z" fill="white" /></svg>
+            </button>
+            </div>
+                <p class="image__text">
+                    Wenner-Gren Center erbjuder en fantastisk utsikt över Stockholms innerstad åt ena hållet, och Hagaparken med Brunnsviken åt andra&nbsp;hållet.
+                </p>
+        </div>
+    </div>
+</div>
+
+
+
+<div class="single-column round-and-pad block block__text " >
+    <div class="snap-center">
+        <div class="single-column__inner wrap wrap--narrow">
+            <div class="text">
+                <p>&nbsp;</p>
+<h3>Bakom kulisserna i Wenner-Gren Center</h3>
+<p>F&ouml;lj med in n&auml;r v&aring;r uthyrningschef Sofia Ranji och projektchef Sara Hansdotter visar runt och ber&auml;ttar om husets historia, den p&aring;g&aring;ende utvecklingen och framtidens Wenner-Gren Center.</p>
+            </div>
+        </div>
+    </div>
+</div><div class="wrap wrap--mid block">
+    <div class="video">
+        
+        
+
+
+
+<img class="video__cover-image" src="https://cdn.fabege.se/publishedmedia/2rruqtonl41u4owfmilh/Sk-rmbild_film_WGC.png" alt width="1860" height="1096"/>
+        <button class="video__play icn" aria-label="Spela" data-module="Lightbox" data-embed='
+                <div class="lightbox__video">
+                    &lt;iframe width=&quot;1920&quot; height=&quot;1080&quot; src=&quot;https://www.youtube.com/embed/iUiszr96lRs?si=iPQaawbkEbiFYKJi&quot; title=&quot;YouTube video player&quot; frameborder=&quot;0&quot; allow=&quot;accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share&quot; referrerpolicy=&quot;strict-origin-when-cross-origin&quot; allowfullscreen&gt;&lt;/iframe&gt;
+                </div>
+            '>          
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M9.6 5.69998L16.9333 11.2C17.4667 11.6 17.4667 12.4 16.9333 12.8L9.6 18.3C8.94076 18.7944 8 18.324 8 17.5V6.49998C8 5.67594 8.94076 5.20556 9.6 5.69998Z"  /></svg>
+             
+        </button>
+    </div>
+</div><div class="block text-splash-block " >
+    <div>
+        <div class="main-text">Stockholms mest ikoniska landm&#228;rke</div>
+            
+            <p class="sub-text">V&#228;lkommen till Wenner-Gren Center, en ikon i Stockholms stadsbild som sedan 1962, b&#229;de i utformning och i inneh&#229;ll, bidragit till att utmana staden att utvecklas och t&#228;nka nytt.</p>
+    </div>
+</div>
+
+
+
+<section class="contacts block  with-columns" >
+    <h3 class="contacts__heading wrap wrap--narrow">Intresseanm&#228;lan</h3>
+
+        <div>
+
+
+    <form method="post" novalidate="novalidate"
+          data-f-metadata=""
+          enctype="multipart/form-data" class="EPiServerForms ValidationSuccess" data-f-type="form" id="cb8986d2-dbfd-4493-9ec6-8ad38a3a8335">
+
+    
+
+    
+    <script type="text/javascript" src="/EPiServer.Forms/DataSubmit/GetFormInitScript?formGuid=cb8986d2-dbfd-4493-9ec6-8ad38a3a8335&formLanguage=sv"></script>
+
+    
+    <input type="hidden" class="Form__Element Form__SystemElement FormHidden FormHideInSummarized" name="__FormGuid" value="cb8986d2-dbfd-4493-9ec6-8ad38a3a8335" data-f-type="hidden" autocomplete="off" />
+    <input type="hidden" class="Form__Element Form__SystemElement FormHidden FormHideInSummarized" name="__FormHostedPage" value="55142351" data-f-type="hidden" autocomplete="off" />
+    <input type="hidden" class="Form__Element Form__SystemElement FormHidden FormHideInSummarized" name="__FormLanguage" value="sv" data-f-type="hidden" autocomplete="off" />
+    <input type="hidden" class="Form__Element Form__SystemElement FormHidden FormHideInSummarized" name="__FormCurrentStepIndex" value="0" data-f-type="hidden" autocomplete="off" />
+    <input type="hidden" class="Form__Element Form__SystemElement FormHidden FormHideInSummarized" name="__FormSubmissionId" value="" data-f-type="hidden" autocomplete="off" />
+    <input name="__RequestVerificationToken" type="hidden" value="3i4Nzx3RE4CXpiT18bKnMzd_HC14EZ_RhrOM7383Wydz30R7_lWycZPNKDhFJThV_WV0EmFdqQ8kADAaNgFuhWLuUFHIQmZig3TovshZwFk1" />
+
+    
+
+    
+    <div class="Form__Status">
+        <div role="alert" aria-live="polite" class="Form__Status__Message hide" data-f-form-statusmessage>
+            
+        </div>
+    </div>
+
+    <div data-f-mainbody class="Form__MainBody">
+        
+        <section id="__field_" data-f-type="step" data-f-element-name="__field_" class="Form__Element FormStep Form__Element--NonData " data-f-stepindex="0" data-f-element-nondata>
+            
+
+            <!-- Each FormStep groups the elements below it til the next FormStep -->
+            <div class="Form__Element FormTextbox" data-f-element-name="__field_59601918" data-f-type="textbox">
+    <label for="6fe06f6d-d39b-4720-9b02-886eb50a6537" class="Form__Element__Caption">F&#246;r- och efternamn</label>
+    <input name="__field_59601918" id="6fe06f6d-d39b-4720-9b02-886eb50a6537" type="text" class="FormTextbox__Input" aria-describedby="__field_59601918_desc"
+        
+        value=""  data-f-datainput
+        aria-invalid="false" />
+    <span class="Form__Element__ValidationError" data-f-linked-name="__field_59601918" data-f-validationerror="" id="__field_59601918_desc" style="display:none"></span>
+    
+</div><div class="Form__Element FormTextbox" data-f-element-name="__field_59601919" data-f-type="textbox">
+    <label for="aa69e29d-9424-4c84-9efe-c4ca6c27af23" class="Form__Element__Caption">Telefonnummer</label>
+    <input name="__field_59601919" id="aa69e29d-9424-4c84-9efe-c4ca6c27af23" type="text" class="FormTextbox__Input" aria-describedby="__field_59601919_desc"
+        
+        value=""  data-f-datainput
+        aria-invalid="false" />
+    <span class="Form__Element__ValidationError" data-f-linked-name="__field_59601919" data-f-validationerror="" id="__field_59601919_desc" style="display:none"></span>
+    
+</div><div class="Form__Element FormTextbox ValidationRequired" data-f-element-name="__field_55521751" data-f-type="textbox">
+    <label for="5df0c030-7b04-4770-8906-cb9bb8a1a912" class="Form__Element__Caption">E-postadress*</label>
+    <input name="__field_55521751" id="5df0c030-7b04-4770-8906-cb9bb8a1a912" type="text" class="FormTextbox__Input" aria-describedby="__field_55521751_desc"
+        
+        value=""  required aria-required="true" data-f-datainput
+        aria-invalid="false" />
+    <span class="Form__Element__ValidationError" data-f-linked-name="__field_55521751" data-f-validationerror="" id="__field_55521751_desc" style="display:none"></span>
+    
+</div><div class="Form__Element FormTextbox" data-f-element-name="__field_55521883" data-f-type="textbox">
+    <label for="4bf5bdfe-b4e2-4a8a-9679-543b3ae98ded" class="Form__Element__Caption">Meddelande</label>
+    <input name="__field_55521883" id="4bf5bdfe-b4e2-4a8a-9679-543b3ae98ded" type="text" class="FormTextbox__Input" aria-describedby="__field_55521883_desc"
+        
+        value=""  data-f-datainput
+        aria-invalid="false" />
+    <span class="Form__Element__ValidationError" data-f-linked-name="__field_55521883" data-f-validationerror="" id="__field_55521883_desc" style="display:none"></span>
+    
+</div>
+
+<button id="f97bbf5b-835c-4e80-b935-bdaf32e804cc" name="submit" type="submit" value="f97bbf5b-835c-4e80-b935-bdaf32e804cc" data-f-is-finalized="false"
+    data-f-is-progressive-submit="true" data-f-type="submitbutton" data-f-element-name="__field_55521772"
+     
+    
+        class="Form__Element FormExcludeDataRebind FormSubmitButton">
+        Anm&#228;l ditt intresse
+    
+</button>
+
+        </section>
+
+        
+    </div>
+    
+    
+
+    </form>
+
+        </div>
+
+    <div class="contacts__items wrap ">
+        <address class="contact">
+    <div class="contact__details">
+        <div class="contact__details__body">
+            Karl Henrik Lenneryd<br />
+                <span>Uthyrare Projekt</span><br />
+            +46 76 894 45 25<br />
+            <a class="contact__email__person" href="mailto:Karl-Henrik.Lenneryd@fabege.se" title="Karl-Henrik.Lenneryd@fabege.se">Karl-Henrik.Lenneryd@fabege.se</a><br /><br />
+        </div>
+    </div>
+    <div class="contact__image">
+            <img srcset="/contentassets/22a1e4bb690144adb3691c0ca56b6a3c/importerade-bilder/kontaktbild-639294870787330000.jpg?preset=contact-m 2x" alt="" />
+    </div>
+</address>
+    </div>
+</section>
+
+
+
+<div class="block image-list-block image-list-block__style-slideshow" id=serviceifastigheten>
+    <div>
+        <div class="image-list__column1">
+                <h3>Ett fullservicehus som f&#246;renklar vardagen</h3>
+        </div>
+
+            <div class="image-list-controls">
+                <button class="image-list-controls__prev"><img src="/Static/fabege/img/icon-arrow-black-left.svg" /></button>
+                <button class="image-list-controls__next"><img src="/Static/fabege/img/icon-arrow-black-right.svg" /></button>
+            </div>
+
+        <div class="image-list__column2 show-more" style="counter-set: images 6;">
+
+
+    <div class="image-with-text">
+        <picture>
+            <source media="(max-width:465px)" srcset="/static-content/publishedmedia/xxqakje56uz669gkw2t9/service_webb_visionsbild_2607072.jpg">
+            <img src="/static-content/publishedmedia/xxqakje56uz669gkw2t9/service_webb_visionsbild_2607072.jpg" />
+        </picture>
+
+        <div class="image-with-text__text">
+
+                <p>I lobbyn v&#228;lkomnas s&#229;v&#228;l hyresg&#228;ster som bes&#246;kare av receptionister redo att assistera. Beh&#246;ver du l&#229;na ett paraply eller en WGC-cykel? Beh&#246;ver du hj&#228;lp med ink&#246;p till kontoret? Eller kanske planera din n&#228;sta konferens? Inget &#228;r f&#246;r stort eller f&#246;r litet. I lobbyn finns &#228;ven en kaffebar som erbjuder baristakaffe, fika och enklare m&#229;ltider.</p>
+
+        </div>
+    </div>
+
+
+
+    <div class="image-with-text">
+        <picture>
+            <source media="(max-width:465px)" srcset="/siteassets/projekt-framtidsprojekt-och-lediga-lokaler/wenner-gren-center/bilder/wenner-gren-center_illustration_gym_visionsbild.jpg">
+            <img src="/siteassets/projekt-framtidsprojekt-och-lediga-lokaler/wenner-gren-center/bilder/wenner-gren-center_illustration_gym_visionsbild.jpg" />
+        </picture>
+
+        <div class="image-with-text__text">
+
+                <p>L&#228;ngst ner i huset finns ett modernt och v&#228;lutrustat gym f&#246;r alla som jobbar i huset. H&#228;r kan du tr&#228;na kondition, styrka med fria vikter eller koppla av i yogah&#246;rnan. Du kan ocks&#229; boka personlig tr&#228;ning till ett f&#246;rm&#229;nligt pris. I n&#228;ra anslutning till gym och omkl&#228;dningsrum finns &#228;ven cykelrum d&#228;r du kan l&#228;mna din cykel i tryggt f&#246;rvar. </p>
+
+        </div>
+    </div>
+
+
+
+    <div class="image-with-text">
+        <picture>
+            <source media="(max-width:465px)" srcset="/static-content/publishedmedia/jmzdc85hlxb3yo4zttvb/service_webb_visionsbild_2607073.jpg">
+            <img src="/static-content/publishedmedia/jmzdc85hlxb3yo4zttvb/service_webb_visionsbild_2607073.jpg" />
+        </picture>
+
+        <div class="image-with-text__text">
+
+                <p>Wenner-Grens Matsal &#228;r husets sj&#228;lvklara m&#246;tesplats. H&#228;r serveras f&#246;rstklassig dagens lunch efter s&#228;song i en avslappnad och stilfull milj&#246;. Kv&#228;llstid g&#229;r restaurangen att abonnera f&#246;r events och med hj&#228;lp v&#229;ra erfarna projektledare skapar du p&#229; ett smidigt s&#228;tt kv&#228;llar att minnas.</p>
+
+        </div>
+    </div>
+
+
+
+    <div class="image-with-text">
+        <picture>
+            <source media="(max-width:465px)" srcset="/siteassets/projekt-framtidsprojekt-och-lediga-lokaler/wenner-gren-center/bilder/festvaning-wenner-gren-center_redigerad-.jpg">
+            <img src="/siteassets/projekt-framtidsprojekt-och-lediga-lokaler/wenner-gren-center/bilder/festvaning-wenner-gren-center_redigerad-.jpg" />
+        </picture>
+
+        <div class="image-with-text__text">
+
+                <p>H&#246;gst upp i huset hittar du Wenner-Grens Festv&#229;ning. Bel&#228;gen 74 meter upp i luften blir utsikten sv&#229;rslagen, h&#228;rifr&#229;n ser du ut &#246;ver b&#229;de Stockholms innerstad och vackra Hagaparken. Festv&#229;ningen kan bokas f&#246;r middagar, konferenser, event och fester – fantasin s&#228;tter gr&#228;nserna! V&#229;ra erfarna projektledare st&#229;r redo att assistera i planering och genomf&#246;rande s&#229; att du som arrang&#246;r kan fokusera helt p&#229; g&#228;sterna.</p>
+
+        </div>
+    </div>
+
+
+
+    <div class="image-with-text">
+        <picture>
+            <source media="(max-width:465px)" srcset="/static-content/publishedmedia/3fd11d8skpqmacsh0u9t/service_webb_.jpg">
+            <img src="/static-content/publishedmedia/3fd11d8skpqmacsh0u9t/service_webb_.jpg" />
+        </picture>
+
+        <div class="image-with-text__text">
+
+                <p>I direkt anslutning till lobbyn finns inspirerande m&#246;tesrum i olika storlekar. Du slipper d&#228;rmed ha st&#246;rre m&#246;tesrum inom ditt eget kontor. Som hyresg&#228;st i huset ing&#229;r ett antal timmar per m&#229;nad som kan nyttjas f&#246;r bokning av m&#246;tesrum. Ut&#246;ver detta finns m&#246;jlighet att boka ytterligare timmar till ett f&#246;rm&#229;nligt pris. &#214;nskas kaffe, f&#246;rt&#228;ring eller en l&#228;ttare lunch levererad direkt till m&#246;tesrummet ombes&#246;rjer v&#229;rt serviceteam detta.</p>
+
+        </div>
+    </div>
+
+
+
+    <div class="image-with-text">
+        <picture>
+            <source media="(max-width:465px)" srcset="/static-content/publishedmedia/qmdfk2bwg85vknix6anm/service_webb_2.jpg">
+            <img src="/static-content/publishedmedia/qmdfk2bwg85vknix6anm/service_webb_2.jpg" />
+        </picture>
+
+        <div class="image-with-text__text">
+
+                <p>I Wenner-Gren Center finns flera bokningsbara konferensrum h&#246;gst upp i huset med utsikt &#246;ver Stockholms innerstad. F&#246;r st&#246;rre f&#246;rel&#228;sningar och workshops finns en h&#246;rsal i huset med plats f&#246;r 180 sittande g&#228;ster. Tekniken &#228;r modern med h&#246;g kvalitet p&#229; s&#229;v&#228;l ljud som bild.</p>
+
+        </div>
+    </div>
+</div>
+    </div>
+</div>
+
+<div class="fifty-fifty-v2 ">
+    <div class="bw-container">
+        <div class="bw-row">
+            <div class="bw-column bw-column-xs-12 bw-column-sm-12 bw-column-md-6 bw-column-lg-6 bw-column-xl-6 bw-column-xx-6 order-2">
+                <div class="fifty-fifty-inner-wrapper">
+                    <div class="fifty-fifty-inner">
+                        <h2>Kontorserbjudandet i Wenner-Gren Center</h2>
+<p>I Wenner-Gren Center finns kontorsl&ouml;sningar med stor flexibilitet. Oavsett om ni s&ouml;ker ett inflyttningsklart kontor eller flera egna v&aring;ningsplan skapar vi en l&ouml;sning som passar ert arbetss&auml;tt &ndash; idag och i framtiden.</p>
+                    </div>
+                </div>
+            </div>
+            <div class="bw-column bw-column-xs-12 bw-column-sm-12 bw-column-md-6 bw-column-lg-6 bw-column-xl-6 bw-column-xx-6 order-1">
+                <div class="fifty-fifty-image-wrapper">
+                        <picture>
+                            <source media="(max-width:465px)" srcset="/siteassets/projekt-framtidsprojekt-och-lediga-lokaler/wenner-gren-center/bilder/wgc-sektion_med_bakgrund_03062026_5.jpg">
+                            <img src="/siteassets/projekt-framtidsprojekt-och-lediga-lokaler/wenner-gren-center/bilder/wgc-sektion_med_bakgrund_03062026_5.jpg" />
+                        </picture>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+
+
+<div class="block image-list-block image-list-block__style-slideshow" id=kontorserbjudandet>
+    <div>
+        <div class="image-list__column1">
+        </div>
+
+            <div class="image-list-controls">
+                <button class="image-list-controls__prev"><img src="/Static/fabege/img/icon-arrow-black-left.svg" /></button>
+                <button class="image-list-controls__next"><img src="/Static/fabege/img/icon-arrow-black-right.svg" /></button>
+            </div>
+
+        <div class="image-list__column2 " style="counter-set: images 3;">
+
+
+    <div class="image-with-text">
+        <picture>
+            <source media="(max-width:465px)" srcset="/siteassets/projekt-framtidsprojekt-och-lediga-lokaler/wenner-gren-center/bilder/wenner-gren-center_planlosning_helplan_3_.jpg">
+            <img src="/siteassets/projekt-framtidsprojekt-och-lediga-lokaler/wenner-gren-center/bilder/wenner-gren-center_planlosning_helplan_3_.jpg" />
+        </picture>
+
+        <div class="image-with-text__text">
+                <h4>Planl&#246;sning helplan</h4>
+
+                <p>Hyr ett eller flera v&#229;ningsplan. Varje plan &#228;r ca 400 kvm och rymmer omkring 40 medarbetare. Planl&#246;sningen kan anpassas efter era behov och arbetss&#228;tt.</p>
+
+        </div>
+    </div>
+
+
+
+    <div class="image-with-text">
+        <picture>
+            <source media="(max-width:465px)" srcset="/siteassets/projekt-framtidsprojekt-och-lediga-lokaler/wenner-gren-center/bilder/wenner-gren-center_planlosning_halvplan_3.jpg">
+            <img src="/siteassets/projekt-framtidsprojekt-och-lediga-lokaler/wenner-gren-center/bilder/wenner-gren-center_planlosning_halvplan_3.jpg" />
+        </picture>
+
+        <div class="image-with-text__text">
+                <h4>Planritning halvplan</h4>
+
+                <p>Ett halvt v&#229;ningsplan om cirka 200 kvm, anpassat f&#246;r cirka 20 medarbetare. Planl&#246;sningen kan anpassas efter era behov och arbetss&#228;tt.</p>
+
+        </div>
+    </div>
+
+
+
+    <div class="image-with-text">
+        <picture>
+            <source media="(max-width:465px)" srcset="/siteassets/projekt-framtidsprojekt-och-lediga-lokaler/wenner-gren-center/bilder/cow-hammarby-sjostad_redigerad.jpg">
+            <img src="/siteassets/projekt-framtidsprojekt-och-lediga-lokaler/wenner-gren-center/bilder/cow-hammarby-sjostad_redigerad.jpg" />
+        </picture>
+
+        <div class="image-with-text__text">
+                <h4>NOW – Inflyttningsklara all inclusive-kontor</h4>
+
+                <p>NOW-kontoren inneb&#228;r f&#228;rdigm&#246;blerade kontor med service som st&#228;dning, kaffemaskiner, Wi-Fi och fullt utrustade m&#246;tesrum. H&#228;r ing&#229;r &#228;ven hj&#228;lp med allt fr&#229;n l&#229;s, larm, fastighetsbevakning och it-s&#228;kerhet. Avtalen i NOW-kontoren &#228;r flexibla med upps&#228;gningstid p&#229; endast tre m&#229;nader. Ni betalar en fast m&#229;nadskostnad − och allt ing&#229;r.</p>
+
+        </div>
+    </div>
+</div>
+    </div>
+</div>
+
+
+
+<div class="single-column round-and-pad block block__text " >
+    <div class="snap-left">
+        <div class="single-column__inner wrap wrap--narrow">
+            <div class="text">
+                <h3>Bes&ouml;k visningskontoret p&aring; v&aring;ning 13 av 24</h3>
+<p>Kontakta <a href="mailto:karl-henrik.lenneryd@fabege.se">karl-henrik.lenneryd@fabege.se</a> f&ouml;r att boka visning.</p>
+            </div>
+        </div>
+    </div>
+</div>
+
+
+<div class="block image-list-block image-list-block__style-grid" >
+    <div>
+        <div class="image-list__column1">
+        </div>
+
+
+        <div class="image-list__column2 " style="counter-set: images 5;">
+
+
+    <div class="image-with-text">
+        <picture>
+            <source media="(max-width:465px)" srcset="/siteassets/projekt-framtidsprojekt-och-lediga-lokaler/wenner-gren-center/bilder/wenner-gren_012.jpg">
+            <img src="/siteassets/projekt-framtidsprojekt-och-lediga-lokaler/wenner-gren-center/bilder/wenner-gren_012.jpg" />
+        </picture>
+
+        <div class="image-with-text__text">
+
+
+        </div>
+    </div>
+
+
+
+    <div class="image-with-text">
+        <picture>
+            <source media="(max-width:465px)" srcset="/siteassets/projekt-framtidsprojekt-och-lediga-lokaler/wenner-gren-center/bilder/wenner-gren_001.jpg">
+            <img src="/siteassets/projekt-framtidsprojekt-och-lediga-lokaler/wenner-gren-center/bilder/wenner-gren_001.jpg" />
+        </picture>
+
+        <div class="image-with-text__text">
+
+
+        </div>
+    </div>
+
+
+
+    <div class="image-with-text">
+        <picture>
+            <source media="(max-width:465px)" srcset="/siteassets/projekt-framtidsprojekt-och-lediga-lokaler/wenner-gren-center/bilder/wenner-gren_003.jpg">
+            <img src="/siteassets/projekt-framtidsprojekt-och-lediga-lokaler/wenner-gren-center/bilder/wenner-gren_003.jpg" />
+        </picture>
+
+        <div class="image-with-text__text">
+
+
+        </div>
+    </div>
+
+
+
+    <div class="image-with-text">
+        <picture>
+            <source media="(max-width:465px)" srcset="/siteassets/projekt-framtidsprojekt-och-lediga-lokaler/wenner-gren-center/bilder/wenner-gren_014_2.jpg">
+            <img src="/siteassets/projekt-framtidsprojekt-och-lediga-lokaler/wenner-gren-center/bilder/wenner-gren_014_2.jpg" />
+        </picture>
+
+        <div class="image-with-text__text">
+
+
+        </div>
+    </div>
+
+
+
+    <div class="image-with-text">
+        <picture>
+            <source media="(max-width:465px)" srcset="/siteassets/projekt-framtidsprojekt-och-lediga-lokaler/wenner-gren-center/bilder/wenner-gren_007.jpg">
+            <img src="/siteassets/projekt-framtidsprojekt-och-lediga-lokaler/wenner-gren-center/bilder/wenner-gren_007.jpg" />
+        </picture>
+
+        <div class="image-with-text__text">
+
+
+        </div>
+    </div>
+</div>
+    </div>
+</div>
+
+<div class="fifty-fifty-v2 ">
+    <div class="bw-container">
+        <div class="bw-row">
+            <div class="bw-column bw-column-xs-12 bw-column-sm-12 bw-column-md-6 bw-column-lg-6 bw-column-xl-6 bw-column-xx-6 order-2">
+                <div class="fifty-fifty-inner-wrapper">
+                    <div class="fifty-fifty-inner">
+                        <h2></h2>
+<p>Wenner-Gren Center ritades av arkitekterna Sune Lindstr&ouml;m och Alf Byd&eacute;n p&aring; uppdrag av finansmannen Axel-Wenner Gren, grundare av Electrolux, som hade en stark vision om ett internationellt forskarutbyte i Stockholm.</p>
+<p>Invigningen 1962 leddes av Kung Gustaf VI Adolf, och byggnaden blev snabbt en ikon i Stockholm.</p>
+                    </div>
+                </div>
+            </div>
+            <div class="bw-column bw-column-xs-12 bw-column-sm-12 bw-column-md-6 bw-column-lg-6 bw-column-xl-6 bw-column-xx-6 order-1">
+                <div class="fifty-fifty-image-wrapper">
+                        <video muted loop autoplay playsinline src="/siteassets/projekt-framtidsprojekt-och-lediga-lokaler/wenner-gren-center/bilder/wgc-webb-1080x1350.mp4" poster="" type="video/mp4" />
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+
+
+<div class="single-column round-and-pad block block__text " >
+    <div class="snap-left">
+        <div class="single-column__inner wrap wrap--narrow">
+            <div class="text">
+                <h3>Hitta nya perspektiv, 74 meter uppe i luften.<br />Kontor med f&aring;gelperspektiv. Inflytt 2027.</h3>
+            </div>
+        </div>
+    </div>
+</div>
+
+
+    <div class="block block__image-with-text snap-fullwidth" >
+        <div class="image-with-text">
+            <picture>
+                <source media="(max-width:465px)" srcset="/static-content/publishedmedia/wr2pviz3qtqjh99q277t/Wenner-Gren_Center_Konceptbild_Montage_7.png">
+                <img src="/static-content/publishedmedia/wr2pviz3qtqjh99q277t/Wenner-Gren_Center_Konceptbild_Montage_7.png" />
+            </picture>
+
+            <div class="image-with-text__text">
+
+
+            </div>
+        </div>
+    </div>
+<div class="block heading-with-two-columns-block" id=kommunikationer>
+    <div>
+        <div class="heading-with-two-columns-block__heading">
+                <h3>Kommunikationer</h3>
+        </div>
+
+        <div class="heading-with-two-columns-block__columns">
+            <div class="heading-with-two-columns-block__column1">
+                
+            </div>
+
+            <div class="heading-with-two-columns-block__column2">
+                
+            </div>
+
+                <div class="heading-with-two-columns-block__table">
+                    <dl>
+                            <dt>Tunnelbana och pendelt&#229;g</dt>
+                            <dd>N&#228;rmaste stationen &#228;r Odenplan som ligger 10 minuters promenad bort.</dd>
+                            <dt>Buss</dt>
+                            <dd>Buss 2, 515, 516, och 519 g&#229;r ett stenkast fr&#229;n Wenner-Gren Center vidare mot City och till Solna/Sundbyberg.</dd>
+                            <dt>Bil</dt>
+                            <dd>Direkt n&#228;rhet till E4, E18 och E20. Parkeringsplatser i husets garage och bes&#246;ksparkering utanf&#246;r.</dd>
+                            <dt>Arlanda</dt>
+                            <dd>30 minuter med bil. Flygbussarna till Arlanda stannar intill korsningen Norra Stationsgatan/Sankt Eriksgatan. Pendelt&#229;g fr&#229;n Odenplan g&#229;r direkt till Arlanda.</dd>
+                    </dl>
+                </div>
+        </div>
+    </div>
+</div>
+
+
+<div class="single-column round-and-pad block block__text " >
+    <div class="snap-center">
+        <div class="single-column__inner wrap wrap--narrow">
+            <div class="text">
+                <p>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;</p>
+            </div>
+        </div>
+    </div>
+</div><div class="block heading-with-two-columns-block" id=omradet>
+    <div>
+        <div class="heading-with-two-columns-block__heading">
+                <h3>Omr&#229;det</h3>
+        </div>
+
+        <div class="heading-with-two-columns-block__columns">
+            <div class="heading-with-two-columns-block__column1">
+                <p>Wenner-Gren Center &auml;r bel&auml;get n&auml;ra city och storstadspulsen, samtidigt som Hagaparken och Brunnsviken ligger alldeles intill. P&aring; bara n&aring;gra minuters promenad n&aring;r du naturen och lugnet &ndash; en perfekt balans mellan stad och gr&ouml;nska.</p>
+            </div>
+
+            <div class="heading-with-two-columns-block__column2">
+                <p>H&auml;r finns ett rikt serviceutbud, b&aring;de i de n&auml;rmaste kvarteren och vid Odenplan. En promenad i omr&aring;det v&auml;cker snabbt lusten att utforska det stora utbudet av restauranger.</p>
+<p>Bland annat hittar du sportbaren O&rsquo;Learys, Boulebar Haga, L&rsquo;Avventura med smak av Italien, Stallm&auml;starg&aring;rden som serverar modern husmanskost och Etoile med en stj&auml;rna i Guide Michelin.</p>
+            </div>
+
+        </div>
+    </div>
+</div>
+
+
+<div class="block image-list-block image-list-block__style-grid" >
+    <div>
+        <div class="image-list__column1">
+        </div>
+
+
+        <div class="image-list__column2 " style="counter-set: images 5;">
+
+
+    <div class="image-with-text">
+        <picture>
+            <source media="(max-width:465px)" srcset="/siteassets/projekt-framtidsprojekt-och-lediga-lokaler/wenner-gren-center/bilder/stallmastaregarden_overview_summer.jpg">
+            <img src="/siteassets/projekt-framtidsprojekt-och-lediga-lokaler/wenner-gren-center/bilder/stallmastaregarden_overview_summer.jpg" />
+        </picture>
+
+        <div class="image-with-text__text">
+                <h4>Stallm&#228;stareg&#229;rden </h4>
+
+                <p>Ta AWn p&#229; Stallm&#228;stareg&#229;rden hotell &amp; restaurang</p>
+
+        </div>
+    </div>
+
+
+
+    <div class="image-with-text">
+        <picture>
+            <source media="(max-width:465px)" srcset="/siteassets/projekt-framtidsprojekt-och-lediga-lokaler/wenner-gren-center/bilder/jogging-i-hagaparken-i-soluppgang-1.jpg">
+            <img src="/siteassets/projekt-framtidsprojekt-och-lediga-lokaler/wenner-gren-center/bilder/jogging-i-hagaparken-i-soluppgang-1.jpg" />
+        </picture>
+
+        <div class="image-with-text__text">
+                <h4>L&#246;pning Hagaparken</h4>
+
+                <p>En av Stockholms finaste l&#246;prundor runt Brunnsviken.</p>
+
+        </div>
+    </div>
+
+
+
+    <div class="image-with-text">
+        <picture>
+            <source media="(max-width:465px)" srcset="/siteassets/projekt-framtidsprojekt-och-lediga-lokaler/wenner-gren-center/bilder/etoile_restaurang.png">
+            <img src="/siteassets/projekt-framtidsprojekt-och-lediga-lokaler/wenner-gren-center/bilder/etoile_restaurang.png" />
+        </picture>
+
+        <div class="image-with-text__text">
+                <h4>Etoile</h4>
+
+                <p>P&#229; andra sidan gatan ligger den prisbel&#246;nta michelinrestaurangen Etoile.</p>
+
+        </div>
+    </div>
+
+
+
+    <div class="image-with-text">
+        <picture>
+            <source media="(max-width:465px)" srcset="/siteassets/projekt-framtidsprojekt-och-lediga-lokaler/wenner-gren-center/bilder/stallmastaregarden_view-brunnsviken_16x9.jpg">
+            <img src="/siteassets/projekt-framtidsprojekt-och-lediga-lokaler/wenner-gren-center/bilder/stallmastaregarden_view-brunnsviken_16x9.jpg" />
+        </picture>
+
+        <div class="image-with-text__text">
+                <h4>Brunnsviken och Hagaparken runt h&#246;rnet</h4>
+
+
+        </div>
+    </div>
+
+
+
+    <div class="image-with-text">
+        <picture>
+            <source media="(max-width:465px)" srcset="/siteassets/projekt-framtidsprojekt-och-lediga-lokaler/wenner-gren-center/bilder/ivar_em_16-9.png">
+            <img src="/siteassets/projekt-framtidsprojekt-och-lediga-lokaler/wenner-gren-center/bilder/ivar_em_16-9.png" />
+        </picture>
+
+        <div class="image-with-text__text">
+                <h4>Boulebar Haga</h4>
+
+                <p>Boulebar &#228;r dr&#246;mmen om den d&#228;r perfekta kv&#228;llen i en fransk park. D&#228;r folk &#228;r sig sj&#228;lva och umg&#229;s &#246;ver ett glas pastis, &#246;ver generationer, &#246;ver en middag och naturligtvis &#246;ver ett parti boule.</p>
+
+        </div>
+    </div>
+</div>
+    </div>
+</div>
+
+
+
+<div class="single-column round-and-pad block block__text " >
+    <div class="snap-left">
+        <div class="single-column__inner wrap wrap--narrow">
+            <div class="text">
+                <h3>Visionsbild &ouml;ver Hagastaden</h3>
+<p>&Ouml;stra Hagastaden &auml;r bel&auml;get vid Norrtull och Norra Vasastan och&nbsp;omvandlas till en gr&ouml;n stadsentr&eacute; med lugnare trafik samt nya parker och torg. Planen inkluderar 600 bost&auml;der, kontor, hotell, studentboende, v&aring;rd- och omsorgsboende, idrottsanl&auml;ggning, skola och f&ouml;rskola. L&auml;s mer om planerna hos <a title="L&auml;nk till Stockholm stads hemsida" href="https://vaxer.stockholm/projekt/vasastan/ostra-hagastaden/" target="_blank" rel="noopener">Stockholm stad.</a></p>
+<p>&nbsp;</p>
+            </div>
+        </div>
+    </div>
+</div>
+
+
+    <div class="block block__image-with-text snap-fullwidth" >
+        <div class="image-with-text">
+            <picture>
+                <source media="(max-width:465px)" srcset="/siteassets/stadsdelar/hagastaden/visionsbild_hagastaden_fabege_fastigheter.jpg">
+                <img src="/siteassets/stadsdelar/hagastaden/visionsbild_hagastaden_fabege_fastigheter.jpg" />
+            </picture>
+
+            <div class="image-with-text__text">
+
+
+            </div>
+        </div>
+    </div>
+
+
+
+<div class="block image-list-block image-list-block__style-list" >
+    <div>
+        <div class="image-list__column1">
+                <h3>Senaste nytt</h3>
+        </div>
+
+
+        <div class="image-list__column2 " style="counter-set: images 2;">
+
+
+    <div class="image-with-text">
+        <picture>
+            <source media="(max-width:465px)" srcset="/static-content/publishedmedia/hmqlk9zbp2bbqu0fpwbx/2011_Norrtull_Hagastaden_Getingen_och_Wenner_Gren_.jpg">
+            <img src="/static-content/publishedmedia/hmqlk9zbp2bbqu0fpwbx/2011_Norrtull_Hagastaden_Getingen_och_Wenner_Gren_.jpg" />
+        </picture>
+
+        <div class="image-with-text__text">
+                <h4>F&#246;lj v&#229;ra p&#229;g&#229;ende arbeten i &#214;stra Hagastaden</h4>
+
+                <p>H&#228;r samlar vi aktuell information om v&#229;ra projekt och arbeten som p&#229;g&#229;r i omr&#229;det.</p>
+
+                <a href="/lokaler/wenner-gren-center/senaste-nytt-ostra-hagastaden/">Klicka f&#246;r att l&#228;sa v&#229;rt senaste nyhetsbrev </a>
+        </div>
+    </div>
+
+
+
+    <div class="image-with-text">
+        <picture>
+            <source media="(max-width:465px)" srcset="/siteassets/projekt-framtidsprojekt-och-lediga-lokaler/wenner-gren-center/bilder/2025_fasadmalningar_wenner-gren-center_0210.jpg">
+            <img src="/siteassets/projekt-framtidsprojekt-och-lediga-lokaler/wenner-gren-center/bilder/2025_fasadmalningar_wenner-gren-center_0210.jpg" />
+        </picture>
+
+        <div class="image-with-text__text">
+                <h4>Fabege utvecklar Wenner-Gren Centers konstn&#228;rliga arv</h4>
+
+                <p>Den nya m&#229;lningen, Forever Young c/o Fabege, pryder fastigheten under n&#229;gra veckor innan den nya fasaden monteras – men budskapet lever vidare som en h&#228;lsning till framtiden.</p>
+
+                <a href="/kunskap-och-inspiration/nyheter/2025/fabege-utvecklar-wenner-gren-centers-konstnarliga-arv--ny-malning-hyllar-fastighetens-historia/">L&#228;s hela nyheten</a>
+        </div>
+    </div>
+</div>
+    </div>
+</div>
+
+
+<div class="cases block block--bg block--adjecent "  >
+    <div class="cases__main">
+        <div>
+                <h3 class="cases__main__heading animate__wave-1">
+                    Exklusiva mervärden när ni blir en del av&nbsp;oss
+                </h3>
+            <p class="cases__main__text animate__wave-2">Vi vill att ni ska trivas även utanför kontorets väggar. Som hyresgäst hos Fabege får ni tillgång till unika förmåner som sparar tid, gör livspusslet lite enklare och skapar&nbsp;energi.</p>
+                <a href="/lediga-lokaler/ett-enklare-arbetsliv-hos-fabege/" class="btn secondary small animate__wave-3">L&#228;s mer om ett enklare liv med Fabege</a>
+        </div>
+    </div>
+    <div class="cases__aside">
+        <div class="image-grid image-grid--2x2">
+
+
+<a class="image-grid__item">
+    <h3 class="image-grid__item__heading animate__wave-1">VOV – Hunddagis</h3>
+    <p class="image-grid__item__text animate__wave-2">P&#229; Fabeges hunddagis VOV har du som hyresg&#228;st hos oss f&#246;rtur till platserna.</p>
+    <div class="image-grid__item__image">
+            <img alt="" src="https://cdn.fabege.se/publishedmedia/45n2ubbqejgimkst4sc5/Hundar_p-_rad_VOV-16x9_2jpg.jpg" />
+    </div>
+</a>            
+
+<a href="/Fabeges-kundservice/work-away-from-work/" class="image-grid__item">
+    <h3 class="image-grid__item__heading animate__wave-1">WAW - Tre extra&nbsp;kontor</h3>
+    <p class="image-grid__item__text animate__wave-2">Med WAW, Work Away From Work, f&#229;r ni tre extra kontor utan extra kostnad.</p>
+    <div class="image-grid__item__image">
+            <img alt="" src="https://cdn.fabege.se/publishedmedia/roa3aklnf82qfzccamf4/Lokalkontor_City_interi-r_15.jpg" />
+    </div>
+</a>            
+
+<a href="/lediga-lokaler/rum-hyr-motesrum-enkelt/" class="image-grid__item">
+    <h3 class="image-grid__item__heading animate__wave-1">RUM  - Mötesrum</h3>
+    <p class="image-grid__item__text animate__wave-2">Professionella m&#246;tesrum f&#246;r alla.</p>
+    <div class="image-grid__item__image">
+            <img alt="" src="https://cdn.fabege.se/publishedmedia/hal3bltvjilsp5pbxdx8/Lokalkontor_City_m-tesrum_24.jpg" />
+    </div>
+</a>            
+
+<a href="/kunskap-och-inspiration/vara-kunder-berattar/" class="image-grid__item">
+    <h3 class="image-grid__item__heading animate__wave-1">97% rekommenderar</h3>
+    <p class="image-grid__item__text animate__wave-2">97% av v&#229;ra hyresg&#228;ster rekommenderar oss som hyresv&#228;rd.</p>
+    <div class="image-grid__item__image">
+            <img alt="" src="https://cdn.fabege.se/publishedmedia/lqq4p3b9ucktoi3odk2p/M-nniskor_i_m-te_med_dator_16x9.jpg" />
+    </div>
+</a>                                </div>
+    </div>
+</div>
+
+
+
+
+
+<section class="contacts block  with-columns" id=intresseanmalan>
+    <h3 class="contacts__heading wrap wrap--narrow">Intresseanm&#228;lan</h3>
+
+        <div>
+
+
+    <form method="post" novalidate="novalidate"
+          data-f-metadata=""
+          enctype="multipart/form-data" class="EPiServerForms ValidationSuccess" data-f-type="form" id="836b8d66-bc92-4400-a385-c42872033f71">
+
+    
+
+    
+    <script type="text/javascript" src="/EPiServer.Forms/DataSubmit/GetFormInitScript?formGuid=836b8d66-bc92-4400-a385-c42872033f71&formLanguage=sv"></script>
+
+    
+    <input type="hidden" class="Form__Element Form__SystemElement FormHidden FormHideInSummarized" name="__FormGuid" value="836b8d66-bc92-4400-a385-c42872033f71" data-f-type="hidden" autocomplete="off" />
+    <input type="hidden" class="Form__Element Form__SystemElement FormHidden FormHideInSummarized" name="__FormHostedPage" value="55142351" data-f-type="hidden" autocomplete="off" />
+    <input type="hidden" class="Form__Element Form__SystemElement FormHidden FormHideInSummarized" name="__FormLanguage" value="sv" data-f-type="hidden" autocomplete="off" />
+    <input type="hidden" class="Form__Element Form__SystemElement FormHidden FormHideInSummarized" name="__FormCurrentStepIndex" value="0" data-f-type="hidden" autocomplete="off" />
+    <input type="hidden" class="Form__Element Form__SystemElement FormHidden FormHideInSummarized" name="__FormSubmissionId" value="" data-f-type="hidden" autocomplete="off" />
+    <input name="__RequestVerificationToken" type="hidden" value="OF7ngfUZb3WsyXClgxlIBWfsDj68_YOAJnLqtUsGKOzDzmJYKVq9Uo1w0_viDZXR2I3o3NQ56L-HvnjaM-hdg3dhRSfeQGOo3LQA9uGkLJ01" />
+
+    
+
+    
+    <div class="Form__Status">
+        <div role="alert" aria-live="polite" class="Form__Status__Message hide" data-f-form-statusmessage>
+            
+        </div>
+    </div>
+
+    <div data-f-mainbody class="Form__MainBody">
+        
+        <section id="__field_" data-f-type="step" data-f-element-name="__field_" class="Form__Element FormStep Form__Element--NonData " data-f-stepindex="0" data-f-element-nondata>
+            
+
+            <!-- Each FormStep groups the elements below it til the next FormStep -->
+            <div class="Form__Element FormTextbox" data-f-element-name="__field_59601920" data-f-type="textbox">
+    <label for="b148cc16-3ae0-4322-83fe-3c813aadfa5f" class="Form__Element__Caption">F&#246;r- och efternamn</label>
+    <input name="__field_59601920" id="b148cc16-3ae0-4322-83fe-3c813aadfa5f" type="text" class="FormTextbox__Input" aria-describedby="__field_59601920_desc"
+        
+        value=""  data-f-datainput
+        aria-invalid="false" />
+    <span class="Form__Element__ValidationError" data-f-linked-name="__field_59601920" data-f-validationerror="" id="__field_59601920_desc" style="display:none"></span>
+    
+</div><div class="Form__Element FormTextbox" data-f-element-name="__field_59601921" data-f-type="textbox">
+    <label for="a91e977d-2f75-4fdf-ad07-eab330ca1c00" class="Form__Element__Caption">Telefonnummer</label>
+    <input name="__field_59601921" id="a91e977d-2f75-4fdf-ad07-eab330ca1c00" type="text" class="FormTextbox__Input" aria-describedby="__field_59601921_desc"
+        
+        value=""  data-f-datainput
+        aria-invalid="false" />
+    <span class="Form__Element__ValidationError" data-f-linked-name="__field_59601921" data-f-validationerror="" id="__field_59601921_desc" style="display:none"></span>
+    
+</div><div class="Form__Element FormTextbox ValidationRequired" data-f-element-name="__field_55909983" data-f-type="textbox">
+    <label for="8926f094-4c6c-4423-8bcd-2a10598b14e1" class="Form__Element__Caption">E-postadress*</label>
+    <input name="__field_55909983" id="8926f094-4c6c-4423-8bcd-2a10598b14e1" type="text" class="FormTextbox__Input" aria-describedby="__field_55909983_desc"
+        
+        value=""  required aria-required="true" data-f-datainput
+        aria-invalid="false" />
+    <span class="Form__Element__ValidationError" data-f-linked-name="__field_55909983" data-f-validationerror="" id="__field_55909983_desc" style="display:none"></span>
+    
+</div><div class="Form__Element FormTextbox" data-f-element-name="__field_55910052" data-f-type="textbox">
+    <label for="15079ff7-0e65-4b1e-bca3-30e14eafd26d" class="Form__Element__Caption">Meddelande</label>
+    <input name="__field_55910052" id="15079ff7-0e65-4b1e-bca3-30e14eafd26d" type="text" class="FormTextbox__Input" aria-describedby="__field_55910052_desc"
+        
+        value=""  data-f-datainput
+        aria-invalid="false" />
+    <span class="Form__Element__ValidationError" data-f-linked-name="__field_55910052" data-f-validationerror="" id="__field_55910052_desc" style="display:none"></span>
+    
+</div>
+
+<button id="91f6cf30-ae45-4fff-a1c3-5d21805aa53c" name="submit" type="submit" value="91f6cf30-ae45-4fff-a1c3-5d21805aa53c" data-f-is-finalized="false"
+    data-f-is-progressive-submit="true" data-f-type="submitbutton" data-f-element-name="__field_55910074"
+     
+    
+        class="Form__Element FormExcludeDataRebind FormSubmitButton">
+        Skicka
+    
+</button>
+
+        </section>
+
+        
+    </div>
+    
+    
+
+    </form>
+
+        </div>
+
+    <div class="contacts__items wrap ">
+        <address class="contact">
+    <div class="contact__details">
+        <div class="contact__details__body">
+            Karl Henrik Lenneryd<br />
+                <span>Uthyrare Projekt</span><br />
+            +46 76 894 45 25<br />
+            <a class="contact__email__person" href="mailto:Karl-Henrik.Lenneryd@fabege.se" title="Karl-Henrik.Lenneryd@fabege.se">Karl-Henrik.Lenneryd@fabege.se</a><br /><br />
+        </div>
+    </div>
+    <div class="contact__image">
+            <img srcset="/contentassets/22a1e4bb690144adb3691c0ca56b6a3c/importerade-bilder/kontaktbild-639294870787330000.jpg?preset=contact-m 2x" alt="" />
+    </div>
+</address>
+    </div>
+</section>
+
+
+
+<div class="map map--wide block block--adjecent block--adjecent-after" data-module="Map" data-markers='[{&quot;Type&quot;:&quot;premise&quot;,&quot;Latitude&quot;:59.3509555,&quot;Longitude&quot;:18.0484306,&quot;Title&quot;:&quot;Wenner-Gren Center&quot;,&quot;Link&quot;:&quot;/lokaler/wenner-gren-center/&quot;,&quot;LinkText&quot;:&quot;L&#228;s mer&quot;,&quot;SmallTitle&quot;:false,&quot;ImageUrl&quot;:&quot;/static-content/publishedmedia/0fni3l8d58qk0h1m8jy2/2020_Ormtra-sket_10_-_Wenner-Gren_Center_-_fasad_med_himlen_Retusch_Besk.jpg&quot;,&quot;HtmlBody&quot;:&quot;Wenner-Gren Center &#229;terinvigning 2027 &quot;}]' data-markerlabels='[{&quot;Type&quot;:&quot;project&quot;,&quot;Label&quot;:&quot;Projekt&quot;,&quot;Icon&quot;:&quot;project&quot;},{&quot;Type&quot;:&quot;store&quot;,&quot;Label&quot;:&quot;Butiker&quot;,&quot;Icon&quot;:&quot;store&quot;},{&quot;Type&quot;:&quot;premise&quot;,&quot;Label&quot;:&quot;Lediga lokaler&quot;,&quot;Icon&quot;:&quot;premesis&quot;},{&quot;Type&quot;:&quot;property&quot;,&quot;Label&quot;:&quot;Fastigheter&quot;,&quot;Icon&quot;:&quot;property&quot;},{&quot;Type&quot;:&quot;buildingright&quot;,&quot;Label&quot;:&quot;Byggr&#228;tter&quot;,&quot;Icon&quot;:&quot;buildingright&quot;},{&quot;Type&quot;:&quot;area&quot;,&quot;Label&quot;:&quot;Stadsdelar&quot;,&quot;Icon&quot;:&quot;area&quot;},{&quot;Type&quot;:&quot;artwork&quot;,&quot;Label&quot;:&quot;Konstverk&quot;,&quot;Icon&quot;:&quot;artwork&quot;},{&quot;Type&quot;:&quot;garage&quot;,&quot;Label&quot;:&quot;Parkering&quot;,&quot;Icon&quot;:&quot;garage&quot;},{&quot;Type&quot;:&quot;visitorparking&quot;,&quot;Label&quot;:&quot;Garage&quot;,&quot;Icon&quot;:&quot;visitorparking&quot;}]' data-nearby-places="true" data-directions="true" data-nearby-collapsed="false" data-nearby-collapsed-mobile="false" data-nearby-default="" data-map-theme="">
+    <div class="map-container"></div>
+
+    <div class="map-filter">
+        <div class="map-filter__toggle">
+            <span class="icon "><svg class="icon__svg icon__filter-dims"><use xlink:href="/areas/public/clientapp/dist/icons.svg?v=1.2.50.0#filter"></use></svg></span> <span class="map-filter__toggle__label">Filter</span>
+            <button class="map-filter__close-filter">x</button>
+        </div>
+        <div class="map-filter__filters">
+                    <div class="map-filter__checkbox checkbox">
+                        <label for="id-project"><span class="icon "><svg class="icon__svg icon__project-dims"><use xlink:href="/areas/public/clientapp/dist/icons.svg?v=1.2.50.0#project"></use></svg></span>Projekt</label>
+                        <input type="checkbox" name="categories" id="id-project" value="project" checked>
+                        <label class="checkbox__label" for="id-project">
+                            <span class="checkbox__label__fake"></span>
+                        </label>
+                    </div>
+                    <div class="map-filter__checkbox checkbox">
+                        <label for="id-store"><span class="icon "><svg class="icon__svg icon__store-dims"><use xlink:href="/areas/public/clientapp/dist/icons.svg?v=1.2.50.0#store"></use></svg></span>Butiker</label>
+                        <input type="checkbox" name="categories" id="id-store" value="store" checked>
+                        <label class="checkbox__label" for="id-store">
+                            <span class="checkbox__label__fake"></span>
+                        </label>
+                    </div>
+                    <div class="map-filter__checkbox checkbox">
+                        <label for="id-premise"><span class="icon "><svg class="icon__svg icon__premesis-dims"><use xlink:href="/areas/public/clientapp/dist/icons.svg?v=1.2.50.0#premesis"></use></svg></span>Lediga lokaler</label>
+                        <input type="checkbox" name="categories" id="id-premise" value="premise" checked>
+                        <label class="checkbox__label" for="id-premise">
+                            <span class="checkbox__label__fake"></span>
+                        </label>
+                    </div>
+                    <div class="map-filter__checkbox checkbox">
+                        <label for="id-property"><span class="icon "><svg class="icon__svg icon__property-dims"><use xlink:href="/areas/public/clientapp/dist/icons.svg?v=1.2.50.0#property"></use></svg></span>Fastigheter</label>
+                        <input type="checkbox" name="categories" id="id-property" value="property" checked>
+                        <label class="checkbox__label" for="id-property">
+                            <span class="checkbox__label__fake"></span>
+                        </label>
+                    </div>
+                    <div class="map-filter__checkbox checkbox">
+                        <label for="id-buildingright"><span class="icon "><svg class="icon__svg icon__buildingright-dims"><use xlink:href="/areas/public/clientapp/dist/icons.svg?v=1.2.50.0#buildingright"></use></svg></span>Byggr&#228;tter</label>
+                        <input type="checkbox" name="categories" id="id-buildingright" value="buildingright" checked>
+                        <label class="checkbox__label" for="id-buildingright">
+                            <span class="checkbox__label__fake"></span>
+                        </label>
+                    </div>
+                    <div class="map-filter__checkbox checkbox">
+                        <label for="id-area"><span class="icon "><svg class="icon__svg icon__area-dims"><use xlink:href="/areas/public/clientapp/dist/icons.svg?v=1.2.50.0#area"></use></svg></span>Stadsdelar</label>
+                        <input type="checkbox" name="categories" id="id-area" value="area" checked>
+                        <label class="checkbox__label" for="id-area">
+                            <span class="checkbox__label__fake"></span>
+                        </label>
+                    </div>
+                    <div class="map-filter__checkbox checkbox">
+                        <label for="id-artwork"><span class="icon "><svg class="icon__svg icon__artwork-dims"><use xlink:href="/areas/public/clientapp/dist/icons.svg?v=1.2.50.0#artwork"></use></svg></span>Konstverk</label>
+                        <input type="checkbox" name="categories" id="id-artwork" value="artwork" checked>
+                        <label class="checkbox__label" for="id-artwork">
+                            <span class="checkbox__label__fake"></span>
+                        </label>
+                    </div>
+                    <div class="map-filter__checkbox checkbox">
+                        <label for="id-garage"><span class="icon "><svg class="icon__svg icon__garage-dims"><use xlink:href="/areas/public/clientapp/dist/icons.svg?v=1.2.50.0#garage"></use></svg></span>Parkering</label>
+                        <input type="checkbox" name="categories" id="id-garage" value="garage" checked>
+                        <label class="checkbox__label" for="id-garage">
+                            <span class="checkbox__label__fake"></span>
+                        </label>
+                    </div>
+                    <div class="map-filter__checkbox checkbox">
+                        <label for="id-visitorparking"><span class="icon "><svg class="icon__svg icon__visitorparking-dims"><use xlink:href="/areas/public/clientapp/dist/icons.svg?v=1.2.50.0#visitorparking"></use></svg></span>Garage</label>
+                        <input type="checkbox" name="categories" id="id-visitorparking" value="visitorparking" checked>
+                        <label class="checkbox__label" for="id-visitorparking">
+                            <span class="checkbox__label__fake"></span>
+                        </label>
+                    </div>
+        </div>
+    </div>
+</div>
+
+
+
+            </main>
+
+
+<footer class="footer-v2">
+    <div class="bw-container">
+        <div class="bw-row footer-row-1">
+
+
+
+
+            <div class="bw-column">
+                <nav class="menu">
+                    <ul>
+                                <li><a class="footer-gen-links" href="/om-fabege/kontakt/">Kontakta oss</a></li>
+                                <li><a class="footer-gen-links" href="/Fabeges-kundservice/">Skapa service&#228;rende</a></li>
+                                <li><a class="footer-gen-links" href="/Fabeges-kundservice/kundportal-logga-in/">Kundportal login</a></li>
+                                <li><a class="footer-gen-links" href="/om-fabege/karriar/lediga-tjanster/">Lediga tj&#228;nster</a></li>
+                                <li><a class="footer-gen-links" href="/om-fabege/leverantorer/fakturering/">Fakturering</a></li>
+                                <li><a class="footer-gen-links" href="/gdpr/">GDPR</a></li>
+                    </ul>
+                </nav>
+            </div>
+            <div class="bw-column">
+                <nav class="menu">
+                    <ul>
+                            <li>
+                                <a href="https://www.linkedin.com/company/fabege-ab/" target="_blank" rel="nofollow">
+                                    LinkedIn
+                                </a>
+                            </li>
+                                                    <li>
+                                <a href="https://www.instagram.com/fabege/" target="_blank" rel="nofollow">
+                                    Instagram
+                                </a>
+                            </li>
+                                                    <li>
+                                <a href="https://www.facebook.com/fabegeab/" target="_blank" rel="nofollow">
+                                    Facebook
+                                </a>
+                            </li>
+
+                            <li>
+                                <a href="https://twitter.com/FabegeAB" target="_blank" rel="nofollow">
+                                    X
+                                </a>
+                            </li>
+                                            </ul>
+                    </nav>
+            </div>
+            <div class="bw-column">
+                <nav class="menu">
+                    <ul>
+                        <li><a href="mailto:info@fabege.se" class="">info@fabege.se</a></li>
+                        <li><a href="tel:08-555 148 00" class="">08-555 148 00</a></li>
+                    </ul>
+                </nav>
+            </div>
+        </div>
+    </div>
+    <div class="footer-row-logo">
+            <a href="#">
+                <svg class="footer-logo-full-width" width="1873" height="632" viewBox="0 0 1873 632" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <path d="M0.528809 472.329V0.773438H244.093V53.3183H58.7135V204.89H194.703V257.435H58.7135V472.329H0.528809ZM359.786 479.74C275.215 479.74 206.205 406.985 206.205 318.063C206.205 229.141 275.215 156.387 359.786 156.387C403.763 156.387 443.68 177.944 469.39 214.995V163.797H524.868V472.329H469.39V421.132C443.68 458.183 403.763 479.74 359.786 479.74ZM367.228 428.542C426.766 428.542 473.449 380.039 473.449 318.063C473.449 256.087 426.766 207.584 367.228 207.584C307.69 207.584 261.007 256.087 261.007 318.063C261.007 380.039 307.69 428.542 367.228 428.542ZM727.161 479.74C683.185 479.74 643.267 458.183 617.558 421.132V472.329H562.079V0.773438H617.558V214.995C643.267 177.944 683.185 156.387 727.161 156.387C811.732 156.387 880.742 229.141 880.742 318.063C880.742 406.985 811.732 479.74 727.161 479.74ZM719.719 428.542C779.257 428.542 825.94 380.039 825.94 318.063C825.94 256.087 779.257 207.584 719.719 207.584C660.181 207.584 613.498 256.087 613.498 318.063C613.498 380.039 660.181 428.542 719.719 428.542ZM1058.68 479.74C967.343 479.74 899.686 406.985 899.686 318.063C899.686 229.141 968.019 156.387 1052.59 156.387C1154.08 156.387 1212.26 239.92 1204.82 329.515H953.811C958.547 386.776 1001.85 429.216 1058.68 429.216C1104.01 429.216 1136.48 403.617 1154.75 367.24L1202.11 389.47C1175.73 442.689 1122.95 479.74 1058.68 479.74ZM1391.55 631.311C1299.54 631.311 1235.94 571.356 1235.26 491.192H1290.06C1294.12 543.063 1327.95 580.114 1391.55 580.114C1448.38 580.114 1488.98 537 1488.98 479.74V421.132C1463.27 458.183 1423.35 479.74 1379.37 479.74C1294.8 479.74 1225.79 406.985 1225.79 318.063C1225.79 229.141 1294.8 156.387 1379.37 156.387C1423.35 156.387 1463.27 177.944 1488.98 214.995V163.797H1544.45V479.74C1544.45 564.62 1476.12 631.311 1391.55 631.311ZM1386.81 428.542C1446.35 428.542 1493.04 380.039 1493.04 318.063C1493.04 256.087 1446.35 207.584 1386.81 207.584C1327.28 207.584 1280.59 256.087 1280.59 318.063C1280.59 380.039 1327.28 428.542 1386.81 428.542ZM1725.77 479.74C1634.44 479.74 1566.78 406.985 1566.78 318.063C1566.78 229.141 1635.11 156.387 1719.68 156.387C1821.17 156.387 1879.35 239.92 1871.91 329.515H1620.91C1625.64 386.776 1668.94 429.216 1725.77 429.216C1771.1 429.216 1803.58 403.617 1821.85 367.24L1869.21 389.47C1842.82 442.689 1790.05 479.74 1725.77 479.74ZM957.194 284.381H1148.66C1139.87 233.183 1099.27 206.237 1052.59 206.237C1006.58 206.237 969.372 238.572 957.194 284.381ZM1624.29 284.381H1815.76C1806.96 233.183 1766.37 206.237 1719.68 206.237C1673.68 206.237 1636.47 238.572 1624.29 284.381Z" fill="#6E1E82" />
+                </svg>
+            </a>
+    </div>
+</footer>
+    <div class="menu-overlay" id="menu-overlay"></div>
+
+    <script type="text/javascript" src="/Static/fabege/js/jquery-3.6.0.min.js"></script>
+    <script src="/areas/public/clientapp/dist/main.js?639312090988630877"></script>
+    <script src="/Static/fabege/js/v2.js?639312090988630877"></script>
+
+    <script>
+        // Function to load Google Maps dependent scripts after API is ready
+        window.loadGoogleMapsDependencies = function()
+        {
+            if(typeof google !== 'undefined' && typeof google.maps !== 'undefined')
+            {
+                // Load InfoBox and MarkerClusterer only if they haven't been loaded yet
+                if(typeof InfoBox === 'undefined')
+                {
+                    var infoboxScript = document.createElement('script');
+                    infoboxScript.src = '/resources/scripts/googlemaps_infobox_packed.js';
+                    document.body.appendChild(infoboxScript);
+                }
+                if(typeof MarkerClusterer === 'undefined')
+                {
+                    var clustererScript = document.createElement('script');
+                    clustererScript.src = '/resources/scripts/googlemaps_markerclusterer_packed.js';
+                    document.body.appendChild(clustererScript);
+                }
+            } else
+            {
+                // If Google Maps API isn't loaded yet, wait and try again
+                setTimeout(window.loadGoogleMapsDependencies, 100);
+            }
+        };
+    </script>
+    
+    <script async defer src="https://maps.googleapis.com/maps/api/js?key=AIzaSyDp-FZsD6hsl7JXC9tIsjJjPRL9oX6ZUrg&libraries=places&language=sv&region=SE&callback=loadGoogleMapsDependencies&loading=async"></script>
+
+
+    <script src="/Static/fabege/js/customer-portal.js?639312090988630877"></script>
+    <script src="/Static/fabege/js/service-request-form.js?639312090988630877"></script>
+    <script src="/static/fabege/components/select2/select2.min.js?v=639312090988630877"></script>
+
+    
+    <script type="text/javascript" src="https://dl.episerver.net/13.6.1/epi-util/find.js"></script>
+<script type="text/javascript" src="/WebResource.axd?d=TzRGlCddaaqtz0Im2nSJhGDn7ZtXvc-gpK0k5rbKtrC2r3EKt7IFvIqgzjus6aoJzJFmmlhoRLqdzqC9Ik_qR4gWpycXHtCZY7CQNMQfzs0aRDd7PeYpe857GBu4bMH_UR9Y7pxwAEROKc3EI0W5Xqp-WTPjB_5NlwyPItaC4pQ1&t=637424824160000000"></script>
+<script type="text/javascript">
+if(typeof FindApi === 'function'){var api = new FindApi();api.setApplicationUrl('/');api.setServiceApiBaseUrl('/find_v2/');api.processEventFromCurrentUri();api.bindWindowEvents();api.bindAClickEvent();api.sendBufferedEvents();}
+</script>
+
+</body>
+</html>
