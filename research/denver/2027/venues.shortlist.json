@@ -1,0 +1,2902 @@
+{
+  "meta": {
+    "generator": "score_venues.py",
+    "schema_version": "2.4",
+    "budget_usd": 5000.0,
+    "target_attendance": 50,
+    "event_date": "2026-12-02",
+    "event_duration_hours": 8,
+    "weights": {
+      "budget_efficiency": 0.2,
+      "capacity_fit": 0.2,
+      "catering_flexibility": 0.15,
+      "recording_suitability": 0.15,
+      "booking_path": 0.1,
+      "evidence_freshness": 0.1,
+      "technical_readiness": 0.05,
+      "event_window_fit": 0.05
+    },
+    "tier_order": [
+      "eligible",
+      "shortlist_ready",
+      "lead"
+    ]
+  },
+  "eligible": [],
+  "shortlist_ready": [
+    {
+      "name": "Carla Madison Recreation Center - Multi-Purpose Room",
+      "address": "2401 E. Colfax Ave., Denver, CO 80206",
+      "capacity_comfortable": 65,
+      "capacity_basis": "venue_claim",
+      "screen_status": "unknown",
+      "wifi_status": "unknown",
+      "catering_policy": "outside_allowed",
+      "recording_suitability": "unknown",
+      "estimated_cost_usd": 432.0,
+      "cost_basis": "estimated_from_rate",
+      "cost_local_amount": 432.0,
+      "cost_local_currency": "USD",
+      "hourly_rate_usd": 54.0,
+      "estimated_hours": 8,
+      "rate_estimate_note": "Printed hourly rate $54/hour x 8 hours for the 09:00-17:00 fallback window; the inventory PDF prices this room hourly and prints no day rate.",
+      "hourly_rate_local": 54.0,
+      "rate_currency": "USD",
+      "booking_url": "https://denvergov.org/Government/Agencies-Departments-Offices/Agencies-Departments-Offices-Directory/Parks-Recreation/Recreation-Centers-Pools/Activities/Recreation-Center-Rentals/Recreation-Center-Room-Rentals",
+      "cost_rate_unit": "hour",
+      "opening_hours": "Monday - Friday 5:30 a.m. - 8:00 p.m.; Saturday - Sunday 8:00 a.m. - 4:00 p.m.",
+      "closing_time": "20:00",
+      "max_booking_hours": null,
+      "event_window_status": "allows_to_5",
+      "event_window_evidence": {
+        "url": "https://denvergov.org/Government/Agencies-Departments-Offices/Agencies-Departments-Offices-Directory/Parks-Recreation/Recreation-Centers-Pools/Recreation-Centers/Carla-Madison-Recreation-Center",
+        "title": "Carla Madison - City and County of Denver (fetched 2026-12-02)",
+        "accessed_on": "2026-12-02",
+        "claim": "The centre page prints its hours as: Monday - Friday 5:30 a.m. - 8:00 p.m.; Saturday - Sunday 8:00 a.m. - 4:00 p.m.."
+      },
+      "latitude": 39.740183511034,
+      "longitude": -104.958734985297,
+      "verification_question_kinds": [
+        "availability",
+        "screen",
+        "wifi",
+        "final_quote"
+      ],
+      "verification_questions": [
+        "Confirm that Multi-Purpose Room at Carla Madison can be booked for a 09:00-17:00 Saturday or weekday block in 2027: the room is priced hourly ($54) and the centre's printed hours are 'Monday - Friday 5:30 a.m. - 8:00 p.m.; Saturday - Sunday 8:00 a.m. - 4:00 p.m.'.",
+        "Confirm whether the room has a projector or screen and Wi-Fi for a 50-person talk; the rentals page says projectors, sound systems and microphones 'may be available upon request' and prints no Wi-Fi statement.",
+        "Confirm whether Wi-Fi is available to attendees in Carla Madison Recreation Center - Multi-Purpose Room; the captured page prints no Wi-Fi statement.",
+        "Confirm the all-in 2027 cost for Carla Madison Recreation Center - Multi-Purpose Room; the rate used here is a printed rate, not a written quote, and tax, staff and cleaning are not stated."
+      ],
+      "source_url": "https://denvergov.org/Government/Agencies-Departments-Offices/Agencies-Departments-Offices-Directory/Parks-Recreation/Recreation-Centers-Pools/Activities/Recreation-Center-Rentals/Recreation-Center-Room-Rentals",
+      "source_title": "Recreation Center Room Rentals - City and County of Denver (fetched 2026-12-02)",
+      "evidence": {
+        "observed_facts": "Recreation Center Room Inventory (PDF, dated 1.29.26) row 'Carla Madison Multi-Purpose Room': hourly rate $54, max capacity 65. Frequently Asked Questions: 'What is the alcohol and smoking policy? Alcoholic beverages, smoking, and the use of smoking devices are prohibited.' 'What about catering? You may use any catering service you choose. Catering must remain within your rented space, and use of kitchens must be agreed upon prior to your arrival.' 'What type of equipment is available? Additional equipment such as projectors, sound systems, and microphones may be available upon request.' Carla Madison hours printed on the centre page: Monday - Friday 5:30 a.m. - 8:00 p.m.; Saturday - Sunday 8:00 a.m. - 4:00 p.m.. Address: 2401 E. Colfax Ave., Denver, CO 80206. No station or stop is printed on either captured page; the nearest stop is unknown, not inferred. Question for the venue: which RTD stop or station is nearest, and how far on foot?",
+        "inference": "A municipally priced room with tables and chairs included and a published hourly rate; the printed centre hours, not the price, decide whether a 09:00 start or a 17:00 finish is possible.",
+        "geo": "https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?address=2401+E+Colfax+Ave%2C+Denver%2C+CO+80206&benchmark=Public_AR_Current&format=json",
+        "decision_checks": {
+          "catering": {
+            "state": "outside_allowed",
+            "basis": "Rentals FAQ: 'You may use any catering service you choose. Catering must remain within your rented space, and use of kitchens must be agreed upon prior to your arrival.'"
+          },
+          "food_delivery": {
+            "state": "unknown",
+            "basis": "No captured Denver Parks page states whether a caterer may deliver food to the room; the FAQ addresses caterers generally, not delivery."
+          },
+          "alcohol": {
+            "state": "no",
+            "basis": "Rentals FAQ: 'Alcoholic beverages, smoking, and the use of smoking devices are prohibited.'"
+          }
+        },
+        "transit": "unknown — the captured page prints the street address but no station or stop; the nearest stop is unknown, not inferred. Gap declared in evidence_summary.md §8 and source_uncertainty_notes.md.",
+        "access": "unknown — the captured room-inventory PDF and centre page print no accessibility statement; the site footer's 'Accessibility' link is a website statement, not a room statement. Gap declared in evidence_summary.md §8 and source_uncertainty_notes.md."
+      },
+      "city_slug": "denver-co-us",
+      "accessed_on": "2026-12-02",
+      "needs_human_verify": true,
+      "venue_tier": "shortlist_ready",
+      "tier_reasons": [],
+      "venue_flags": [
+        "screen_unknown",
+        "wifi_unknown",
+        "availability_unconfirmed",
+        "final_quote_required"
+      ],
+      "score": 0.7827,
+      "score_breakdown": {
+        "budget_efficiency": {
+          "factor": 0.9136,
+          "weight": 0.2,
+          "contribution": 0.1827
+        },
+        "capacity_fit": {
+          "factor": 1.0,
+          "weight": 0.2,
+          "contribution": 0.2
+        },
+        "catering_flexibility": {
+          "factor": 1.0,
+          "weight": 0.15,
+          "contribution": 0.15
+        },
+        "recording_suitability": {
+          "factor": 0.0,
+          "weight": 0.15,
+          "contribution": 0.0
+        },
+        "booking_path": {
+          "factor": 1.0,
+          "weight": 0.1,
+          "contribution": 0.1
+        },
+        "evidence_freshness": {
+          "factor": 1.0,
+          "weight": 0.1,
+          "contribution": 0.1
+        },
+        "technical_readiness": {
+          "factor": 0.0,
+          "weight": 0.05,
+          "contribution": 0.0
+        },
+        "event_window_fit": {
+          "factor": 1.0,
+          "weight": 0.05,
+          "contribution": 0.05
+        },
+        "total": 0.7827
+      }
+    },
+    {
+      "name": "Glenarm Recreation Center - Multi-Purpose Room",
+      "address": "2800 Glenarm Pl, Denver, CO 80205",
+      "capacity_comfortable": 70,
+      "capacity_basis": "venue_claim",
+      "screen_status": "unknown",
+      "wifi_status": "unknown",
+      "catering_policy": "outside_allowed",
+      "recording_suitability": "unknown",
+      "estimated_cost_usd": 432.0,
+      "cost_basis": "estimated_from_rate",
+      "cost_local_amount": 432.0,
+      "cost_local_currency": "USD",
+      "hourly_rate_usd": 54.0,
+      "estimated_hours": 8,
+      "rate_estimate_note": "Printed hourly rate $54/hour x 8 hours for the 09:00-17:00 fallback window; the inventory PDF prices this room hourly and prints no day rate.",
+      "hourly_rate_local": 54.0,
+      "rate_currency": "USD",
+      "booking_url": "https://denvergov.org/Government/Agencies-Departments-Offices/Agencies-Departments-Offices-Directory/Parks-Recreation/Recreation-Centers-Pools/Activities/Recreation-Center-Rentals/Recreation-Center-Room-Rentals",
+      "cost_rate_unit": "hour",
+      "opening_hours": "Monday - Thursday 6:00 a.m. - 8:00 p.m.; Friday 8:00 a.m. - 7:00 p.m.; Saturday 10:00 a.m. - 2:00 p.m.; Sunday closed",
+      "closing_time": "20:00",
+      "max_booking_hours": null,
+      "event_window_status": "allows_to_5",
+      "event_window_evidence": {
+        "url": "https://denvergov.org/Government/Agencies-Departments-Offices/Agencies-Departments-Offices-Directory/Parks-Recreation/Recreation-Centers-Pools/Recreation-Centers/Glenarm-Recreation-Center",
+        "title": "Glenarm - City and County of Denver (fetched 2026-12-02)",
+        "accessed_on": "2026-12-02",
+        "claim": "The centre page prints its hours as: Monday - Thursday 6:00 a.m. - 8:00 p.m.; Friday 8:00 a.m. - 7:00 p.m.; Saturday 10:00 a.m. - 2:00 p.m.; Sunday closed."
+      },
+      "latitude": 39.755021560777,
+      "longitude": -104.975831630508,
+      "verification_question_kinds": [
+        "availability",
+        "screen",
+        "wifi",
+        "final_quote"
+      ],
+      "verification_questions": [
+        "Confirm that Multi-Purpose Room at Glenarm can be booked for a 09:00-17:00 Saturday or weekday block in 2027: the room is priced hourly ($54) and the centre's printed hours are 'Monday - Thursday 6:00 a.m. - 8:00 p.m.; Friday 8:00 a.m. - 7:00 p.m.; Saturday 10:00 a.m. - 2:00 p.m.; Sunday closed'.",
+        "Confirm whether the room has a projector or screen and Wi-Fi for a 50-person talk; the rentals page says projectors, sound systems and microphones 'may be available upon request' and prints no Wi-Fi statement.",
+        "Confirm whether Wi-Fi is available to attendees in Glenarm Recreation Center - Multi-Purpose Room; the captured page prints no Wi-Fi statement.",
+        "Confirm the all-in 2027 cost for Glenarm Recreation Center - Multi-Purpose Room; the rate used here is a printed rate, not a written quote, and tax, staff and cleaning are not stated."
+      ],
+      "source_url": "https://denvergov.org/Government/Agencies-Departments-Offices/Agencies-Departments-Offices-Directory/Parks-Recreation/Recreation-Centers-Pools/Activities/Recreation-Center-Rentals/Recreation-Center-Room-Rentals",
+      "source_title": "Recreation Center Room Rentals - City and County of Denver (fetched 2026-12-02)",
+      "evidence": {
+        "observed_facts": "Recreation Center Room Inventory (PDF, dated 1.29.26) row 'Glenarm Multi-Purpose Room': hourly rate $54, max capacity 70. Frequently Asked Questions: 'What is the alcohol and smoking policy? Alcoholic beverages, smoking, and the use of smoking devices are prohibited.' 'What about catering? You may use any catering service you choose. Catering must remain within your rented space, and use of kitchens must be agreed upon prior to your arrival.' 'What type of equipment is available? Additional equipment such as projectors, sound systems, and microphones may be available upon request.' Glenarm hours printed on the centre page: Monday - Thursday 6:00 a.m. - 8:00 p.m.; Friday 8:00 a.m. - 7:00 p.m.; Saturday 10:00 a.m. - 2:00 p.m.; Sunday closed. Address: 2800 Glenarm Pl, Denver, CO 80205. No station or stop is printed on either captured page; the nearest stop is unknown, not inferred. Question for the venue: which RTD stop or station is nearest, and how far on foot?",
+        "inference": "A municipally priced room with tables and chairs included and a published hourly rate; the printed centre hours, not the price, decide whether a 09:00 start or a 17:00 finish is possible.",
+        "geo": "https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?address=2800+Glenarm+Pl%2C+Denver%2C+CO+80205&benchmark=Public_AR_Current&format=json",
+        "decision_checks": {
+          "catering": {
+            "state": "outside_allowed",
+            "basis": "Rentals FAQ: 'You may use any catering service you choose. Catering must remain within your rented space, and use of kitchens must be agreed upon prior to your arrival.'"
+          },
+          "food_delivery": {
+            "state": "unknown",
+            "basis": "No captured Denver Parks page states whether a caterer may deliver food to the room; the FAQ addresses caterers generally, not delivery."
+          },
+          "alcohol": {
+            "state": "no",
+            "basis": "Rentals FAQ: 'Alcoholic beverages, smoking, and the use of smoking devices are prohibited.'"
+          }
+        },
+        "transit": "unknown — the captured page prints the street address but no station or stop; the nearest stop is unknown, not inferred. Gap declared in evidence_summary.md §8 and source_uncertainty_notes.md.",
+        "access": "unknown — the captured room-inventory PDF and centre page print no accessibility statement; the site footer's 'Accessibility' link is a website statement, not a room statement. Gap declared in evidence_summary.md §8 and source_uncertainty_notes.md."
+      },
+      "city_slug": "denver-co-us",
+      "accessed_on": "2026-12-02",
+      "needs_human_verify": true,
+      "venue_tier": "shortlist_ready",
+      "tier_reasons": [],
+      "venue_flags": [
+        "screen_unknown",
+        "wifi_unknown",
+        "availability_unconfirmed",
+        "final_quote_required"
+      ],
+      "score": 0.7827,
+      "score_breakdown": {
+        "budget_efficiency": {
+          "factor": 0.9136,
+          "weight": 0.2,
+          "contribution": 0.1827
+        },
+        "capacity_fit": {
+          "factor": 1.0,
+          "weight": 0.2,
+          "contribution": 0.2
+        },
+        "catering_flexibility": {
+          "factor": 1.0,
+          "weight": 0.15,
+          "contribution": 0.15
+        },
+        "recording_suitability": {
+          "factor": 0.0,
+          "weight": 0.15,
+          "contribution": 0.0
+        },
+        "booking_path": {
+          "factor": 1.0,
+          "weight": 0.1,
+          "contribution": 0.1
+        },
+        "evidence_freshness": {
+          "factor": 1.0,
+          "weight": 0.1,
+          "contribution": 0.1
+        },
+        "technical_readiness": {
+          "factor": 0.0,
+          "weight": 0.05,
+          "contribution": 0.0
+        },
+        "event_window_fit": {
+          "factor": 1.0,
+          "weight": 0.05,
+          "contribution": 0.05
+        },
+        "total": 0.7827
+      }
+    },
+    {
+      "name": "Scheitler Recreation Center - Ballroom",
+      "address": "5031 W. 46th Ave., Denver, CO 80212",
+      "capacity_comfortable": 100,
+      "capacity_basis": "venue_claim",
+      "screen_status": "unknown",
+      "wifi_status": "unknown",
+      "catering_policy": "outside_allowed",
+      "recording_suitability": "unknown",
+      "estimated_cost_usd": 432.0,
+      "cost_basis": "estimated_from_rate",
+      "cost_local_amount": 432.0,
+      "cost_local_currency": "USD",
+      "hourly_rate_usd": 54.0,
+      "estimated_hours": 8,
+      "rate_estimate_note": "Printed hourly rate $54/hour x 8 hours for the 09:00-17:00 fallback window; the inventory PDF prices this room hourly and prints no day rate.",
+      "hourly_rate_local": 54.0,
+      "rate_currency": "USD",
+      "booking_url": "https://denvergov.org/Government/Agencies-Departments-Offices/Agencies-Departments-Offices-Directory/Parks-Recreation/Recreation-Centers-Pools/Activities/Recreation-Center-Rentals/Recreation-Center-Room-Rentals",
+      "cost_rate_unit": "hour",
+      "opening_hours": "Monday - Thursday 6:00 a.m. - 8:30 p.m.; Friday 6:00 a.m. - 7:00 p.m.; Saturday 9:00 a.m. - 4:00 p.m.; Sunday 9:00 a.m. - 2:00 p.m.",
+      "closing_time": "20:30",
+      "max_booking_hours": null,
+      "event_window_status": "allows_to_5",
+      "event_window_evidence": {
+        "url": "https://denvergov.org/Government/Agencies-Departments-Offices/Agencies-Departments-Offices-Directory/Parks-Recreation/Recreation-Centers-Pools/Recreation-Centers/Scheitler-Recreation-Center",
+        "title": "Scheitler - City and County of Denver (fetched 2026-12-02)",
+        "accessed_on": "2026-12-02",
+        "claim": "The centre page prints its hours as: Monday - Thursday 6:00 a.m. - 8:30 p.m.; Friday 6:00 a.m. - 7:00 p.m.; Saturday 9:00 a.m. - 4:00 p.m.; Sunday 9:00 a.m. - 2:00 p.m.."
+      },
+      "latitude": 39.780266016781,
+      "longitude": -105.051202623653,
+      "verification_question_kinds": [
+        "availability",
+        "screen",
+        "wifi",
+        "final_quote"
+      ],
+      "verification_questions": [
+        "Confirm that Ballroom at Scheitler can be booked for a 09:00-17:00 Saturday or weekday block in 2027: the room is priced hourly ($54) and the centre's printed hours are 'Monday - Thursday 6:00 a.m. - 8:30 p.m.; Friday 6:00 a.m. - 7:00 p.m.; Saturday 9:00 a.m. - 4:00 p.m.; Sunday 9:00 a.m. - 2:00 p.m.'.",
+        "Confirm whether the room has a projector or screen and Wi-Fi for a 50-person talk; the rentals page says projectors, sound systems and microphones 'may be available upon request' and prints no Wi-Fi statement.",
+        "Confirm whether Wi-Fi is available to attendees in Scheitler Recreation Center - Ballroom; the captured page prints no Wi-Fi statement.",
+        "Confirm the all-in 2027 cost for Scheitler Recreation Center - Ballroom; the rate used here is a printed rate, not a written quote, and tax, staff and cleaning are not stated."
+      ],
+      "source_url": "https://denvergov.org/Government/Agencies-Departments-Offices/Agencies-Departments-Offices-Directory/Parks-Recreation/Recreation-Centers-Pools/Activities/Recreation-Center-Rentals/Recreation-Center-Room-Rentals",
+      "source_title": "Recreation Center Room Rentals - City and County of Denver (fetched 2026-12-02)",
+      "evidence": {
+        "observed_facts": "Recreation Center Room Inventory (PDF, dated 1.29.26) row 'Scheitler Ballroom': hourly rate $54, max capacity 100. Frequently Asked Questions: 'What is the alcohol and smoking policy? Alcoholic beverages, smoking, and the use of smoking devices are prohibited.' 'What about catering? You may use any catering service you choose. Catering must remain within your rented space, and use of kitchens must be agreed upon prior to your arrival.' 'What type of equipment is available? Additional equipment such as projectors, sound systems, and microphones may be available upon request.' Scheitler hours printed on the centre page: Monday - Thursday 6:00 a.m. - 8:30 p.m.; Friday 6:00 a.m. - 7:00 p.m.; Saturday 9:00 a.m. - 4:00 p.m.; Sunday 9:00 a.m. - 2:00 p.m.. Address: 5031 W. 46th Ave., Denver, CO 80212. No station or stop is printed on either captured page; the nearest stop is unknown, not inferred. Question for the venue: which RTD stop or station is nearest, and how far on foot?",
+        "inference": "A municipally priced room with tables and chairs included and a published hourly rate; the printed centre hours, not the price, decide whether a 09:00 start or a 17:00 finish is possible.",
+        "geo": "https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?address=5031+W+46th+Ave%2C+Denver%2C+CO+80212&benchmark=Public_AR_Current&format=json",
+        "decision_checks": {
+          "catering": {
+            "state": "outside_allowed",
+            "basis": "Rentals FAQ: 'You may use any catering service you choose. Catering must remain within your rented space, and use of kitchens must be agreed upon prior to your arrival.'"
+          },
+          "food_delivery": {
+            "state": "unknown",
+            "basis": "No captured Denver Parks page states whether a caterer may deliver food to the room; the FAQ addresses caterers generally, not delivery."
+          },
+          "alcohol": {
+            "state": "no",
+            "basis": "Rentals FAQ: 'Alcoholic beverages, smoking, and the use of smoking devices are prohibited.'"
+          }
+        },
+        "transit": "unknown — the captured page prints the street address but no station or stop; the nearest stop is unknown, not inferred. Gap declared in evidence_summary.md §8 and source_uncertainty_notes.md.",
+        "access": "unknown — the captured room-inventory PDF and centre page print no accessibility statement; the site footer's 'Accessibility' link is a website statement, not a room statement. Gap declared in evidence_summary.md §8 and source_uncertainty_notes.md."
+      },
+      "city_slug": "denver-co-us",
+      "accessed_on": "2026-12-02",
+      "needs_human_verify": true,
+      "venue_tier": "shortlist_ready",
+      "tier_reasons": [],
+      "venue_flags": [
+        "screen_unknown",
+        "wifi_unknown",
+        "availability_unconfirmed",
+        "final_quote_required"
+      ],
+      "score": 0.7827,
+      "score_breakdown": {
+        "budget_efficiency": {
+          "factor": 0.9136,
+          "weight": 0.2,
+          "contribution": 0.1827
+        },
+        "capacity_fit": {
+          "factor": 1.0,
+          "weight": 0.2,
+          "contribution": 0.2
+        },
+        "catering_flexibility": {
+          "factor": 1.0,
+          "weight": 0.15,
+          "contribution": 0.15
+        },
+        "recording_suitability": {
+          "factor": 0.0,
+          "weight": 0.15,
+          "contribution": 0.0
+        },
+        "booking_path": {
+          "factor": 1.0,
+          "weight": 0.1,
+          "contribution": 0.1
+        },
+        "evidence_freshness": {
+          "factor": 1.0,
+          "weight": 0.1,
+          "contribution": 0.1
+        },
+        "technical_readiness": {
+          "factor": 0.0,
+          "weight": 0.05,
+          "contribution": 0.0
+        },
+        "event_window_fit": {
+          "factor": 1.0,
+          "weight": 0.05,
+          "contribution": 0.05
+        },
+        "total": 0.7827
+      }
+    },
+    {
+      "name": "Highland Recreation Center - Ballroom",
+      "address": "2880 Osceola St, Denver, CO 80212",
+      "capacity_comfortable": 95,
+      "capacity_basis": "venue_claim",
+      "screen_status": "unknown",
+      "wifi_status": "unknown",
+      "catering_policy": "outside_allowed",
+      "recording_suitability": "unknown",
+      "estimated_cost_usd": 432.0,
+      "cost_basis": "estimated_from_rate",
+      "cost_local_amount": 432.0,
+      "cost_local_currency": "USD",
+      "hourly_rate_usd": 54.0,
+      "estimated_hours": 8,
+      "rate_estimate_note": "Printed hourly rate $54/hour x 8 hours for the 09:00-17:00 fallback window; the inventory PDF prices this room hourly and prints no day rate.",
+      "hourly_rate_local": 54.0,
+      "rate_currency": "USD",
+      "booking_url": "https://denvergov.org/Government/Agencies-Departments-Offices/Agencies-Departments-Offices-Directory/Parks-Recreation/Recreation-Centers-Pools/Activities/Recreation-Center-Rentals/Recreation-Center-Room-Rentals",
+      "cost_rate_unit": "hour",
+      "opening_hours": "Monday - Friday 8:00 a.m. - 4:00 p.m.; Saturday - Sunday closed",
+      "closing_time": "16:00",
+      "max_booking_hours": null,
+      "event_window_status": "cannot_to_5",
+      "event_window_evidence": {
+        "url": "https://denvergov.org/Government/Agencies-Departments-Offices/Agencies-Departments-Offices-Directory/Parks-Recreation/Recreation-Centers-Pools/Recreation-Centers/Highland-Recreation-Center",
+        "title": "Highland - City and County of Denver (fetched 2026-12-02)",
+        "accessed_on": "2026-12-02",
+        "claim": "The centre page prints its hours as: Monday - Friday 8:00 a.m. - 4:00 p.m.; Saturday - Sunday closed."
+      },
+      "latitude": 39.758405123442,
+      "longitude": -105.038062471205,
+      "verification_question_kinds": [
+        "availability",
+        "screen",
+        "wifi",
+        "final_quote"
+      ],
+      "verification_questions": [
+        "Confirm that Ballroom at Highland can be booked for a 09:00-17:00 Saturday or weekday block in 2027: the room is priced hourly ($54) and the centre's printed hours are 'Monday - Friday 8:00 a.m. - 4:00 p.m.; Saturday - Sunday closed'.",
+        "Confirm whether the room has a projector or screen and Wi-Fi for a 50-person talk; the rentals page says projectors, sound systems and microphones 'may be available upon request' and prints no Wi-Fi statement.",
+        "Confirm whether Wi-Fi is available to attendees in Highland Recreation Center - Ballroom; the captured page prints no Wi-Fi statement.",
+        "Confirm the all-in 2027 cost for Highland Recreation Center - Ballroom; the rate used here is a printed rate, not a written quote, and tax, staff and cleaning are not stated."
+      ],
+      "source_url": "https://denvergov.org/Government/Agencies-Departments-Offices/Agencies-Departments-Offices-Directory/Parks-Recreation/Recreation-Centers-Pools/Activities/Recreation-Center-Rentals/Recreation-Center-Room-Rentals",
+      "source_title": "Recreation Center Room Rentals - City and County of Denver (fetched 2026-12-02)",
+      "evidence": {
+        "observed_facts": "Recreation Center Room Inventory (PDF, dated 1.29.26) row 'Highland Ballroom': hourly rate $54, max capacity 95. Frequently Asked Questions: 'What is the alcohol and smoking policy? Alcoholic beverages, smoking, and the use of smoking devices are prohibited.' 'What about catering? You may use any catering service you choose. Catering must remain within your rented space, and use of kitchens must be agreed upon prior to your arrival.' 'What type of equipment is available? Additional equipment such as projectors, sound systems, and microphones may be available upon request.' Highland hours printed on the centre page: Monday - Friday 8:00 a.m. - 4:00 p.m.; Saturday - Sunday closed. Address: 2880 Osceola St, Denver, CO 80212. No station or stop is printed on either captured page; the nearest stop is unknown, not inferred. This is the largest room in the LoHi/Highland cluster, but the centre prints weekday hours only and is closed at weekends. Question for the venue: which RTD stop or station is nearest, and how far on foot?",
+        "inference": "A municipally priced room with tables and chairs included and a published hourly rate; the printed centre hours, not the price, decide whether a 09:00 start or a 17:00 finish is possible.",
+        "geo": "https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?address=2880+Osceola+St%2C+Denver%2C+CO+80212&benchmark=Public_AR_Current&format=json",
+        "decision_checks": {
+          "catering": {
+            "state": "outside_allowed",
+            "basis": "Rentals FAQ: 'You may use any catering service you choose. Catering must remain within your rented space, and use of kitchens must be agreed upon prior to your arrival.'"
+          },
+          "food_delivery": {
+            "state": "unknown",
+            "basis": "No captured Denver Parks page states whether a caterer may deliver food to the room; the FAQ addresses caterers generally, not delivery."
+          },
+          "alcohol": {
+            "state": "no",
+            "basis": "Rentals FAQ: 'Alcoholic beverages, smoking, and the use of smoking devices are prohibited.'"
+          }
+        },
+        "transit": "unknown — the captured page prints the street address but no station or stop; the nearest stop is unknown, not inferred. Gap declared in evidence_summary.md §8 and source_uncertainty_notes.md.",
+        "access": "unknown — the captured room-inventory PDF and centre page print no accessibility statement; the site footer's 'Accessibility' link is a website statement, not a room statement. Gap declared in evidence_summary.md §8 and source_uncertainty_notes.md."
+      },
+      "city_slug": "denver-co-us",
+      "accessed_on": "2026-12-02",
+      "needs_human_verify": true,
+      "venue_tier": "shortlist_ready",
+      "tier_reasons": [],
+      "venue_flags": [
+        "screen_unknown",
+        "wifi_unknown",
+        "availability_unconfirmed",
+        "final_quote_required",
+        "duration_window_not_supported"
+      ],
+      "score": 0.7327,
+      "score_breakdown": {
+        "budget_efficiency": {
+          "factor": 0.9136,
+          "weight": 0.2,
+          "contribution": 0.1827
+        },
+        "capacity_fit": {
+          "factor": 1.0,
+          "weight": 0.2,
+          "contribution": 0.2
+        },
+        "catering_flexibility": {
+          "factor": 1.0,
+          "weight": 0.15,
+          "contribution": 0.15
+        },
+        "recording_suitability": {
+          "factor": 0.0,
+          "weight": 0.15,
+          "contribution": 0.0
+        },
+        "booking_path": {
+          "factor": 1.0,
+          "weight": 0.1,
+          "contribution": 0.1
+        },
+        "evidence_freshness": {
+          "factor": 1.0,
+          "weight": 0.1,
+          "contribution": 0.1
+        },
+        "technical_readiness": {
+          "factor": 0.0,
+          "weight": 0.05,
+          "contribution": 0.0
+        },
+        "event_window_fit": {
+          "factor": 0.0,
+          "weight": 0.05,
+          "contribution": 0.0
+        },
+        "total": 0.7327
+      }
+    },
+    {
+      "name": "La Alma Recreation Center - Multi-Purpose Room",
+      "address": "1325 W 11th Ave, Denver, CO 80204",
+      "capacity_comfortable": 75,
+      "capacity_basis": "venue_claim",
+      "screen_status": "unknown",
+      "wifi_status": "unknown",
+      "catering_policy": "outside_allowed",
+      "recording_suitability": "unknown",
+      "estimated_cost_usd": 432.0,
+      "cost_basis": "estimated_from_rate",
+      "cost_local_amount": 432.0,
+      "cost_local_currency": "USD",
+      "hourly_rate_usd": 54.0,
+      "estimated_hours": 8,
+      "rate_estimate_note": "Printed hourly rate $54/hour x 8 hours for the 09:00-17:00 fallback window; the inventory PDF prices this room hourly and prints no day rate.",
+      "hourly_rate_local": 54.0,
+      "rate_currency": "USD",
+      "booking_url": "https://denvergov.org/Government/Agencies-Departments-Offices/Agencies-Departments-Offices-Directory/Parks-Recreation/Recreation-Centers-Pools/Activities/Recreation-Center-Rentals/Recreation-Center-Room-Rentals",
+      "cost_rate_unit": "hour",
+      "opening_hours": "Monday - Thursday 10:00 a.m. - 8:00 p.m.; Friday 10:00 a.m. - 6:00 p.m.; Saturday 10:00 a.m. - 2:00 p.m.; Sunday closed",
+      "closing_time": "20:00",
+      "max_booking_hours": null,
+      "event_window_status": "cannot_to_5",
+      "event_window_evidence": {
+        "url": "https://denvergov.org/Government/Agencies-Departments-Offices/Agencies-Departments-Offices-Directory/Parks-Recreation/Recreation-Centers-Pools/Recreation-Centers/La-Alma-Recreation-Center",
+        "title": "La Alma - City and County of Denver (fetched 2026-12-02)",
+        "accessed_on": "2026-12-02",
+        "claim": "The centre page prints its hours as: Monday - Thursday 10:00 a.m. - 8:00 p.m.; Friday 10:00 a.m. - 6:00 p.m.; Saturday 10:00 a.m. - 2:00 p.m.; Sunday closed."
+      },
+      "latitude": 39.733755668167,
+      "longitude": -105.004404968732,
+      "verification_question_kinds": [
+        "availability",
+        "screen",
+        "wifi",
+        "final_quote"
+      ],
+      "verification_questions": [
+        "Confirm that Multi-Purpose at La Alma can be booked for a 09:00-17:00 Saturday or weekday block in 2027: the room is priced hourly ($54) and the centre's printed hours are 'Monday - Thursday 10:00 a.m. - 8:00 p.m.; Friday 10:00 a.m. - 6:00 p.m.; Saturday 10:00 a.m. - 2:00 p.m.; Sunday closed'.",
+        "Confirm whether the room has a projector or screen and Wi-Fi for a 50-person talk; the rentals page says projectors, sound systems and microphones 'may be available upon request' and prints no Wi-Fi statement.",
+        "Confirm whether Wi-Fi is available to attendees in La Alma Recreation Center - Multi-Purpose Room; the captured page prints no Wi-Fi statement.",
+        "Confirm the all-in 2027 cost for La Alma Recreation Center - Multi-Purpose Room; the rate used here is a printed rate, not a written quote, and tax, staff and cleaning are not stated."
+      ],
+      "source_url": "https://denvergov.org/Government/Agencies-Departments-Offices/Agencies-Departments-Offices-Directory/Parks-Recreation/Recreation-Centers-Pools/Activities/Recreation-Center-Rentals/Recreation-Center-Room-Rentals",
+      "source_title": "Recreation Center Room Rentals - City and County of Denver (fetched 2026-12-02)",
+      "evidence": {
+        "observed_facts": "Recreation Center Room Inventory (PDF, dated 1.29.26) row 'La Alma Multi-Purpose': hourly rate $54, max capacity 75. Frequently Asked Questions: 'What is the alcohol and smoking policy? Alcoholic beverages, smoking, and the use of smoking devices are prohibited.' 'What about catering? You may use any catering service you choose. Catering must remain within your rented space, and use of kitchens must be agreed upon prior to your arrival.' 'What type of equipment is available? Additional equipment such as projectors, sound systems, and microphones may be available upon request.' La Alma hours printed on the centre page: Monday - Thursday 10:00 a.m. - 8:00 p.m.; Friday 10:00 a.m. - 6:00 p.m.; Saturday 10:00 a.m. - 2:00 p.m.; Sunday closed. Address: 1325 W 11th Ave, Denver, CO 80204. No station or stop is printed on either captured page; the nearest stop is unknown, not inferred. Question for the venue: which RTD stop or station is nearest, and how far on foot?",
+        "inference": "A municipally priced room with tables and chairs included and a published hourly rate; the printed centre hours, not the price, decide whether a 09:00 start or a 17:00 finish is possible.",
+        "geo": "https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?address=1325+W+11th+Ave%2C+Denver%2C+CO+80204&benchmark=Public_AR_Current&format=json",
+        "decision_checks": {
+          "catering": {
+            "state": "outside_allowed",
+            "basis": "Rentals FAQ: 'You may use any catering service you choose. Catering must remain within your rented space, and use of kitchens must be agreed upon prior to your arrival.'"
+          },
+          "food_delivery": {
+            "state": "unknown",
+            "basis": "No captured Denver Parks page states whether a caterer may deliver food to the room; the FAQ addresses caterers generally, not delivery."
+          },
+          "alcohol": {
+            "state": "no",
+            "basis": "Rentals FAQ: 'Alcoholic beverages, smoking, and the use of smoking devices are prohibited.'"
+          }
+        },
+        "transit": "unknown — the captured page prints the street address but no station or stop; the nearest stop is unknown, not inferred. Gap declared in evidence_summary.md §8 and source_uncertainty_notes.md.",
+        "access": "unknown — the captured room-inventory PDF and centre page print no accessibility statement; the site footer's 'Accessibility' link is a website statement, not a room statement. Gap declared in evidence_summary.md §8 and source_uncertainty_notes.md."
+      },
+      "city_slug": "denver-co-us",
+      "accessed_on": "2026-12-02",
+      "needs_human_verify": true,
+      "venue_tier": "shortlist_ready",
+      "tier_reasons": [],
+      "venue_flags": [
+        "screen_unknown",
+        "wifi_unknown",
+        "availability_unconfirmed",
+        "final_quote_required",
+        "duration_window_not_supported"
+      ],
+      "score": 0.7327,
+      "score_breakdown": {
+        "budget_efficiency": {
+          "factor": 0.9136,
+          "weight": 0.2,
+          "contribution": 0.1827
+        },
+        "capacity_fit": {
+          "factor": 1.0,
+          "weight": 0.2,
+          "contribution": 0.2
+        },
+        "catering_flexibility": {
+          "factor": 1.0,
+          "weight": 0.15,
+          "contribution": 0.15
+        },
+        "recording_suitability": {
+          "factor": 0.0,
+          "weight": 0.15,
+          "contribution": 0.0
+        },
+        "booking_path": {
+          "factor": 1.0,
+          "weight": 0.1,
+          "contribution": 0.1
+        },
+        "evidence_freshness": {
+          "factor": 1.0,
+          "weight": 0.1,
+          "contribution": 0.1
+        },
+        "technical_readiness": {
+          "factor": 0.0,
+          "weight": 0.05,
+          "contribution": 0.0
+        },
+        "event_window_fit": {
+          "factor": 0.0,
+          "weight": 0.05,
+          "contribution": 0.0
+        },
+        "total": 0.7327
+      }
+    },
+    {
+      "name": "Barnum Recreation Center - Ballroom",
+      "address": "360 Hooker St., Denver, CO 80219",
+      "capacity_comfortable": 75,
+      "capacity_basis": "venue_claim",
+      "screen_status": "unknown",
+      "wifi_status": "unknown",
+      "catering_policy": "outside_allowed",
+      "recording_suitability": "unknown",
+      "estimated_cost_usd": 648.0,
+      "cost_basis": "estimated_from_rate",
+      "cost_local_amount": 648.0,
+      "cost_local_currency": "USD",
+      "hourly_rate_usd": 81.0,
+      "estimated_hours": 8,
+      "rate_estimate_note": "Printed hourly rate $81/hour x 8 hours for the 09:00-17:00 fallback window; the inventory PDF prices this room hourly and prints no day rate.",
+      "hourly_rate_local": 81.0,
+      "rate_currency": "USD",
+      "booking_url": "https://denvergov.org/Government/Agencies-Departments-Offices/Agencies-Departments-Offices-Directory/Parks-Recreation/Recreation-Centers-Pools/Activities/Recreation-Center-Rentals/Recreation-Center-Room-Rentals",
+      "cost_rate_unit": "hour",
+      "opening_hours": "Monday - Thursday 10:00 a.m. - 8:00 p.m.; Friday 10:00 a.m. - 7:00 p.m.; Saturday 10:00 a.m. - 2:00 p.m.; Sunday closed",
+      "closing_time": "20:00",
+      "max_booking_hours": null,
+      "event_window_status": "cannot_to_5",
+      "event_window_evidence": {
+        "url": "https://denvergov.org/Government/Agencies-Departments-Offices/Agencies-Departments-Offices-Directory/Parks-Recreation/Recreation-Centers-Pools/Recreation-Centers/Barnum-Recreation-Center",
+        "title": "Barnum - City and County of Denver (fetched 2026-12-02)",
+        "accessed_on": "2026-12-02",
+        "claim": "The centre page prints its hours as: Monday - Thursday 10:00 a.m. - 8:00 p.m.; Friday 10:00 a.m. - 7:00 p.m.; Saturday 10:00 a.m. - 2:00 p.m.; Sunday closed."
+      },
+      "latitude": 39.72232215412,
+      "longitude": -105.028728931633,
+      "verification_question_kinds": [
+        "availability",
+        "screen",
+        "wifi",
+        "final_quote"
+      ],
+      "verification_questions": [
+        "Confirm that Ballroom at Barnum can be booked for a 09:00-17:00 Saturday or weekday block in 2027: the room is priced hourly ($81) and the centre's printed hours are 'Monday - Thursday 10:00 a.m. - 8:00 p.m.; Friday 10:00 a.m. - 7:00 p.m.; Saturday 10:00 a.m. - 2:00 p.m.; Sunday closed'.",
+        "Confirm whether the room has a projector or screen and Wi-Fi for a 50-person talk; the rentals page says projectors, sound systems and microphones 'may be available upon request' and prints no Wi-Fi statement.",
+        "Confirm whether Wi-Fi is available to attendees in Barnum Recreation Center - Ballroom; the captured page prints no Wi-Fi statement.",
+        "Confirm the all-in 2027 cost for Barnum Recreation Center - Ballroom; the rate used here is a printed rate, not a written quote, and tax, staff and cleaning are not stated."
+      ],
+      "source_url": "https://denvergov.org/Government/Agencies-Departments-Offices/Agencies-Departments-Offices-Directory/Parks-Recreation/Recreation-Centers-Pools/Activities/Recreation-Center-Rentals/Recreation-Center-Room-Rentals",
+      "source_title": "Recreation Center Room Rentals - City and County of Denver (fetched 2026-12-02)",
+      "evidence": {
+        "observed_facts": "Recreation Center Room Inventory (PDF, dated 1.29.26) row 'Barnum Ballroom': hourly rate $81, max capacity 75. Frequently Asked Questions: 'What is the alcohol and smoking policy? Alcoholic beverages, smoking, and the use of smoking devices are prohibited.' 'What about catering? You may use any catering service you choose. Catering must remain within your rented space, and use of kitchens must be agreed upon prior to your arrival.' 'What type of equipment is available? Additional equipment such as projectors, sound systems, and microphones may be available upon request.' Barnum hours printed on the centre page: Monday - Thursday 10:00 a.m. - 8:00 p.m.; Friday 10:00 a.m. - 7:00 p.m.; Saturday 10:00 a.m. - 2:00 p.m.; Sunday closed. Address: 360 Hooker St., Denver, CO 80219. No station or stop is printed on either captured page; the nearest stop is unknown, not inferred. The inventory PDF prices Barnum 'Ballroom' at $81/hour with capacity 75. Question for the venue: which RTD stop or station is nearest, and how far on foot?",
+        "inference": "A municipally priced room with tables and chairs included and a published hourly rate; the printed centre hours, not the price, decide whether a 09:00 start or a 17:00 finish is possible.",
+        "geo": "https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?address=360+Hooker+St%2C+Denver%2C+CO+80219&benchmark=Public_AR_Current&format=json",
+        "decision_checks": {
+          "catering": {
+            "state": "outside_allowed",
+            "basis": "Rentals FAQ: 'You may use any catering service you choose. Catering must remain within your rented space, and use of kitchens must be agreed upon prior to your arrival.'"
+          },
+          "food_delivery": {
+            "state": "unknown",
+            "basis": "No captured Denver Parks page states whether a caterer may deliver food to the room; the FAQ addresses caterers generally, not delivery."
+          },
+          "alcohol": {
+            "state": "no",
+            "basis": "Rentals FAQ: 'Alcoholic beverages, smoking, and the use of smoking devices are prohibited.'"
+          }
+        },
+        "transit": "unknown — the captured page prints the street address but no station or stop; the nearest stop is unknown, not inferred. Gap declared in evidence_summary.md §8 and source_uncertainty_notes.md.",
+        "access": "unknown — the captured room-inventory PDF and centre page print no accessibility statement; the site footer's 'Accessibility' link is a website statement, not a room statement. Gap declared in evidence_summary.md §8 and source_uncertainty_notes.md."
+      },
+      "city_slug": "denver-co-us",
+      "accessed_on": "2026-12-02",
+      "needs_human_verify": true,
+      "venue_tier": "shortlist_ready",
+      "tier_reasons": [],
+      "venue_flags": [
+        "screen_unknown",
+        "wifi_unknown",
+        "availability_unconfirmed",
+        "final_quote_required",
+        "duration_window_not_supported"
+      ],
+      "score": 0.7241,
+      "score_breakdown": {
+        "budget_efficiency": {
+          "factor": 0.8704,
+          "weight": 0.2,
+          "contribution": 0.1741
+        },
+        "capacity_fit": {
+          "factor": 1.0,
+          "weight": 0.2,
+          "contribution": 0.2
+        },
+        "catering_flexibility": {
+          "factor": 1.0,
+          "weight": 0.15,
+          "contribution": 0.15
+        },
+        "recording_suitability": {
+          "factor": 0.0,
+          "weight": 0.15,
+          "contribution": 0.0
+        },
+        "booking_path": {
+          "factor": 1.0,
+          "weight": 0.1,
+          "contribution": 0.1
+        },
+        "evidence_freshness": {
+          "factor": 1.0,
+          "weight": 0.1,
+          "contribution": 0.1
+        },
+        "technical_readiness": {
+          "factor": 0.0,
+          "weight": 0.05,
+          "contribution": 0.0
+        },
+        "event_window_fit": {
+          "factor": 0.0,
+          "weight": 0.05,
+          "contribution": 0.0
+        },
+        "total": 0.7241
+      }
+    },
+    {
+      "name": "Platt Park Recreation Center - Ballroom",
+      "address": "1500 S. Grant St., Denver, CO 80210",
+      "capacity_comfortable": 70,
+      "capacity_basis": "venue_claim",
+      "screen_status": "unknown",
+      "wifi_status": "unknown",
+      "catering_policy": "outside_allowed",
+      "recording_suitability": "unknown",
+      "estimated_cost_usd": 648.0,
+      "cost_basis": "estimated_from_rate",
+      "cost_local_amount": 648.0,
+      "cost_local_currency": "USD",
+      "hourly_rate_usd": 81.0,
+      "estimated_hours": 8,
+      "rate_estimate_note": "Printed hourly rate $81/hour x 8 hours for the 09:00-17:00 fallback window; the inventory PDF prices this room hourly and prints no day rate.",
+      "hourly_rate_local": 81.0,
+      "rate_currency": "USD",
+      "booking_url": "https://denvergov.org/Government/Agencies-Departments-Offices/Agencies-Departments-Offices-Directory/Parks-Recreation/Recreation-Centers-Pools/Activities/Recreation-Center-Rentals/Recreation-Center-Room-Rentals",
+      "cost_rate_unit": "hour",
+      "opening_hours": "Monday - Friday 8:00 a.m. - 4:00 p.m.; Saturday - Sunday closed",
+      "closing_time": "16:00",
+      "max_booking_hours": null,
+      "event_window_status": "cannot_to_5",
+      "event_window_evidence": {
+        "url": "https://denvergov.org/Government/Agencies-Departments-Offices/Agencies-Departments-Offices-Directory/Parks-Recreation/Recreation-Centers-Pools/Recreation-Centers/Platt-Park-Recreation-Center",
+        "title": "Platt Park - City and County of Denver (fetched 2026-12-02)",
+        "accessed_on": "2026-12-02",
+        "claim": "The centre page prints its hours as: Monday - Friday 8:00 a.m. - 4:00 p.m.; Saturday - Sunday closed."
+      },
+      "latitude": 39.689349024022,
+      "longitude": -104.983903660897,
+      "verification_question_kinds": [
+        "availability",
+        "screen",
+        "wifi",
+        "final_quote"
+      ],
+      "verification_questions": [
+        "Confirm that Ballroom at Platt Park can be booked for a 09:00-17:00 Saturday or weekday block in 2027: the room is priced hourly ($81) and the centre's printed hours are 'Monday - Friday 8:00 a.m. - 4:00 p.m.; Saturday - Sunday closed'.",
+        "Confirm whether the room has a projector or screen and Wi-Fi for a 50-person talk; the rentals page says projectors, sound systems and microphones 'may be available upon request' and prints no Wi-Fi statement.",
+        "Confirm whether Wi-Fi is available to attendees in Platt Park Recreation Center - Ballroom; the captured page prints no Wi-Fi statement.",
+        "Confirm the all-in 2027 cost for Platt Park Recreation Center - Ballroom; the rate used here is a printed rate, not a written quote, and tax, staff and cleaning are not stated."
+      ],
+      "source_url": "https://denvergov.org/Government/Agencies-Departments-Offices/Agencies-Departments-Offices-Directory/Parks-Recreation/Recreation-Centers-Pools/Activities/Recreation-Center-Rentals/Recreation-Center-Room-Rentals",
+      "source_title": "Recreation Center Room Rentals - City and County of Denver (fetched 2026-12-02)",
+      "evidence": {
+        "observed_facts": "Recreation Center Room Inventory (PDF, dated 1.29.26) row 'Platt Park Ballroom': hourly rate $81, max capacity 70. Frequently Asked Questions: 'What is the alcohol and smoking policy? Alcoholic beverages, smoking, and the use of smoking devices are prohibited.' 'What about catering? You may use any catering service you choose. Catering must remain within your rented space, and use of kitchens must be agreed upon prior to your arrival.' 'What type of equipment is available? Additional equipment such as projectors, sound systems, and microphones may be available upon request.' Platt Park hours printed on the centre page: Monday - Friday 8:00 a.m. - 4:00 p.m.; Saturday - Sunday closed. Address: 1500 S. Grant St., Denver, CO 80210. No station or stop is printed on either captured page; the nearest stop is unknown, not inferred. Question for the venue: which RTD stop or station is nearest, and how far on foot?",
+        "inference": "A municipally priced room with tables and chairs included and a published hourly rate; the printed centre hours, not the price, decide whether a 09:00 start or a 17:00 finish is possible.",
+        "geo": "https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?address=1500+S+Grant+St%2C+Denver%2C+CO+80210&benchmark=Public_AR_Current&format=json",
+        "decision_checks": {
+          "catering": {
+            "state": "outside_allowed",
+            "basis": "Rentals FAQ: 'You may use any catering service you choose. Catering must remain within your rented space, and use of kitchens must be agreed upon prior to your arrival.'"
+          },
+          "food_delivery": {
+            "state": "unknown",
+            "basis": "No captured Denver Parks page states whether a caterer may deliver food to the room; the FAQ addresses caterers generally, not delivery."
+          },
+          "alcohol": {
+            "state": "no",
+            "basis": "Rentals FAQ: 'Alcoholic beverages, smoking, and the use of smoking devices are prohibited.'"
+          }
+        },
+        "transit": "unknown — the captured page prints the street address but no station or stop; the nearest stop is unknown, not inferred. Gap declared in evidence_summary.md §8 and source_uncertainty_notes.md.",
+        "access": "unknown — the captured room-inventory PDF and centre page print no accessibility statement; the site footer's 'Accessibility' link is a website statement, not a room statement. Gap declared in evidence_summary.md §8 and source_uncertainty_notes.md."
+      },
+      "city_slug": "denver-co-us",
+      "accessed_on": "2026-12-02",
+      "needs_human_verify": true,
+      "venue_tier": "shortlist_ready",
+      "tier_reasons": [],
+      "venue_flags": [
+        "screen_unknown",
+        "wifi_unknown",
+        "availability_unconfirmed",
+        "final_quote_required",
+        "duration_window_not_supported"
+      ],
+      "score": 0.7241,
+      "score_breakdown": {
+        "budget_efficiency": {
+          "factor": 0.8704,
+          "weight": 0.2,
+          "contribution": 0.1741
+        },
+        "capacity_fit": {
+          "factor": 1.0,
+          "weight": 0.2,
+          "contribution": 0.2
+        },
+        "catering_flexibility": {
+          "factor": 1.0,
+          "weight": 0.15,
+          "contribution": 0.15
+        },
+        "recording_suitability": {
+          "factor": 0.0,
+          "weight": 0.15,
+          "contribution": 0.0
+        },
+        "booking_path": {
+          "factor": 1.0,
+          "weight": 0.1,
+          "contribution": 0.1
+        },
+        "evidence_freshness": {
+          "factor": 1.0,
+          "weight": 0.1,
+          "contribution": 0.1
+        },
+        "technical_readiness": {
+          "factor": 0.0,
+          "weight": 0.05,
+          "contribution": 0.0
+        },
+        "event_window_fit": {
+          "factor": 0.0,
+          "weight": 0.05,
+          "contribution": 0.0
+        },
+        "total": 0.7241
+      }
+    },
+    {
+      "name": "Denver Public Library - Central Library Park View",
+      "address": "10 W 14th Ave Pkwy, Denver, CO 80204",
+      "capacity_comfortable": 100,
+      "capacity_basis": "venue_claim",
+      "screen_status": "confirmed",
+      "wifi_status": "unknown",
+      "catering_policy": "outside_allowed",
+      "recording_suitability": "unknown",
+      "estimated_cost_usd": null,
+      "cost_basis": "unknown",
+      "cost_local_amount": null,
+      "cost_local_currency": null,
+      "hourly_rate_usd": null,
+      "estimated_hours": null,
+      "rate_estimate_note": null,
+      "hourly_rate_local": null,
+      "rate_currency": null,
+      "booking_url": "https://www.denverlibrary.org/meeting-spaces",
+      "cost_rate_unit": "unknown",
+      "opening_hours": "Flexible - available upon request, based on room and event schedule",
+      "closing_time": null,
+      "max_booking_hours": null,
+      "event_window_status": "unknown",
+      "event_window_evidence": null,
+      "latitude": 39.738381884462,
+      "longitude": -104.987625234247,
+      "verification_question_kinds": [
+        "availability",
+        "cost_unknown",
+        "wifi",
+        "event_window"
+      ],
+      "verification_questions": [
+        "Confirm what 'Flexible - available upon request' means in practice: the guide prints no clock interval, so a 09:00-21:00 day cannot be shown to fit.",
+        "Confirm the rental fee; the guide prints none.",
+        "Confirm whether Wi-Fi is available to attendees in Denver Public Library - Central Library Park View; the captured page prints no Wi-Fi statement.",
+        "Confirm the hire window for Denver Public Library - Central Library Park View; the captured page prints no clock interval, so a 09:00-21:00 day cannot be shown to fit."
+      ],
+      "source_url": "https://www.denverlibrary.org/sites/dplorg/files/Accessible%20PDFs/Event%20Rental/Accessible_DPL_Event%20Rental%20Guide%202026.pdf",
+      "source_title": "Denver Public Library Central Library Event Rental Guide 2026 (fetched 2026-12-02)",
+      "evidence": {
+        "observed_facts": "Event Rental Guide 2026, Park View: '3,750' square feet, 'Auditorium capacity: 360', 'Banquet capacity: 192' and 'Classroom capacity: 100'. AV lists 'Epson Pro L30002UNL Laser WUXGA 3LCD Projector', 'JBL 15 Speaker Array' and '4 channel Shure wireless mic system'. The guide says the space 'has a private event entrance, allowing the space to be used outside of Central's operating hours.' Its hours line reads 'Flexible - available upon request, based on room and event schedule'. The fee line reads 'Rental Fee: Fill out inquiry form'. Address: 10 W 14th Ave Pkwy, Denver, CO 80204. No station or stop is printed; the nearest stop is unknown, not inferred. Question for the venue: which RTD stop or station is nearest, and how far on foot?",
+        "inference": "A civic library room with a confirmed screen and projector, but the rental fee is by inquiry and the printed hours decide whether the brief's window fits.",
+        "geo": "https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?address=10+W+14th+Ave+Pkwy%2C+Denver%2C+CO+80204&benchmark=Public_AR_Current&format=json",
+        "decision_checks": {
+          "catering": {
+            "state": "outside_allowed",
+            "basis": "The guide describes the Park View Kitchen as 'our cold-prep catering kitchen... ideal for staging, plating, and prep work to support your event', which implies a caterer brings food in."
+          },
+          "food_delivery": {
+            "state": "unknown",
+            "basis": "No captured DPL page states whether a caterer may deliver."
+          },
+          "alcohol": {
+            "state": "unknown",
+            "basis": "No captured DPL page states an alcohol rule; the meeting-spaces page lists an event manager contact only."
+          }
+        },
+        "transit": "unknown — the captured page prints the street address but no station or stop; the nearest stop is unknown, not inferred. Gap declared in evidence_summary.md §8 and source_uncertainty_notes.md.",
+        "access": "partial — the captured guide's 'Park View Inclusive Restrooms' entry prints 'dedicated, all-gender restrooms designed for comfort, privacy, and accessibility' and '2 accessible stalls'; that is a restroom statement, not a step-free-entry or lift statement, so venue access remains unproven. Gap declared in evidence_summary.md §8 and source_uncertainty_notes.md."
+      },
+      "city_slug": "denver-co-us",
+      "accessed_on": "2026-12-02",
+      "needs_human_verify": true,
+      "venue_tier": "shortlist_ready",
+      "tier_reasons": [],
+      "venue_flags": [
+        "cost_unknown",
+        "wifi_unknown",
+        "availability_unconfirmed",
+        "duration_unconfirmed"
+      ],
+      "score": 0.7,
+      "score_breakdown": {
+        "budget_efficiency": {
+          "factor": 0.5,
+          "weight": 0.2,
+          "contribution": 0.1
+        },
+        "capacity_fit": {
+          "factor": 1.0,
+          "weight": 0.2,
+          "contribution": 0.2
+        },
+        "catering_flexibility": {
+          "factor": 1.0,
+          "weight": 0.15,
+          "contribution": 0.15
+        },
+        "recording_suitability": {
+          "factor": 0.0,
+          "weight": 0.15,
+          "contribution": 0.0
+        },
+        "booking_path": {
+          "factor": 1.0,
+          "weight": 0.1,
+          "contribution": 0.1
+        },
+        "evidence_freshness": {
+          "factor": 1.0,
+          "weight": 0.1,
+          "contribution": 0.1
+        },
+        "technical_readiness": {
+          "factor": 0.5,
+          "weight": 0.05,
+          "contribution": 0.025
+        },
+        "event_window_fit": {
+          "factor": 0.5,
+          "weight": 0.05,
+          "contribution": 0.025
+        },
+        "total": 0.7
+      }
+    },
+    {
+      "name": "Denver Public Library - Central Library 7th Floor Training Room",
+      "address": "10 W 14th Ave Pkwy, Denver, CO 80204",
+      "capacity_comfortable": 90,
+      "capacity_basis": "venue_claim",
+      "screen_status": "confirmed",
+      "wifi_status": "unknown",
+      "catering_policy": "outside_allowed",
+      "recording_suitability": "unknown",
+      "estimated_cost_usd": null,
+      "cost_basis": "unknown",
+      "cost_local_amount": null,
+      "cost_local_currency": null,
+      "hourly_rate_usd": null,
+      "estimated_hours": null,
+      "rate_estimate_note": null,
+      "hourly_rate_local": null,
+      "rate_currency": null,
+      "booking_url": "https://www.denverlibrary.org/meeting-spaces",
+      "cost_rate_unit": "unknown",
+      "opening_hours": "Monday - Thursday 10am - 6pm; Friday 10am - 5pm; Saturday - Sunday 11am - 5pm",
+      "closing_time": "17:00",
+      "max_booking_hours": null,
+      "event_window_status": "cannot_to_5",
+      "event_window_evidence": {
+        "url": "https://www.denverlibrary.org/sites/dplorg/files/Accessible%20PDFs/Event%20Rental/Accessible_DPL_Event%20Rental%20Guide%202026.pdf",
+        "title": "Denver Public Library Central Library Event Rental Guide 2026 (fetched 2026-12-02)",
+        "accessed_on": "2026-12-02",
+        "claim": "The guide prints 'Hours available: Monday - Thursday 10am - 6pm; Friday 10am - 5pm; Saturday - Sunday 11am - 5pm'."
+      },
+      "latitude": 39.738381884462,
+      "longitude": -104.987625234247,
+      "verification_question_kinds": [
+        "cost_unknown",
+        "availability",
+        "wifi"
+      ],
+      "verification_questions": [
+        "Confirm the rental fee; the guide prints none.",
+        "Confirm the capacity basis for 50 people: the guide prints auditorium 90 and banquet 56.",
+        "Confirm Wi-Fi for attendees; the guide prints no Wi-Fi statement."
+      ],
+      "source_url": "https://www.denverlibrary.org/sites/dplorg/files/Accessible%20PDFs/Event%20Rental/Accessible_DPL_Event%20Rental%20Guide%202026.pdf",
+      "source_title": "Denver Public Library Central Library Event Rental Guide 2026 (fetched 2026-12-02)",
+      "evidence": {
+        "observed_facts": "Event Rental Guide 2026, 7th Floor Training Room: '1,350' square feet, 'Auditorium capacity: 90' and 'Banquet capacity: 56'. AV lists 'Ceiling mounted speakers', 'Shure handheld mics', 'Lapel mics', 'Drop-down screen' and 'Epson EB-L77OU/ 7.000 Lumen Projector'; the room also has a 'Kitchenette with sink'. The hours block prints 'Monday - Thursday 10am - 6pm', 'Friday 10am - 5pm' and 'Saturday - Sunday 11am - 5pm'. The fee line reads 'Rental Fee: Fill out inquiry form'. Address: 10 W 14th Ave Pkwy, Denver, CO 80204. No station or stop is printed; the nearest stop is unknown, not inferred. Question for the venue: which RTD stop or station is nearest, and how far on foot?",
+        "inference": "A civic library room with a confirmed screen and projector, but the rental fee is by inquiry and the printed hours decide whether the brief's window fits.",
+        "geo": "https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?address=10+W+14th+Ave+Pkwy%2C+Denver%2C+CO+80204&benchmark=Public_AR_Current&format=json",
+        "decision_checks": {
+          "catering": {
+            "state": "outside_allowed",
+            "basis": "The guide describes the Park View Kitchen as 'our cold-prep catering kitchen... ideal for staging, plating, and prep work to support your event', which implies a caterer brings food in."
+          },
+          "food_delivery": {
+            "state": "unknown",
+            "basis": "No captured DPL page states whether a caterer may deliver."
+          },
+          "alcohol": {
+            "state": "unknown",
+            "basis": "No captured DPL page states an alcohol rule; the meeting-spaces page lists an event manager contact only."
+          }
+        },
+        "transit": "unknown — the captured page prints the street address but no station or stop; the nearest stop is unknown, not inferred. Gap declared in evidence_summary.md §8 and source_uncertainty_notes.md.",
+        "access": "unknown — the captured Event Rental Guide 2026 prints no room-level accessibility statement (its 'accessible' matches describe the library's mission and, for Park View, its restrooms); step-free entry and lift access are not stated. Gap declared in evidence_summary.md §8 and source_uncertainty_notes.md."
+      },
+      "city_slug": "denver-co-us",
+      "accessed_on": "2026-12-02",
+      "needs_human_verify": true,
+      "venue_tier": "shortlist_ready",
+      "tier_reasons": [],
+      "venue_flags": [
+        "cost_unknown",
+        "wifi_unknown",
+        "availability_unconfirmed",
+        "duration_window_not_supported"
+      ],
+      "score": 0.675,
+      "score_breakdown": {
+        "budget_efficiency": {
+          "factor": 0.5,
+          "weight": 0.2,
+          "contribution": 0.1
+        },
+        "capacity_fit": {
+          "factor": 1.0,
+          "weight": 0.2,
+          "contribution": 0.2
+        },
+        "catering_flexibility": {
+          "factor": 1.0,
+          "weight": 0.15,
+          "contribution": 0.15
+        },
+        "recording_suitability": {
+          "factor": 0.0,
+          "weight": 0.15,
+          "contribution": 0.0
+        },
+        "booking_path": {
+          "factor": 1.0,
+          "weight": 0.1,
+          "contribution": 0.1
+        },
+        "evidence_freshness": {
+          "factor": 1.0,
+          "weight": 0.1,
+          "contribution": 0.1
+        },
+        "technical_readiness": {
+          "factor": 0.5,
+          "weight": 0.05,
+          "contribution": 0.025
+        },
+        "event_window_fit": {
+          "factor": 0.0,
+          "weight": 0.05,
+          "contribution": 0.0
+        },
+        "total": 0.675
+      }
+    },
+    {
+      "name": "Denver Public Library - Central Library Gates Meeting Room",
+      "address": "10 W 14th Ave Pkwy, Denver, CO 80204",
+      "capacity_comfortable": 50,
+      "capacity_basis": "venue_claim",
+      "screen_status": "confirmed",
+      "wifi_status": "unknown",
+      "catering_policy": "outside_allowed",
+      "recording_suitability": "unknown",
+      "estimated_cost_usd": null,
+      "cost_basis": "unknown",
+      "cost_local_amount": null,
+      "cost_local_currency": null,
+      "hourly_rate_usd": null,
+      "estimated_hours": null,
+      "rate_estimate_note": null,
+      "hourly_rate_local": null,
+      "rate_currency": null,
+      "booking_url": "https://www.denverlibrary.org/meeting-spaces",
+      "cost_rate_unit": "unknown",
+      "opening_hours": "Monday - Thursday 10am - 6pm; Friday 10am - 5pm; Saturday - Sunday 11am - 5pm",
+      "closing_time": "17:00",
+      "max_booking_hours": null,
+      "event_window_status": "cannot_to_5",
+      "event_window_evidence": {
+        "url": "https://www.denverlibrary.org/sites/dplorg/files/Accessible%20PDFs/Event%20Rental/Accessible_DPL_Event%20Rental%20Guide%202026.pdf",
+        "title": "Denver Public Library Central Library Event Rental Guide 2026 (fetched 2026-12-02)",
+        "accessed_on": "2026-12-02",
+        "claim": "The guide prints 'Hours available: Monday - Thursday 10am - 6pm; Friday 10am - 5pm; Saturday - Sunday 11am - 5pm'."
+      },
+      "latitude": 39.738381884462,
+      "longitude": -104.987625234247,
+      "verification_question_kinds": [
+        "cost_unknown",
+        "availability",
+        "wifi"
+      ],
+      "verification_questions": [
+        "Confirm the rental fee: the guide prints 'Rental Fee: Fill out inquiry form' and no price.",
+        "Confirm a 09:00 start is impossible on a weekend: the guide prints Saturday-Sunday 11am-5pm.",
+        "Confirm Wi-Fi for attendees; the guide prints no Wi-Fi statement."
+      ],
+      "source_url": "https://www.denverlibrary.org/sites/dplorg/files/Accessible%20PDFs/Event%20Rental/Accessible_DPL_Event%20Rental%20Guide%202026.pdf",
+      "source_title": "Denver Public Library Central Library Event Rental Guide 2026 (fetched 2026-12-02)",
+      "evidence": {
+        "observed_facts": "Event Rental Guide 2026, Gates Meeting Room: '870' square feet, 'Auditorium capacity: 50', 'U-shape capacity: 27' and 'Classroom capacity: 30'. AV lists 'Drop-down screen' and 'Hitachi Projector CP-WX8265FG/ 6,500 Lumens'; furniture lists '27 chairs' and '9 - 6 ft x 20 in flip top tables'. The hours block prints 'Monday - Thursday 10am - 6pm', 'Friday 10am - 5pm' and 'Saturday - Sunday 11am - 5pm'. The fee line reads 'Rental Fee: Fill out inquiry form'. Address: 10 W 14th Ave Pkwy, Denver, CO 80204. No station or stop is printed; the nearest stop is unknown, not inferred. Question for the venue: which RTD stop or station is nearest, and how far on foot?",
+        "inference": "A civic library room with a confirmed screen and projector, but the rental fee is by inquiry and the printed hours decide whether the brief's window fits.",
+        "geo": "https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?address=10+W+14th+Ave+Pkwy%2C+Denver%2C+CO+80204&benchmark=Public_AR_Current&format=json",
+        "decision_checks": {
+          "catering": {
+            "state": "outside_allowed",
+            "basis": "The guide describes the Park View Kitchen as 'our cold-prep catering kitchen... ideal for staging, plating, and prep work to support your event', which implies a caterer brings food in."
+          },
+          "food_delivery": {
+            "state": "unknown",
+            "basis": "No captured DPL page states whether a caterer may deliver."
+          },
+          "alcohol": {
+            "state": "unknown",
+            "basis": "No captured DPL page states an alcohol rule; the meeting-spaces page lists an event manager contact only."
+          }
+        },
+        "transit": "unknown — the captured page prints the street address but no station or stop; the nearest stop is unknown, not inferred. Gap declared in evidence_summary.md §8 and source_uncertainty_notes.md.",
+        "access": "unknown — the captured Event Rental Guide 2026 prints no room-level accessibility statement (its 'accessible' matches describe the library's mission and, for Park View, its restrooms); step-free entry and lift access are not stated. Gap declared in evidence_summary.md §8 and source_uncertainty_notes.md."
+      },
+      "city_slug": "denver-co-us",
+      "accessed_on": "2026-12-02",
+      "needs_human_verify": true,
+      "venue_tier": "shortlist_ready",
+      "tier_reasons": [],
+      "venue_flags": [
+        "cost_unknown",
+        "wifi_unknown",
+        "availability_unconfirmed",
+        "duration_window_not_supported"
+      ],
+      "score": 0.675,
+      "score_breakdown": {
+        "budget_efficiency": {
+          "factor": 0.5,
+          "weight": 0.2,
+          "contribution": 0.1
+        },
+        "capacity_fit": {
+          "factor": 1.0,
+          "weight": 0.2,
+          "contribution": 0.2
+        },
+        "catering_flexibility": {
+          "factor": 1.0,
+          "weight": 0.15,
+          "contribution": 0.15
+        },
+        "recording_suitability": {
+          "factor": 0.0,
+          "weight": 0.15,
+          "contribution": 0.0
+        },
+        "booking_path": {
+          "factor": 1.0,
+          "weight": 0.1,
+          "contribution": 0.1
+        },
+        "evidence_freshness": {
+          "factor": 1.0,
+          "weight": 0.1,
+          "contribution": 0.1
+        },
+        "technical_readiness": {
+          "factor": 0.5,
+          "weight": 0.05,
+          "contribution": 0.025
+        },
+        "event_window_fit": {
+          "factor": 0.0,
+          "weight": 0.05,
+          "contribution": 0.0
+        },
+        "total": 0.675
+      }
+    },
+    {
+      "name": "The Alliance Center - Continental Divide Room",
+      "address": "1536 Wynkoop St, Denver, CO 80202",
+      "capacity_comfortable": 60,
+      "capacity_basis": "venue_claim",
+      "screen_status": "unknown",
+      "wifi_status": "unknown",
+      "catering_policy": "outside_allowed",
+      "recording_suitability": "unknown",
+      "estimated_cost_usd": null,
+      "cost_basis": "unknown",
+      "cost_local_amount": null,
+      "cost_local_currency": null,
+      "hourly_rate_usd": null,
+      "estimated_hours": null,
+      "rate_estimate_note": null,
+      "hourly_rate_local": null,
+      "rate_currency": null,
+      "booking_url": "https://www.thealliancecenter.org/event-spaces",
+      "cost_rate_unit": "unknown",
+      "opening_hours": null,
+      "closing_time": null,
+      "max_booking_hours": null,
+      "event_window_status": "unknown",
+      "event_window_evidence": null,
+      "latitude": 39.751274827298,
+      "longitude": -105.001608990708,
+      "verification_question_kinds": [
+        "availability",
+        "cost_unknown",
+        "screen",
+        "wifi",
+        "event_window"
+      ],
+      "verification_questions": [
+        "Confirm the 2027 hourly or day rate for Continental Divide Room: the page publishes no price and asks for an event inquiry form; it prints only that 'Non-profit discounts of 30% off market rate are available'.",
+        "Confirm the hire window: the page prints no opening or closing time for Continental Divide Room, so a 09:00-21:00 day cannot be shown to fit.",
+        "Confirm the screen and Wi-Fi: the page says 'AV, furniture, and an onsite staff member are included' but does not name a screen or Wi-Fi.",
+        "Confirm whether Wi-Fi is available to attendees in The Alliance Center - Continental Divide Room; the captured page prints no Wi-Fi statement.",
+        "Confirm the hire window for The Alliance Center - Continental Divide Room; the captured page prints no clock interval, so a 09:00-21:00 day cannot be shown to fit."
+      ],
+      "source_url": "https://www.thealliancecenter.org/event-spaces",
+      "source_title": "Events | Book Your Event Now - The Alliance Center (fetched 2026-12-02)",
+      "evidence": {
+        "observed_facts": "The page describes the Continental Divide Room as its most used and versatile space, seating up to 30 boardroom-style or 60 theater-style, and calls it suitable for a hybrid networking plus meeting format. The page also prints 'Our certified green event space is less than a block from Union Station', 'AV, furniture, and an onsite staff member are included in the cost of our event space rental. Outside food is allowed. Alcohol can be brought in for some private events only, please inquire for more details.' and 'Non-profit discounts of 30% off market rate are available.' Address: 1536 Wynkoop St, Denver, CO 80202.",
+        "inference": "A LoDo nonprofit-run green building one block from Union Station, sized right for 50-100 people, with AV and staff included in an unpublished rental rate; the missing price and missing hire window are the two facts a booking decision needs.",
+        "geo": "https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?address=1536+Wynkoop+St%2C+Denver%2C+CO+80202&benchmark=Public_AR_Current&format=json",
+        "decision_checks": {
+          "catering": {
+            "state": "outside_allowed",
+            "basis": "Page: 'Outside food is allowed.'"
+          },
+          "food_delivery": {
+            "state": "unknown",
+            "basis": "The page permits outside food but does not address caterer delivery."
+          },
+          "alcohol": {
+            "state": "route_only",
+            "basis": "Page: 'Alcohol can be brought in for some private events only, please inquire for more details.'"
+          }
+        },
+        "transit": "Union Station — the operator page prints 'Our certified green event space is less than a block from Union Station' (captures/alliance_spaces.html); the page names no other stop.",
+        "access": "unknown — the captured page prints no accessibility statement; its only 'Accessibility' match is the site's navigation/footer link, not a room statement. Gap declared in evidence_summary.md §8 and source_uncertainty_notes.md."
+      },
+      "city_slug": "denver-co-us",
+      "accessed_on": "2026-12-02",
+      "needs_human_verify": true,
+      "venue_tier": "shortlist_ready",
+      "tier_reasons": [],
+      "venue_flags": [
+        "cost_unknown",
+        "screen_unknown",
+        "wifi_unknown",
+        "availability_unconfirmed",
+        "duration_unconfirmed"
+      ],
+      "score": 0.675,
+      "score_breakdown": {
+        "budget_efficiency": {
+          "factor": 0.5,
+          "weight": 0.2,
+          "contribution": 0.1
+        },
+        "capacity_fit": {
+          "factor": 1.0,
+          "weight": 0.2,
+          "contribution": 0.2
+        },
+        "catering_flexibility": {
+          "factor": 1.0,
+          "weight": 0.15,
+          "contribution": 0.15
+        },
+        "recording_suitability": {
+          "factor": 0.0,
+          "weight": 0.15,
+          "contribution": 0.0
+        },
+        "booking_path": {
+          "factor": 1.0,
+          "weight": 0.1,
+          "contribution": 0.1
+        },
+        "evidence_freshness": {
+          "factor": 1.0,
+          "weight": 0.1,
+          "contribution": 0.1
+        },
+        "technical_readiness": {
+          "factor": 0.0,
+          "weight": 0.05,
+          "contribution": 0.0
+        },
+        "event_window_fit": {
+          "factor": 0.5,
+          "weight": 0.05,
+          "contribution": 0.025
+        },
+        "total": 0.675
+      }
+    },
+    {
+      "name": "The Alliance Center - Hub Cafe",
+      "address": "1536 Wynkoop St, Denver, CO 80202",
+      "capacity_comfortable": 60,
+      "capacity_basis": "venue_claim",
+      "screen_status": "unknown",
+      "wifi_status": "unknown",
+      "catering_policy": "outside_allowed",
+      "recording_suitability": "unknown",
+      "estimated_cost_usd": null,
+      "cost_basis": "unknown",
+      "cost_local_amount": null,
+      "cost_local_currency": null,
+      "hourly_rate_usd": null,
+      "estimated_hours": null,
+      "rate_estimate_note": null,
+      "hourly_rate_local": null,
+      "rate_currency": null,
+      "booking_url": "https://www.thealliancecenter.org/event-spaces",
+      "cost_rate_unit": "unknown",
+      "opening_hours": null,
+      "closing_time": null,
+      "max_booking_hours": null,
+      "event_window_status": "unknown",
+      "event_window_evidence": null,
+      "latitude": 39.751274827298,
+      "longitude": -105.001608990708,
+      "verification_question_kinds": [
+        "availability",
+        "cost_unknown",
+        "screen",
+        "wifi",
+        "event_window"
+      ],
+      "verification_questions": [
+        "Confirm the 2027 hourly or day rate for Hub Cafe: the page publishes no price and asks for an event inquiry form; it prints only that 'Non-profit discounts of 30% off market rate are available'.",
+        "Confirm the hire window: the page prints no opening or closing time for Hub Cafe, so a 09:00-21:00 day cannot be shown to fit.",
+        "Confirm the screen and Wi-Fi: the page says 'AV, furniture, and an onsite staff member are included' but does not name a screen or Wi-Fi.",
+        "Confirm whether Wi-Fi is available to attendees in The Alliance Center - Hub Cafe; the captured page prints no Wi-Fi statement.",
+        "Confirm the hire window for The Alliance Center - Hub Cafe; the captured page prints no clock interval, so a 09:00-21:00 day cannot be shown to fit."
+      ],
+      "source_url": "https://www.thealliancecenter.org/event-spaces",
+      "source_title": "Events | Book Your Event Now - The Alliance Center (fetched 2026-12-02)",
+      "evidence": {
+        "observed_facts": "The page prints 'The sweet spot for Hub Cafe capacity is 40-60 people' and 'This space has six large windows and receives lots of natural light.' The page also prints 'Our certified green event space is less than a block from Union Station', 'AV, furniture, and an onsite staff member are included in the cost of our event space rental. Outside food is allowed. Alcohol can be brought in for some private events only, please inquire for more details.' and 'Non-profit discounts of 30% off market rate are available.' Address: 1536 Wynkoop St, Denver, CO 80202.",
+        "inference": "A LoDo nonprofit-run green building one block from Union Station, sized right for 50-100 people, with AV and staff included in an unpublished rental rate; the missing price and missing hire window are the two facts a booking decision needs.",
+        "geo": "https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?address=1536+Wynkoop+St%2C+Denver%2C+CO+80202&benchmark=Public_AR_Current&format=json",
+        "decision_checks": {
+          "catering": {
+            "state": "outside_allowed",
+            "basis": "Page: 'Outside food is allowed.'"
+          },
+          "food_delivery": {
+            "state": "unknown",
+            "basis": "The page permits outside food but does not address caterer delivery."
+          },
+          "alcohol": {
+            "state": "route_only",
+            "basis": "Page: 'Alcohol can be brought in for some private events only, please inquire for more details.'"
+          }
+        },
+        "transit": "Union Station — the operator page prints 'Our certified green event space is less than a block from Union Station' (captures/alliance_spaces.html); the page names no other stop.",
+        "access": "unknown — the captured page prints no accessibility statement; its only 'Accessibility' match is the site's navigation/footer link, not a room statement. Gap declared in evidence_summary.md §8 and source_uncertainty_notes.md."
+      },
+      "city_slug": "denver-co-us",
+      "accessed_on": "2026-12-02",
+      "needs_human_verify": true,
+      "venue_tier": "shortlist_ready",
+      "tier_reasons": [],
+      "venue_flags": [
+        "cost_unknown",
+        "screen_unknown",
+        "wifi_unknown",
+        "availability_unconfirmed",
+        "duration_unconfirmed"
+      ],
+      "score": 0.675,
+      "score_breakdown": {
+        "budget_efficiency": {
+          "factor": 0.5,
+          "weight": 0.2,
+          "contribution": 0.1
+        },
+        "capacity_fit": {
+          "factor": 1.0,
+          "weight": 0.2,
+          "contribution": 0.2
+        },
+        "catering_flexibility": {
+          "factor": 1.0,
+          "weight": 0.15,
+          "contribution": 0.15
+        },
+        "recording_suitability": {
+          "factor": 0.0,
+          "weight": 0.15,
+          "contribution": 0.0
+        },
+        "booking_path": {
+          "factor": 1.0,
+          "weight": 0.1,
+          "contribution": 0.1
+        },
+        "evidence_freshness": {
+          "factor": 1.0,
+          "weight": 0.1,
+          "contribution": 0.1
+        },
+        "technical_readiness": {
+          "factor": 0.0,
+          "weight": 0.05,
+          "contribution": 0.0
+        },
+        "event_window_fit": {
+          "factor": 0.5,
+          "weight": 0.05,
+          "contribution": 0.025
+        },
+        "total": 0.675
+      }
+    },
+    {
+      "name": "The Alliance Center - Sustainability Center",
+      "address": "1536 Wynkoop St, Denver, CO 80202",
+      "capacity_comfortable": 100,
+      "capacity_basis": "venue_claim",
+      "screen_status": "unknown",
+      "wifi_status": "unknown",
+      "catering_policy": "outside_allowed",
+      "recording_suitability": "unknown",
+      "estimated_cost_usd": null,
+      "cost_basis": "unknown",
+      "cost_local_amount": null,
+      "cost_local_currency": null,
+      "hourly_rate_usd": null,
+      "estimated_hours": null,
+      "rate_estimate_note": null,
+      "hourly_rate_local": null,
+      "rate_currency": null,
+      "booking_url": "https://www.thealliancecenter.org/event-spaces",
+      "cost_rate_unit": "unknown",
+      "opening_hours": null,
+      "closing_time": null,
+      "max_booking_hours": null,
+      "event_window_status": "unknown",
+      "event_window_evidence": null,
+      "latitude": 39.751274827298,
+      "longitude": -105.001608990708,
+      "verification_question_kinds": [
+        "availability",
+        "cost_unknown",
+        "screen",
+        "wifi",
+        "event_window"
+      ],
+      "verification_questions": [
+        "Confirm the 2027 hourly or day rate for Sustainability Center: the page publishes no price and asks for an event inquiry form; it prints only that 'Non-profit discounts of 30% off market rate are available'.",
+        "Confirm the hire window: the page prints no opening or closing time for Sustainability Center, so a 09:00-21:00 day cannot be shown to fit.",
+        "Confirm the screen and Wi-Fi: the page says 'AV, furniture, and an onsite staff member are included' but does not name a screen or Wi-Fi.",
+        "Confirm whether Wi-Fi is available to attendees in The Alliance Center - Sustainability Center; the captured page prints no Wi-Fi statement.",
+        "Confirm the hire window for The Alliance Center - Sustainability Center; the captured page prints no clock interval, so a 09:00-21:00 day cannot be shown to fit."
+      ],
+      "source_url": "https://www.thealliancecenter.org/event-spaces",
+      "source_title": "Events | Book Your Event Now - The Alliance Center (fetched 2026-12-02)",
+      "evidence": {
+        "observed_facts": "The page describes the Sustainability Center as its largest space, a combination of the Hub Cafe and the Continental Divide Room, sized for a networking event of up to 150 people or a theater panel of 100 people. The page also prints 'Our certified green event space is less than a block from Union Station', 'AV, furniture, and an onsite staff member are included in the cost of our event space rental. Outside food is allowed. Alcohol can be brought in for some private events only, please inquire for more details.' and 'Non-profit discounts of 30% off market rate are available.' Address: 1536 Wynkoop St, Denver, CO 80202.",
+        "inference": "A LoDo nonprofit-run green building one block from Union Station, sized right for 50-100 people, with AV and staff included in an unpublished rental rate; the missing price and missing hire window are the two facts a booking decision needs.",
+        "geo": "https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?address=1536+Wynkoop+St%2C+Denver%2C+CO+80202&benchmark=Public_AR_Current&format=json",
+        "decision_checks": {
+          "catering": {
+            "state": "outside_allowed",
+            "basis": "Page: 'Outside food is allowed.'"
+          },
+          "food_delivery": {
+            "state": "unknown",
+            "basis": "The page permits outside food but does not address caterer delivery."
+          },
+          "alcohol": {
+            "state": "route_only",
+            "basis": "Page: 'Alcohol can be brought in for some private events only, please inquire for more details.'"
+          }
+        },
+        "transit": "Union Station — the operator page prints 'Our certified green event space is less than a block from Union Station' (captures/alliance_spaces.html); the page names no other stop.",
+        "access": "unknown — the captured page prints no accessibility statement; its only 'Accessibility' match is the site's navigation/footer link, not a room statement. Gap declared in evidence_summary.md §8 and source_uncertainty_notes.md."
+      },
+      "city_slug": "denver-co-us",
+      "accessed_on": "2026-12-02",
+      "needs_human_verify": true,
+      "venue_tier": "shortlist_ready",
+      "tier_reasons": [],
+      "venue_flags": [
+        "cost_unknown",
+        "screen_unknown",
+        "wifi_unknown",
+        "availability_unconfirmed",
+        "duration_unconfirmed"
+      ],
+      "score": 0.675,
+      "score_breakdown": {
+        "budget_efficiency": {
+          "factor": 0.5,
+          "weight": 0.2,
+          "contribution": 0.1
+        },
+        "capacity_fit": {
+          "factor": 1.0,
+          "weight": 0.2,
+          "contribution": 0.2
+        },
+        "catering_flexibility": {
+          "factor": 1.0,
+          "weight": 0.15,
+          "contribution": 0.15
+        },
+        "recording_suitability": {
+          "factor": 0.0,
+          "weight": 0.15,
+          "contribution": 0.0
+        },
+        "booking_path": {
+          "factor": 1.0,
+          "weight": 0.1,
+          "contribution": 0.1
+        },
+        "evidence_freshness": {
+          "factor": 1.0,
+          "weight": 0.1,
+          "contribution": 0.1
+        },
+        "technical_readiness": {
+          "factor": 0.0,
+          "weight": 0.05,
+          "contribution": 0.0
+        },
+        "event_window_fit": {
+          "factor": 0.5,
+          "weight": 0.05,
+          "contribution": 0.025
+        },
+        "total": 0.675
+      }
+    },
+    {
+      "name": "History Colorado Center - Ballantine Classroom",
+      "address": "1200 Broadway, Denver, CO 80203",
+      "capacity_comfortable": 65,
+      "capacity_basis": "venue_claim",
+      "screen_status": "confirmed",
+      "wifi_status": "unknown",
+      "catering_policy": "unknown",
+      "recording_suitability": "unknown",
+      "estimated_cost_usd": 550.0,
+      "cost_basis": "published_rate",
+      "cost_local_amount": 550.0,
+      "cost_local_currency": "USD",
+      "hourly_rate_usd": null,
+      "estimated_hours": null,
+      "rate_estimate_note": null,
+      "hourly_rate_local": null,
+      "rate_currency": null,
+      "booking_url": "https://www.historycolorado.org/venues",
+      "cost_rate_unit": "day",
+      "opening_hours": "Weekday full day: up to 8 hours, event to conclude by 17:00",
+      "closing_time": "17:00",
+      "max_booking_hours": 8,
+      "event_window_status": "allows_to_5",
+      "event_window_evidence": {
+        "url": "https://pricing-sheets.s3.amazonaws.com/concierge/19463-671a6b69-f7ec-4cb2-87be-7f973e030b87.pdf",
+        "title": "History Colorado Center Daytime and Evening Rates (fetched 2026-12-02)",
+        "accessed_on": "2026-12-02",
+        "claim": "'Half Day - up to 4 hours / Full Day - up to 8 hours (event to conclude by 5:00 PM)'"
+      },
+      "latitude": 39.735316004353,
+      "longitude": -104.987325147828,
+      "verification_question_kinds": [
+        "availability",
+        "final_quote",
+        "wifi"
+      ],
+      "verification_questions": [
+        "Confirm the weekday full-day rate of $550 (the weekend full-day column prints $400) and that a 2027 weekday is available.",
+        "Confirm the seat count for a 50-person talk: the sheet prints classroom 50 and theatre 65.",
+        "Confirm whether Wi-Fi is available to attendees in History Colorado Center - Ballantine Classroom; the captured page prints no Wi-Fi statement."
+      ],
+      "source_url": "https://pricing-sheets.s3.amazonaws.com/concierge/19463-671a6b69-f7ec-4cb2-87be-7f973e030b87.pdf",
+      "source_title": "History Colorado Center Daytime and Evening Rates (fetched 2026-12-02)",
+      "evidence": {
+        "observed_facts": "The daytime rate table prints a row for 'Ballantine Classroom' with 'Classroom 50', 'Theatre 65' and '985', and the four fee columns read '$350', '$550', '$250' and '$400' under weekday half day, weekday full day, weekend half day and weekend full day. The weekday full-day figure of $550 is the one stored here; the weekend full-day column prints $400. Fees include 'Tables and chairs (linens not included)', 'Basic A/V: audio, microphones, screen & projector' and 'Half Day - up to 4 hours / Full Day - up to 8 hours (event to conclude by 5:00 PM)'. Address: 1200 Broadway, Denver, CO 80203. No station or stop is printed; the nearest stop is unknown, not inferred. Question for the venue: which RTD stop or station is nearest, and how far on foot?",
+        "inference": "A civic museum one block from Civic Center Station with printed per-room rates, tables, chairs and basic A/V included; the daytime rooms close the event by 17:00 and the evening rooms do not start until the evening.",
+        "geo": "https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?address=1200+Broadway%2C+Denver%2C+CO+80203&benchmark=Public_AR_Current&format=json",
+        "decision_checks": {
+          "catering": {
+            "state": "unknown",
+            "basis": "The rate sheet refers to 'your catering manager' but publishes no catering permission; no separate catering page was captured."
+          },
+          "food_delivery": {
+            "state": "unknown",
+            "basis": "No captured page states whether outside food or a caterer may be delivered."
+          },
+          "alcohol": {
+            "state": "unknown",
+            "basis": "The rate sheet prints no alcohol rule."
+          }
+        },
+        "transit": "unknown — the captured page prints the street address but no station or stop; the nearest stop is unknown, not inferred. Gap declared in evidence_summary.md §8 and source_uncertainty_notes.md.",
+        "access": "unknown — the captured page prints no accessibility statement. Gap declared in evidence_summary.md §8 and source_uncertainty_notes.md."
+      },
+      "city_slug": "denver-co-us",
+      "accessed_on": "2026-12-02",
+      "needs_human_verify": true,
+      "venue_tier": "shortlist_ready",
+      "tier_reasons": [],
+      "venue_flags": [
+        "wifi_unknown",
+        "availability_unconfirmed",
+        "final_quote_required"
+      ],
+      "score": 0.653,
+      "score_breakdown": {
+        "budget_efficiency": {
+          "factor": 0.89,
+          "weight": 0.2,
+          "contribution": 0.178
+        },
+        "capacity_fit": {
+          "factor": 1.0,
+          "weight": 0.2,
+          "contribution": 0.2
+        },
+        "catering_flexibility": {
+          "factor": 0.0,
+          "weight": 0.15,
+          "contribution": 0.0
+        },
+        "recording_suitability": {
+          "factor": 0.0,
+          "weight": 0.15,
+          "contribution": 0.0
+        },
+        "booking_path": {
+          "factor": 1.0,
+          "weight": 0.1,
+          "contribution": 0.1
+        },
+        "evidence_freshness": {
+          "factor": 1.0,
+          "weight": 0.1,
+          "contribution": 0.1
+        },
+        "technical_readiness": {
+          "factor": 0.5,
+          "weight": 0.05,
+          "contribution": 0.025
+        },
+        "event_window_fit": {
+          "factor": 1.0,
+          "weight": 0.05,
+          "contribution": 0.05
+        },
+        "total": 0.653
+      }
+    },
+    {
+      "name": "Denver Public Library - Central Library Vida Ellison Gallery",
+      "address": "10 W 14th Ave Pkwy, Denver, CO 80204",
+      "capacity_comfortable": 56,
+      "capacity_basis": "venue_claim",
+      "screen_status": "unknown",
+      "wifi_status": "unknown",
+      "catering_policy": "outside_allowed",
+      "recording_suitability": "unknown",
+      "estimated_cost_usd": null,
+      "cost_basis": "unknown",
+      "cost_local_amount": null,
+      "cost_local_currency": null,
+      "hourly_rate_usd": null,
+      "estimated_hours": null,
+      "rate_estimate_note": null,
+      "hourly_rate_local": null,
+      "rate_currency": null,
+      "booking_url": "https://www.denverlibrary.org/meeting-spaces",
+      "cost_rate_unit": "unknown",
+      "opening_hours": "Monday - Thursday 10am - 6pm; Friday 10am - 5pm; Saturday - Sunday 11am - 5pm",
+      "closing_time": "17:00",
+      "max_booking_hours": null,
+      "event_window_status": "cannot_to_5",
+      "event_window_evidence": {
+        "url": "https://www.denverlibrary.org/sites/dplorg/files/Accessible%20PDFs/Event%20Rental/Accessible_DPL_Event%20Rental%20Guide%202026.pdf",
+        "title": "Denver Public Library Central Library Event Rental Guide 2026 (fetched 2026-12-02)",
+        "accessed_on": "2026-12-02",
+        "claim": "The guide prints 'Hours available: Monday - Thursday 10am - 6pm; Friday 10am - 5pm; Saturday - Sunday 11am - 5pm'."
+      },
+      "latitude": 39.738381884462,
+      "longitude": -104.987625234247,
+      "verification_question_kinds": [
+        "cost_unknown",
+        "screen",
+        "wifi"
+      ],
+      "verification_questions": [
+        "Confirm the rental fee; the guide prints none.",
+        "Confirm a screen: the AV list names speakers and mics but no screen or projector.",
+        "Confirm whether Wi-Fi is available to attendees in Denver Public Library - Central Library Vida Ellison Gallery; the captured page prints no Wi-Fi statement."
+      ],
+      "source_url": "https://www.denverlibrary.org/sites/dplorg/files/Accessible%20PDFs/Event%20Rental/Accessible_DPL_Event%20Rental%20Guide%202026.pdf",
+      "source_title": "Denver Public Library Central Library Event Rental Guide 2026 (fetched 2026-12-02)",
+      "evidence": {
+        "observed_facts": "Event Rental Guide 2026, Vida Ellison Gallery: '1,350' square feet, 'Auditorium capacity: 90' and 'Banquet capacity: 56'. AV lists 'In-ceiling speakers', 'Shure handheld mics' and 'Lapel mics'. The guide notes it 'is not a fully private event space as it is open to the hallway.' The hours block prints 'Monday - Thursday 10am - 6pm', 'Friday 10am - 5pm' and 'Saturday - Sunday 11am - 5pm'. The fee line reads 'Rental Fee: Fill out inquiry form'. Address: 10 W 14th Ave Pkwy, Denver, CO 80204. No station or stop is printed; the nearest stop is unknown, not inferred. Question for the venue: which RTD stop or station is nearest, and how far on foot?",
+        "inference": "A civic library room with a confirmed screen and projector, but the rental fee is by inquiry and the printed hours decide whether the brief's window fits.",
+        "geo": "https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?address=10+W+14th+Ave+Pkwy%2C+Denver%2C+CO+80204&benchmark=Public_AR_Current&format=json",
+        "decision_checks": {
+          "catering": {
+            "state": "outside_allowed",
+            "basis": "The guide describes the Park View Kitchen as 'our cold-prep catering kitchen... ideal for staging, plating, and prep work to support your event', which implies a caterer brings food in."
+          },
+          "food_delivery": {
+            "state": "unknown",
+            "basis": "No captured DPL page states whether a caterer may deliver."
+          },
+          "alcohol": {
+            "state": "unknown",
+            "basis": "No captured DPL page states an alcohol rule; the meeting-spaces page lists an event manager contact only."
+          }
+        },
+        "transit": "unknown — the captured page prints the street address but no station or stop; the nearest stop is unknown, not inferred. Gap declared in evidence_summary.md §8 and source_uncertainty_notes.md.",
+        "access": "unknown — the captured Event Rental Guide 2026 prints no room-level accessibility statement (its 'accessible' matches describe the library's mission and, for Park View, its restrooms); step-free entry and lift access are not stated. Gap declared in evidence_summary.md §8 and source_uncertainty_notes.md."
+      },
+      "city_slug": "denver-co-us",
+      "accessed_on": "2026-12-02",
+      "needs_human_verify": true,
+      "venue_tier": "shortlist_ready",
+      "tier_reasons": [],
+      "venue_flags": [
+        "cost_unknown",
+        "screen_unknown",
+        "wifi_unknown",
+        "duration_window_not_supported"
+      ],
+      "score": 0.65,
+      "score_breakdown": {
+        "budget_efficiency": {
+          "factor": 0.5,
+          "weight": 0.2,
+          "contribution": 0.1
+        },
+        "capacity_fit": {
+          "factor": 1.0,
+          "weight": 0.2,
+          "contribution": 0.2
+        },
+        "catering_flexibility": {
+          "factor": 1.0,
+          "weight": 0.15,
+          "contribution": 0.15
+        },
+        "recording_suitability": {
+          "factor": 0.0,
+          "weight": 0.15,
+          "contribution": 0.0
+        },
+        "booking_path": {
+          "factor": 1.0,
+          "weight": 0.1,
+          "contribution": 0.1
+        },
+        "evidence_freshness": {
+          "factor": 1.0,
+          "weight": 0.1,
+          "contribution": 0.1
+        },
+        "technical_readiness": {
+          "factor": 0.0,
+          "weight": 0.05,
+          "contribution": 0.0
+        },
+        "event_window_fit": {
+          "factor": 0.0,
+          "weight": 0.05,
+          "contribution": 0.0
+        },
+        "total": 0.65
+      }
+    },
+    {
+      "name": "History Colorado Center - Martin Foundation Room",
+      "address": "1200 Broadway, Denver, CO 80203",
+      "capacity_comfortable": 120,
+      "capacity_basis": "venue_claim",
+      "screen_status": "confirmed",
+      "wifi_status": "unknown",
+      "catering_policy": "unknown",
+      "recording_suitability": "unknown",
+      "estimated_cost_usd": 700.0,
+      "cost_basis": "published_rate",
+      "cost_local_amount": 700.0,
+      "cost_local_currency": "USD",
+      "hourly_rate_usd": null,
+      "estimated_hours": null,
+      "rate_estimate_note": null,
+      "hourly_rate_local": null,
+      "rate_currency": null,
+      "booking_url": "https://www.historycolorado.org/venues",
+      "cost_rate_unit": "day",
+      "opening_hours": "Weekday full day: up to 8 hours, event to conclude by 17:00",
+      "closing_time": "17:00",
+      "max_booking_hours": 8,
+      "event_window_status": "allows_to_5",
+      "event_window_evidence": {
+        "url": "https://pricing-sheets.s3.amazonaws.com/concierge/19463-671a6b69-f7ec-4cb2-87be-7f973e030b87.pdf",
+        "title": "History Colorado Center Daytime and Evening Rates (fetched 2026-12-02)",
+        "accessed_on": "2026-12-02",
+        "claim": "'Half Day - up to 4 hours / Full Day - up to 8 hours (event to conclude by 5:00 PM)'"
+      },
+      "latitude": 39.735316004353,
+      "longitude": -104.987325147828,
+      "verification_question_kinds": [
+        "availability",
+        "final_quote",
+        "wifi"
+      ],
+      "verification_questions": [
+        "Confirm the capacity basis for 50 people: the sheet prints theatre 130 and banquet 120.",
+        "Confirm whether alcohol may be served; the sheet prints no alcohol rule.",
+        "Confirm whether Wi-Fi is available to attendees in History Colorado Center - Martin Foundation Room; the captured page prints no Wi-Fi statement."
+      ],
+      "source_url": "https://pricing-sheets.s3.amazonaws.com/concierge/19463-671a6b69-f7ec-4cb2-87be-7f973e030b87.pdf",
+      "source_title": "History Colorado Center Daytime and Evening Rates (fetched 2026-12-02)",
+      "evidence": {
+        "observed_facts": "The daytime rate table prints a row for 'Martin Foundation Room' with 'Theatre 130', 'Banquet 120' and '1754'; the fee columns read '$450', '$700', '$600' and '$850' under weekday half day, weekday full day, weekend half day and weekend full day. The weekday full-day figure of $700 is the one stored here; the weekend full-day column prints $850. Same inclusions: tables and chairs, museum admission, basic A/V with screen and projector, up to 8 hours concluding by 5:00 PM. Address: 1200 Broadway, Denver, CO 80203. No station or stop is printed; the nearest stop is unknown, not inferred. Question for the venue: which RTD stop or station is nearest, and how far on foot?",
+        "inference": "A civic museum one block from Civic Center Station with printed per-room rates, tables, chairs and basic A/V included; the daytime rooms close the event by 17:00 and the evening rooms do not start until the evening.",
+        "geo": "https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?address=1200+Broadway%2C+Denver%2C+CO+80203&benchmark=Public_AR_Current&format=json",
+        "decision_checks": {
+          "catering": {
+            "state": "unknown",
+            "basis": "The rate sheet refers to 'your catering manager' but publishes no catering permission; no separate catering page was captured."
+          },
+          "food_delivery": {
+            "state": "unknown",
+            "basis": "No captured page states whether outside food or a caterer may be delivered."
+          },
+          "alcohol": {
+            "state": "unknown",
+            "basis": "The rate sheet prints no alcohol rule."
+          }
+        },
+        "transit": "unknown — the captured page prints the street address but no station or stop; the nearest stop is unknown, not inferred. Gap declared in evidence_summary.md §8 and source_uncertainty_notes.md.",
+        "access": "unknown — the captured page prints no accessibility statement. Gap declared in evidence_summary.md §8 and source_uncertainty_notes.md."
+      },
+      "city_slug": "denver-co-us",
+      "accessed_on": "2026-12-02",
+      "needs_human_verify": true,
+      "venue_tier": "shortlist_ready",
+      "tier_reasons": [],
+      "venue_flags": [
+        "wifi_unknown",
+        "availability_unconfirmed",
+        "final_quote_required"
+      ],
+      "score": 0.647,
+      "score_breakdown": {
+        "budget_efficiency": {
+          "factor": 0.86,
+          "weight": 0.2,
+          "contribution": 0.172
+        },
+        "capacity_fit": {
+          "factor": 1.0,
+          "weight": 0.2,
+          "contribution": 0.2
+        },
+        "catering_flexibility": {
+          "factor": 0.0,
+          "weight": 0.15,
+          "contribution": 0.0
+        },
+        "recording_suitability": {
+          "factor": 0.0,
+          "weight": 0.15,
+          "contribution": 0.0
+        },
+        "booking_path": {
+          "factor": 1.0,
+          "weight": 0.1,
+          "contribution": 0.1
+        },
+        "evidence_freshness": {
+          "factor": 1.0,
+          "weight": 0.1,
+          "contribution": 0.1
+        },
+        "technical_readiness": {
+          "factor": 0.5,
+          "weight": 0.05,
+          "contribution": 0.025
+        },
+        "event_window_fit": {
+          "factor": 1.0,
+          "weight": 0.05,
+          "contribution": 0.05
+        },
+        "total": 0.647
+      }
+    },
+    {
+      "name": "History Colorado Center - 3rd Floor Boardroom",
+      "address": "1200 Broadway, Denver, CO 80203",
+      "capacity_comfortable": 40,
+      "capacity_basis": "venue_claim",
+      "screen_status": "confirmed",
+      "wifi_status": "unknown",
+      "catering_policy": "unknown",
+      "recording_suitability": "unknown",
+      "estimated_cost_usd": 600.0,
+      "cost_basis": "published_rate",
+      "cost_local_amount": 600.0,
+      "cost_local_currency": "USD",
+      "hourly_rate_usd": null,
+      "estimated_hours": null,
+      "rate_estimate_note": null,
+      "hourly_rate_local": null,
+      "rate_currency": null,
+      "booking_url": "https://www.historycolorado.org/venues",
+      "cost_rate_unit": "day",
+      "opening_hours": "Weekday full day: up to 8 hours, event to conclude by 17:00",
+      "closing_time": "17:00",
+      "max_booking_hours": 8,
+      "event_window_status": "allows_to_5",
+      "event_window_evidence": {
+        "url": "https://pricing-sheets.s3.amazonaws.com/concierge/19463-671a6b69-f7ec-4cb2-87be-7f973e030b87.pdf",
+        "title": "History Colorado Center Daytime and Evening Rates (fetched 2026-12-02)",
+        "accessed_on": "2026-12-02",
+        "claim": "'Half Day - up to 4 hours / Full Day - up to 8 hours (event to conclude by 5:00 PM)'"
+      },
+      "latitude": 39.735316004353,
+      "longitude": -104.987325147828,
+      "verification_question_kinds": [
+        "availability",
+        "wifi"
+      ],
+      "verification_questions": [
+        "Confirm a 40-person conference set is acceptable for a 50-person brief; the sheet prints conference 40 for this room.",
+        "Confirm whether Wi-Fi is available to attendees in History Colorado Center - 3rd Floor Boardroom; the captured page prints no Wi-Fi statement."
+      ],
+      "source_url": "https://pricing-sheets.s3.amazonaws.com/concierge/19463-671a6b69-f7ec-4cb2-87be-7f973e030b87.pdf",
+      "source_title": "History Colorado Center Daytime and Evening Rates (fetched 2026-12-02)",
+      "evidence": {
+        "observed_facts": "The daytime rate table prints a row for '3rd Floor Boardroom' with 'Conference 40' and a square-footage cell reading 'NA'; the four fee columns read '$350' for weekday half day, '$600' for weekday full day, '$250' for weekend half day and '$400' for weekend full day. The weekday full-day figure of $600 is the one stored here; the weekend full-day column prints $400. Same inclusions as the other daytime rooms: tables and chairs, museum admission, basic A/V with screen and projector, up to 8 hours with the event concluding by 5:00 PM. Address: 1200 Broadway, Denver, CO 80203. No station or stop is printed; the nearest stop is unknown, not inferred. Question for the venue: which RTD stop or station is nearest, and how far on foot?",
+        "inference": "A civic museum one block from Civic Center Station with printed per-room rates, tables, chairs and basic A/V included; the daytime rooms close the event by 17:00 and the evening rooms do not start until the evening.",
+        "geo": "https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?address=1200+Broadway%2C+Denver%2C+CO+80203&benchmark=Public_AR_Current&format=json",
+        "decision_checks": {
+          "catering": {
+            "state": "unknown",
+            "basis": "The rate sheet refers to 'your catering manager' but publishes no catering permission; no separate catering page was captured."
+          },
+          "food_delivery": {
+            "state": "unknown",
+            "basis": "No captured page states whether outside food or a caterer may be delivered."
+          },
+          "alcohol": {
+            "state": "unknown",
+            "basis": "The rate sheet prints no alcohol rule."
+          }
+        },
+        "transit": "unknown — the captured page prints the street address but no station or stop; the nearest stop is unknown, not inferred. Gap declared in evidence_summary.md §8 and source_uncertainty_notes.md.",
+        "access": "unknown — the captured page prints no accessibility statement. Gap declared in evidence_summary.md §8 and source_uncertainty_notes.md."
+      },
+      "city_slug": "denver-co-us",
+      "accessed_on": "2026-12-02",
+      "needs_human_verify": true,
+      "venue_tier": "shortlist_ready",
+      "tier_reasons": [],
+      "venue_flags": [
+        "capacity_40_49",
+        "wifi_unknown",
+        "availability_unconfirmed"
+      ],
+      "score": 0.591,
+      "score_breakdown": {
+        "budget_efficiency": {
+          "factor": 0.88,
+          "weight": 0.2,
+          "contribution": 0.176
+        },
+        "capacity_fit": {
+          "factor": 0.7,
+          "weight": 0.2,
+          "contribution": 0.14
+        },
+        "catering_flexibility": {
+          "factor": 0.0,
+          "weight": 0.15,
+          "contribution": 0.0
+        },
+        "recording_suitability": {
+          "factor": 0.0,
+          "weight": 0.15,
+          "contribution": 0.0
+        },
+        "booking_path": {
+          "factor": 1.0,
+          "weight": 0.1,
+          "contribution": 0.1
+        },
+        "evidence_freshness": {
+          "factor": 1.0,
+          "weight": 0.1,
+          "contribution": 0.1
+        },
+        "technical_readiness": {
+          "factor": 0.5,
+          "weight": 0.05,
+          "contribution": 0.025
+        },
+        "event_window_fit": {
+          "factor": 1.0,
+          "weight": 0.05,
+          "contribution": 0.05
+        },
+        "total": 0.591
+      }
+    },
+    {
+      "name": "History Colorado Center - Cafe Rendezvous",
+      "address": "1200 Broadway, Denver, CO 80203",
+      "capacity_comfortable": 65,
+      "capacity_basis": "venue_claim",
+      "screen_status": "no",
+      "wifi_status": "unknown",
+      "catering_policy": "unknown",
+      "recording_suitability": "unknown",
+      "estimated_cost_usd": 800.0,
+      "cost_basis": "published_rate",
+      "cost_local_amount": 800.0,
+      "cost_local_currency": "USD",
+      "hourly_rate_usd": null,
+      "estimated_hours": null,
+      "rate_estimate_note": null,
+      "hourly_rate_local": null,
+      "rate_currency": null,
+      "booking_url": "https://www.historycolorado.org/venues",
+      "cost_rate_unit": "event",
+      "opening_hours": "Evening rental: 6-hour event plus two hours set-up and one hour tear-down",
+      "closing_time": null,
+      "max_booking_hours": null,
+      "event_window_status": "cannot_to_5",
+      "event_window_evidence": {
+        "url": "https://pricing-sheets.s3.amazonaws.com/concierge/19463-671a6b69-f7ec-4cb2-87be-7f973e030b87.pdf",
+        "title": "History Colorado Center Daytime and Evening Rates (fetched 2026-12-02)",
+        "accessed_on": "2026-12-02",
+        "claim": "'6 Hour Event plus two hours of set up and one hour of tear down' under 'Evening Rates'"
+      },
+      "latitude": 39.735316004353,
+      "longitude": -104.987325147828,
+      "verification_question_kinds": [
+        "availability",
+        "screen",
+        "final_quote",
+        "wifi"
+      ],
+      "verification_questions": [
+        "Confirm the start time of the 6-hour evening block: the sheet prints a duration but no start time.",
+        "Confirm A/V for this room; the sheet says basic A/V is 'not available in cafe & lobby', so a screen and projector would have to be brought in.",
+        "Confirm whether alcohol may be served; the sheet prints no alcohol rule.",
+        "Confirm whether Wi-Fi is available to attendees in History Colorado Center - Cafe Rendezvous; the captured page prints no Wi-Fi statement."
+      ],
+      "source_url": "https://pricing-sheets.s3.amazonaws.com/concierge/19463-671a6b69-f7ec-4cb2-87be-7f973e030b87.pdf",
+      "source_title": "History Colorado Center Daytime and Evening Rates (fetched 2026-12-02)",
+      "evidence": {
+        "observed_facts": "The evening rate table prints a row for 'Cafe Rendezvous' with 'Banquet 65' and 'Cocktail 100'; the fee columns read '$800', '$1050' and '$650' under weekday, Saturday and Sunday. The weekday evening figure of $800 is the one stored here; the Saturday column prints $1050 and the Sunday column $650. Evening fees include '6 Hour Event plus two hours of set up and one hour of tear down', and the daytime sheet states that basic A/V is not available in this room. Address: 1200 Broadway, Denver, CO 80203. No station or stop is printed; the nearest stop is unknown, not inferred. Question for the venue: which RTD stop or station is nearest, and how far on foot?",
+        "inference": "A civic museum one block from Civic Center Station with printed per-room rates, tables, chairs and basic A/V included; the daytime rooms close the event by 17:00 and the evening rooms do not start until the evening.",
+        "geo": "https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?address=1200+Broadway%2C+Denver%2C+CO+80203&benchmark=Public_AR_Current&format=json",
+        "decision_checks": {
+          "catering": {
+            "state": "unknown",
+            "basis": "The rate sheet refers to 'your catering manager' but publishes no catering permission; no separate catering page was captured."
+          },
+          "food_delivery": {
+            "state": "unknown",
+            "basis": "No captured page states whether outside food or a caterer may be delivered."
+          },
+          "alcohol": {
+            "state": "unknown",
+            "basis": "The rate sheet prints no alcohol rule."
+          }
+        },
+        "transit": "unknown — the captured page prints the street address but no station or stop; the nearest stop is unknown, not inferred. Gap declared in evidence_summary.md §8 and source_uncertainty_notes.md.",
+        "access": "unknown — the captured page prints no accessibility statement. Gap declared in evidence_summary.md §8 and source_uncertainty_notes.md."
+      },
+      "city_slug": "denver-co-us",
+      "accessed_on": "2026-12-02",
+      "needs_human_verify": true,
+      "venue_tier": "shortlist_ready",
+      "tier_reasons": [],
+      "venue_flags": [
+        "screen_unavailable",
+        "wifi_unknown",
+        "availability_unconfirmed",
+        "final_quote_required",
+        "duration_window_not_supported"
+      ],
+      "score": 0.568,
+      "score_breakdown": {
+        "budget_efficiency": {
+          "factor": 0.84,
+          "weight": 0.2,
+          "contribution": 0.168
+        },
+        "capacity_fit": {
+          "factor": 1.0,
+          "weight": 0.2,
+          "contribution": 0.2
+        },
+        "catering_flexibility": {
+          "factor": 0.0,
+          "weight": 0.15,
+          "contribution": 0.0
+        },
+        "recording_suitability": {
+          "factor": 0.0,
+          "weight": 0.15,
+          "contribution": 0.0
+        },
+        "booking_path": {
+          "factor": 1.0,
+          "weight": 0.1,
+          "contribution": 0.1
+        },
+        "evidence_freshness": {
+          "factor": 1.0,
+          "weight": 0.1,
+          "contribution": 0.1
+        },
+        "technical_readiness": {
+          "factor": 0.0,
+          "weight": 0.05,
+          "contribution": 0.0
+        },
+        "event_window_fit": {
+          "factor": 0.0,
+          "weight": 0.05,
+          "contribution": 0.0
+        },
+        "total": 0.568
+      }
+    },
+    {
+      "name": "RedLine Contemporary Art Center - Project Space",
+      "address": "2350 Arapahoe St, Denver, CO 80205",
+      "capacity_comfortable": 60,
+      "capacity_basis": "venue_claim",
+      "screen_status": "unknown",
+      "wifi_status": "unknown",
+      "catering_policy": "unknown",
+      "recording_suitability": "unknown",
+      "estimated_cost_usd": 1800.0,
+      "cost_basis": "published_rate",
+      "cost_local_amount": 1800.0,
+      "cost_local_currency": "USD",
+      "hourly_rate_usd": null,
+      "estimated_hours": null,
+      "rate_estimate_note": null,
+      "hourly_rate_local": null,
+      "rate_currency": null,
+      "booking_url": "https://www.redlineart.org/event-rental",
+      "cost_rate_unit": "event",
+      "opening_hours": null,
+      "closing_time": null,
+      "max_booking_hours": null,
+      "event_window_status": "unknown",
+      "event_window_evidence": null,
+      "latitude": 39.754862680494,
+      "longitude": -104.986524965811,
+      "verification_question_kinds": [
+        "availability",
+        "final_quote",
+        "screen",
+        "wifi",
+        "event_window"
+      ],
+      "verification_questions": [
+        "Confirm the hire window; the page prints no event-rental hours.",
+        "Confirm the $1,800 fee covers the room without the patio and what hours it includes.",
+        "Confirm whether a screen or projector is available in RedLine Contemporary Art Center - Project Space; the captured page does not name one.",
+        "Confirm whether Wi-Fi is available to attendees in RedLine Contemporary Art Center - Project Space; the captured page prints no Wi-Fi statement.",
+        "Confirm the hire window for RedLine Contemporary Art Center - Project Space; the captured page prints no clock interval, so a 09:00-21:00 day cannot be shown to fit."
+      ],
+      "source_url": "https://www.redlineart.org/event-rental",
+      "source_title": "Event Rentals - RedLine Contemporary Art Center (fetched 2026-12-02)",
+      "evidence": {
+        "observed_facts": "The page lists 'Project Space: $1,800' and 'Project Space + Patio: $2,000', and says the room 'can hold up to 170 guests standing, or up to 60 guests seated for dinner.' Parking is 'free on-site & off-site'. Address: 2350 Arapahoe Street, Denver, CO 80205. No station or stop is printed; the nearest stop is unknown, not inferred. Question for the venue: which RTD stop or station is nearest, and how far on foot?",
+        "inference": "A RiNo contemporary art centre with three printed space fees and capacities, free on-site and off-site parking, and a gallery open Tuesday-Sunday 11am-5pm; no hire window is printed, so the 09:00-21:00 fit is unproven.",
+        "geo": "https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?address=2350+Arapahoe+St%2C+Denver%2C+CO+80205&benchmark=Public_AR_Current&format=json",
+        "decision_checks": {
+          "catering": {
+            "state": "unknown",
+            "basis": "The page mentions cocktail hours and wine tastings but publishes no catering rule."
+          },
+          "food_delivery": {
+            "state": "unknown",
+            "basis": "No delivery statement on the captured page."
+          },
+          "alcohol": {
+            "state": "unknown",
+            "basis": "The page mentions wine tastings as an event type but publishes no alcohol permission or licence route."
+          }
+        },
+        "transit": "unknown — the captured page prints the street address but no station or stop; the nearest stop is unknown, not inferred. Gap declared in evidence_summary.md §8 and source_uncertainty_notes.md.",
+        "access": "unknown — the captured page prints no accessibility statement. Gap declared in evidence_summary.md §8 and source_uncertainty_notes.md."
+      },
+      "city_slug": "denver-co-us",
+      "accessed_on": "2026-12-02",
+      "needs_human_verify": true,
+      "venue_tier": "shortlist_ready",
+      "tier_reasons": [],
+      "venue_flags": [
+        "screen_unknown",
+        "wifi_unknown",
+        "availability_unconfirmed",
+        "final_quote_required",
+        "duration_unconfirmed"
+      ],
+      "score": 0.553,
+      "score_breakdown": {
+        "budget_efficiency": {
+          "factor": 0.64,
+          "weight": 0.2,
+          "contribution": 0.128
+        },
+        "capacity_fit": {
+          "factor": 1.0,
+          "weight": 0.2,
+          "contribution": 0.2
+        },
+        "catering_flexibility": {
+          "factor": 0.0,
+          "weight": 0.15,
+          "contribution": 0.0
+        },
+        "recording_suitability": {
+          "factor": 0.0,
+          "weight": 0.15,
+          "contribution": 0.0
+        },
+        "booking_path": {
+          "factor": 1.0,
+          "weight": 0.1,
+          "contribution": 0.1
+        },
+        "evidence_freshness": {
+          "factor": 1.0,
+          "weight": 0.1,
+          "contribution": 0.1
+        },
+        "technical_readiness": {
+          "factor": 0.0,
+          "weight": 0.05,
+          "contribution": 0.0
+        },
+        "event_window_fit": {
+          "factor": 0.5,
+          "weight": 0.05,
+          "contribution": 0.025
+        },
+        "total": 0.553
+      }
+    },
+    {
+      "name": "McNichols Building - Community Gallery",
+      "address": "144 W Colfax Ave, Denver, CO 80202",
+      "capacity_comfortable": 60,
+      "capacity_basis": "venue_claim",
+      "screen_status": "unknown",
+      "wifi_status": "unknown",
+      "catering_policy": "unknown",
+      "recording_suitability": "unknown",
+      "estimated_cost_usd": 2000.0,
+      "cost_basis": "published_rate",
+      "cost_local_amount": 2000.0,
+      "cost_local_currency": "USD",
+      "hourly_rate_usd": null,
+      "estimated_hours": null,
+      "rate_estimate_note": null,
+      "hourly_rate_local": null,
+      "rate_currency": null,
+      "booking_url": "https://www.mcnicholsbuilding.com/private-events-rentals/capacity-and-rates",
+      "cost_rate_unit": "event",
+      "opening_hours": null,
+      "closing_time": null,
+      "max_booking_hours": null,
+      "event_window_status": "unknown",
+      "event_window_evidence": null,
+      "latitude": 39.740444697922,
+      "longitude": -104.988981993456,
+      "verification_question_kinds": [
+        "availability",
+        "final_quote",
+        "screen",
+        "wifi",
+        "event_window"
+      ],
+      "verification_questions": [
+        "Confirm the 10-hour block start time: the page prices a 10-hour block but prints no opening time, so a 09:00-21:00 day cannot be shown to fit.",
+        "Confirm the seat count: the capacity table prints 60 banquet rounds and 150 reception for the first floor gallery.",
+        "Confirm A/V: the page says 'Audio/Visual equipment - please inquire for rates and specs', so no screen is confirmed.",
+        "Confirm whether Wi-Fi is available to attendees in McNichols Building - Community Gallery; the captured page prints no Wi-Fi statement.",
+        "Confirm the hire window for McNichols Building - Community Gallery; the captured page prints no clock interval, so a 09:00-21:00 day cannot be shown to fit."
+      ],
+      "source_url": "https://www.mcnicholsbuilding.com/private-events-rentals/capacity-and-rates",
+      "source_title": "Capacity and Rates | McNichols Civic Center Building (fetched 2026-12-02)",
+      "evidence": {
+        "observed_facts": "The page is headed '2024 Rental Rates' and 'last date of revision 4/5/24'. It prices 'Community Gallery (includes first floor lobby and Nook open space)' at '$2,000' commercial and '$1,500' non-profit under 'ALL DATES'. The capacity table prints 'First Floor - Storytime Gallery' at '60' banquet rounds and '150' reception style. Rental fees are 'based on standard 10 hour block'. It also prints security at '$40/hour per guard with a 4-hour minimum', custodial staffing at '$45/hour per staff member with a 4-hour minimum', and that audio-visual equipment is by inquiry. Address: 144 W Colfax Ave, Denver, CO 80202. No station or stop is printed; the nearest stop is unknown, not inferred. Question for the venue: which RTD stop or station is nearest, and how far on foot?",
+        "inference": "A City-owned civic building at Civic Center Park with published 2024 rates; the room priced for a 50-person event is the Community Gallery, and the page prints a 10-hour block without a start time.",
+        "geo": "https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?address=144+W+Colfax+Ave%2C+Denver%2C+CO+80202&benchmark=Public_AR_Current&format=json",
+        "decision_checks": {
+          "catering": {
+            "state": "unknown",
+            "basis": "The page publishes no catering rule; it lists 'Additional Rental Items' and an event coordinator contact only."
+          },
+          "food_delivery": {
+            "state": "unknown",
+            "basis": "No captured page states whether food may be delivered."
+          },
+          "alcohol": {
+            "state": "unknown",
+            "basis": "The page publishes no alcohol rule."
+          }
+        },
+        "transit": "unknown — the captured page prints the street address but no station or stop; the nearest stop is unknown, not inferred. Gap declared in evidence_summary.md §8 and source_uncertainty_notes.md.",
+        "access": "unknown — the captured page prints no accessibility statement; its only 'Accessibility' match is the site's navigation/footer link, not a room statement. Gap declared in evidence_summary.md §8 and source_uncertainty_notes.md."
+      },
+      "city_slug": "denver-co-us",
+      "accessed_on": "2026-12-02",
+      "needs_human_verify": true,
+      "venue_tier": "shortlist_ready",
+      "tier_reasons": [],
+      "venue_flags": [
+        "screen_unknown",
+        "wifi_unknown",
+        "availability_unconfirmed",
+        "final_quote_required",
+        "duration_unconfirmed"
+      ],
+      "score": 0.545,
+      "score_breakdown": {
+        "budget_efficiency": {
+          "factor": 0.6,
+          "weight": 0.2,
+          "contribution": 0.12
+        },
+        "capacity_fit": {
+          "factor": 1.0,
+          "weight": 0.2,
+          "contribution": 0.2
+        },
+        "catering_flexibility": {
+          "factor": 0.0,
+          "weight": 0.15,
+          "contribution": 0.0
+        },
+        "recording_suitability": {
+          "factor": 0.0,
+          "weight": 0.15,
+          "contribution": 0.0
+        },
+        "booking_path": {
+          "factor": 1.0,
+          "weight": 0.1,
+          "contribution": 0.1
+        },
+        "evidence_freshness": {
+          "factor": 1.0,
+          "weight": 0.1,
+          "contribution": 0.1
+        },
+        "technical_readiness": {
+          "factor": 0.0,
+          "weight": 0.05,
+          "contribution": 0.0
+        },
+        "event_window_fit": {
+          "factor": 0.5,
+          "weight": 0.05,
+          "contribution": 0.025
+        },
+        "total": 0.545
+      }
+    },
+    {
+      "name": "RedLine Contemporary Art Center - Main Exhibition Space",
+      "address": "2350 Arapahoe St, Denver, CO 80205",
+      "capacity_comfortable": 140,
+      "capacity_basis": "venue_claim",
+      "screen_status": "unknown",
+      "wifi_status": "unknown",
+      "catering_policy": "unknown",
+      "recording_suitability": "unknown",
+      "estimated_cost_usd": 3500.0,
+      "cost_basis": "published_rate",
+      "cost_local_amount": 3500.0,
+      "cost_local_currency": "USD",
+      "hourly_rate_usd": null,
+      "estimated_hours": null,
+      "rate_estimate_note": null,
+      "hourly_rate_local": null,
+      "rate_currency": null,
+      "booking_url": "https://www.redlineart.org/event-rental",
+      "cost_rate_unit": "event",
+      "opening_hours": null,
+      "closing_time": null,
+      "max_booking_hours": null,
+      "event_window_status": "unknown",
+      "event_window_evidence": null,
+      "latitude": 39.754862680494,
+      "longitude": -104.986524965811,
+      "verification_question_kinds": [
+        "availability",
+        "final_quote",
+        "screen",
+        "wifi",
+        "event_window"
+      ],
+      "verification_questions": [
+        "Confirm the hire window: the page prints gallery hours (Tue-Sun 11am-5pm) but no event-rental start or end time.",
+        "Confirm what the $3,500 fee covers (hours, set-up, staff); the page prints a single figure.",
+        "Confirm whether a screen or projector is available in RedLine Contemporary Art Center - Main Exhibition Space; the captured page does not name one.",
+        "Confirm whether Wi-Fi is available to attendees in RedLine Contemporary Art Center - Main Exhibition Space; the captured page prints no Wi-Fi statement.",
+        "Confirm the hire window for RedLine Contemporary Art Center - Main Exhibition Space; the captured page prints no clock interval, so a 09:00-21:00 day cannot be shown to fit."
+      ],
+      "source_url": "https://www.redlineart.org/event-rental",
+      "source_title": "Event Rentals - RedLine Contemporary Art Center (fetched 2026-12-02)",
+      "evidence": {
+        "observed_facts": "The page lists 'Main Exhibition Space' at '$3,500' and says it 'can accommodate up to 90 guests at tables, 140 lecture style, or 250 standing reception.' It also prints 'Free on-site & off-site parking' and 'a location that's close to the light rail and many bus stops'. Gallery hours are 'RedLine is open Tuesday through Sunday, 11am–5pm.' Address: 2350 Arapahoe Street, Denver, CO 80205. The page names no station or stop; 'close to the light rail' is not a named stop, so the nearest stop is unknown. Question for the venue: which RTD stop or station is nearest, and how far on foot?",
+        "inference": "A RiNo contemporary art centre with three printed space fees and capacities, free on-site and off-site parking, and a gallery open Tuesday-Sunday 11am-5pm; no hire window is printed, so the 09:00-21:00 fit is unproven.",
+        "geo": "https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?address=2350+Arapahoe+St%2C+Denver%2C+CO+80205&benchmark=Public_AR_Current&format=json",
+        "decision_checks": {
+          "catering": {
+            "state": "unknown",
+            "basis": "The page mentions cocktail hours and wine tastings but publishes no catering rule."
+          },
+          "food_delivery": {
+            "state": "unknown",
+            "basis": "No delivery statement on the captured page."
+          },
+          "alcohol": {
+            "state": "unknown",
+            "basis": "The page mentions wine tastings as an event type but publishes no alcohol permission or licence route."
+          }
+        },
+        "transit": "unnamed — the page prints 'a location that's close to the light rail and many bus stops' but names no station or stop; recorded as unnamed, not as a stop, and no stop is inferred from the address. Gap declared in evidence_summary.md §8 and source_uncertainty_notes.md.",
+        "access": "unknown — the captured page prints no accessibility statement. Gap declared in evidence_summary.md §8 and source_uncertainty_notes.md."
+      },
+      "city_slug": "denver-co-us",
+      "accessed_on": "2026-12-02",
+      "needs_human_verify": true,
+      "venue_tier": "shortlist_ready",
+      "tier_reasons": [],
+      "venue_flags": [
+        "screen_unknown",
+        "wifi_unknown",
+        "availability_unconfirmed",
+        "final_quote_required",
+        "duration_unconfirmed"
+      ],
+      "score": 0.405,
+      "score_breakdown": {
+        "budget_efficiency": {
+          "factor": 0.3,
+          "weight": 0.2,
+          "contribution": 0.06
+        },
+        "capacity_fit": {
+          "factor": 0.6,
+          "weight": 0.2,
+          "contribution": 0.12
+        },
+        "catering_flexibility": {
+          "factor": 0.0,
+          "weight": 0.15,
+          "contribution": 0.0
+        },
+        "recording_suitability": {
+          "factor": 0.0,
+          "weight": 0.15,
+          "contribution": 0.0
+        },
+        "booking_path": {
+          "factor": 1.0,
+          "weight": 0.1,
+          "contribution": 0.1
+        },
+        "evidence_freshness": {
+          "factor": 1.0,
+          "weight": 0.1,
+          "contribution": 0.1
+        },
+        "technical_readiness": {
+          "factor": 0.0,
+          "weight": 0.05,
+          "contribution": 0.0
+        },
+        "event_window_fit": {
+          "factor": 0.5,
+          "weight": 0.05,
+          "contribution": 0.025
+        },
+        "total": 0.405
+      }
+    }
+  ],
+  "lead": [
+    {
+      "name": "McNichols Building - Map Conference Room",
+      "address": "144 W Colfax Ave, Denver, CO 80202",
+      "capacity_comfortable": 25,
+      "capacity_basis": "venue_claim",
+      "screen_status": "unknown",
+      "wifi_status": "unknown",
+      "catering_policy": "unknown",
+      "recording_suitability": "unknown",
+      "estimated_cost_usd": 750.0,
+      "cost_basis": "published_rate",
+      "cost_local_amount": 750.0,
+      "cost_local_currency": "USD",
+      "hourly_rate_usd": null,
+      "estimated_hours": null,
+      "rate_estimate_note": null,
+      "hourly_rate_local": null,
+      "rate_currency": null,
+      "booking_url": "https://www.mcnicholsbuilding.com/private-events-rentals/capacity-and-rates",
+      "cost_rate_unit": "day",
+      "opening_hours": null,
+      "closing_time": null,
+      "max_booking_hours": null,
+      "event_window_status": "unknown",
+      "event_window_evidence": null,
+      "latitude": 39.740444697922,
+      "longitude": -104.988981993456,
+      "verification_question_kinds": [
+        "availability",
+        "final_quote",
+        "screen",
+        "wifi",
+        "event_window"
+      ],
+      "verification_questions": [
+        "Confirm the full-day block's start time; the page prices up to 10 hours but prints no opening time.",
+        "Confirm whether the 2024 rates still apply for a 2027 date.",
+        "Confirm whether a screen or projector is available in McNichols Building - Map Conference Room; the captured page does not name one.",
+        "Confirm whether Wi-Fi is available to attendees in McNichols Building - Map Conference Room; the captured page prints no Wi-Fi statement.",
+        "Confirm the hire window for McNichols Building - Map Conference Room; the captured page prints no clock interval, so a 09:00-21:00 day cannot be shown to fit."
+      ],
+      "source_url": "https://www.mcnicholsbuilding.com/private-events-rentals/capacity-and-rates",
+      "source_title": "Capacity and Rates | McNichols Civic Center Building (fetched 2026-12-02)",
+      "evidence": {
+        "observed_facts": "The page prices 'Map Conference Room, half day = up to 5 hours' at '$500' and 'Map Conference Room, full day = up to 10 hours' at '$750'. The capacity table prints 'Map Room' at '25 (conference style)' and '50' reception. Address: 144 W Colfax Ave, Denver, CO 80202. No station or stop is printed; the nearest stop is unknown, not inferred. Question for the venue: which RTD stop or station is nearest, and how far on foot?",
+        "inference": "A City-owned civic building at Civic Center Park with published 2024 rates; the room priced for a 50-person event is the Community Gallery, and the page prints a 10-hour block without a start time.",
+        "geo": "https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?address=144+W+Colfax+Ave%2C+Denver%2C+CO+80202&benchmark=Public_AR_Current&format=json",
+        "decision_checks": {
+          "catering": {
+            "state": "unknown",
+            "basis": "The page publishes no catering rule; it lists 'Additional Rental Items' and an event coordinator contact only."
+          },
+          "food_delivery": {
+            "state": "unknown",
+            "basis": "No captured page states whether food may be delivered."
+          },
+          "alcohol": {
+            "state": "unknown",
+            "basis": "The page publishes no alcohol rule."
+          }
+        },
+        "transit": "unknown — the captured page prints the street address but no station or stop; the nearest stop is unknown, not inferred. Gap declared in evidence_summary.md §8 and source_uncertainty_notes.md.",
+        "access": "unknown — the captured page prints no accessibility statement; its only 'Accessibility' match is the site's navigation/footer link, not a room statement. Gap declared in evidence_summary.md §8 and source_uncertainty_notes.md."
+      },
+      "city_slug": "denver-co-us",
+      "accessed_on": "2026-12-02",
+      "needs_human_verify": true,
+      "venue_tier": "lead",
+      "tier_reasons": [
+        "capacity_comfortable 25 below minimum 40"
+      ],
+      "venue_flags": [
+        "screen_unknown",
+        "wifi_unknown",
+        "availability_unconfirmed",
+        "final_quote_required",
+        "duration_unconfirmed"
+      ],
+      "score": null,
+      "score_breakdown": null
+    },
+    {
+      "name": "Mile High Station",
+      "address": "2027 West Colfax Ave, Denver, CO 80204",
+      "capacity_comfortable": 1200,
+      "capacity_basis": "venue_claim",
+      "screen_status": "unknown",
+      "wifi_status": "unknown",
+      "catering_policy": "unknown",
+      "recording_suitability": "unknown",
+      "estimated_cost_usd": null,
+      "cost_basis": "unknown",
+      "cost_local_amount": null,
+      "cost_local_currency": null,
+      "hourly_rate_usd": null,
+      "estimated_hours": null,
+      "rate_estimate_note": null,
+      "hourly_rate_local": null,
+      "rate_currency": null,
+      "booking_url": "https://www.milehighstation.com/",
+      "cost_rate_unit": "unknown",
+      "opening_hours": null,
+      "closing_time": null,
+      "max_booking_hours": null,
+      "event_window_status": "unknown",
+      "event_window_evidence": null,
+      "latitude": null,
+      "longitude": null,
+      "verification_question_kinds": [
+        "availability",
+        "cost_unknown",
+        "capacity",
+        "screen",
+        "wifi",
+        "event_window"
+      ],
+      "verification_questions": [
+        "Confirm the room and capacity for a 50-person seated talk: the page prints 'events accommodating up to 1,200' but no room-level capacity.",
+        "Confirm the 2027 rental rate; the page publishes no price.",
+        "Confirm the hire window; the page prints no opening or closing time.",
+        "Confirm whether a screen or projector is available in Mile High Station; the captured page does not name one.",
+        "Confirm whether Wi-Fi is available to attendees in Mile High Station; the captured page prints no Wi-Fi statement.",
+        "Confirm the hire window for Mile High Station; the captured page prints no clock interval, so a 09:00-21:00 day cannot be shown to fit."
+      ],
+      "source_url": "https://www.milehighstation.com/",
+      "source_title": "Mile High Station - Denver event venue (fetched 2026-12-02)",
+      "evidence": {
+        "observed_facts": "The page prints 'Enter a versatile space for your business's meeting, conference or holiday party. The industrial style interior serves as the perfect backdrop for events accommodating up to 1,200.' A client testimonial prints 'In house sound, in house TV monitors, and ample parking is equally attractive to what any professional planner would want to impress their guests.' The address block prints '2027 West Colfax Ave. Denver, CO 80204'. No room-level capacity, price, hire window, catering or alcohol rule is printed. No station or stop is printed; the nearest stop is unknown, not inferred. Question for the venue: which RTD stop or station is nearest, and how far on foot?",
+        "inference": "A large industrial event hall that could absorb 50 people easily, but the package cannot evidence a 50-person room, a rate, or a hire window; it is a discovery lead, not a bookable option.",
+        "decision_checks": {
+          "catering": {
+            "state": "unknown",
+            "basis": "No catering statement on the captured page."
+          },
+          "food_delivery": {
+            "state": "unknown",
+            "basis": "No delivery statement on the captured page."
+          },
+          "alcohol": {
+            "state": "unknown",
+            "basis": "No alcohol statement on the captured page."
+          }
+        },
+        "transit": "unknown — the captured page prints the street address but no station or stop; the nearest stop is unknown, not inferred. Gap declared in evidence_summary.md §8 and source_uncertainty_notes.md.",
+        "access": "unknown — the captured page prints no accessibility statement. Gap declared in evidence_summary.md §8 and source_uncertainty_notes.md."
+      },
+      "city_slug": "denver-co-us",
+      "accessed_on": "2026-12-02",
+      "needs_human_verify": true,
+      "venue_tier": "lead",
+      "tier_reasons": [
+        "material verification question(s): capacity"
+      ],
+      "venue_flags": [
+        "oversized_capacity",
+        "cost_unknown",
+        "screen_unknown",
+        "wifi_unknown",
+        "availability_unconfirmed",
+        "duration_unconfirmed",
+        "map_location_unknown"
+      ],
+      "score": null,
+      "score_breakdown": null
+    },
+    {
+      "name": "RedLine Contemporary Art Center - Reception Area",
+      "address": "2350 Arapahoe St, Denver, CO 80205",
+      "capacity_comfortable": 30,
+      "capacity_basis": "venue_claim",
+      "screen_status": "unknown",
+      "wifi_status": "unknown",
+      "catering_policy": "unknown",
+      "recording_suitability": "unknown",
+      "estimated_cost_usd": 900.0,
+      "cost_basis": "published_rate",
+      "cost_local_amount": 900.0,
+      "cost_local_currency": "USD",
+      "hourly_rate_usd": null,
+      "estimated_hours": null,
+      "rate_estimate_note": null,
+      "hourly_rate_local": null,
+      "rate_currency": null,
+      "booking_url": "https://www.redlineart.org/event-rental",
+      "cost_rate_unit": "event",
+      "opening_hours": null,
+      "closing_time": null,
+      "max_booking_hours": null,
+      "event_window_status": "unknown",
+      "event_window_evidence": null,
+      "latitude": 39.754862680494,
+      "longitude": -104.986524965811,
+      "verification_question_kinds": [
+        "availability",
+        "screen",
+        "wifi",
+        "event_window"
+      ],
+      "verification_questions": [
+        "Confirm the hire window; the page prints no event-rental hours.",
+        "Confirm whether a screen or projector is available in RedLine Contemporary Art Center - Reception Area; the captured page does not name one.",
+        "Confirm whether Wi-Fi is available to attendees in RedLine Contemporary Art Center - Reception Area; the captured page prints no Wi-Fi statement.",
+        "Confirm the hire window for RedLine Contemporary Art Center - Reception Area; the captured page prints no clock interval, so a 09:00-21:00 day cannot be shown to fit."
+      ],
+      "source_url": "https://www.redlineart.org/event-rental",
+      "source_title": "Event Rentals - RedLine Contemporary Art Center (fetched 2026-12-02)",
+      "evidence": {
+        "observed_facts": "The page lists 'Reception Area' at '$900' and prints 'The maximum capacity in the Reception Area is 50 people standing, 30 seated.' Address: 2350 Arapahoe Street, Denver, CO 80205. No station or stop is printed; the nearest stop is unknown, not inferred. Question for the venue: which RTD stop or station is nearest, and how far on foot?",
+        "inference": "A RiNo contemporary art centre with three printed space fees and capacities, free on-site and off-site parking, and a gallery open Tuesday-Sunday 11am-5pm; no hire window is printed, so the 09:00-21:00 fit is unproven.",
+        "geo": "https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?address=2350+Arapahoe+St%2C+Denver%2C+CO+80205&benchmark=Public_AR_Current&format=json",
+        "decision_checks": {
+          "catering": {
+            "state": "unknown",
+            "basis": "The page mentions cocktail hours and wine tastings but publishes no catering rule."
+          },
+          "food_delivery": {
+            "state": "unknown",
+            "basis": "No delivery statement on the captured page."
+          },
+          "alcohol": {
+            "state": "unknown",
+            "basis": "The page mentions wine tastings as an event type but publishes no alcohol permission or licence route."
+          }
+        },
+        "transit": "unknown — the captured page prints the street address but no station or stop; the nearest stop is unknown, not inferred. Gap declared in evidence_summary.md §8 and source_uncertainty_notes.md.",
+        "access": "unknown — the captured page prints no accessibility statement. Gap declared in evidence_summary.md §8 and source_uncertainty_notes.md."
+      },
+      "city_slug": "denver-co-us",
+      "accessed_on": "2026-12-02",
+      "needs_human_verify": true,
+      "venue_tier": "lead",
+      "tier_reasons": [
+        "capacity_comfortable 30 below minimum 40"
+      ],
+      "venue_flags": [
+        "screen_unknown",
+        "wifi_unknown",
+        "availability_unconfirmed",
+        "duration_unconfirmed"
+      ],
+      "score": null,
+      "score_breakdown": null
+    },
+    {
+      "name": "Thrive Workplace Cherry Creek - Think Tank",
+      "address": "201 Milwaukee St Unit 200, Denver, CO 80206",
+      "capacity_comfortable": 32,
+      "capacity_basis": "venue_claim",
+      "screen_status": "confirmed",
+      "wifi_status": "confirmed",
+      "catering_policy": "unknown",
+      "recording_suitability": "unknown",
+      "estimated_cost_usd": 800.0,
+      "cost_basis": "estimated_from_rate",
+      "cost_local_amount": 800.0,
+      "cost_local_currency": "USD",
+      "hourly_rate_usd": 100.0,
+      "estimated_hours": 8,
+      "rate_estimate_note": "Printed hourly rate $100/hour x 8 hours for the 09:00-17:00 fallback window; the page prices this room hourly and prints no day rate.",
+      "hourly_rate_local": 100.0,
+      "rate_currency": "USD",
+      "booking_url": "https://thriveworkplace.com/locations/cherry-creek/",
+      "cost_rate_unit": "hour",
+      "opening_hours": null,
+      "closing_time": null,
+      "max_booking_hours": null,
+      "event_window_status": "unknown",
+      "event_window_evidence": null,
+      "latitude": 39.719464160683,
+      "longitude": -104.95227363874,
+      "verification_question_kinds": [
+        "availability",
+        "event_window",
+        "final_quote"
+      ],
+      "verification_questions": [
+        "Confirm the hire window; the page prints no opening or closing time for meeting-room bookings.",
+        "Confirm the hire window for Thrive Workplace Cherry Creek - Think Tank; the captured page prints no clock interval, so a 09:00-21:00 day cannot be shown to fit.",
+        "Confirm the all-in 2027 cost for Thrive Workplace Cherry Creek - Think Tank; the rate used here is a printed rate, not a written quote, and tax, staff and cleaning are not stated."
+      ],
+      "source_url": "https://thriveworkplace.com/locations/cherry-creek/",
+      "source_title": "Cherry Creek coworking and meeting rooms - Thrive Workplace (fetched 2026-12-02)",
+      "evidence": {
+        "observed_facts": "The page prints 'Cherry Creek has three meeting rooms for groups of 2 to 32, plus a Training Room that doubles as event space. Book by the hour or by the day'. The room cards read 'Think Tank' with '$100/hr' and '32 person', 'Chat Room' with '$75/hour' and '8 person', and 'Speakeasy' with '$25/hour' and '3 person'. Its FAQ prints 'Spaces include meeting rooms for 1-12 people, training rooms for 13-80 people, and dedicated event space, with Wi-Fi, displays, and coffee service included.' Address: '201 Milwaukee St Unit 200, Denver, CO 80206'. No station or stop is printed.",
+        "inference": "The only Cherry Creek room with a printed hourly price is too small for a 50-person brief; the page says a training room for 13-80 exists but prints no price for it, so the cluster cannot be closed on this evidence.",
+        "geo": "https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?address=201+Milwaukee+St%2C+Denver%2C+CO+80206&benchmark=Public_AR_Current&format=json",
+        "decision_checks": {
+          "catering": {
+            "state": "unknown",
+            "basis": "The FAQ prints 'coffee service included' but no catering rule."
+          },
+          "food_delivery": {
+            "state": "unknown",
+            "basis": "No delivery statement on the captured page."
+          },
+          "alcohol": {
+            "state": "unknown",
+            "basis": "No alcohol statement on the captured page."
+          }
+        },
+        "transit": "unknown — the captured page prints the street address but no station or stop; the nearest stop is unknown, not inferred. Gap declared in evidence_summary.md §8 and source_uncertainty_notes.md.",
+        "access": "unknown — the captured page prints no accessibility statement. Gap declared in evidence_summary.md §8 and source_uncertainty_notes.md."
+      },
+      "city_slug": "denver-co-us",
+      "accessed_on": "2026-12-02",
+      "needs_human_verify": true,
+      "venue_tier": "lead",
+      "tier_reasons": [
+        "capacity_comfortable 32 below minimum 40"
+      ],
+      "venue_flags": [
+        "availability_unconfirmed",
+        "final_quote_required",
+        "duration_unconfirmed"
+      ],
+      "score": null,
+      "score_breakdown": null
+    }
+  ]
+}

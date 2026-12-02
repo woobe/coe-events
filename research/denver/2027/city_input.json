@@ -1,0 +1,39 @@
+{
+ "city_slug": "denver-co-us",
+ "city_name": "Denver",
+ "country": "United States",
+ "target_date": null,
+ "date_window": "2027-01-01 to 2027-12-31",
+ "target_attendance": 50,
+ "currency": "USD",
+ "currency_assumptions": [
+  "Venue prices are researched and stored in USD (cost_local_amount / cost_local_currency = USD). No foreign-exchange conversion is used: every printed figure is already in US dollars.",
+  "Denver venue pages quote prices with tax treatment largely unstated. The recorded local amount is the printed figure exactly as published; no Colorado state sales tax (2.9%) or Denver combined rate is added or removed, and a final-quote question is attached wherever a page does not state whether tax is included.",
+  "Where a venue publishes a full-day or per-event price it is recorded as cost_rate_unit day or event. Where a venue publishes only an hourly rate (the Denver Parks recreation-centre inventory and Thrive Cherry Creek), the record is an estimated_from_rate at the printed hourly rate x 8 hours for the 09:00-17:00 fallback window, with the multiplication stated in rate_estimate_note. No hourly rate is silently converted into a day price.",
+  "Scoring uses the 8-hour fallback window (09:00-17:00), matching the period bundle contract that accepts only 8 or 9 hours. The scorer's --event-date is set to the research access date 2026-12-02 because no 2027 date is selected: the freshness weight then measures evidence age at research time, not at an event. No 2027 date is selected, ranked or recommended.",
+  "The brief's preferred 09:00-21:00 window (12 hours) is recorded in reviewed-inputs.json event_context.preferred_duration_hours but cannot be scored by the period scorer, which accepts 8 or 9 hours only; the event-window grade in each venue record therefore reports whether the printed window covers the 09:00-17:00 fallback."
+ ],
+ "workflow_phase": "venue",
+ "budget_usd": 5000.0,
+ "research_completed_on": "2026-12-02",
+ "holiday_and_school_context_note": "Only the US (federal public), US-CO (Colorado state public) and US-CO:dps (Denver Public Schools school) rows in the plan-event holiday registry edition 9be2c344 are used for date context; the US-CO and US-CO:dps rows are identical in edition 3778bbbb (the edition installed at build time) and edition e37cb4cc carries no US-CO or US-CO:dps rows, so it is not the source. No US, Colorado or DPS holiday date is stated in this package from any other source. The US layer covers 2027-01-01..2028-01-07 in twelve rows. The US-CO layer covers 2027-01-01..2028-01-07 in twelve rows across two coverage rows. The US-CO:dps coverage is three rows (2027-01-01..2027-06-04; 2027-06-05..2027-08-22; 2027-08-23..2028-01-07); the middle row is flagged needs_human_verify because the summer break 2027-06-05..2027-08-22 is attested only as the complement of the printed last day of school (4 June 2027) and the printed first day of school (23 August 2027). There is no City and County of Denver municipal row in the registry, so no city holiday is asserted. Colorado's October state holiday is Frances Xavier Cabrini Day on the first Monday (2027-10-04), not the federal Columbus Day on 2027-10-11. No date is selected, ranked or recommended.",
+ "open_questions": [
+  "No date is selected, ranked or recommended in this run. The whole 2027 calendar year was swept and the venue set is date-independent; every venue carries its own availability question.",
+  "25 rooms from 8 operators were assessed: 17 publish a printed price or rate and 8 publish none. The priced set runs from USD 432.00 (five Denver Parks recreation-centre rooms at USD 54/hour x 8 hours for the 09:00-17:00 fallback) to USD 3,500.00 (RedLine Main Exhibition Space, per event); 0 records are over the USD 5,000 soft budget. Nine records sit at or under USD 650 for an 8-hour block: five Denver Parks rooms at USD 432, History Colorado's Ballantine Classroom at USD 550 weekday full day and 3rd Floor Boardroom at USD 600 weekday full day, and Platt Park and Barnum at USD 648.",
+  "The 09:00 start is the binding constraint, not price. 6 rooms print a window that covers the full 09:00-17:00 block: History Colorado's Ballantine Classroom, 3rd Floor Boardroom and Martin Foundation Room (daytime hire 'event to conclude by 5:00 PM'), Glenarm Recreation Center (Mon-Thu 6:00 a.m.-8:00 p.m.), Carla Madison Recreation Center (Mon-Fri 5:30 a.m.-8:00 p.m.) and Scheitler Recreation Center (Mon-Thu 6:00 a.m.-8:30 p.m.). No room publishes a 09:00-21:00 hire window.",
+  "11 rooms publish no hire window at all (the three Alliance Center rooms, Mile High Station, both McNichols rooms, Denver Public Library Park View, all three RedLine rooms and Thrive Cherry Creek), so a 09:00-21:00 day cannot be shown to fit there. 8 rooms print a window that cannot reach 17:00.",
+  "Transit is the weakest field: 3 of 25 records (all three Alliance Center rooms, one building) name a stop on their own captured page - the page prints 'less than a block from Union Station'. RedLine's Main Exhibition Space prints 'close to the light rail and many bus stops' without naming one, so that is recorded as unnamed, not as a stop. The other 21 records carry an explicit per-record unknown in evidence.transit ('the nearest stop is unknown, not inferred'); no stop is inferred from an address.",
+  "Alcohol is answered 'no' on 7 records (Denver Parks prohibits it) and as a route on 3 (The Alliance Center: 'Alcohol can be brought in for some private events only'); 15 records are unknown. No venue page publishes an alcohol permission for a rented room. The Colorado Liquor Enforcement Division host did not resolve from this host (curl: 'Could not resolve host: dvl.colorado.gov'), so no state fee or filing window is cited.",
+  "Food delivery is unanswered on all 25 records: no captured Denver venue page states whether a caterer may deliver. Catering is answered on 14 records, all outside_allowed (7 Denver Parks, 3 Alliance Center, 4 Denver Public Library); 11 are unknown.",
+  "Screen is confirmed on 7 rooms (three History Colorado daytime rooms, three Central Library rooms and Thrive Cherry Creek); one room, History Colorado's Cafe Rendezvous, states that basic A/V is not available. Wi-Fi is confirmed on 1 room (Thrive Cherry Creek) and 24 records publish no Wi-Fi statement at all.",
+  "Access is unprinted at venue level on 24 of 25 records: no captured Denver page states step-free entry, lift or an accessible WC. The DPL guide's Park View entry prints 'dedicated, all-gender restrooms designed for comfort, privacy, and accessibility' and '2 accessible stalls', which is a restroom-level partial only. Every record carries evidence.access and the gap is declared.",
+  "No venue is closed in the capture set, so venues.closed.json is empty. No Denver venue page in the captures announces a closure or a paused rental programme.",
+  "None of the 25 records is a booking, a hold or a partner commitment; every price is a published rate, never a written quote.",
+  "The community map: 5 active in-person groups and 5 intermittent; no dormant group is recorded. All 10 carry a stored public contact route; 2 publish collaboration or sponsorship language (Denver AI, Denver Data Dialogues) and are the only records with cohost_open true.",
+  "The 2027 calendar has 2 organiser-dated rows: ETHDenver (related) and FAN EXPO Denver (major_other). FinAi Banking Summit (2027-03-01..02) was listed on miragather.com but its organiser page returned HTTP 403, so it is not recorded; no organiser 2027 date was found for Great American Beer Festival, Denver March Powwow, Denver Film Festival or Colorado Startup Week."
+ ],
+ "recommendation": {
+  "selected_venue": null,
+  "rationale": "Run A evidence package only. No venue is selected and no date is proposed; Joe decides both from the evidence. The scorer's tiers are recorded in venues.shortlist.json at the 8-hour fallback window."
+ }
+}

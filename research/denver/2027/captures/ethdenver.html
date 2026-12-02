@@ -1,0 +1,121 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="dark">
+<title>ETHDenver 10 &middot; Coming soon</title>
+<meta name="description" content="ETHDenver 10, the original blockchain festival, returns to Denver on March 24 and 25, 2027. New website in the works: full event details and registration information coming soon. ETHDenver 2027 will not ask you to connect a wallet.">
+<link rel="canonical" href="https://ethdenver.com/">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://ethdenver.com/">
+<meta property="og:title" content="ETHDenver 10 &middot; Coming soon">
+<meta property="og:description" content="The original blockchain festival, 10th edition. Denver, March 24 and 25, 2027.">
+<meta property="og:image" content="https://ethdenver.com/assets/og-ethdenver.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:site" content="@ethereumdenver">
+<link rel="icon" href="/assets/favicon-2.png" type="image/png">
+<link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..100,400..900&display=swap">
+<style>
+:root { --ink: #110B22; --graphite: #1A1133; --snow: #F2F4F6; --mist: #AEB7C2; --magenta: #EF3E9B; --magenta-btn: #D42A83; --line: rgb(174 183 194 / .28); --f: "Archivo", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
+* { box-sizing: border-box; }
+html, body { margin: 0; min-height: 100%; }
+body { position: relative; min-height: 100svh; display: flex; flex-direction: column; background: var(--ink); color: var(--snow); font: 400 1rem/1.55 var(--f); -webkit-font-smoothing: antialiased; }
+/* Background from mockup E1 v2: three festival photos crossfade with a slow zoom under a dark wash */
+.slides { position: fixed; inset: 0; z-index: -2; overflow: hidden; }
+.slides img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; opacity: 0; transform: scale(1.06); transition: opacity 1.6s ease, transform 9s ease-out; }
+.slides img.on { opacity: 1; transform: scale(1); }
+.wash { position: fixed; inset: 0; z-index: -1; background: radial-gradient(90% 70% at 50% 40%, rgb(17 11 34 / .7), rgb(17 11 34 / .92) 75%), linear-gradient(0deg, rgb(17 11 34 / .95), transparent 50%); }
+#sky { position: fixed; inset: 0; z-index: -1; width: 100%; height: 100%; pointer-events: none; }
+/* Animated logo from the ETHDenver 10 drafts: the lockup floats, and a light sweeps across it */
+.edlogo { position: relative; display: block; width: min(78vw, 420px); margin: 0 auto; animation: float 7s ease-in-out infinite; filter: drop-shadow(0 18px 50px rgb(237 60 154 / .35)); }
+.edlogo .sheen { position: absolute; inset: 0; -webkit-mask: url(/assets/lockup.webp) center / contain no-repeat; mask: url(/assets/lockup.webp) center / contain no-repeat; background: linear-gradient(105deg, transparent 35%, rgb(255 255 255 / .75) 50%, transparent 65%) no-repeat; background-size: 260% 100%; animation: sweep 6s ease-in-out infinite; }
+@keyframes sweep { 0%, 55% { background-position: 120% 0; } 85%, 100% { background-position: -20% 0; } }
+@keyframes float { 0%, 100% { transform: translateY(0); } 50% { transform: translateY(-6px); } }
+@media (prefers-reduced-motion: reduce) { .edlogo, .edlogo .sheen { animation: none; } .slides img { transition: none; transform: none; } }
+/* One screen, no scrolling (John, 2 Nov 16:16): every size below scales with the window's height as well as its width */
+body { height: 100svh; min-height: 0; }
+main { position: relative; flex: 1; min-height: 0; display: flex; flex-direction: column; align-items: center; justify-content: center; text-align: center; padding: clamp(12px, 3vh, 40px) 16px 0; }
+.edlogo { width: auto; }
+.lockup { height: clamp(96px, 27vh, 300px); width: auto; display: block; }
+.soon { margin: clamp(4px, 1.6vh, 18px) 0 0; font-weight: 850; font-stretch: 62%; font-variation-settings: "wdth" 62; text-transform: uppercase; letter-spacing: .02em; font-size: min(clamp(2.6rem, 1.4rem + 6vw, 6rem), 10.5vh); line-height: .9; }
+.when { margin: clamp(6px, 1.4vh, 14px) 0 0; font-size: clamp(1rem, .9rem + .45vw, 1.25rem); font-weight: 700; }
+.when span { color: var(--magenta); padding: 0 .35em; }
+.tag { margin: 2px 0 0; color: var(--mist); font-size: clamp(.9rem, .85rem + .2vw, 1rem); }
+.works { margin: clamp(10px, 2.6vh, 28px) 0 0; padding-top: clamp(10px, 2.2vh, 22px); border-top: 1px solid var(--line); max-width: 34rem; font-size: clamp(.95rem, .9rem + .2vw, 1.05rem); line-height: 1.45; color: #DAD4EA; }
+.works b { color: var(--snow); font-weight: 700; }
+.safe { margin: clamp(10px, 2.2vh, 22px) auto 0; max-width: 34rem; padding: clamp(10px, 1.8vh, 16px) clamp(14px, 2vw, 20px); text-align: left; background: rgb(17 11 34 / .78); border: 1px solid var(--line); border-left: 4px solid var(--magenta); }
+.safe h2 { margin: 0 0 4px; font-size: .75rem; font-weight: 800; letter-spacing: .14em; text-transform: uppercase; color: var(--magenta); }
+.safe p { margin: 0; font-size: clamp(.875rem, .84rem + .15vw, .95rem); line-height: 1.5; color: #DAD4EA; }
+.safe b { color: var(--snow); }
+.safe a { color: var(--snow); }
+footer { position: relative; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px 20px; width: 100%; max-width: 72rem; margin: 0 auto; padding: clamp(10px, 2vh, 18px) 16px; color: var(--mist); font-size: .8125rem; }
+footer .legal { display: flex; flex-wrap: wrap; gap: 4px 14px; justify-content: center; margin: 0; }
+footer a { color: var(--mist); text-decoration: none; }
+footer a:hover { color: var(--snow); text-decoration: underline; }
+.social { display: flex; gap: 4px; list-style: none; margin: 0; padding: 0; }
+.social a { display: grid; place-items: center; width: 40px; height: 40px; color: var(--snow); border: 1px solid transparent; }
+.social a:hover { color: var(--magenta); border-color: var(--line); text-decoration: none; }
+.social svg { width: 18px; height: 18px; }
+@media (max-width: 640px) { footer { flex-direction: column; justify-content: center; } }
+@media (max-width: 640px) { footer { gap: 2px 20px; padding-top: 8px; } .social a { width: 36px; height: 36px; } }
+/* Short phones (iPhone SE and the like): a smaller logo and tighter spacing keep it on one screen */
+@media (max-height: 720px) and (max-width: 640px) { .lockup { height: 18vh; } .soon { font-size: 2.3rem; } .works { margin-top: 8px; padding-top: 8px; } .safe { margin-top: 8px; } .safe p { font-size: .8125rem; line-height: 1.42; } footer { font-size: .75rem; } }
+a:focus-visible { outline: 3px solid var(--magenta); outline-offset: 3px; }
+</style>
+</head>
+<body>
+<div class="slides" aria-hidden="true">
+  <img class="on" src="/assets/panel.webp" alt="">
+  <img src="/assets/gallery-crowd.webp" alt="" loading="lazy">
+  <img src="/assets/art-gallery.webp" alt="" loading="lazy">
+</div>
+<div class="wash" aria-hidden="true"></div>
+<canvas id="sky" aria-hidden="true"></canvas>
+<main>
+  <h1 style="margin:0"><span class="edlogo"><img class="lockup" src="/assets/lockup.webp" alt="ETHDenver 10" width="720" height="540"><i class="sheen" aria-hidden="true"></i></span></h1>
+  <p class="soon">Coming soon</p>
+  <p class="when">March 24 &amp; 25, 2027<span aria-hidden="true">&middot;</span>Denver</p>
+  <p class="tag">The original blockchain festival. 10th edition.</p>
+  <p class="works"><b>New website in the works.</b> Full event details and registration information coming soon.</p>
+  <section class="safe" aria-labelledby="safe-h">
+    <h2 id="safe-h">Stay safe: watch for fake ETHDenver sites</h2>
+    <p><b>ETHDenver 2027 will not ask you to connect a wallet, sign a transaction, or claim a token, NFT or airdrop.</b> A site that asks for any of these for ETHDenver 2027 is a scam. Our only website is <b>ethdenver.com</b>, and news comes from here and <a href="https://x.com/ethereumdenver" target="_blank" rel="noopener">@ethereumdenver</a> on X.</p>
+  </section>
+</main>
+<footer>
+  <ul class="social" aria-label="ETHDenver on social media">
+        <li><a target="_blank" rel="noopener" href="https://x.com/ethereumdenver" aria-label="ETHDenver on X"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M18.901 1.153h3.68l-8.04 9.19L24 22.846h-7.406l-5.8-7.584-6.638 7.584H.474l8.6-9.83L0 1.154h7.594l5.243 6.932ZM17.61 20.644h2.039L6.486 3.24H4.298Z"/></svg></a></li>
+        <li><a target="_blank" rel="noopener" href="https://t.me/Ethdenver" aria-label="ETHDenver on Telegram"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M11.944 0A12 12 0 0 0 0 12a12 12 0 0 0 12 12 12 12 0 0 0 12-12A12 12 0 0 0 12 0a12 12 0 0 0-.056 0zm4.962 7.224c.1-.002.321.023.465.14a.506.506 0 0 1 .171.325c.016.093.036.306.02.472-.18 1.898-.962 6.502-1.36 8.627-.168.9-.499 1.201-.82 1.23-.696.065-1.225-.46-1.9-.902-1.056-.693-1.653-1.124-2.678-1.8-1.185-.78-.417-1.21.258-1.91.177-.184 3.247-2.977 3.307-3.23.007-.032.014-.15-.056-.212s-.174-.041-.249-.024c-.106.024-1.793 1.14-5.061 3.345-.48.33-.913.49-1.302.48-.428-.008-1.252-.241-1.865-.44-.752-.245-1.349-.374-1.297-.789.027-.216.325-.437.893-.663 3.498-1.524 5.83-2.529 6.998-3.014 3.332-1.386 4.025-1.627 4.476-1.635z"/></svg></a></li>
+        <li><a target="_blank" rel="noopener" href="https://discord.gg/sporkdao" aria-label="ETHDenver on Discord"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M19.5 5.3A17 17 0 0 0 15.3 4l-.5 1a15.6 15.6 0 0 0-5.6 0l-.5-1a17 17 0 0 0-4.2 1.3C1.9 9.3 1.2 13.2 1.5 17a17 17 0 0 0 5.2 2.6l1.1-1.7c-.6-.2-1.2-.5-1.7-.8l.4-.3a12 12 0 0 0 11 0l.4.3c-.5.3-1.1.6-1.7.8l1.1 1.7a17 17 0 0 0 5.2-2.6c.4-4.4-.6-8.3-3.3-11.7ZM8.7 14.7c-1 0-1.8-.9-1.8-2s.8-2 1.8-2 1.8.9 1.8 2-.8 2-1.8 2Zm6.6 0c-1 0-1.8-.9-1.8-2s.8-2 1.8-2 1.8.9 1.8 2-.8 2-1.8 2Z"/></svg></a></li>
+        <li><a target="_blank" rel="noopener" href="https://www.instagram.com/ethdenver" aria-label="ETHDenver on Instagram"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4.2"/><circle cx="17.4" cy="6.6" r="1.1" fill="currentColor" stroke="none"/></svg></a></li>
+        <li><a target="_blank" rel="noopener" href="https://www.linkedin.com/company/ethdenver/" aria-label="ETHDenver on LinkedIn"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M20.45 20.45h-3.56v-5.57c0-1.33-.02-3.04-1.85-3.04-1.85 0-2.14 1.45-2.14 2.94v5.67H9.35V9h3.41v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28ZM5.34 7.43a2.06 2.06 0 1 1 0-4.13 2.06 2.06 0 0 1 0 4.13ZM7.12 20.45H3.56V9h3.56v11.45Z"/></svg></a></li>
+        <li><a target="_blank" rel="noopener" href="https://www.youtube.com/@ETHDenver" aria-label="ETHDenver on YouTube"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M23.5 6.2a3 3 0 0 0-2.1-2.1C19.5 3.6 12 3.6 12 3.6s-7.5 0-9.4.5A3 3 0 0 0 .5 6.2 31.6 31.6 0 0 0 0 12a31.6 31.6 0 0 0 .5 5.8 3 3 0 0 0 2.1 2.1c1.9.5 9.4.5 9.4.5s7.5 0 9.4-.5a3 3 0 0 0 2.1-2.1A31.6 31.6 0 0 0 24 12a31.6 31.6 0 0 0-.5-5.8ZM9.6 15.6V8.4l6.2 3.6-6.2 3.6Z"/></svg></a></li>
+      </ul>
+  <p class="legal"><span>&copy; 2026 ETHDenver</span><a href="/terms-conditions/">Terms</a><a href="/privacy-policy/">Privacy</a><a href="/contributor-agreement/">Contributor Agreement</a><a href="/cdn-cgi/l/email-protection#ccbfbca3a2bfa3bebfa4a5bc8ca9b8a4a8a9a2baa9bee2afa3a1"><span class="__cf_email__" data-cfemail="b3c0c3dcddc0dcc1c0dbdac3f3d6c7dbd7d6ddc5d6c19dd0dcde">[email&#160;protected]</span></a></p>
+</footer>
+<script data-cfasync="false" src="/cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js"></script><script>
+/* The photos crossfade every 6 seconds; they stay on the first one for people who ask for less motion. */
+(function () {
+  var imgs = document.querySelectorAll(".slides img"), i = 0;
+  if (imgs.length < 2 || matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+  setInterval(function () { imgs[i].classList.remove("on"); i = (i + 1) % imgs.length; imgs[i].classList.add("on"); }, 6000);
+})();
+/* A quiet star field. No motion for people who ask for less. */
+(function () {
+  var c = document.getElementById("sky"), x = c.getContext && c.getContext("2d"); if (!x) return;
+  var still = matchMedia("(prefers-reduced-motion: reduce)").matches, stars = [], w, h, d = Math.min(devicePixelRatio || 1, 2);
+  function size() { w = innerWidth; h = innerHeight; c.width = w * d; c.height = h * d; x.setTransform(d, 0, 0, d, 0, 0);
+    stars = []; for (var i = 0, n = Math.round(w * h / 16000); i < n; i++) stars.push({ x: Math.random() * w, y: Math.random() * h, r: Math.random() * 1.1 + .3, p: Math.random() * 6.3, s: .4 + Math.random() * 1.2, m: Math.random() < .12 }); }
+  function draw(t) { x.clearRect(0, 0, w, h);
+    for (var i = 0; i < stars.length; i++) { var s = stars[i], a = still ? .55 : .25 + .6 * (.5 + .5 * Math.sin(s.p + t / 1000 * s.s));
+      x.globalAlpha = a; x.fillStyle = s.m ? "#EF3E9B" : "#F2F4F6"; x.beginPath(); x.arc(s.x, s.y, s.r, 0, 6.283); x.fill(); }
+    if (!still) requestAnimationFrame(draw); }
+  size(); addEventListener("resize", function () { size(); if (still) draw(0); }); requestAnimationFrame(draw);
+})();
+</script>
+</body>
+</html>

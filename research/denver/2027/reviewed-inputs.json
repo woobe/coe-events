@@ -1,0 +1,557 @@
+{
+ "schema_version": "city-reviewed-inputs/1",
+ "city_slug": "denver-co-us",
+ "event_context": {
+  "attendance": 50,
+  "duration_hours": 8,
+  "preferred_duration_hours": 12,
+  "soft_budget_usd": 5000.0,
+  "start_local": "09:00"
+ },
+ "holiday_registry": {
+  "host_jurisdiction_id": "US-CO:dps",
+  "public_jurisdiction_id": "US-CO",
+  "federal_jurisdiction_id": "US",
+  "edition_note": "plan-event holiday registry edition 9be2c344 (current on 2026-12-02), read-only; US federal, US-CO state and US-CO:dps school rows only. The US-CO and US-CO:dps rows are identical in edition 3778bbbb (the edition installed at build time): 12 US-CO rows and 16 US-CO:dps rows in both. Edition e37cb4cc carries 60 jurisdictions and no US-CO or US-CO:dps rows, so it is not the source. US and US-CO each attest 2027-01-01..2028-01-07. The US-CO:dps coverage is three rows: 2027-01-01..2027-06-04, 2027-06-05..2027-08-22 (flagged needs_human_verify as a complement-only summer bound) and 2027-08-23..2028-01-07."
+ },
+ "local_requirements": {
+  "alcohol": {
+   "check_status": "checked_with_gap",
+   "checked_on": "2026-12-02",
+   "language": "en",
+   "needs_human_verify": true,
+   "quote": "Alcohol can be brought in for some private events only, please inquire for more details.",
+   "source_locator": "The Alliance Center event-spaces page (captures/alliance_spaces.html); corroborated by the Denver Parks rentals FAQ ('Alcoholic beverages, smoking, and the use of smoking devices are prohibited.')",
+   "source_title": "Events | Book Your Event Now - The Alliance Center",
+   "source_url": "https://www.thealliancecenter.org/event-spaces",
+   "value": {
+    "authority": "Colorado Liquor Enforcement Division (state licensing), with each venue's own permission rule",
+    "licensing_route": "Every captured venue page frames alcohol as a permission question rather than a room property. Denver Parks prohibits it outright in every recreation-centre room. The Alliance Center allows alcohol 'brought in for some private events only' on inquiry. History Colorado, McNichols, Denver Public Library, RedLine, Mile High Station and Thrive publish no alcohol rule, so the licence route for those rooms is unknown. A special-event liquor permit from the Colorado Liquor Enforcement Division is the state route named in general Colorado practice, but no state page is captured here and no fee or filing window is asserted.",
+    "event_implication": "Alcohol at a rented room is an event-licence question, never a property of the room. A hotel bar or a restaurant inside the venue is not a licensed permission for the rented space.",
+    "state": "route_only",
+    "unknown": "Which party holds the licence for each room, which Colorado permit applies, and the current state fee and filing window.",
+    "venue_level": "prohibited on 7 of 25 records (all Denver Parks); route_only on 3 (The Alliance Center); unknown on 15."
+   },
+   "gap": "dvl.colorado.gov did not resolve from this host on 2026-12-02 (curl: 'Could not resolve host: dvl.colorado.gov'), so no Colorado Liquor Enforcement Division page is captured and no state fee or filing window is cited."
+  },
+  "food": {
+   "check_status": "checked_with_gap",
+   "checked_on": "2026-12-02",
+   "language": "en",
+   "needs_human_verify": true,
+   "quote": "You may use any catering service you choose. Catering must remain within your rented space, and use of kitchens must be agreed upon prior to your arrival.",
+   "source_locator": "Recreation Center Room Rentals FAQ, 'What about catering?' (captures/dpr_rec_rentals.html)",
+   "source_title": "Recreation Center Room Rentals - City and County of Denver",
+   "source_url": "https://denvergov.org/Government/Agencies-Departments-Offices/Agencies-Departments-Offices-Directory/Parks-Recreation/Recreation-Centers-Pools/Activities/Recreation-Center-Rentals/Recreation-Center-Room-Rentals",
+   "value": {
+    "authority": "Venue permission, with Denver Department of Public Health & Environment as the food-safety authority",
+    "venue_catering": "outside_allowed on 14 of 25 records (7 Denver Parks, 3 Alliance Center, 4 Denver Public Library); unknown on 11.",
+    "food_delivery": "unknown on 25 of 25 records; no captured Denver page states whether a caterer may deliver.",
+    "state": "outside_allowed",
+    "unknown": "Whether delivery is permitted at any venue, and the Denver food-truck or temporary-food-establishment permit route and fee.",
+    "venue_level": "catering outside_allowed 14 / unknown 11; food delivery unknown 25."
+   },
+   "gap": "No Denver Department of Public Health & Environment permit page was captured, so no county food-permit fee or timeline is cited."
+  }
+ },
+ "declared_gaps": [
+  "No 2027 availability, hold or quote exists anywhere in this package. Every record carries an availability question; nothing is a booking.",
+  "Eight of 25 rooms publish no price: the three Alliance Center rooms, Mile High Station and the four Denver Public Library rooms. Their cost is unknown, not zero.",
+  "Three of 25 records (all three Alliance Center rooms, one building) name a transit stop on their own captured page - the page prints 'less than a block from Union Station'. RedLine's Main Exhibition Space prints 'close to the light rail and many bus stops' without naming a stop, so it is recorded as unnamed. The other 21 records carry an explicit per-record unknown in evidence.transit; no stop is inferred from an address.",
+  "Accessibility is unanswered at venue level on 24 of 25 records. No captured Denver venue page prints an accessibility statement (step-free entry, lift, accessible WC); the DPL guide's only concrete line is Park View's 'dedicated, all-gender restrooms designed for comfort, privacy, and accessibility' and '2 accessible stalls', a restroom statement graded partial. Every record carries evidence.access and no access claim is made beyond the captured text.",
+  "Coordinates are Census address-range interpolations, not doors. One of 25 pins is unsourced: the US Census Geocoder returned no match for Mile High Station's printed address, and its only near match resolved to 2027 E Colfax Ave (a different street), which is recorded as a failed lookup rather than used.",
+  "The 09:00 start fails in 8 of 25 rooms and is unproven in 11: History Colorado's Cafe Rendezvous sells an evening block only; three Denver Public Library rooms print Saturday-Sunday 11am-5pm (Gates, 7th Floor Training Room, Vida Ellison) while Park View prints 'Flexible - available upon request' and sits in the unknown group; Highland and Platt Park close at 16:00 on weekdays and are shut at weekends; La Alma and Barnum open at 10:00. No room publishes a 09:00-21:00 window.",
+  "Eleven rooms publish no hire window at all (three Alliance Center, Mile High Station, two McNichols, Denver Public Library Park View, three RedLine, Thrive Cherry Creek), so a 12-hour day cannot be shown to fit there.",
+  "Alcohol is prohibited on 7 records (Denver Parks), a route on 3 (The Alliance Center) and unknown on 15. No venue page publishes an alcohol permission for a rented room. The Colorado Liquor Enforcement Division host did not resolve from this work host, so no state licence fee or filing window is cited.",
+  "Food delivery is unknown on 25 of 25 records. Catering is outside_allowed on 14 (7 Denver Parks, 3 Alliance Center, 4 Denver Public Library) and unknown on 11.",
+  "Wi-Fi is confirmed on 1 room (Thrive Cherry Creek) and screen on 7 (three History Colorado daytime rooms, three Denver Public Library rooms, Thrive Cherry Creek); History Colorado's Cafe Rendezvous states that basic A/V is not available, and 24 records publish no Wi-Fi statement.",
+  "Photo coverage is thin: 8 images across 8 rooms; 17 rooms have no image that identifies the room, each with a recorded reason.",
+  "RiNo is covered by one operator only (RedLine, three rooms). Posner Center, INDUSTRY RiNo Station, The Source and Green Spaces publish no room-level capacity or rate on a captured page, so they are declared gaps rather than records.",
+  "Cherry Creek is covered by one room with a printed price (Thrive Cherry Creek Think Tank, 32 people) and it is below the 50-person brief. The page says a Training Room for 13-80 exists but prints no price, so the cluster cannot be closed.",
+  "LoDo/Union Station is covered by one operator (The Alliance Center, three rooms) plus Mile High Station. No Union Station hotel meeting room rate was captured; The Crawford Hotel and Union Station pages returned 404.",
+  "Denver Tech Center has no record at all. Office Evolution's DTC page timed out or returned 504 on every attempt and no DTC venue with a printed room rate was captured.",
+  "The 2027 calendar has 2 organiser-dated rows. FinAi Banking Summit (2027-03-01..02) appears on miragather.com but its organiser page returned HTTP 403, so it is not recorded. Great American Beer Festival, Denver March Powwow and Denver Film Festival printed no 2027 date or did not respond; Colorado Startup Week's site prints only 'Sept. 14-18, 2026'.",
+  "No AI Tinkerers Denver chapter could be confirmed: denver.aitinkerers.org redirects to the global site, the captured global page shows no Denver city entry, and aitinkerers.org/all_cities returned HTTP 403 (Cloudflare body saved as aitinkerers_all.html), so the city list behind that page is only partly visible. This is 'not confirmed', not evidence that no Denver chapter exists.",
+  "The miragather.com pages are JavaScript-rendered; the two Denver 2027 rows were read from the saved page's embedded JSON, and an unknown number of further rows may sit behind pagination that the capture does not include.",
+  "No venue is closed in the capture set, so venues.closed.json is empty. This is a finding about the captured pages, not a claim that no Denver venue has closed."
+ ],
+ "notes": "Run A evidence package for Denver 2027. Research only: no store, no page, no render, no publish, no git, no registry edit, no memory-bank edit. Every source was fetched on 2026-12-02 with curl -L and a desktop browser user agent; files are in captures/ with INDEX.md. Coordinates come from the US Census Geocoder one-line address endpoint; each response is saved under captures/geo/.",
+ "photos": [
+  "Carla Madison Recreation Center - Multi-Purpose Room",
+  "Mile High Station",
+  "RedLine Contemporary Art Center - Project Space",
+  "Scheitler Recreation Center - Ballroom",
+  "The Alliance Center - Continental Divide Room",
+  "The Alliance Center - Hub Cafe",
+  "The Alliance Center - Sustainability Center",
+  "Thrive Workplace Cherry Creek - Think Tank"
+ ],
+ "venue_coordinates": {
+  "The Alliance Center - Hub Cafe": {
+   "latitude": 39.751274827298,
+   "longitude": -105.001608990708,
+   "tier": "address_range_interpolation",
+   "tier_note": "US Census Geocoder Public_AR_Current address-range interpolation on the printed street address; not a building or door pin.",
+   "matched_address": "1536 WYNKOOP ST, DENVER, CO, 80202",
+   "query": "1536 Wynkoop St, Denver, CO 80202",
+   "geocoder": "US Census Geocoder (https://geocoding.geo.census.gov)",
+   "response": "captures/geo/alliance.json",
+   "confidence": "street"
+  },
+  "The Alliance Center - Continental Divide Room": {
+   "latitude": 39.751274827298,
+   "longitude": -105.001608990708,
+   "tier": "address_range_interpolation",
+   "tier_note": "US Census Geocoder Public_AR_Current address-range interpolation on the printed street address; not a building or door pin.",
+   "matched_address": "1536 WYNKOOP ST, DENVER, CO, 80202",
+   "query": "1536 Wynkoop St, Denver, CO 80202",
+   "geocoder": "US Census Geocoder (https://geocoding.geo.census.gov)",
+   "response": "captures/geo/alliance.json",
+   "confidence": "street"
+  },
+  "The Alliance Center - Sustainability Center": {
+   "latitude": 39.751274827298,
+   "longitude": -105.001608990708,
+   "tier": "address_range_interpolation",
+   "tier_note": "US Census Geocoder Public_AR_Current address-range interpolation on the printed street address; not a building or door pin.",
+   "matched_address": "1536 WYNKOOP ST, DENVER, CO, 80202",
+   "query": "1536 Wynkoop St, Denver, CO 80202",
+   "geocoder": "US Census Geocoder (https://geocoding.geo.census.gov)",
+   "response": "captures/geo/alliance.json",
+   "confidence": "street"
+  },
+  "History Colorado Center - Ballantine Classroom": {
+   "latitude": 39.735316004353,
+   "longitude": -104.987325147828,
+   "tier": "address_range_interpolation",
+   "tier_note": "US Census Geocoder Public_AR_Current address-range interpolation on the printed street address; not a building or door pin.",
+   "matched_address": "1200 BROADWAY, DENVER, CO, 80203",
+   "query": "1200 Broadway, Denver, CO 80203",
+   "geocoder": "US Census Geocoder (https://geocoding.geo.census.gov)",
+   "response": "captures/geo/historycolorado.json",
+   "confidence": "street"
+  },
+  "History Colorado Center - 3rd Floor Boardroom": {
+   "latitude": 39.735316004353,
+   "longitude": -104.987325147828,
+   "tier": "address_range_interpolation",
+   "tier_note": "US Census Geocoder Public_AR_Current address-range interpolation on the printed street address; not a building or door pin.",
+   "matched_address": "1200 BROADWAY, DENVER, CO, 80203",
+   "query": "1200 Broadway, Denver, CO 80203",
+   "geocoder": "US Census Geocoder (https://geocoding.geo.census.gov)",
+   "response": "captures/geo/historycolorado.json",
+   "confidence": "street"
+  },
+  "History Colorado Center - Cafe Rendezvous": {
+   "latitude": 39.735316004353,
+   "longitude": -104.987325147828,
+   "tier": "address_range_interpolation",
+   "tier_note": "US Census Geocoder Public_AR_Current address-range interpolation on the printed street address; not a building or door pin.",
+   "matched_address": "1200 BROADWAY, DENVER, CO, 80203",
+   "query": "1200 Broadway, Denver, CO 80203",
+   "geocoder": "US Census Geocoder (https://geocoding.geo.census.gov)",
+   "response": "captures/geo/historycolorado.json",
+   "confidence": "street"
+  },
+  "History Colorado Center - Martin Foundation Room": {
+   "latitude": 39.735316004353,
+   "longitude": -104.987325147828,
+   "tier": "address_range_interpolation",
+   "tier_note": "US Census Geocoder Public_AR_Current address-range interpolation on the printed street address; not a building or door pin.",
+   "matched_address": "1200 BROADWAY, DENVER, CO, 80203",
+   "query": "1200 Broadway, Denver, CO 80203",
+   "geocoder": "US Census Geocoder (https://geocoding.geo.census.gov)",
+   "response": "captures/geo/historycolorado.json",
+   "confidence": "street"
+  },
+  "McNichols Building - Community Gallery": {
+   "latitude": 39.740444697922,
+   "longitude": -104.988981993456,
+   "tier": "address_range_interpolation",
+   "tier_note": "US Census Geocoder Public_AR_Current address-range interpolation on the printed street address; not a building or door pin.",
+   "matched_address": "144 W COLFAX AVE, DENVER, CO, 80202",
+   "query": "144 W Colfax Ave, Denver, CO 80202",
+   "geocoder": "US Census Geocoder (https://geocoding.geo.census.gov)",
+   "response": "captures/geo/mcnichols.json",
+   "confidence": "street"
+  },
+  "McNichols Building - Map Conference Room": {
+   "latitude": 39.740444697922,
+   "longitude": -104.988981993456,
+   "tier": "address_range_interpolation",
+   "tier_note": "US Census Geocoder Public_AR_Current address-range interpolation on the printed street address; not a building or door pin.",
+   "matched_address": "144 W COLFAX AVE, DENVER, CO, 80202",
+   "query": "144 W Colfax Ave, Denver, CO 80202",
+   "geocoder": "US Census Geocoder (https://geocoding.geo.census.gov)",
+   "response": "captures/geo/mcnichols.json",
+   "confidence": "street"
+  },
+  "Denver Public Library - Central Library Gates Meeting Room": {
+   "latitude": 39.738381884462,
+   "longitude": -104.987625234247,
+   "tier": "address_range_interpolation",
+   "tier_note": "US Census Geocoder Public_AR_Current address-range interpolation on the printed street address; not a building or door pin.",
+   "matched_address": "10 W 14TH AVE, DENVER, CO, 80204",
+   "query": "10 W 14th Ave Pkwy, Denver, CO 80204",
+   "geocoder": "US Census Geocoder (https://geocoding.geo.census.gov)",
+   "response": "captures/geo/dplcentral.json",
+   "confidence": "street"
+  },
+  "Denver Public Library - Central Library 7th Floor Training Room": {
+   "latitude": 39.738381884462,
+   "longitude": -104.987625234247,
+   "tier": "address_range_interpolation",
+   "tier_note": "US Census Geocoder Public_AR_Current address-range interpolation on the printed street address; not a building or door pin.",
+   "matched_address": "10 W 14TH AVE, DENVER, CO, 80204",
+   "query": "10 W 14th Ave Pkwy, Denver, CO 80204",
+   "geocoder": "US Census Geocoder (https://geocoding.geo.census.gov)",
+   "response": "captures/geo/dplcentral.json",
+   "confidence": "street"
+  },
+  "Denver Public Library - Central Library Park View": {
+   "latitude": 39.738381884462,
+   "longitude": -104.987625234247,
+   "tier": "address_range_interpolation",
+   "tier_note": "US Census Geocoder Public_AR_Current address-range interpolation on the printed street address; not a building or door pin.",
+   "matched_address": "10 W 14TH AVE, DENVER, CO, 80204",
+   "query": "10 W 14th Ave Pkwy, Denver, CO 80204",
+   "geocoder": "US Census Geocoder (https://geocoding.geo.census.gov)",
+   "response": "captures/geo/dplcentral.json",
+   "confidence": "street"
+  },
+  "Denver Public Library - Central Library Vida Ellison Gallery": {
+   "latitude": 39.738381884462,
+   "longitude": -104.987625234247,
+   "tier": "address_range_interpolation",
+   "tier_note": "US Census Geocoder Public_AR_Current address-range interpolation on the printed street address; not a building or door pin.",
+   "matched_address": "10 W 14TH AVE, DENVER, CO, 80204",
+   "query": "10 W 14th Ave Pkwy, Denver, CO 80204",
+   "geocoder": "US Census Geocoder (https://geocoding.geo.census.gov)",
+   "response": "captures/geo/dplcentral.json",
+   "confidence": "street"
+  },
+  "RedLine Contemporary Art Center - Main Exhibition Space": {
+   "latitude": 39.754862680494,
+   "longitude": -104.986524965811,
+   "tier": "address_range_interpolation",
+   "tier_note": "US Census Geocoder Public_AR_Current address-range interpolation on the printed street address; not a building or door pin.",
+   "matched_address": "2350 ARAPAHOE ST, DENVER, CO, 80205",
+   "query": "2350 Arapahoe St, Denver, CO 80205",
+   "geocoder": "US Census Geocoder (https://geocoding.geo.census.gov)",
+   "response": "captures/geo/redline.json",
+   "confidence": "street"
+  },
+  "RedLine Contemporary Art Center - Project Space": {
+   "latitude": 39.754862680494,
+   "longitude": -104.986524965811,
+   "tier": "address_range_interpolation",
+   "tier_note": "US Census Geocoder Public_AR_Current address-range interpolation on the printed street address; not a building or door pin.",
+   "matched_address": "2350 ARAPAHOE ST, DENVER, CO, 80205",
+   "query": "2350 Arapahoe St, Denver, CO 80205",
+   "geocoder": "US Census Geocoder (https://geocoding.geo.census.gov)",
+   "response": "captures/geo/redline.json",
+   "confidence": "street"
+  },
+  "RedLine Contemporary Art Center - Reception Area": {
+   "latitude": 39.754862680494,
+   "longitude": -104.986524965811,
+   "tier": "address_range_interpolation",
+   "tier_note": "US Census Geocoder Public_AR_Current address-range interpolation on the printed street address; not a building or door pin.",
+   "matched_address": "2350 ARAPAHOE ST, DENVER, CO, 80205",
+   "query": "2350 Arapahoe St, Denver, CO 80205",
+   "geocoder": "US Census Geocoder (https://geocoding.geo.census.gov)",
+   "response": "captures/geo/redline.json",
+   "confidence": "street"
+  },
+  "Highland Recreation Center - Ballroom": {
+   "latitude": 39.758405123442,
+   "longitude": -105.038062471205,
+   "tier": "address_range_interpolation",
+   "tier_note": "US Census Geocoder Public_AR_Current address-range interpolation on the printed street address; not a building or door pin.",
+   "matched_address": "2880 OSCEOLA ST, DENVER, CO, 80212",
+   "query": "2880 Osceola St, Denver, CO 80212",
+   "geocoder": "US Census Geocoder (https://geocoding.geo.census.gov)",
+   "response": "captures/geo/highland_rc.json",
+   "confidence": "street"
+  },
+  "Thrive Workplace Cherry Creek - Think Tank": {
+   "latitude": 39.719464160683,
+   "longitude": -104.95227363874,
+   "tier": "address_range_interpolation",
+   "tier_note": "US Census Geocoder Public_AR_Current address-range interpolation on the printed street address; not a building or door pin.",
+   "matched_address": "201 MILWAUKEE ST, DENVER, CO, 80206",
+   "query": "201 Milwaukee St, Denver, CO 80206",
+   "geocoder": "US Census Geocoder (https://geocoding.geo.census.gov)",
+   "response": "captures/geo/thrive_cc.json",
+   "confidence": "street"
+  },
+  "Glenarm Recreation Center - Multi-Purpose Room": {
+   "latitude": 39.755021560777,
+   "longitude": -104.975831630508,
+   "tier": "address_range_interpolation",
+   "tier_note": "US Census Geocoder Public_AR_Current address-range interpolation on the printed street address; not a building or door pin.",
+   "matched_address": "2800 GLENARM PL, DENVER, CO, 80205",
+   "query": "2800 Glenarm Pl, Denver, CO 80205",
+   "geocoder": "US Census Geocoder (https://geocoding.geo.census.gov)",
+   "response": "captures/geo/glenarm_rc.json",
+   "confidence": "street"
+  },
+  "La Alma Recreation Center - Multi-Purpose Room": {
+   "latitude": 39.733755668167,
+   "longitude": -105.004404968732,
+   "tier": "address_range_interpolation",
+   "tier_note": "US Census Geocoder Public_AR_Current address-range interpolation on the printed street address; not a building or door pin.",
+   "matched_address": "1325 W 11TH AVE, DENVER, CO, 80204",
+   "query": "1325 W 11th Ave, Denver, CO 80204",
+   "geocoder": "US Census Geocoder (https://geocoding.geo.census.gov)",
+   "response": "captures/geo/laalma_rc.json",
+   "confidence": "street"
+  },
+  "Carla Madison Recreation Center - Multi-Purpose Room": {
+   "latitude": 39.740183511034,
+   "longitude": -104.958734985297,
+   "tier": "address_range_interpolation",
+   "tier_note": "US Census Geocoder Public_AR_Current address-range interpolation on the printed street address; not a building or door pin.",
+   "matched_address": "2401 E COLFAX AVE, DENVER, CO, 80206",
+   "query": "2401 E Colfax Ave, Denver, CO 80206",
+   "geocoder": "US Census Geocoder (https://geocoding.geo.census.gov)",
+   "response": "captures/geo/carlamadison_rc.json",
+   "confidence": "street"
+  },
+  "Platt Park Recreation Center - Ballroom": {
+   "latitude": 39.689349024022,
+   "longitude": -104.983903660897,
+   "tier": "address_range_interpolation",
+   "tier_note": "US Census Geocoder Public_AR_Current address-range interpolation on the printed street address; not a building or door pin.",
+   "matched_address": "1500 S GRANT ST, DENVER, CO, 80210",
+   "query": "1500 S Grant St, Denver, CO 80210",
+   "geocoder": "US Census Geocoder (https://geocoding.geo.census.gov)",
+   "response": "captures/geo/plattpark_rc.json",
+   "confidence": "street"
+  },
+  "Scheitler Recreation Center - Ballroom": {
+   "latitude": 39.780266016781,
+   "longitude": -105.051202623653,
+   "tier": "address_range_interpolation",
+   "tier_note": "US Census Geocoder Public_AR_Current address-range interpolation on the printed street address; not a building or door pin.",
+   "matched_address": "5031 W 46TH AVE, DENVER, CO, 80212",
+   "query": "5031 W 46th Ave, Denver, CO 80212",
+   "geocoder": "US Census Geocoder (https://geocoding.geo.census.gov)",
+   "response": "captures/geo/scheitler_rc.json",
+   "confidence": "street"
+  },
+  "Barnum Recreation Center - Ballroom": {
+   "latitude": 39.72232215412,
+   "longitude": -105.028728931633,
+   "tier": "address_range_interpolation",
+   "tier_note": "US Census Geocoder Public_AR_Current address-range interpolation on the printed street address; not a building or door pin.",
+   "matched_address": "360 HOOKER ST, DENVER, CO, 80219",
+   "query": "360 Hooker St, Denver, CO 80219",
+   "geocoder": "US Census Geocoder (https://geocoding.geo.census.gov)",
+   "response": "captures/geo/barnum_rc.json",
+   "confidence": "street"
+  }
+ },
+ "sources": [
+  {
+   "title": "Recreation Center Room Inventory (PDF)",
+   "url": "https://www.denvergov.org/files/assets/public/v/2/parks-and-recreation/documents/rentals-amp-permits/inventorylist_recreationcenterrooms.pdf",
+   "file": "captures/dpr_room_inventory.pdf"
+  },
+  {
+   "title": "Recreation Center Room Rentals - City and County of Denver",
+   "url": "https://denvergov.org/Government/Agencies-Departments-Offices/Agencies-Departments-Offices-Directory/Parks-Recreation/Recreation-Centers-Pools/Activities/Recreation-Center-Rentals/Recreation-Center-Room-Rentals",
+   "file": "captures/dpr_rec_rentals.html"
+  },
+  {
+   "title": "Highland Recreation Center",
+   "url": "https://denvergov.org/Government/Agencies-Departments-Offices/Agencies-Departments-Offices-Directory/Parks-Recreation/Recreation-Centers-Pools/Recreation-Centers/Highland-Recreation-Center",
+   "file": "captures/rc_highland.html"
+  },
+  {
+   "title": "Glenarm Recreation Center",
+   "url": "https://denvergov.org/Government/Agencies-Departments-Offices/Agencies-Departments-Offices-Directory/Parks-Recreation/Recreation-Centers-Pools/Recreation-Centers/Glenarm-Recreation-Center",
+   "file": "captures/rc_glenarm.html"
+  },
+  {
+   "title": "La Alma Recreation Center",
+   "url": "https://denvergov.org/Government/Agencies-Departments-Offices/Agencies-Departments-Offices-Directory/Parks-Recreation/Recreation-Centers-Pools/Recreation-Centers/La-Alma-Recreation-Center",
+   "file": "captures/rc_laalma.html"
+  },
+  {
+   "title": "Carla Madison Recreation Center",
+   "url": "https://denvergov.org/Government/Agencies-Departments-Offices/Agencies-Departments-Offices-Directory/Parks-Recreation/Recreation-Centers-Pools/Recreation-Centers/Carla-Madison-Recreation-Center",
+   "file": "captures/rc_carlamadison.html"
+  },
+  {
+   "title": "Platt Park Recreation Center",
+   "url": "https://denvergov.org/Government/Agencies-Departments-Offices/Agencies-Departments-Offices-Directory/Parks-Recreation/Recreation-Centers-Pools/Recreation-Centers/Platt-Park-Recreation-Center",
+   "file": "captures/rc_plattpark.html"
+  },
+  {
+   "title": "Scheitler Recreation Center",
+   "url": "https://denvergov.org/Government/Agencies-Departments-Offices/Agencies-Departments-Offices-Directory/Parks-Recreation/Recreation-Centers-Pools/Recreation-Centers/Scheitler-Recreation-Center",
+   "file": "captures/rc_scheitler.html"
+  },
+  {
+   "title": "Barnum Recreation Center",
+   "url": "https://denvergov.org/Government/Agencies-Departments-Offices/Agencies-Departments-Offices-Directory/Parks-Recreation/Recreation-Centers-Pools/Recreation-Centers/Barnum-Recreation-Center",
+   "file": "captures/rc_barnum.html"
+  },
+  {
+   "title": "Events | Book Your Event Now - The Alliance Center",
+   "url": "https://www.thealliancecenter.org/event-spaces",
+   "file": "captures/alliance_spaces.html"
+  },
+  {
+   "title": "History Colorado Center Daytime and Evening Rates",
+   "url": "https://pricing-sheets.s3.amazonaws.com/concierge/19463-671a6b69-f7ec-4cb2-87be-7f973e030b87.pdf",
+   "file": "captures/hc_daytime.pdf"
+  },
+  {
+   "title": "Capacity and Rates | McNichols Civic Center Building",
+   "url": "https://www.mcnicholsbuilding.com/private-events-rentals/capacity-and-rates",
+   "file": "captures/mcnichols_rates.html"
+  },
+  {
+   "title": "Denver Public Library Central Library Event Rental Guide 2026",
+   "url": "https://www.denverlibrary.org/sites/dplorg/files/Accessible%20PDFs/Event%20Rental/Accessible_DPL_Event%20Rental%20Guide%202026.pdf",
+   "file": "captures/dpl_event_rental_2026.pdf"
+  },
+  {
+   "title": "Meeting Spaces | Denver Public Library",
+   "url": "https://www.denverlibrary.org/meeting-spaces",
+   "file": "captures/t_denverlib.html"
+  },
+  {
+   "title": "Event Rentals - RedLine Contemporary Art Center",
+   "url": "https://www.redlineart.org/event-rental",
+   "file": "captures/redline_rental.html"
+  },
+  {
+   "title": "Cherry Creek coworking and meeting rooms - Thrive Workplace",
+   "url": "https://thriveworkplace.com/locations/cherry-creek/",
+   "file": "captures/thrive_cc.html"
+  },
+  {
+   "title": "Mile High Station - Denver event venue",
+   "url": "https://www.milehighstation.com/",
+   "file": "captures/milehigh.html"
+  },
+  {
+   "title": "Posner Center - Event Space Rental",
+   "url": "https://posnercenter.org/space-rental/",
+   "file": "captures/posner_rental.html"
+  },
+  {
+   "title": "Posner Center - Space Rental Policies and Pricing 2026",
+   "url": "https://posnercenter.org/wp-content/uploads/2026/03/Space-Rental-Policies-Pricing1_REVISED_2026.pdf",
+   "file": "captures/posner_pricing_2026.pdf"
+  },
+  {
+   "title": "INDUSTRY RiNo Station",
+   "url": "https://industryrinostation.com/",
+   "file": "captures/industryrino.html"
+  },
+  {
+   "title": "The Bindery - private events",
+   "url": "https://thebinderydenver.com/events",
+   "file": "captures/bindery.html"
+  },
+  {
+   "title": "Denver AI Group | Meetup",
+   "url": "https://www.meetup.com/meetup-group-zpqvmxup/",
+   "file": "captures/com_denverai.html"
+  },
+  {
+   "title": "Denver AI and Machine Learning Group | Meetup",
+   "url": "https://www.meetup.com/denverml/",
+   "file": "captures/com_denverml.html"
+  },
+  {
+   "title": "Denver Data Dudes and Dudettes | Meetup",
+   "url": "https://www.meetup.com/denver-data-dudes-dudettes/",
+   "file": "captures/com_datadudes.html"
+  },
+  {
+   "title": "Denver Data Dialogues | Meetup",
+   "url": "https://www.meetup.com/data-science-dtc/",
+   "file": "captures/com_datadialogues.html"
+  },
+  {
+   "title": "PyData Denver | Meetup",
+   "url": "https://www.meetup.com/pydata-denver/",
+   "file": "captures/com_pydata.html"
+  },
+  {
+   "title": "Denver Python Users Group | Meetup",
+   "url": "https://www.meetup.com/denverpython/",
+   "file": "captures/com_denverpython.html"
+  },
+  {
+   "title": "AIDEN (A.I. Denver) - Luma",
+   "url": "https://luma.com/ldfe9s74",
+   "file": "captures/com_aiden.html"
+  },
+  {
+   "title": "AAIF Community Denver - Luma",
+   "url": "https://luma.com/edj6zkr8",
+   "file": "captures/com_aaif.html"
+  },
+  {
+   "title": "Rocky Mountain AI Interest Group",
+   "url": "https://rmaiig.org/",
+   "file": "captures/com_rmaiig.html"
+  },
+  {
+   "title": "The Space - Event Calendar - Luma",
+   "url": "https://luma.com/the-space-events",
+   "file": "captures/com_thespace.html"
+  },
+  {
+   "title": "ETHDenver 10",
+   "url": "https://ethdenver.com/",
+   "file": "captures/ethdenver.html"
+  },
+  {
+   "title": "FAN EXPO Denver",
+   "url": "https://fanexpohq.com/fanexpodenver/",
+   "file": "captures/fanexpo.html"
+  },
+  {
+   "title": "Mira - global event list (home)",
+   "url": "https://miragather.com/",
+   "file": "captures/mira_home.html"
+  },
+  {
+   "title": "Mira - side events tab",
+   "url": "https://miragather.com/?tab=side",
+   "file": "captures/mira_side.html"
+  },
+  {
+   "title": "Mira - AI events",
+   "url": "https://miragather.com/ai",
+   "file": "captures/mira_ai.html"
+  },
+  {
+   "title": "AI Tinkerers - global site (denver subdomain redirects here)",
+   "url": "https://aitinkerers.org/",
+   "file": "captures/aitinkerers_denver.html"
+  },
+  {
+   "title": "Decentralized AI Days calendar - Luma (past)",
+   "url": "https://luma.com/decentralized_ai_events?period=past",
+   "file": "captures/luma_deai.html"
+  },
+  {
+   "title": "Colorado Startup Week",
+   "url": "https://www.denverstartupweek.org/",
+   "file": "captures/denverstartupweek.html"
+  },
+  {
+   "title": "US Census Geocoder (per-address responses)",
+   "url": "https://geocoding.geo.census.gov/geocoder/locations/onelineaddress",
+   "file": "captures/geo/summary.json"
+  }
+ ]
+}
