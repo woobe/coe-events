@@ -1,0 +1,768 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+
+    <link rel="preload" href="/dist/font/Satoshi-Regular.ttf" as="font" type="font/ttf" crossorigin>
+    <style>
+        @font-face {
+            font-family: 'Satoshi';
+            src: url('/dist/font/Satoshi-Regular.ttf') format('truetype'), url('/dist/font/Satoshi-Regular.woff') format('woff'),
+            url('/dist/font/Satoshi-Regular.woff2') format('woff2'), url('/dist/font/Satoshi-Regular.eot') format('opentype');
+            font-weight: 400;
+            font-style: normal;
+            font-display: fallback;
+        }
+        @font-face {
+            font-family: 'Satoshi-Italic';
+            src: url('/dist/font/Satoshi-Italic.ttf') format('truetype'), url('/dist/font/Satoshi-Italic.woff') format('woff'),
+            url('/dist/font/Satoshi-Italic.woff2') format('woff2') url('/dist/font/Satoshi-Italic.eot') format('opentype');
+            font-weight: 400;
+            font-style: italic;
+            font-display: fallback;
+        }
+        @font-face {
+            font-family: 'Satoshi';
+            src: url('/dist/font/Satoshi-Bold.ttf') format('truetype'), url('/dist/font/Satoshi-Bold.woff') format('woff'),
+            url('/dist/font/Satoshi-Bold.woff2') format('woff2'), url('/dist/font/Satoshi-Bold.eot') format('opentype');
+            font-weight: 700;
+            font-style: normal;
+            font-display: fallback;
+        }
+        @font-face {
+            font-family: 'Satoshi-Italic';
+            src: url('/dist/font/Satoshi-BoldItalic.ttf') format('truetype'), url('/dist/font/Satoshi-BoldItalic.woff') format('woff'),
+            url('/dist/font/Satoshi-BoldItalic.woff2') format('woff2'), url('/dist/font/Satoshi-BoldItalic.eot') format('opentype');
+            font-weight: 700;
+            font-style: italic;
+            font-display: fallback;
+        }
+        @font-face {
+            font-family: 'Satoshi';
+            src: url('/dist/font/Satoshi-Black.ttf') format('truetype'), url('/dist/font/Satoshi-Black.woff') format('woff'),
+            url('/dist/font/Satoshi-Black.woff2') format('woff2'), url('/dist/font/Satoshi-Black.eot') format('opentype');
+            font-weight: 900;
+            font-style: normal;
+            font-display: fallback;
+        }
+        @font-face {
+            font-family: 'Satoshi-Italic';
+            src: url('/dist/font/Satoshi-BlackItalic.ttf') format('truetype'), url('/dist/font/Satoshi-BlackItalic.woff') format('woff'),
+            url('/dist/font/Satoshi-BlackItalic.woff2') format('woff2'), url('/dist/font/Satoshi-BlackItalic.eot') format('opentype');
+            font-weight: 900;
+            font-style: italic;
+            font-display: fallback;
+        }
+    </style>
+	<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@splidejs/splide@4/dist/css/splide.min.css">
+	<script src="https://cdn.jsdelivr.net/npm/@splidejs/splide@4/dist/js/splide.min.js"></script>
+    <link rel="stylesheet" type="text/css" href="/dist/css/style.css?v=2026-02-27" media="screen, handheld">
+	<link rel="stylesheet" type="text/css" href="/dist/css/hotfix.css" media="screen, handheld">
+
+
+
+    <script defer src="/dist/js/main.js?v=2023-10-22"></script>
+    <script defer src="/dist/js/collapse.js"></script>
+    <script defer src="/dist/js/cookie-consent-config.js"></script>
+    <script defer src="/dist/js/cookie-consent.js"></script>
+    <script defer src="/dist/js/cookie-social-media.js" type="text/plain" data-cookiecategory="social"></script>
+
+    <link rel="apple-touch-icon" sizes="180x180" href="/dist/favicon/apple-touch-icon.png">
+    <link rel="icon" type="image/png" sizes="32x32" href="/dist/favicon/favicon-32x32.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="/dist/favicon/favicon-16x16.png">
+    <link rel="manifest" href="/dist/favicon/site.webmanifest">
+    <link rel="mask-icon" href="/dist/favicon/safari-pinned-tab.svg" color="#5bbad5">
+    <link rel="shortcut icon" href="/dist/favicon/favicon.ico">
+    <meta name="msapplication-TileColor" content="#da532c">
+    <meta name="msapplication-config" content="/dist/favicon/browserconfig.xml">
+    <meta name="theme-color" content="#ffffff">
+
+    <title>Pronájem konferenčních salónků v srdci Edenu | Sportovní klub Slavia, spolek</title>
+
+    <meta name="description" content="Sportovní klub Slavia, spolek">
+    <meta name="keywords" content="Sportovní klub Slavia, spolek">
+
+    
+
+    <!-- Google tag (gtag.js) -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-W4B59S8LT3" type="text/plain" data-cookiecategory="analytics"></script>
+    <script type="text/plain" data-cookiecategory="analytics">
+        window.dataLayer = window.dataLayer || [];
+        function gtag(){dataLayer.push(arguments);}
+        gtag('js', new Date());
+        gtag('config', 'G-W4B59S8LT3');
+    </script>
+</head>
+<body>
+<header class="fixed top-0 z-50 w-full py-3 lg:pt-6">
+    <div class="mx-auto flex items-center justify-center px-5 xl:container">
+        <a href="/" class="block lg:hidden">
+            <img id="logo" src="/dist/img/logo.webp" width="48" height="48" loading="lazy" alt="logo">
+        </a>
+        <div id="menu-wrapper" class="menu-wrapper">
+<nav aria-label="Main nav" class="grid grid-cols-1 gap-0 lg:flex-1 lg:grid-cols-header lg:gap-6 xl:gap-16">
+    <ul class="flex flex-col transition-all duration-150 ease-in-out lg:ml-auto lg:flex-row lg:items-start lg:gap-8 lg:pt-1">
+
+
+                <li class="menu-item relative">
+
+                    <a href="/sk-slavia" class="menu-link" aria-expanded="false" aria-haspopup="true" id="submenu-1">SK Slavia</a>
+
+                    <ul class="submenu" aria-labelledby="submenu-1">
+
+                            <li class="submenu-item" >
+                                <a class="submenu-link"  href="/sk-slavia/organy-spolku" >Orgány spolku</a>
+                            </li>
+
+
+                            <li class="submenu-item" >
+                                <a class="submenu-link"  href="/data/redactor/Stanovy SK Slavia Praha 2026.pdf" >Stanovy</a>
+                            </li>
+
+
+                            <li class="submenu-item" >
+                                <a class="submenu-link"  href="/sk-slavia/partneri" >Partneři</a>
+                            </li>
+
+
+                            <li class="submenu-item" >
+                                <a class="submenu-link"  href="/sk-slavia/kontakt" >Kontakt</a>
+                            </li>
+
+
+                            <li class="submenu-item" >
+                                <a class="submenu-link"  href="/sk-slavia/pridejte-se-k-nam" >Přidejte se k nám</a>
+                            </li>
+
+                    </ul>
+                </li>
+
+                <li class="menu-item relative">
+
+                    <a href="/plavecky-stadion" class="menu-link" aria-expanded="false" aria-haspopup="true" id="submenu-1">Plavecký stadion</a>
+
+                    <ul class="submenu" aria-labelledby="submenu-1">
+
+                            <li class="submenu-item" >
+                                <a class="submenu-link"  href="https://sk-slavia.cz/plavecky-stadion" target="_blank">Vnitřní plavecký stadion</a>
+                            </li>
+
+
+                            <li class="submenu-item" >
+                                <a class="submenu-link"  href="https://www.beacheden.cz/" target="_blank">Venkovní plavecký bazén</a>
+                            </li>
+
+                    </ul>
+                </li>
+
+                <li class="menu-item relative">
+
+                    <a href="/tabory" class="menu-link" aria-expanded="false" aria-haspopup="true" id="submenu-1">Tábory</a>
+
+                    <ul class="submenu" aria-labelledby="submenu-1">
+
+                            <li class="submenu-item" >
+                                <a class="submenu-link"  href="/tabory/tabory-slavia-2026" >Příměstské tábory Slavia 2026</a>
+                            </li>
+
+
+                            <li class="submenu-item" >
+                                <a class="submenu-link"  href="/tabory/primestske-tabory-slavia-2025" >Příměstské tábory Slavia 2025</a>
+                            </li>
+
+
+                            <li class="submenu-item" >
+                                <a class="submenu-link"  href="/primestsky-tabor-slavia/primestske-tabory-2024" >Příměstské tábory 2024</a>
+                            </li>
+
+                    </ul>
+                </li>
+    </ul>
+    <a href="/" class="hidden lg:block">
+        <img
+                id="logo"
+                src="/dist/img/logo.webp"
+                width="124"
+                height="124"
+                class="w-20 transition-all duration-500 ease-in-out xl:w-[124px]"
+                loading="lazy"
+                alt="logo"
+       >
+    </a>
+    <ul class="flex flex-col transition-all duration-150 ease-in-out lg:flex-row lg:items-start lg:gap-8 lg:pt-1">
+
+                <li class="menu-item">
+                    <a class="menu-link" href="/aktuality" >Aktuality</a>
+                </li>
+
+                <li class="menu-item relative">
+
+                    <a href="/sporthotel-slavia" class="menu-link" aria-expanded="false" aria-haspopup="true" id="submenu-1">Hotel Slavia</a>
+
+                    <ul class="submenu" aria-labelledby="submenu-1">
+
+                            <li class="submenu-item" >
+                                <a class="submenu-link" href="/sporthotel-slavia/ubytovani" >Ubytování</a>
+                            </li>
+
+
+                            <li class="submenu-item" >
+                                <a class="submenu-link" href="/sporthotel-slavia/restaurace" >Restaurace</a>
+                            </li>
+
+
+                            <li class="submenu-item" >
+                                <a class="submenu-link" href="/sporthotel-slavia/pronajem-konferencnich-salonku" >Pronájem konferenčních salónků</a>
+                            </li>
+
+                    </ul>
+                </li>
+
+                <li class="menu-item">
+                    <a class="menu-link" href="/oddily" >Oddíly</a>
+                </li>
+
+        <li class="ml-auto flex items-center gap-4 pr-5 pt-4 lg:pr-0">
+                <a href="https://www.facebook.com/slaviaspolek/" target="_blank" rel="noopener noreferrer" class="transition-opacity duration-150 ease-in-out hover:opacity-70">
+                    <svg width="24" height="24" class="filter-drop-shadow-sm fill-white">
+                        <use xlink:href="#FB"></use>
+                    </svg>
+                </a>
+
+                <a href="https://www.instagram.com/sportovniklubslavia/" target="_blank" rel="noopener noreferrer" class="transition-opacity duration-150 ease-in-out hover:opacity-70">
+                    <svg width="24" height="24" class="filter-drop-shadow-sm fill-white">
+                        <use xlink:href="#IG"></use>
+                    </svg>
+                </a>
+        </li>
+    </ul>
+</nav>
+        </div>
+        <button
+                class="menu-toggler filter-drop-shadow-sm ml-auto flex items-center lg:hidden"
+                type="button"
+                aria-controls="menu-wrapper"
+                aria-expanded="false"
+        >
+            <span class="mt-[1px] text-xs text-white">MENU</span>
+            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" class="menu-toggler-open menu-toggler-icon" viewBox="0 0 448 512">
+                <path
+                        d="M436 124H12c-6.627 0-12-5.373-12-12V80c0-6.627 5.373-12 12-12h424c6.627 0 12 5.373 12 12v32c0 6.627-5.373 12-12 12zm0 160H12c-6.627 0-12-5.373-12-12v-32c0-6.627 5.373-12 12-12h424c6.627 0 12 5.373 12 12v32c0 6.627-5.373 12-12 12zm0 160H12c-6.627 0-12-5.373-12-12v-32c0-6.627 5.373-12 12-12h424c6.627 0 12 5.373 12 12v32c0 6.627-5.373 12-12 12z"
+               ></path>
+            </svg>
+            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" class="menu-toggler-close menu-toggler-icon" viewBox="0 0 320 512">
+                <path
+                        d="M207.6 256l107.72-107.72c6.23-6.23 6.23-16.34 0-22.58l-25.03-25.03c-6.23-6.23-16.34-6.23-22.58 0L160 208.4 52.28 100.68c-6.23-6.23-16.34-6.23-22.58 0L4.68 125.7c-6.23 6.23-6.23 16.34 0 22.58L112.4 256 4.68 363.72c-6.23 6.23-6.23 16.34 0 22.58l25.03 25.03c6.23 6.23 16.34 6.23 22.58 0L160 303.6l107.72 107.72c6.23 6.23 16.34 6.23 22.58 0l25.03-25.03c6.23-6.23 6.23-16.34 0-22.58L207.6 256z"
+               ></path>
+            </svg>
+        </button>
+    </div>
+</header>
+<script async src="/dist/js/menu.js"></script>
+
+<main>
+
+
+
+
+<section class="background-section min-h-[469px] pb-32 pt-32 lg:pt-[12.5rem]">
+    <div class="mx-auto max-w-[980px] px-5 text-center font-black text-white">
+        <time datetime="2026-09-07" class="block pb-3 text-sm">07. 09. 2026</time>
+        <h1 id="subpage-title" class="text-32 leading-snug lg:text-5xl lg:leading-[1.125]">
+            Pronájem konferenčních salónků v srdci Edenu
+        </h1>
+    </div>
+</section>
+<section aria-labeledby="subpage-title" class="mx-auto -mt-20 max-w-[980px] px-5 pb-28 lg:pb-44">
+    <div class="angled-wrapper mb-6">
+        <img
+                srcset="/thumbnails/460x200xshrink/9/u/salonky-slavia.jpeg 460w, /thumbnails/768x334xshrink/9/u/salonky-slavia.jpeg 768w, /thumbnails/940x410xshrink/9/u/salonky-slavia.jpeg 940w"
+                sizes="(min-width: 992px) 940px, 100vw"
+                width="940"
+                height="410"
+                class="object-cover object-center"
+                loading="lazy"
+                alt=""
+       >
+    </div>
+    <div class="mb-6 flex flex-wrap gap-4">
+    </div>
+
+    <div class="mb-10 text-32 leading-snug">
+        Hledáte příjemné a dobře vybavené místo pro školení, poradu, konferenci nebo firemní setkání?
+
+    </div>
+
+        <div aria-label="Banner" class="mx-auto mb-10">
+                <a href="https://www.horskyhotel.com/chata-sport/" target="_blank" rel="noopener noreferrer">
+                    <img src="/data/b/h/navrh-bez-nazvu-4-.png" width="1420" height="90" loading="lazy" alt="">
+                </a>
+        </div>
+
+    <div class="typography">
+        <p>
+	<span style="background-color: initial;">Ve Sporthotelu Slavia v pražském Edenu najdete moderní konferenční zázemí, které se přizpůsobí menším pracovním schůzkám i větším akcím. K dispozici jsou dva salónky s rozdílnou kapacitou, takže si snadno vyberete prostor podle počtu účastníků i charakteru vaší akce.</span>
+</p>
+<div>
+	 <strong><br>
+	 </strong>
+</div>
+<div>
+	<strong>Dva salónky, různé možnosti využití</strong>
+</div>
+<div>
+	        Modrý salónek nabízí kapacitu až 90 osob a je vhodný především pro větší školení, konference, prezentace, semináře nebo firemní akce.
+</div>
+<div>
+	        Pro menší skupiny je k dispozici Červený salónek s kapacitou 30 až 40 osob. Hodí se pro porady, jednání, školení, prezentace i komornější společenská setkání.
+</div>
+<div>
+	        Díky dvěma různě velkým prostorům tak nemusíte pořádat malou poradu ve zbytečně velkém sále ani hledat jiné místo pro větší skupinu.
+</div>
+<div>
+	 <strong><br>
+	 </strong>
+</div>
+<div>
+	<strong>Vybavení, které máte k dispozici</strong>
+</div>
+<div>
+	        Součástí pronájmu je základní technické vybavení potřebné pro běžné prezentace a pracovní setkání:
+</div>
+<ul>
+	<li>flipchart včetně papírů,</li>
+	<li>bezdrátové i kabelové připojení k internetu,</li>
+	<li>televize.</li>
+</ul>
+<div>
+	        Pokud potřebujete zajistit občerstvení, je možné využít také catering podle vašich potřeb.
+</div>
+<div>
+	 <strong><br>
+	 </strong>
+</div>
+<div>
+	<strong>Výhodná poloha v pražském Edenu</strong>
+</div>
+<div>
+	        Sporthotel Slavia se nachází přímo ve Sportovním centru Eden na Praze 10 – Vršovicích, takže nabízí dobře dostupné zázemí pro firmy, organizace i jednotlivce z Prahy a okolí.
+</div>
+<div>
+	        A bonus? Konferenční setkání můžete spojit s dalšími možnostmi, které areál SK Slavia Praha nabízí. Eden tak není jen místo, kde se několik hodin sedí u prezentace. ⚽
+</div>
+<div>
+	 <strong><br>
+	 </strong>
+</div>
+<div>
+	<strong>Pronájem už od 500 Kč za hodinu</strong>
+</div>
+<div>
+	        Cena pronájmu konferenčních salónků je 500 Kč/hod. Při dlouhodobějším pronájmu je možné domluvit individuální podmínky.
+</div>
+<div>
+	        Ať už plánujete ranní školení, celodenní firemní workshop, poradu vedení nebo menší společenskou akci, rádi s vámi probereme konkrétní možnosti.
+</div>
+<div>
+	<strong><br>
+	</strong>
+</div>
+<div>
+	<strong>Rezervujte si svůj termín</strong>
+</div>
+<p>
+	        Máte představu o počtu účastníků a termínu? Ozvěte se nám a společně vybereme nejvhodnější salónek.
+</p>
+<div>
+	        Rezervace:
+</div>
+<div>
+	        📧 recepce@sk-slavia.cz
+</div>
+<div>
+	        📞 604 329 942
+</div>
+<div>
+	        Pro individuální požadavky kontaktujte Michaelu Martinovou:
+</div>
+<div>
+	        📧 michaela.martinova@sk-slavia.cz
+</div>
+<div>
+	        📞 730 872 316
+</div>
+<p>
+	        Sporthotel Slavia<br>
+	        Sportovní centrum Eden <br>
+	        Vladivostocká 1530/12 <br>
+	        Praha 10 – Vršovice, 100 00
+</p>
+<div>
+	<a href="https://sk-slavia.cz/sporthotel-slavia/pronajem-konferencnich-salonku" target="_blank">Více informací o pronájmu salónků</a>
+</div>
+    </div>
+
+
+</section>
+
+<section aria-label="Sports" class="relative z-40 mx-auto px-5 pb-16 lg:container lg:pb-24">
+    <div class="relative min-h-[140px]">
+        <div class="filter-drop-shadow-gray-lg">
+            <div id="sports-navigation" class="angled-wrapper absolute left-0 top-0 w-full overflow-y-hidden">
+
+
+
+<nav class="grid grid-cols-2 bg-white xs:grid-cols-3 md:grid-cols-5 md:px-6 lg:grid-cols-7 2xl:grid-cols-9">
+    <!-- Navigation toggler -->
+    <button
+            class="flex col-span-2 py-5 text-center collapse-toggler group hover:text-primary"
+            aria-controls="sports-navigation"
+            aria-expanded="false"
+    >
+        <div class="flex flex-col items-center justify-start flex-1 h-full gap-4 px-4 py-1 border-gray-300 border-dashed xs:border-l">
+            <svg width="32" height="32" class="h-8 transition-transform duration-300 ease-in-out fill-primary">
+                <use xlink:href="#arrow-down"></use>
+            </svg>
+
+            <!-- smallest viewport (n) -->
+            <b class="block text-sm leading-tight transition-colors duration-150 ease-in-out xs:hidden">Zobrazit 34 oddílů</b>
+            <!-- xs viewport (n-4) -->
+            <b class="hidden text-sm leading-tight transition-colors duration-150 ease-in-out xs:block md:hidden">+ 32 dalších</b>
+            <!-- md viewport (n-4) -->
+            <b class="hidden text-sm leading-tight transition-colors duration-150 ease-in-out md:block lg:hidden">+ 30 dalších</b>
+            <!-- lg viewport (n-6) -->
+            <b class="hidden text-sm leading-tight transition-colors duration-150 ease-in-out lg:block 2xl:hidden">+ 28 dalších</b>
+            <!-- 2xl viewport (n-8) -->
+            <b class="hidden text-sm leading-tight transition-colors duration-150 ease-in-out 2xl:block">+ 26 dalších</b>
+        </div>
+    </button>
+    <!-- /Navigation toggler -->
+
+        <a href="/oddily/atletika" class="flex py-5 text-center group hover:text-primary">
+            <div class="flex flex-col items-center justify-start flex-1 gap-4 px-4 py-1 sports-navigation-item">
+                <img src="/data/6/m/atletika-ikona.png" height="32" width="32" class="h-8" loading="lazy" alt="">
+                <b class="text-sm leading-tight transition-colors duration-150 ease-in-out">Atletika</b>
+            </div>
+        </a>
+        <a href="/oddily/basketbal-muzi" class="flex py-5 text-center group hover:text-primary">
+            <div class="flex flex-col items-center justify-start flex-1 gap-4 px-4 py-1 sports-navigation-item">
+                <img src="/data/v/1/basketbal-ikona.png" height="32" width="32" class="h-8" loading="lazy" alt="">
+                <b class="text-sm leading-tight transition-colors duration-150 ease-in-out">Basketbal - muži</b>
+            </div>
+        </a>
+        <a href="/oddily/hazena-zeny" class="flex py-5 text-center group hover:text-primary">
+            <div class="flex flex-col items-center justify-start flex-1 gap-4 px-4 py-1 sports-navigation-item">
+                <img src="/data/1/3/2.png" height="32" width="32" class="h-8" loading="lazy" alt="">
+                <b class="text-sm leading-tight transition-colors duration-150 ease-in-out">Házená - ženy</b>
+            </div>
+        </a>
+        <a href="/oddily/fotbal" class="flex py-5 text-center group hover:text-primary">
+            <div class="flex flex-col items-center justify-start flex-1 gap-4 px-4 py-1 sports-navigation-item">
+                <img src="/data/1/8/ikona-fotbal.png" height="32" width="32" class="h-8" loading="lazy" alt="">
+                <b class="text-sm leading-tight transition-colors duration-150 ease-in-out">Fotbal</b>
+            </div>
+        </a>
+        <a href="/oddily/ledni-hokej" class="flex py-5 text-center group hover:text-primary">
+            <div class="flex flex-col items-center justify-start flex-1 gap-4 px-4 py-1 sports-navigation-item">
+                <img src="/data/g/l/ikona-hokej.png" height="32" width="32" class="h-8" loading="lazy" alt="">
+                <b class="text-sm leading-tight transition-colors duration-150 ease-in-out">Lední hokej</b>
+            </div>
+        </a>
+        <a href="/oddily/pozemni-hokej" class="flex py-5 text-center group hover:text-primary">
+            <div class="flex flex-col items-center justify-start flex-1 gap-4 px-4 py-1 sports-navigation-item">
+                <img src="/data/e/0/hockey.png" height="32" width="32" class="h-8" loading="lazy" alt="">
+                <b class="text-sm leading-tight transition-colors duration-150 ease-in-out">Pozemní hokej</b>
+            </div>
+        </a>
+        <a href="/oddily/veslovani" class="flex py-5 text-center group hover:text-primary">
+            <div class="flex flex-col items-center justify-start flex-1 gap-4 px-4 py-1 sports-navigation-item">
+                <img src="/data/3/h/2.png" height="32" width="32" class="h-8" loading="lazy" alt="">
+                <b class="text-sm leading-tight transition-colors duration-150 ease-in-out">Veslování</b>
+            </div>
+        </a>
+        <a href="/oddily/kuzelky" class="flex py-5 text-center group hover:text-primary">
+            <div class="flex flex-col items-center justify-start flex-1 gap-4 px-4 py-1 sports-navigation-item">
+                <img src="/data/u/q/ikona-kuzelky.png" height="32" width="32" class="h-8" loading="lazy" alt="">
+                <b class="text-sm leading-tight transition-colors duration-150 ease-in-out">Kuželky</b>
+            </div>
+        </a>
+        <a href="/oddily/vodni-polo" class="flex py-5 text-center group hover:text-primary">
+            <div class="flex flex-col items-center justify-start flex-1 gap-4 px-4 py-1 sports-navigation-item">
+                <img src="/data/3/1/ikona-vodni-polo.png" height="32" width="32" class="h-8" loading="lazy" alt="">
+                <b class="text-sm leading-tight transition-colors duration-150 ease-in-out">Vodní pólo</b>
+            </div>
+        </a>
+        <a href="/oddily/volejbal" class="flex py-5 text-center group hover:text-primary">
+            <div class="flex flex-col items-center justify-start flex-1 gap-4 px-4 py-1 sports-navigation-item">
+                <img src="/data/e/0/1.png" height="32" width="32" class="h-8" loading="lazy" alt="">
+                <b class="text-sm leading-tight transition-colors duration-150 ease-in-out">Volejbal</b>
+            </div>
+        </a>
+        <a href="/oddily/lukostrelba" class="flex py-5 text-center group hover:text-primary">
+            <div class="flex flex-col items-center justify-start flex-1 gap-4 px-4 py-1 sports-navigation-item">
+                <img src="/data/5/y/lukostrelba-ikona.png" height="32" width="32" class="h-8" loading="lazy" alt="">
+                <b class="text-sm leading-tight transition-colors duration-150 ease-in-out">Lukostřelba</b>
+            </div>
+        </a>
+        <a href="/oddily/zrakove-postizeni" class="flex py-5 text-center group hover:text-primary">
+            <div class="flex flex-col items-center justify-start flex-1 gap-4 px-4 py-1 sports-navigation-item">
+                <img src="/data/s/7/ikona-zrakove-postizeny.png" height="32" width="32" class="h-8" loading="lazy" alt="">
+                <b class="text-sm leading-tight transition-colors duration-150 ease-in-out">Zrakově postižení</b>
+            </div>
+        </a>
+        <a href="/oddily/basketbal-muzi-2-trida" class="flex py-5 text-center group hover:text-primary">
+            <div class="flex flex-col items-center justify-start flex-1 gap-4 px-4 py-1 sports-navigation-item">
+                <img src="/data/n/n/basketbal-ikona.png" height="32" width="32" class="h-8" loading="lazy" alt="">
+                <b class="text-sm leading-tight transition-colors duration-150 ease-in-out">Basketbal - muži - 2. třída</b>
+            </div>
+        </a>
+        <a href="/oddily/nohejbal" class="flex py-5 text-center group hover:text-primary">
+            <div class="flex flex-col items-center justify-start flex-1 gap-4 px-4 py-1 sports-navigation-item">
+                <img src="/data/1/k/nohejbal-ikona.png" height="32" width="32" class="h-8" loading="lazy" alt="">
+                <b class="text-sm leading-tight transition-colors duration-150 ease-in-out">Nohejbal</b>
+            </div>
+        </a>
+        <a href="/oddily/basketbal-zeny" class="flex py-5 text-center group hover:text-primary">
+            <div class="flex flex-col items-center justify-start flex-1 gap-4 px-4 py-1 sports-navigation-item">
+                <img src="/data/c/6/basketbal-ikona.png" height="32" width="32" class="h-8" loading="lazy" alt="">
+                <b class="text-sm leading-tight transition-colors duration-150 ease-in-out">Basketbal - ženy</b>
+            </div>
+        </a>
+        <a href="/oddily/odbor-pratel-slavie" class="flex py-5 text-center group hover:text-primary">
+            <div class="flex flex-col items-center justify-start flex-1 gap-4 px-4 py-1 sports-navigation-item">
+                <img src="/data/z/m/ikona-odbor-pratel.png" height="32" width="32" class="h-8" loading="lazy" alt="">
+                <b class="text-sm leading-tight transition-colors duration-150 ease-in-out">Odbor přátel Slavie</b>
+            </div>
+        </a>
+        <a href="/oddily/boby" class="flex py-5 text-center group hover:text-primary">
+            <div class="flex flex-col items-center justify-start flex-1 gap-4 px-4 py-1 sports-navigation-item">
+                <img src="/data/e/5/bob-iokna.png" height="32" width="32" class="h-8" loading="lazy" alt="">
+                <b class="text-sm leading-tight transition-colors duration-150 ease-in-out">Boby</b>
+            </div>
+        </a>
+        <a href="/oddily/orientacni-beh" class="flex py-5 text-center group hover:text-primary">
+            <div class="flex flex-col items-center justify-start flex-1 gap-4 px-4 py-1 sports-navigation-item">
+                <img src="/data/n/a/ikona-orientacni-beh.png" height="32" width="32" class="h-8" loading="lazy" alt="">
+                <b class="text-sm leading-tight transition-colors duration-150 ease-in-out">Orientační běh</b>
+            </div>
+        </a>
+        <a href="/oddily/cyklistika" class="flex py-5 text-center group hover:text-primary">
+            <div class="flex flex-col items-center justify-start flex-1 gap-4 px-4 py-1 sports-navigation-item">
+                <img src="/data/1/7/ikona-cyklistika.png" height="32" width="32" class="h-8" loading="lazy" alt="">
+                <b class="text-sm leading-tight transition-colors duration-150 ease-in-out">Cyklistika</b>
+            </div>
+        </a>
+        <a href="/oddily/padel" class="flex py-5 text-center group hover:text-primary">
+            <div class="flex flex-col items-center justify-start flex-1 gap-4 px-4 py-1 sports-navigation-item">
+                <img src="/data/2/l/padel-ikona-rakety.png" height="32" width="32" class="h-8" loading="lazy" alt="">
+                <b class="text-sm leading-tight transition-colors duration-150 ease-in-out">Padel</b>
+            </div>
+        </a>
+        <a href="/oddily/fitness" class="flex py-5 text-center group hover:text-primary">
+            <div class="flex flex-col items-center justify-start flex-1 gap-4 px-4 py-1 sports-navigation-item">
+                <img src="/data/f/z/fitness-ikona.png" height="32" width="32" class="h-8" loading="lazy" alt="">
+                <b class="text-sm leading-tight transition-colors duration-150 ease-in-out">Fitness</b>
+            </div>
+        </a>
+        <a href="/oddily/plavani" class="flex py-5 text-center group hover:text-primary">
+            <div class="flex flex-col items-center justify-start flex-1 gap-4 px-4 py-1 sports-navigation-item">
+                <img src="/data/k/i/ikona-plavani.png" height="32" width="32" class="h-8" loading="lazy" alt="">
+                <b class="text-sm leading-tight transition-colors duration-150 ease-in-out">Plavání</b>
+            </div>
+        </a>
+        <a href="/oddily/florbal" class="flex py-5 text-center group hover:text-primary">
+            <div class="flex flex-col items-center justify-start flex-1 gap-4 px-4 py-1 sports-navigation-item">
+                <img src="/data/f/e/ikona-florbal.png" height="32" width="32" class="h-8" loading="lazy" alt="">
+                <b class="text-sm leading-tight transition-colors duration-150 ease-in-out">Florbal</b>
+            </div>
+        </a>
+        <a href="/oddily/plazovy-fotbal" class="flex py-5 text-center group hover:text-primary">
+            <div class="flex flex-col items-center justify-start flex-1 gap-4 px-4 py-1 sports-navigation-item">
+                <img src="/data/l/x/plazovy-fotbal-ikona.png" height="32" width="32" class="h-8" loading="lazy" alt="">
+                <b class="text-sm leading-tight transition-colors duration-150 ease-in-out">Plážový fotbal</b>
+            </div>
+        </a>
+        <a href="/oddily/fotbalgolf" class="flex py-5 text-center group hover:text-primary">
+            <div class="flex flex-col items-center justify-start flex-1 gap-4 px-4 py-1 sports-navigation-item">
+                <img src="/data/o/l/ikona-fotbalgolf.png" height="32" width="32" class="h-8" loading="lazy" alt="">
+                <b class="text-sm leading-tight transition-colors duration-150 ease-in-out">Fotbalgolf</b>
+            </div>
+        </a>
+        <a href="/oddily/rekreacni-sporty" class="flex py-5 text-center group hover:text-primary">
+            <div class="flex flex-col items-center justify-start flex-1 gap-4 px-4 py-1 sports-navigation-item">
+                <img src="/data/r/t/ikona-rekreacni-sport.png" height="32" width="32" class="h-8" loading="lazy" alt="">
+                <b class="text-sm leading-tight transition-colors duration-150 ease-in-out">Rekreační sporty</b>
+            </div>
+        </a>
+        <a href="/oddily/futsal" class="flex py-5 text-center group hover:text-primary">
+            <div class="flex flex-col items-center justify-start flex-1 gap-4 px-4 py-1 sports-navigation-item">
+                <img src="/data/u/n/ikona-futsal.png" height="32" width="32" class="h-8" loading="lazy" alt="">
+                <b class="text-sm leading-tight transition-colors duration-150 ease-in-out">Futsal</b>
+            </div>
+        </a>
+        <a href="/oddily/rugby" class="flex py-5 text-center group hover:text-primary">
+            <div class="flex flex-col items-center justify-start flex-1 gap-4 px-4 py-1 sports-navigation-item">
+                <img src="/data/3/p/3.png" height="32" width="32" class="h-8" loading="lazy" alt="">
+                <b class="text-sm leading-tight transition-colors duration-150 ease-in-out">Rugby</b>
+            </div>
+        </a>
+        <a href="/oddily/golf" class="flex py-5 text-center group hover:text-primary">
+            <div class="flex flex-col items-center justify-start flex-1 gap-4 px-4 py-1 sports-navigation-item">
+                <img src="/data/z/v/golf-ikona.png" height="32" width="32" class="h-8" loading="lazy" alt="">
+                <b class="text-sm leading-tight transition-colors duration-150 ease-in-out">Golf</b>
+            </div>
+        </a>
+        <a href="/oddily/rychlobrusleni" class="flex py-5 text-center group hover:text-primary">
+            <div class="flex flex-col items-center justify-start flex-1 gap-4 px-4 py-1 sports-navigation-item">
+                <img src="/data/t/n/1.png" height="32" width="32" class="h-8" loading="lazy" alt="">
+                <b class="text-sm leading-tight transition-colors duration-150 ease-in-out">Rychlobruslení</b>
+            </div>
+        </a>
+        <a href="/oddily/hazena-muzi" class="flex py-5 text-center group hover:text-primary">
+            <div class="flex flex-col items-center justify-start flex-1 gap-4 px-4 py-1 sports-navigation-item">
+                <img src="/data/s/a/1.png" height="32" width="32" class="h-8" loading="lazy" alt="">
+                <b class="text-sm leading-tight transition-colors duration-150 ease-in-out">Házená - muži</b>
+            </div>
+        </a>
+        <a href="/oddily/skoky-do-vody" class="flex py-5 text-center group hover:text-primary">
+            <div class="flex flex-col items-center justify-start flex-1 gap-4 px-4 py-1 sports-navigation-item">
+                <img src="/data/g/i/ikona-skoky-do-vody.png" height="32" width="32" class="h-8" loading="lazy" alt="">
+                <b class="text-sm leading-tight transition-colors duration-150 ease-in-out">Skoky do vody</b>
+            </div>
+        </a>
+        <a href="/oddily/stolni-tenis" class="flex py-5 text-center group hover:text-primary">
+            <div class="flex flex-col items-center justify-start flex-1 gap-4 px-4 py-1 sports-navigation-item">
+                <img src="/data/t/f/ikona-stolni-tenis.png" height="32" width="32" class="h-8" loading="lazy" alt="">
+                <b class="text-sm leading-tight transition-colors duration-150 ease-in-out">Stolní tenis</b>
+            </div>
+        </a>
+        <a href="/oddily/kanoistika" class="flex py-5 text-center group hover:text-primary">
+            <div class="flex flex-col items-center justify-start flex-1 gap-4 px-4 py-1 sports-navigation-item">
+                <img src="/data/r/t/4.png" height="32" width="32" class="h-8" loading="lazy" alt="">
+                <b class="text-sm leading-tight transition-colors duration-150 ease-in-out">Kanoistika</b>
+            </div>
+        </a>
+</nav>            </div>
+        </div>
+    </div>
+</section>
+
+
+
+    <section aria-label="partners" class="container mx-auto flex flex-wrap items-center justify-evenly gap-16 pb-32 xl:gap-20">
+            <a  title="Praha - logo" target="_blank" rel="noopener noreferrer">
+                <img src="/data/2/o/ph.png" class="max-w-sm object-contain" height="58" width="240" loading="lazy" alt="Praha - logo">
+            </a>
+            <a  title="Praha 10 - logo" target="_blank" rel="noopener noreferrer">
+                <img src="/data/c/p/p10.png" class="max-w-sm object-contain" height="58" width="240" loading="lazy" alt="Praha 10 - logo">
+            </a>
+            <a  title="Pražská plynárenská a.s." target="_blank" rel="noopener noreferrer">
+                <img src="/data/r/n/pp.png" class="max-w-sm object-contain" height="58" width="240" loading="lazy" alt="Pražská plynárenská a.s.">
+            </a>
+    </section>
+
+</main>
+<!-- prettier-ignore -->
+<footer class="bg-white">
+    <div class="container mx-auto">
+        <div class="grid items-center gap-8 pb-10 md:grid-cols-header lg:pb-0">
+            <div class="order-2 flex items-center gap-4 max-md:justify-center md:order-1">
+                    <a href="https://www.facebook.com/slaviaspolek/" target="_blank" rel="noopener noreferrer" class="transition-opacity duration-150 ease-in-out hover:opacity-70">
+                        <svg width="24" height="24" class="fill-secondary">
+                            <use xlink:href="#FB"></use>
+                        </svg>
+                    </a>
+                <a href="https://www.instagram.com/sportovniklubslavia/" target="_blank" rel="noopener noreferrer" class="transition-opacity duration-150 ease-in-out hover:opacity-70">
+                    <svg width="24" height="24" class="fill-secondary">
+                        <use xlink:href="#IG"></use>
+                    </svg>
+                </a>
+            </div>
+
+<nav
+        aria-label="Footer nav"
+        class="order-1 grid grid-cols-1 justify-items-center gap-6 text-sm font-black uppercase md:order-2 lg:grid-cols-header lg:gap-14"
+>
+    <ul class="order-2 flex flex-row flex-wrap items-center gap-6 max-md:justify-center md:ml-auto lg:order-1 lg:gap-8">
+            <li>
+                <a href="/sk-slavia"
+                   class="py-2 hover:underline">SK Slavia</a>
+            </li>
+            <li>
+                <a href="/plavecky-stadion"
+                   class="py-2 hover:underline">Plavecký stadion</a>
+            </li>
+            <li>
+                <a href="/tabory"
+                   class="py-2 hover:underline">Tábory</a>
+            </li>
+    </ul>
+    <a href="/" class="filter-drop-shadow-gray order-1 -mt-5 mb-5 lg:order-2">
+        <img id="logo" src="/dist/img/logo.webp" width="97" height="97" loading="lazy" alt="logo">
+    </a>
+    <ul class="order-3 flex flex-row flex-wrap items-center gap-6 max-md:justify-center lg:mr-auto lg:gap-8">
+            <li>
+                <a href="/aktuality"
+                   class="py-2 hover:underline">Aktuality</a>
+            </li>
+            <li>
+                <a href="/sporthotel-slavia"
+                   class="py-2 hover:underline">Hotel Slavia</a>
+            </li>
+            <li>
+                <a href="/oddily"
+                   class="py-2 hover:underline">Oddíly</a>
+            </li>
+    </ul>
+</nav>            <div class="order-3 text-center md:text-end">
+                <button
+                        class="group inline-flex flex-col items-center p-2 text-xs"
+                        onclick="window.scrollTo({top: 0, behavior: 'smooth'})"
+                        title="Zpět nahoru"
+                >
+                    <svg width="24" height="24" class="rotate-180 fill-secondary transition-all duration-150 ease-in-out group-hover:-translate-y-1">
+                        <use xlink:href="#arrow-down"></use>
+                    </svg>
+                    <span class="inline md:hidden">Zpět nahoru</span>
+                </button>
+            </div>
+        </div>
+        <div class="flex flex-col items-center justify-between border-t border-t-gray-200 py-10 text-sm leading-loose max-sm:text-center sm:flex-row">
+            <span>
+                Copyright © 2023 SLAVIA PRAHA <span class="hidden xs:inline">|</span>
+                <button data-cc="c-settings" class="mx-auto hover:underline max-xs:block" aria-haspopup="dialog">Nastavení cookies</button>
+            </span>
+            <span>
+                <a href="https://esportsmedia.cz" target="_blank" class="hover:underline">eSportsmedia.cz</a>
+            </span>
+        </div>
+    </div>
+</footer>
+<div style="display: none"><?xml version="1.0" encoding="UTF-8"?><!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd"><svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink"><symbol id="FB" viewBox="0 0 24 24"><path d="M12 0C5.373 0 0 5.395 0 12.05c0 5.97 4.326 10.912 9.999 11.87v-9.356H7.104v-3.366h2.895V8.715c0-2.88 1.752-4.45 4.31-4.45 1.226 0 2.28.092 2.585.133v3.01l-1.775.001c-1.391 0-1.66.664-1.66 1.638v2.149h3.32l-.432 3.367H13.46V24C19.397 23.274 24 18.205 24 12.047 24 5.395 18.627 0 12 0Z" fill-rule="nonzero"></path></symbol><symbol id="IG" viewBox="0 0 24 24"><g fill-rule="nonzero"><path d="M14.297 12a2.297 2.297 0 1 1-4.594 0 2.297 2.297 0 0 1 4.594 0Z"></path><path d="M17.372 7.936c-.11-.299-.287-.57-.516-.792a2.133 2.133 0 0 0-.792-.516c-.243-.094-.608-.206-1.28-.237-.726-.033-.944-.04-2.784-.04-1.84 0-2.058.007-2.784.04-.672.03-1.037.143-1.28.237-.3.11-.57.287-.792.516a2.136 2.136 0 0 0-.516.792c-.094.243-.206.608-.237 1.28-.033.726-.04.944-.04 2.784 0 1.84.007 2.058.04 2.785.03.671.143 1.036.237 1.279.11.3.287.57.516.792.222.23.493.405.792.516.243.094.608.206 1.28.237.726.033.944.04 2.784.04 1.84 0 2.058-.007 2.784-.04.672-.03 1.037-.143 1.28-.237a2.282 2.282 0 0 0 1.308-1.308c.094-.243.206-.608.237-1.28.033-.726.04-.944.04-2.784 0-1.84-.007-2.058-.04-2.784-.03-.672-.143-1.037-.237-1.28ZM12 15.538a3.538 3.538 0 1 1 0-7.076 3.538 3.538 0 0 1 0 7.076Zm3.678-6.39a.827.827 0 1 1 0-1.653.827.827 0 0 1 0 1.654Z"></path><path d="M12 0C5.374 0 0 5.374 0 12s5.374 12 12 12 12-5.374 12-12S18.626 0 12 0Zm6.85 14.84c-.034.734-.15 1.235-.321 1.674a3.523 3.523 0 0 1-2.015 2.015c-.439.17-.94.287-1.673.32-.735.034-.97.042-2.84.042-1.872 0-2.107-.008-2.842-.042-.733-.033-1.234-.15-1.672-.32a3.376 3.376 0 0 1-1.22-.795 3.377 3.377 0 0 1-.796-1.22c-.17-.439-.287-.94-.32-1.673-.034-.735-.042-.97-.042-2.841 0-1.871.008-2.106.042-2.84.033-.734.15-1.235.32-1.674.173-.46.444-.876.795-1.22.344-.35.76-.622 1.22-.795.439-.17.94-.287 1.673-.32.735-.034.97-.042 2.841-.042 1.871 0 2.106.008 2.84.042.734.033 1.235.15 1.674.32.46.173.876.444 1.22.795.35.344.622.76.795 1.22.17.439.287.94.32 1.673.034.735.042.97.042 2.841 0 1.871-.008 2.106-.042 2.84Z"></path></g></symbol><symbol id="TT" viewBox="0 0 3333 3333"><g shape-rendering="geometricPrecision" text-rendering="geometricPrecision" image-rendering="optimizeQuality" fill-rule="evenodd" clip-rule="evenodd"><path d="M1667 0c920 0 1667 746 1667 1667 0 920-746 1667-1667 1667C747 3334 0 2588 0 1667 0 747 746 0 1667 0zm361 744c31 262 177 418 430 434v294c-147 14-276-34-426-124v550c0 700-763 918-1069 417-197-322-76-889 556-911v311c-48 8-99 20-146 36-141 47-220 137-198 294 43 301 595 390 549-198V745h305z"></path></g></symbol><symbol id="TW" viewBox="0 0 24 24"><path d="M12 0C5.373 0 0 5.373 0 12s5.373 12 12 12 12-5.373 12-12S18.627 0 12 0zm6.066 9.645c.183 4.04-2.83 8.544-8.164 8.544A8.127 8.127 0 0 1 5.5 16.898a5.778 5.778 0 0 0 4.252-1.189 2.879 2.879 0 0 1-2.684-1.995 2.88 2.88 0 0 0 1.298-.049c-1.381-.278-2.335-1.522-2.304-2.853.388.215.83.344 1.301.359a2.877 2.877 0 0 1-.889-3.835 8.153 8.153 0 0 0 5.92 3.001 2.876 2.876 0 0 1 4.895-2.62 5.73 5.73 0 0 0 1.824-.697 2.884 2.884 0 0 1-1.263 1.589 5.73 5.73 0 0 0 1.649-.453 5.765 5.765 0 0 1-1.433 1.489z"></path></symbol><symbol id="YT" viewBox="0 0 24 24"><path d="M12 0C5.373 0 0 5.373 0 12s5.373 12 12 12 12-5.373 12-12S18.627 0 12 0zm4.441 16.892c-2.102.144-6.784.144-8.883 0C5.282 16.736 5.017 15.622 5 12c.017-3.629.285-4.736 2.558-4.892 2.099-.144 6.782-.144 8.883 0C18.718 7.264 18.982 8.378 19 12c-.018 3.629-.285 4.736-2.559 4.892zM10 9.658l4.917 2.338L10 14.342V9.658z"></path></symbol><symbol id="arrow-down" viewBox="0 0 24 24"><path d="M12.48 17c-.469 0-.915-.207-1.225-.57L4.306 8.267a1.383 1.383 0 0 1 .138-1.884 1.279 1.279 0 0 1 1.826.099l6.077 7.137a.175.175 0 0 0 .266 0l6.077-7.137a1.285 1.285 0 0 1 1.249-.459c.466.093.847.44.995.905.149.466.041.978-.28 1.339l-6.947 8.158c-.31.365-.757.574-1.227.574Z" fill-rule="nonzero"></path></symbol><symbol id="mail" viewBox="0 0 16 14"><g stroke="#000" fill="none" fill-rule="evenodd" stroke-linecap="round" stroke-linejoin="round"><path d="M15 11.941c0 .585-.47 1.059-1.05 1.059H2.05C1.47 13 1 12.526 1 11.941V2.06C1 1.474 1.47 1 2.05 1h11.9c.58 0 1.05.474 1.05 1.059v9.882Z"></path><path d="M14.65 1.353 8 7.706 1.35 1.353"></path></g></symbol><symbol id="phone" viewBox="0 0 15 15"><path d="M8.49 13.863c-1.732-1.736-1.118-3.09-.178-4.031l.607-.607a1.548 1.548 0 0 1 2.189 0l2.627 2.627a.904.904 0 0 1-.298 1.477A9.023 9.023 0 0 1 1.67 1.563a.904.904 0 0 1 1.477-.298l2.629 2.626a1.548 1.548 0 0 1 0 2.188l-.607.607c-.939.939-2.295 1.555-4.032-.177" stroke="#000" fill="none" fill-rule="evenodd" stroke-linecap="round" stroke-linejoin="round"></path></symbol><symbol id="play-circle" viewBox="0 0 59 59"><g fill="none" fill-rule="evenodd"><path d="M29.5 0C13.208 0 0 13.208 0 29.5S13.208 59 29.5 59 59 45.792 59 29.5 45.792 0 29.5 0Z" fill="#EB302D"></path><path d="M23.063 19.084c-.268.357-.268.997-.268 2.277v16.277c0 1.28 0 1.92.268 2.277.233.312.59.507.978.534.445.032.983-.314 2.06-1.006l12.66-8.139c.934-.6 1.401-.9 1.563-1.282a1.34 1.34 0 0 0 0-1.044c-.162-.382-.629-.682-1.563-1.283L26.1 19.557c-1.077-.693-1.615-1.039-2.06-1.007a1.34 1.34 0 0 0-.978.534Z" fill="#FFF"></path></g></symbol><symbol id="search" viewBox="0 0 20 20"><g stroke="#C5A664" stroke-width="2" fill="none" fill-rule="evenodd" stroke-linecap="round" stroke-linejoin="round"><path opacity=".4" d="m19 19-3.5-3.5"></path><path d="M9.5 18a8.5 8.5 0 1 0 0-17 8.5 8.5 0 0 0 0 17Z"></path></g></symbol><symbol id="star" viewBox="0 0 80 76"><path d="M30.487 46.839H0l24.672-17.844L15.22 0l24.774 17.913L64.761.002l-9.448 28.987L80 46.84H49.496L39.992 76z" fill="#761717" fill-rule="nonzero"></path></symbol></svg></div>
+<script src="https://data.esportsmedia.cz/data/import.js"></script>
+<script>
+document.addEventListener('DOMContentLoaded', function () {
+
+    const articlesSplide = document.getElementById('articles-splide');
+
+    if (articlesSplide) {
+        new Splide('#articles-splide', {
+    perPage: 3,
+    perMove: 1,
+    gap: '24px',
+    arrows: true,
+    pagination: false,
+    rewind: false,
+    breakpoints: {
+        1024: { perPage: 2 },
+        768: { perPage: 1 }
+    }
+}).mount();
+    }
+
+});
+</script>
+</body>
+</html>
