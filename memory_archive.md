@@ -258,3 +258,155 @@ Superseded or historical; kept because the diagnosis and the pitfalls may still 
 * **RESOLVED — research-side page access (2026-09-26/27):** was fleet-wide broken: `web.backend: ddgs` is search-only, `web.extract_backend` unset and no extract-provider key in `~/.hermes/.env`, so `web_extract` fails for every profile; `browser.backend: browser-use` refused with `chrome-not-running`; and the profile split (`*research/*content/*product` = web but NO shell; `*dev/*data/*ds/*mle/reviewer` = shell but NO web) meant no worker could both search and open a page. RESOLUTION: give the research profiles a shell — `platform_toolsets.cli` for `jnr-research` and `snr-research` is now `[web, terminal, file, skills, todo, code_execution, clarify]` (repo + installed, UNCOMMITTED) — and read pages from the shell: `curl` for static pages, or headless Chromium `~/.cache/ms-playwright/chromium-1234/chrome-linux64/chrome --headless=new --disable-gpu --no-sandbox --disable-dev-shm-usage --virtual-time-budget=45000 --dump-dom <URL>` for JS pages. No API key needed. Verified live: the Lisbon run then produced page-level evidence and the official school-calendar dates.
 * **Open (accepted/undeferred items from the Lisbon 2027 Q1 run, 2026-09-27):** (a) the published summary HTML lacks an explicit research-stage / no-date-selected statement (reviewer P2, ACCEPTED by Joe — needs a `generate_summary.py` or `venue_matrix.html.j2` change if ever revisited); (b) the plan-event page-fetch helper is still only documented in card bodies; (c) the fleet toolset edit remains uncommitted.
 * **Open Questions:** Most Seoul venues inquiry-only (written quotes needed); aT/ST Centers need browser fetch; COMEUP dates third-party; NYC Python TLS non-blocking operator-network check.
+
+## Condensed 2026-11-28 — settled nine-city refresh detail (moved from Current Status, verbatim) [t_eea71ce6/run6]
+
+* **Live pages** (local == live sha256, all reviewer-approved or manager-verified where the review lane failed): San Francisco `1abf41d8`, Montreal `88dc1f5a`, Kuala Lumpur `41e2d140`, Lisbon `9245e355`, Oslo `c9df73b3`, Bangkok `27ace435`, Budapest `00ead8e5`, Singapore `86026551`, New York `6fca1ec1`. Commits `d4c0991` → `03672e6`.
+* **Stores**: all nine carry `refresh_revision: 1`, tiered coordinates (`exact_venue`/`building`/`street`/`area`), room-first photo records with `view_kind`, dated holiday layers with public **and** school authorities, reconciled event ladders and declared gaps written for readers.
+* **Generator**: `city_page.py` revision-1 path renders Links emoji anchors, Maps links at the tier, closed venues in their own table, evidence CSS, gaps above Sources, store-derived calendar notes; legacy output byte-identical throughout.
+* **Suite**: 1,601 passed on the last full run (fleet pytest form with `--basetemp=local/pytest-tmp -o tmp_path_retention_count=1`).
+ARCHIVED-FROM-BANK * Tokyo 2027 research bundle written at `research/tokyo/2027/` (16 venues / 14 shortlist_ready / 2 lead, 12 communities, 9 organiser-dated 2027 events, ECB 2026-11-27 FX basis, zero date commitments) — card A3 `t_eea71ce6`. [t_eea71ce6/run5]
+ARCHIVED-FROM-BANK * Tokyo 2027 review round 1 fixes: calendar 9 → 17 organiser-dated records (Japan Fintech Week 02-22..03-05, FIN/SUM 03-02..05, NexTech Week 春/秋, AI EXPO NEO/Vertical, Japan IT Week 秋 09-08..10 Makuhari, ETHTokyo 08-25..29 — the last three date/venue corrections documented against captures), TKP 4C capacity evidence rewritten (page JSON keys スクール 101名), Ethereum Japan source_url aligned, i-Town tax conflict noted; validators PASS ×3, scorer unchanged 0/14/2. [t_eea71ce6/run7]
+ARCHIVED-FROM-BANK * 2026-11-26 — nine live pages at `refresh_revision: 1`, local sha == live sha, commits `d4c0991`→`03672e6` (SF `1abf41d8`, MTL `88dc1f5a`, KL `41e2d140`, LIS `9245e355`, OSL `c9df73b3`, BKK `27ace435`, BUD `00ead8e5`, SG `86026551`, NY `6fca1ec1`). [t_eea71ce6/run6]
+ARCHIVED-FROM-BANK * 2026-11-26 — nine stores carry `refresh_revision: 1` with tiered coordinates, room-first photos, dated public+school holiday layers, reconciled event ladders and written gaps. [t_eea71ce6/run6]
+ARCHIVED-FROM-BANK * 2026-11-26 — `city_page.py` revision-1 rendering live on all nine pages (Links/Maps anchors, closed-venue table, evidence CSS, store-derived calendar notes); legacy output byte-identical. [t_eea71ce6/run6]
+ARCHIVED-FROM-BANK * Hong Kong 2027 review round 3 — **APPROVED**: validators 0/0/0, scorer byte-identical 0/13/3, 8/8 USD, 16/16 bbox coordinates, 15 communities, 39 logged queries, lanes 4/4, date grep 0. [t_28364f7d/run14]
+ARCHIVED-FROM-BANK * Hong Kong 2027 rounds 1-2: five evidence fixes (empty Nominatim captures, MTR on 10 records, PMQ alcohol question, doc counts, 7 indexes) then four text fixes; re-validated 0/13/3. [t_28364f7d/run10-13]
+ARCHIVED-FROM-BANK * Tokyo 2027 review round 2 — **APPROVED**: counts, validators (16/17/12 per record), scorer diff-clean, 16/16 coordinates, 12 USD figures, 17 calendar dates; two round-1 "findings" were the reviewer's own errors; open gap Japan Mobility Show 2027. [t_eea71ce6/run8]
+ARCHIVED-FROM-BANK * 2026-11-26 — full suite 1,601 passed on the fleet pytest form. [t_eea71ce6/run6]
+ARCHIVED-FROM-BANK * Seoul 2027 review round 1 → **changes requested** (`t_fadad6d5/run22`): verified validators 0/0/0 (correct kinds), scorer byte-identical `5425f9e5…` (16 venues 12/0/4), 11/11 FX reproductions + three hand checks, 63 captures/0 orphans, 7 calendar rows all 2027, KR registry 20 rows and 0 `KR:seoul` rows, 14 communities, date grep 0, old folders untouched; blocked on 성공 스페이스 coordinate not matching `geo_seonggong.json` and an uncaptured DDP hours quote, plus two prose fixes. [t_fadad6d5/run22]
+ARCHIVED-FROM-BANK * Seoul 2027 deep refresh (`t_fadad6d5/run21`): initial bundle built at `research/seoul/2027/` — 16 venues (0/12/4, DDP 서울-온 0.8506), 7 calendar rows, 14 communities, 63 captures, date grep 0; six old-run fields changed (DDP Design Hall priced, COEX 300 capacity conflict, Nodeul price basis, Mongsang to lead, DDP Conference Hall dropped, coordinates added), old folders untouched.
+
+## Archived 2026-11-28 — Asia wave card history (condensed out of the bank)
+
+## Recent Completions
+
+* Kyoto store + page staged, no publish (`t_dde5b5bb`): built `research/kyoto/city/` from the approved bundle (18 venues 13/5, 12 events, 13 communities, 18/18 numeric building pins, 49 sources, 9 declared gaps); three dated claims (language 京都市 やさしい日本語; alcohol 国税庁 期限付免許 + Q3 scope + 大阪国税局 京都府 desk rows; food 京都市保健所 営業許可) each quoted from a saved capture and scoped to what the quote establishes; school lane recorded as a dated JP:kyoto `school_lane_finding` with no_applicable_days (registry has no JP:kyoto; 京都市教育委員会規則第5号 fixes only some intervals, 小学校/中学校 summer and winter are 校長が定める日, no 令和9年度 notice); 22 operator photos across 14 rooms + 4 withheld; store `--check` exit 0 on registry `3b20667d…`, two renders byte-identical `61306cb1…`, staging `city_index --check` exit 0, overflow clean 2560→320. Store sha256 `f04eba22…`.
+* Osaka 2027 review round 1 — **APPROVED** (`t_a0606451/run26`): re-ran validators (venue/`local_community`/`calendar_conflict` all PASS 0), scorer byte-identical `10099287…` at 0/16/0 with the same top five, 15/15 USD from ECB 2026-11-27 (max delta <JPY 0.02), 16/16 coordinates matched to saved bodies (11 distinct buildings; 港区民センター 磯路1-7-17 confirmed against the city page), 87 captures + 0 orphans + 15 blocked, 4 calendar rows and 13 community recency claims re-checked against the DOMs, price derivations re-checked against prints (no double multipliers), OIH/Intex timeouts and sansokan 403 reproduced. Four low-severity doc counts left for the next refresh: "88 captures" (real 87), "distinct geo bodies 16" (real 11), GDGoC 1,054-vs-95 member metric, and the self-referential five-phrase grep.
+* Osaka 2027 deep research (`t_a0606451/run25`): built `research/osaka/2027/` from scratch — 16 venues (0/16/0, top マイドーム 第3 0.8652), 16/16 numeric coordinates each matched to a saved Nominatim body, 13 communities (7 active / 1 intermittent / 5 dormant), 4 organiser-verified calendar rows (Japan IT Week 関西 11-17..19, 大阪マラソン 02-28 + EXPO 02-26..27, AI-ESS-16 09-13..17), 88 captures + 15 blocked, validators venue/community/calendar 0/0/0, FX ECB 2026-11-27 (JPY 1 = USD 0.00626795), five-phrase date grep 0. Gaps: innovation-osaka.jp + intex-osaka.com timed out, Shin-Osaka/Suita swept but unrepresented, 大阪カンファレンスセンター cost PDF-only, alcohol unanswered by all 16 pages.
+* Seoul 2027 review round 2 — **APPROVED** (`t_fadad6d5/run24`): 16 venues 12/0/4, 74 captures 0 orphans, validators 0/0/0, scorer byte-identical `03b83305…`, 11/11 FX + three hand recomputes, 7 calendar rows, KR registry 20 rows / 0 `KR:seoul`, 14 communities, date grep 0.
+* Seoul 2027 fix round (`t_fadad6d5/run23`): four review items closed in one pass — 성공 스페이스 coordinate replaced with the captured road-segment point and labelled in three places (16/16 traceable, 10 failed lookups captured), DDP hours re-cited to the Design Lab facility page capture, station counts 6 stated / 10 unknown, Modulabs sentence corrected; validators 0/0/0, per-record 16/16 7/7 14/14, scorer 12/0/4 at sha `03b83305…`, 11/11 FX, 74 captures / 0 orphans, date grep 0.
+* Kyoto 2027 review round 3 — **APPROVED**: every acceptance gate re-run (validators 0/0/0 plus 18/12/13 per record, scorer 0/13/5 at sha `e0da38ac…`, 16/16 USD from ECB 2026-11-27, 18/18 coordinates, 12 calendar rows, 13 communities, 90/90 captures, date grep 0); residual notes only. [t_46265e91/run20]
+* Kyoto 2027 review round 2 → fixes: three prose defects closed; every data check had passed (0/13/5, 16/16 USD, 18/18 coordinates, 90/90 captures). [t_46265e91/run18]
+* Kyoto 2027 deep refresh (`t_46265e91/run15`): bundle at `research/kyoto/2027/` — 18 venues (0/13/5, Asny 第3 0.8829), 12 calendar records, 13 communities, 81 captures.
+
+## Archived 2026-12-01 — 15-city programme detail (moved from memory_bank.md)
+
+## Active Plan — 15-city programme (Joe approved 2026-11-28)
+
+Joe's list, 5 per region: **Asia** Hong Kong, Osaka, Kyoto, Seoul, Tokyo · **Europe** Madrid, Prague, Milan, Athens, Bucharest · **North America** Seattle, Austin, Miami, Boston, Las Vegas.
+
+Approved decisions:
+1. Research window: **full 2027 calendar year** for every city; candidate Saturdays across the year; no committed date, no recommendation.
+2. Holiday authorities: one dedicated registry card **per wave**, before that wave's city pages are built. Asia needs HK (nothing exists) and JP:osaka.
+3. Publish each city page as it passes review, one at a time, URL sent to Joe (standing authority from 2026-11-24 still applies).
+4. Old bundles stay as history; new runs build fresh stores and pages at revision 2.
+5. One deep research card per city, targeting 14-18 venue candidates and 12+ communities, as many 2027 events as sources support.
+6. Wave order inside Asia: Osaka stub → Tokyo → Hong Kong → Kyoto → Seoul.
+7. Board: `coe-events` (created 2026-11-28), not `hermes-skills`. Stubs/registry edits go to the **installed copy** `~/.hermes/skills/plan-event`; Joe syncs and commits the repo himself.
+8. Default brief for all: 50 pax, 9am-9pm preferred with 9am-5pm acceptable, soft USD 5,000, 2027 only.
+9. **Publish standing authority (Joe, 2026-11-28):** every new city page goes live automatically once it passes the review gate — render, manifest entry with both digests, `city_index.py` + `--check`, commit, push, live hash compare — and Joe gets the URL. No human gate. Live site host is `www.jofaichow.co.uk/coe-events/` (woobe.github.io redirects there); Pages needs ~1-2 min before a new page returns 200.
+
+Prior Asia research to use as a starting point (all re-verified, re-windowed): Hong Kong 11 candidates / 21 communities / 9 events; Kyoto 14 / 6 / 6; Seoul 6 / 10 / 7. Tokyo has a stub but no research folder; Osaka has neither.
+
+Asia wave cards: **A1 `t_62afdb00` Osaka stub — APPROVED (2.32)** · **A2 `t_68830c3a` calendar authorities HK + JP:osaka — APPROVED (2.33)** · **A3 `t_eea71ce6` Tokyo 2027 research — APPROVED round 2** (16 venues, 14 shortlist-ready, 12 communities, 17 calendar records) · **A4 `t_28364f7d` Hong Kong 2027 research — APPROVED round 3** · **A5 `t_46265e91` Kyoto 2027 research — APPROVED round 3** · **A6 `t_fadad6d5` Seoul 2027 research — APPROVED round 2** (16 venues 12/4, 14 communities, 7 calendar rows, 74 captures; round 1 raised two evidence defects, both closed and re-verified) → then per city store build, page build, publish.
+
+Round-1 review lesson (A3, 2026-11-28): the reviewer asserted two event facts that were wrong against its own captures and the organiser pages — Japan IT Week autumn is 2027-09-08..10 at Makuhari (17–19 Nov is the Kansai edition at Intex Osaka) and AI Expo Vertical is 2027-06-16..18. Manager must fetch the organiser page before accepting a review finding that contradicts research evidence.
+
+Per-city pipeline that applies to all five (none of HK/Kyoto/Seoul/Boston has a `city/` store yet, only period bundles): research `<city>/2027/` → store build (per-city build script producing `city.json`, `city_store.py --check` clean) → page render (`city_page.py`) → publish (`city_index.py` + `--check`, digests, commit, push, live hash).
+
+Known environment fact: `tests/test_summary_r2_entry.py::test_off_path_reproduces_pinned_sf_summary` fails on the installed copy because `local/r2-baseline-v1.sha256` is absent and it reads the coe-events tree — baseline is "1 failed, 1614→1616 passed, 1 skipped". Reviewer completion summaries come back as the literal word `placeholder`; read the review comment, not the summary field.
+
+## Archived 2026-12-01 (pre-handoff) — full bank body before the compression rewrite
+
+# Project Memory Bank: coe-events
+*Live state file — historical entries moved to memory_archive.md. Budget: 15,000 chars.*
+
+## Current Status (2026-12-01)
+
+**Holiday programme complete for all 14 original cities; the ten new cities are in progress.**
+
+* **Live and gate-clean (14):** Bangkok, Budapest, Hong Kong, Kuala Lumpur, Kyoto, Lisbon, Montreal, New York, Osaka, Oslo, San Francisco, Seoul, Singapore, Tokyo. Short tab labels (US, UK, Canada, Germany, Ireland + host), one bar per break, every span named on every week row, English line under every non-English name.
+* **New cities published (4):** Milan `8daa9f2`, Stockholm `6289c69`, Madrid `b6e7178`, Rome `7e9bf1d`.
+* **24 pages live, 2026-12-01:** 8 Asia, 8 Europe (Athens, Budapest, Lisbon, Madrid, Milan, Oslo, Rome, Stockholm), 8 North America (Boston, Los Angeles, Miami, Montreal, New York, San Francisco, Seattle, Vancouver). All 24 verified live by hash against the manifest. Geneva and Warsaw remain planned stubs. Latest commits: Boston `c8e38f1`, Miami `86b37d2`, Athens `a799ce6`.
+* **Superseded queue note:** Vancouver (research in review), then Los Angeles, Seattle, Boston (needs a Massachusetts layer), Miami (needs a Florida layer), Athens.
+* **Gates now enforced:** label gate per city over every rendered month; completeness gate matching breaks by overlap with structured `absence_breaks`/`absence_kind`; Italian/Swedish/Spanish/Geneva/Greek break shapes with dated authorities.
+* **Publish recipe:** render with the city profile, back up to `summary/previous/`, repin both digests, `city_index.py` then `--check`, commit, push, curl the live URL and compare sha256. Pages takes 1-2 min; `woobe.github.io/coe-events/` redirects to `www.jofaichow.co.uk/coe-events/`.
+* **Disk:** `/` is an overlay filesystem shared with `/home/joe/data`; run `bash /home/joe/repo_dev/local/cleanup-small-volume.sh` after each city (it now also sweeps `/tmp/pt-*` pytest bases, which reached 3 GB).
+
+## Previous status (2026-11-28, archived body below)
+
+**Kyoto calendar rebuild in flight (K2 data card); Asia wave is live and Europe is paused pending it.**
+
+* Live: 14 city pages (nine originals + Tokyo, Hong Kong, Kyoto, Seoul, Osaka), hub titled "Decentralized AI Day Research Hub — Venues, Events, Communities", every card opening in a new tab.
+* Kyoto calendar programme (K1 plan approved): K2 data running — JP:kyoto school rows from the City Board's Reiwa 8 notice, regional office layers, five comparison school scopes, `name_en` glosses, rev-3 overlay; K3 renderer (`spans-v1`) and K4 release follow.
+* Europe is nine cities (Madrid, Prague, Milan, Athens, Bucharest, Berlin, Barcelona, Stockholm, Geneva). E1 stubs are approved (23 total); E2 authorities (ES/IT/GR/RO/SE/CH) are paused mid-card because Joe wants Kyoto's calendar fixed first.
+* Seoul carries two P3 findings (a 260 KRW price slip, one uncited school sentence) for its next pass; Asia's recurring defect was over-broad alcohol claims — route and licence only, never a ward→税務署 mapping.
+* Publishing is automatic on review approval (Joe, 2026-11-28); the live host is `www.jofaichow.co.uk/coe-events/` and Pages needs about a minute.
+
+## Standing rules that are now enforced in code
+
+* A claim's cited line must contain the claimed value; a keyword match is not a locator.
+* A claim must name the page its capture came from — a check fails otherwise.
+* A 12-hour window needs a published 09:00–21:00 interval; "runs into the evening" is unknown.
+* Coordinates are JSON numbers, derived after address verification; failed lookups recorded.
+* Photos are part of the build: operator gallery first, Wikimedia only where it depicts the room, rights recorded, explicit withheld records, no placeholders.
+* Platform lanes close only when opened (Peerspace/Tagvenue/Eventective/Venue Report) with URL, count and disposition.
+* Alcohol permission is an event-licence question: a hotel bar is never a yes.
+* Alcohol claims state only the licensing route, the licence and the venue-address 所轄税務署 to confirm — never a ward→税務署 assignment or a per-venue desk (manager ruling 2026-11-28, third over-broad claim). [t_dde5b5bb/run44]
+* Calendar: city's own country first with holidays and events; then US, UK, Canada, Germany, Ireland holidays-only; 2027 only.
+* Sources sentences and calendar keys are computed from the store, never asserted.
+* Test widths: 2560×1440 first, then 1440, 1280, 1024, 390, 320.
+
+## Older open items
+
+1. [x] Joe committed the plan-event skill in the `hermes-skills` session (2026-11-28; `e45ed83` plan-event 2.31).
+2. [ ] The six earlier planned cities (Boston, Geneva, Warsaw, Hong Kong, Kyoto, Seoul) are superseded by the 15-city programme above; Boston and the three Asian ones now sit inside it, Geneva and Warsaw stay intent only.
+3. [ ] Hub work is still deliberately deferred; the home page is the front door.
+4. [ ] Next data refresh is on Joe's word, not on a schedule.
+5. [ ] **Deferred (Joe, 2026-11-28):** city cards on `index.html` open in a new tab — the whole card surface and the city text link (they are the same stretched anchor). Add `target="_blank" rel="noopener"` to the `<a class="stretch">` city-card anchor in `plan-event/scripts/city_index.py` and re-render. Apply at the next index refresh, not before; `index.html` is unchanged for now.
+
+
+## Holiday verification programme (started 2026-11-29)
+
+* **Why:** Joe found missing and duplicated holidays (no HK school layer at all; Ireland showing two overlapping summer bars) and asked for a full re-verification of public **and** school holidays in every city, with US, UK, Canada, Germany and Ireland first because they appear on every page.
+* **Plan:** card `t_87e4d528`, approved — 25 cards, 63–93 hours, ~2–3 weeks. Order: contract → 14 country cards (5 CoE, then hosts) → integration edition → renderer on all 14 cities → 7 release cards → live audit.
+* **Contract:** plan-event skill 2.47 — `references/holiday-scope-map.md` (14 cities, scope + representative school authority), `references/holiday-coverage-ledger.json` (partition over 2027-01-01..2028-01-07, grades `dated_table` / `rule_derived` / `derived_complement` / `authority_flagged`), 49-ID legacy pin, overlay authority set derived from the 14 live stores.
+* **Done and approved:** contract (H2), US (51 IDs, New York state + NYC added, SFUSD 2027/28 marked final draft and flagged), UK (9/11/11 division rows, 8 cross-division differences explained), Canada (58 IDs, 553 rows, Montréal Christmas flagged), Germany (federal common core + Berlin/Bavaria/Hesse re-graded rule-derived), Ireland (public re-graded, stages separate, summer marked non-standardised).
+* **Remaining:** Hong Kong, Japan, Korea, Singapore, Malaysia, Thailand, Hungary, Portugal, Norway; then integration, renderer, seven releases, audit.
+
+* **Published 2026-11-30:** all 14 live pages re-rendered on the merged calendar and the glossed edition `e37cb4cc`; commit `5cdd7ac` pushed, every live sha256 equals its local file. Irland's summer is now one bar ("Summer 2027 indicative range"), zero missing glosses. Verified live: kyoto 3c68fc93, hong-kong 00159f89, tokyo fe3b9d1a, osaka 75b279dd, seoul 95e1f927, singapore 88e5472a, san-francisco eb9b5333, new-york 12a79763, montreal 442cbc27, budapest 4a44c4d3, lisbon e258c094, oslo c6b0e6ab, kuala-lumpur 110eece7, bangkok 4382e1b8.
+* **Still open in the programme:** Singapore, Malaysia, Thailand, Hungary, Portugal, Norway country cards (public+school rebuild), then one final live audit. Boston and Geneva are planned-only: no store, no page.
+
+* **Label engine, 2026-11-30 late:** Joe rejected the Montreal calendar three times for painted bars with no names. Fixed properly: L1 gate (`t_34326de8`) freezes a page and asserts a visible name per (month, week, entry key) with invisibility checks; L2 (`t_a29b49cd`) replaced label selection (pair -> english-only -> 1-2-cell marker, never a blank fill); L3 (`t_066c7a1b`) rendered and gated all 14 cities into `local/l3-preview` (1,265 frames). Joe approved the preview and all 14 pages were published in commit `ec36371` with live hashes matching.
+* **Known thin layers after publication:** 13 of 14 cities still fail the winter/summer gates because those spans are absent from their stores (host-country research outstanding). Only Montreal passes every gate. The label engine itself is now correct; the gaps are data.
+
+* **Per-country pass, 2026-12-01:** gate G1 (`t_748874f3`) now derives expectations per city and audits every rendered month. Published since: Singapore `7b6a616`, Kuala Lumpur `9a6a25f`, Bangkok `8a20a5f`, Budapest `3362590`, Lisbon `61a2497`, Oslo `531aec5`, New York `d3d59ba`. All 14 pages except Kyoto pass the per-city gate with 0 reds; Kyoto shows 3 blank bars (japan-28, japan-30) and is being fixed in `t_ad07702f`.
+* **Disk routine:** `bash /home/joe/repo_dev/local/cleanup-small-volume.sh` after every published city (pytest bases, profile scratch older than a day, uv cache). `/` is an overlay filesystem, so the 127 GB volume's "used" includes base image layers.
+
+* **Fleet reconciled, 2026-12-01:** commit `3d6176d` publishes all 14 pages re-rendered on the fixed label engine (withheld-lane fix). Per-city gate: 0 red on every city. Live hashes verified for all 14. Profile scratch directories are now symlinked onto the 932 GB disk for 13 more homes, so card work no longer grows the 127 GB overlay volume; the cleanup script stays as the routine.
+
+* **New cities, 2026-12-01:** Milan published (`8daa9f2`, 20 venues / 11 communities / 7 events) and Stockholm published (`6289c69`, 23 venue records incl. 2 closed, 13 communities, 7 events). Both carry the six-layer holiday set (32 comparison ids + host). Madrid research running. Queue: Madrid, Rome, Vancouver, Los Angeles, Seattle, Boston, Miami, Athens; Boston needs a Massachusetts layer, Miami a Florida layer, Athens/Rome their own school layers. Geneva dropped in favour of Rome; Warsaw parked.
+* **Gate work this round:** completeness gate now matches breaks by overlap and reads absence only from `absence_breaks` + `absence_kind`; Italian/Swedish/Spanish/Geneva/Greek shapes added with dated authorities; label gate generalised per city and audits every rendered month; tab labels are short names from one table.
+
+## Handoff for a fresh session
+
+* **Where things stand:** 14 published stores/pages (nine at rev 1, the five Asia cities at rev 2, Kyoto about to move to rev 3 for the calendar), hub generated from `research/published-cities.json`. The Kyoto calendar cards are the only work in flight.
+* **Publish recipe per city:** render through the parameterised generator with the city profile, backup the current page to `summary/previous/<city>-summary-<UTC>.html`, update both digests in the manifest, run `city_index.py` then `city_index.py --check`, commit, push, then curl the live URL and compare sha256 with the local file.
+* **Where the rules live:** `~/.hermes/skills/permanent-city-pages/SKILL.md` v1.15.0 carries every owner ruling and every hard-won defect (Links emoji, closed venues, store-derived notes, frozen fixtures, the 09:00–21:00 rule). Read it before any page work; it is more current than this bank.
+* **Review lane:** the reviewer is on CheaperInference `deepseek-v4.1-flash-1017`. Always check the run summary is a real verdict — a one-word summary (`x`, `k`, `pl`, `placeholder`, `ignored`) means the call failed and the card is unapproved.
+
+## Operational gotchas (cost hours if forgotten)
+
+* pytest needs `--basetemp` or 612 tests error on tmpdir ownership.
+* Worker crashes with "Kanban owner refused: Kanban execution unknown" are stale claim locks, not card failures — unblock and redispatch; a full disk produces the same exit-1 signature.
+* One worker per profile: research and design cards serialise, so queue cards behind each other deliberately.
+* `city_index.py --check` must pass before any commit that touches a page, a store or `published-cities.json`.
+
+## Core Context & Decisions
+
+* **Repo:** `woobe/coe-events` (private) — SSH alias `github.com-coe-events`, key `~/.ssh/coe_events_deploy_ed25519` (write access). Project files live here; previews, design docs, research evidence and summaries all belong under `~/repo_dev/coe-events`, while `~/repo_dev/hermes-skills` holds only the plan-event skill code.
+* **Event series:** Decentralized AI Days — free AI×Web3 community events, Numerai-funded, hosted by Joe Chow (ia_ai), in-person only.
+* **Key skill:** `plan-event` (events category) — full brief in `references/decai-days-context.md`; listening mode → venue/speaker research → decision-ready bundle. The skill never recommends a date.
+* **Worker capability:** research profiles carry a shell as well as web; `web_extract` has no extract-provider key on this box, so page reads go through `curl`, or headless Chromium (`~/.cache/ms-playwright/chromium-1234/chrome-linux64/chrome --headless=new --no-sandbox --virtual-time-budget=45000 --dump-dom <URL>`) for JS pages.
+* **Board rule:** never `reassign <id> none` to park a card — the dispatcher re-assigns it to the manager and runs it; use `reclaim` + `archive`, and never `grep -F '[t]_id'` to find a worker to kill.
