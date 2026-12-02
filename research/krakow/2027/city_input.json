@@ -1,0 +1,38 @@
+{
+ "city_slug": "krakow-pl",
+ "city_name": "Krakow",
+ "country": "Poland",
+ "target_date": null,
+ "date_window": "2027-01-01 to 2027-12-31",
+ "target_attendance": 50,
+ "currency": "PLN",
+ "currency_assumptions": [
+  "Venue prices are researched in PLN and stored twice: cost_local_amount / cost_local_currency = PLN is the printed figure, and estimated_cost_usd is that amount divided by 4.0808 for scoring. The rate is the National Bank of Poland table A mid rate for 02 Dec 2026 (1 USD = 4.0808 PLN; 1 EUR = 4.4320 PLN), saved as captures/fx_nbp_usd.json and captures/fx_nbp_eur.json. The derivation is in fx_evidence_2026-12-02.md.",
+  "Only a venue-printed figure is stored in the cost fields. Figures that a listing labels 'Szacunkowa cena' (auxiliary estimate) are recorded in the evidence text as unconfirmed signals and are never stored, converted or scored as a price.",
+  "No figure is adjusted for VAT or service charge in either direction. The ICE price list prints net amounts and states that 23% VAT is added; the Best Western page prints 799 PLN per day without a VAT statement. Every priced record carries a final-quote question.",
+  "Scoring uses the 8-hour window (09:00-17:00) and --event-date is the research access date 2026-12-02 because no 2027 date is selected; the freshness weight therefore measures evidence age at research time. No 2027 date is selected or proposed anywhere in this bundle."
+ ],
+ "workflow_phase": "venue",
+ "budget_usd": 5000.0,
+ "research_completed_on": "2026-12-02",
+ "holiday_and_school_context_note": "The installed plan-event registry carries the approved PL public layer and the PL:malopolska school layer. Public holidays read from the registry for 2027: 1 January (Fri), 6 January (Wed), Easter Sunday 28 March, Easter Monday 29 March, 1 May (Sat), 3 May (Mon), Pentecost Sunday 16 May, Corpus Christi 27 May (Thu), Assumption 15 August (Sun), All Saints 1 November (Mon), Independence Day 11 November (Thu), Christmas Eve 24 December (Fri), Christmas Day 25 December (Sat) and Second Day of Christmas 26 December (Sun). The PL:malopolska school layer prints: winter break 15-28 February 2027; spring (Easter) break 25-30 March 2027; summer holidays 26 June-31 August 2027; Christmas (winter) break 23-31 December 2027. Krakow uses the Malopolska weeks, not the Mazowieckie (Warsaw) weeks of 1-14 February 2027, which are recorded in the registry as a separate PL:mazowieckie scope and are not applied here.",
+ "open_questions": [
+  "No date is selected or proposed. The whole 2027 calendar year was swept and the venue set is date-independent; every venue carries its own availability and 09:00-21:00 window question.",
+  "27 live rooms were assessed across four clusters: Stare Miasto nine, Kazimierz five, Podgórze/Zabłocie nine, Grzegórzki/Wesoła four. Tiers from score_venues.py at the 8-hour window: 0 eligible, 22 shortlist_ready, 5 lead.",
+  "3 of 27 records carry a venue-printed PLN figure: Best Western Plus Sala Parkowa (799 PLN/day, USD 195.79), ICE Studio Hybrydowe S5 (2,500 PLN per 8-hour day, USD 612.62) and ICE Sala Kameralna S3 (25,000 PLN/day, USD 6,126.25, over the soft budget). The other 24 print no venue price and carry a cost_unknown question.",
+  "No record prints a 09:00-21:00 interval. Two ICE records print the 07:00-23:00 hire window from the price list; the other 25 carry an explicit unknown and an event_window question.",
+  "Alcohol is unknown on all 27 records: no captured venue page states an alcohol permission or licence route for a hired room, so no yes or no is asserted; every record asks who holds the licence and whether an event-specific permit is needed.",
+  "Food delivery is unknown on all 27 records; catering is answered on 10 (7 in_house_available, 2 in_house_only, 1 outside_allowed) and unknown on 17.",
+  "Screen is confirmed on 5 records and wifi on 13; recording is confirmed nowhere, judged likely_good on 1 (ICE Studio S5, which sells streaming services) and unknown on 26.",
+  "Coordinates are sourced for all 27 records from a saved Nominatim response: 26 building-level pins and 1 street-level pin (Grand Hotel, resolved to the Slawkowska pedestrian way). No pin is unsourced.",
+  "Transit is explicitly unknown on all 27 records: no captured page prints a tram stop for the room, no stop is inferred from an address, and every record carries the question.",
+  "Photos: 8 verified page-served images across 8 rooms, all with view_kind unclassified because no filename or alt text identifies the room or a building view; 19 rooms have no identifying image.",
+  "Krakow's winter break is the Malopolska row (15-28 February 2027). The Mazowieckie row (1-14 February 2027) is in the registry but does not apply to Krakow and is not used.",
+  "Five 2027 events are organiser-dated: KotlinConf 21-23 April (ICE Krakow), GeeCON 13-14 May (Multikino Krakow), Digital Dragons 23-25 May (venue not printed for 2027), Update Conference Krakow 2-3 June (Fabryczna 13) and Devoxx Poland 16-18 June (ICE Krakow).",
+  "One closed venue was captured and kept separately in venues.closed.json: Hala Forum at Konopnickiej 28, whose operator announced the final weekend in May 2025; it is never scored."
+ ],
+ "recommendation": {
+  "selected_venue": null,
+  "rationale": "Run A evidence package only. No venue is selected and no date is proposed; the reader decides both from the evidence. The scorer's tiers are recorded in venues.shortlist.json at the 8-hour window (0 eligible / 22 shortlist_ready / 5 lead)."
+ }
+}
