@@ -1,0 +1,471 @@
+
+
+<!DOCTYPE html>
+
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head><meta http-equiv="Content-Type" content="text/html; charset=utf-8" /><meta id="meta_description" name="description" content="COMPUTEX TAIPEI 展覽資訊 報名登錄 ICT 宣傳" /><title>
+	COMPUTEX TAIPEI
+</title><link rel="stylesheet" type="text/css" href="/_css/style.css" /><link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/font-awesome/4.4.0/css/font-awesome.min.css" /><link rel="stylesheet" type="text/css" href="/_css/buttons.css" /><link rel="stylesheet" type="text/css" href="/_css/formValidation.css" />
+    
+
+    <!-- Google tag (gtag.js) -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-2CJEDCE92B"></script>
+    <script>
+        window.dataLayer = window.dataLayer || [];
+        function gtag() { dataLayer.push(arguments); }
+        gtag('js', new Date());
+
+        gtag('config', 'G-2CJEDCE92B');
+    </script>
+
+    <!--Google流量統計 BEGIN:
+        Added by Johnny from 2014/02/14-->
+    <script type="text/javascript" src="/scripts/googleAnalysis.my.computex.biz.js"></script>
+    <!--Google流量統計 END-->
+
+    <script type="text/javascript" src="/scripts/jquery-1.11.1.min.js"></script>
+    <script src="/scripts/formUi.js"></script>
+    <script type="text/javascript">
+        var bannerRotatingTaskId;
+        var bannerCount;
+        var bannerIndexNow;
+        var $bannerListContainer;
+        var bannerOverflowPx = 196;
+        $(function () {
+            $('.jqComingSoon').click(function (e) {
+                alert('Coming Soon!');
+                e.preventDefault();
+            });
+
+            $bannerListContainer = $('.banner ul li');
+            bannerCount = $bannerListContainer.length;
+            bannerIndexNow = 0;
+
+            $('.prev').click(function () {
+                clearInterval(bannerRotatingTaskId);
+                if (bannerIndexNow == 0) {
+                    bannerIndexNow = bannerCount - 1;
+                } else {
+                    bannerIndexNow--;
+                }
+
+                switchBanner($bannerListContainer, bannerIndexNow, bannerOverflowPx);
+                bannerRotating();
+            });
+
+            $('.next').click(function () {
+                clearInterval(bannerRotatingTaskId);
+
+                if (bannerIndexNow == (bannerCount - 1)) {
+                    bannerIndexNow = 0;
+                } else {
+                    bannerIndexNow++;
+                }
+
+                switchBanner($bannerListContainer, bannerIndexNow, bannerOverflowPx);
+                bannerRotating();
+            });
+
+            $bannerListContainer.hover(
+                function () {
+                    clearInterval(bannerRotatingTaskId);
+                },
+                function () {
+                    bannerRotating();
+                }
+            );
+
+            bannerRotating();
+        });
+
+        function bannerRotating() {
+            bannerRotatingTaskId = setInterval(
+                function () {
+                    if (bannerIndexNow == (bannerCount - 1)) {
+                        bannerIndexNow = 0;
+                    } else {
+                        bannerIndexNow++;
+                    }
+
+                    switchBanner($bannerListContainer, bannerIndexNow, bannerOverflowPx);
+                }
+                , 3000);
+        }
+
+        function switchBanner($bannerListContainer, bannerIndex, overflowPx) {
+            $bannerListContainer.eq(0)
+                .css('margin-top',
+                    '-' + (bannerIndex * overflowPx).toString() + 'px'
+                    );
+        }
+    </script>
+
+    
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" />
+    <script type="text/javascript">
+        //$(function () {
+        //    $('a').click(function (e) {
+        //        //alert($(this).attr('href'));
+        //        //alert($(this).attr('href').indexOf('#', 0));
+        //        if ($(this).attr('href').indexOf('#', 0) == 0) {
+        //            var top = $($(this).attr('href')).position().top;
+        //            //#(document).scrollTop($(''))
+        //            //alert(top);
+        //            $(document).scrollTop((top - 50));
+        //            e.preventDefault();
+        //        }
+        //    });
+        //});
+    </script>
+    <style type="text/css">
+    .CKB_PersonalInfo{
+        width:50px;
+        height:50px;
+    }
+
+    .CKB_PersonalInfo > input{
+        width:35px;
+        height:35px;
+    }
+    .btn-pink {
+        background-color: #e91e8c;
+        border-color: #e91e8c;
+        color: #fff;
+    }
+
+    .btn-pink:hover {
+        background-color: #c4187a;
+        border-color: #c4187a;
+        color: #fff;
+    }
+</style>
+</head>
+<body>
+    <form method="post" action="./Info.aspx?content=registrationInfoForForeign" id="form1">
+<div class="aspNetHidden">
+<input type="hidden" name="__VIEWSTATE" id="__VIEWSTATE" value="/wEPDwUKMTY4MDg2NTEzOQ9kFgJmD2QWBAIBD2QWAgIBDxYCHgdjb250ZW50BTRDT01QVVRFWCBUQUlQRUkg5bGV6Ka96LOH6KiKIOWgseWQjeeZu+mMhCBJQ1Qg5a6j5YKzZAIDD2QWDAIBDw8WAh4LTmF2aWdhdGVVcmwFIy8yMDI3L3JlZ2lzdHJhdGlvbi9zaG93U2VjdGlvbi5hc3B4ZGQCBQ9kFgQCAQ8WAh4HVmlzaWJsZWcWAgIBDw8WAh8BBS0vMjAyNy9SZWdpc3RyYXRpb24vVXBsb2FkQXBwbGljYXRpb25Gb3JtLmFzcHhkZAIDDxYCHwJnZAIHDxYCHwJoZAIJD2QWAmYPDxYCHwEFCy9sb2dpbi5hc3B4ZGQCCw8WAh8CaBYCAgEPFgIeC18hSXRlbUNvdW50AgEWAmYPZBYCZg8VAiJodHRwczovL215LmNvbXB1dGV4LmJpei9sb2dpbi5hc3B4IC8yMDIxL19pbWFnZXMvMjAyNjExMTEwODQ3MDEucG5nZAIND2QWBAIBDxYCHgRUZXh0BeWAATxzdHlsZSB0eXBlPSJ0ZXh0L2NzcyI+LkFwcGxpY2F0aW9uQ29udGVudFRpdGxlew0KCS8qYmFja2dyb3VuZDp1cmwoLzIwMTcvX2ltYWdlcy9BcHBsaWNhdGlvbkNvbnRlbnRUaXRsZUJnLmpwZykgdG9wIGNlbnRlciBuby1yZXBlYXQ7DQoJd2lkdGg6ODQycHg7DQoJaGVpZ2h0OjM5cHg7Ki8NCgliYWNrZ3JvdW5kOiAjZTgwMTgxOw0KCWJveC1zaGFkb3c6IDAgM3B4IDRweCByZ2JhKDAsMCwwLDAuNSk7DQoJY29sb3I6ICNmZmY7DQoJZm9udC13ZWlnaHQ6IGJvbGQ7DQoJbGluZS1oZWlnaHQ6IDQwcHg7DQoJcGFkZGluZy1sZWZ0OiAxMHB4Ow0KCS8qIHdpZHRoOiA4NDJweDsgKi8NCgl3aWR0aDoxMDAlOw0KCWhlaWdodDogNDBweDsNCg0KfQ0KPC9zdHlsZT4NCjxkaXYgaWQ9Im1haW5FbnRyYW5jZSI+DQo8aDEgYWxpZ249ImNlbnRlciIgY2xhc3M9IlBhZ2V0aXRpbGUiPkNPTVBVVEVYIFRBSVBFSSAyMDI3PGJyIC8+DQpFeGhpYml0aW9uIEd1aWRlbGluZXM8Zm9udCBzaXplPSI1Ij4gKEZvciBPdmVyc2VhcyBFeGhpYml0b3JzKSA8L2ZvbnQ+PC9oMT4NCg0KPHAgYWxpZ249ImNlbnRlciI+PCEtLUNvbW1lcmNlIFN0YXJ0LS0+PC9wPg0KDQo8ZGl2IHN0eWxlPSJtYXJnaW46IDBweCBhdXRvOyI+DQo8ZGl2IGNsYXNzPSJjbGVhciI+DQo8cD4mbmJzcDs8L3A+DQoNCjxwPiZuYnNwOzwvcD4NCjwvZGl2Pg0KDQo8ZGl2IHN0eWxlPSJtYXJnaW46IDBweCBhdXRvOyB3aWR0aDogODUwcHg7Ij4NCjxkaXYgY2xhc3M9IkFwcGxpY2F0aW9uQ29udGVudEhlYWQiPiZuYnNwOzwvZGl2Pg0KPGZvbnQgc2l6ZT0iNCI+PCEtLeWPg+Wxleizh+agvC0tPiA8L2ZvbnQ+DQoNCjxwIGNsYXNzPSJBcHBsaWNhdGlvbkNvbnRlbnRUaXRsZSI+PGZvbnQgc2l6ZT0iNCI+PGEgaWQ9ImExIiBuYW1lPSJhMSI+PC9hPiA8c3Bhbj5BYm91dCBDT01QVVRFWCAyMDI3PC9zcGFuPjwvZm9udD48L3A+DQoNCjxkaXYgY2xhc3M9IkFwcGxpY2F0aW9uQ29udGVudENvbnRhaW5lciI+DQo8ZGl2IGNsYXNzPSJBcHBsaWNhdGlvbkNvbnRlbnRDb250YWluZXJJbnNpZGUiPg0KPG9sPg0KCTxsaT48Zm9udCBzaXplPSI0Ij5TaG93IERhdGVzICZhbXA7IFRpbWU6SnVuIDEtSnVuIDQsIDIwMjcsIDk6MzAgYS5tLiDigJIgNTozMCBwLm0uIChHTVQrOCkuPC9mb250PjwvbGk+DQoJPGxpPjxmb250IHNpemU9IjQiPlZlbnVlczogVGFpcGVpIE5hbmdhbmcgRXhoaWJpdGlvbiBDZW50ZXIsIEhhbGwgMSAmYW1wOyAyIChUYWlORVggMSAmYW1wOyAyKeOAgVRXVEM8L2ZvbnQ+PC9saT4NCgk8bGk+PGZvbnQgc2l6ZT0iNCI+Rm91ciBNYWluIFRoZW1lczo8L2ZvbnQ+DQoJPHRhYmxlIGJvcmRlcj0iMSIgd2lkdGg9IjEwMCUiPg0KCQk8dGJvZHk+DQoJCQk8dHI+DQoJCQkJPHRkIGJnY29sb3I9IiNDMEMwQzAiIHN0eWxlPSJ0ZXh0LWFsaWduOmNlbnRlcjsiIHdpZHRoPSIyODIiPjxmb250IHNpemU9IjQiPlRoZW1lPC9mb250PjwvdGQ+DQoJCQkJPHRkIGJnY29sb3I9IiNDMEMwQzAiIHN0eWxlPSJ0ZXh0LWFsaWduOmNlbnRlcjsiIHdpZHRoPSI1NTIiPjxmb250IHNpemU9IjQiPktleXdvcmRzPC9mb250PjwvdGQ+DQoJCQk8L3RyPg0KCQkJPHRyPg0KCQkJCTx0ZCB3aWR0aD0iMjgyIj48Zm9udCBzaXplPSI0Ij5BSSAmYW1wOyBSb2JvdGljczwvZm9udD48L3RkPg0KCQkJCTx0ZCB3aWR0aD0iNTUyIj4NCgkJCQk8cD48c3BhbiBzdHlsZT0iZm9udC1zaXplOjE4cHg7Ij4jSFBDPHNwYW4gc3R5bGU9ImxldHRlci1zcGFjaW5nOjBweCI+44CBPC9zcGFuPiNRdWFudHVtPHNwYW4gc3R5bGU9ImxldHRlci1zcGFjaW5nOjBweCI+44CBPC9zcGFuPiNDeWJlcnNlY3VyaXR5PHNwYW4gc3R5bGU9ImxldHRlci1zcGFjaW5nOjBweCI+44CBPC9zcGFuPiNEaWdpdGFsVHdpbjxzcGFuIHN0eWxlPSJsZXR0ZXItc3BhY2luZzowcHgiPuOAgTwvc3Bhbj4jR2VuZXJhdGl2ZUFJPHNwYW4gc3R5bGU9ImxldHRlci1zcGFjaW5nOjBweCI+44CBPC9zcGFuPiNBSVNlcnZlcjxzcGFuIHN0eWxlPSJsZXR0ZXItc3BhY2luZzowcHgiPuOAgTwvc3Bhbj4jRGF0YUNlbnRlcjxzcGFuIHN0eWxlPSJsZXR0ZXItc3BhY2luZzowcHgiPuOAgTwvc3Bhbj4jU0k8c3BhbiBzdHlsZT0ibGV0dGVyLXNwYWNpbmc6MHB4Ij7jgIE8L3NwYW4+I0VtYmVkZGVkPHNwYW4gc3R5bGU9ImxldHRlci1zcGFjaW5nOjBweCI+44CBPC9zcGFuPiNMaXF1aWRDb29saW5nPHNwYW4gc3R5bGU9ImxldHRlci1zcGFjaW5nOjBweCI+44CBPC9zcGFuPiNTZW1pY29uZHVjdG9yPHNwYW4gc3R5bGU9ImxldHRlci1zcGFjaW5nOjBweCI+44CBPC9zcGFuPiNTbWFydEhvbWU8c3BhbiBzdHlsZT0ibGV0dGVyLXNwYWNpbmc6MHB4Ij7jgIE8L3NwYW4+I1NtYXJ0Q2l0eTxzcGFuIHN0eWxlPSJsZXR0ZXItc3BhY2luZzowcHgiPuOAgTwvc3Bhbj4jU21hcnRSZXRhaWw8c3BhbiBzdHlsZT0ibGV0dGVyLXNwYWNpbmc6MHB4Ij7jgIE8L3NwYW4+I1NtYXJ0TWFudWZhY3R1cmluZzxzcGFuIHN0eWxlPSJsZXR0ZXItc3BhY2luZzowcHgiPuOAgTwvc3Bhbj4jU21hcnRBZ3JpY3VsdHVyZTxzcGFuIHN0eWxlPSJsZXR0ZXItc3BhY2luZzowcHgiPuOAgTwvc3Bhbj4jRGlnaXRhbEhlYWx0aDxzcGFuIHN0eWxlPSJsZXR0ZXItc3BhY2luZzowcHgiPuOAgTwvc3Bhbj4jTExNPHNwYW4gc3R5bGU9ImxldHRlci1zcGFjaW5nOjBweCI+44CBPC9zcGFuPiNFZGdlQUk8c3BhbiBzdHlsZT0ibGV0dGVyLXNwYWNpbmc6MHB4Ij7jgIE8L3NwYW4+I0ZQR0E8c3BhbiBzdHlsZT0ibGV0dGVyLXNwYWNpbmc6MHB4Ij7jgIE8L3NwYW4+I0NvbXB1dGVyVmlzaW9uPHNwYW4gc3R5bGU9ImxldHRlci1zcGFjaW5nOjBweCI+44CBPC9zcGFuPiNSSVNDLVY8c3BhbiBzdHlsZT0ibGV0dGVyLXNwYWNpbmc6MHB4Ij7jgIE8L3NwYW4+I0lJb1Q8c3BhbiBzdHlsZT0ibGV0dGVyLXNwYWNpbmc6MHB4Ij7jgIE8L3NwYW4+I0FnZW50aWNBSTxzcGFuIHN0eWxlPSJsZXR0ZXItc3BhY2luZzowcHgiPuOAgTwvc3Bhbj4jQUlGYWN0b3J5PHNwYW4gc3R5bGU9ImxldHRlci1zcGFjaW5nOjBweCI+44CBPC9zcGFuPiNBSVBDPHNwYW4gc3R5bGU9ImxldHRlci1zcGFjaW5nOjBweCI+44CBPC9zcGFuPiNTaWxpY29uUGhvdG9uaWNzPHNwYW4gc3R5bGU9ImxldHRlci1zcGFjaW5nOjBweCI+44CBPC9zcGFuPiNIQk08c3BhbiBzdHlsZT0ibGV0dGVyLXNwYWNpbmc6MHB4Ij7jgIE8L3NwYW4+I0hCRjxzcGFuIHN0eWxlPSJsZXR0ZXItc3BhY2luZzowcHgiPuOAgTwvc3Bhbj4jSFZEQzxzcGFuIHN0eWxlPSJsZXR0ZXItc3BhY2luZzowcHgiPuOAgTwvc3Bhbj4jU292ZXJlaWduQUk8c3BhbiBzdHlsZT0ibGV0dGVyLXNwYWNpbmc6MHB4Ij7jgIE8L3NwYW4+I0FTSUM8c3BhbiBzdHlsZT0ibGV0dGVyLXNwYWNpbmc6MHB4Ij7jgIE8L3NwYW4+I0ltbWVyc2lvbkNvb2xpbmc8c3BhbiBzdHlsZT0ibGV0dGVyLXNwYWNpbmc6MHB4Ij7jgIE8L3NwYW4+I0FJU3RvcmFnZTxzcGFuIHN0eWxlPSJsZXR0ZXItc3BhY2luZzowcHgiPuOAgTwvc3Bhbj4jUG93ZXJTdXBwbHk8L3NwYW4+PC9wPg0KCQkJCTwvdGQ+DQoJCQk8L3RyPg0KCQkJPHRyPg0KCQkJCTx0ZCB3aWR0aD0iMjgyIj48Zm9udCBzaXplPSI0Ij5Sb2JvdGljcyAmYW1wOyBNb2JpbGl0eTwvZm9udD48L3RkPg0KCQkJCTx0ZCB3aWR0aD0iNTUyIj4NCgkJCQk8cD48Zm9udCBzaXplPSI0Ij4jQXV0b25vbW91c1ZlaGljbGVzPHNwYW4gc3R5bGU9ImxldHRlci1zcGFjaW5nOiAwcHg7Ij7jgIEjVjJY44CBI01hYVPjgIEjZUJpa2XjgIEjQU1S44CBI0Ryb25l44CBI0VW44CBI1BIRVbjgIEjU21hcnRNb2JpbGl0eeOAgSNBREFT44CBI1NtYXJ0Q29ja3BpdOOAgSNSb2JvdGljc+OAgSNQaHlzaWNhbEFJ44CBI0NvYm9044CBI0h1bWFub2lkUm9ib3TjgIEjVGVsZW1hdGljc+OAgSNJbmR1c3RyaWFsUm9ib3Rz44CBPGJyIC8+DQoJCQkJI0VWQ2hhcmdpbmc8L3NwYW4+PC9mb250PjwvcD4NCgkJCQk8L3RkPg0KCQkJPC90cj4NCgkJCTx0cj4NCgkJCQk8dGQgd2lkdGg9IjI4MiI+PGZvbnQgc2l6ZT0iNCI+TmV4dC1HZW4gVGVjaDwvZm9udD48L3RkPg0KCQkJCTx0ZCB3aWR0aD0iNTUyIj4NCgkJCQk8cD48c3BhbiBzdHlsZT0iZm9udC1zaXplOjE4cHg7Ij4jNkc8c3BhbiBzdHlsZT0ibGV0dGVyLXNwYWNpbmc6MHB4Ij7jgIE8L3NwYW4+I1dpRmk2RTxzcGFuIHN0eWxlPSJsZXR0ZXItc3BhY2luZzowcHgiPuOAgTwvc3Bhbj4jRVNHPHNwYW4gc3R5bGU9ImxldHRlci1zcGFjaW5nOjBweCI+44CBPC9zcGFuPiNMRU88c3BhbiBzdHlsZT0ibGV0dGVyLXNwYWNpbmc6MHB4Ij7jgIE8L3NwYW4+I1dpRmk3PHNwYW4gc3R5bGU9ImxldHRlci1zcGFjaW5nOjBweCI+44CBPC9zcGFuPiNTcGFjZVRlY2g8c3BhbiBzdHlsZT0ibGV0dGVyLXNwYWNpbmc6MHB4Ij7jgIE8L3NwYW4+I05ldHplcm88c3BhbiBzdHlsZT0ibGV0dGVyLXNwYWNpbmc6MHB4Ij7jgIE8L3NwYW4+I1NER3M8c3BhbiBzdHlsZT0ibGV0dGVyLXNwYWNpbmc6MHB4Ij7jgIE8L3NwYW4+I1plcm9UcnVzdDxzcGFuIHN0eWxlPSJsZXR0ZXItc3BhY2luZzowcHgiPuOAgTwvc3Bhbj4jQ2lyY3VsYXJFY29ub215PHNwYW4gc3R5bGU9ImxldHRlci1zcGFjaW5nOjBweCI+44CBPC9zcGFuPiNHcmVlbkVuZXJneTxzcGFuIHN0eWxlPSJsZXR0ZXItc3BhY2luZzowcHgiPuOAgTwvc3Bhbj4jRW5lcmd5U3RvcmFnZTxzcGFuIHN0eWxlPSJsZXR0ZXItc3BhY2luZzowcHgiPuOAgTwvc3Bhbj4jVlI8c3BhbiBzdHlsZT0ibGV0dGVyLXNwYWNpbmc6MHB4Ij7jgIE8L3NwYW4+I0FSPHNwYW4gc3R5bGU9ImxldHRlci1zcGFjaW5nOjBweCI+44CBPC9zcGFuPiNYUjxzcGFuIHN0eWxlPSJsZXR0ZXItc3BhY2luZzowcHgiPuOAgTwvc3Bhbj4jTVI8c3BhbiBzdHlsZT0ibGV0dGVyLXNwYWNpbmc6MHB4Ij7jgIE8L3NwYW4+I1dlYXJhYmxlczxzcGFuIHN0eWxlPSJsZXR0ZXItc3BhY2luZzowcHgiPuOAgTwvc3Bhbj4jQmxvY2tDaGFpbjxzcGFuIHN0eWxlPSJsZXR0ZXItc3BhY2luZzowcHgiPuOAgTwvc3Bhbj4jV2ViMzxzcGFuIHN0eWxlPSJsZXR0ZXItc3BhY2luZzowcHgiPuOAgTwvc3Bhbj4jZVBhcGVyPHNwYW4gc3R5bGU9ImxldHRlci1zcGFjaW5nOjBweCI+44CBPC9zcGFuPiNHYW1pbmcgJmFtcDsgZVNwb3J0czxzcGFuIHN0eWxlPSJsZXR0ZXItc3BhY2luZzowcHgiPuOAgTwvc3Bhbj4jV2lGaTg8c3BhbiBzdHlsZT0ibGV0dGVyLXNwYWNpbmc6MHB4Ij7jgIE8L3NwYW4+I1NwYXRpYWxDb21wdXRpbmc8c3BhbiBzdHlsZT0ibGV0dGVyLXNwYWNpbmc6MHB4Ij7jgIE8L3NwYW4+I1Bvc3RRdWFudHVtQ3J5cHRvZ3JhcGh5PHNwYW4gc3R5bGU9ImxldHRlci1zcGFjaW5nOjBweCI+44CBPC9zcGFuPiNTbWFydExvZ2lzdGljczxzcGFuIHN0eWxlPSJsZXR0ZXItc3BhY2luZzowcHgiPuOAgTwvc3Bhbj4jTlROPHNwYW4gc3R5bGU9ImxldHRlci1zcGFjaW5nOjBweCI+44CBPC9zcGFuPiNDYXJib25NYW5hZ2VtZW50PHNwYW4gc3R5bGU9ImxldHRlci1zcGFjaW5nOjBweCI+44CBPC9zcGFuPiNHcmVlbkRhdGFDZW50ZXI8c3BhbiBzdHlsZT0ibGV0dGVyLXNwYWNpbmc6MHB4Ij7jgIE8L3NwYW4+I0JhdHRlcnlUZWNoPHNwYW4gc3R5bGU9ImxldHRlci1zcGFjaW5nOjBweCI+44CBPC9zcGFuPiNUYWN0aWxlSW50ZXJuZXQ8L3NwYW4+PC9wPg0KCQkJCTwvdGQ+DQoJCQk8L3RyPg0KCQk8L3Rib2R5Pg0KCTwvdGFibGU+DQoJPGZvbnQgc2l6ZT0iNCI+IDwvZm9udD48L2xpPg0KCTxsaT48Zm9udCBzaXplPSI0Ij5FeGhpYml0aW9uIEFyZWFzOjwvZm9udD48L2xpPg0KPC9vbD4NCjwvZGl2Pg0KDQo8dWw+DQoJPGxpIHN0eWxlPSJtYXJnaW4tbGVmdDogNDBweDsiPjxzcGFuIHN0eWxlPSJmb250LXNpemU6MThweDsiPkFkdmFuY2VkIENvbW11bmljYXRpb24gJmFtcDsgTmV0d29ya2luZzwvc3Bhbj48L2xpPg0KCTxsaSBzdHlsZT0ibWFyZ2luLWxlZnQ6IDQwcHg7Ij48c3BhbiBzdHlsZT0iZm9udC1zaXplOjE4cHg7Ij5BSSBDb21wdXRpbmcgJmFtcDsgU2VydmljZXM8L3NwYW4+PC9saT4NCgk8bGkgc3R5bGU9Im1hcmdpbi1sZWZ0OiA0MHB4OyI+PHNwYW4gc3R5bGU9ImZvbnQtc2l6ZToxOHB4OyI+Q29tcG9uZW50cyAmYW1wOyBQb3dlciBTb2x1dGlvbjwvc3Bhbj48L2xpPg0KCTxsaSBzdHlsZT0ibWFyZ2luLWxlZnQ6IDQwcHg7Ij48c3BhbiBzdHlsZT0iZm9udC1zaXplOjE4cHg7Ij5Db25zdW1lciAmYW1wOyBHYW1pbmcgUHJvZHVjdHM8L3NwYW4+PC9saT4NCgk8bGkgc3R5bGU9Im1hcmdpbi1sZWZ0OiA0MHB4OyI+PHNwYW4gc3R5bGU9ImZvbnQtc2l6ZToxOHB4OyI+RGF0YSBDZW50ZXIgYW5kIEVuZXJneSBJbmZyYXN0cnVjdHVyZTwvc3Bhbj48L2xpPg0KCTxsaSBzdHlsZT0ibWFyZ2luLWxlZnQ6IDQwcHg7Ij48c3BhbiBzdHlsZT0iZm9udC1zaXplOjE4cHg7Ij5lUGFwZXIgSW5kdXN0cnkgJmFtcDsgQXBwbGljYXRpb25zPC9zcGFuPjwvbGk+DQoJPGxpIHN0eWxlPSJtYXJnaW4tbGVmdDogNDBweDsiPjxzcGFuIHN0eWxlPSJmb250LXNpemU6MThweDsiPkluZHVzdHJpYWwgQUkgYW5kIEJ1c2luZXNzIFNvbHV0aW9uczwvc3Bhbj48L2xpPg0KCTxsaSBzdHlsZT0ibWFyZ2luLWxlZnQ6IDQwcHg7Ij48c3BhbiBzdHlsZT0iZm9udC1zaXplOjE4cHg7Ij5Jbm5vVkVYPC9zcGFuPjwvbGk+DQoJPGxpIHN0eWxlPSJtYXJnaW4tbGVmdDogNDBweDsiPjxzcGFuIHN0eWxlPSJmb250LXNpemU6MThweDsiPkludGVybmF0aW9uYWwgRXhoaWJpdG9ycyBBcmVhPC9zcGFuPjwvbGk+DQoJPGxpIHN0eWxlPSJtYXJnaW4tbGVmdDogNDBweDsiPjxzcGFuIHN0eWxlPSJmb250LXNpemU6MThweDsiPlJvYm90aWNzPC9zcGFuPjwvbGk+DQoJPGxpIHN0eWxlPSJtYXJnaW4tbGVmdDogNDBweDsiPjxzcGFuIHN0eWxlPSJmb250LXNpemU6MThweDsiPlNlbWljb25kdWN0b3JzICZhbXA7IEhvc3BpdGFsaXR5IFN1aXRlczwvc3Bhbj48L2xpPg0KCTxsaSBzdHlsZT0ibWFyZ2luLWxlZnQ6IDQwcHg7Ij48c3BhbiBzdHlsZT0iZm9udC1zaXplOjE4cHg7Ij5TdG9yYWdlICZhbXA7IE1hbmFnZW1lbnQgU29sdXRpb25zPC9zcGFuPjwvbGk+DQoJPGxpIHN0eWxlPSJtYXJnaW4tbGVmdDogNDBweDsiPjxzcGFuIHN0eWxlPSJmb250LXNpemU6MThweDsiPlN5c3RlbSBJbnRlZ3JhdGlvbiBTb2x1dGlvbjwvc3Bhbj48L2xpPg0KCTxsaSBzdHlsZT0ibWFyZ2luLWxlZnQ6IDQwcHg7Ij48c3BhbiBzdHlsZT0iZm9udC1zaXplOjE4cHg7Ij5Vbm1hbm5lZCBWZWhpY2xlPC9zcGFuPjwvbGk+DQo8L3VsPg0KPC9kaXY+DQo8Zm9udCBzaXplPSI0Ij4gPC9mb250Pg0KDQo8cCBjbGFzcz0iQXBwbGljYXRpb25Db250ZW50VGl0bGUiPjxmb250IHNpemU9IjQiPjxhIGlkPSJhMyIgbmFtZT0iYTMiPjwvYT4gPHNwYW4+IEltcG9ydGFudCBUaW1lbGluZXM8L3NwYW4+IDwvZm9udD48L3A+DQo8Zm9udCBzaXplPSI0Ij4gPC9mb250Pg0KDQo8ZGl2IGNsYXNzPSJBcHBsaWNhdGlvbkNvbnRlbnRDb250YWluZXIiPg0KPGRpdiBjbGFzcz0iQXBwbGljYXRpb25Db250ZW50Q29udGFpbmVySW5zaWRlIj4NCjxkaXY+DQo8dGFibGUgYm9yZGVyPSIxIiB3aWR0aD0iMTAwJSI+DQoJPHRib2R5Pg0KCQk8dHI+DQoJCQk8dGQgYmdjb2xvcj0iI0MwQzBDMCIgc3R5bGU9InRleHQtYWxpZ246Y2VudGVyOyIgd2lkdGg9IjQxNCI+PGZvbnQgc2l6ZT0iNCI+SXRlbXM8L2ZvbnQ+PC90ZD4NCgkJCTx0ZCBiZ2NvbG9yPSIjQzBDMEMwIiBzdHlsZT0idGV4dC1hbGlnbjpjZW50ZXI7IiB3aWR0aD0iNDIwIj48Zm9udCBzaXplPSI0Ij5UaW1lPC9mb250PjwvdGQ+DQoJCTwvdHI+DQoJCTx0cj4NCgkJCTx0ZCB3aWR0aD0iNDE0Ij48Zm9udCBzaXplPSI0Ij5FeGhpYml0b3IgUmVnaXN0cmF0aW9uPC9mb250PjwvdGQ+DQoJCQk8dGQgd2lkdGg9IjQyMCI+PGZvbnQgc2l6ZT0iNCI+U2VwdGVtYmVyIDIyLCAyMDI277yIMTA6MDAgYW0gR01UKzjvvIk8L2ZvbnQ+PC90ZD4NCgkJPC90cj4NCgkJPHRyPg0KCQkJPHRkIHdpZHRoPSI0MTQiPjxmb250IHNpemU9IjQiPkJvb3RoIEFsbG9jYXRpb248YnIgLz4NCgkJCe+8iGV4Y2x1ZGluZyBJbm5vVkVYIGFuZCBSb2JvdGljcyBhcmVhc++8iTwvZm9udD48L3RkPg0KCQkJPHRkIHdpZHRoPSI0MjAiPjxmb250IHNpemU9IjQiPkRlY2VtYmVyIDE0LTE4LCAyMDI2PC9mb250PjwvdGQ+DQoJCTwvdHI+DQoJCTx0cj4NCgkJCTx0ZCB3aWR0aD0iNDE0Ij48Zm9udCBzaXplPSI0Ij5PbmUgb24gT25lIE1hdGNobWFraW5nIEFwcGxpY2F0aW9uPC9mb250PjwvdGQ+DQoJCQk8dGQgd2lkdGg9IjQyMCI+PGZvbnQgc2l6ZT0iNCI+KFRCQykgQXByaWwsIDIwMjc8L2ZvbnQ+PC90ZD4NCgkJPC90cj4NCgkJPHRyPg0KCQkJPHRkIHdpZHRoPSI0MTQiPjxmb250IHNpemU9IjQiPkV4aGliaXRpb24gU2hvdyBEYXRlczwvZm9udD48L3RkPg0KCQkJPHRkIHdpZHRoPSI0MjAiPjxmb250IHNpemU9IjQiPkp1bmUgMSAtIDQsIDIwMjc8L2ZvbnQ+PC90ZD4NCgkJPC90cj4NCgk8L3Rib2R5Pg0KPC90YWJsZT4NCjwvZGl2Pg0KPC9kaXY+DQo8L2Rpdj4NCjxmb250IHNpemU9IjQiPiA8IS0t57mz6LK76LOH6KiKLS0+IDwvZm9udD4NCg0KPHAgY2xhc3M9IkFwcGxpY2F0aW9uQ29udGVudFRpdGxlIj48Zm9udCBzaXplPSI0Ij48YSBpZD0iYTQiIG5hbWU9ImE0Ij48L2E+PHNwYW4+Qm9vdGggUmVudGFsIFJhdGVzIGZvciBJbnRlcm5hdGlvbmFsIEV4aGliaXRvcnM8L3NwYW4+PC9mb250PjwvcD4NCjxmb250IHNpemU9IjQiPiA8L2ZvbnQ+DQoNCjxkaXYgY2xhc3M9IkFwcGxpY2F0aW9uQ29udGVudENvbnRhaW5lciI+DQo8ZGl2IGNsYXNzPSJBcHBsaWNhdGlvbkNvbnRlbnRDb250YWluZXJJbnNpZGUiPg0KPHRhYmxlIGJvcmRlcj0iMSIgd2lkdGg9IjEwMCUiPg0KCTx0Ym9keT4NCgkJPHRyPg0KCQkJPHRkIGJnY29sb3I9IiNDMEMwQzAiIHN0eWxlPSJ0ZXh0LWFsaWduOmNlbnRlcjsiIHdpZHRoPSIzMzAiPjxmb250IHNpemU9IjQiPlZlbnVlPC9mb250PjwvdGQ+DQoJCQk8dGQgYmdjb2xvcj0iI0MwQzBDMCIgc3R5bGU9InRleHQtYWxpZ246Y2VudGVyOyIgd2lkdGg9IjI3NCI+PGZvbnQgc2l6ZT0iNCI+Qm9vdGggVHlwZTwvZm9udD48L3RkPg0KCQkJPHRkIGJnY29sb3I9IiNDMEMwQzAiIHN0eWxlPSJ0ZXh0LWFsaWduOmNlbnRlcjsiIHdpZHRoPSIyNTQiPjxmb250IHNpemU9IjQiPlJlbnRhbCBSYXRlczwvZm9udD48L3RkPg0KCQk8L3RyPg0KCQk8dHI+DQoJCQk8dGQgd2lkdGg9IjMzMCI+PGZvbnQgc2l6ZT0iNCI+VGFpcGVpIE5hbmdhbmcgRXhoaWJpdGlvbiBDZW50ZXIsPGJyIC8+DQoJCQlIYWxsIDEgJmFtcDsgSGFsbCAyIChUYWlORVggMSZhbXA7MikgPHNwYW4gc3R5bGU9IndoaXRlLXNwYWNlOnByZSI+IDwvc3Bhbj48L2ZvbnQ+PC90ZD4NCgkJCTx0ZCB3aWR0aD0iMjc0Ij48Zm9udCBzaXplPSI0Ij5SYXcgU3BhY2UgKHBlciBib290aCk8L2ZvbnQ+PC90ZD4NCgkJCTx0ZCB3aWR0aD0iMjU0Ij48Zm9udCBzaXplPSI0Ij5VUyQ0LDE5MDxzcGFuIHN0eWxlPSJ3aGl0ZS1zcGFjZTpwcmUiPiA8L3NwYW4+PC9mb250PjwvdGQ+DQoJCTwvdHI+DQoJCTx0cj4NCgkJCTx0ZD48Zm9udCBzaXplPSI0Ij5UYWlwZWkgV29ybGQgVHJhZGUgQ2VudGVyIChUV1RDKTwvZm9udD48L3RkPg0KCQkJPHRkPjxmb250IHNpemU9IjQiPlJhdyBTcGFjZSAocGVyIGJvb3RoKTwvZm9udD48L3RkPg0KCQkJPHRkPjxmb250IHNpemU9IjQiPlVTJDMsMzQwPC9mb250PjwvdGQ+DQoJCTwvdHI+DQoJPC90Ym9keT4NCjwvdGFibGU+DQoNCjxvbD4NCgk8bGk+PGZvbnQgc2l6ZT0iNCI+Qm9vdGggc2l6ZTogMyBtZXRlcnMgeCAzIG1ldGVycyAoOSBzcW0pIHBlciBib290aC4gPC9mb250PjwvbGk+DQoJPGxpPjxmb250IHNpemU9IjQiPkV2ZXJ5IGV4aGliaXRvciBoYXMgdG8gb3JkZXIgYm9vdGhzIGJ5IG11bHRpcGxlcyBvZiA5IHNxbS48L2ZvbnQ+PC9saT4NCgk8bGk+PGZvbnQgc2l6ZT0iNCI+UmF3IHNwYWNlIGlzIHdpdGhvdXQgcGFydGl0aW9uLCBjYXJwZXQsIG9yIGFueSBkaXNwbGF5IGZhY2lsaXR5LiBCYXNpYyBkZWNvcmF0aW9ucyBtdXN0IGJlIHNldCB1cCBieSBFeGhpYml0b3JzLiBDYXJwZXRzLCBwYXJ0aXRpb25zLCBhbmQgY29tcGFueSBuYW1lIGJvYXJkcyBhcmUgcmVxdWlyZWQgZm9yIGFsbCBvbi1zaXRlIGJvb3Rocy4gRHVyaW5nIHRoZSBleGhpYml0aW9uLCBFeGhpYml0b3JzIGFyZSBub3QgYWxsb3dlZCB0byBleGhpYml0IHdpdGhvdXQgZXhoaWJpdHMgb3Igc3RhZmYgcHJlc2VudC48L2ZvbnQ+PC9saT4NCgk8bGk+PGZvbnQgc2l6ZT0iNCI+Qm9vdGggZmFjaWxpdGllcyBjYW4gYmUgcmVudGVkIGZyb20gdGhlIG9mZmljaWFsIGNvbnRyYWN0b3JzLiBGdWxsIGluZm9ybWF0aW9uIG9uIGZlZXMgZm9yIGVsZWN0cmljYWwgcG93ZXIsIGJvb3RoIGRlY29yYXRpb24sIGFuZCBkaXNwbGF5IGZhY2lsaXRpZXMgYXJlIGF2YWlsYWJsZSBpbiBFeGhpYml0b3IgTWFudWFscy48L2ZvbnQ+PC9saT4NCgk8bGk+PGZvbnQgc2l6ZT0iNCI+RWFjaCBleGhpYml0b3Igc2hvdWxkIGhpcmUgT05FIGJvb3RoIGNvbnRyYWN0b3Igb25seSBmb3IgY29uc3RydWN0aW9uIHdvcmtzIGluc2lkZSB0aGUgZXhoaWJpdGlvbiBoYWxsIGJlZm9yZSwgZHVyaW5nLCBhbmQgYWZ0ZXIgdGhlIHNob3cuIEluIGNhc2Ugb2YgZXhoaWJpdG9yIG9yZGVyaW5nIHNoZWxsIHNjaGVtZSBib290aHMgd2l0aGRyYXdpbmcgZnJvbSBwYXJ0aWNpcGF0aW9uIG9yIGhpcmluZyBvdGhlciBhcHBvaW50ZWQgY29udHJhY3RvcnMsIGJvb3RoIGZhY2lsaXRpZXMgb2Ygc2hlbGwgc2NoZW1lIHdpbGwgYmUgY2FuY2VsbGVkLiBSZW50YWwgKGluY2x1ZGluZyBjb25zdHJ1Y3Rpb24gZmVlKSBhbHJlYWR5IHBhaWQgYnkgdGhlIGV4aGliaXRvciBzaGFsbCBub3QgYmUgcmVmdW5kZWQuPC9mb250PjwvbGk+DQoJPGxpPjxmb250IHNpemU9IjQiPkFsbCBib290aHMsIGJvdGggcmF3IHNwYWNlIGFuZCBzaGVsbCBzY2hlbWUgYm9vdGhzLCBhcmUgcHJvdmlkZWQgd2l0aCAxMTBWLzUwMFcgZWxlY3RyaWNpdHkgZnJlZSBvZiBjaGFyZ2UuIEFkZGl0aW9uYWwgcG93ZXIgb3Igd2F0ZXIgc3VwcGx5IGFuZCBkcmFpbmFnZSB3aWxsIGJlIGF0IGV4aGliaXRvciZyc3F1bztzIGV4cGVuc2UuPC9mb250PjwvbGk+DQoJPGxpPjxmb250IHNpemU9IjQiPkFjY29yZGluZyB0byBmaXJlLXByZWNhdXRpb24gcmVndWxhdGlvbnMsIHRoZSBkZWNvcmF0aW9uIG9mIGFsbCBib290aHMgbXVzdCBiZSBlbnRpcmVseSBjb21wb3NlZCBvZiBmbGFtZS1yZXRhcmRhbnQgbWF0ZXJpYWxzLjwvZm9udD48L2xpPg0KCTxsaT48Zm9udCBzaXplPSI0Ij5UaGUgRXhoaWJpdG9ycyBtdXN0IG9idGFpbiBhbGwgcmVsZXZhbnQgaW5zdXJhbmNlcywgc3VjaCBhcyBmaXJlIGluc3VyYW5jZSwgdGhlZnQgaW5zdXJhbmNlLCBmbG9vZCBpbnN1cmFuY2UsIGFuZCBwdWJsaWMgbGlhYmlsaXR5IGluc3VyYW5jZSAoaW5jbHVkaW5nIGFkZGl0aW9uYWwgaW5zdXJhbmNlIGZvciBuYXR1cmFsIGRpc2FzdGVycywgc3VjaCBhcyB0eXBob29ucywgZWFydGhxdWFrZXMsIGZsb29kcywgaGVhdnkgcmFpbnMsIG9yIG90aGVyIG5hdHVyYWwgZGlzYXN0ZXJzKSBmcm9tIHRoZSBwZXJpb2RzIHdoZW4gdGhlIGV4aGliaXRpb24gaXRlbXMgYW5kIGRlY29yYXRpb25zIGFyZSB0cmFuc3BvcnRlZCB0byB0aGUgZXhoaWJpdGlvbiBoYWxsLCB0byB0aGUgcmVtb3ZhbCBvZiB0aGUgc2FpZCBpdGVtcyBmcm9tIHRoZSBleGhpYml0aW9uIGhhbGwuIFRoZSBPcmdhbml6ZXIgc2hhbGwgbm90IGJlIHJlc3BvbnNpYmxlIGZvciBhbnkgbG9zc2VzIG9yIGRhbWFnZSB0byB0aGUgc2FpZCBpdGVtcyBkdXJpbmcgdGhlIGFmb3JlbWVudGlvbmVkIHBlcmlvZC48L2ZvbnQ+PC9saT4NCgk8bGk+PGZvbnQgc2l6ZT0iNCI+VGhlIE9yZ2FuaXplciBoYXMgdGhlIHJpZ2h0IHRvIHJlZnVzZSBFeGhpYml0b3JzIGZyb20gdGFraW5nIHBhcnQgaW4gdGhlIGV4aGliaXRpb24gaW4gY2FzZXMgb2YgdmlvbGF0aW9ucy48L2ZvbnQ+PC9saT4NCgk8bGk+PGZvbnQgc2l6ZT0iNCI+Rm9yIGJvb3RocyB3aXRoIHBpbGxhciBwYXJ0aWFsbHkgb2NjdXB5aW5nIHRoZSBib290aCBhcmVhLCBwaWxsYXIgc3BhY2UgZGVkdWN0aW9ucyBhcmUgYXMgZm9sbG93czo8L2ZvbnQ+PC9saT4NCjwvb2w+DQoNCjx0YWJsZSBib3JkZXI9IjEiIHdpZHRoPSIxMDAlIj4NCgk8dGJvZHk+DQoJCTx0cj4NCgkJCTx0ZCBiZ2NvbG9yPSIjQzBDMEMwIiBzdHlsZT0idGV4dC1hbGlnbjpjZW50ZXI7IiB3aWR0aD0iNDE2Ij48Zm9udCBzaXplPSI0Ij5FeGhpYml0aW9uIEhhbGw8L2ZvbnQ+PC90ZD4NCgkJCTx0ZCBiZ2NvbG9yPSIjQzBDMEMwIiBzdHlsZT0idGV4dC1hbGlnbjpjZW50ZXI7IiB3aWR0aD0iMTY2Ij48Zm9udCBzaXplPSI0Ij5QaWxsYXIvU3BhY2UgUmF0aW88L2ZvbnQ+PC90ZD4NCgkJCTx0ZCBiZ2NvbG9yPSIjQzBDMEMwIiBzdHlsZT0idGV4dC1hbGlnbjpjZW50ZXI7IiB3aWR0aD0iMjUwIj48Zm9udCBzaXplPSI0Ij4mbmJzcDtEZWR1Y3Rpb248L2ZvbnQ+PC90ZD4NCgkJPC90cj4NCgkJPHRyPg0KCQkJPHRkIHdpZHRoPSI0MTYiPjxmb250IHNpemU9IjQiPlRhaXBlaSBOYW5nYW5nIEV4aGliaXRpb24gQ2VudGVyLDwvZm9udD4NCgkJCTxwPjxmb250IHNpemU9IjQiPkhhbGwgMSAoVGFpTkVYIDEpIEdyb3VuZCBGbG9vciwgZWFzdCBzaWRlPC9mb250PjwvcD4NCgkJCTwvdGQ+DQoJCQk8dGQgd2lkdGg9IjEzNSI+PGZvbnQgc2l6ZT0iNCI+MS8yPC9mb250PjwvdGQ+DQoJCQk8dGQgd2lkdGg9IjI4MSI+PGZvbnQgc2l6ZT0iNCI+VVMkIDgwNTwvZm9udD48L3RkPg0KCQk8L3RyPg0KCQk8dHI+DQoJCQk8dGQgd2lkdGg9IjQxNiI+PGZvbnQgc2l6ZT0iNCI+VGFpcGVpIE5hbmdhbmcgRXhoaWJpdGlvbiBDZW50ZXIsPC9mb250Pg0KCQkJPHA+PGZvbnQgc2l6ZT0iNCI+SGFsbCAxIChUYWlORVggMSkgR3JvdW5kIEZsb29yLCB3ZXN0IHNpZGU8L2ZvbnQ+PC9wPg0KCQkJPC90ZD4NCgkJCTx0ZCB3aWR0aD0iMTM1Ij48Zm9udCBzaXplPSI0Ij4xLzI8L2ZvbnQ+PC90ZD4NCgkJCTx0ZCB3aWR0aD0iMjgxIj48Zm9udCBzaXplPSI0Ij5VUyQgMSw1MTA8L2ZvbnQ+PC90ZD4NCgkJPC90cj4NCgkJPHRyPg0KCQkJPHRkIHdpZHRoPSI0MTYiPjxmb250IHNpemU9IjQiPlRhaXBlaSBOYW5nYW5nIEV4aGliaXRpb24gQ2VudGVyLDwvZm9udD4NCgkJCTxwPjxmb250IHNpemU9IjQiPkhhbGwgMiAoVGFpTkVYIDIpPC9mb250PjwvcD4NCgkJCTwvdGQ+DQoJCQk8dGQgd2lkdGg9IjEzNSI+PGZvbnQgc2l6ZT0iNCI+MS80PC9mb250PjwvdGQ+DQoJCQk8dGQgd2lkdGg9IjI4MSI+PGZvbnQgc2l6ZT0iNCI+VVMkIDI1MDwvZm9udD48L3RkPg0KCQk8L3RyPg0KCQk8dHI+DQoJCQk8dGQ+PGZvbnQgc2l6ZT0iNCI+VGFpcGVpIFdvcmxkIFRyYWRlIENlbnRlciAoVFdUQyk8L2ZvbnQ+PC90ZD4NCgkJCTx0ZD48Zm9udCBzaXplPSI0Ij4xLzQ8L2ZvbnQ+PC90ZD4NCgkJCTx0ZD48Zm9udCBzaXplPSI0Ij5VUyQgODAwPC9mb250PjwvdGQ+DQoJCTwvdHI+DQoJPC90Ym9keT4NCjwvdGFibGU+DQo8L2Rpdj4NCjwvZGl2Pg0KPGZvbnQgc2l6ZT0iNCI+IDwhLS3os4fmoLzlr6nmoLgtLT4gPC9mb250Pg0KDQo8cCBjbGFzcz0iQXBwbGljYXRpb25Db250ZW50VGl0bGUiPjxmb250IHNpemU9IjQiPjxhIGlkPSJhNSIgbmFtZT0iYTUiPjwvYT48c3Bhbj5QYXltZW50IFNjaGVkdWxlPC9zcGFuPjwvZm9udD48L3A+DQo8Zm9udCBzaXplPSI0Ij4gPC9mb250Pg0KDQo8ZGl2IGNsYXNzPSJBcHBsaWNhdGlvbkNvbnRlbnRDb250YWluZXIiPg0KPGRpdiBjbGFzcz0iQXBwbGljYXRpb25Db250ZW50Q29udGFpbmVySW5zaWRlIj4NCjxvbD4NCgk8bGk+PGZvbnQgc2l6ZT0iNCI+VXBvbiBjb25maXJtYXRpb24gb2YgdGhlIGJvb3RoIGFwcGxpY2F0aW9uIGJ5IHRoZSBvcmdhbml6ZXIsIGFuIGludm9pY2Ugd2lsbCBiZSBpc3N1ZWQgZm9yIGEgbm9uLXJlZnVuZGFibGUgZGVwb3NpdCBvZiBVUyQxLDAwMCBwZXIgYm9vdGgsc2VjdXJpbmcgdGhlIGV4aGliaXRvciYjMzk7cyBwYXJ0aWNpcGF0aW9uIGluIHRoZSBib290aCBhbGxvY2F0aW9uIG1lZXRpbmcuPC9mb250PjwvbGk+DQoJPGxpPjxmb250IHNpemU9IjQiPkFmdGVyIHRoZSBib290aCBhbGxvY2F0aW9uIG1lZXRpbmcsIHRoZSBvcmdhbml6ZXIgd2lsbCBpbnZvaWNlIHRoZSBleGhpYml0b3IgZm9yIHRoZSBiYWxhbmNlIGR1ZS4gUGxlYXNlIHBheSBmdWxsIGFtb3VudCBvZiB0aGUgc3BhY2UgcmVudGFsIGFuZCBvdGhlciBiYW5raW5nIGNoYXJnZXMgaW4gdHdvIHdlZWtzIHdoZW4gdGhlIGludm9pY2UgaXMgcmVjZWl2ZWQuIEV4aGliaXRvcnMgd2hvIGRvIG5vdCBjb21wbGV0ZSB0aGUgcGF5bWVudCBiZWZvcmUgdGhlIGludm9pY2UgZHVlIGRhdGUgd2lsbCBoYXZlIHRoZWlyIHNwYWNlIHJlc2VydmF0aW9uIGNhbmNlbGxlZC48L2ZvbnQ+PC9saT4NCgk8bGk+PGZvbnQgc2l6ZT0iNCI+QWxsIGFkZGl0aW9uYWwgYmFuayBoYW5kbGluZyBjaGFyZ2VzLCBpZiBhbnksIGFyZSBib3JuZSBieSB0aGUgYXBwbGljYW50LiBQbGVhc2Ugc2VsZWN0IHJlY2VpdmVkIGluIGZ1bGwgYW1vdW50IChPVVIpIHdoZW4gdHJhbnNmZXJyaW5nIHRoZSBwYXltZW50LjwvZm9udD48L2xpPg0KCTxsaT48Zm9udCBzaXplPSI0Ij5JbiB0aGUgY2FzZSBvZiBib290aCBjYW5jZWxsYXRpb24gb3Igbm8tc2hvdyBhdCB0aGUgZXhoaWJpdGlvbiwgc3BhY2UgcmVudGFsIGluY2x1ZGluZyBjb25zdHJ1Y3Rpb24gZmVlIGFscmVhZHkgcGFpZCB3aWxsIG5vdCBiZSByZWZ1bmRlZCB1bmRlciBhbnkgY2lyY3Vtc3RhbmNlcy4gRXhoaWJpdG9ycyBvciBhZ2VudHMgd2hvIHZpb2xhdGUgdGhpcyBydWxlIG1heSBiZSBleGNsdWRlZCBmcm9tIGFwcGx5aW5nIGZvciBib290aHMgZm9yIHRoZSBuZXh0IHR3byB5ZWFycy48L2ZvbnQ+PC9saT4NCgk8bGk+PGZvbnQgc2l6ZT0iNCI+SW4gY2FzZXMgb2YgbmF0dXJhbCBkaXNhc3RlcnMsIG5vdGlmaWFibGUgaW5mZWN0aW91cyBkaXNlYXNlcyAoc3VjaCBhcyBDT1ZJRC0xOSksIG9yIG90aGVyIGZvcmNlIG1hamV1cmUgcmVhc29ucywgc3VjaCBhcyBmaXJlcywgbGFib3Igc3RyaWtlcywgbG9ja291dHMsIHdhciwgcmlvdHMsIG9yIG90aGVyIG1ham9yIGdsb2JhbCBjb25mbGljdHMgYW5kIHVuY29udHJvbGxhYmxlIGV2ZW50cywgdGhlIE9yZ2FuaXplciByZXNlcnZlcyB0aGUgcmlnaHQgdG8gYWRqdXN0IHRoZSBleGhpYml0aW9uIGRhdGUgYW5kIGxvY2F0aW9uLCBvciBjYW5jZWwgdGhlIGV4aGliaXRpb24uIEluIHN1Y2ggaW5zdGFuY2VzLCB0aGUgT3JnYW5pemVyIHdpbGwgcmVmdW5kIGZlZXMgcGFpZCBieSB0aGUgRXhoaWJpdG9ycyAoaW5jbHVkaW5nIGRlcG9zaXRzIGFuZCBvdGhlciBwYWlkIGZlZXMpIGFmdGVyIGRlZHVjdGluZyByZWxldmFudCBpbmN1cnJlZCBjb3N0cyAoaW5jbHVkaW5nIGJ1dCBub3QgbGltaXRlZCB0byBub25yZWZ1bmRhYmxlIHBheW1lbnRzIHRoYXQgaGF2ZSBwYWlkIHRvIGNvbnRyYWN0b3JzKS4gVGhlIE9yZ2FuaXplciBpcyBub3QgbGlhYmxlIGZvciBhbnkgZGFtYWdlcyBjYXVzZWQgZHVlIHRvIHRoaXMgYWRqdXN0bWVudCBvciBjYW5jZWxsYXRpb24u44CAPC9mb250PjwvbGk+DQo8L29sPg0KDQo8cD48Zm9udCBzaXplPSI0Ij7jgIA8L2ZvbnQ+PC9wPg0KDQo8dWwgc3R5bGU9Imxpc3Qtc3R5bGUtdHlwZTogbm9uZTsiPg0KCTxsaT48Zm9udCBzaXplPSI0Ij48aW1nIGFsaWduPSJhYnNNaWRkbGUiIGFsdD0idGNhIiBoZWlnaHQ9IjE4IiBzcmM9Ii9faW1hZ2VzL3RjYV9sb2dvLmpwZyIgd2lkdGg9IjQ1IiAvPiA8c3Ryb25nPlRhaXBlaSBDb21wdXRlciBBc3NvY2lhdGlvbjwvc3Ryb25nPjwvZm9udD48L2xpPg0KCTxsaT48Zm9udCBzaXplPSI0Ij5URUw6ICgwMikgMjU3Ny00MjQ5IDwvZm9udD48L2xpPg0KCTxsaT48Zm9udCBzaXplPSI0Ij5FLW1haWw6IGNvbXB1dGV4MUBtYWlsLmNvbXB1dGV4LmNvbS50dzwvZm9udD48L2xpPg0KCTxsaSBzdHlsZT0ibGluZS1oZWlnaHQ6IDIyLjRweDsiPiZuYnNwOzwvbGk+DQoJPGxpIHN0eWxlPSIiPjxmb250IHNpemU9IjQiPjxzcGFuIHN0eWxlPSJmb250LWZhbWlseTog5b6u6Luf5q2j6buR6auULCBBcmlhbCwgSGVsdmV0aWNhLCBzYW5zLXNlcmlmOyI+PGI+TXIuIFRzYW8gIyA4NzggLyBNcy4gTHUmbmJzcDsjMzg4IC8gTXIuIFd1ICMgNDUxPC9iPjwvc3Bhbj48L2ZvbnQ+PC9saT4NCgk8bGkgc3R5bGU9IiI+Jm5ic3A7PC9saT4NCjwvdWw+DQo8L2Rpdj4NCjwvZGl2Pg0KPGZvbnQgc2l6ZT0iNCI+PGIgc3R5bGU9ImxldHRlci1zcGFjaW5nOiAwcHg7Ij48YiBzdHlsZT0ibGV0dGVyLXNwYWNpbmc6IDBweDsiPjxiPjxiPiA8L2I+PC9iPjwvYj48L2I+PC9mb250PjwvZGl2Pg0KPC9kaXY+DQo8L2Rpdj4NCmQCAw8WAh8CaBYCAgcPDxYCHwJnZGRkoVZzHNRKhIbunyPCe5uf0KCmG/d7jQLlSzdMx6xbrhs=" />
+</div>
+
+<div class="aspNetHidden">
+
+	<input type="hidden" name="__VIEWSTATEGENERATOR" id="__VIEWSTATEGENERATOR" value="84DC3042" />
+</div>
+        <div class="TopFixedArea">
+            <div class="TopMenu">
+                <div class="smallogo">
+                    <a href="/Default.aspx">
+                        <img src="/_images/COMPUTEX_LOGO_HEADER_ICON.png" alt=""></a>
+                </div>
+                <ul class="MainMenu" style="float: left; margin-left: 150px;">
+                    <li class="parent">
+                        <a href="/2027/show/Info.aspx?content=factSheet">展覽資訊</a>
+                    </li>
+
+                    <li class="parent">
+                        <a id="HL_registration" href="/2027/registration/showSection.aspx">參展報名</a>
+                        
+                        
+                    </li>
+                    <li class="parent mycomputex">
+                        
+                        <a href="#">大會相關網站 <i class="fa fa-caret-down"></i></a>
+                        <ul class="mycomputex">
+                            
+                            <li><a href="https://www.computex.biz/" target="_blank">展覽網 COMPUTEX.biz</a></li>
+                            <li><a href="https://innovex.computex.biz/" target="_blank">新創特展InnoVEX</a></li>
+                            <li><a href="https://bcaward.computex.biz/" target="_blank">官方獎項BC Award</a></li>
+                            
+                        </ul>
+                    </li>
+                    <li class="parent mycomputex">
+                        <a href="/">My COMPUTEX <i class="fa fa-caret-down"></i></a>
+                        
+                        
+                            <ul class="mycomputex">
+                                <li><a href="/UpdateApplicationData.aspx">查詢報名資料</a></li>
+                                
+                                    <li><a id="hl_upload" href="/2027/Registration/UploadApplicationForm.aspx">上傳報名表</a></li>
+                                <li id="liNew"><a href="/OnlineExpo/ExhibitorNewsPortal.aspx">展商新聞</a></li>
+                                
+                            </ul>
+                        
+                    </li>
+                </ul>
+                <ul class="MainMenu" style="float: right;">
+                    <li class="facebook"><a href="https://www.facebook.com/pages/COMPUTEX-TAIPEI/222061711137732?sk=timeline" target="_blank"><i class="fa fa-facebook-square"></i></a></li>
+                    <li><a href="/contact.aspx">聯絡我們</a></li>
+
+                    <li class="login">
+                        
+
+                        <a id="hlLogin" href="/login.aspx"><i class="fa fa-user fa-fw"></i>登入</a>
+                    </li>
+                    <li class="home"><a href="/default.aspx"><i class="fa fa-home"></i></a></li>
+                </ul>
+            </div>
+        </div>
+
+        <div id="site">
+            
+             <div class="contenthead"></div>
+
+            <div id="content">
+
+                
+    <style type="text/css">.ApplicationContentTitle{
+	/*background:url(/2017/_images/ApplicationContentTitleBg.jpg) top center no-repeat;
+	width:842px;
+	height:39px;*/
+	background: #e80181;
+	box-shadow: 0 3px 4px rgba(0,0,0,0.5);
+	color: #fff;
+	font-weight: bold;
+	line-height: 40px;
+	padding-left: 10px;
+	/* width: 842px; */
+	width:100%;
+	height: 40px;
+
+}
+</style>
+<div id="mainEntrance">
+<h1 align="center" class="Pagetitile">COMPUTEX TAIPEI 2027<br />
+Exhibition Guidelines<font size="5"> (For Overseas Exhibitors) </font></h1>
+
+<p align="center"><!--Commerce Start--></p>
+
+<div style="margin: 0px auto;">
+<div class="clear">
+<p>&nbsp;</p>
+
+<p>&nbsp;</p>
+</div>
+
+<div style="margin: 0px auto; width: 850px;">
+<div class="ApplicationContentHead">&nbsp;</div>
+<font size="4"><!--參展資格--> </font>
+
+<p class="ApplicationContentTitle"><font size="4"><a id="a1" name="a1"></a> <span>About COMPUTEX 2027</span></font></p>
+
+<div class="ApplicationContentContainer">
+<div class="ApplicationContentContainerInside">
+<ol>
+	<li><font size="4">Show Dates &amp; Time:Jun 1-Jun 4, 2027, 9:30 a.m. ‒ 5:30 p.m. (GMT+8).</font></li>
+	<li><font size="4">Venues: Taipei Nangang Exhibition Center, Hall 1 &amp; 2 (TaiNEX 1 &amp; 2)、TWTC</font></li>
+	<li><font size="4">Four Main Themes:</font>
+	<table border="1" width="100%">
+		<tbody>
+			<tr>
+				<td bgcolor="#C0C0C0" style="text-align:center;" width="282"><font size="4">Theme</font></td>
+				<td bgcolor="#C0C0C0" style="text-align:center;" width="552"><font size="4">Keywords</font></td>
+			</tr>
+			<tr>
+				<td width="282"><font size="4">AI &amp; Robotics</font></td>
+				<td width="552">
+				<p><span style="font-size:18px;">#HPC<span style="letter-spacing:0px">、</span>#Quantum<span style="letter-spacing:0px">、</span>#Cybersecurity<span style="letter-spacing:0px">、</span>#DigitalTwin<span style="letter-spacing:0px">、</span>#GenerativeAI<span style="letter-spacing:0px">、</span>#AIServer<span style="letter-spacing:0px">、</span>#DataCenter<span style="letter-spacing:0px">、</span>#SI<span style="letter-spacing:0px">、</span>#Embedded<span style="letter-spacing:0px">、</span>#LiquidCooling<span style="letter-spacing:0px">、</span>#Semiconductor<span style="letter-spacing:0px">、</span>#SmartHome<span style="letter-spacing:0px">、</span>#SmartCity<span style="letter-spacing:0px">、</span>#SmartRetail<span style="letter-spacing:0px">、</span>#SmartManufacturing<span style="letter-spacing:0px">、</span>#SmartAgriculture<span style="letter-spacing:0px">、</span>#DigitalHealth<span style="letter-spacing:0px">、</span>#LLM<span style="letter-spacing:0px">、</span>#EdgeAI<span style="letter-spacing:0px">、</span>#FPGA<span style="letter-spacing:0px">、</span>#ComputerVision<span style="letter-spacing:0px">、</span>#RISC-V<span style="letter-spacing:0px">、</span>#IIoT<span style="letter-spacing:0px">、</span>#AgenticAI<span style="letter-spacing:0px">、</span>#AIFactory<span style="letter-spacing:0px">、</span>#AIPC<span style="letter-spacing:0px">、</span>#SiliconPhotonics<span style="letter-spacing:0px">、</span>#HBM<span style="letter-spacing:0px">、</span>#HBF<span style="letter-spacing:0px">、</span>#HVDC<span style="letter-spacing:0px">、</span>#SovereignAI<span style="letter-spacing:0px">、</span>#ASIC<span style="letter-spacing:0px">、</span>#ImmersionCooling<span style="letter-spacing:0px">、</span>#AIStorage<span style="letter-spacing:0px">、</span>#PowerSupply</span></p>
+				</td>
+			</tr>
+			<tr>
+				<td width="282"><font size="4">Robotics &amp; Mobility</font></td>
+				<td width="552">
+				<p><font size="4">#AutonomousVehicles<span style="letter-spacing: 0px;">、#V2X、#MaaS、#eBike、#AMR、#Drone、#EV、#PHEV、#SmartMobility、#ADAS、#SmartCockpit、#Robotics、#PhysicalAI、#Cobot、#HumanoidRobot、#Telematics、#IndustrialRobots、<br />
+				#EVCharging</span></font></p>
+				</td>
+			</tr>
+			<tr>
+				<td width="282"><font size="4">Next-Gen Tech</font></td>
+				<td width="552">
+				<p><span style="font-size:18px;">#6G<span style="letter-spacing:0px">、</span>#WiFi6E<span style="letter-spacing:0px">、</span>#ESG<span style="letter-spacing:0px">、</span>#LEO<span style="letter-spacing:0px">、</span>#WiFi7<span style="letter-spacing:0px">、</span>#SpaceTech<span style="letter-spacing:0px">、</span>#Netzero<span style="letter-spacing:0px">、</span>#SDGs<span style="letter-spacing:0px">、</span>#ZeroTrust<span style="letter-spacing:0px">、</span>#CircularEconomy<span style="letter-spacing:0px">、</span>#GreenEnergy<span style="letter-spacing:0px">、</span>#EnergyStorage<span style="letter-spacing:0px">、</span>#VR<span style="letter-spacing:0px">、</span>#AR<span style="letter-spacing:0px">、</span>#XR<span style="letter-spacing:0px">、</span>#MR<span style="letter-spacing:0px">、</span>#Wearables<span style="letter-spacing:0px">、</span>#BlockChain<span style="letter-spacing:0px">、</span>#Web3<span style="letter-spacing:0px">、</span>#ePaper<span style="letter-spacing:0px">、</span>#Gaming &amp; eSports<span style="letter-spacing:0px">、</span>#WiFi8<span style="letter-spacing:0px">、</span>#SpatialComputing<span style="letter-spacing:0px">、</span>#PostQuantumCryptography<span style="letter-spacing:0px">、</span>#SmartLogistics<span style="letter-spacing:0px">、</span>#NTN<span style="letter-spacing:0px">、</span>#CarbonManagement<span style="letter-spacing:0px">、</span>#GreenDataCenter<span style="letter-spacing:0px">、</span>#BatteryTech<span style="letter-spacing:0px">、</span>#TactileInternet</span></p>
+				</td>
+			</tr>
+		</tbody>
+	</table>
+	<font size="4"> </font></li>
+	<li><font size="4">Exhibition Areas:</font></li>
+</ol>
+</div>
+
+<ul>
+	<li style="margin-left: 40px;"><span style="font-size:18px;">Advanced Communication &amp; Networking</span></li>
+	<li style="margin-left: 40px;"><span style="font-size:18px;">AI Computing &amp; Services</span></li>
+	<li style="margin-left: 40px;"><span style="font-size:18px;">Components &amp; Power Solution</span></li>
+	<li style="margin-left: 40px;"><span style="font-size:18px;">Consumer &amp; Gaming Products</span></li>
+	<li style="margin-left: 40px;"><span style="font-size:18px;">Data Center and Energy Infrastructure</span></li>
+	<li style="margin-left: 40px;"><span style="font-size:18px;">ePaper Industry &amp; Applications</span></li>
+	<li style="margin-left: 40px;"><span style="font-size:18px;">Industrial AI and Business Solutions</span></li>
+	<li style="margin-left: 40px;"><span style="font-size:18px;">InnoVEX</span></li>
+	<li style="margin-left: 40px;"><span style="font-size:18px;">International Exhibitors Area</span></li>
+	<li style="margin-left: 40px;"><span style="font-size:18px;">Robotics</span></li>
+	<li style="margin-left: 40px;"><span style="font-size:18px;">Semiconductors &amp; Hospitality Suites</span></li>
+	<li style="margin-left: 40px;"><span style="font-size:18px;">Storage &amp; Management Solutions</span></li>
+	<li style="margin-left: 40px;"><span style="font-size:18px;">System Integration Solution</span></li>
+	<li style="margin-left: 40px;"><span style="font-size:18px;">Unmanned Vehicle</span></li>
+</ul>
+</div>
+<font size="4"> </font>
+
+<p class="ApplicationContentTitle"><font size="4"><a id="a3" name="a3"></a> <span> Important Timelines</span> </font></p>
+<font size="4"> </font>
+
+<div class="ApplicationContentContainer">
+<div class="ApplicationContentContainerInside">
+<div>
+<table border="1" width="100%">
+	<tbody>
+		<tr>
+			<td bgcolor="#C0C0C0" style="text-align:center;" width="414"><font size="4">Items</font></td>
+			<td bgcolor="#C0C0C0" style="text-align:center;" width="420"><font size="4">Time</font></td>
+		</tr>
+		<tr>
+			<td width="414"><font size="4">Exhibitor Registration</font></td>
+			<td width="420"><font size="4">September 22, 2026（10:00 am GMT+8）</font></td>
+		</tr>
+		<tr>
+			<td width="414"><font size="4">Booth Allocation<br />
+			（excluding InnoVEX and Robotics areas）</font></td>
+			<td width="420"><font size="4">December 14-18, 2026</font></td>
+		</tr>
+		<tr>
+			<td width="414"><font size="4">One on One Matchmaking Application</font></td>
+			<td width="420"><font size="4">(TBC) April, 2027</font></td>
+		</tr>
+		<tr>
+			<td width="414"><font size="4">Exhibition Show Dates</font></td>
+			<td width="420"><font size="4">June 1 - 4, 2027</font></td>
+		</tr>
+	</tbody>
+</table>
+</div>
+</div>
+</div>
+<font size="4"> <!--繳費資訊--> </font>
+
+<p class="ApplicationContentTitle"><font size="4"><a id="a4" name="a4"></a><span>Booth Rental Rates for International Exhibitors</span></font></p>
+<font size="4"> </font>
+
+<div class="ApplicationContentContainer">
+<div class="ApplicationContentContainerInside">
+<table border="1" width="100%">
+	<tbody>
+		<tr>
+			<td bgcolor="#C0C0C0" style="text-align:center;" width="330"><font size="4">Venue</font></td>
+			<td bgcolor="#C0C0C0" style="text-align:center;" width="274"><font size="4">Booth Type</font></td>
+			<td bgcolor="#C0C0C0" style="text-align:center;" width="254"><font size="4">Rental Rates</font></td>
+		</tr>
+		<tr>
+			<td width="330"><font size="4">Taipei Nangang Exhibition Center,<br />
+			Hall 1 &amp; Hall 2 (TaiNEX 1&amp;2) <span style="white-space:pre"> </span></font></td>
+			<td width="274"><font size="4">Raw Space (per booth)</font></td>
+			<td width="254"><font size="4">US$4,190<span style="white-space:pre"> </span></font></td>
+		</tr>
+		<tr>
+			<td><font size="4">Taipei World Trade Center (TWTC)</font></td>
+			<td><font size="4">Raw Space (per booth)</font></td>
+			<td><font size="4">US$3,340</font></td>
+		</tr>
+	</tbody>
+</table>
+
+<ol>
+	<li><font size="4">Booth size: 3 meters x 3 meters (9 sqm) per booth. </font></li>
+	<li><font size="4">Every exhibitor has to order booths by multiples of 9 sqm.</font></li>
+	<li><font size="4">Raw space is without partition, carpet, or any display facility. Basic decorations must be set up by Exhibitors. Carpets, partitions, and company name boards are required for all on-site booths. During the exhibition, Exhibitors are not allowed to exhibit without exhibits or staff present.</font></li>
+	<li><font size="4">Booth facilities can be rented from the official contractors. Full information on fees for electrical power, booth decoration, and display facilities are available in Exhibitor Manuals.</font></li>
+	<li><font size="4">Each exhibitor should hire ONE booth contractor only for construction works inside the exhibition hall before, during, and after the show. In case of exhibitor ordering shell scheme booths withdrawing from participation or hiring other appointed contractors, booth facilities of shell scheme will be cancelled. Rental (including construction fee) already paid by the exhibitor shall not be refunded.</font></li>
+	<li><font size="4">All booths, both raw space and shell scheme booths, are provided with 110V/500W electricity free of charge. Additional power or water supply and drainage will be at exhibitor&rsquo;s expense.</font></li>
+	<li><font size="4">According to fire-precaution regulations, the decoration of all booths must be entirely composed of flame-retardant materials.</font></li>
+	<li><font size="4">The Exhibitors must obtain all relevant insurances, such as fire insurance, theft insurance, flood insurance, and public liability insurance (including additional insurance for natural disasters, such as typhoons, earthquakes, floods, heavy rains, or other natural disasters) from the periods when the exhibition items and decorations are transported to the exhibition hall, to the removal of the said items from the exhibition hall. The Organizer shall not be responsible for any losses or damage to the said items during the aforementioned period.</font></li>
+	<li><font size="4">The Organizer has the right to refuse Exhibitors from taking part in the exhibition in cases of violations.</font></li>
+	<li><font size="4">For booths with pillar partially occupying the booth area, pillar space deductions are as follows:</font></li>
+</ol>
+
+<table border="1" width="100%">
+	<tbody>
+		<tr>
+			<td bgcolor="#C0C0C0" style="text-align:center;" width="416"><font size="4">Exhibition Hall</font></td>
+			<td bgcolor="#C0C0C0" style="text-align:center;" width="166"><font size="4">Pillar/Space Ratio</font></td>
+			<td bgcolor="#C0C0C0" style="text-align:center;" width="250"><font size="4">&nbsp;Deduction</font></td>
+		</tr>
+		<tr>
+			<td width="416"><font size="4">Taipei Nangang Exhibition Center,</font>
+			<p><font size="4">Hall 1 (TaiNEX 1) Ground Floor, east side</font></p>
+			</td>
+			<td width="135"><font size="4">1/2</font></td>
+			<td width="281"><font size="4">US$ 805</font></td>
+		</tr>
+		<tr>
+			<td width="416"><font size="4">Taipei Nangang Exhibition Center,</font>
+			<p><font size="4">Hall 1 (TaiNEX 1) Ground Floor, west side</font></p>
+			</td>
+			<td width="135"><font size="4">1/2</font></td>
+			<td width="281"><font size="4">US$ 1,510</font></td>
+		</tr>
+		<tr>
+			<td width="416"><font size="4">Taipei Nangang Exhibition Center,</font>
+			<p><font size="4">Hall 2 (TaiNEX 2)</font></p>
+			</td>
+			<td width="135"><font size="4">1/4</font></td>
+			<td width="281"><font size="4">US$ 250</font></td>
+		</tr>
+		<tr>
+			<td><font size="4">Taipei World Trade Center (TWTC)</font></td>
+			<td><font size="4">1/4</font></td>
+			<td><font size="4">US$ 800</font></td>
+		</tr>
+	</tbody>
+</table>
+</div>
+</div>
+<font size="4"> <!--資格審核--> </font>
+
+<p class="ApplicationContentTitle"><font size="4"><a id="a5" name="a5"></a><span>Payment Schedule</span></font></p>
+<font size="4"> </font>
+
+<div class="ApplicationContentContainer">
+<div class="ApplicationContentContainerInside">
+<ol>
+	<li><font size="4">Upon confirmation of the booth application by the organizer, an invoice will be issued for a non-refundable deposit of US$1,000 per booth,securing the exhibitor&#39;s participation in the booth allocation meeting.</font></li>
+	<li><font size="4">After the booth allocation meeting, the organizer will invoice the exhibitor for the balance due. Please pay full amount of the space rental and other banking charges in two weeks when the invoice is received. Exhibitors who do not complete the payment before the invoice due date will have their space reservation cancelled.</font></li>
+	<li><font size="4">All additional bank handling charges, if any, are borne by the applicant. Please select received in full amount (OUR) when transferring the payment.</font></li>
+	<li><font size="4">In the case of booth cancellation or no-show at the exhibition, space rental including construction fee already paid will not be refunded under any circumstances. Exhibitors or agents who violate this rule may be excluded from applying for booths for the next two years.</font></li>
+	<li><font size="4">In cases of natural disasters, notifiable infectious diseases (such as COVID-19), or other force majeure reasons, such as fires, labor strikes, lockouts, war, riots, or other major global conflicts and uncontrollable events, the Organizer reserves the right to adjust the exhibition date and location, or cancel the exhibition. In such instances, the Organizer will refund fees paid by the Exhibitors (including deposits and other paid fees) after deducting relevant incurred costs (including but not limited to nonrefundable payments that have paid to contractors). The Organizer is not liable for any damages caused due to this adjustment or cancellation.　</font></li>
+</ol>
+
+<p><font size="4">　</font></p>
+
+<ul style="list-style-type: none;">
+	<li><font size="4"><img align="absMiddle" alt="tca" height="18" src="/_images/tca_logo.jpg" width="45" /> <strong>Taipei Computer Association</strong></font></li>
+	<li><font size="4">TEL: (02) 2577-4249 </font></li>
+	<li><font size="4">E-mail: computex1@mail.computex.com.tw</font></li>
+	<li style="line-height: 22.4px;">&nbsp;</li>
+	<li style=""><font size="4"><span style="font-family: 微軟正黑體, Arial, Helvetica, sans-serif;"><b>Mr. Tsao # 878 / Ms. Lu&nbsp;#388 / Mr. Wu # 451</b></span></font></li>
+	<li style="">&nbsp;</li>
+</ul>
+</div>
+</div>
+<font size="4"><b style="letter-spacing: 0px;"><b style="letter-spacing: 0px;"><b><b> </b></b></b></b></font></div>
+</div>
+</div>
+
+    
+
+
+            </div>
+            <!-- <div class="contentfoot"></div> -->
+            <div class="clear"></div>
+        </div>
+        <div id="footer">
+
+            <span>主辦單位 :
+                <img src="/_images/tca_logo.jpg" width="45" height="18" alt="tca" align="absmiddle">
+                台北市電腦商業同業公會 &nbsp;&nbsp;&nbsp;&nbsp;<img src="/_images/taitra_logo.jpg" width="18" height="18" alt="taitra" align="absmiddle">
+                中華民國對外貿易發展協會</span>
+            <span>本網站建議使用IE10以上版本瀏覽器
+                <img src="/_images/browser.jpg" width="67" height="18" align="absmiddle">
+                最佳觀賞螢幕解析度1024*768，台北市電腦公會版權所有</span>
+        </div>
+    </form>
+    
+    
+</body>
+</html>
