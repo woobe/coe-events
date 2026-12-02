@@ -1,0 +1,1187 @@
+
+
+<!DOCTYPE html>
+<html ng-app="gemApp" data-framework="typescript">
+<head>
+    <meta charset="utf-8">
+    <title></title>
+    <meta name="description" content="" />
+    <meta name="keywords" content="" />
+    <meta name="viewport" content="width=device-width,initial-scale=1.0" />
+    <link rel="stylesheet" type="text/css" href="/Content/frontend/css/bootstrap.min.css">
+    <link rel="stylesheet" type="text/css" href="/Content/frontend/css/font-awesome.min.css">
+    <link rel="stylesheet" type="text/css" href="/Content/frontend/css/jquery.countdown.css">
+    
+    <link href="/Content/frontend/plugin/layerSlider/css/layerslider.css" rel="stylesheet" />
+
+    <link href="/Content/frontend/plugin/royalSlider/royalslider.css" rel="stylesheet" />
+
+
+
+    <script type="text/javascript" src="/Content/frontend/js/jquery-1.9.1.js"></script>
+    <script type="text/javascript" src="/Content/frontend/js/jquery-ui-1.9.2.js"></script>
+    <script type="text/javascript" src="/Content/frontend/js/bootstrap.min.js"></script>
+    <script type="text/javascript" src="/Content/frontend/js/jQueryRotate.js"></script>
+    <script type="text/javascript" src="/Content/frontend/js/jquery.plugin.min.js"></script>
+    <script type="text/javascript" src="/Content/frontend/js/jquery.countdown.js"></script>
+    <script type="text/javascript" src="/Content/frontend/js/fabric.min.js"></script>
+    <script type="text/javascript" src="/Scripts/gem.js"></script>
+    <script src="/Scripts/thelog.js"></script>
+    
+    <script src="/Content/frontend/plugin/royalSlider/jquery.royalslider.min.js"></script>
+
+
+    <script type="text/javascript" src="/Content/frontend/plugin/layerSlider/js/greensock.js"></script>
+    <script type="text/javascript" src="/Content/frontend/plugin/layerSlider/js/layerslider.transitions.js"></script>
+    <script type="text/javascript" src="/Content/frontend/plugin/layerSlider/js/layerslider.kreaturamedia.jquery.js"></script>
+
+
+    <script type="text/javascript" src="/Content/frontend/js/jquery.nicescroll.min.js"></script>
+
+    <!-- <link rel="stylesheet" type="text/css" href="http://code.jquery.com/ui/1.9.2/themes/base/jquery-ui.css"> -->
+    
+    <link href="/Content/frontend/plugin/royalSlider/royalslider.css" rel="stylesheet" />
+    <link href="/Content/frontend/plugin/selectBox/jquery.selectbox.css" rel="stylesheet" />
+    <style>
+        /* Let's get this party started */
+        ::-webkit-scrollbar {
+            margin-left: 5px;
+            width: 5px;
+        }
+
+        /* Track */
+        ::-webkit-scrollbar-track {
+            -webkit-border-radius: 5px;
+            border-radius: 5px;
+        }
+
+        /* Handle */
+        ::-webkit-scrollbar-thumb {
+            -webkit-border-radius: 5px;
+            border-radius: 5px;
+            background: #fff;
+      
+        }
+
+            ::-webkit-scrollbar-thumb:window-inactive {
+                background: rgba(255,0,0,0.4);
+            }
+    </style>
+
+    <link href="/Content/frontend/plugin/swiper/swiper.min.css" rel="stylesheet" />
+
+    <link rel="stylesheet" type="text/css" href="/Content/frontend/css/gem-intro.css?v=3">
+    <link rel="stylesheet" type="text/css" href="/Content/frontend/css/gem.css?v=3">
+    <link href="/Content/frontend/css/fontResponsive.css?v=3" rel="stylesheet" />
+    <link href="/Content/frontend/css/gem-responsive.css?v=3" rel="stylesheet" />
+
+    <!-- Google Tag Manager -->
+
+    <!-- End Google Tag Manager -->
+
+
+    <!-- Google tag (gtag.js) -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-DBC13EPYXK"></script>
+    <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+
+    gtag('config', 'G-DBC13EPYXK');
+    </script>
+    <!-- End Google tag -->
+
+
+    <!--Start: O2O tracking Code--->
+    <script>o2oDataLayer = [{ o2oData: { 'companyId': '606e661a899bd500103b445c', 'trackingId': '606ed2c7c54d3e456b495343', 'tid': 'UA-56748625-1' } }];</script>
+    <script src="//gtmjs.com/scripts/tracking.js" async></script>
+    <!--End: O2O tracking Code--->
+    <script>
+        (function (i, s, o, g, r, a, m) {
+            i['GoogleAnalyticsObject'] = r; i[r] = i[r] || function () {
+                (i[r].q = i[r].q || []).push(arguments)
+            }, i[r].l = 1 * new Date(); a = s.createElement(o),
+                m = s.getElementsByTagName(o)[0]; a.async = 1; a.src = g; m.parentNode.insertBefore(a, m)
+        })(window, document, 'script', '//www.google-analytics.com/analytics.js', 'ga');
+
+        ga('create', 'UA-56748625-1', 'auto');
+        ga('send', 'pageview');
+
+    </script>
+
+</head>
+<body id="GemController" ng-controller="GemController">
+    <!-- Google Tag Manager (noscript) -->
+    <noscript>
+        <iframe src="https://www.googletagmanager.com/ns.html?id=GTM-W3LZP5GK"
+                height="0" width="0" style="display:none;visibility:hidden">
+        </iframe>
+    </noscript>
+    <!-- End Google Tag Manager (noscript) -->
+    
+
+<header class="navbar navbar-static-top bs-docs-nav header-content" id="header" role="banner">
+    <div class="container">
+        <div class="navbar-header">
+            <div class="mobile-top-icon">
+                <a href="javascript:void(0)" class="navbar-toggle" type="button" data-toggle="collapse" data-target=".bs-navbar-collapse">
+                    <img src="/Images/mobile/menu_mobile_m.png">
+
+                    <span>
+                        DANH S&#193;CH
+                    </span>
+                </a>
+                <a href="tel:1900 998 890">
+                    <img src="/Images/mobile/menu_phone_m.png">
+                    <span>
+                        GỌI
+                    </span>
+                </a>
+                <a href="/home/contact2" id="changeColor" class="map-mobile">
+                    <img src="/Images/mobile/menu_map_m.png" id="img-map">
+                    <span>
+                        BẢN ĐỒ
+                    </span>
+                </a>
+                <a href="/home/checkavailability" style="width:38%;" class="checkavailability-mobile" id="checkavailability">
+                    <img src="/Images/mobile/menu_checkavailability_m_active.jpg" id="img-checkAvailability">
+                    <span>
+                        ĐẶT CHỖ
+                    </span>
+                </a>
+            </div>
+            <div class="gem-logo">
+                <a href="/home">
+                    <img src="/Images/img/gem_logo.png" />
+                </a>
+            </div>
+        </div>
+        <script>
+            
+
+        </script>
+        <nav class="collapse navbar-collapse bs-navbar-collapse" role="navigation">
+            <ul class="nav navbar-nav">
+                <li class="">
+                    
+                    <a href="/home" class="mobile-visible">TRANG CHỦ</a>
+
+                </li>
+                <li class="">
+                    <a href="/home/about" class="mobile-invi"> GIỚI THIỆU </a>
+                </li>
+                
+                <li class="active  mobile-expand">
+                    <a href="/home/IntroExplore" class="mobile-invi">KH&#193;M PH&#193;</a>
+                    <a href="#" class="mobile-visible "> KH&#193;M PH&#193; </a>
+
+                    <div class="sub-menu">
+                        <ul class="sub-menu-dinning">
+                            <li class="">
+                                <a href="/home/view360?name=gemlounge"> 360 <sup>o</sup> </a>
+                                <div class="sub-menu-level2">
+                                    <ul class="sub-menu-personal">
+                                        <li class="">
+                                            <a href="/home/view360?name=gemlounge"> GEM CAFE</a>
+                                        </li>
+                                        <li class="">
+                                            <a href="/home/view360?name=pollux"> POLLUX</a>
+                                        </li>
+                                        <li class="">
+                                            <a href="/home/view360?name=polluxfoyer"> POLLUX FOYER</a>
+                                        </li>
+
+                                        <li class="">
+                                            <a href="/home/view360?name=viplounge"> VIP LOUNGE</a>
+                                        </li>
+                                        <li class="">
+                                            <a href="/home/view360?name=castor"> CASTOR</a>
+                                        </li>
+                                        <li class="">
+                                            <a href="/home/view360?name=castorfoyer"> CASTOR FOYER</a>
+                                        </li>
+                                        <li class="">
+                                            <a href="/home/view360?name=era"> ERA</a>
+                                        </li>
+                                        <li class="">
+                                            <a href="/home/view360?name=saltus"> SALTUS</a>
+                                        </li>
+                                        <li class="">
+                                            <a href="/home/view360?name=sol"> SOL</a>
+                                        </li>
+
+                                        
+                                        <li class="">
+                                            <a href="/home/view360?name=apus"> APUS</a>
+                                        </li>
+                                        
+                                    </ul>
+                                </div>
+                            </li>
+                            <li class="">
+                                <a href="/home/FloorPlan"> SƠ ĐỒ </a>
+
+                            </li>
+                            <li class="active">
+                                <a href="/home/capacities"> C&#212;NG SUẤT  &amp; K&#205;CH THƯỚC </a>
+                            </li>
+                            <li class="">
+                                <a href="/home/ourfacilities"> TRANG THIẾT BỊ  </a>
+
+                            </li>
+                            <li class="">
+                                <a href="/dining"> ẨM THỰC  </a>
+                                <div class="sub-menu-level2">
+                                    <ul class="sub-menu-personal">
+                                        <li class="">
+                                            <a href="/dining"> GEM CAFE</a>
+                                        </li>
+                                        <li class="">
+                                            <a href="/dining/thelog"> THE LOG</a>
+                                        </li>
+
+                                    </ul>
+                                </div>
+                            </li>
+
+                        </ul>
+                    </div>
+                    <div class="sub-menu-mobile">
+                        <ul>
+                            <li class="  ">
+                                <a href="/home/view360?name=gemlounge"> 360 <sup>0</sup> &emsp;</a>
+                            </li>
+                            <li class="">
+                                <a href="/home/FloorPlan"> SƠ ĐỒ &emsp;</a>
+
+                            </li>
+                            <li class="active">
+                                <a href="/home/capacities"> C&#212;NG SUẤT  &amp; K&#205;CH THƯỚC &emsp;</a>
+
+                            </li>
+                            <li class="">
+                                <a href="/home/ourfacilities"> TRANG THIẾT BỊ &emsp;</a>
+                            </li>
+                            <li class="">
+                                <a href="/dining"> GEM CAFE</a>
+                            </li>
+                            <li class="">
+                                <a href="/dining/thelog"> THE LOG</a>
+                            </li>
+                        </ul>
+
+                    </div>
+
+                </li>
+
+                <li class=" mobile-expand ">
+                    <a href='/introduction/detail/corporate-introduction-vn' class="mobile-invi">SỰ KIỆN C&#212;NG TY</a>
+                    <a href="#" class="mobile-visible ">SỰ KIỆN C&#212;NG TY</a>
+
+                    <div class="sub-menu">
+                        <ul class="sub-menu-dinning">
+
+                            <li class="">
+                                <a href='/blogspot/detail/corporate-conference-vn'>HỘI NGHỊ</a>
+                            </li>
+                            <li class="">
+                                <a href='/blogspot/detail/corporate-exhibition-vn'>TRIỂN L&#195;M</a>
+
+                            </li>
+                            <li class="">
+                                <a href='/blogspot/detail/corporate-product-launch-vn'>RA MẮT SẢN PHẨM</a>
+
+                            </li>
+                            <li class="">
+                                <a href='/blogspot/detail/corporate-fashion-show-vn'>THỜI TRANG</a>
+
+                            </li>
+                            <li class="">
+
+                                <a href='/blogspot/detail/corporate-music-show-vn'>&#194;M NHẠC</a>
+
+                            </li>
+                            <li class="">
+                                <a href='/blogspot/detail/corporate-performance-art-vn'>BIỂU DIỄN NGHỆ THUẬT</a>
+
+
+                            </li>
+                            <li class="">
+                                <a href='/blogspot/detail/corporate-gala-dinner-vn'>TIỆC CHI&#202;U Đ&#195;I</a>
+
+                            </li>
+                            <li class="">
+                                <a href='/blogspot/detail/corporate-social-occasions-vn'>CỘNG ĐỒNG</a>
+                            </li>
+                        </ul>
+                    </div>
+                    <div class="sub-menu-mobile">
+                        <ul class="">
+                            <li class=" ">
+                                <a href='/introduction/detail/corporate-introduction-vn' class="">GIỚI THIỆU</a>
+                            </li>
+                            <li class="">
+                                <a href='/blogspot/detail/corporate-conference-vn'>HỘI NGHỊ</a>
+                            </li>
+                            <li class="">
+                                <a href='/blogspot/detail/corporate-exhibition-vn'>TRIỂN L&#195;M</a>
+
+                            </li>
+                            <li class="">
+                                <a href='/blogspot/detail/corporate-product-launch-vn'>RA MẮT SẢN PHẨM</a>
+
+                            </li>
+                            <li class="">
+                                <a href='/blogspot/detail/corporate-fashion-show-vn'>THỜI TRANG</a>
+
+                            </li>
+                            <li class="">
+
+                                <a href='/blogspot/detail/corporate-music-show-vn'>&#194;M NHẠC</a>
+
+                            </li>
+                            <li class="">
+                                <a href='/blogspot/detail/corporate-performance-art-vn'>BIỂU DIỄN NGHỆ THUẬT</a>
+
+
+                            </li>
+                            <li class="">
+                                <a href='/blogspot/detail/corporate-gala-dinner-vn'>TIỆC CHI&#202;U Đ&#195;I</a>
+
+                            </li>
+                            <li class="">
+                                <a href='/blogspot/detail/corporate-social-occasions-vn'>CỘNG ĐỒNG</a>
+                            </li>
+
+                        </ul>
+
+                    </div>
+
+                </li>
+
+
+                <li class=" mobile-expand">
+                    <a href='/introduction/detail/introduction-personal-events-vn' class="mobile-invi">SỰ KIỆN C&#193; NH&#194;N</a>
+                    <a href="#" class="mobile-visible ">SỰ KIỆN C&#193; NH&#194;N</a>
+
+                    <div class="sub-menu">
+                        <ul class="sub-menu-dinning">
+                            
+                            <li class="">
+                                <a href='/introduction/detail/introduction-baby-birthday-vn'>TH&#212;I N&#212;I</a>
+                                <div class="sub-menu-level2">
+                                    <ul class="sub-menu-personal">
+                                        <li class="">
+                                            <a href='/blogspot/detail/baby-birthday-decorate-vn'>TRANG TR&#205; </a>
+                                        </li>
+                                        <li class="">
+                                            <a href=/blogspot/detail/baby-birthday-program-vn> CHƯƠNG TR&#204;NH  </a>
+                                        </li>
+                                        <li class="">
+                                            <a href=/blogspot/detail/baby-birthday-fb-services-vn> ẨM THỰC  </a>
+                                        </li>
+                                    </ul>
+                                </div>
+                            </li>
+
+                            <li class="">
+                                <a href='/introduction/detail/adult-birthday-introduction-vn'> SINH NHẬT </a>
+                                <div class="sub-menu-level2">
+                                    <ul class="sub-menu-personal">
+                                        <li class="">
+
+                                            <a href='/blogspot/detail/adult-birthday-decorate-vn'> TRANG TR&#205;</a>
+                                        </li>
+                                        <li class="">
+
+                                            <a href=/blogspot/detail/adult-birthday-program-vn> CHƯƠNG TR&#204;NH</a>
+                                        </li>
+                                        <li class="">
+
+                                            <a href=/blogspot/detail/adult-birthday-fb-services-vn> ẨM THỰC</a>
+                                        </li>
+                                    </ul>
+                                </div>
+                            </li>
+
+                            <li class="">
+
+                                <a href='/introduction/detail/dinner-introduction-vn'> TIỆC CHI&#202;U Đ&#195;I </a>
+                                <div class="sub-menu-level2">
+                                    <ul class="sub-menu-personal">
+                                        <li class="">
+                                            <a href='/blogspot/detail/dinner-decorate-vn'> TRANG TR&#205;</a>
+                                        </li>
+                                        <li class="">
+                                            <a href=/blogspot/detail/dinner-program-vn> CHƯƠNG TR&#204;NH</a>
+                                        </li>
+                                        <li class="">
+
+                                            <a href=/blogspot/detail/dinner-fb-services-vn> ẨM THỰC</a>
+                                        </li>
+                                    </ul>
+                                </div>
+
+
+                            </li>
+                            <li class="">
+
+                                <a href='/introduction/detail/wedding-introduction-vn'> TIỆC CƯỚI </a>
+                                <div class="sub-menu-level2">
+                                    <ul class="sub-menu-personal">
+                                        <li class="">
+                                            <a href='/blogspot/detail/wedding-decorate-vn'> TRANG TR&#205;</a>
+                                        </li>
+                                        <li class="">
+                                            <a href=/blogspot/detail/wedding-program-vn> CHƯƠNG TR&#204;NH</a>
+                                        </li>
+                                        <li class="">
+                                            <a href=/blogspot/detail/wedding-fb-services-vn> ẨM THỰC</a>
+                                        </li>
+                                    </ul>
+                                </div>
+                            </li>
+                            <li class="">
+
+                                <a href='/introduction/detail/anniversary-introduction-vn'> TIỆC KỶ NIỆM </a>
+                                <div class="sub-menu-level2">
+                                    <ul class="sub-menu-personal">
+                                        <li class="">
+                                            <a href='/blogspot/detail/anniversary-decorate-vn'> TRANG TR&#205;</a>
+                                        </li>
+                                        <li class="">
+                                            <a href=/blogspot/detail/anniversary-program-vn> CHƯƠNG TR&#204;NH</a>
+                                        </li>
+                                        <li class="">
+                                            <a href=/blogspot/detail/anniversary-fb-services-vn> ẨM THỰC</a>
+                                        </li>
+                                    </ul>
+                                </div>
+                            </li>
+                        </ul>
+
+                    </div>
+                    <div class="sub-menu-mobile">
+                        <ul class="">
+                            <li class="">
+                                <a href='/introduction/detail/introduction-personal-events-vn'>GIỚI THIỆU</a>
+                            </li>
+                            <li class="">
+                                <a href='/introduction/detail/introduction-baby-birthday-vn'>TH&#212;I N&#212;I</a>
+                            </li>
+                            <li class="">
+                                <a href='/introduction/detail/adult-birthday-introduction-vn'> SINH NHẬT </a>
+                            </li>
+
+                            <li class="">
+
+                                <a href='/introduction/detail/dinner-introduction-vn'> TIỆC CHI&#202;U Đ&#195;I </a>
+
+
+                            </li>
+                            <li class="">
+
+                                <a href='/introduction/detail/wedding-introduction-vn'> TIỆC CƯỚI </a>
+
+                            </li>
+                            <li class="">
+
+                                <a href='/introduction/detail/anniversary-introduction-vn'> TIỆC KỶ NIỆM </a>
+
+                            </li>
+
+                        </ul>
+
+                    </div>
+                </li>
+
+
+                <li class="  ">
+                    <a href='/blogspot/news'>TIN TỨC</a>
+                    
+
+                </li>
+
+                
+                <li class=" ">
+                    <a href="/home/checkavailability">ĐẶT CHỖ</a>
+                </li>
+                <li class=" ">
+                    <a href="/home/contact">LI&#202;N HỆ</a>
+                </li>
+            </ul>
+        </nav>
+
+    </div>
+    <div class="language">
+                <a class="language_en" href="/Home/SetCulture?culture=en-US&currentPath=/home/capacities">
+                    ENG
+                </a>
+                <a class="active" href="/Home/SetCulture?culture=vi-VN&currentPath=/home/capacities">
+                    |VIE
+                </a>
+
+    </div>
+</header>
+<div class="mobile-reset-menu">
+
+</div>
+<div class="mobile-title-page">
+    <p style="float:left">
+        C&#212;NG SUẤT  &amp; K&#205;CH THƯỚC
+    </p>
+    <div class="language-mobile">
+                <a class="language_en-mobile" href="/Home/SetCulture?culture=en-US&currentPath=/home/capacities">
+                    ENG
+                </a>
+                <a class="active" href="/Home/SetCulture?culture=vi-VN&currentPath=/home/capacities">
+                    |VIE
+                </a>
+
+    </div>
+</div>
+<div class="logo-mobile">
+    <img src="/Images/img/gem_logo.png" />
+</div>
+
+<script>
+
+    $(document).ready(function () {
+        $('.language_en').on("click", function () {
+            changeLanguage("en-US");
+        });
+        $('.language_vi').on("click", function () {
+            changeLanguage("vi-VN");
+        });
+        $('.language_en-mobile').on("click", function () {
+            changeLanguage("en-US");
+        });
+        $('.language_vi-mobile').on("click", function () {
+            changeLanguage("vi-VN");
+        });
+
+    });
+    function changeLanguage(val) {
+        $.cookie("_culture", val, { expires: 7 });
+        //document.location.href = "/";
+    }
+</script>
+
+
+<div class="wrapper-capacities"></div>
+
+<div class="gem-bg-full center-cropped" style="background-image:url('/images/uploaded/homepage/112A1955_HDR.jpg')">
+</div>
+<div class="gem-container-form" style="z-index:12">
+    >
+
+    <div class="col-sm-12  ">
+        <div class="capacities-wrapper">
+            <div class="capacities-header">
+
+            </div>
+
+            <div class="capacities-infomation">
+                <table>
+                    <thead>
+                        <tr class="thead-icon">
+                            <th>
+                                <p class="capacities-big-title">
+                                    C&#212;NG SUẤT  &amp; K&#205;CH THƯỚC
+                                </p>
+                            </th>
+                            <th>
+                                <img src="/Images/capacities/Capa01.png" class="capa-icon" />
+                            </th>
+                            <th>
+
+                                <img src="/Images/capacities/Capa02.png" class="capa-icon" />
+                            </th>
+                            <th>
+
+                                <img src="/Images/capacities/Capa03.png" class="capa-icon" />
+                            </th>
+                            <th>
+
+                                <img src="/Images/capacities/Capa04.png" class="capa-icon" />
+                            </th>
+                            <th>
+
+                                <img src="/Images/capacities/Capa05.png" class="capa-icon" />
+                            </th>
+                            <th>
+
+                                <img src="/Images/capacities/Capa06.png" class="capa-icon" />
+                            </th>
+                            <th>
+
+                                <img src="/Images/capacities/Capa07.png" class="capa-icon" />
+                            </th>
+                            <th>
+                                <img src="/Images/capacities/Capa08.png" class="capa-icon" />
+                            </th>
+                        </tr>
+                        <tr class="thead-title">
+                            <th>
+                                <p style="text-align: left;margin-left: 15px;">
+                                    KH&#212;NG GIAN CHỨC NĂNG
+                                </p>
+                            </th>
+                            <th>
+                                <p>
+                                    TẦNG
+                                </p>
+                            </th>
+                            <th>
+                                <p>
+                                    KÍCH THƯỚC
+                                  
+                                    <br />
+                                    <span style="font-size:10px">D&#224;i x Rộng x Cao</span>
+                                </p>
+
+                            </th>
+                            <th>
+                                <p>
+                                    Diện tích
+                                    <br />
+                                    M<sup>2</sup>
+                                </p>
+                            </th>
+                            <th>
+                                <p>
+                                    LỚP<BR /> HỌC
+                                </p>
+
+                            </th>
+                            <th>
+                                <p>
+                                    B&#193;N NGUYỆT
+                                </p>
+
+                            </th>
+                            <th>
+                                <p>
+                                    RẠP H&#193;T
+                                </p>
+
+                            </th>
+                            <th>
+                                <p>
+                                    CHỮ U
+                                </p>
+
+                            </th>
+                            <th>
+                                <p>
+                                    HÌNH <BR />VUÔNG
+                                </p>
+
+                            </th>
+                            <th>
+                                <p>
+                                    B&#192;N TR&#210;N
+                                </p>
+                            </th>
+                            <th>
+                                <p>
+                                    TIỆC ĐỨNG
+                                </p>
+
+                            </th>
+                            <th>
+                                <p>
+                                    TIỆC CÁ NHÂN
+                                </p>
+
+                            </th>
+                        </tr>
+
+                    </thead>
+
+                    <tbody class="data-container ">
+                        
+                        <tr style="background: transparent;
+height: 10px;"></tr>
+                        <tr ng-repeat="floor in FloorsCapacities" ng-click="vm.FloorCapacitiesClick($index,true)" ng-class="[vm.GetFloorCapaCSS(floor),vm.GetActive($index,true)]">
+                            <td>
+                                <p ng-bind="floor.Name" class="orange">
+
+                                </p>
+                            </td>
+                            <td>
+                                <span ng-bind="{{floor.PrefixName}}"></span>
+
+                                
+                                <p ng-bind="floor.Area"></p>
+                                
+
+
+                            </td>
+
+                            <td>
+                                <p ng-bind-template="{{floor.Length}} x {{floor.Width}} x {{floor.Height}}">
+
+                                </p>
+                            </td>
+                            <td>
+                                <p ng-if="floor.SquareMetre == 0">-</p>
+                                <p ng-if="floor.SquareMetre != 0" ng-bind="floor.SquareMetre"></p>
+                            </td>
+                            <td>
+                                <p ng-if="floor.ClassRoom == 0">-</p>
+                                <p ng-if="floor.ClassRoom != 0" ng-bind="floor.ClassRoom"></p>
+                            </td>
+
+                            <td>
+                                <p ng-if="floor.Cluster == 0">-</p>
+                                <p ng-if="floor.Cluster != 0" ng-bind="floor.Cluster"></p>
+                            </td>
+
+                            <td>
+                                <p ng-if="floor.Theater == 0">-</p>
+                                <p ng-if="floor.Theater != 0" ng-bind="floor.Theater"></p>
+                            </td>
+
+                            <td>
+                                <p ng-if="floor.UShape == 0">-</p>
+                                <p ng-if="floor.UShape != 0" ng-bind="floor.UShape"></p>
+                            </td>
+
+                            <td>
+                                <p ng-if="floor.HollowSquare == 0">-</p>
+                                <p ng-if="floor.HollowSquare != 0" ng-bind="floor.HollowSquare"></p>
+                            </td>
+                            <td>
+                                <p ng-if="floor.BanQuet == 0">-</p>
+                                <p ng-if="floor.BanQuet != 0" ng-bind="floor.BanQuet"></p>
+                            </td>
+                            <td>
+                                <p ng-if="floor.Cocktail == 0">-</p>
+                                <p ng-if="floor.Cocktail != 0" ng-bind="floor.Cocktail"></p>
+                            </td>
+                            <td>
+                                <p ng-if="floor.SitdownDinner == 0">-</p>
+                                <p ng-if="floor.SitdownDinner != 0" ng-bind="floor.SitdownDinner"></p>
+                            </td>
+
+
+
+                        </tr>
+
+                    </tbody>
+
+
+
+                    <tbody>
+                        <tr class="floor-total ">
+                            <td>
+                                <p class="orange">
+                                    TỔNG CỘNG
+                                </p>
+                            </td>
+                            <td>
+                                <p>
+                                    -
+                                </p>
+                            </td>
+
+                            <td>
+                                <p ng-show="floorTotal.Length != undefined" ng-bind-template="{{floorTotal.Length}} x {{floorTotal.Width}} x {{floorTotal.Height}}">
+
+                                </p>
+                            </td>
+                            <td>
+                                <p ng-bind="floorTotal.SquareMetre">
+
+                                </p>
+                            </td>
+
+                            <td> <p ng-bind="floorTotal.ClassRoom"></p></td>
+
+                            <td> <p ng-bind="floorTotal.Cluster"></p></td>
+
+                            <td> <p ng-bind="floorTotal.Theater"></p></td>
+
+                            <td><p ng-bind="floorTotal.UShape"></p></td>
+
+                            <td> <p ng-bind="floorTotal.HollowSquare"></p></td>
+                            <td> <p ng-bind="floorTotal.BanQuet"></p></td>
+                            <td> <p ng-bind="floorTotal.Cocktail">></p></td>
+                            <td> <p ng-bind="floorTotal.SitdownDinner">></p></td>
+
+                        </tr>
+
+                    </tbody>
+                </table>
+
+            </div>
+        </div>
+
+    </div>
+</div>
+
+
+
+<!--Mobile Info-->
+<div class="mobile-info">
+    
+    <div class="mobile-content" style="background:#fff;padding:0;padding-bottom:20px;">
+        <div class="col-sm-12 ">
+            <div class="capacities-header">
+            </div>
+            <div class="capacities-infomation">
+                <table style="width:100%">
+                    <thead>
+                        <tr class="thead-icon">
+                            <td colspan="3"></td>
+                            <td colspan="1">
+                                <a class="open-set-up-capa" href="javascript:void(0)">
+                                    <img src="/Images/misc/setupcapacities.png" style="width:50px;float:right;margin-top: 15px;" />
+                                </a>
+                                <div class="mobile-set-up-option">
+                                    <ul>
+                                        <li>
+                                            <a ng-click="vm.MobileView(1)" href="javascript:void(0)">
+                                                LỚP HỌC
+                                                <img src="/Images/mobile/Capacities/capa_m_01.png" class="capa-icon" />
+                                            </a>
+                                        </li>
+                                        <li>
+                                            <a ng-click="vm.MobileView(2)" href="javascript:void(0)">
+                                                B&#193;N NGUYỆT
+                                                <img src="/Images/mobile/Capacities/capa_m_02.png" class="capa-icon" />
+                                            </a>
+                                        </li>
+                                        <li>
+                                            <a ng-click="vm.MobileView(3)" href="javascript:void(0)">
+                                                RẠP H&#193;T
+                                                <img src="/Images/mobile/Capacities/capa_m_03.png" class="capa-icon" />
+                                            </a>
+                                        </li>
+
+                                        <li>
+                                            <a ng-click="vm.MobileView(4)" href="javascript:void(0)">
+                                                CHỮ U
+                                                <img src="/Images/mobile/Capacities/capa_m_04.png" class="capa-icon" />
+                                            </a>
+                                        </li>
+
+                                        <li>
+                                            <a ng-click="vm.MobileView(5)" href="javascript:void(0)">
+                                                H&#204;NH VU&#212;NG
+                                                <img src="/Images/mobile/Capacities/capa_m_05.png" class="capa-icon" />
+                                            </a>
+                                        </li>
+
+                                        <li>
+                                            <a ng-click="vm.MobileView(6)" href="javascript:void(0)">
+                                                B&#192;N TR&#210;N
+                                                <img src="/Images/mobile/Capacities/capa_m_06.png" class="capa-icon" />
+                                            </a>
+                                        </li>
+
+                                        <li>
+                                            <a ng-click="vm.MobileView(7)" href="javascript:void(0)">
+                                                TIỆC ĐỨNG
+                                                <img src="/Images/mobile/Capacities/capa_m_07.png" class="capa-icon" />
+                                            </a>
+                                        </li>
+                                        <li>
+                                            <a ng-click="vm.MobileView(8)" href="javascript:void(0)">
+                                                TIỆC C&#193; NH&#194;N
+                                                <img src="/Images/mobile/Capacities/capa_m_08.png" class="capa-icon" />
+                                            </a>
+                                        </li>
+
+                                    </ul>
+                                </div>
+                            </td>
+
+                        </tr>
+                        <tr class="thead-title">
+                            <td style="min-width:25%">
+                                <p style="text-align: left;margin-left: 15px;">
+                                    KH&#212;NG GIAN CHỨC NĂNG
+                                </p>
+                            </td>
+
+                            <td>
+                                <p style="min-width:80px">
+                                    K&#205;CH THƯỚC
+                                  
+                                    <br />
+                                    <span style="font-size:10px">D&#224;i x Rộng x Cao</span>
+                                </p>
+
+                            </td>
+                            <td>
+                                <p>
+                                    Diện tích
+                                    M<sup>2</sup>
+                                </p>
+                            </td>
+                            <td style="min-width:20%">
+                                <p ng-if="mobileCapacitiesIndex==1">LỚP HỌC</p>
+                                <p ng-if="mobileCapacitiesIndex==2">B&#193;N NGUYỆT</p>
+                                <p ng-if="mobileCapacitiesIndex==3">RẠP H&#193;T</p>
+                                <p ng-if="mobileCapacitiesIndex==4">CHỮ U</p>
+                                <p ng-if="mobileCapacitiesIndex==5">H&#204;NH VU&#212;NG</p>
+                                <p ng-if="mobileCapacitiesIndex==6">B&#192;N TR&#210;N</p>
+                                <p ng-if="mobileCapacitiesIndex==7">TIỆC ĐỨNG</p>
+                                <p ng-if="mobileCapacitiesIndex==8">TIỆC C&#193; NH&#194;N</p>
+                            </td>
+
+                        </tr>
+                        <tr></tr>
+
+                    </thead>
+
+                    <tbody style="margin-top: 10px;">
+                        
+                        <tr style="background: transparent;
+height: 10px;"></tr>
+                        <tr ng-repeat="floor in FloorsCapacities" ng-click="vm.FloorCapacitiesClick($index,true)" ng-class="[vm.GetFloorCapaCSS(floor),vm.GetActive($index,true)]">
+                            <td>
+                                <p ng-bind="floor.Name" class="orange">
+
+                                </p>
+                            </td>
+
+                            <td>
+                                <p ng-bind-template="{{floor.Length}} x {{floor.Width}} x {{floor.Height}}">
+
+                                </p>
+                            </td>
+                            <td>
+                                <p ng-if="floor.SquareMetre == 0">-</p>
+                                <p ng-if="floor.SquareMetre != 0" ng-bind="floor.SquareMetre"></p>
+                            </td>
+                            <td ng-if="mobileCapacitiesIndex==1">
+                                <p ng-if="floor.ClassRoom == 0">-</p>
+                                <p ng-if="floor.ClassRoom != 0" ng-bind="floor.ClassRoom"></p>
+                            </td>
+
+                            <td ng-if="mobileCapacitiesIndex==2">
+                                <p ng-if="floor.Cluster == 0">-</p>
+                                <p ng-if="floor.Cluster != 0" ng-bind="floor.Cluster"></p>
+                            </td>
+
+                            <td ng-if="mobileCapacitiesIndex==3">
+                                <p ng-if="floor.Theater == 0">-</p>
+                                <p ng-if="floor.Theater != 0" ng-bind="floor.Theater"></p>
+                            </td>
+
+                            <td ng-if="mobileCapacitiesIndex==4">
+                                <p ng-if="floor.UShape == 0">-</p>
+                                <p ng-if="floor.UShape != 0" ng-bind="floor.UShape"></p>
+                            </td>
+
+                            <td ng-if="mobileCapacitiesIndex==5">
+                                <p ng-if="floor.HollowSquare == 0">-</p>
+                                <p ng-if="floor.HollowSquare != 0" ng-bind="floor.HollowSquare"></p>
+                            </td>
+                            <td ng-if="mobileCapacitiesIndex==6">
+                                <p ng-if="floor.BanQuet == 0">-</p>
+                                <p ng-if="floor.BanQuet != 0" ng-bind="floor.BanQuet"></p>
+                            </td>
+                            <td ng-if="mobileCapacitiesIndex==7">
+                                <p ng-if="floor.Cocktail == 0">-</p>
+                                <p ng-if="floor.Cocktail != 0" ng-bind="floor.Cocktail"></p>
+                            </td>
+                            <td ng-if="mobileCapacitiesIndex==8">
+                                <p ng-if="floor.SitdownDinner == 0">-</p>
+                                <p ng-if="floor.SitdownDinner != 0" ng-bind="floor.SitdownDinner"></p>
+                            </td>
+                        </tr>
+                    </tbody>
+                    <tbody>
+                        <tr class="floor-total hide">
+                            <td>
+                                <p class="orange">
+                                    TỔNG CỘNG
+                                </p>
+                            </td>
+                            <td>
+                                <p ng-bind="floorTotal.SquareMetre">
+
+                                </p>
+                            </td>
+
+                            <td>
+                                <p ng-show="floorTotal.Length != undefined" ng-bind-template="{{floorTotal.Length}} x {{floorTotal.Width}} x {{floorTotal.Height}}">
+
+                                </p>
+                            </td>
+
+
+                            <td ng-if="mobileCapacitiesIndex==1">
+                                <p ng-if="floorTotal.ClassRoom == 0">-</p>
+                                <p ng-if="floorTotal.ClassRoom != 0" ng-bind="floorTotal.ClassRoom"></p>
+                            </td>
+
+                            <td ng-if="mobileCapacitiesIndex==2">
+                                <p ng-if="floorTotal.Cluster == 0">-</p>
+                                <p ng-if="floorTotal.Cluster != 0" ng-bind="floorTotal.Cluster"></p>
+                            </td>
+
+                            <td ng-if="mobileCapacitiesIndex==3">
+                                <p ng-if="floorTotal.Theater == 0">-</p>
+                                <p ng-if="floorTotal.Theater != 0" ng-bind="floorTotal.Theater"></p>
+                            </td>
+
+                            <td ng-if="mobileCapacitiesIndex==4">
+                                <p ng-if="floorTotal.UShape == 0">-</p>
+                                <p ng-if="floorTotal.UShape != 0" ng-bind="floorTotal.UShape"></p>
+                            </td>
+
+                            <td ng-if="mobileCapacitiesIndex==5">
+                                <p ng-if="floorTotal.HollowSquare == 0">-</p>
+                                <p ng-if="floorTotal.HollowSquare != 0" ng-bind="floorTotal.HollowSquare"></p>
+                            </td>
+                            <td ng-if="mobileCapacitiesIndex==6">
+                                <p ng-if="floorTotal.BanQuet == 0">-</p>
+                                <p ng-if="floorTotal.BanQuet != 0" ng-bind="floorTotal.BanQuet"></p>
+                            </td>
+                            <td ng-if="mobileCapacitiesIndex==7">
+                                <p ng-if="floorTotal.Cocktail == 0">-</p>
+                                <p ng-if="floorTotal.Cocktail != 0" ng-bind="floorTotal.Cocktail"></p>
+                            </td>
+                            <td ng-if="mobileCapacitiesIndex==8">
+                                <p ng-if="floorTotal.SitdownDinner == 0">-</p>
+                                <p ng-if="floorTotal.SitdownDinner != 0" ng-bind="floorTotal.SitdownDinner"></p>
+                            </td>
+
+
+                        </tr>
+
+                    </tbody>
+                </table>
+
+            </div>
+
+        </div>
+
+
+    </div>
+    <div class="mobile-footer">
+        <div>
+    <p class="footer-big">
+        CONNECT WITH US
+    </p>
+    <div class="mobile-social">
+        <a href="https://www.facebook.com/pages/GEM-Center/1493957517501687" target="_blank">
+            <img src="/Images/mobile/facebook_m.png">
+        </a>
+        <a href="javascript:void(0)">
+            <img src="/Images/mobile/pinterest_m.png">
+        </a>
+        <a href="javascript:void(0)">
+            <img src="/Images/mobile/instagram_m.png">
+        </a>
+    </div>
+    <p class="footer-big" style="padding-bottom: 0px;">
+        GEM CENTER
+
+    </p>
+    <p>
+        08 Nguyen Binh Khiem Street, Da Kao Ward
+
+    </p>
+    <p>
+        District 1, Ho Chi Minh City, Viet Nam
+    </p>
+</div>
+
+    </div>
+
+</div>
+<!--End Mobile Info-->
+<div class="footer">
+    <ul>
+        
+                                  <li><a href="https://www.youtube.com/@gemcenterofficial" target="_blank" style="text-transform:uppercase">Youtube</a></li>
+               <li><a href="https://www.facebook.com/gemcenter.com.vn" target="_blank" style="text-transform:uppercase">Facebook</a></li>
+
+        <li><a href="#">TERMS & CONDITIONS<span class="extension"> PRIVACY POLICY</span></a></li>
+        <li>COPYRIGHT © 2015 GEM CENTER</li>
+    </ul>
+</div>
+
+
+
+
+
+    <div id="popupModal" class="modal fade gem-popup " tabindex="-1" role="dialog" aria-hidden="true">
+        <div class="modal-dialog">
+            <div class="modal-content" style="border:none;box-shadow: none;">
+                <div class="modal-body">
+                    
+                    <a href="/Miracle-Forest-Shining-Love" target="_blank">
+
+                        <img class="img-responsive mobile-invi" src="/Content/frontend/img/miracle-forest/Journey_popup_Desktop.jpg" style="margin:0 auto" />
+                        <img class="img-responsive mobile-visible" src="/Content/frontend/img/miracle-forest/Journey_popup_Mobile.jpg" />
+                    </a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+
+    
+
+    <script src="/Scripts/angular/angular.min.js"></script>
+    <script src="/Scripts/angular/angular-route.min.js"></script>
+    <script src="/Scripts/angular/angular-sanitize.min.js"></script>
+
+    <script src="/Scripts/tsScript/controllers/GemController.js"></script>
+    <script src="/Scripts/tsScript/directives/GemDirectives.js"></script>
+    <script src="/Scripts/tsScript/models/GemModel.js"></script>
+    <script src="/Scripts/tsScript/services/GemService.js"></script>
+    <script src="/Scripts/tsScript/application.js"></script>
+
+    <script>
+        $(document).ready(function () {
+
+            //Gem.niceScrollWrapper();
+            $(".open-set-up-capa").on("click", function () {
+                var $wrapper = $(".mobile-set-up-option");
+                if (($wrapper).hasClass("open")) {
+                    $wrapper.removeClass("open");
+                    $wrapper.addClass("close");
+                }
+                else if (($wrapper).hasClass("close")) {
+                    $wrapper.removeClass("close");
+                    $wrapper.addClass("open");
+                }
+                else {
+                    $wrapper.removeClass("close");
+                    $wrapper.addClass("open");
+                }
+            });
+
+            //Gem.niceScrollWhite();
+            //$('.content-inside').getNiceScroll().resize();
+        });
+    </script>
+
+
+
+    <script>
+        $(document).ready(function () {
+            Gem.initHeader();
+            Animate.mobileMenu();
+            //if (!(sessionStorage.getItem('firstVisit') === "1")) {
+            //    setTimeout(function () {
+            //        $('#popupModal').modal("show");
+            //        sessionStorage.setItem('firstVisit', '1');
+            //    }, 2000);
+            //}
+
+
+        });
+    </script>
+
+</body>
+
+</html>

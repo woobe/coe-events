@@ -37,6 +37,8 @@ hotlinked and no page loads an image from another origin.
   source and kept unchanged
 - `au.svg` — Australia (Sydney), retrieved 2026-12-02 from the same `flagcdn.com`
   source and kept unchanged
+- `vn.svg` — Vietnam (Ho Chi Minh City), retrieved 2026-12-02 from the same
+  `flagcdn.com` source and kept unchanged
 
 `plan-event/scripts/city_index.py` fails loudly if a city in
 `research/published-cities.json` names a country code with no SVG here.

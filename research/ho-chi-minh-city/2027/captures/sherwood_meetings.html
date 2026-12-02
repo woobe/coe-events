@@ -1,0 +1,2755 @@
+<!doctype html>
+<html dir="ltr" lang="en" data-lang="" data-template="event-rooms-grid" data-template-source="tc-theme">
+<head>
+
+<script>
+/**
+ * GALAXY ALTERNATIVE STYLE
+ * This script manages the page's theme by checking for a 'theme' query parameter in the URL
+ * or the browser's sessionStorage.
+ * If a theme is found, it updates the CSS to use the correspond one. (ex: Christmas theme)
+ */
+    const allAlternativeThemes = [];
+    let themeValue;
+    try {
+        const parsedUrl = new URL(window.location.href);
+        themeValue = parsedUrl.searchParams.get("theme");
+        console.debug(`Found param value: ${themeValue}`);
+        if (parsedUrl.searchParams.has("theme") && !themeValue) {
+            console.debug(`Empty theme param, reset to default`);
+            sessionStorage.removeItem("theme");
+        } else if (!themeValue) {
+            themeValue = sessionStorage.getItem("theme");
+            console.debug(`Found storage value: ${themeValue}`);
+            if (themeValue) {
+                console.debug(`Add "theme=${themeValue}" to current URL: ${parsedUrl.href}`);
+                const newUrl = new URL(window.location.href);
+                newUrl.searchParams.set("theme", themeValue);
+                history.replaceState({}, "", newUrl.href);
+                console.debug(`"theme=${themeValue}" pushed to history: ${newUrl.href}`);
+			}
+		}
+
+        if (themeValue && !allAlternativeThemes.includes(themeValue)) {
+            console.debug(`Stale or unknown theme, remove theme storage`);
+            sessionStorage.removeItem("theme");
+            themeValue = null;
+        } else if (allAlternativeThemes.includes(themeValue)) {
+            console.debug(`Store theme ${themeValue} in sessionStorage`);
+            sessionStorage.setItem("theme", themeValue);
+		}
+    } catch (error) {
+        console.error(error);
+	}
+
+    function glxWriteCssLinkTag(linkTag, currentUrl, cssMapping) {
+        let newLinkTag = linkTag;
+        if (themeValue) {
+            if (cssMapping[themeValue]) {
+                console.debug(`Found matching URL for theme ${themeValue}`, cssMapping[themeValue])
+                newLinkTag = linkTag.replaceAll(currentUrl, cssMapping[themeValue]);
+            } else {
+                console.debug(`Could not find ${themeValue} in list of CSS`, cssMapping);
+			}
+		} else {
+            console.debug(`No theme in context`)
+		}
+        console.debug(`Write CSS link tag`, newLinkTag);
+        document.write(newLinkTag); /* exceptionnal usage for alternative theme */
+	}
+</script>
+<script>
+	var galaxyInfo = {
+		website_id: 1833,
+        tvs: 1,
+	    cms_id: 42625,
+	    iso: "en_US",
+	    local: "en",
+	    traduction_id: 1,
+	    env: "prod",
+	    domain_unique_id: "4f9b5123101c64c728b656738eeb258e",
+	    proxy_url: "https://tc.galaxy.tf",
+	    proxy_key: "8d93d388a985355cbd295770f9ec18e9",
+	    proxy_url_lead: "https://tc.galaxy.tf/leads?key=8d93d388a985355cbd295770f9ec18e9&glx-website-id=1833&glx-trad-id=1",
+	    proxy_user_pool_id: "",
+	    item_previous:"",
+	    item_current:"",
+	    item_next_item:"",
+	    item_count:"0",
+	    auto_visibility_start: "",
+	    auto_visibility_end: "",
+	    visibility_redirect_url: "",
+	    locales_theme:"/json/locale/1833/1/1",
+	    live_website: true,
+	    backstage: "https://www.travelclick-websolutions.com"
+	}
+	</script>
+<script>var galaxyGMS=function(){var e;return{isUserLoggedIn:function(){try{var r=sessionStorage.getItem("gms_profil_data")||localStorage.getItem("gms_profil_data");return!!(r&&(e=JSON.parse(r))&&e.firstName&&e.timestamp&&45>(+new Date-e.timestamp)/1e3/60)}catch(e){return!1}},userTierKey:function(){if(this.isUserLoggedIn()){var r=e.levelName;if("string"==typeof r)return r.toLowerCase().replace(/ /g,"_")}return!1}}}();</script>
+
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link rel="preload" as="style" href="https://fonts.googleapis.com/css?family=Lora:400,400i,700,700i&display=swap&subset=latin,latin-ext"><link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Lora:400,400i,700,700i&display=swap&subset=latin,latin-ext" media="print" onload="this.media='all'"><noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Lora:400,400i,700,700i&display=swap&subset=latin,latin-ext"/></noscript>
+<link rel="preload" as="style" href="https://fonts.googleapis.com/css?family=Source+Sans+Pro:400,400i,700,700i&display=swap&subset=latin,latin-ext"><link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Source+Sans+Pro:400,400i,700,700i&display=swap&subset=latin,latin-ext" media="print" onload="this.media='all'"><noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Source+Sans+Pro:400,400i,700,700i&display=swap&subset=latin,latin-ext"/></noscript>
+<link rel="preload" as="style" href="https://fonts.googleapis.com/css?family=Montserrat:400,400i,700,700i&display=swap&subset=latin,latin-ext"><link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Montserrat:400,400i,700,700i&display=swap&subset=latin,latin-ext" media="print" onload="this.media='all'"><noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Montserrat:400,400i,700,700i&display=swap&subset=latin,latin-ext"/></noscript>
+<meta http-equiv="Content-Security-Policy" content="upgrade-insecure-requests">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=2.0, user-scalable=1">
+<link rel="stylesheet" href="/css/custom/1833/1/main/8cfed96fcc1d432b4dc698e551eae358/main.css" data-theme-name="th1">
+<script>
+// Picture element HTML5 shiv
+document.createElement( "picture" );
+</script>
+<script>var BIDnumber = '0';</script>
+
+
+
+
+<style>
+  :root {
+    --btn-animation-type: Instant;
+
+    --hero-animation-type: ;
+    --hero-animation-start: No animation;
+    --hero-animation-text: No Animation;
+    --hero-animation-slider: Fade out image;
+    --hero-animation-slider-delay: 6000ms;
+    --hero-animation-pages: Homepage;
+
+    --on-scroll-animation: ;
+    --on-scroll-animation-pages: Homepage;
+
+    --member-rate-enabled: ;
+    --member-rate-custom-logo: ;
+  }
+</style>
+<style>
+/* While loading */
+glx-tc-lead-rate:not([data-state="ready"]) {
+    opacity: 0.5;
+    cursor: wait;
+}
+/* avoid content jumping after loading in case there is no fallback */
+glx-tc-lead-rate-member-value,
+glx-tc-lead-rate-value {
+    &:empty::before {
+        content: '\00a0'; /* &nbsp; equivalent to force taking space */
+    }
+}
+/* If there is no rate or fallback, we hide the rate */
+glx-tc-lead-rate[data-empty="true"] {
+    display: none!important;
+}
+</style>
+
+
+<!-- webcomponents for rates from proxy -->
+<script type="module" src="/integration-tools/rate-components/public/rates-proxy.js?v1.4.0" ></script>
+
+
+<link type="image/x-icon" href="https://image-tc.galaxy.tf/wipng-7jsavbt5zk2rcooxekjd9fwc/favicon.png" rel="shortcut icon"/>
+<script>
+!function(d,s,id){var js,fjs=d.getElementsByTagName(s)[0];if(!d.getElementById(id)){js=d.createElement(s);js.id=id;js.src='https://weatherwidget.io/js/widget.min.js';fjs.parentNode.insertBefore(js,fjs);}}(document,'script','weatherwidget-io-js');
+</script>
+<!--<div class="elfsight-app-13827d7f-eb51-45a7-87d0-34ebc3324d24"></div>-->
+
+<title>Meeting Rooms in Saigon | Events Venue Ho Chi Minh | Sherwood</title>
+<meta name="description" content="Located on Pasteur Street in Ho Chi Minh City, Sherwood Residence offers four sophisticated meeting rooms and experienced event planning and catering." />
+<meta name="keywords" content="" />
+<meta property="og:site_name" content="Sherwood Residence" />
+<meta http-equiv="content-type" content="text/html; charset=UTF-8" />
+<meta name="robots" content="index, follow" />
+<meta name="google-site-verification" content="qheN_t3qVdQv47A_J9S4oF9dH3g-npBaHGs8cZR9yPY" />
+<link rel="canonical" href="https://www.sherwoodresidence.com/meetings-events" />
+<link rel="alternate" href="https://www.sherwoodresidence.com/meetings-events" hreflang="en" />
+<link rel="alternate" href="https://www.sherwoodresidence.com/vi/meetings-events" hreflang="vi" />
+<link rel="alternate" href="https://www.sherwoodresidence.com/ja/meetings-events" hreflang="ja" />
+<link rel="alternate" href="https://www.sherwoodresidence.com/zh/meetings-events" hreflang="zh-Hans" />
+<meta property="og:locale" content="en_US" />
+<meta property="og:locale:alternate" content="vi_VN" />
+<meta property="og:locale:alternate" content="ja_JP" />
+<meta property="og:locale:alternate" content="zh_CH" />
+<meta property="og:type" content="website" />
+<meta property="og:url" content="https://www.sherwoodresidence.com/meetings-events" />
+<meta property="og:title" content="Meeting Rooms in Saigon | Events Venue Ho Chi Minh | Sherwood" />
+<meta property="og:description" content="Located on Pasteur Street in Ho Chi Minh City, Sherwood Residence offers four sophisticated meeting rooms and experienced event planning and catering." />
+<meta name="msvalidate.01" content="FC8DDDBA14DDD21A3DE6171B9064C163" />
+<script type="application/ld+json">{"@context":"https:\/\/schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"item":{"@id":"https:\/\/www.sherwoodresidence.com\/","name":"Home"}},{"@type":"ListItem","position":2,"item":{"@id":"https:\/\/www.sherwoodresidence.com\/meetings-events","name":"Meetings &amp; events"}}]}</script>
+<script>var websiteID = 1833;</script>
+<script>var cms = 42625</script>
+<script>var ts_roll_up_tracking = 'enabled';</script>
+<script> var ts_analytics = {"booking_engine_hotel_id":"7899","hotel_bid":"","master_brand_bid":"","brand_bid":"","master_brand_chain_id":""}</script>
+<script>
+window.dataLayer = window.dataLayer || [];
+var dl = {"pageLanguage":"en","tvs":"tvs_yes","websiteLanguage":"en","pageSection":"not_applicable","pageSubSection":"not_applicable","contentGroup":"not_applicable","globalProduct":"web","event":"datalayer-first-render","productPurchased":"essentials","propertyWebsiteLanguages":4,"webHostname":"sherwoodresidence.com","parentHostname":"not_applicable"};
+				dl.loggedIn = galaxyGMS.isUserLoggedIn() ? "yes" : "no";
+				dl.memberTier = galaxyGMS.userTierKey() ? galaxyGMS.userTierKey() : "null";
+window.dataLayer.push(dl);
+</script>
+<script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+		new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+		j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+		'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+		})(window,document,'script','dataLayer','GTM-TL2MM4B');
+		</script>
+
+<style>
+/* For WYSIWYG content, CSS class are added to figure/images instead of relying only on inline style attribute. These images have the class "glx-cke5-image" added so we can target them safely. */
+figure.image_resized.glx-cke5-image[style*="width"] img {
+    width: 100%;
+    height: auto;
+}
+</style>
+<script>
+				(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+				new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+				j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+				'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+				})(window,document,'script','dataLayer','GTM-WN4F54W');
+				</script>
+<script>_dynamic_base = "https://dynamic.travelclick-websolutions.com"</script>
+
+  
+</head>
+<body class="g_event-rooms-grid no-js sticky-footer header1
+   has-secondary-navigation   remove-level-three-navigation" 
+   
+   
+>
+<script>document.body.classList.remove("no-js");document.body.classList.add('js-loading');</script>
+<div id="m-header1-skeleton" class="header1-skeleton" aria-hidden="true"></div>
+<script>
+  var websiteGlobalVariables = {
+    'rates': {
+      'hideOldPrices': false
+    }
+  };
+
+  // Set the CSS custom property dynamically
+  document.documentElement.setAttribute(
+    'data-hide-old-prices',
+    websiteGlobalVariables.rates.hideOldPrices
+);
+</script>
+<a href="#header-content" class="skip-main">Skip to navigation</a>
+
+<a href="#site-content" class="skip-main">Skip to main content</a>
+
+<a href="#footer-content" class="skip-main">Skip to footer</a>
+
+<img id="tc-theme-svg-list" src="/integration/tc-theme/public/svg/svg-icons.svg" alt="Website's SVG icons" width="0" height="0"/>
+
+
+
+
+
+
+<script>
+  (function () {
+      const initializeCookieConsent = () => {
+        window.cookieconsent.initialise(
+          {
+            palette: {
+              
+            },
+            layout: "basic-close",
+            "position": "bottom",
+            window: [
+              "<section aria-label='Cookie policy' aria-describedby='cookieconsent:desc' class='cc-window \{\{classes\}\}'>",
+                "<div class='container'>",
+                  "<div class='cc-window--container'>",
+                    "\{\{children\}\}",
+                  "</div>",
+                "</div>",
+              "</section>"
+            ].join(''),
+            elements: {
+              close: '<button class="cc-close" aria-label="Dismiss cookie policy">\{\{close\}\}</button>',
+              dismiss: '<button tabindex="0" role="button" class="cc-btn cc-dismiss btn btn-action">\{\{dismiss\}\}</button>',
+              messagelink: [
+                '<span id="cookieconsent:desc" class="cc-message">',
+                  '\{\{message\}\}',
+                  '<a tabindex="0" class="cc-link" href="\{\{href\}\}" \{\{target\}\} >',
+                    '\{\{link\}\} ',
+                  '</a>',
+                '</span>'
+              ].join(''),
+            },
+            content: {
+              close: '<svg class="icon icon-cross" aria-hidden="true"><use href="#icon-cross"></use></svg>',
+              
+                message: "By using our website you are consenting to our use of cookies in accordance with our Cookie Policy.",
+              
+              
+                link: "Read more",
+              
+              
+                dismiss: "Accept",
+              
+              
+            }
+          },
+          function(popup) {
+            var handler = function(event) {
+                // fixes voiceover interaction
+                let userClicked = (event.type === 'click') && (event.button == '0');
+                // if key <enter> or <space>
+                let userPressedKey = (event.keyCode === 13 || event.keyCode === 32);
+
+                if (userClicked || userPressedKey) this.click();
+            };
+            document.querySelector('.cc-dismiss').addEventListener('keyup', handler)
+            document.querySelector('.cc-close').addEventListener('keyup', handler)
+            document.querySelector('.cc-close').addEventListener('click', handler)
+          }
+        )
+      };
+
+      let script = document.createElement('script');
+      script.src = "/integration/tc-theme/public/vendor/cookieconsent.min.js";
+      script.addEventListener("load", () => {
+        initializeCookieConsent();
+      });
+      document.body.append(script);
+    })();
+</script>
+
+
+
+
+
+
+
+
+  <script type="text/template" id="extension-zone-cs-container"></script>
+<script>
+  if(!window.hotelModule) {
+    window.hotelModule = [];
+  }
+  window.hotelModule['id-3d7feb79d8cd94a593311166305a25d9'] = {
+    url: '/json/search/1/1/hotels-dropdown-data.json'
+  }
+  window.headerMenu = {navItems: [{"url":"\/accommodation","current":"","name":"Accommodation","target":"","subpages":[{"url":"\/accommodation\/two-bedroom-premier","current":"","name":"Two Bedroom Premier","target":""},{"url":"\/accommodation\/two-bedroom-executive","current":"","name":"Two Bedroom Executive","target":""},{"url":"\/accommodation\/three-bedroom-premier","current":"","name":"Three Bedroom Premier","target":""},{"url":"\/accommodation\/three-bedroom-executive","current":"","name":"Three Bedroom Executive","target":""},{"url":"\/accommodation\/penthouse","current":"","name":"Penthouse","target":""},{"url":"\/accommodation\/long-term-stay-inquire","current":"","name":"Long-Term Stay Inquire","target":""}]},{"url":"\/special-offers","current":"","name":"Special Offers","target":""},{"url":"\/facilities\/cafe-central-pasteur-restaurant","current":"","name":"Cafe Central Pasteur Restaurant","target":""},{"url":"\/facilities","current":"","name":"Facilities","target":"","subpages":[{"url":"\/facilities\/swimming-pool","current":"","name":"SWIMMING POOL","target":""},{"url":"\/facilities\/fitness-center","current":"","name":"FITNESS CENTER","target":""},{"url":"\/facilities\/the-club-house","current":"","name":"ENTERTAINMENT AREA","target":""},{"url":"\/facilities\/kid-playroom","current":"","name":"KID PLAYROOM","target":""},{"url":"\/facilities\/mini-cinema","current":"","name":"PRIVATE ENTERTAINMENT ROOM","target":""}]},{"url":"\/meetings-events","current":"current","name":"Meetings & Events","target":""},{"url":"\/gallery","current":"","name":"Gallery","target":""},{"url":"\/attractions","current":"","name":"Attractions","target":"","subpages":[{"url":"\/attractions\/shopping","current":"","name":"Shopping","target":""},{"url":"\/attractions\/landmarks","current":"","name":"Landmarks","target":""},{"url":"\/attractions\/recreation","current":"","name":"Recreation","target":""}]},{"url":"\/contact-location","current":"","name":"Contact & Location","target":""}]}
+  window.headerConfigs = {
+      headerId: 'id-3d7feb79d8cd94a593311166305a25d9',
+      hrefLanguage: 'en',
+      showSecondaryNavigation: true,
+      showLevelThreeNavigation: false,
+      secondaryNav: [
+    {
+      linkUrl:'/',
+      linText: 'HO CHI MINH CITY',
+      linkTarget: false
+    },
+
+    {
+      linkUrl:'https://forecast7.com/en/10d75106d68/ho-chi-minh/',
+      linText: 'WEATHER',
+      linkTarget: true
+    },
+
+    {
+      linkUrl:'/blog',
+      linText: 'TRAVEL BLOG',
+      linkTarget: false
+    },
+
+    {
+      linkUrl:'/contact-location',
+      linText: 'CONTACT US',
+      linkTarget: false
+    },
+],
+      logo: {
+        link: '/',
+        linkType: 'page',
+        linkTarget: false,
+        title: 'Back to the homepage',
+        hasBackground: false,
+        background: '',
+        hasScrollLogo: true,
+        scrollLogo: 'https://image-tc.galaxy.tf/wipng-dlrk7u6vw21id2rdxeosx5mx4/sr-logo-gold.png?width=500',
+        scrollLogoAlt: '',
+        hasMobileLogo: false,
+        mobileLogo: '',
+        mobileLogoAlt: '',
+        logo:'https://image-tc.galaxy.tf/wipng-1dswxjrbi8zbttv0cpaxfxvit/sr-logo-white.png?width=500',
+        logoAlt: '',
+        additionalLanguagesLogosSettings: {
+          isEnabled: false,
+          hasLogo: false,
+          logo: '',
+          linkType: 'page',
+          logoAlt: '',
+          hasScrollLogo: true,
+          scrollLogo: '',
+          scrollLogoAlt: '',
+          hasMobileLogo: false,
+          mobileLogo: '',
+          mobileLogoAlt: '',
+          hasBackground: false,
+          background: '',
+        },
+      },
+      showLanguageSwitcher: true,
+      languageSwitcher: {
+  
+    languageCount: '4',
+    currentLanguage: 'English',
+    currentLanguageShort: 'en',
+    currentLanguageIcon: 'https://image-tc.galaxy.tf/wisvg-38ik1cqndysd7mdveqwcraqid/english.svg',
+    languages: [
+              {
+          url: '/vi/meetings-events',
+          local: 'vi',
+          full: 'Tiếng Việt',
+          short: 'vi',
+          icon: 'https://image-tc.galaxy.tf/wisvg-bnsorjrzfe8f6fdemirh2q2hg/ti-ng-vi-t.svg',
+        },
+              {
+          url: '/ja/meetings-events',
+          local: 'ja',
+          full: '日本語',
+          short: 'ja',
+          icon: 'https://image-tc.galaxy.tf/wisvg-1v9s84a19m6bq64qs58ca4eum/file.svg',
+        },
+              {
+          url: '/zh/meetings-events',
+          local: 'zh',
+          full: '中文 （简体）',
+          short: 'zh',
+          icon: 'https://image-tc.galaxy.tf/wisvg-7jrwnmhl9e8f21v26uqev6jfg/file.svg',
+        },
+          ]
+  
+},
+      showCurrencySwitcher: true,
+      hasPhoneNumber: true,
+      phoneNumber: '+84 28 3823 2288',
+      phoneNumberSanitized: '+842838232288',
+      phoneNumberLabel: '',
+      hasSubpages: true,
+      maxNavItems:'5',
+      hamburgerIconColor: '',
+      bookNowLabel: "Book now",
+      dropShadowOnScroll: true,
+      headerMenu:{ navItems:'' },
+      gmsHeaderDropdown: {},
+      hotelDropdownConfig:{
+        crossWebsiteLinking: false,
+        homeLink: '',
+        homeLinkTarget: false,
+        homeLinkLabel: '',
+        homeIcon: false,
+        customHomeIcon: '',
+        groupHotelsDropdowns: '',
+        defaultHotel: '',
+        uncategorisedHotel: '',
+      },
+      locales: {
+        navigationLink: 'Link',
+        showSubMenuFor:'show submenu for ',
+        hamburgerMenu:'Hamburger Menu',
+        mainNavigation:'main navigation',
+        opensBookingMask:'opens booking mask',
+        closeBookingMask:'close booking mask',
+        closeMoreMenu:'close more menu',
+        backToTheMenu:'back to the menus',
+        gms_helloUser:'Hello,',
+        gms_signOut:'Sign Out',
+        gms_point: 'Point',
+        gms_points: 'Points',
+        gms_night:'Night',
+        gms_nights:'Nights',
+        gms_stay:'Stay',
+        gms_stays:'Stays',
+        call_us:'call us at',
+        menu:'Menu'
+      }  
+    }
+</script>
+<div id="header-one" class="header-one header-logo-alts" data-scroll-logo-alt="" data-logo-alt="" >
+  <header-one></header-one>
+</div>
+ 
+   
+
+<!-- BM CORE SETTING EXAMPLE -->
+<script>
+  const calendarSettings = {
+  
+    displayDateFormat:"MM/DD/YYYY",
+    isLargeLayout: true,
+  
+  siteLanguage: 'en',
+  firstDayOfTheWeek: 0,
+  monthsToShow: 1,
+  showDaysInNextAndPreviousMonths: false,
+  
+    minimumDaysOfStay: 1,
+    minimumDaysOfStayDefault: 1,
+    minimumDaysOfStaySecondary: 1,
+    minimumDaysOfStayDefaultSecondary: 1,
+    useMinimumDaysOfStaySecondary: false,
+  
+  useDefaultArrows: false,
+  arrowsCustomClass: {
+    prev: 'icon icon-arrow-left',
+    next: 'icon icon-arrow-right',
+  },
+  checkIn: {
+    field: 'bm-checkin-input',
+    trigger: 'bm-checkin-trigger',
+    container: 'bm-calendars',
+  },
+  checkOut:{
+    field: 'bm-checkout-input',
+    trigger: 'bm-checkout-trigger',
+    container: 'bm-calendars',
+  },
+  flexibleDates: {
+    enabled: false,
+    field: 'flexible-dates-input',
+    content: 'My dates are flexible',
+    checkedMark: '<svg class="icon icon-arrow-bottom"><use href="#icon-check"></use></svg>'
+  },
+  ratesInCalendar: {
+    enabled: false,
+    device: 'desktop',
+    dailyRatesData: [],
+    indicatorColor: '',
+    customCalendar: {
+      calendarContainer: 'bm-rates-calendar',
+      monthsContainer: 'bm-rates-calendar-months',
+      monthsTrigger: 'bm-rates-month-trigger',
+      daysContainer: 'bm-rates-calendar-days',
+      daysTigger: 'bm-rates-calendar-days',
+      applyTigger: 'bm-rate-calendar-apply',
+      closeTigger: 'bm-rate-calendar-close',
+    },
+    indicatorLabel: "Lowest available rate",
+    rateLabel: "Rates from ",
+    backBtnLabel: "Go back",
+    monthSelectorLabel: "Select your dates",
+    applyBtnLabel: "Apply dates",
+  },
+  wcag: {
+    selectedCheckInDate: "Selected check in date is",
+    selectedCheckOutDate: "Selected check out date is",
+    selectedCheckInDateText: "This button opens the calendar to select check in date.",
+    selectedCheckOutDateText: "This button opens the calendar to select check out date.",
+    selected: "Selected",
+    checkInLiveRegionId: 'checkin-region',
+    checkOutLiveRegionId: 'checkout-region',
+    incorrectDateFormatEntered: "Incorrect date format used, please use date format",
+    minimumDaysOfStay: "Minimum Night Stay",
+    calendarExpanded: "Calendar Expanded",
+  },
+  labels: {
+    previousMonth: "Previous Month",
+    nextMonth: "Next Month",
+  }
+};
+  const bm_core_settings = {
+  dataContainer: 'bm-app',
+  container: 'bm-box-wrapper',
+
+  startingDate: '2020-08-06',
+
+  calendars: calendarSettings,
+  leadRates: {
+    showRates:  1 ,
+    showStrikeThroughRate: false,
+    displayPrice: 'lead-rates-price',
+    bestRateLogo: {
+      enabled: false,
+      logo: "",
+      fallbackText: "Best Rate Guarantee"
+    } 
+  },
+  wcag: {
+    bookNow:{
+      id: 'booking-mask-submit',
+      opensInANewTab: "opens in a new tab"
+    }
+  },
+
+  saveBookingSession:  false ,
+  website: {
+  hotelTypeId: '3',
+  booking_engine_hotel_id: '7899',
+  booking_mask_url: 'https://be.synxis.com/?Hotel=7899',
+  booking_engine_provider_id:  '2' ,
+  second_booking_engine_provider_id: '0',
+  second_booking_engine_hotel_id: '0',
+  second_booking_engine_url: '',
+  second_booking_mask_url: '',
+  hasFamilyPricing: false,
+  be_open_in_new_tab: true ,
+  
+    hotels:[]
+  
+},
+
+
+module: 'hotel',
+id: '1873',
+
+};
+  const bm_ui_settings = {
+  dataContainer: 'bm-app',
+container: 'bm-box-wrapper',
+containers: {
+  'header1': {
+    vertical: { 
+      base: '#bm-hero-container',
+      noHero: '#no-hero',
+      collapsed: '#bm-collapsed-wrapper',
+      triggers: '.bm-collapsed-wrapper'
+    }, 
+    horizontal: {
+      base: '#bm-horizontal-hero',
+      belowHero: '#bm-horizontal-below-hero',
+      noHero: '#no-hero',
+      collapsed: '#bm-collapsed-horizontal-wrapper',
+      triggers: '.bm-collapsed-wrapper'
+    },
+    'area-search': {
+      base: '#bm-horizontal-hero',
+      belowHero: '#bm-horizontal-below-hero',
+      noHero: '#no-hero',
+      collapsed: '#bm-collapsed-horizontal-wrapper',
+      triggers: '.bm-collapsed-wrapper'
+    },
+    'horizontal-hotel-plus-air': {
+      base: '#bm-horizontal-hero',
+      belowHero: '#bm-horizontal-below-hero',
+      noHero: '#no-hero',
+      collapsed: '#bm-collapsed-horizontal-wrapper',
+      triggers: '.bm-collapsed-wrapper'
+    }
+  },
+  'header2': {
+    vertical: { 
+      base: '#bm-vertical-base',
+      noHero: '#no-hero',
+      collapsed: '#bm-vertical-base',
+      triggers: '.bm-collapsed-wrapper'
+    }, 
+    horizontal: {
+      base: '#bm-horizontal-hero',
+      belowHero: '#bm-horizontal-below-hero',
+      noHero: '#no-hero',
+      collapsed: '#bm-collapsed-horizontal-wrapper',
+      triggers: '.bm-collapsed-wrapper'
+    },
+    'area-search': {
+      base: '#bm-horizontal-hero',
+      belowHero: '#bm-horizontal-below-hero',
+      noHero: '#no-hero',
+      collapsed: '#bm-collapsed-horizontal-wrapper',
+      triggers: '.bm-collapsed-wrapper'
+    },
+    'horizontal-hotel-plus-air': {
+      base: '#bm-horizontal-hero',
+      belowHero: '#bm-horizontal-below-hero',
+      noHero: '#no-hero',
+      collapsed: '#bm-collapsed-horizontal-wrapper',
+      triggers: '.bm-collapsed-wrapper'
+    }
+  },
+  'headerAdvanced': {
+    vertical: { 
+      base: '#bm-hero-container',
+      noHero: '#no-hero',
+      collapsed: '#bm-collapsed-wrapper',
+      triggers: '.bm-collapsed-wrapper'
+    }, 
+    horizontal: {
+      base: '#bm-horizontal-hero',
+      belowHero: '#bm-horizontal-below-hero',
+      noHero: '#no-hero',
+      collapsed: '#bm-collapsed-horizontal-wrapper',
+      triggers: '.bm-collapsed-wrapper'
+    },
+    'area-search': {
+      base: '#bm-horizontal-hero',
+      belowHero: '#bm-horizontal-below-hero',
+      noHero: '#no-hero',
+      collapsed: '#bm-collapsed-horizontal-wrapper',
+      triggers: '.bm-collapsed-wrapper'
+    },
+    'horizontal-hotel-plus-air': {
+      base: '#bm-horizontal-hero',
+      belowHero: '#bm-horizontal-below-hero',
+      noHero: '#no-hero',
+      collapsed: '#bm-collapsed-horizontal-wrapper',
+      triggers: '.bm-collapsed-wrapper'
+    }
+  },
+},
+hero: {
+  container: 'm-hero',
+  typeShort: 'm-hero_short'
+},
+//area-search
+areaSearch: {
+  enabled: false,
+  URL: '',
+  URLTarget: '',
+  sortResultsBy: '',
+  helperText: false,
+  locationFieldSearch: false,
+  disableCountrySearch: false,
+  disableRegionSearch: false,
+  disableCitySearch: false,
+  disablePoiSearch: false,
+  disableSearchIcons: false,
+  enableAllDestinationSearch: false,
+  hideCounterPerLevel: false,
+  hideSecondaryInfomation: false,
+  promocodePopUp: {
+    container: 'bm-as-promocode-popup',
+    trigger: 'bm-as-promocode-trigger',
+    mobileClose: 'bm-as-promocode-close',
+    mobileSaveChanges: 'bm-as-promocode-save-changes',
+  }
+},
+roomPopUp: {
+  enabled: 
+    
+      false
+    ,
+  cmsShowChildrenAges:  false ,
+  container: 'bm-pu-room-options',
+  roomContainer: 'bm-pu__rooms-container',
+  roomsSelector: 'js-as-room',
+  roomNumber: 'js-room-number',
+  childAgesContainer: 'js-room-child-ages',
+  infantAgesContainer: 'js-room-infant-ages',
+  trigger: 'bm-pu-room-trigger',
+  triggerGuestCount: 'guest_count',
+  triggerGuestLabel: 'guest_label',
+  triggerAdultCount: 'adult_count',
+  triggerAdultLabel: 'adult_label',
+  triggerChildrenCount: 'children_count',
+  triggerChildrenLabel: 'children_label',
+  triggerRoomCount: 'room_count',
+  triggerRoomLabel: 'room_label',
+  mobileClose: 'bm-pu-room-close',
+  mobileSaveChanges: 'bm-pu-room-save-changes',
+  selectRoomLabel: "This button opens the room selector.",
+  addRoom: 'add-room',
+  removeRoom: 'subtract-room',
+  trashRoom: 'bm-pu__room-remove',
+  roomCounter: 'bm-pu-room-counter',
+  adultSelector: 'bmadults',
+  childSelector: 'bm-children',
+  infantSelector: 'bm-infants',
+  labels: {
+    roomOptionsSaveChanges: "Save Changes",
+    roomSingular: "Room",
+    roomPlural: "Rooms",
+    guestSingular: "Guest",
+    guestPlural: "Guests",
+    labelAdults: "Adults",
+    labelChildren: "Children",
+    childAgeInformation: "< 11 years old",
+    infantAgeInformation: "< 2 years old",
+    selectYourOccupancy: "Select your occupancy",
+    addRoom: "Add Room",
+    removeRoom: "Subtract Room",
+    occupancy: "Occupancy",
+  }
+},
+// button only
+buttonOnly: {
+  enabled: false,
+  URL: '',
+  URLTarget: '',
+  buttonClass: ''
+},
+//book  now buttons
+bookNow: {
+  mobile: {
+    open: 'js-trigger-open-collapse',
+    openLabel: "Book now",
+    close: 'js-trigger-close-collapse',
+    closeLabel: "close"
+  },
+  desktop: {
+    id: 'booking-mask-submit',
+    label: "Book now",
+    open: 'js-trigger-open-collapse',
+    openLabel: "Book now",
+    close: 'js-trigger-close-collapse',
+    closeLabel: "close"
+  }
+},
+// layout
+layout: 'horizontal',
+fullyExpanded: false,
+horizontalIsFullWidth: false,
+isSticky: false,
+position: 'right',
+collapsed: 'opened',
+collapsePosition: 'below the nav bar',
+//check in/out labels
+checkInLabel: "Check In",
+checkOutLabel: "Check Out",
+requiredFieldsLocal: "* Fields Required",
+headerType: null,
+  //calendars information shared with core
+  calendars: calendarSettings,
+  //hotel select
+hotelSelect: 'booking-mask-hotel',
+hotelSelectWrapper: 'booking-mask-hotel-wrapper',
+selectHotelLabel: "Select hotel",
+selectHotelPlaceHolder: "Select hotel placeholder",
+showNumberOfHotels: false,
+hotelSelectRequired: false,
+showHotelCountry: false,
+//rooms
+showRooms: true,
+rooms: {
+  id:'bm-rooms',
+  min: '1',
+  max: '10',
+  defaultValue: "1",
+  label: "Rooms",
+  required: false
+},
+
+//adults 
+showAdults: true,
+adults: {
+  id:'bmadults',
+  min: '1',
+  max: '10',
+  defaultValue: "1",
+  label: "Adults",
+  required: false
+},
+
+//children
+showChildren: true,
+children: {
+  id:'bm-children',
+  min: '0',
+  max: '10',
+  defaultValue: '0' || 0 ,
+  label: "Children",
+  required: false,
+  disabled: false
+},
+childAges: {
+  id:'bm-childAges',
+  min: 0,
+  max: 12,
+  defaultValue:  0 ,
+  label: "Child age by Check-in",
+  required: false,
+  infantEnabled: false
+},
+
+//infants
+showInfants:  false ,
+infants: {
+  id: 'bm-infants',
+  min: '0',
+  max: '2',
+  defaultValue: '0' || 0,
+  label: "Infants",
+  required: false,
+  disabled: false
+},
+infantAges: {
+  id: 'bm-infantAges',
+  min: 0,
+  max: 1,
+  defaultValue:  0 ,
+  label: "Infants age by Check-in",
+  required: false
+},
+//hotel + air
+showHotelAir: false,
+hotelAir: {
+  preselectHotelAir: false,
+  hotelId:'hotel-only-btn',
+  airId:'hotel-air-btn',
+  srLabel: "Select booking type",
+  hotelLabel: "Hotel",
+  airLabel: "Hotel + Air",
+  departureCityLabel: "Departure City",
+  departureLoadingText: "Searching",
+  departureCityWrapperId: 'departure-city-wrapper',
+  departureCityId: 'departure-city',
+  trigger: 'hotel-air___btn',
+  triggerHotelAir: '#hotel-air-btn',
+  required: true
+},
+
+showRates: true,
+showRetailRates: !websiteGlobalVariables.rates.hideOldPrices,
+leadRates: {
+  defaultRate: "<a href='#'>Hotel + Flight Booking<\/a>",
+  rate: '',
+  label: "Best rates from",
+  opensInANewTab: "opens in a new tab",
+  
+    customRatesURL: false,
+    URL: 'https://be.synxis.com/?Hotel=7899',
+  
+  bestRateLogo: {
+    enabled: false,
+    logo: "",
+    fallbackText: "Best Rate Guarantee"
+  } ,
+  iHotelierConfig: '',
+  locales: {
+    loadingText: "Loading",
+    ratesFrom: "Rates from "
+  }
+},
+  showModifyLink:  1 ,
+modify: {
+  id:'modifyBooking',
+  bookingMaskURL: 'https://be.synxis.com/?Hotel=7899',
+  bookingEngineURL: 'https://be.synxis.com/?Hotel=7899',
+  text: {
+    modifyBooking: "Modify Booking",
+    openPopup: "Opens modify booking window",
+    closePopup: "Close modify booking window",
+    enterReservationNumber: "Please, enter your reservation number.",
+    reservationNumber: "Reservation number",
+    submitReservationNumber: "Submit reservation number",
+    required: "required",
+    allFieldsAreRequired: "(All fields are required)",
+    opensInANewTab: "opens in a new tab",
+    submit:  "Submit",
+    selecHotel: "Select hotel"
+  }
+},
+  //promocode
+
+    hasPromocode: true,
+    promocodeId: 'booking-mask-promocode',
+    multiPromocodeValueInput: 'js-bm-source-promocode-value',
+    multiPromocodeTypeInput: 'js-bm-source-promocode-name',
+    multiPromocodeRealInput: 'js-bm-fill-promocode',
+    
+    
+    
+    
+    
+    numberOfPromoCodes: 1,
+    promocodeWCAG: {
+        gotACode: "Got a promocode?",
+        openPromocode: "Opens promocode window",
+        enterYourPromo: "Enter your promocode",
+        clearPromocode: "Clear promocode",
+        closePromocodeWindow: "Close promocode window",
+        addYourCode: "Add your code",
+        selectCodeType: "Select code type",
+        enterYourPromo: "Enter your promocode",
+        applyPromocode: "Apply promocode",
+        addPromo: "Add",
+        promocodeWindowDescription: "This window allows you to enter one of the available types of promocodes",
+    },
+
+
+
+showPromo:  1 ,
+
+  promoCode: {
+    label: "Promocode",
+    labelPlaceholder: "Promocode",
+    promocodeType: 'discount',
+    hasDefaultValue:  false ,
+    defaultValue: "",
+  },
+
+
+showTravelAgencyPromo:  0 ,
+
+
+showGroupPromo:  0 ,
+
+
+showRateAccessCorporatePromo:  0 ,
+
+  website: {
+  hotelTypeId: '3',
+  booking_engine_hotel_id: '7899',
+  booking_mask_url: 'https://be.synxis.com/?Hotel=7899',
+  booking_engine_provider_id:  '2' ,
+  second_booking_engine_provider_id: '0',
+  second_booking_engine_hotel_id: '0',
+  second_booking_engine_url: '',
+  second_booking_mask_url: '',
+  hasFamilyPricing: false,
+  be_open_in_new_tab: true ,
+  
+    hotels:[]
+  
+},
+
+
+module: 'hotel',
+id: '1873',
+
+}
+  bm_ui_settings.areaSearch.labels = {
+    searchHint: 'Please enter 3 or more characters',
+    noResultsFound: 'No results found',
+    locationSearchLabel: '',
+    locationSearchPlaceholder: '',
+    asCalendarMonthPlaceholder: 'month label',
+    bestRateGuaranteeLabel: '',
+    specialCode: 'Special Code',
+    codeType: 'Code Type',
+    code: 'Code',
+    applyCode: 'Apply Code',
+    searchDropDownDescription: 'Search location or property',
+    searchBMInAreaSearchPage: 'ASM Search',
+    updateBMInAreaSearchPage: 'Update',
+};
+
+
+  <!-- class name will be added to check if the page has a bm and it will be used to load the correct height of skeleton loader for header -->
+  document.querySelector("body").classList.add("has-bm");
+</script>
+
+
+
+
+
+  
+  
+    
+    
+  
+
+
+
+
+  
+
+
+<!-- BM DATA ATTR EXAMPLE -->
+<div id="bm-app"
+  data-booking-mask-type="bmho2" 
+  data-mobile-booking-mask-type="bmco2" 
+></div>
+
+
+
+<div id="main-content" role="main">
+    
+
+
+
+
+<div id="no-hero" class="no-hero"></div>
+
+
+
+  
+    
+  
+  
+
+  
+  
+
+
+
+<script>
+  if(!window.heroConfigs) {
+    window.heroConfigs = {};
+  }
+  window.heroConfigs.isHeroAvailable = false;
+</script>
+  
+
+  <div class="js-hero-list" id="hero-list-app-id-1d30b9034877b02bef90234b158827e9">
+    <div id="m-hero-skeleton" 
+      class="m-hero-skeleton skeleton-loader 
+      short-size
+       
+      bmho-full bmho-top header1"
+    >
+      <div class="skeleton-hero-image"></div>
+    </div>
+    <hero-list-app
+      :configs="{
+        blockId: 'id-1d30b9034877b02bef90234b158827e9',
+        heroType: 'Short hero',
+        unitMediaValue: '0',
+        noCroppingBg: '',
+        noCroppingBgImg: '',
+        noCroppingBgColor: '#fff',
+        showBreadcrumb: '1',
+        videoControl: '0',
+        heroVideoControl:{ 
+          autoStop: '0',
+          autoStopTime: '5',
+          hideIcon: '0',
+          hideLocale: '0',
+          locale: {
+            play: 'Play video',
+            pause: 'Pause video',
+          }
+        },
+        scrollConfig:{
+          showScrollFunction: '0',
+          scrollAnimation: '',
+          scrollClickFunction: '0',
+          scrollText: '',
+          scrollTextColor: '',
+          scrollColor: ''
+        },
+        styles:{
+          scrollLogo: '',
+          verticalAlignment: 'center',
+          verticalAlignmentMobile: 'center',
+          headerOverlay: '',
+          headerOverlayColor: 'rgba(0, 0, 0, 0.5)',
+          gradientHeight: '200',
+          marginBottom: '30',
+          textAlignment: 'center',
+          sliderAutoplay: '0',
+          textVerticalAlignment: '',
+        },
+        locales:{
+          playVideo: 'Play video',
+          pauseVideo: 'Pause video',
+          scrollDown: 'Scroll down to next section',
+        }
+      }">
+    </hero-list-app>
+  </div>
+          
+      
+        <script>
+          if(!window.heroSliderItemList) {
+            window.heroSliderItemList = [];
+          }
+
+</script>    
+
+
+
+ 
+
+
+
+<script>
+window.heroSliderItemList.push({
+  blockId: 'id-c2d9cf0381522d3bea99e2393d8bd357',
+  showOverlay: 'hide overlay',
+  overlayColor: 'rgba(0, 0, 0, 0.6)',
+  overlayHeight: '200',
+  bannerEnabled: '',
+  bannerBackgroundColor: '',
+  textAlignment: 'left',
+  textColor: '#fff',
+  borderOrShadow: '',
+  bannerBorderColor: '#fff',
+  video: `<iframe src="https://media.videopolis.com/1.0/api/getById/en/0d55255ab81b8e53b55ca03281cdb105337da794.html?tracking=false&view=hero&phone=hero" title="Meeting & Events Video" allow="autoplay; fullscreen" allowfullscreen></iframe>`,
+  tabletVideo: `<iframe src="https://media.videopolis.com/1.0/api/getById/en/0d55255ab81b8e53b55ca03281cdb105337da794.html?tracking=false&view=hero&phone=hero" title="Meeting & Events Video" allow="autoplay; fullscreen" allowfullscreen></iframe>`,
+  mobileVideo: `<iframe src="https://media.videopolis.com/1.0/api/getById/en/0d55255ab81b8e53b55ca03281cdb105337da794.html?tracking=false&view=hero&phone=hero" title="Meeting & Events Video" allow="autoplay; fullscreen" allowfullscreen></iframe>`,
+  mediaType: 'video',
+  title: ``,
+  subtitle: ``,
+  bannerImgPosition: 'left',
+  bannerImgEnabled: '',
+  buttonEnabled: 'Disable',
+  url: '',
+  urlTarget: '',
+  linkTitle: `Button`,
+  buttonStyle: 'Action',
+  desktopVideoObj:{
+    isTVS: '1',
+    lazy: `<iframe data-src="https://media.videopolis.com/1.0/api/getById/en/0d55255ab81b8e53b55ca03281cdb105337da794.html?tracking=false&view=hero&phone=hero" title="Meeting & Events Video" allow="autoplay; fullscreen" allowfullscreen></iframe>`,
+  },
+  tabletVideoObj:{
+    isTVS: '1',
+    lazy: `<iframe data-src="https://media.videopolis.com/1.0/api/getById/en/0d55255ab81b8e53b55ca03281cdb105337da794.html?tracking=false&view=hero&phone=hero" title="Meeting & Events Video" allow="autoplay; fullscreen" allowfullscreen></iframe>`,
+  },
+  mobileVideoObj:{
+    isTVS: '1',
+    lazy: `<iframe data-src="https://media.videopolis.com/1.0/api/getById/en/0d55255ab81b8e53b55ca03281cdb105337da794.html?tracking=false&view=hero&phone=hero" title="Meeting & Events Video" allow="autoplay; fullscreen" allowfullscreen></iframe>`,
+  },
+  imgResponsive:{
+    img: {
+      url:'https://image-tc.galaxy.tf/wijpeg-6swz3i88t7hdykpckmlz66bex/banquet-meetingroom.jpg?width=1920',
+      alt:``
+    },
+    imgMobile:{
+      url:'',	
+      alt:``,	
+    },
+    imgTablet: {
+      url:'',
+      alt:``
+    },   
+  },
+  bannerImg:{
+    url:'',
+    alt:``
+  }, 
+  locales:{
+    openInANewTab: 'opens in a new tab'
+  }
+})
+  
+      </script>    
+          
+
+
+
+      <nav class="breadcrumb-container" aria-label="breadcrumb" role="navigation">
+  <div class="container">
+    <ol class="m-breadcrumb">
+              <li class="m-breadcrumb--item">
+          <a class="m-breadcrumb--link" href="/">Home</a>
+        </li>
+              <li class="m-breadcrumb--item">
+          <a class="m-breadcrumb--link" href="/meetings-events">Meetings & Events</a>
+        </li>
+          </ol>
+  </div>
+</nav> 
+
+    <div id="site-content">
+        <style>
+        .id-cf0257453749df96a1c6bf5ae480f8cf .m-introduction__row {
+        width: 100%;
+    }
+    .id-cf0257453749df96a1c6bf5ae480f8cf .m-introduction__row{
+                    }
+        
+    .id-cf0257453749df96a1c6bf5ae480f8cf.m-introduction{
+                            }
+        </style>
+
+<script>
+    if(!window.introduction) {
+        window.introduction = [];
+    }
+    window.introduction['id-cf0257453749df96a1c6bf5ae480f8cf'] = {
+        intro: {
+            title: "Meetings & Events",
+            subtitle: "A Premier Ho Chi Minh City Conference Venue",
+            content: "<p>Located on scenic Pasteur Street in the heart of Ho Chi Minh City, Sherwood Residence offers an ideal setting for seminars, conferences and special events. The meeting room can be divided into three separate venues or used as one function space. Our five-star hotel can accommodate events ranging from 10 to 120 guests.<br \/>\r\n&nbsp;<br \/>\r\nThe Sherwood Residence staff provides experienced conference planning to ensure a successful event. All event venues at the hotel offer free Wi-Fi.Sherwood Residence offers a better central location in the heart of Ho Chi Minh City, Vietnam with luxury serviced apartments and 5-star amenities. Browse our hotel deals to enjoy exceptional value and exclusive benefits on your next visit.<\/p>\r\n",
+            readMore: false,
+            textColor: '',
+            linkColor: '',
+            width: '100%',
+            textAlignment: 'center',
+            columns: false,
+            background: {
+                type: 'none',
+                color: '',
+                image: '',
+                repeat: false,
+                contentBackground: {
+                    type: 'none',
+                    color: '',
+                    image: '',
+                    repeat: false
+                }
+            },
+            padding: {
+                desktop: {
+                    enabled: false,
+                    top: '',
+                    bottom: ''
+                },
+                tablet: {
+                    enabled: false,
+                    top: '',
+                    bottom: ''
+                },
+                mobile: {
+                    enabled: false,
+                    top: '',
+                    bottom: ''
+                }
+            },
+            margin: {
+                enabled: false,
+                top: '',
+                bottom: ''
+            },
+            btn: {
+                showButton: true,
+                title: "REQUEST FOR PROPOSAL",
+                href: '/meetings-events/rfp-form',
+                target: false,
+                style: 'Action'
+            },
+            video: {
+                showVideo: false,
+                position: 'bottom',
+                url: '',
+                width: '60',
+            }
+        }
+
+    };
+
+    if(!window.locales) {
+        window.locales = [];
+    }
+    window.locales['id-cf0257453749df96a1c6bf5ae480f8cf'] = {
+        opensInNewTab: "opens in a new tab",
+        readMore: "Read more",
+        readLess: "Read less"
+    }
+</script>
+
+<div id="id-cf0257453749df96a1c6bf5ae480f8cf" class="id-cf0257453749df96a1c6bf5ae480f8cf  introduction-vue vue-container">
+    <introduction-app
+        :block-id="'id-cf0257453749df96a1c6bf5ae480f8cf'"
+        :intro-type="'page'"
+    />
+</div>
+        <div class="container">
+            
+            
+        </div><!-- .container -->
+        
+    <style>
+        
+            @media (min-width: 768px) {
+                .id-7789432db202cff12de442c81b76e0dd .m-plain-text--stripe {
+                    width: 100%;
+                }
+            }
+        
+
+        
+        .id-7789432db202cff12de442c81b76e0dd.custom-block-padding {
+            padding-top: 0px;
+            padding-bottom: 0px;
+            }
+        
+        
+        
+
+        
+        
+        
+        
+
+        
+
+        
+
+
+
+        
+
+        
+
+        
+        
+        
+
+        
+    </style>
+
+
+
+<div class="id-7789432db202cff12de442c81b76e0dd  stripe-default-padding  
+custom-block-padding 
+">
+    <div class="container">
+        <div 
+        class="id-7789432db202cff12de442c81b76e0dd m-plain-text 
+         
+         
+         
+        "
+        data-text-alignment="default">
+            <div class="m-plain-text--stripe cms-content">
+                
+                <h2 class="h2 m-plain-text--title cms-item"><h5>FUNCTION ROOM CAPACITY CHART</h5></h2>
+                
+                
+                <h3 class="h3 m-plain-text--subtitle cms-item"> </h3>
+                
+                <div class="m-plain-text--content cms-item cms-html-var"><div style="overflow-x:auto;">
+<table class="MsoTableGrid" style="border-collapse:collapse; border:solid windowtext 1.0pt">
+	<tbody>
+		<tr>
+			<td rowspan="2" style="border:solid windowtext 1.0pt; width:44.45pt; padding:0cm 5.4pt 0cm 5.4pt" valign="top" width="59">
+			<p style="margin:0cm 0cm 0.0001pt"><span style="font-size:12px;"><strong><span style="font-family:Calibri,sans-serif">Function Rooms</span></strong></span></p>
+			</td>
+			<td rowspan="2" style="border:solid windowtext 1.0pt; width:36.5pt; border-left:none; padding:0cm 5.4pt 0cm 5.4pt" valign="top" width="49">
+			<p style="margin:0cm 0cm 0.0001pt"><span style="font-size:12px;"><strong><span style="font-family:Calibri,sans-serif">Ceiling Height (m)</span></strong></span></p>
+			</td>
+			<td rowspan="2" style="border:solid windowtext 1.0pt; width:55.65pt; border-left:none; padding:0cm 5.4pt 0cm 5.4pt" valign="top" width="74">
+			<p style="margin:0cm 0cm 0.0001pt"><span style="font-size:12px;"><strong><span style="font-family:Calibri,sans-serif">Dimesnions LxW (m)</span></strong></span></p>
+			</td>
+			<td rowspan="2" style="border:solid windowtext 1.0pt; width:28.9pt; border-left:none; padding:0cm 5.4pt 0cm 5.4pt" valign="top" width="39">
+			<p style="margin:0cm 0cm 0.0001pt"><span style="font-size:12px;"><strong><span style="font-family:Calibri,sans-serif">Area (m2)</span></strong></span></p>
+			</td>
+			<td colspan="8" style="border:solid windowtext 1.0pt; width:258.9pt; border-left:none; padding:0cm 5.4pt 0cm 5.4pt" valign="top" width="345">
+			<p style="margin:0cm 0cm 0.0001pt"><span style="font-size:12px;"><strong><span style="font-family:Calibri,sans-serif">Capacity (people)</span></strong></span></p>
+			</td>
+		</tr>
+		<tr>
+			<td colspan="2" style="border-bottom:solid windowtext 1.0pt; width:53.15pt; border-top:none; border-left:none; border-right:solid windowtext 1.0pt; padding:0cm 5.4pt 0cm 5.4pt" valign="top" width="71">
+			<p style="margin:0cm 0cm 0.0001pt"><span style="font-size:12px;"><strong><span style="font-family:Calibri,sans-serif">Classroom</span></strong></span></p>
+			</td>
+			<td colspan="2" style="border-bottom:solid windowtext 1.0pt; width:43.2pt; border-top:none; border-left:none; border-right:solid windowtext 1.0pt; padding:0cm 5.4pt 0cm 5.4pt" valign="top" width="58">
+			<p style="margin:0cm 0cm 0.0001pt"><span style="font-size:12px;"><strong><span style="font-family:Calibri,sans-serif">Theater</span></strong></span></p>
+			</td>
+			<td style="border-bottom:solid windowtext 1.0pt; width:33.75pt; border-top:none; border-left:none; border-right:solid windowtext 1.0pt; padding:0cm 5.4pt 0cm 5.4pt" valign="top" width="45">
+			<p style="margin:0cm 0cm 0.0001pt"><span style="font-size:12px;"><strong><span style="font-family:Calibri,sans-serif">U shape</span></strong></span></p>
+			</td>
+			<td style="border-bottom:solid windowtext 1.0pt; width:37.7pt; border-top:none; border-left:none; border-right:solid windowtext 1.0pt; padding:0cm 5.4pt 0cm 5.4pt" valign="top" width="50">
+			<p style="margin:0cm 0cm 0.0001pt"><span style="font-size:12px;"><strong><span style="font-family:Calibri,sans-serif">Square</span></strong></span></p>
+			</td>
+			<td style="border-bottom:solid windowtext 1.0pt; width:55.2pt; border-top:none; border-left:none; border-right:solid windowtext 1.0pt; padding:0cm 5.4pt 0cm 5.4pt" valign="top" width="74">
+			<p style="margin:0cm 0cm 0.0001pt"><span style="font-size:12px;"><strong><span style="font-family:Calibri,sans-serif">Conference</span></strong></span></p>
+			</td>
+			<td style="border-bottom:solid windowtext 1.0pt; width:35.9pt; border-top:none; border-left:none; border-right:solid windowtext 1.0pt; padding:0cm 5.4pt 0cm 5.4pt" valign="top" width="48">
+			<p style="margin:0cm 0cm 0.0001pt"><span style="font-size:12px;"><strong><span style="font-family:Calibri,sans-serif">Round Tables</span></strong></span></p>
+			</td>
+		</tr>
+		<tr>
+			<td style="border:solid windowtext 1.0pt; width:44.45pt; border-top:none; padding:0cm 5.4pt 0cm 5.4pt" valign="top" width="59">
+			<p style="margin:0cm 0cm 0.0001pt"><strong><span style="font-size:12px;"><span style="font-family:Calibri,sans-serif">Function Room 1</span></span></strong></p>
+			</td>
+			<td style="border-bottom:solid windowtext 1.0pt; width:36.5pt; border-top:none; border-left:none; border-right:solid windowtext 1.0pt; padding:0cm 5.4pt 0cm 5.4pt" valign="top" width="49">
+			<p style="margin:0cm 0cm 0.0001pt"><span style="font-size:12pt"><span style="font-family:Calibri,sans-serif">2.4</span></span></p>
+			</td>
+			<td style="border-bottom:solid windowtext 1.0pt; width:55.65pt; border-top:none; border-left:none; border-right:solid windowtext 1.0pt; padding:0cm 5.4pt 0cm 5.4pt" valign="top" width="74">
+			<p style="margin:0cm 0cm 0.0001pt"><span style="font-size:12pt"><span style="font-family:Calibri,sans-serif">12x6</span></span></p>
+			</td>
+			<td style="border-bottom:solid windowtext 1.0pt; width:28.9pt; border-top:none; border-left:none; border-right:solid windowtext 1.0pt; padding:0cm 5.4pt 0cm 5.4pt" valign="top" width="39">
+			<p style="margin:0cm 0cm 0.0001pt"><span style="font-size:12pt"><span style="font-family:Calibri,sans-serif">72</span></span></p>
+			</td>
+			<td style="border-bottom:solid windowtext 1.0pt; width:27.05pt; border-top:none; border-left:none; border-right:solid windowtext 1.0pt; padding:0cm 5.4pt 0cm 5.4pt" valign="top" width="36">
+			<p style="margin:0cm 0cm 0.0001pt"><span style="font-size:12pt"><span style="font-family:Calibri,sans-serif">27</span></span></p>
+			</td>
+			<td style="border-bottom:solid windowtext 1.0pt; width:26.1pt; border-top:none; border-left:none; border-right:solid windowtext 1.0pt; padding:0cm 5.4pt 0cm 5.4pt" valign="top" width="35">
+			<p style="margin:0cm 0cm 0.0001pt"><span style="font-size:12pt"><span style="font-family:Calibri,sans-serif">24</span></span></p>
+			</td>
+			<td style="border-bottom:solid windowtext 1.0pt; width:21.6pt; border-top:none; border-left:none; border-right:solid windowtext 1.0pt; padding:0cm 5.4pt 0cm 5.4pt" valign="top" width="29">
+			<p style="margin:0cm 0cm 0.0001pt"><span style="font-size:12pt"><span style="font-family:Calibri,sans-serif">50</span></span></p>
+			</td>
+			<td style="border-bottom:solid windowtext 1.0pt; width:21.6pt; border-top:none; border-left:none; border-right:solid windowtext 1.0pt; padding:0cm 5.4pt 0cm 5.4pt" valign="top" width="29">
+			<p style="margin:0cm 0cm 0.0001pt"><span style="font-size:12pt"><span style="font-family:Calibri,sans-serif">48</span></span></p>
+			</td>
+			<td style="border-bottom:solid windowtext 1.0pt; width:33.75pt; border-top:none; border-left:none; border-right:solid windowtext 1.0pt; padding:0cm 5.4pt 0cm 5.4pt" valign="top" width="45">
+			<p style="margin:0cm 0cm 0.0001pt"><span style="font-size:12pt"><span style="font-family:Calibri,sans-serif">27</span></span></p>
+			</td>
+			<td style="border-bottom:solid windowtext 1.0pt; width:37.7pt; border-top:none; border-left:none; border-right:solid windowtext 1.0pt; padding:0cm 5.4pt 0cm 5.4pt" valign="top" width="50">
+			<p style="margin:0cm 0cm 0.0001pt"><span style="font-size:12pt"><span style="font-family:Calibri,sans-serif">34</span></span></p>
+			</td>
+			<td style="border-bottom:solid windowtext 1.0pt; width:55.2pt; border-top:none; border-left:none; border-right:solid windowtext 1.0pt; padding:0cm 5.4pt 0cm 5.4pt" valign="top" width="74">
+			<p style="margin:0cm 0cm 0.0001pt"><span style="font-size:12pt"><span style="font-family:Calibri,sans-serif">27</span></span></p>
+			</td>
+			<td style="border-bottom:solid windowtext 1.0pt; width:35.9pt; border-top:none; border-left:none; border-right:solid windowtext 1.0pt; padding:0cm 5.4pt 0cm 5.4pt" valign="top" width="48">
+			<p style="margin:0cm 0cm 0.0001pt"><span style="font-size:12pt"><span style="font-family:Calibri,sans-serif">40</span></span></p>
+			</td>
+		</tr>
+		<tr>
+			<td style="border:solid windowtext 1.0pt; width:44.45pt; border-top:none; padding:0cm 5.4pt 0cm 5.4pt" valign="top" width="59">
+			<p style="margin:0cm 0cm 0.0001pt"><strong><span style="font-size:12px;"><span style="font-family:Calibri,sans-serif">Function Room 2</span></span></strong></p>
+			</td>
+			<td style="border-bottom:solid windowtext 1.0pt; width:36.5pt; border-top:none; border-left:none; border-right:solid windowtext 1.0pt; padding:0cm 5.4pt 0cm 5.4pt" valign="top" width="49">
+			<p style="margin:0cm 0cm 0.0001pt"><span style="font-size:12pt"><span style="font-family:Calibri,sans-serif">2.4</span></span></p>
+			</td>
+			<td style="border-bottom:solid windowtext 1.0pt; width:55.65pt; border-top:none; border-left:none; border-right:solid windowtext 1.0pt; padding:0cm 5.4pt 0cm 5.4pt" valign="top" width="74">
+			<p style="margin:0cm 0cm 0.0001pt"><span style="font-size:12pt"><span style="font-family:Calibri,sans-serif">10x6</span></span></p>
+			</td>
+			<td style="border-bottom:solid windowtext 1.0pt; width:28.9pt; border-top:none; border-left:none; border-right:solid windowtext 1.0pt; padding:0cm 5.4pt 0cm 5.4pt" valign="top" width="39">
+			<p style="margin:0cm 0cm 0.0001pt"><span style="font-size:12pt"><span style="font-family:Calibri,sans-serif">60</span></span></p>
+			</td>
+			<td style="border-bottom:solid windowtext 1.0pt; width:27.05pt; border-top:none; border-left:none; border-right:solid windowtext 1.0pt; padding:0cm 5.4pt 0cm 5.4pt" valign="top" width="36">
+			<p style="margin:0cm 0cm 0.0001pt"><span style="font-size:12pt"><span style="font-family:Calibri,sans-serif">27</span></span></p>
+			</td>
+			<td style="border-bottom:solid windowtext 1.0pt; width:26.1pt; border-top:none; border-left:none; border-right:solid windowtext 1.0pt; padding:0cm 5.4pt 0cm 5.4pt" valign="top" width="35">
+			<p style="margin:0cm 0cm 0.0001pt"><span style="font-size:12pt"><span style="font-family:Calibri,sans-serif">18</span></span></p>
+			</td>
+			<td style="border-bottom:solid windowtext 1.0pt; width:21.6pt; border-top:none; border-left:none; border-right:solid windowtext 1.0pt; padding:0cm 5.4pt 0cm 5.4pt" valign="top" width="29">
+			<p style="margin:0cm 0cm 0.0001pt"><span style="font-size:12pt"><span style="font-family:Calibri,sans-serif">55</span></span></p>
+			</td>
+			<td style="border-bottom:solid windowtext 1.0pt; width:21.6pt; border-top:none; border-left:none; border-right:solid windowtext 1.0pt; padding:0cm 5.4pt 0cm 5.4pt" valign="top" width="29">
+			<p style="margin:0cm 0cm 0.0001pt"><span style="font-size:12pt"><span style="font-family:Calibri,sans-serif">40</span></span></p>
+			</td>
+			<td style="border-bottom:solid windowtext 1.0pt; width:33.75pt; border-top:none; border-left:none; border-right:solid windowtext 1.0pt; padding:0cm 5.4pt 0cm 5.4pt" valign="top" width="45">
+			<p style="margin:0cm 0cm 0.0001pt"><span style="font-size:12pt"><span style="font-family:Calibri,sans-serif">21</span></span></p>
+			</td>
+			<td style="border-bottom:solid windowtext 1.0pt; width:37.7pt; border-top:none; border-left:none; border-right:solid windowtext 1.0pt; padding:0cm 5.4pt 0cm 5.4pt" valign="top" width="50">
+			<p style="margin:0cm 0cm 0.0001pt"><span style="font-size:12pt"><span style="font-family:Calibri,sans-serif">28</span></span></p>
+			</td>
+			<td style="border-bottom:solid windowtext 1.0pt; width:55.2pt; border-top:none; border-left:none; border-right:solid windowtext 1.0pt; padding:0cm 5.4pt 0cm 5.4pt" valign="top" width="74">
+			<p style="margin:0cm 0cm 0.0001pt"><span style="font-size:12pt"><span style="font-family:Calibri,sans-serif">27</span></span></p>
+			</td>
+			<td style="border-bottom:solid windowtext 1.0pt; width:35.9pt; border-top:none; border-left:none; border-right:solid windowtext 1.0pt; padding:0cm 5.4pt 0cm 5.4pt" valign="top" width="48">
+			<p style="margin:0cm 0cm 0.0001pt"><span style="font-size:12pt"><span style="font-family:Calibri,sans-serif">40</span></span></p>
+			</td>
+		</tr>
+		<tr>
+			<td style="border:solid windowtext 1.0pt; width:44.45pt; border-top:none; padding:0cm 5.4pt 0cm 5.4pt" valign="top" width="59">
+			<p style="margin:0cm 0cm 0.0001pt"><strong><span style="font-size:12px;"><span style="font-family:Calibri,sans-serif">Function Room 3</span></span></strong></p>
+			</td>
+			<td style="border-bottom:solid windowtext 1.0pt; width:36.5pt; border-top:none; border-left:none; border-right:solid windowtext 1.0pt; padding:0cm 5.4pt 0cm 5.4pt" valign="top" width="49">
+			<p style="margin:0cm 0cm 0.0001pt"><span style="font-size:12pt"><span style="font-family:Calibri,sans-serif">2.4</span></span></p>
+			</td>
+			<td style="border-bottom:solid windowtext 1.0pt; width:55.65pt; border-top:none; border-left:none; border-right:solid windowtext 1.0pt; padding:0cm 5.4pt 0cm 5.4pt" valign="top" width="74">
+			<p style="margin:0cm 0cm 0.0001pt"><span style="font-size:12pt"><span style="font-family:Calibri,sans-serif">12x6</span></span></p>
+			</td>
+			<td style="border-bottom:solid windowtext 1.0pt; width:28.9pt; border-top:none; border-left:none; border-right:solid windowtext 1.0pt; padding:0cm 5.4pt 0cm 5.4pt" valign="top" width="39">
+			<p style="margin:0cm 0cm 0.0001pt"><span style="font-size:12pt"><span style="font-family:Calibri,sans-serif">72</span></span></p>
+			</td>
+			<td style="border-bottom:solid windowtext 1.0pt; width:27.05pt; border-top:none; border-left:none; border-right:solid windowtext 1.0pt; padding:0cm 5.4pt 0cm 5.4pt" valign="top" width="36">
+			<p style="margin:0cm 0cm 0.0001pt"><span style="font-size:12pt"><span style="font-family:Calibri,sans-serif">27</span></span></p>
+			</td>
+			<td style="border-bottom:solid windowtext 1.0pt; width:26.1pt; border-top:none; border-left:none; border-right:solid windowtext 1.0pt; padding:0cm 5.4pt 0cm 5.4pt" valign="top" width="35">
+			<p style="margin:0cm 0cm 0.0001pt"><span style="font-size:12pt"><span style="font-family:Calibri,sans-serif">24</span></span></p>
+			</td>
+			<td style="border-bottom:solid windowtext 1.0pt; width:21.6pt; border-top:none; border-left:none; border-right:solid windowtext 1.0pt; padding:0cm 5.4pt 0cm 5.4pt" valign="top" width="29">
+			<p style="margin:0cm 0cm 0.0001pt"><span style="font-size:12pt"><span style="font-family:Calibri,sans-serif">50</span></span></p>
+			</td>
+			<td style="border-bottom:solid windowtext 1.0pt; width:21.6pt; border-top:none; border-left:none; border-right:solid windowtext 1.0pt; padding:0cm 5.4pt 0cm 5.4pt" valign="top" width="29">
+			<p style="margin:0cm 0cm 0.0001pt"><span style="font-size:12pt"><span style="font-family:Calibri,sans-serif">48</span></span></p>
+			</td>
+			<td style="border-bottom:solid windowtext 1.0pt; width:33.75pt; border-top:none; border-left:none; border-right:solid windowtext 1.0pt; padding:0cm 5.4pt 0cm 5.4pt" valign="top" width="45">
+			<p style="margin:0cm 0cm 0.0001pt"><span style="font-size:12pt"><span style="font-family:Calibri,sans-serif">27</span></span></p>
+			</td>
+			<td style="border-bottom:solid windowtext 1.0pt; width:37.7pt; border-top:none; border-left:none; border-right:solid windowtext 1.0pt; padding:0cm 5.4pt 0cm 5.4pt" valign="top" width="50">
+			<p style="margin:0cm 0cm 0.0001pt"><span style="font-size:12pt"><span style="font-family:Calibri,sans-serif">34</span></span></p>
+			</td>
+			<td style="border-bottom:solid windowtext 1.0pt; width:55.2pt; border-top:none; border-left:none; border-right:solid windowtext 1.0pt; padding:0cm 5.4pt 0cm 5.4pt" valign="top" width="74">
+			<p style="margin:0cm 0cm 0.0001pt"><span style="font-size:12pt"><span style="font-family:Calibri,sans-serif">27</span></span></p>
+			</td>
+			<td style="border-bottom:solid windowtext 1.0pt; width:35.9pt; border-top:none; border-left:none; border-right:solid windowtext 1.0pt; padding:0cm 5.4pt 0cm 5.4pt" valign="top" width="48">
+			<p style="margin:0cm 0cm 0.0001pt"><span style="font-size:12pt"><span style="font-family:Calibri,sans-serif">40</span></span></p>
+			</td>
+		</tr>
+		<tr>
+			<td style="border:solid windowtext 1.0pt; width:44.45pt; border-top:none; padding:0cm 5.4pt 0cm 5.4pt" valign="top" width="59">
+			<p style="margin:0cm 0cm 0.0001pt"><strong><span style="font-size:12px;"><span style="font-family:Calibri,sans-serif">Function Room 1 + 2 + 3</span></span></strong></p>
+			</td>
+			<td style="border-bottom:solid windowtext 1.0pt; width:36.5pt; border-top:none; border-left:none; border-right:solid windowtext 1.0pt; padding:0cm 5.4pt 0cm 5.4pt" valign="top" width="49">
+			<p style="margin:0cm 0cm 0.0001pt"><span style="font-size:12pt"><span style="font-family:Calibri,sans-serif">2.4</span></span></p>
+			</td>
+			<td style="border-bottom:solid windowtext 1.0pt; width:55.65pt; border-top:none; border-left:none; border-right:solid windowtext 1.0pt; padding:0cm 5.4pt 0cm 5.4pt" valign="top" width="74">
+			<p style="margin:0cm 0cm 0.0001pt"><span style="font-size:12pt"><span style="font-family:Calibri,sans-serif">18x10</span></span></p>
+			</td>
+			<td style="border-bottom:solid windowtext 1.0pt; width:28.9pt; border-top:none; border-left:none; border-right:solid windowtext 1.0pt; padding:0cm 5.4pt 0cm 5.4pt" valign="top" width="39">
+			<p style="margin:0cm 0cm 0.0001pt"><span style="font-size:12pt"><span style="font-family:Calibri,sans-serif">180</span></span></p>
+			</td>
+			<td colspan="2" style="border-bottom:solid windowtext 1.0pt; width:53.15pt; border-top:none; border-left:none; border-right:solid windowtext 1.0pt; padding:0cm 5.4pt 0cm 5.4pt" valign="top" width="71">
+			<p style="margin:0cm 0cm 0.0001pt"><span style="font-size:12pt"><span style="font-family:Calibri,sans-serif">90</span></span></p>
+			</td>
+			<td colspan="2" style="border-bottom:solid windowtext 1.0pt; width:43.2pt; border-top:none; border-left:none; border-right:solid windowtext 1.0pt; padding:0cm 5.4pt 0cm 5.4pt" valign="top" width="58">
+			<p style="margin:0cm 0cm 0.0001pt"><span style="font-size:12pt"><span style="font-family:Calibri,sans-serif">153</span></span></p>
+			</td>
+			<td style="border-bottom:solid windowtext 1.0pt; width:33.75pt; border-top:none; border-left:none; border-right:solid windowtext 1.0pt; padding:0cm 5.4pt 0cm 5.4pt" valign="top" width="45">
+			<p style="margin:0cm 0cm 0.0001pt"> </p>
+			</td>
+			<td style="border-bottom:solid windowtext 1.0pt; width:37.7pt; border-top:none; border-left:none; border-right:solid windowtext 1.0pt; padding:0cm 5.4pt 0cm 5.4pt" valign="top" width="50">
+			<p style="margin:0cm 0cm 0.0001pt"> </p>
+			</td>
+			<td style="border-bottom:solid windowtext 1.0pt; width:55.2pt; border-top:none; border-left:none; border-right:solid windowtext 1.0pt; padding:0cm 5.4pt 0cm 5.4pt" valign="top" width="74">
+			<p style="margin:0cm 0cm 0.0001pt"> </p>
+			</td>
+			<td style="border-bottom:solid windowtext 1.0pt; width:35.9pt; border-top:none; border-left:none; border-right:solid windowtext 1.0pt; padding:0cm 5.4pt 0cm 5.4pt" valign="top" width="48">
+			<p style="margin:0cm 0cm 0.0001pt"><span style="font-size:12pt"><span style="font-family:Calibri,sans-serif">120</span></span></p>
+			</td>
+		</tr>
+	</tbody>
+</table>
+</div>
+</div>
+                
+                
+            </div>
+        </div>
+    </div>
+</div>
+
+
+
+    <style>
+        
+
+        
+        .id-af770b904f217ce08ca67ccbbb6ae265.custom-block-padding {
+            padding-top: 0px;
+            
+            }
+        
+        
+        
+
+        
+        
+        
+        
+
+        
+
+        
+
+
+
+        
+
+        
+
+        
+        
+        
+
+        
+    </style>
+
+
+
+<div class="id-af770b904f217ce08ca67ccbbb6ae265  stripe-default-padding  
+custom-block-padding 
+">
+    <div class="container">
+        <div 
+        class="id-af770b904f217ce08ca67ccbbb6ae265 m-plain-text 
+         
+         
+         
+        "
+        data-text-alignment="default">
+            <div class="m-plain-text--stripe cms-content">
+                
+                <h2 class="h2 m-plain-text--title cms-item"><h5>FUNCTION ROOM LAYOUT</h5></h2>
+                
+                
+                <div class="m-plain-text--content cms-item cms-html-var"></div>
+                
+                
+            </div>
+        </div>
+    </div>
+</div>
+
+
+
+
+
+
+
+
+
+
+
+<div class="id-dc707f2f2af1d2c55f4c5ef211f8474b  stripe-default-padding m-gallery--list js-lightbox-slider column4
+"
+data-text-alignment="" style="  ">
+<div class="container" data-lightbox-group>
+
+      <div class="m-gallery-grid--sizer js-gallery-sizer"></div>
+      <div class="m-gallery--container">
+    <div class="m-gallery--item">
+
+<a href="https://document-tc.galaxy.tf/wdjpg-bg1kyo0fy9hlkloprw5yc8soq/meetings-events_cms-document.jpg" target="_blank" >
+
+    <div class="ratio-1-1 m-gallery--itemContent">
+        <div class="ratio-content m-gallery--itemImg">
+                <picture>
+    
+        <source media="(max-width: 767px)" srcset="https://image-tc.galaxy.tf/wijpeg-bg1kyo0fy9hlkloprw5yc8soq/sherwood-residence-event-setup-classroom-1-5-orig.jpg?width=860">
+    
+    
+    
+    <img src="https://image-tc.galaxy.tf/wijpeg-bg1kyo0fy9hlkloprw5yc8soq/sherwood-residence-event-setup-classroom-1-5-orig.jpg?width=860" alt="">
+    
+</picture>
+
+        </div>
+        
+        <div class="m-gallery--itemCaption">
+            <p>Click to enlarge</p>
+
+        </div>
+        
+    </div>
+
+</a>
+
+</div>
+
+
+
+    <div class="m-gallery--item">
+
+<a href="https://document-tc.galaxy.tf/wdjpg-deahzekn3b8kwet4m327nezl5/meetings-events_cms-document.jpg" target="_blank" >
+
+    <div class="ratio-1-1 m-gallery--itemContent">
+        <div class="ratio-content m-gallery--itemImg">
+                <picture>
+    
+        <source media="(max-width: 767px)" srcset="https://image-tc.galaxy.tf/wijpeg-deahzekn3b8kwet4m327nezl5/sherwood-residence-event-setup-classroom-2-5-orig.jpg?width=860">
+    
+    
+    
+    <img src="https://image-tc.galaxy.tf/wijpeg-deahzekn3b8kwet4m327nezl5/sherwood-residence-event-setup-classroom-2-5-orig.jpg?width=860" alt="">
+    
+</picture>
+
+        </div>
+        
+        <div class="m-gallery--itemCaption">
+            <p>Click to enlarge</p>
+
+        </div>
+        
+    </div>
+
+</a>
+
+</div>
+
+
+
+    <div class="m-gallery--item">
+
+<a href="https://document-tc.galaxy.tf/wdjpg-3zbw2sq7c3e9emqgmcvrzwg05/meetings-events_cms-document.jpg" target="_blank" >
+
+    <div class="ratio-1-1 m-gallery--itemContent">
+        <div class="ratio-content m-gallery--itemImg">
+                <picture>
+    
+        <source media="(max-width: 767px)" srcset="https://image-tc.galaxy.tf/wijpeg-3zbw2sq7c3e9emqgmcvrzwg05/sherwood-residence-event-setup-classroom-3-5-orig.jpg?width=860">
+    
+    
+    
+    <img src="https://image-tc.galaxy.tf/wijpeg-3zbw2sq7c3e9emqgmcvrzwg05/sherwood-residence-event-setup-classroom-3-5-orig.jpg?width=860" alt="">
+    
+</picture>
+
+        </div>
+        
+        <div class="m-gallery--itemCaption">
+            <p>Click to enlarge</p>
+
+        </div>
+        
+    </div>
+
+</a>
+
+</div>
+
+
+
+    <div class="m-gallery--item">
+
+<a href="https://document-tc.galaxy.tf/wdjpg-ed9dvu6vqwbpxx0ro339oo581/meetings-events_cms-document.jpg" target="_blank" >
+
+    <div class="ratio-1-1 m-gallery--itemContent">
+        <div class="ratio-content m-gallery--itemImg">
+                <picture>
+    
+        <source media="(max-width: 767px)" srcset="https://image-tc.galaxy.tf/wijpeg-ed9dvu6vqwbpxx0ro339oo581/sherwood-residence-event-setup-conference-orig.jpg?width=860">
+    
+    
+    
+    <img src="https://image-tc.galaxy.tf/wijpeg-ed9dvu6vqwbpxx0ro339oo581/sherwood-residence-event-setup-conference-orig.jpg?width=860" alt="">
+    
+</picture>
+
+        </div>
+        
+        <div class="m-gallery--itemCaption">
+            <p>Click to enlarge</p>
+
+        </div>
+        
+    </div>
+
+</a>
+
+</div>
+
+
+
+    <div class="m-gallery--item">
+
+<a href="https://document-tc.galaxy.tf/wdjpg-6xumaid17dbr0jpdrlb6wir4s/meetings-events_cms-document.jpg" target="_blank" >
+
+    <div class="ratio-1-1 m-gallery--itemContent">
+        <div class="ratio-content m-gallery--itemImg">
+                <picture>
+    
+        <source media="(max-width: 767px)" srcset="https://image-tc.galaxy.tf/wijpeg-6xumaid17dbr0jpdrlb6wir4s/sherwood-residence-event-setup-roundtables-orig.jpg?width=860">
+    
+    
+    
+    <img src="https://image-tc.galaxy.tf/wijpeg-6xumaid17dbr0jpdrlb6wir4s/sherwood-residence-event-setup-roundtables-orig.jpg?width=860" alt="">
+    
+</picture>
+
+        </div>
+        
+        <div class="m-gallery--itemCaption">
+            <p>Click to enlarge</p>
+
+        </div>
+        
+    </div>
+
+</a>
+
+</div>
+
+
+
+    <div class="m-gallery--item">
+
+<a href="https://document-tc.galaxy.tf/wdjpg-882919gzj5quvtfbaqpotvnc2/meetings-events_cms-document.jpg" target="_blank" >
+
+    <div class="ratio-1-1 m-gallery--itemContent">
+        <div class="ratio-content m-gallery--itemImg">
+                <picture>
+    
+        <source media="(max-width: 767px)" srcset="https://image-tc.galaxy.tf/wijpeg-882919gzj5quvtfbaqpotvnc2/sherwood-residence-event-setup-square-orig.jpg?width=860">
+    
+    
+    
+    <img src="https://image-tc.galaxy.tf/wijpeg-882919gzj5quvtfbaqpotvnc2/sherwood-residence-event-setup-square-orig.jpg?width=860" alt="">
+    
+</picture>
+
+        </div>
+        
+        <div class="m-gallery--itemCaption">
+            <p>Click to enlarge</p>
+
+        </div>
+        
+    </div>
+
+</a>
+
+</div>
+
+
+
+    <div class="m-gallery--item">
+
+<a href="https://document-tc.galaxy.tf/wdjpg-e1iell3ljcwh1jcg4njmxrolw/meetings-events_cms-document.jpg" target="_blank" >
+
+    <div class="ratio-1-1 m-gallery--itemContent">
+        <div class="ratio-content m-gallery--itemImg">
+                <picture>
+    
+        <source media="(max-width: 767px)" srcset="https://image-tc.galaxy.tf/wijpeg-e1iell3ljcwh1jcg4njmxrolw/sherwood-residence-event-setup-theater-1-5-orig.jpg?width=860">
+    
+    
+    
+    <img src="https://image-tc.galaxy.tf/wijpeg-e1iell3ljcwh1jcg4njmxrolw/sherwood-residence-event-setup-theater-1-5-orig.jpg?width=860" alt="">
+    
+</picture>
+
+        </div>
+        
+        <div class="m-gallery--itemCaption">
+            <p>Click to enlarge</p>
+
+        </div>
+        
+    </div>
+
+</a>
+
+</div>
+
+
+
+    <div class="m-gallery--item">
+
+<a href="https://document-tc.galaxy.tf/wdjpg-brgifisexmyyglo2a1itai882/meetings-events_cms-document.jpg" target="_blank" >
+
+    <div class="ratio-1-1 m-gallery--itemContent">
+        <div class="ratio-content m-gallery--itemImg">
+                <picture>
+    
+        <source media="(max-width: 767px)" srcset="https://image-tc.galaxy.tf/wijpeg-brgifisexmyyglo2a1itai882/sherwood-residence-event-setup-theater-2-5-orig.jpg?width=860">
+    
+    
+    
+    <img src="https://image-tc.galaxy.tf/wijpeg-brgifisexmyyglo2a1itai882/sherwood-residence-event-setup-theater-2-5-orig.jpg?width=860" alt="">
+    
+</picture>
+
+        </div>
+        
+        <div class="m-gallery--itemCaption">
+            <p>Click to enlarge</p>
+
+        </div>
+        
+    </div>
+
+</a>
+
+</div>
+
+
+
+    <div class="m-gallery--item">
+
+<a href="https://document-tc.galaxy.tf/wdjpg-8uj17js2i3qkpu69b5ig9yyck/meetings-events_cms-document.jpg" target="_blank" >
+
+    <div class="ratio-1-1 m-gallery--itemContent">
+        <div class="ratio-content m-gallery--itemImg">
+                <picture>
+    
+        <source media="(max-width: 767px)" srcset="https://image-tc.galaxy.tf/wijpeg-8uj17js2i3qkpu69b5ig9yyck/sherwood-residence-event-setup-theater-3-orig.jpg?width=860">
+    
+    
+    
+    <img src="https://image-tc.galaxy.tf/wijpeg-8uj17js2i3qkpu69b5ig9yyck/sherwood-residence-event-setup-theater-3-orig.jpg?width=860" alt="">
+    
+</picture>
+
+        </div>
+        
+        <div class="m-gallery--itemCaption">
+            <p>Click to enlarge</p>
+
+        </div>
+        
+    </div>
+
+</a>
+
+</div>
+
+
+
+    <div class="m-gallery--item">
+
+<a href="https://document-tc.galaxy.tf/wdjpg-8a5324s69e3x4xpbi1eogn3sb/meetings-events_cms-document.jpg" target="_blank" >
+
+    <div class="ratio-1-1 m-gallery--itemContent">
+        <div class="ratio-content m-gallery--itemImg">
+                <picture>
+    
+        <source media="(max-width: 767px)" srcset="https://image-tc.galaxy.tf/wijpeg-8a5324s69e3x4xpbi1eogn3sb/sherwood-residence-event-setup-ushape-5-orig.jpg?width=860">
+    
+    
+    
+    <img src="https://image-tc.galaxy.tf/wijpeg-8a5324s69e3x4xpbi1eogn3sb/sherwood-residence-event-setup-ushape-5-orig.jpg?width=860" alt="">
+    
+</picture>
+
+        </div>
+        
+        <div class="m-gallery--itemCaption">
+            <p>Click to enlarge</p>
+
+        </div>
+        
+    </div>
+
+</a>
+
+</div>
+
+
+        </div><!-- m-gallery--container -->
+    </div><!-- m-gallery -->
+</div><!-- .stripe-default-padding -->
+<div class="dialog js-dialog-lightbox" aria-hidden="true">
+  <div class="dialog-content--lightbox container">
+    <div class="js-slider-container container"></div>
+    <script type="text/template" class="js-template">
+      <div class="js-slider__wrapper">
+        <div class="js-slider-lightbox slider-lightbox" data-pagination="true" [%? it.options.download %]data-download="true"[%?%]>
+          [%~ it.images :item%]
+          <div class="slider-lightbox__slide [%? item.useLayoutWithCaptionsBelow %]with-captions-below[%?%]">
+            <div class="slider-lightbox__image-container">
+              [%? item.url && !item.caption && !item.useLayoutWithCaptionsBelow %]
+                <div class="slider-lightbox__captions icon-chain">
+                    <a href="[%= item.url %]"
+                        [%? item.urlTarget && item.urlTarget.length %] target="[%= item.urlTarget %]"[%?%]
+                        [%? item.ariaLabel && item.ariaLabel.length %] aria-label="[%= item.ariaLabel %]"[%?%]
+                        class="icon-chain-wrapper">
+                        <svg class="icon icon-chain-link"><use href="#icon-chain-link" style="color: [%= item.color %];"></use></svg>
+                    </a>
+                </div>
+              [%?%]
+              [%? item.isVideo === true %]
+                <div class="slider-lightbox__video-wrapper">
+                  [%= item.video %]
+                </div>
+              [%?? item.isVideo === false %]
+                <img crossorigin="anonymous" data-lazy="[%= item.src %]" alt="[%= item.alt %]" src="data:image/gif;base64,R0lGODlhAQABAIAAAP///wAAACH5BAEAAAAALAAAAAABAAEAAAICRAEAOw==">
+              [%?%]
+              [%? item.title || item.desc || item.caption%]
+                <div class="slider-lightbox__captions">
+                  [%? item.title %]<div class="slider-lightbox__captions-title">[%= item.title %]</div>[%?%]
+                  [%? item.desc %]<div class="slider-lightbox__captions-desc">[%= item.desc %]</div>[%?%]
+                  [%? item.caption %]<div class="m-gallery--itemCaption">[%= item.caption %]</div>[%?%]
+                </div>
+              [%?%]
+              <div class="slider-lightbox__slides-controls">
+                [%? it.options.download || (item.url && !item.caption) %]
+                  <div class="slider-lightbox__actions">
+                    [%? it.options.download %]
+                    <a class="download-link" href="[%= item.downloadLink %]" download>
+                      <svg class="icon icon-download-arrow" aria-hidden="1"><use href="#icon-download-arrow"></use></svg>
+                      <span class="download-link-text">Download</span>
+                    </a>
+                    [%?%]
+                    [%? item.url && !item.caption && item.useLayoutWithCaptionsBelow %]
+                    <a href="[%= item.url %]"
+                        [%? item.urlTarget && item.urlTarget.length %] target="[%= item.urlTarget %]"[%?%]
+                        [%? item.ariaLabel && item.ariaLabel.length %] aria-label="[%= item.ariaLabel %]"[%?%]
+                        class="icon-chain-wrapper">
+                        <svg class="icon icon-chain-link"><use href="#icon-chain-link" style="color: [%= item.color %];"></use></svg>
+                    </a>
+                    [%?%]
+                  </div>
+                [%?%]
+                <div class="js-slider__insert-grouped-actions"></div>
+              </div>
+            </div>
+          </div>
+          [%~%]
+        </div>
+      </div>
+    </script>
+  </div>
+</div>
+<style>
+            .id-b3fc30d992a35bbd7aa99fec003399c1{
+            padding-top: 40px;                    }
+            </style>
+<div class="id-b3fc30d992a35bbd7aa99fec003399c1 stripe-padding-default  cms-background" 
+     style=""
+>
+    <div class="container">
+        <div class="m-divider
+        "
+        style="
+                color: #FFFFFF;
+                            border-bottom-style:solid;
+            border-width:1px;
+        width:100%;">
+
+                </div>
+    </div>
+</div>
+
+
+<div
+    class="stripe-default-padding slider_block  id-e98e3e23fef7199ffeadc9e15f11d0fd "
+    style="background-color: #2F3B19;
+               padding-top: 0px;    padding-bottom: 0px;"
+>
+    <div class="">
+
+
+
+<style>
+    .id-e98e3e23fef7199ffeadc9e15f11d0fd .m-plain-text {
+        max-width: 1200px;
+        padding-left: 30px;
+        padding-right: 30px;
+        margin-left: auto;
+        margin-right: auto;
+    }
+
+    @media (max-width: 1199px) and (min-width: 768px) {
+        .id-e98e3e23fef7199ffeadc9e15f11d0fd .m-plain-text {
+            max-width: 970px;
+            padding-left: 21px;
+            padding-right: 21px;
+        }
+    }
+
+    @media (max-width: 767px) {
+        .id-e98e3e23fef7199ffeadc9e15f11d0fd .m-plain-text {
+            padding-left: 15px;
+            padding-right: 15px;
+        }
+    }
+</style>
+
+  
+
+        <div class="js-slider__wrapper slider-img-full cms-custom-color">
+            <div class="js-slider" data-pagination="true" data-autoplay="true">
+<div
+    class="stripe-default-padding id-ac56ac5fd61f538645f01b556a895ff0 slider-img-full__item"
+    style="               padding-top: 230px;    padding-bottom: 230px;"
+> 
+            <div class="slider-img-full__item__background-img">
+    <picture>
+                    <source media="(max-width: 767px)" srcset="https://image-tc.galaxy.tf/wijpeg-5c65ucnx3dl6dxaenroi3xw27/kal7212-hdr.jpg?rotate=0&crop=228%2C275%2C1494%2C903&width=1920">
+                                <img src="data:image/gif;base64,R0lGODlhAQABAIAAAP///wAAACH5BAEAAAAALAAAAAABAAEAAAICRAEAOw=="
+            data-lazy="https://image-tc.galaxy.tf/wijpeg-5c65ucnx3dl6dxaenroi3xw27/kal7212-hdr.jpg?rotate=0&crop=228%2C275%2C1494%2C903&width=1920" alt="">
+            </picture>
+</div>
+            <div class="m-plain-text slider_content"
+        data-text-alignment="default"
+        style="    ">
+        <div class="m-plain-text--stripe cms-content">
+                                    <div class="m-plain-text--content cms-item cms-html-var hidden-xs"></div>
+                                            </div>
+    </div>
+</div><div
+    class="stripe-default-padding id-da919af7c49ef36c1aff0f9363edf906 slider-img-full__item"
+    style="           "
+> 
+            <div class="slider-img-full__item__background-img">
+    <picture>
+                    <source media="(max-width: 767px)" srcset="https://image-tc.galaxy.tf/wijpeg-9z9f05corh2odh2xm8s18yozf/z5337567163592-0b5475e73fc3aa0e3d9ad789b82f1c08.jpg?width=1920">
+                                <img src="data:image/gif;base64,R0lGODlhAQABAIAAAP///wAAACH5BAEAAAAALAAAAAABAAEAAAICRAEAOw=="
+            data-lazy="https://image-tc.galaxy.tf/wijpeg-9z9f05corh2odh2xm8s18yozf/z5337567163592-0b5475e73fc3aa0e3d9ad789b82f1c08.jpg?width=1920" alt="">
+            </picture>
+</div>
+            <div class="m-plain-text slider_content"
+        data-text-alignment="default"
+        style="    ">
+        <div class="m-plain-text--stripe cms-content">
+                                    <div class="m-plain-text--content cms-item cms-html-var hidden-xs"></div>
+                                            </div>
+    </div>
+</div><div
+    class="stripe-default-padding id-dbe1299afbdb4fb03bfd4877223fd5af slider-img-full__item"
+    style="           "
+> 
+            <div class="slider-img-full__item__background-img">
+    <picture>
+                    <source media="(max-width: 767px)" srcset="https://image-tc.galaxy.tf/wijpeg-c5z267dg05ffab248wfcyekk/kal7209-hdr.jpg?rotate=0&crop=166%2C125%2C1681%2C1125&width=1920">
+                                <img src="data:image/gif;base64,R0lGODlhAQABAIAAAP///wAAACH5BAEAAAAALAAAAAABAAEAAAICRAEAOw=="
+            data-lazy="https://image-tc.galaxy.tf/wijpeg-c5z267dg05ffab248wfcyekk/kal7209-hdr.jpg?rotate=0&crop=166%2C125%2C1681%2C1125&width=1920" alt="">
+            </picture>
+</div>
+            <div class="m-plain-text slider_content"
+        data-text-alignment="default"
+        style="    ">
+        <div class="m-plain-text--stripe cms-content">
+                                    <div class="m-plain-text--content cms-item cms-html-var hidden-xs"></div>
+                                            </div>
+    </div>
+</div>        </div>
+        <div class="js-slider__insert-grouped-actions"></div>
+    </div>
+    </div>
+</div>
+
+
+<div class="stripe list-item   " style="
+
+
+    padding-top: 40px;
+    padding-bottom: 0px;
+
+">
+    <div class="container">
+        
+        <div class="id-fe40ee42342392e2d45bf9e5c3e84c50 row row-flex m-content-object--list column2   " 
+        style=" "
+        data-text-alignment="left"
+        data-equalize-parent='[".m-content-object--title",".m-content-object--content"]'>
+<div class="col-sm-4 m-content-object">
+
+<div class="m-content-object--infos" data-text-alignment-child>
+    
+    <h3 class="h3 m-content-object--title">
+        
+            <h5>Meetings Packages</h5>
+        
+    </h3>
+    
+    
+    <div class="m-content-object--content cms-html-var"><h3>We do meetings, you do business</h3>
+
+<p>The ideal location for training seminars, team building, board meetings, strategic planning sessions, sales and marketing presentations, or any important meeting where comfort and flexibility is essential.</p>
+
+<p>*All the packages below include the following standard benefits:</p>
+
+<ul>
+	<li>Meeting room set-up with one podium and one microphone</li>
+	<li>Mineral drinking water and mints</li>
+	<li>Pencil/pen and notepad</li>
+	<li>Flip chart, white board and marker pen</li>
+	<li>One LCD projector and screen</li>
+	<li>Reception table/hospitality table and standard flower arrangement</li>
+	<li>Minimum booking of 20 guests</li>
+</ul>
+</div>
+    
+        
+        
+    </div>
+</div><div class="col-sm-4 m-content-object">
+
+<div class="m-content-object--infos" data-text-alignment-child>
+    
+    <h3 class="h3 m-content-object--title">
+        
+            <h5>&nbsp;</h5>
+        
+    </h3>
+    
+    
+    <div class="m-content-object--content cms-html-var"><h3>ALL ++ PRICES ARE&nbsp; SUBJECT TO 5% SERVICE CHARGE AND 10% VAT</h3>
+
+<p>For booking information, please call:<br />
+Tel:&nbsp;+84 28 3866 8408 &ndash; Ext.: 6102<br />
+Mobile:&nbsp;+84 938 033 007&nbsp; (Ms.Tram)</p>
+</div>
+    
+        
+        
+    </div>
+</div>        </div>
+    </div>
+</div>
+
+
+<div class="stripe list-item   " style="
+
+
+    padding-top: 0px;
+    padding-bottom: px;
+
+">
+    <div class="container">
+        
+        <div class="id-d68ec4d706883c0bdeba06172e83d7cf row row-flex m-content-object--list column2   " 
+        style=" "
+        data-text-alignment="left"
+        data-equalize-parent='[".m-content-object--title",".m-content-object--content"]'>
+<div class="col-sm-4 m-content-object">
+
+
+  <div class="removable-cms-slider-content m-content-object--illu " style="">
+    <picture>
+    
+        <source media="(max-width: 767px)" srcset="https://image-tc.galaxy.tf/wijpeg-5c65ucnx3dl6dxaenroi3xw27/kal7212-hdr.jpg?width=560">
+    
+    
+    
+    <img src="https://image-tc.galaxy.tf/wijpeg-5c65ucnx3dl6dxaenroi3xw27/kal7212-hdr.jpg?width=560" alt="">
+    
+</picture>
+
+    
+  </div>
+
+
+<div class="m-content-object--infos" data-text-alignment-child>
+    
+    <h3 class="h3 m-content-object--title">
+        
+            HALF - DAY MEETING WITH COFFEE BREAK
+        
+    </h3>
+    
+    
+    <div class="m-content-object--content cms-html-var"><p>&nbsp;</p>
+
+<ul>
+	<li>One tea/coffee break (morning or afternoon) with selection of snacks.</li>
+	<li>One main meeting room for four hours.</li>
+	<li>Standard benefits*</li>
+</ul>
+</div>
+    
+        
+        
+    </div>
+</div><div class="col-sm-4 m-content-object">
+
+
+  <div class="removable-cms-slider-content m-content-object--illu " style="">
+    <picture>
+    
+        <source media="(max-width: 767px)" srcset="https://image-tc.galaxy.tf/wijpeg-2xsqlm7qhzuneyf555sitjdyf/kal7218-hdr.jpg?width=560">
+    
+    
+    
+    <img src="https://image-tc.galaxy.tf/wijpeg-2xsqlm7qhzuneyf555sitjdyf/kal7218-hdr.jpg?width=560" alt="">
+    
+</picture>
+
+    
+  </div>
+
+
+<div class="m-content-object--infos" data-text-alignment-child>
+    
+    <h3 class="h3 m-content-object--title">
+        
+            HALF - DAY MEETING WITH LUNCH + 1 COFFEE BREAK
+        
+    </h3>
+    
+    
+    <div class="m-content-object--content cms-html-var"><p>&nbsp;</p>
+
+<ul>
+	<li>One tea/coffee break (morning or afternoon) with selection of snacks</li>
+	<li>Choice of&nbsp; Set lunch at The Club Restaurant</li>
+	<li>One main meeting room for four hours.</li>
+	<li>Standard benefits*</li>
+</ul>
+</div>
+    
+        
+        
+    </div>
+</div><div class="col-sm-4 m-content-object">
+
+
+  <div class="removable-cms-slider-content m-content-object--illu " style="">
+    <picture>
+    
+        <source media="(max-width: 767px)" srcset="https://image-tc.galaxy.tf/wijpeg-8ftnr60q6dhuzvoknpr0mmxhl/dsc8181.jpg?width=560">
+    
+    
+    
+    <img src="https://image-tc.galaxy.tf/wijpeg-8ftnr60q6dhuzvoknpr0mmxhl/dsc8181.jpg?width=560" alt="">
+    
+</picture>
+
+    
+  </div>
+
+
+<div class="m-content-object--infos" data-text-alignment-child>
+    
+    <h3 class="h3 m-content-object--title">
+        
+            FULL - DAY MEETING WITH 2 COFFEE BREAKS (NO LUNCH)
+        
+    </h3>
+    
+    
+    <div class="m-content-object--content cms-html-var"><p>&nbsp;</p>
+
+<ul>
+	<li>Two tea/coffee breaks (morning and afternoon) with selection of snacks.</li>
+	<li>One main meeting room for eight hours.</li>
+	<li>Standard benefits*</li>
+</ul>
+</div>
+    
+        
+        
+    </div>
+</div><div class="col-sm-4 m-content-object">
+
+
+  <div class="removable-cms-slider-content m-content-object--illu " style="">
+    <picture>
+    
+        <source media="(max-width: 767px)" srcset="https://image-tc.galaxy.tf/wijpeg-cplx2zw7xxb4u7lyhdbj9oo9r/f71d34f1-3a66-4149-be1e-99d69cd511a6.jpg?width=560">
+    
+    
+    
+    <img src="https://image-tc.galaxy.tf/wijpeg-cplx2zw7xxb4u7lyhdbj9oo9r/f71d34f1-3a66-4149-be1e-99d69cd511a6.jpg?width=560" alt="">
+    
+</picture>
+
+    
+  </div>
+
+
+<div class="m-content-object--infos" data-text-alignment-child>
+    
+    <h3 class="h3 m-content-object--title">
+        
+            FULL - DAY MEETING WITH LUNCH + 2 COFFEE BREAKS
+        
+    </h3>
+    
+    
+    <div class="m-content-object--content cms-html-var"><p>&nbsp;</p>
+
+<ul>
+	<li>Two tea/coffee breaks (morning and afternoon) with selection of snacks</li>
+	<li>Choice of&nbsp; Set lunch at Cafe Central Pasteur&nbsp;Restaurant</li>
+	<li>One main meeting room for eight hours.</li>
+	<li>Standard benefits*</li>
+</ul>
+</div>
+    
+        
+        
+    </div>
+</div>        </div>
+    </div>
+</div>
+
+    </div>
+</div><!-- #main-content -->
+
+
+
+
+
+<div id="back-to-top" class="back-to-top__wrapper ">
+    <a class="back-to-top link-text" href="#top" data-page-height="1050" data-scroll-height="400">
+        <span>Back to top</span>
+        <div class="btn btn-ghost" aria-hidden="true" >
+            <svg  xmlns="http://www.w3.org/2000/svg" viewBox="0 0 13.125 18.666">
+                <title>Back to top</title>
+                <path d="M.2 6.095a.662.662 0 0 0 .931.941L5.9 2.265v15.741a.655.655 0 0 0 .658.659.663.663 0 0 0 .668-.659V2.265l4.761 4.77a.675.675 0 0 0 .941 0 .659.659 0 0 0 0-.941l-5.9-5.9a.648.648 0 0 0-.931 0z"/>
+            </svg>
+        </div>
+    </a>
+</div>
+<script>
+    window.footerConfigs = {
+        "footerLanguages": {
+  
+    languageCount: '4',
+    currentLanguage: 'English',
+    currentLanguageShort: 'en',
+    currentLanguageIcon: 'https://image-tc.galaxy.tf/wisvg-38ik1cqndysd7mdveqwcraqid/english.svg',
+    languages: [
+              {
+          url: '/vi/meetings-events',
+          local: 'vi',
+          full: 'Tiếng Việt',
+          short: 'vi',
+          icon: 'https://image-tc.galaxy.tf/wisvg-bnsorjrzfe8f6fdemirh2q2hg/ti-ng-vi-t.svg',
+        },
+              {
+          url: '/ja/meetings-events',
+          local: 'ja',
+          full: '日本語',
+          short: 'ja',
+          icon: 'https://image-tc.galaxy.tf/wisvg-1v9s84a19m6bq64qs58ca4eum/file.svg',
+        },
+              {
+          url: '/zh/meetings-events',
+          local: 'zh',
+          full: '中文 （简体）',
+          short: 'zh',
+          icon: 'https://image-tc.galaxy.tf/wisvg-7jrwnmhl9e8f21v26uqev6jfg/file.svg',
+        },
+          ]
+  
+}
+    }
+
+    if(!window.footerOneTextFields) {
+        window.footerOneTextFields = [];
+    }
+    window.footerOneTextFields['id-3d7feb79d8cd94a593311166305a25d9'] = {
+        hotelName: ``,
+        contact: `<figure class=\"table\" style=\"width:300x;\">\r\n<table border=\"0\" cellpadding=\"1\" cellspacing=\"1\">\r\n\t<tbody>\r\n\t\t<tr>\r\n\t\t\t<td><img alt=\"\" height=\"86\" src=\"https://image-tc.galaxy.tf/wipng-dlrk7u6vw21id2rdxeosx5mx4/file.png\" width=\"200\" \/><\/td>\r\n\t\t\t<td>\r\n\t\t\t<div class=\"TA_certificateOfExcellence\" id=\"TA_certificateOfExcellence51\">\r\n\t\t\t<p class=\"42fWfnC\"><a href=\"https:\/\/www.tripadvisor.com\/Hotel_Review-g293925-d1026679-Reviews-Sherwood_Residence-Ho_Chi_Minh_City.html\"><img alt=\"TripAdvisor\" class=\"widCOEImg\" id=\"CDSWIDCOELOGO\" src=\"https://image-tc.galaxy.tf/wipng-ahd5tvyekkubzzx6gfxc5aqry/file.png\" style=\"width: 120px; height: 150px;\" \/><\/a><\/p>\r\n\t\t\t<\/div>\r\n\t\t\t<script async src=https:\/\/www.jscache.com\/wejs?wtype=certificateOfExcellence&amp;uniq=51&amp;locationId=1026679&amp;lang=en_US&amp;year=2025&amp;display_version=2 data-loadtrk onload=\"this.loadtrk=true\"><\/script><\/td>\r\n\t\t<\/tr>\r\n\t<\/tbody>\r\n<\/table>\r\n<\/figure>\r\n\r\n<p><strong>SHERWOOD RESIDENCE<\/strong><br \/>\r\n127 Pasteur Street, Xuan Hoa Ward, Ho Chi Minh City (Saigon), Vietnam<br \/>\r\nPhone: <a href=\"tel:+84 28 3823 2288\">+84 28 3823 2288<\/a> | For corporate and long-term inquiries: <a href=\"tel:+84 902 969 002\">tel: +84 902 969 002&nbsp;<\/a><br \/>\r\n\u200bFax: +84 28 3823 2299 | Email: info@sherwoodresidence.com<\/p>\r\n\r\n<h3 style=\"line-height:20px;text-align:left;\">&nbsp;<\/h3>\r\n`,
+        copyright: `<p style=\"text-align: right; line-height:22px;\"><strong>CHI NH&Aacute;NH C&Ocirc;NG TY C\u1ed4 PH\u1ea6N T\u1eacP \u0110O&Agrave;N \u0110\u1ea6U T\u01af V\u1ea0N TH\u1ecaNH PH&Aacute;T &ndash; CAO \u1ed0C PASTEUR<\/strong><br \/>\r\nGi\u1ea5y CN\u0110KDN: 0305113833-003 &ndash; Ng&agrave;y c\u1ea5p: 17\/08\/2007 (Thay \u0111\u1ed5i l\u1ea7n th\u1ee9 5, ng&agrave;y 25\/02\/2021)<br \/>\r\nC\u01a1 quan c\u1ea5p: Ph&ograve;ng \u0110\u0103ng k&yacute; kinh doanh &ndash; S\u1edf k\u1ebf ho\u1ea1ch v&agrave; \u0110\u1ea7u t\u01b0 TP.HCM<br \/>\r\n\u0110\u1ecba ch\u1ec9 \u0111\u0103ng k&yacute; kinh doanh: 127 Pasteur, Ph\u01b0\u1eddng Xu&acirc;n H&ograve;a, Tp. HCM, Vi\u1ec7t Nam<\/p>\r\n\r\n<p style=\"line-height:20px;\"><img alt=\"\" src=\"https://image-tc.galaxy.tf/wipng-4h2bxcxk90npy92mqm23i72dg/file.png\" style=\"width: 106px; height: 40px; float: right;\" \/>&nbsp; &nbsp; &nbsp;&nbsp;<\/p>\r\n\r\n<p style=\"width:350px; float:right;\"><a class=\"weatherwidget-io\" data-basecolor=\"#2f3b19\" data-cloudfill=\"#303b6a\" data-highcolor=\"#bd8d38\" data-label_1=\"HO CHI MINH\" data-label_2=\"WEATHER\" data-lowcolor=\"#bd8d38\" data-mode=\"Current\" data-raincolor=\"#abce6d\" data-suncolor=\"#bd8d38\" data-theme=\"original\" href=\"https:\/\/forecast7.com\/en\/10d75106d68\/ho-chi-minh\/\">HO CHI MINH WEATHER<\/a><\/p>\r\n`
+    }
+
+    if(!window.footerOneLinks) {
+        window.footerOneLinks = {};
+    }
+    window.footerOneLinks['id-3d7feb79d8cd94a593311166305a25d9'] = {footerLinksList: [
+{
+    url: '/guest-reviews',
+    target: false,
+    text: `Guest Reviews`
+},
+{
+    url: '/awards',
+    target: false,
+    text: `Awards`
+},
+{
+    url: '/privacy',
+    target: false,
+    text: `Privacy Policy`
+},
+{
+    url: 'http://wmcvietnam.com/',
+    target: true,
+    text: `Careers`
+},
+{
+    url: '/blog',
+    target: false,
+    text: `Blog`
+},
+{
+    url: '/sitemap',
+    target: false,
+    text: `Sitemap`
+},]}
+
+    if(!window.footerOneNewsLetter) {
+        window.footerOneNewsLetter = [];
+    }
+    window.footerOneNewsLetter['id-3d7feb79d8cd94a593311166305a25d9'] = {
+        btnTitle: `Signup`,
+        placeholder: `Your email`
+    }
+
+    if(!window.footerOneCustomHtml) {
+        window.footerOneCustomHtml = [];
+    }
+    window.footerOneCustomHtml['id-3d7feb79d8cd94a593311166305a25d9'] = {
+        contentHtml: ''
+    }
+
+    if(!window.footerOneLocales) {
+        window.footerOneLocales = [];
+    }
+    window.footerOneLocales['id-3d7feb79d8cd94a593311166305a25d9'] = {
+        opensInANewTab: `opens in a new tab`,
+        addEmailToSub: `Add your email to subscribe`,
+        followUs: `Follow us`,
+        navigationLink: `Link`,
+        manageCookies: `Manage Cookies`
+    }
+</script>
+<footer class="m-footer-base_1 js-footer-one-app" id="footer-content" data-footer-name="ft1" v-cloak>
+    <footer-one-app
+        :configs="{
+            websiteType: 'hotel',
+            blockId: 'id-3d7feb79d8cd94a593311166305a25d9',
+            newsletter: {
+                enabled: true,
+                buttonOnly: false,
+                url: '/newsletter',
+                opensInNewTab: false,
+                style: 'Action'
+            },
+            logo: {
+                logoTop: '',
+                logoBottom: '',
+                customBackground: {
+                    enabled: false,
+                    backgroundColor: ''
+                },
+                additionalLanguages: {
+                    enabled: false,
+                    logoTop: '',
+                    logoBottom: '',
+                    backgroundColor: ''
+                }
+            },
+            hr: {
+                enabled: false,
+                width: '100',
+                devices: 'All Devices'
+            },
+            socialIcons: {
+                enabled: true,
+                label: false
+            },
+            languageSelectorEnabled: false,
+            widgetEnabled: false,
+            isSecurePrivacyEnabled: false,
+            manageCookies: true,
+            socialIconLinks: {iconStyles: {
+    iconStyle: '',
+    socialIconColor: ''
+},
+socialLinks: {
+    facebook: 'https://www.facebook.com/SherwoodResidence',
+    facebookTarget: true,
+    twitter: '',
+    twitterTarget: false,
+    tripAdvisor: 'https://www.tripadvisor.com/Hotel_Review-g293925-d1026679-Reviews-Sherwood_Residence-Ho_Chi_Minh_City.html',
+    tripAdvisorTarget: true,
+    instagram: 'https://www.instagram.com/sherwoodresidence.vn/',
+    instagramTarget: true,
+    youTube: '',
+    youTubeTarget: false,
+    pinterest: '',
+    pinterestTarget: false,
+    weChat: '',
+    weChatTarget: false,
+    linkedin: '',
+    linkedinTarget: false,
+    tiktok: '',
+    tiktokTarget: false,
+    xing: '',
+    xingTarget: false,
+    google: 'https://www.google.com/maps/place/Sherwood+Residence/@10.7827228,106.6905764,17z/data=!3m1!4b1!4m9!3m8!1s0x31752f31390b78fd:0x39c86827693b0b56!5m2!4m1!1i2!8m2!3d10.7827175!4d106.6931513!16s%2Fg%2F1wnbvhr3?entry=ttu',
+    googleTarget: true,
+    lineMessenger: '',
+    lineMessengerTarget: false,
+    whatsapp: '',
+    whatsappTarget: false,
+    weibo: '',
+    weiboTarget: false,
+    flickr: '',
+    flickrTarget: false,
+    foursquare: '',
+    foursquareTarget: false,
+    snapchat: '',
+    snapchatTarget: false
+},
+locales: {
+    opensInANewTab: 'opens in a new tab',
+}},
+            customSocialIconsList: {iconColor: '',
+customSocialIconsList: []}
+        }"
+    >
+    </footer-one-app>
+    
+</footer>
+<script type="text/javascript" id="lightbox_json_store">
+	var GalaxyPersonalization = { pageCampaigns : [],
+	allActiveCampaigns : [{"id":"d656726cad305f5d50b4019743630fb2d056df93","visits_type":""}]}
+</script>
+
+<script src="/frontend/galaxy-helpers/public/galaxy-helpers.js?v=l-2a99387e-a3cb-4292-9b80-cff0891d6baf"></script><!-- Generated by Galaxy-->
+<script type="text/template" id="sliderPrevArrow">
+    <button class="slick-prev" aria-label="Go to previous slideshow element" type="button"><svg aria-hidden="true" class="icon icon-arrow-left"><use href="#icon-arrow-left"></use></svg> <span class="sr-only">Previous</span></button>
+</script>
+<script type="text/template" id="sliderNextArrow">
+    <button class="slick-next" aria-label="Go to next slideshow element" type="button"><svg aria-hidden="true" class="icon icon-arrow-right"><use href="#icon-arrow-right"></svg><span class="sr-only">Next</span></button>
+</script>
+<script type="text/template" id="sliderPagination">
+    <div class="slick-custom-pagination"><span class="slick-current-slide"></span> / <span class="slick-total-slide"></span></div>
+</script>
+<script type="text/template" id="sliderPlayPause">
+    <button class="slick-play-pause" type="button">
+        <span class="slick-play-pause__pause"><svg aria-hidden="true" class="icon icon-pause"><use href="#icon-pause"></svg><span class="sr-only">Pause slideshow</span></span>
+        <span class="slick-play-pause__play"><svg aria-hidden="true" class="icon icon-play"><use href="#icon-play"></svg><span class="sr-only">Play slideshow</span></span>
+    </button>
+</script>
+<script type="text/template" id="sliderGroupedActions">
+    <div class="slider__actions slider__actions--flat">
+		<span class="sr-only">Slideshow control buttons</span>
+		<span class="sr-only">Clicking on the following links will update the content above</span>
+        <div class="slider__action js-slider-prev-container"></div>
+        <div class="slider__action js-slider-pagination-container"></div>
+        <div class="slider__action js-slider-next-container"></div>
+    </div>
+</script>
+<script type="text/template" id="sliderGroupedActionsAutoRotate">
+    <div class="slider__actions slider__actions--flat">
+		<span class="sr-only">Slideshow control buttons</span>
+		<span class="sr-only">Clicking on the following links will update the content above</span>
+        <div class="slider__action js-slider-pagination-container"></div>
+        <div class="slider__action js-slider-prev-container"></div>
+        <div class="slider__action js-slider-playpause-container"></div>
+        <div class="slider__action js-slider-next-container"></div>
+    </div>
+</script>
+<script type="text/template" id="templateReadMore">
+    <a class="l-read-more" href="#"  aria-label="Read more about Sherwood Residence" ><span>Read more</span><svg aria-hidden="true" class="icon icon-arrow-left"><use href="#icon-arrow-left"></use></svg></a>
+</script>
+<script type="text/template" id="templateReadLess">
+    <a class="l-read-less" href="#"  aria-label="Read less about Sherwood Residence"><span>Read less</span><svg aria-hidden="true" class="icon icon-arrow-left"><use href="#icon-arrow-left"></use></svg></a>
+</script>
+<script>
+var traductionBM = {
+    previousMonth: 'Previous Month',
+    nextMonth: 'Next Month',
+}
+</script>
+<script>
+var validationMessages = {
+    required: "This field is required.",
+    email: "Please enter a valid e-mail address.",
+    url: "Please enter a valid URL.",
+    date: "Please enter a valid date.",
+}
+</script>
+<script>
+  window.isHome = "0";
+
+  window.localeSlider = {
+  goToNextSlide: 'Go to next slide, slide {current} of {total}',
+  goToPrevSlide: 'Go to previous slide, slide {current} of {total}',
+  lastSlide: 'You are on the last slide',
+  firstSlide: 'You are on the first slide',
+  nowOnSlide: 'You are now on slide {current} of {total}',
+  videoPause: 'Slider is paused',
+  videoPlay: 'Slider is playing',
+  toggleFullScreen: 'Toggles gallery to full screen, {current} of {total}',
+  youAreOnFullScreen: 'You are on full image',
+  youCloseFullScreen: 'You closed the full image'
+  };
+</script>
+
+<script defer src="/integration/tc-theme/public/js/bundle.js?v50cb006596da81f655de58ed56dec883"></script>
+<div id="bm-calendars" class="bm-calendar-container bm___calendar-container"></div>
+<div class="dialog js-dialog-lightbox-vue" aria-hidden="true">
+  <div class="dialog-content--lightbox container">
+    <div class="js-slider-container container"></div>
+    <script type="text/template" class="js-template" id="js-template-lightbox">
+      <div class="js-slider__wrapper">
+        <div class="js-slider-lightbox slider-lightbox" data-pagination="true" [%? it.options.download %]data-download="true"[%?%]>
+          [%~ it.images :item%]
+          <div class="slider-lightbox__slide">
+            <div class="slider-lightbox__image-container">
+              [%? item.url && !item.caption%]
+                <div class="slider-lightbox__captions icon-chain">
+                    <a href="[%= item.url %]"
+                        [%? item.urlTarget && item.urlTarget.length %] target="[%= item.urlTarget %]"[%?%]
+                        [%? item.ariaLabel && item.ariaLabel.length %] aria-label="[%= item.ariaLabel %]"[%?%]
+                        class="icon-chain-wrapper">
+                        <svg class="icon icon-chain-link"><use href="#icon-chain-link" style="color: [%= item.color %];"></use></svg>
+                    </a>
+                </div>
+              [%?%]
+              [%? item.isVideo === true %]
+                <div class="slider-lightbox__video-wrapper">
+                  [%= item.video %]
+                </div>
+              [%?? item.isVideo === false %]
+                <img crossorigin="anonymous" data-lazy="[%= item.src %]" alt="[%= item.alt %]" src="data:image/gif;base64,R0lGODlhAQABAIAAAP///wAAACH5BAEAAAAALAAAAAABAAEAAAICRAEAOw==">
+                [%? item.title || item.desc || item.caption%]
+                <div class="slider-lightbox__captions">
+                  [%? item.title %]<div class="slider-lightbox__captions-title">[%= item.title %]</div>[%?%]
+                  [%? item.desc %]<div class="slider-lightbox__captions-desc">[%= item.desc %]</div>[%?%]
+                  [%? item.caption %]<div class="m-gallery--itemCaption">[%= item.caption %]</div>[%?%]
+                </div>
+                [%?%]
+              [%?%]
+              [%? it.options.download %]
+                <div class="slider-lightbox__actions">
+                  <a class="download-link" href="[%= item.downloadLink %]" download>
+                    <svg class="icon icon-download-arrow" aria-hidden="1"><use href="#icon-download-arrow"></use></svg>
+                    Download
+                  </a>
+                </div>
+              [%?%]
+            </div>
+          </div>
+          [%~%]
+        </div>
+        <div class="slider-lightbox__slides-controls clearfix">
+          <div class="pull-right">
+            <div class="js-slider__insert-grouped-actions"></div>
+          </div>
+        </div>
+      </div>
+    </script>
+  </div>
+</div>
+<div id="generalAnnoucement" aria-atomic="true" aria-live="assertive" class="sr-only"></div>
+<div id="aria-announcer" class="sr-only" aria-live="polite" role="status" aria-atomic="true"></div>
+<script>
+  window.locale ={
+    moreMenuClosed : 'More menu closed',
+    moreMenuOpened :'More menu opened',
+    bookingMaskClosed: 'Booking mask closed',
+    bookingMaskOpened: 'Booking mask Opened'
+  }
+</script>
+<div id="tooltips-wrapper"></div>
+
+<style>
+.m-footer-base_1--topWrap1 .list-inline{font-size:14px; letter-spacing:1px;}.m-footer-base_1--topForm button{font-size:12px;}
+</style><script type="text/javascript"  src="/-Bsq-P/HB/MR/aLAR/U_c8Mxa5V-/DrpfJrXccDkffhOa/SAsPOw/Q1tLBVk/BBgEB"></script></body></html>
