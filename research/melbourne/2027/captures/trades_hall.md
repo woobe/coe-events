@@ -1,0 +1,1 @@
+{"data":null,"path":"url","code":422,"name":"DownstreamServiceFailureError","status":42205,"message":"Failed to resolve domain 'www.tradeshall.com.au' (EAI_AGAIN)","readableMessage":"DownstreamServiceFailureError: Failed to resolve domain 'www.tradeshall.com.au' (EAI_AGAIN)"}
