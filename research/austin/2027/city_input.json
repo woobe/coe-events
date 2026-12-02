@@ -1,0 +1,37 @@
+{
+ "city_slug": "austin-tx-us",
+ "city_name": "Austin",
+ "country": "United States",
+ "state": "Texas",
+ "target_date": null,
+ "date_window": "2027-01-01 to 2027-12-31",
+ "target_attendance": 50,
+ "currency": "USD",
+ "currency_assumptions": [
+  "Every venue price is researched and stored in US dollars; no foreign-exchange conversion is used, and fx_evidence_2026-12-02.md records that fact.",
+  "Austin venue pages quote prices before tax and before service, staffing, security and cleaning unless the page says otherwise. The recorded local amount is the printed figure exactly as published; no Texas sales tax or Austin venue tax is added or removed, and a final-quote question is attached wherever a page is silent.",
+  "Where a venue prints an hourly rate the record is estimated_from_rate at the printed rate x 8 hours for the 09:00-17:00 fallback window, with the multiplication stated in rate_estimate_note. Where a venue prints a four-hour block, a day rate or a full-day price, that printed figure is stored unchanged with its cost_rate_unit; no block price is silently multiplied into an eight-hour total.",
+  "Scoring uses the 8-hour fallback window (09:00-17:00), the bundle contract that accepts only 8 or 9 hours. The scorer's --event-date is the research access date 2026-12-02 because no 2027 date is selected: the freshness weight measures evidence age at research time. No 2027 date is selected, ranked or recommended."
+ ],
+ "workflow_phase": "venue",
+ "budget_usd": 5000.0,
+ "research_completed_on": "2026-12-02",
+ "holiday_and_school_context_note": "Only the US (federal public), US-TX (Texas public) and US-TX:austinisd (Austin Independent School District) rows in the plan-event holiday registry edition 3778bbbb are used for date context; no US, Texas or Austin ISD date is stated in this package from any other source. US and US-TX each cover 2027-01-01..2028-01-07 in one coverage row. The US-TX lane distinguishes state-office closures (1 January, 18 January, 15 February, 31 May, 6 September, 11 November, 25 November and 25 December), a legal holiday that falls on Sunday and is not moved (4 July), skeleton-crew state holidays (19 January Confederate Heroes Day, 2 March Texas Independence Day, 21 April San Jacinto Day, 27 August LBJ Day), optional holidays (Good Friday 26 March, Rosh Hashanah 2-3 October, Yom Kippur 11 October, Cesar Chavez Day 31 March with agencies open) and named-only or non-legal dates (Emancipation Day 19 June falls on a Saturday and is not observed; Christmas Eve 24 December and the day after Christmas 26 December are agency closures but not legal holidays). The Austin ISD lane covers 2027-01-01..2027-05-27 and 2027-08-12..2028-01-07; the summer span 2027-05-28..2027-08-11 is a derived complement flagged needs_human_verify in the registry. No weekday is selected, ranked or recommended.",
+ "open_questions": [
+  "No date is selected, ranked or recommended in this run. The whole 2027 calendar year was swept and the venue set is date-independent; every venue carries its own 2027 availability question.",
+  "22 rooms from 15 operator organisations were assessed: 11 publish a printed price or rate and 11 publish none. The priced set runs from USD 400 (MACC Black Box Theater, eight hours at USD 50/hour; Central Library Demonstration Area, two-hour block) to USD 2,600 (Central Library Special Event Center, four-hour block). No recorded amount exceeds the USD 5,000 soft budget, but several stored amounts are block prices, not eight-hour totals, and the additional-hour rates are recorded in the questions.",
+  "The 09:00 start is the binding constraint. Nine rooms print a window that runs past 21:00 — the library's three rooms (page prints 6 AM to midnight with events ending by 23:00), the MACC's four (10:00-22:00) and the AARC's two (page prints to midnight, stored closing_time null, status unknown) — but the MACC facility opens at 10:00, so the 09:00 hour is not covered there. One room supports only a 17:00 finish (Bullock Austin Room, daytime); Thinkery cannot support a 09:00 start at all because private rentals begin no earlier than 18:00; 13 rooms print no hire window and are graded unknown.",
+  "Transit is the weakest field: 0 of 22 captured venue pages name a rail or bus stop. Every record carries an explicit per-record unknown in evidence.transit; no stop is inferred from an address.",
+  "Alcohol is a route on 1 of 22 records (800 Congress: the venue runs all bar service with TABC-certified staff and forbids client-supplied alcohol) and unknown on 21. No other venue page publishes a room-level alcohol permission, and the Texas Alcoholic Beverage Commission licence pages were not captured, so no TABC fee or filing window is cited.",
+  "Food delivery is unanswered on all 22 records. Catering is answered on 2 (800 Congress outside_allowed, Distribution Hall outside_allowed) and unknown on 20.",
+  "Screen is confirmed on 13 rooms and Wi-Fi on 4; recording is confirmed nowhere and judged likely_good only at the Long Center Rollins Studio Theatre, whose page describes a recording-studio fit-out.",
+  "The community map is uneven: 6 active in-person groups, 4 intermittent and 2 dormant; all 12 carry a stored public contact route. AI Tinkerers Austin is the only group with an organiser-dated 2027 event (Thursday, 7 January 2027, 18:00-19:30).",
+  "Six organiser-dated 2027 rows are recorded: one related (AI Tinkerers Austin) and five major_other logistics rows (SXSW EDU 13-16 March, SXSW 15-21 March, ATX TV Festival 3-6 June, Austin Film Festival 14-21 October and Formula 1 USGP 22-24 October). SXSW takes over downtown for the week; the Austin Convention Center is closed for construction, so SXSW's venue cluster is unresolved.",
+  "ACL Fest 2027 and Fantastic Fest 2027 print no 2027 date on their captured operator pages (both captured 2026-12-02 and still headed with the 2026 editions), so 2027 is unknown; the Austin Marathon 2027 page returned no content on capture. All three are declared gaps, not rows.",
+  "Three closed venues are kept and separated in venues.closed.json: Vuka Bouldin Creek and Vuka North Loop (the operator's 2026 closure letter) and the Austin Convention Center (closed for construction, completion expected in 2028). None is scored."
+ ],
+ "recommendation": {
+  "selected_venue": null,
+  "rationale": "Run A evidence package only. No venue is selected and no date is proposed; the reader decides both from the evidence. The scorer's tiers are recorded in venues.shortlist.json at the 8-hour fallback window (0 eligible / 19 shortlist_ready / 3 lead)."
+ }
+}
