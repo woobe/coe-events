@@ -1,0 +1,2618 @@
+<!-- FlatFy Theme - Andrea Galanti /-->
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#1e3c72">
+    <meta name="description" content="Sydney AI Meetup — monthly seminars and annual symposia for the greater Sydney AI research and engineering community.">
+    <meta name="author" content="Sydney AI Meetup">
+
+    <title>Sydney AI Meetup</title>
+
+    <!-- Open Graph / social preview -->
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Sydney AI Meetup">
+    <meta property="og:description" content="Monthly seminars and annual symposia for the greater Sydney AI research and engineering community.">
+    <meta property="og:url" content="https://sydneyaimeetup.org/">
+    <meta property="og:image" content="https://sydneyaimeetup.org/img/preview.png">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Sydney AI Meetup">
+    <meta name="twitter:description" content="Monthly seminars and annual symposia for the greater Sydney AI research and engineering community.">
+    <meta name="twitter:image" content="https://sydneyaimeetup.org/img/preview.png">
+
+    <!-- Bootstrap core CSS -->
+    <link href="css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- Google Web Fonts -->
+    <link href="font-awesome/css/font-awesome.min.css" rel="stylesheet">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+
+    <!-- Custom CSS-->
+    <link href="css/general.css" rel="stylesheet">
+
+    <!-- Owl-Carousel -->
+    <link href="css/custom.css" rel="stylesheet">
+    <link href="css/owl.carousel.css" rel="stylesheet">
+    <link href="css/owl.theme.css" rel="stylesheet">
+    <link href="css/style.css" rel="stylesheet">
+    <link href="css/animate.css" rel="stylesheet">
+
+    <!-- Magnific Popup core CSS file -->
+    <link rel="stylesheet" href="css/magnific-popup.css">
+
+    <style>
+        /* Committee section */
+        #commitee { background-color: #f5f7fa; }
+        #commitee .section-heading { text-align: center; margin-bottom: 32px; font-size: 32px; }
+        .committee-row {
+            display: block;
+            margin-bottom: 0;
+        }
+        .committee-card {
+            display: flex;
+            align-items: baseline;
+            gap: 14px;
+            flex: none;
+            background: #fff;
+            border: 1px solid #e3e7ee;
+            border-radius: 6px;
+            padding: 6px 14px;
+            margin-bottom: 5px;
+            text-decoration: none !important;
+            color: inherit !important;
+            transition: background-color 0.12s ease, border-color 0.12s ease;
+        }
+        .committee-card:hover {
+            background: #f8faff !important;
+            border-color: #c9d3e0;
+        }
+        .committee-role {
+            flex: 0 0 140px;
+            font-size: 10px;
+            text-transform: uppercase;
+            letter-spacing: 1.2px;
+            color: #2a5298;
+            font-weight: 700;
+            line-height: 1.4;
+        }
+        .committee-name {
+            font-family: 'Space Grotesk', 'Inter', sans-serif;
+            font-size: 14px;
+            font-weight: 700;
+            color: #1a1a1a;
+            line-height: 1.4;
+        }
+        .committee-affil {
+            font-size: 12px;
+            color: #8a93a3;
+            line-height: 1.4;
+            margin-left: 4px;
+        }
+        .committee-affil::before {
+            content: "·";
+            color: #c9d3e0;
+            margin-right: 8px;
+            font-weight: 700;
+        }
+        @media (max-width: 600px) {
+            .committee-card { flex-wrap: wrap; padding: 8px 12px; }
+            .committee-role { flex: 0 0 100%; margin-bottom: 2px; }
+        }
+
+        /* === Typography (item 7) === */
+        body, p, td, li, a, .navbar-default {
+            font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+            font-size: 16px;
+            line-height: 1.6;
+            -webkit-font-smoothing: antialiased;
+            -moz-osx-font-smoothing: grayscale;
+        }
+        h1, h2, h3, h4, h5, h6, .section-heading, .h1_home, .h3_home, .navbar-brand {
+            font-family: 'Space Grotesk', 'Inter', sans-serif;
+            font-weight: 700;
+            letter-spacing: -0.02em;
+        }
+        /* Modern section headings (Flagship Events, Past Events, Upcoming Events, …) */
+        h3.section-heading {
+            font-size: 40px !important;
+            font-weight: 700;
+            letter-spacing: -0.035em;
+            line-height: 1.1;
+            color: #0f1a30;
+            margin: 0 0 28px 0;
+            position: relative;
+        }
+        /* Centered section headings */
+        #invited h3.section-heading,
+        #commitee h3.section-heading { text-align: center; }
+
+        /* === Intro / scope block === */
+        .intro-block {
+            max-width: 880px;
+            margin: 0 auto;
+            text-align: center;
+            padding: 44px 56px 40px 56px;
+            background: linear-gradient(135deg, #ffffff 0%, #f5f9ff 50%, #eef3fb 100%);
+            border: 1px solid rgba(42, 82, 152, 0.08);
+            border-radius: 18px;
+            box-shadow:
+                0 1px 2px rgba(15, 30, 60, 0.04),
+                0 8px 24px rgba(42, 82, 152, 0.08),
+                0 24px 60px rgba(42, 82, 152, 0.06);
+            position: relative;
+        }
+        .intro-block::before {
+            content: "";
+            position: absolute;
+            inset: -1px;
+            border-radius: 18px;
+            background: linear-gradient(135deg, rgba(42, 82, 152, 0.25), rgba(30, 60, 114, 0));
+            z-index: -1;
+            filter: blur(20px);
+            opacity: 0.5;
+        }
+        @media (max-width: 600px) {
+            .intro-block { padding: 28px 22px; border-radius: 14px; }
+        }
+        .intro-lead {
+            font-family: 'Inter', -apple-system, sans-serif;
+            font-size: 19px;
+            line-height: 1.7;
+            color: #2c3344;
+            margin: 0 0 28px 0;
+            letter-spacing: -0.005em;
+        }
+        .intro-lead strong {
+            color: #0f1a30;
+            font-weight: 700;
+            background: linear-gradient(135deg, #2a5298, #1e3c72);
+            -webkit-background-clip: text;
+            background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+        .intro-lead + .intro-lead { margin-top: -8px; }
+        .intro-link {
+            color: #2a5298 !important;
+            font-weight: 600;
+            text-decoration: none !important;
+            background-image: linear-gradient(transparent calc(100% - 2px), rgba(42, 82, 152, 0.35) 2px);
+            background-repeat: no-repeat;
+            background-size: 100% 100%;
+            transition: background-size 0.25s ease, color 0.15s ease, background-image 0.25s ease;
+            padding: 0 2px;
+            border-radius: 3px;
+        }
+        .intro-link:hover,
+        .intro-link:focus {
+            color: #1e3c72 !important;
+            background-image: linear-gradient(transparent calc(100% - 2px), rgba(42, 82, 152, 1) 2px);
+            text-decoration: none !important;
+        }
+        .intro-cta {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            background: linear-gradient(135deg, #2a5298 0%, #1e3c72 100%);
+            color: #fff !important;
+            padding: 11px 24px;
+            border-radius: 30px;
+            font-weight: 600;
+            text-decoration: none !important;
+            font-size: 14px;
+            letter-spacing: 0.01em;
+            box-shadow: 0 4px 14px rgba(42, 82, 152, 0.28);
+            transition: transform 0.15s ease, box-shadow 0.15s ease;
+        }
+        .intro-cta:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 8px 22px rgba(42, 82, 152, 0.4);
+            color: #fff !important;
+            text-decoration: none !important;
+        }
+        @media (max-width: 600px) {
+            .intro-lead { font-size: 16px; line-height: 1.65; }
+        }
+
+        /* === Hero (top banner) === */
+        .hero {
+            position: relative;
+            overflow: hidden;
+            background: #f5f8ff;
+            padding: 90px 0 100px 0;
+            color: #0f1a30;
+        }
+        .hero-bg {
+            position: absolute;
+            inset: 0;
+            background:
+                radial-gradient(circle at 18% 22%, rgba(42, 82, 152, 0.18) 0%, transparent 45%),
+                radial-gradient(circle at 82% 12%, rgba(106, 17, 203, 0.14) 0%, transparent 50%),
+                radial-gradient(circle at 76% 88%, rgba(30, 60, 114, 0.12) 0%, transparent 55%),
+                radial-gradient(circle at 8% 90%, rgba(26, 188, 156, 0.10) 0%, transparent 45%),
+                linear-gradient(180deg, #f5f8ff 0%, #ecf1fb 100%);
+            pointer-events: none;
+        }
+        .hero-bg::after {
+            content: "";
+            position: absolute;
+            inset: 0;
+            background-image:
+                radial-gradient(circle at 1px 1px, rgba(15, 30, 60, 0.07) 1px, transparent 1px);
+            background-size: 28px 28px;
+            mask-image: radial-gradient(ellipse at 50% 30%, black 30%, transparent 75%);
+            -webkit-mask-image: radial-gradient(ellipse at 50% 30%, black 30%, transparent 75%);
+            opacity: 0.55;
+        }
+        .hero-inner {
+            position: relative;
+            display: grid;
+            grid-template-columns: 1.05fr 1fr;
+            gap: 56px;
+            align-items: center;
+            max-width: 1170px;
+            margin: 0 auto;
+            padding: 0 20px;
+            box-sizing: border-box;
+        }
+        .hero-left { max-width: 560px; }
+        .hero-eyebrow {
+            display: inline-flex;
+            align-items: center;
+            gap: 10px;
+            font-family: 'Space Grotesk', 'Inter', sans-serif;
+            font-size: 18px;
+            font-weight: 700;
+            letter-spacing: -0.02em;
+            text-transform: none;
+            color: #0f1a30;
+            background: transparent;
+            padding: 0;
+            border-radius: 0;
+            margin-bottom: 8px;
+        }
+        .hero-eyebrow::before {
+            content: "";
+            display: inline-block;
+            width: 12px;
+            height: 12px;
+            background: linear-gradient(135deg, #2a5298 0%, #6a11cb 100%);
+            transform: rotate(45deg);
+            border-radius: 3px;
+            box-shadow: 0 3px 10px rgba(106, 17, 203, 0.28);
+            flex-shrink: 0;
+            margin-right: 2px;
+        }
+        .hero-title {
+            font-family: 'Space Grotesk', 'Inter', sans-serif !important;
+            font-size: 42px !important;
+            font-weight: 700 !important;
+            line-height: 1.1 !important;
+            letter-spacing: -0.035em !important;
+            color: #0f1a30 !important;
+            margin: 0 0 22px 0 !important;
+            text-shadow: none !important;
+        }
+        .hero-title .nowrap { white-space: nowrap; }
+        .hero-subtitle {
+            font-family: ui-monospace, 'JetBrains Mono', 'SF Mono', SFMono-Regular, Menlo, Consolas, 'Liberation Mono', 'Courier New', monospace;
+            font-size: 15px;
+            font-weight: 500;
+            letter-spacing: 2px;
+            text-transform: lowercase;
+            color: #3a4458;
+            margin: 0 0 26px 0;
+        }
+        .hero-bullets {
+            list-style: none !important;
+            padding: 0 !important;
+            margin: 0 0 32px 0;
+            display: flex;
+            flex-direction: column;
+            gap: 8px;
+        }
+        .hero-bullets li {
+            list-style: none !important;
+            display: inline-flex;
+            align-items: center;
+            width: fit-content;
+            gap: 8px;
+            padding: 6px 14px 6px 12px;
+            background: rgba(255, 255, 255, 0.88);
+            backdrop-filter: saturate(160%) blur(8px);
+            -webkit-backdrop-filter: saturate(160%) blur(8px);
+            border: 1px solid rgba(42, 82, 152, 0.12);
+            border-radius: 30px;
+            font-size: 14px;
+            font-weight: 500;
+            color: #0f1a30;
+            line-height: 1.35;
+            box-shadow: 0 1px 4px rgba(15, 30, 60, 0.06);
+        }
+        .hero-bullets li::marker { content: "" !important; }
+        .hero-bullets li::before {
+            content: "";
+            flex-shrink: 0;
+            width: 8px;
+            height: 8px;
+            border-radius: 50%;
+            background: linear-gradient(135deg, #2a5298, #6a11cb);
+            box-shadow: 0 1px 3px rgba(42, 82, 152, 0.3);
+        }
+        .hero-cta-row { display: flex; gap: 12px; flex-wrap: wrap; }
+        .hero-cta {
+            display: inline-flex;
+            align-items: center;
+            padding: 12px 24px;
+            border-radius: 30px;
+            font-family: 'Inter', sans-serif;
+            font-weight: 600;
+            font-size: 14px;
+            text-decoration: none !important;
+            transition: transform 0.15s ease, box-shadow 0.15s ease, background-color 0.15s ease;
+        }
+        .hero-cta-primary {
+            background: linear-gradient(135deg, #2a5298 0%, #1e3c72 100%);
+            color: #fff !important;
+            box-shadow: 0 6px 18px rgba(42, 82, 152, 0.32);
+        }
+        .hero-cta-primary:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 10px 24px rgba(42, 82, 152, 0.42);
+            color: #fff !important;
+        }
+        .hero-cta-secondary {
+            background: rgba(255, 255, 255, 0.7);
+            color: #2a5298 !important;
+            border: 1px solid rgba(42, 82, 152, 0.25);
+        }
+        .hero-cta-secondary:hover {
+            background: #fff;
+            border-color: rgba(42, 82, 152, 0.5);
+            transform: translateY(-2px);
+            color: #1e3c72 !important;
+        }
+        /* Right side: Next Event card on top of a spreading image background */
+        .hero-right {
+            position: relative;
+            display: flex;
+            justify-content: flex-end;
+            align-items: center;
+            margin-top: 40px;
+            min-height: 360px;
+        }
+        .hero-image-bg {
+            position: absolute;
+            top: -100px;
+            bottom: -100px;
+            left: -350px;
+            right: 30px;
+            z-index: 0;
+            overflow: hidden;
+            -webkit-mask-image:
+                linear-gradient(to right, transparent 0%, rgba(0,0,0,0.25) 8%, rgba(0,0,0,0.75) 22%, black 38%, black 62%, rgba(0,0,0,0.75) 78%, rgba(0,0,0,0.25) 92%, transparent 100%),
+                radial-gradient(circle at 65% center, black 55%, rgba(0,0,0,0.85) 78%, rgba(0,0,0,0.55) 92%, rgba(0,0,0,0.2) 105%);
+            mask-image:
+                linear-gradient(to right, transparent 0%, rgba(0,0,0,0.25) 8%, rgba(0,0,0,0.75) 22%, black 38%, black 62%, rgba(0,0,0,0.75) 78%, rgba(0,0,0,0.25) 92%, transparent 100%),
+                radial-gradient(circle at 65% center, black 55%, rgba(0,0,0,0.85) 78%, rgba(0,0,0,0.55) 92%, rgba(0,0,0,0.2) 105%);
+            -webkit-mask-composite: source-in;
+            mask-composite: intersect;
+            pointer-events: none;
+        }
+        .hero-image-bg img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transform: scale(1.2);
+            opacity: 0.85;
+        }
+        a.hero-event-card { position: relative; z-index: 1; }
+        a.hero-event-card {
+            display: block;
+            width: 100%;
+            max-width: 440px;
+            padding: 32px 30px;
+            background: rgba(255, 255, 255, 0.75);
+            backdrop-filter: saturate(160%) blur(10px);
+            -webkit-backdrop-filter: saturate(160%) blur(10px);
+            border: 1px solid rgba(255, 255, 255, 0.9);
+            border-radius: 18px;
+            box-shadow:
+                0 1px 2px rgba(15, 30, 60, 0.04),
+                0 14px 40px rgba(42, 82, 152, 0.16);
+            text-decoration: none !important;
+            color: inherit !important;
+            transition: transform 0.18s ease, box-shadow 0.18s ease;
+            position: relative;
+        }
+        a.hero-event-card::before {
+            content: "";
+            position: absolute;
+            inset: -1px;
+            border-radius: 18px;
+            background: linear-gradient(135deg, rgba(42, 82, 152, 0.35), rgba(106, 17, 203, 0.15));
+            z-index: -1;
+            filter: blur(24px);
+            opacity: 0.6;
+        }
+        a.hero-event-card:hover {
+            transform: translateY(-3px);
+            box-shadow:
+                0 1px 2px rgba(15, 30, 60, 0.04),
+                0 18px 50px rgba(42, 82, 152, 0.22);
+        }
+        .hero-event-kicker {
+            display: inline-block;
+            font-size: 10px;
+            font-weight: 700;
+            letter-spacing: 2px;
+            text-transform: uppercase;
+            color: #fff;
+            background: linear-gradient(135deg, #2a5298, #1e3c72);
+            padding: 4px 12px;
+            border-radius: 20px;
+            margin-bottom: 14px;
+        }
+        .hero-event-date {
+            font-size: 13px;
+            color: #6a7384;
+            font-weight: 500;
+            margin-bottom: 10px;
+        }
+        .hero-event-title {
+            font-family: 'Space Grotesk', sans-serif;
+            font-size: 24px;
+            font-weight: 700;
+            color: #0f1a30;
+            line-height: 1.2;
+            margin: 0 0 12px 0;
+            letter-spacing: -0.02em;
+        }
+        .hero-event-speakers {
+            font-size: 14px;
+            color: #424c5b;
+            margin-bottom: 20px;
+            line-height: 1.5;
+        }
+        .hero-event-cta {
+            display: inline-flex;
+            align-items: center;
+            color: #2a5298 !important;
+            font-weight: 700;
+            font-size: 14px;
+        }
+        @media (max-width: 900px) {
+            .hero { padding: 60px 0 70px 0; }
+            .hero-inner {
+                padding-left: 24px !important;
+                padding-right: 48px !important;
+                margin-left: auto !important;
+                margin-right: auto !important;
+                width: 100% !important;
+                box-sizing: border-box;
+                grid-template-columns: 1fr;
+                gap: 36px;
+            }
+            .hero-title { font-size: 38px !important; }
+            .hero-right { justify-content: stretch; margin-top: 0; }
+            a.hero-event-card { max-width: none; }
+            .hero-left {
+                max-width: none;
+                width: 100%;
+                margin: 0 auto !important;
+                padding: 0 !important;
+                display: flex !important;
+                flex-direction: column;
+                align-items: center !important;
+                text-align: center;
+            }
+            .hero-eyebrow { justify-content: center; margin-left: 0 !important; padding-left: 0 !important; }
+            .hero-title { padding-left: 0 !important; margin-left: 0 !important; }
+            .hero-subtitle { padding-left: 0 !important; margin-left: 0 !important; }
+            .hero-bullets { align-items: center; margin-left: 0 !important; padding-left: 0 !important; }
+            .hero-cta-row { justify-content: center; margin-left: 0 !important; padding-left: 0 !important; }
+            /* Contain image to the right column so it doesn't bleed into buttons */
+            .hero-image-bg {
+                top: -20px;
+                bottom: -20px;
+                left: -20px;
+                right: 0px;
+                -webkit-mask-image:
+                    linear-gradient(to right, transparent 0%, rgba(0,0,0,0.4) 6%, black 22%, black 78%, rgba(0,0,0,0.4) 94%, transparent 100%),
+                    radial-gradient(circle at center, black 55%, rgba(0,0,0,0.85) 78%, rgba(0,0,0,0.55) 92%, rgba(0,0,0,0.2) 105%);
+                mask-image:
+                    linear-gradient(to right, transparent 0%, rgba(0,0,0,0.4) 6%, black 22%, black 78%, rgba(0,0,0,0.4) 94%, transparent 100%),
+                    radial-gradient(circle at center, black 55%, rgba(0,0,0,0.85) 78%, rgba(0,0,0,0.55) 92%, rgba(0,0,0,0.2) 105%);
+            }
+            .hero-image-bg img { transform: scale(1.0); }
+            .archive-hero .hero-image-bg {
+                top: -20px;
+                bottom: -20px;
+                left: -20px;
+                right: 0px;
+            }
+            .archive-hero .hero-image-bg img { transform: scale(1.0); }
+        }
+        @media (max-width: 600px) {
+            .hero-title { font-size: 30px !important; }
+            .hero-event-title { font-size: 20px; }
+            .hero-image-bg {
+                top: 0;
+                bottom: 0;
+                left: 0;
+                right: 0;
+            }
+        }
+        @media (max-width: 420px) {
+            .hero-title { font-size: 30px !important; letter-spacing: -0.04em !important; }
+            .hero-inner {
+                padding-left: 20px !important;
+                padding-right: 24px !important;
+            }
+        }
+        /* Disable legacy intro-header styles in case any references remain */
+        .intro-header { display: none !important; }
+
+        /* === Modern navbar === */
+        nav.navbar-default {
+            position: fixed;
+            top: 0;
+            left: 0;
+            right: 0;
+            z-index: 1000;
+            background: rgba(255, 255, 255, 0.92);
+            -webkit-backdrop-filter: saturate(180%) blur(14px);
+            backdrop-filter: saturate(180%) blur(14px);
+            border: none;
+            border-bottom: 1px solid rgba(15, 30, 60, 0.08);
+            border-radius: 0;
+            min-height: 64px;
+            margin: 0;
+            box-shadow: 0 1px 12px rgba(15, 30, 60, 0.04);
+        }
+        body { padding-top: 64px; }
+        :target { scroll-margin-top: 80px; }
+        .navbar-default .navbar-brand {
+            color: #0f1a30 !important;
+            font-family: 'Space Grotesk', 'Inter', sans-serif !important;
+            font-weight: 700 !important;
+            font-size: 20px !important;
+            letter-spacing: -0.02em !important;
+            padding: 25px 15px 15px 15px;
+            display: flex;
+            align-items: center;
+            line-height: 1;
+            height: auto;
+        }
+        .navbar-default .navbar-brand::before {
+            content: "";
+            display: inline-block;
+            width: 10px;
+            height: 10px;
+            border-radius: 50%;
+            background: linear-gradient(135deg, #2a5298 0%, #1e3c72 100%);
+            margin-right: 10px;
+            box-shadow: 0 0 0 3px rgba(42, 82, 152, 0.15);
+        }
+        .navbar-default .navbar-brand:hover,
+        .navbar-default .navbar-brand:focus {
+            color: #2a5298 !important;
+            background: transparent !important;
+        }
+        .navbar-default .navbar-nav > li > a {
+            color: #424c5b !important;
+            font-family: 'Inter', sans-serif !important;
+            font-size: 14px !important;
+            font-weight: 500 !important;
+            letter-spacing: 0 !important;
+            text-transform: none !important;
+            padding: 22px 14px !important;
+            position: relative;
+            transition: color 0.15s ease;
+        }
+        .navbar-default .navbar-nav > li > a:hover,
+        .navbar-default .navbar-nav > li > a:focus {
+            color: #2a5298 !important;
+            background: transparent !important;
+        }
+        .navbar-default .navbar-nav > li > a::after {
+            content: "";
+            position: absolute;
+            left: 14px;
+            right: 14px;
+            bottom: 14px;
+            height: 2px;
+            background: #2a5298;
+            transform: scaleX(0);
+            transform-origin: left;
+            transition: transform 0.2s ease;
+            border-radius: 1px;
+        }
+        .navbar-default .navbar-nav > li > a:hover::after,
+        .navbar-default .navbar-nav > li > a:focus::after {
+            transform: scaleX(1);
+        }
+        .navbar-default .navbar-toggle {
+            border-color: #d1d8e0;
+            margin-top: 15px;
+            margin-right: 15px;
+            border-radius: 6px;
+            padding: 8px 10px;
+        }
+        .navbar-default .navbar-toggle .icon-bar {
+            background-color: #0f1a30 !important;
+        }
+        .navbar-default .navbar-toggle:hover,
+        .navbar-default .navbar-toggle:focus {
+            background-color: #f5f7fa !important;
+            border-color: #c9d3e0;
+        }
+        @media (max-width: 1200px) {
+            /* Collapse menu items + force brand to fixed left position */
+            nav.navbar-default > .container {
+                max-width: none !important;
+                width: 100% !important;
+                padding-left: 0 !important;
+                padding-right: 0 !important;
+                min-height: 60px;
+            }
+            .navbar-default .navbar-header {
+                position: relative;
+                margin: 0 !important;
+                min-height: 60px;
+                width: 100% !important;
+            }
+            .navbar-default .navbar-brand {
+                position: absolute !important;
+                left: 22px !important;
+                top: 50% !important;
+                transform: translateY(calc(-50% + 4px)) !important;
+                padding: 0 !important;
+                margin: 0 !important;
+                height: auto !important;
+                float: none !important;
+                z-index: 2;
+            }
+            .navbar-default .navbar-toggle {
+                display: block !important;
+                position: absolute !important;
+                right: 24px !important;
+                top: 50% !important;
+                transform: translateY(calc(-50% - 4px)) !important;
+                margin: 0 !important;
+                float: none !important;
+                z-index: 2;
+            }
+            .navbar-default .navbar-collapse:not(.in):not(.collapsing) {
+                display: none !important;
+            }
+            .navbar-default .navbar-collapse.in,
+            .navbar-default .navbar-collapse.collapsing {
+                display: block !important;
+                width: 100%;
+            }
+            .navbar-default .navbar-nav {
+                float: none !important;
+                margin: 8px 0 !important;
+            }
+            .navbar-default .navbar-nav > li {
+                float: none !important;
+            }
+            .navbar-default .navbar-nav > li > a {
+                padding: 14px 18px !important;
+                height: auto !important;
+                display: block !important;
+                line-height: 1.4 !important;
+            }
+            .navbar-default .navbar-nav > li > a::after { display: none; }
+        }
+        @media (max-width: 600px) {
+            .hero-eyebrow { font-size: 16px; margin-bottom: 6px; gap: 8px; }
+            .hero-eyebrow::before { width: 10px; height: 10px; }
+        }
+
+        /* === Contact section === */
+        #contacts {
+            position: relative;
+            overflow: hidden;
+            background: #0f1a30 !important;
+            border: none !important;
+            padding: 70px 0 !important;
+            color: #fff;
+        }
+        #contacts .contacts-bg {
+            position: absolute;
+            inset: 0;
+            background:
+                radial-gradient(circle at 20% 30%, rgba(124, 58, 237, 0.35) 0%, transparent 40%),
+                radial-gradient(circle at 78% 70%, rgba(42, 82, 152, 0.45) 0%, transparent 45%),
+                linear-gradient(180deg, #0f1a30 0%, #1a1f3a 100%);
+            pointer-events: none;
+        }
+        #contacts .contacts-bg::after {
+            content: "";
+            position: absolute;
+            inset: 0;
+            background-image: radial-gradient(circle at 1px 1px, rgba(255, 255, 255, 0.06) 1px, transparent 1px);
+            background-size: 32px 32px;
+            mask-image: radial-gradient(ellipse at center, black 30%, transparent 75%);
+            -webkit-mask-image: radial-gradient(ellipse at center, black 30%, transparent 75%);
+            opacity: 0.6;
+        }
+        .contacts-inner {
+            position: relative;
+            text-align: center;
+            max-width: 720px;
+            margin: 0 auto;
+        }
+        .contacts-heading {
+            color: #fff !important;
+            text-align: center !important;
+            font-size: 40px !important;
+            margin: 0 0 14px 0 !important;
+        }
+        .contacts-lead {
+            font-family: 'Inter', sans-serif;
+            font-size: 17px;
+            line-height: 1.6;
+            color: rgba(255, 255, 255, 0.75);
+            margin: 0 0 32px 0;
+        }
+        .contacts-actions {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 14px;
+            margin-bottom: 36px;
+        }
+        .contacts-cta {
+            display: inline-flex;
+            align-items: center;
+            gap: 10px;
+            padding: 12px 24px;
+            border-radius: 30px;
+            font-family: 'Inter', sans-serif;
+            font-weight: 600;
+            font-size: 14px;
+            text-decoration: none !important;
+            transition: transform 0.15s ease, box-shadow 0.15s ease, background-color 0.15s ease;
+        }
+        .contacts-cta-primary {
+            background: linear-gradient(135deg, #7c3aed 0%, #a78bfa 100%);
+            color: #fff !important;
+            box-shadow: 0 6px 18px rgba(124, 58, 237, 0.35);
+        }
+        .contacts-cta-primary:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 10px 24px rgba(124, 58, 237, 0.45);
+            color: #fff !important;
+        }
+        .contacts-cta-icon { font-size: 16px; }
+        .contacts-cta-secondary {
+            background: rgba(255, 255, 255, 0.08);
+            color: #fff !important;
+            border: 1px solid rgba(255, 255, 255, 0.18);
+        }
+        .contacts-cta-secondary:hover {
+            background: rgba(255, 255, 255, 0.14);
+            border-color: rgba(255, 255, 255, 0.32);
+            transform: translateY(-2px);
+            color: #fff !important;
+        }
+        .contacts-footer {
+            font-family: ui-monospace, 'JetBrains Mono', 'SF Mono', Menlo, Consolas, monospace;
+            font-size: 12px;
+            color: rgba(255, 255, 255, 0.4);
+            letter-spacing: 0.5px;
+        }
+        @media (max-width: 600px) {
+            #contacts { padding: 48px 16px !important; }
+            .contacts-heading { font-size: 30px !important; }
+            .contacts-lead { font-size: 15px; }
+            .contacts-cta { width: 100%; justify-content: center; }
+        }
+
+        /* === Participating Organizations === */
+        .orgs-grid {
+            display: grid;
+            grid-template-columns: repeat(4, minmax(0, 1fr));
+            gap: 18px;
+            align-items: center;
+            justify-items: stretch;
+            max-width: 1100px;
+            margin: 0 auto;
+        }
+        @media (max-width: 900px) {
+            .orgs-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+        }
+        @media (max-width: 600px) {
+            .orgs-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+        }
+        .org-logo {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            background: #fff;
+            border: 1px solid #e3e7ee;
+            border-radius: 10px;
+            padding: 18px 22px;
+            height: 100px;
+            text-decoration: none !important;
+            transition: transform 0.15s ease, box-shadow 0.15s ease, border-color 0.15s ease;
+        }
+        .org-logo:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 6px 16px rgba(15, 30, 60, 0.08);
+            border-color: #c9d3e0;
+        }
+        .org-logo img {
+            max-width: 100%;
+            max-height: 56px;
+            object-fit: contain;
+            filter: grayscale(25%);
+            transition: filter 0.15s ease;
+        }
+        .org-logo:hover img { filter: grayscale(0%); }
+
+        /* === Sponsors (tiered) === */
+        .sponsor-tier { margin-bottom: 28px; }
+        .sponsor-tier:last-child { margin-bottom: 0; }
+        .sponsor-tier-label {
+            text-align: center;
+            font-family: 'Inter', sans-serif;
+            font-size: 11px;
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            color: #6a7384;
+            margin-bottom: 16px;
+        }
+        .sponsor-tier-gold .sponsor-tier-label    { color: #b8860b; }
+        .sponsor-tier-silver .sponsor-tier-label  { color: #6c7480; }
+        .sponsor-tier-bronze .sponsor-tier-label  { color: #a06532; }
+        .sponsor-tier-partner .sponsor-tier-label { color: #2a5298; }
+        .sponsor-flat-row { margin-top: 8px; gap: 24px; }
+        .sponsor-tier-row {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            align-items: center;
+            gap: 18px;
+        }
+        .sponsor-card {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            background: #fff;
+            border: 1px solid #e3e7ee;
+            border-radius: 10px;
+            transition: transform 0.15s ease, box-shadow 0.15s ease, border-color 0.15s ease;
+        }
+        .sponsor-card:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 6px 16px rgba(15, 30, 60, 0.08);
+            border-color: #c9d3e0;
+        }
+        .sponsor-card img { max-width: 100%; object-fit: contain; }
+        .sponsor-card-gold   { padding: 26px 44px; min-width: 280px; }
+        .sponsor-card-gold img   { max-height: 72px; }
+        .sponsor-card-silver { padding: 22px 38px; min-width: 240px; }
+        .sponsor-card-silver img { max-height: 60px; }
+        .sponsor-card-bronze { padding: 18px 28px; min-width: 200px; }
+        .sponsor-card-bronze img { max-height: 50px; }
+        .sponsor-card-tall img { transform: scale(1.45); transform-origin: center; }
+        @media (max-width: 600px) {
+            .sponsor-card-gold, .sponsor-card-silver, .sponsor-card-bronze { min-width: 0; width: 100%; }
+            .org-logo { height: 86px; }
+        }
+
+        /* Tight section spacing so each heading sits close to the section above */
+        #upcoming, #flagship, #Past, #invited, #commitee {
+            padding-top: 32px !important;
+            padding-bottom: 32px !important;
+        }
+        /* Trim the whitespace inside the heading wrapper as well */
+        #upcoming .wow.fadeInLeftBig,
+        #flagship .wow.fadeInLeftBig,
+        #Past .wow.fadeInLeftBig { margin-bottom: 0; }
+        #upcoming .wow.fadeInLeftBig br,
+        #flagship .wow.fadeInLeftBig br,
+        #Past .wow.fadeInLeftBig br { display: none; }
+        /* Flagship row: fit five cards on one line at desktop width */
+        @media (min-width: 992px) {
+            #flagship .row > .col-md-3 { width: 20%; }
+        }
+
+        /* Modern hero heading */
+        .h1_home {
+            font-family: 'Space Grotesk', 'Inter', sans-serif !important;
+            font-size: 76px !important;
+            font-weight: 700 !important;
+            letter-spacing: -0.04em !important;
+            line-height: 1.05;
+        }
+        .h3_home {
+            font-family: 'Inter', sans-serif !important;
+            font-weight: 400 !important;
+            letter-spacing: 0 !important;
+        }
+        @media (max-width: 600px) {
+            h3.section-heading { font-size: 30px !important; }
+            .h1_home { font-size: 44px !important; letter-spacing: -0.03em !important; }
+        }
+
+        /* === Past events modernization (item 6) === */
+        #Past { background-color: #f5f7fa; }
+        #Past .table { display: block; border: none; margin: 0; background: transparent; }
+        #Past .table tbody.event-card {
+            display: block;
+            background: #fff;
+            border: 1px solid #e3e7ee;
+            border-radius: 10px;
+            box-shadow: 0 2px 8px rgba(15, 30, 60, 0.05);
+            padding: 22px 26px 20px 26px;
+            margin-bottom: 20px;
+            border-top: 3px solid #2a5298;
+        }
+        #Past .table tr { display: block; background: transparent !important; border: none !important; }
+        #Past .table td { background: transparent !important; border: none !important; }
+        #Past .table tr.info { margin-bottom: 10px; padding-bottom: 8px; border-bottom: 1px solid #f0f2f6 !important; }
+        #Past .table tr.info td { display: block; padding: 0; }
+        #Past .table tr.info td:first-child { display: none; }
+        #Past .table tr.info td:last-child strong {
+            display: block;
+            font-family: 'Space Grotesk', 'Inter', sans-serif;
+            font-size: 21px;
+            font-weight: 700;
+            line-height: 1.3;
+            color: #1a1a1a;
+        }
+        #Past .table tr.success {
+            display: grid;
+            grid-template-columns: 110px 1fr;
+            gap: 4px 18px;
+            padding: 6px 0;
+            align-items: baseline;
+        }
+        #Past .table tr.success td { padding: 0; font-size: 15px; color: #2c2c2c; }
+        #Past .table tr.success td:first-child {
+            color: #8a93a3;
+            font-size: 11px;
+            text-transform: uppercase;
+            letter-spacing: 1.5px;
+            font-weight: 600;
+        }
+        #Past .table tr.success td a { color: #2a5298; }
+        #Past .table tr.success td a[href*="eventbrite"] {
+            display: inline-block;
+            background: #2a5298;
+            color: #fff !important;
+            padding: 6px 16px;
+            border-radius: 4px;
+            font-weight: 600;
+            font-size: 13px;
+            text-decoration: none;
+        }
+        #Past .table tr.success td a[href*="eventbrite"]:hover { background: #1e3c72; }
+        .speaker-avatar {
+            width: 44px;
+            height: 44px;
+            border-radius: 50%;
+            object-fit: cover;
+            vertical-align: middle;
+            margin-right: 10px;
+            border: 2px solid #fff;
+            box-shadow: 0 1px 4px rgba(15, 30, 60, 0.15);
+        }
+        @media (max-width: 600px) {
+            #Past .table tbody.event-card { padding: 18px 18px 16px 18px; }
+            #Past .table tr.success { grid-template-columns: 1fr; gap: 2px; }
+        }
+
+        /* === Invited Speakers modernization === */
+        #invited { background-color: #f5f7fa; }
+        #invited .section-heading {
+            text-align: center;
+            margin-bottom: 32px;
+            font-size: 32px;
+        }
+        #invited .speaker-card {
+            display: flex !important;
+            align-items: center;
+            gap: 24px;
+            background: #fff;
+            border: 1px solid #e3e7ee;
+            border-radius: 12px;
+            box-shadow: 0 2px 8px rgba(15, 30, 60, 0.05);
+            padding: 24px 28px;
+            margin: 0 0 18px 0 !important;
+        }
+        #invited .speaker-card > * {
+            float: none !important;
+            margin: 0 !important;
+            padding: 0 !important;
+        }
+        #invited .speaker-card .col-sm-2 {
+            flex: 0 0 140px;
+            width: 140px !important;
+            text-align: center;
+        }
+        #invited .speaker-card .col-sm-2 center { display: block; }
+        #invited .speaker-card .col-sm-2 img {
+            width: 120px !important;
+            height: 120px !important;
+            margin: 0 auto !important;
+            display: block;
+            object-fit: cover;
+            border-radius: 50% !important;
+            border: 3px solid #fff;
+            box-shadow: 0 2px 10px rgba(15, 30, 60, 0.12);
+        }
+        #invited .speaker-card .col-sm-2 h4 {
+            margin: 12px 0 0 0 !important;
+            font-family: 'Space Grotesk', 'Inter', sans-serif;
+            font-size: 15px;
+            font-weight: 700;
+            line-height: 1.3;
+        }
+        #invited .speaker-card .col-sm-2 h4 a {
+            color: #1a1a1a;
+            text-decoration: none;
+            pointer-events: none;
+        }
+        #invited .speaker-card .col-sm-8 {
+            flex: 1 1 auto;
+            width: auto !important;
+            align-self: center;
+            margin-top: -10px !important;
+        }
+        #invited .speaker-card .col-sm-8 p {
+            font-size: 14px;
+            line-height: 1.65;
+            color: #444;
+            margin: 0 !important;
+            text-align: left;
+        }
+        @media (max-width: 600px) {
+            #invited .speaker-card {
+                flex-direction: column;
+                gap: 16px;
+                padding: 20px;
+            }
+            #invited .speaker-card .col-sm-2 { flex: 0 0 auto; width: 100% !important; }
+        }
+
+        /* === Upcoming event hero card === */
+        .upcoming-card {
+            background: #fff;
+            border-radius: 12px;
+            box-shadow: 0 4px 20px rgba(0,0,0,0.08);
+            overflow: hidden;
+            border: 1px solid #eee;
+        }
+        .upcoming-card-header {
+            background: linear-gradient(135deg, #7c3aed 0%, #a78bfa 100%);
+            color: #fff;
+            padding: 28px 32px;
+        }
+        .upcoming-card-badge {
+            display: inline-block;
+            background: rgba(255,255,255,0.18);
+            padding: 4px 12px;
+            border-radius: 20px;
+            font-size: 11px;
+            letter-spacing: 2px;
+            font-weight: 600;
+            text-transform: uppercase;
+            margin-bottom: 12px;
+        }
+        .upcoming-card-title {
+            font-family: 'Space Grotesk', sans-serif;
+            font-size: 28px;
+            font-weight: 700;
+            margin: 0 0 4px 0;
+            line-height: 1.25;
+        }
+        .upcoming-card-when {
+            font-size: 15px;
+            opacity: 0.92;
+            margin-top: 8px;
+        }
+        .upcoming-card-body {
+            padding: 24px 32px 28px 32px;
+        }
+        .upcoming-meta-row {
+            display: grid;
+            grid-template-columns: 110px 1fr;
+            gap: 4px 16px;
+            margin-bottom: 8px;
+            align-items: baseline;
+        }
+        .upcoming-meta-label {
+            color: #888;
+            font-size: 11px;
+            text-transform: uppercase;
+            letter-spacing: 1.5px;
+            font-weight: 600;
+        }
+        .upcoming-meta-value {
+            color: #2c2c2c;
+            font-size: 15px;
+        }
+        .upcoming-cta {
+            display: inline-block;
+            background: linear-gradient(135deg, #7c3aed 0%, #a78bfa 100%);
+            color: #fff !important;
+            padding: 10px 22px;
+            border-radius: 6px;
+            font-weight: 600;
+            text-decoration: none;
+            margin-top: 14px;
+            box-shadow: 0 4px 14px rgba(124, 58, 237, 0.28);
+            transition: transform 0.15s ease, box-shadow 0.15s ease;
+        }
+        .upcoming-cta:hover {
+            background: linear-gradient(135deg, #6d28d9 0%, #8b5cf6 100%);
+            text-decoration: none;
+            color: #fff;
+            transform: translateY(-2px);
+            box-shadow: 0 8px 20px rgba(124, 58, 237, 0.4);
+        }
+    </style>
+
+</head>
+
+<body id="home">
+	
+	<!-- NavBar-->
+	<nav class="navbar-default" role="navigation">
+		<div class="container">
+			<div class="navbar-header">
+				<button type="button" class="navbar-toggle" data-toggle="collapse" data-target=".navbar-ex1-collapse">
+					<span class="sr-only">Toggle navigation</span>
+					<span class="icon-bar"></span>
+					<span class="icon-bar"></span>
+					<span class="icon-bar"></span>
+				</button>
+				<a class="navbar-brand" href="index.html">Sydney AI Meetup</a>
+			</div>
+
+			<div class="collapse navbar-collapse navbar-right navbar-ex1-collapse">
+				<ul class="nav navbar-nav">
+					
+					<li class="menuItem"><a href="#scope">Home</a></li>
+					<!-- <li class="menuItem"><a href="#submit">Submission</a></li> -->
+					<!-- <li class="menuItem"><a href="#proceedings">Proceedings</a></li> -->
+					<!-- <li class="menuItem"><a href="#program">Program</a></li>
+					<li class="menuItem"><a href="#invited">Invited Speakers</a></li> -->
+                    <li class="menuItem"><a href="#upcoming">Upcoming Events</a></li>
+                    <li class="menuItem"><a href="#flagship">Flagship Events</a></li>
+                    <li class="menuItem"><a href="#orgs">Participating Orgs</a></li>
+					<li class="menuItem"><a href="#commitee">Committee</a></li>	
+					<li class="menuItem"><a href="#sponsor">Sponsor</a></li>					
+					<li class="menuItem"><a href="#contacts">Contact</a></li>
+				</ul>
+			</div>
+		   
+		</div>
+	</nav> 
+	
+	
+
+
+	<!-- Hero -->
+    <section class="hero">
+        <div class="hero-bg"></div>
+        <div class="hero-inner">
+            <div class="hero-left">
+                <div class="hero-eyebrow">Sydney AI Meetup</div>
+                <h1 class="hero-title"><span class="nowrap">Research &times; Industry &times; AI</span> <span class="nowrap">@ Sydney</span></h1>
+                <div class="hero-subtitle">create &middot; discuss &middot; connect</div>
+                <ul class="hero-bullets">
+                    <li>Monthly seminars from AI experts</li>
+                    <li>Recurring symposia</li>
+                    <li>For students, academics, and industry</li>
+                </ul>
+                <div class="hero-cta-row">
+                    <a class="hero-cta hero-cta-primary" href="https://www.linkedin.com/groups/14517465/" target="_blank">Join Community</a>
+                    <a class="hero-cta hero-cta-secondary" href="#upcoming">See Upcoming Events</a>
+                </div>
+            </div>
+            <div class="hero-right">
+                <div class="hero-image-bg" aria-hidden="true">
+                    <img src="img/intro/intro7.jpg" alt="">
+                </div>
+                <a class="hero-event-card" href="#upcoming">
+                    <div class="hero-event-kicker">Next Event</div>
+                    <div class="hero-event-date">Fri, 30 Oct 2026 &middot; 2:00 PM Sydney</div>
+                    <h3 class="hero-event-title">From Reasoning to Control in Vision-Language-Action Models</h3>
+                    <div class="hero-event-speakers">Dr Yuankai Qi &mdash; ARC Future Fellow &amp; Lecturer in AI, Macquarie University</div>
+                    <span class="hero-event-cta">See details &rarr;</span>
+                </a>
+            </div>
+        </div>
+    </section><!-- Scope -->
+    <div id ="scope" class="content-section-a" style="border-top: 0; margin-bottom: 0; padding-top: 36px; padding-bottom: 60px">
+
+        <div class="container">
+
+            <div class="row">
+
+				<!--div class="col-sm-6 pull-right wow fadeInRightBig">
+                    <img class="img-responsive " src="img/ipad.png" alt="">
+                </div-->
+		<!--<img  class="img-responsive"  style="width: 20vw"  src="img/cvpr_logo.png" alt="">
+		<img  class="img-responsive"  style="width: 20vw"  src="img/cvf.jpg" alt="">
+		<img  class="img-responsive"  style="width: 10vw"  src="img/organizer/vgis.png" alt="">  -->
+                <div class="wow fadeInRightBig" data-animation-delay="200"> 
+                 
+		
+
+<div class="intro-block">
+    <p class="intro-lead">
+        <strong>Sydney AI Meetup</strong> is an organization that brings together HDR students, researchers, academic staff, and industry professionals in the AI community across greater Sydney, extending to Australia and international AI communities.
+    </p>
+    <p class="intro-lead">
+        Through <a class="intro-link" href="#Past">monthly seminars</a> and <a class="intro-link" href="#flagship">recurring symposia</a>, we create a platform for substantive, tech-oriented discussion, new partnerships, and opportunities for joint research and industry internships &mdash; driving innovation and knowledge exchange in AI.
+    </p>
+    <a class="intro-cta" href="https://www.linkedin.com/groups/14517465/" target="_blank">
+        Join the LinkedIn Community &rarr;
+    </a>
+</div>
+
+<!-- <p>Join the Linkedin Group <a href="https://www.linkedin.com/groups/14517465/" style="color: blue;">Sydney AI Meetup Community</a> for the latest event update, discussion, and networking.</p> -->
+
+				</div>   
+            </div>
+        </div>
+        <!-- /.container -->
+    </div>
+
+	
+	
+	<!-- Program -->
+      <!-- upcoming event  -->
+    <div id ="upcoming" class="content-section-b" style="padding-top:0px;padding-bottom:50px">
+
+        <div class="container">				
+            <div class="wow fadeInLeftBig" data-animation-delay="200">   
+                <h3 class="section-heading">Upcoming Events</h3>
+                <br\>
+                <br\>
+            </div>
+		    
+            <div class="upcoming-card">
+                <div class="upcoming-card-header">
+                    <span class="upcoming-card-badge">Next Event</span>
+                    <h2 class="upcoming-card-title">From Reasoning to Control: Distilling Control-Relevant Summaries via Latent Workspaces</h2>
+                    <div class="upcoming-card-when">Friday, 30 October 2026 &middot; 2:00 PM &ndash; 3:00 PM (AEDT, Sydney)</div>
+                </div>
+                <div class="upcoming-card-body">
+                    <div class="upcoming-meta-row">
+                        <span class="upcoming-meta-label">Speaker</span>
+                        <span class="upcoming-meta-value"><img src="img/invited/2026/yuankai_qi.jpg" alt="Yuankai Qi" class="speaker-avatar"><strong><a href="#invited" style="color:#2a5298;text-decoration:none">Dr Yuankai Qi</a></strong> &mdash; ARC Future Fellow and Lecturer in Artificial Intelligence, Macquarie University. His research focuses on computer vision, multimodal learning, and embodied AI, with applications in robotics, medical imaging, and video understanding. He has published over 80 papers in leading AI and computer vision venues, and received the ACM Multimedia 2024 Best Paper Award.</span>
+                    </div>
+                    <div class="upcoming-meta-row">
+                        <span class="upcoming-meta-label">Abstract</span>
+                        <span class="upcoming-meta-value">Explicit physical reasoning can improve policy learning in vision-language-action (VLA) models, but generating it at deployment adds inference cost. We propose a VLA framework that internalizes physical reasoning through control-summary self-distillation, enabling closed-loop control without explicit reasoning generation at deployment. Our framework learns from diverse physical reasoning in a modality-agnostic workspace and uses action supervision to shape what is transferred through its control summary. During self-distillation, a student uses only observations and instructions to match the control summary of a frozen teacher with access to explicit reasoning, without directly aligning their workspace states. Experiments on simulation benchmarks and real-world manipulation tasks show favourable performance compared to several state-of-the-art VLA methods.</span>
+                    </div>
+                    <div class="upcoming-meta-row">
+                        <span class="upcoming-meta-label">Format</span>
+                        <span class="upcoming-meta-value">45-minute talk + 15 minutes for Q&amp;A.</span>
+                    </div>
+                    <div class="upcoming-meta-row">
+                        <span class="upcoming-meta-label">Delivery</span>
+                        <span class="upcoming-meta-value">Online (Zoom)</span>
+                    </div>
+                    <div class="upcoming-meta-row">
+                        <span class="upcoming-meta-label">Join</span>
+                        <span class="upcoming-meta-value"><a href="https://uni-sydney.zoom.us/j/81299389999?from=addon" target="_blank" style="color:#2a5298;font-weight:600;text-decoration:none">Zoom &mdash; uni-sydney.zoom.us &rarr;</a></span>
+                    </div>
+                    <div class="upcoming-meta-row">
+                        <span class="upcoming-meta-label">Register</span>
+                        <span class="upcoming-meta-value"><a href="https://www.eventbrite.com.au/e/seminar-series-by-sydney-ai-meetup-tickets-2003870003122" target="_blank" style="display:inline-flex;align-items:center;gap:6px;background:transparent;color:#2a5298;padding:5px 14px;border-radius:20px;border:1.5px solid #2a5298;font-weight:600;font-size:13px;text-decoration:none"><span>&#127915;</span>Eventbrite &mdash; register here &rarr;</a> <span style="display:inline-block;background:#dcfce7;color:#15803d;padding:2px 8px;border-radius:12px;font-size:10px;font-weight:700;letter-spacing:0.8px;margin-left:6px;vertical-align:middle">FREE</span></span>
+                    </div>
+                    <div style="margin-top:18px;font-size:13px;color:#888">
+                        Join the LinkedIn Group <a href="https://www.linkedin.com/groups/14517465/" target="_blank" style="color:#2a5298;font-weight:600">Sydney AI Meetup Community</a> for the latest updates.
+                    </div>
+                </div>
+            </div>
+
+
+
+		    
+		    
+
+          <!-- <div class="container">
+                <div class="wow fadeInRightBig" data-animation-delay="200">
+                </div>
+            </div>  -->
+        </div>
+    </div>
+
+    <!-- flagship events  -->
+    <div id="flagship" class="content-section-b" style="padding-top:0px;padding-bottom:50px">
+        <div class="container">
+            <div class="wow fadeInLeftBig" data-animation-delay="200">
+                <h3 class="section-heading">Flagship Events</h3>
+                <p style="margin-top:-10px;margin-bottom:30px;color:#666">Annual symposia and special multi-talk programs alongside our monthly seminars.</p>
+            </div>
+
+            <div class="row" style="display:flex;flex-wrap:wrap">
+                <div class="col-xs-12 col-sm-6 col-md-3" style="margin-bottom:16px">
+                    <a href="index2026.html" style="text-decoration:none;color:inherit">
+                        <div style="border:1px solid #e0e0e0;border-radius:8px;overflow:hidden;background:#fff;height:100%;display:flex;flex-direction:column;box-shadow:0 2px 6px rgba(0,0,0,0.06);transition:transform 0.2s, box-shadow 0.2s" onmouseover="this.style.transform='translateY(-4px)';this.style.boxShadow='0 6px 16px rgba(0,0,0,0.12)'" onmouseout="this.style.transform='';this.style.boxShadow='0 2px 6px rgba(0,0,0,0.06)'">
+                            <div style="background:linear-gradient(135deg,#0b7285 0%,#15aabf 100%);color:#fff;padding:20px 14px;text-align:center">
+                                <div style="font-size:11px;letter-spacing:2px;opacity:0.85">SYMPOSIUM</div>
+                                <div style="font-size:30px;font-weight:800;line-height:1;margin-top:2px">2026</div>
+                                <div style="font-size:12px;font-weight:600;letter-spacing:1px;opacity:0.9;margin-top:4px">25 Nov &middot; UNSW</div>
+                            </div>
+                            <div style="padding:14px;display:flex;flex-direction:column;flex:1">
+                                <span style="display:inline-block;align-self:flex-start;background:#e3fafc;color:#0b7285;padding:2px 9px;border-radius:10px;font-size:10px;font-weight:700;letter-spacing:1px;margin-bottom:8px">REGISTRATION OPEN</span>
+                                <h4 style="margin:0 0 6px 0;font-weight:700;font-size:15px;line-height:1.3">Sydney AI Meetup &mdash; Symposium 2026</h4>
+                                <p style="margin:0;color:#555;font-size:12px;line-height:1.4;flex:1">One-day symposium — PhD students, academics and AI industry experts at UNSW.</p>
+                                <p style="margin:10px 0 0 0;color:#0b7285;font-size:12px;font-weight:600">Details &amp; registration &rarr;</p>
+                            </div>
+                        </div>
+                    </a>
+                </div>
+
+                <div class="col-xs-12 col-sm-6 col-md-3" style="margin-bottom:16px">
+                    <a href="index2024.html" style="text-decoration:none;color:inherit">
+                        <div style="border:1px solid #e0e0e0;border-radius:8px;overflow:hidden;background:#fff;height:100%;display:flex;flex-direction:column;box-shadow:0 2px 6px rgba(0,0,0,0.06);transition:transform 0.2s, box-shadow 0.2s" onmouseover="this.style.transform='translateY(-4px)';this.style.boxShadow='0 6px 16px rgba(0,0,0,0.12)'" onmouseout="this.style.transform='';this.style.boxShadow='0 2px 6px rgba(0,0,0,0.06)'">
+                            <div style="background:linear-gradient(135deg,#1e3c72 0%,#2a5298 100%);color:#fff;padding:20px 14px;text-align:center">
+                                <div style="font-size:11px;letter-spacing:2px;opacity:0.85">SYMPOSIUM</div>
+                                <div style="font-size:30px;font-weight:800;line-height:1;margin-top:2px">2024</div>
+                            </div>
+                            <div style="padding:14px;display:flex;flex-direction:column;flex:1">
+                                <h4 style="margin:0 0 6px 0;font-weight:700;font-size:15px;line-height:1.3">Sydney AI Meetup &mdash; Symposium 2024</h4>
+                                <p style="margin:0;color:#555;font-size:12px;line-height:1.4;flex:1">Annual full-day symposium — keynotes, posters, demos at UTS.</p>
+                                <p style="margin:10px 0 0 0;color:#2a5298;font-size:12px;font-weight:600">View program &rarr;</p>
+                            </div>
+                        </div>
+                    </a>
+                </div>
+
+                <div class="col-xs-12 col-sm-6 col-md-3" style="margin-bottom:16px">
+                    <a href="index2025.html" style="text-decoration:none;color:inherit">
+                        <div style="border:1px solid #e0e0e0;border-radius:8px;overflow:hidden;background:#fff;height:100%;display:flex;flex-direction:column;box-shadow:0 2px 6px rgba(0,0,0,0.06);transition:transform 0.2s, box-shadow 0.2s" onmouseover="this.style.transform='translateY(-4px)';this.style.boxShadow='0 6px 16px rgba(0,0,0,0.12)'" onmouseout="this.style.transform='';this.style.boxShadow='0 2px 6px rgba(0,0,0,0.06)'">
+                            <div style="background:linear-gradient(135deg,#0f9d58 0%,#1abc9c 100%);color:#fff;padding:20px 14px;text-align:center">
+                                <div style="font-size:11px;letter-spacing:2px;opacity:0.85">SYMPOSIUM</div>
+                                <div style="font-size:30px;font-weight:800;line-height:1;margin-top:2px">2025</div>
+                            </div>
+                            <div style="padding:14px;display:flex;flex-direction:column;flex:1">
+                                <h4 style="margin:0 0 6px 0;font-weight:700;font-size:15px;line-height:1.3">Sydney AI Meetup &mdash; Symposium 2025</h4>
+                                <p style="margin:0;color:#555;font-size:12px;line-height:1.4;flex:1">Annual symposium — invited talks across vision, language, and ML systems.</p>
+                                <p style="margin:10px 0 0 0;color:#0f9d58;font-size:12px;font-weight:600">View program &rarr;</p>
+                            </div>
+                        </div>
+                    </a>
+                </div>
+
+                <div class="col-xs-12 col-sm-6 col-md-3" style="margin-bottom:16px">
+                    <a href="#paper-highlights-2025" style="text-decoration:none;color:inherit">
+                        <div style="border:1px solid #e0e0e0;border-radius:8px;overflow:hidden;background:#fff;height:100%;display:flex;flex-direction:column;box-shadow:0 2px 6px rgba(0,0,0,0.06);transition:transform 0.2s, box-shadow 0.2s" onmouseover="this.style.transform='translateY(-4px)';this.style.boxShadow='0 6px 16px rgba(0,0,0,0.12)'" onmouseout="this.style.transform='';this.style.boxShadow='0 2px 6px rgba(0,0,0,0.06)'">
+                            <div style="background:linear-gradient(135deg,#c0392b 0%,#e67e22 100%);color:#fff;padding:20px 14px;text-align:center">
+                                <div style="font-size:11px;letter-spacing:2px;opacity:0.85">PAPER HIGHLIGHTS</div>
+                                <div style="font-size:30px;font-weight:800;line-height:1;margin-top:2px">2025</div>
+                                <div style="font-size:12px;font-weight:600;letter-spacing:1px;opacity:0.9;margin-top:4px">CVPR &middot; ICML &middot; ICLR</div>
+                            </div>
+                            <div style="padding:14px;display:flex;flex-direction:column;flex:1">
+                                <h4 style="margin:0 0 6px 0;font-weight:700;font-size:15px;line-height:1.3">AI Conference Paper Highlights 2025</h4>
+                                <p style="margin:0;color:#555;font-size:12px;line-height:1.4;flex:1">Multi-talk session — rising Sydney researchers presenting their 2025 top-venue papers.</p>
+                                <p style="margin:10px 0 0 0;color:#c0392b;font-size:12px;font-weight:600">Jump to details &rarr;</p>
+                            </div>
+                        </div>
+                    </a>
+                </div>
+
+                <div class="col-xs-12 col-sm-6 col-md-3" style="margin-bottom:16px">
+                    <a href="pre-cvpr-icml-2026mid.html" style="text-decoration:none;color:inherit">
+                        <div style="border:1px solid #e0e0e0;border-radius:8px;overflow:hidden;background:#fff;height:100%;display:flex;flex-direction:column;box-shadow:0 2px 6px rgba(0,0,0,0.06);transition:transform 0.2s, box-shadow 0.2s" onmouseover="this.style.transform='translateY(-4px)';this.style.boxShadow='0 6px 16px rgba(0,0,0,0.12)'" onmouseout="this.style.transform='';this.style.boxShadow='0 2px 6px rgba(0,0,0,0.06)'">
+                            <div style="background:linear-gradient(135deg,#6a11cb 0%,#2575fc 100%);color:#fff;padding:20px 14px;text-align:center">
+                                <div style="font-size:11px;letter-spacing:2px;opacity:0.85">PAPER HIGHLIGHTS</div>
+                                <div style="font-size:30px;font-weight:800;line-height:1;margin-top:2px">2026</div>
+                                <div style="font-size:12px;font-weight:600;letter-spacing:1px;opacity:0.9;margin-top:4px">Pre &mdash; CVPR &middot; ICML</div>
+                            </div>
+                            <div style="padding:14px;display:flex;flex-direction:column;flex:1">
+                                <h4 style="margin:0 0 6px 0;font-weight:700;font-size:15px;line-height:1.3">AI Conference Paper Highlights 2026</h4>
+                                <p style="margin:0;color:#555;font-size:12px;line-height:1.4;flex:1">Pre-conference seminar &mdash; 18 papers from Sydney researchers ahead of CVPR &amp; ICML 2026.</p>
+                                <p style="margin:10px 0 0 0;color:#6a11cb;font-size:12px;font-weight:600">View program &rarr;</p>
+                            </div>
+                        </div>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- past events -->
+    <div id ="Past" class="content-section-b" style="padding-top:0px;padding-bottom:50px">
+
+        <div class="container">				
+            <div class="wow fadeInLeftBig" data-animation-delay="200">   
+                <h3 class="section-heading">Past Events &amp; Seminars</h3>
+                <!-- <strong>Poster Instruction:</strong> (1) Poster presentation will be displayed on a large LCD screen in room CB06.04.040. (2) Feel free to prepare your presentation slides for display on the allocated LCD screen. (3) Please bring your laptop if possible; it can be connected to the LCD screen via HDMI. (4) There is no need to print your poster, as no poster boards will be provided. (5) Check the website for your presentation time, and ensure you start promptly.<br><br> -->
+                <!-- <strong>UTS Map</strong>: <a href="https://studentvip.com.au/uts/broadway-markets/maps/153053" target="_blank">Here</a> <br><br> -->
+                <!-- <img src="img/Keynote_speech_room.jpg" alt="" width=33.1% height="200" style="margin-bottom: 20;">
+                <img src="img/Poster_presentation_room.jpg" alt="" width=33.1% height="200" style="margin-bottom: 20;">
+                <img src="img/Demonstration_room.jpg" alt="" width=33.1% height="200" style="margin-bottom: 20;"> -->
+                <br\>
+                <br\>
+            </div>
+            <table class="table" style="width:100%">
+                <tbody class="event-card"><tr class="info">
+                    <td>Title</td>
+                    <td><strong>Magnetically Actuated and Intelligent Robots for Microsurgery</strong></td>
+
+                </tr>
+                <tr class="success">
+                    <td>Speaker</td>
+                    <td><img src="img/invited/2026/changyan_he.webp" alt="Changyan He" class="speaker-avatar"><strong><a href="#invited">Dr Changyan He</a></strong> &mdash; Lecturer (Assistant Professor), Discipline of Medical Engineering, University of Newcastle.</td>
+
+                </tr>
+                <tr class="success">
+                    <td>Abstract</td>
+                    <td>This presentation explores the development of magnetic-actuated and intelligent robotic systems for microsurgery, with a focus on enabling precise manipulation and minimally invasive intervention at small scales. It will cover work on magnetically actuated surgical tools and capsule robots, fiber-optic sensing for shape and force estimation, and intelligent control strategies for robotic manipulation. Particular attention will be given to robotic assisted neuro- and retinal surgery, where magnetic actuation, high-resolution sensing, and learning-based control are integrated to improve dexterity, precision, and surgical safety. Together, these developments demonstrate how magnetic robotics and intelligent sensing and control can advance the capabilities of next-generation microsurgical systems.</td>
+
+                </tr>
+                <tr class="success">
+                    <td>Date</td>
+                    <td><strong>Friday, 28 August 2026</strong></td>
+
+                </tr>
+                <tr class="success">
+                    <td>Time</td>
+                    <td><strong>11:00 AM &ndash; 12:30 PM (Sydney)</strong></td>
+
+                </tr>
+                <tr class="success">
+                    <td>Delivery</td>
+                    <td><strong>Online (Zoom)</strong></td>
+
+                </tr>
+                <tr class="success">
+                    <td>LinkedIn</td>
+                    <td><strong> Join the LinkedIn Group <a href="https://www.linkedin.com/groups/14517465/" style="color: #2a5298;font-weight:600" target="_blank">Sydney AI Meetup Community</a> for the latest event update, discussion, and networking. </strong></td>
+
+                </tr>
+                </tbody>
+                <tbody class="event-card"><tr class="info">
+                    <td>Title</td>
+                    <td><strong>Building an Enterprise Agentic AI Platform: Build, Govern &amp; Operate Agents at Scale</strong></td>
+
+                </tr>
+                <tr class="success">
+                    <td>Speaker</td>
+                    <td><img src="img/invited/2026/melanie_li.jpg" alt="Melanie Li" class="speaker-avatar"><strong><a href="#invited">Dr Melanie Li</a></strong> &mdash; Senior Generative AI Specialist Solutions Architect, AWS (Sydney).</td>
+
+                </tr>
+                <tr class="success">
+                    <td>Abstract</td>
+                    <td>Most AI agent projects fail in production &mdash; not because the agents don&rsquo;t work, but because teams lack the practices to evaluate, monitor, and improve them at scale. This session covers AIOps for Agentic AI: what an Agentic AI platform means, why it matters, and how to build it. You&rsquo;ll learn how to build a strong harness for your AI agents and scale the practice with a more strategic approach. Walk away with a point of view to help you build and operationalise Agentic AI solutions at scale.</td>
+
+                </tr>
+                <tr class="success">
+                    <td>Date</td>
+                    <td><strong>Friday, 24 July 2026</strong></td>
+
+                </tr>
+                <tr class="success">
+                    <td>Time</td>
+                    <td><strong>11:00 AM &ndash; 12:30 PM (Sydney)</strong></td>
+
+                </tr>
+                <tr class="success">
+                    <td>Delivery</td>
+                    <td><strong>Online (Zoom)</strong></td>
+
+                </tr>
+                <tr class="success">
+                    <td>LinkedIn</td>
+                    <td><strong> Join the LinkedIn Group <a href="https://www.linkedin.com/groups/14517465/" style="color: #2a5298;font-weight:600" target="_blank">Sydney AI Meetup Community</a> for the latest event update, discussion, and networking. </strong></td>
+
+                </tr>
+                </tbody>
+                <tbody class="event-card"><tr class="info">
+                    <td>Title</td>
+                    <td><strong>A Thousand Faces of Continual Learning: Self-Improving AI with Modular Learning and Memory</strong></td>
+
+                </tr>
+                <tr class="success">
+                    <td>Speaker</td>
+                    <td><img src="img/invited/2026/dong_gong.jpg" alt="Dong Gong" class="speaker-avatar"><strong><a href="#invited">Dr Dong Gong</a></strong> &mdash; Senior Lecturer &amp; ARC DECRA Fellow, School of Computer Science and Engineering, UNSW Sydney.</td>
+
+                </tr>
+                <tr class="success">
+                    <td>Abstract</td>
+                    <td>Static AI cannot keep pace with a world where tasks, knowledge, users, and environments continually change. Yet most machine learning systems still follow a simple paradigm: train once, freeze, deploy. Continual learning seeks to break this limitation by enabling models to learn new knowledge without forgetting the old. Its central challenge is catastrophic forgetting, making continual learning a prerequisite for truly self-improving AI. Despite its importance, the problem is often dismissed from two opposite directions: either as impossible, or as already solved. In this talk, I want to surface a realistic scene &mdash; a thousand faces of continual learning. It is not a single algorithm but a spectrum of mechanisms, spanning training-time updates, parameter editing, modular expansion, associative memory, and test-time adaptation, embodying different expectations about an AI system. At its core, continual learning is fundamentally a question of learning and memory. I will share my perspective on modular learning and memory that localise change, mitigate catastrophic forgetting, and scale naturally to foundation models. I will then present several of our recent works that instantiate this philosophy: dynamic Mixture-of-Experts for model expansion, rank-1 fine-grained memory for precise knowledge injection, on-demand expansion driven by task difficulty, and dynamic test-time self-adaptation. Together, these span LLMs, multimodal LLMs, diffusion models, and agentic systems, pointing toward AI that continues to evolve after pre-training ends.</td>
+
+                </tr>
+                <tr class="success">
+                    <td>Date</td>
+                    <td><strong>Friday, 19 June 2026</strong></td>
+
+                </tr>
+                <tr class="success">
+                    <td>Time</td>
+                    <td><strong>11:00 AM &ndash; 12:30 PM (Sydney)</strong></td>
+
+                </tr>
+                <tr class="success">
+                    <td>Delivery</td>
+                    <td><strong>Online (Zoom)</strong></td>
+
+                </tr>
+                <tr class="success">
+                    <td>LinkedIn</td>
+                    <td><strong> Join the LinkedIn Group <a href="https://www.linkedin.com/groups/14517465/" style="color: #2a5298;font-weight:600" target="_blank">Sydney AI Meetup Community</a> for the latest event update, discussion, and networking. </strong></td>
+
+                </tr>
+                </tbody>
+                <tbody class="event-card"><tr class="info">
+                    <td>Title</td>
+                    <td><strong>CVPR &middot; ICML Pre-Conference 2026</strong></td>
+
+                </tr>
+                <tr class="success">
+                    <td>Format</td>
+                    <td>Pre-conference paper-highlights seminar &mdash; <strong>18 papers across 3 sessions</strong>, presented by emerging Sydney-area researchers ahead of <strong>CVPR 2026</strong> and <strong>ICML 2026</strong>.
+                    </td>
+
+                </tr>
+                <tr class="success">
+                    <td>Speakers</td>
+                    <td><strong>18 researchers</strong> from Macquarie University, University of Sydney, UNSW, UTS, and University of Wollongong.</td>
+
+                </tr>
+                <tr class="success">
+                    <td>Date</td>
+                    <td><strong>Friday, 22 May 2026</strong></td>
+
+                </tr>
+                <tr class="success">
+                    <td>Time</td>
+                    <td><strong>9:00AM-3:30PM Canberra, Melbourne, Sydney</strong></td>
+
+                </tr>
+                <tr class="success">
+                    <td>Location</td>
+                    <td><strong>Lecture Theatre 123, Level 1 School of Computer Science (J12), 1 Cleveland St, Darlington NSW 2008</strong></td>
+
+                </tr>
+                <tr class="success">
+                    <td>Delivery</td>
+                    <td><strong>In-person + Online</strong></td>
+
+                </tr>
+                <tr class="success">
+                    <td>Program</td>
+                    <td><strong> <a href="pre-cvpr-icml-2026mid.html" target="_blank">View full program</a> </strong></td>
+
+                </tr>
+                <tr class="success">
+                    <td>LinkedIn</td>
+                    <td><strong> Join the LinkedIn Group <a href="https://www.linkedin.com/groups/14517465/" style="color: #2a5298;font-weight:600" target="_blank">Sydney AI Meetup Community</a> for the latest event update, discussion, and networking. </strong></td>
+
+                </tr>
+                </tbody>
+                <tbody class="event-card"><tr class="info">
+                    <td>Title</td>
+                    <td><strong>NVIDIA GTC Highlight and Top Tech</strong></td>
+
+                </tr>
+                <tr class="success">
+                    <td>Speaker 1</td>
+                    <td><img src="img/organizer/susan.png" alt="Susan Zhang" class="speaker-avatar"><strong><a href="#invited">Dr Susan Zhang, NVIDIA</a></strong></td>
+
+                </tr>
+                <tr class="success">
+                    <td>Speaker 2</td>
+                    <td><img src="img/invited/2026/johan_barthelemy.png" alt="Johan Barthelemy" class="speaker-avatar"><strong><a href="#invited">Dr Johan Barthelemy, NVIDIA</a></strong></td>
+
+                </tr>
+                <tr class="success">
+                    <td>Format</td>
+                    <td>Susan covered the GTC highlights and the NVIDIA Inception program (25 min). Johan presented the latest from NVIDIA, including NemoClaw and other key developments (25 min). Followed by a 10-minute Q&amp;A. Total: 1 hour.
+                    </td>
+
+                </tr>
+                <tr class="success">
+                    <td>Date</td>
+                    <td><strong>Friday, 1 May 2026</strong></td>
+
+                </tr>
+                <tr class="success">
+                    <td>Time</td>
+                    <td><strong>1:00PM-2:00PM Canberra, Melbourne, Sydney</strong></td>
+
+                </tr>
+                <tr class="success">
+                    <td>Delivery</td>
+                    <td><strong>Online (Zoom)</strong></td>
+
+                </tr>
+                <tr class="success">
+                    <td>LinkedIn</td>
+                    <td><strong> Join the LinkedIn Group <a href="https://www.linkedin.com/groups/14517465/" style="color: #2a5298;font-weight:600" target="_blank">Sydney AI Meetup Community</a> for the latest event update, discussion, and networking. </strong></td>
+
+                </tr>
+                </tbody>
+                <tbody class="event-card"><tr class="info">
+                    <td>Title</td>
+                    <td><strong>Optimality and Robustness in Robotic Exploration</strong></td>
+
+                </tr>
+                <tr class="success">
+                    <td>Speaker</td>
+                    <td><img src="img/invited/2026/ian_abraham.jpeg" alt="Ian Abraham" class="speaker-avatar"><strong><a href="#invited">Dr Ian Abraham, University of Sydney </a> </strong>
+                    </td>
+
+                </tr>
+                <tr class="success">
+                    <td>Intro</td>
+                    <td>Effective exploration is a vital component in the success of robotic applications in ocean and space exploration, environmental monitoring, and search and rescue tasks. This talk presents a novel formulation of exploration that permits optimality criteria and performance guarantees for robotic exploration tasks. We define the problem of exploration as a coverage problem on continuous (infinite-dimensional) spaces based on ergodic theory and derive control methods that satisfy various notions of optimality and robustness such as asymptotic coverage, set-invariance, time-optimality, and reachability in exploration tasks. Last, we demonstrate successful execution of the approach on a range robotic systems and present an outlook on novel directions for robot learning.
+                    </td>
+
+                </tr>
+
+
+                <tr class="success">
+                    <td>Date</td>
+                    <td><strong>Wednesday, 8 Apr 2026</strong></td>
+
+                </tr>
+                <tr class="success">
+                    <td>Time</td>
+                    <td><strong>11:00AM-12:30PM Canberra, Melbourne, Sydney</strong></td>
+
+                </tr>
+                <tr class="success">
+                    <td>Register</td>
+                    <td><strong> <a href="https://www.eventbrite.com.au/e/seminar-series-by-sydney-ai-meetup-tickets-1986308762980" target="_blank">Link</a> </strong></td>
+
+                </tr>
+                <tr class="success">
+                    <td>Delivery</td>
+                    <td><strong>Online, Register to see the link</strong></td>
+
+                </tr>
+                <tr class="success">
+                    <td>LinkedIn</td>
+                    <td><strong> Join the LinkedIn Group <a href="https://www.linkedin.com/groups/14517465/" style="color: #2a5298;font-weight:600" target="_blank">Sydney AI Meetup Community</a> for the latest event update, discussion, and networking. </strong></td>
+
+                </tr>
+                </tbody>
+<tbody class="event-card"><tr class="info">
+                    <td>Title</td>
+                    <td><strong>Reconstructing the Unseen: From Detail Recovery to Structure-Guided 3D Generation</strong></td>
+
+                </tr>
+                <tr class="success">
+                    <td>Speaker</td>
+                    <td><img src="img/invited/2026/lingqiao.jpeg" alt="Lingqiao Liu" class="speaker-avatar"><strong><a href="#invited">A/Prof Lingqiao Liu, Adelaide University </a> </strong>
+                    </td>
+
+                </tr>
+                <tr class="success">
+                    <td>Intro</td>
+                    <td>A central challenge in 3D vision is the reconstruction of what cannot be directly observed. Real-world observations are inherently incomplete: objects are partially visible, captured at limited resolution, or observed from restricted viewpoints. Traditional reconstruction methods are therefore constrained by available measurements, while recent generative approaches often produce visually plausible results without sufficient geometric grounding. This talk presents a research trajectory that addresses the problem of reconstructing the unseen by progressively integrating generative reasoning into 3D modeling.
+
+The first part of the talk examines recovering unseen details within reconstruction, where generative priors are used to synthesize close-up geometry that is not clearly captured in the initial model, extending reconstruction beyond the limits of observation. The second part introduces a structural abstraction based on point clouds, representing only reliably observed geometry while learning to infer missing structure through generative completion. The final part advances this idea by embedding explicit 3D priors directly into the generative process, enabling the generation of complete 3D assets that preserve observed geometry while plausibly reconstructing unseen regions.
+
+Together, these works illustrate an emerging paradigm shift in 3D vision: reconstructing the unseen is no longer treated purely as a reconstruction problem, but as a structured generation problem guided by geometric constraints. This perspective unifies reconstruction and generation within a single framework and suggests a new direction for controllable, reliable, and scalable 3D modeling.
+                    </td>
+
+                </tr>
+
+
+                <tr class="success">
+                    <td>Date</td>
+                    <td><strong>26 Feb 2026</strong></td>
+
+                </tr>
+                <tr class="success">
+                    <td>Time</td>
+                    <td><strong>11:00AM-12:00PM Canberra, Melbourne, Sydney</strong></td>
+
+                </tr>
+                <tr class="success">
+                    <td>Register</td>
+                    <td><strong> <a href="https://www.eventbrite.com.au/e/seminar-series-by-sydney-ai-meetup-tickets-1983482955915?aff=oddtdtcreator" target="_blank">Link</a> </strong></td>
+
+                </tr>
+                <tr class="success">
+                    <td>Delivery</td>
+                    <td><strong>Online, Register to see the link</strong></td>
+
+                </tr>
+                <tr class="success">
+                    <td>Recording</td>
+                    <td><a href="https://uni-sydney.zoom.us/rec/share/O_n7XmJ1yubydkL4F-US9laDSzMqVm--b8syt2mBWKkxxi3v3pujgGxe8oT3bg.emEh8aQ5MWrKqfTj">Link</a>
+Passcode: Dvx5OD.t</td>
+
+                </tr>
+                <tr class="success">
+                    <td>LinkedIn</td>
+                    <td><strong> Join the LinkedIn Group <a href="https://www.linkedin.com/groups/14517465/" style="color: #2a5298;font-weight:600" target="_blank">Sydney AI Meetup Community</a> for the latest event update, discussion, and networking. </strong></td>
+
+                </tr>
+                </tbody>
+<tbody class="event-card"><tr class="info">
+                    <td>Title</td>
+                    <td><strong>Learning to Forget, Learning to Remember</strong></td>
+
+                </tr>
+                <tr class="success">
+                    <td>Speaker</td>
+                    <td><img src="img/invited/2025/Mehrtash.png" alt="Mehrtash Harandi" class="speaker-avatar"><strong><a href="#invited">A/Prof Mehrtash Harandi, Monash University </a> </strong>
+                    </td>
+
+                </tr>
+                <tr class="success">
+                    <td>Intro</td>
+                    <td>Modern machine learning systems must navigate a dual demand, forgetting and retaining knowledge. This is to comply with data deletion requests or to adapt continually in dynamic environments. In this talk, I will present two of our recent works that address these challenges using principles from game theory and geometry.
+
+The first part of the talk focuses on machine unlearning, where the goal is to selectively erase behaviors without retraining from scratch. We formulate the problem as a cooperative two-player game between a forgetting player and a preservation player, each proposing gradients toward their respective objectives. By employing the Nash bargaining theory, we derive a closed-form update rule that guides the model toward a Pareto-optimal solution. We demonstrate the effectiveness of the resulting algorithm across both classification and generative tasks.
+
+In the second part, I turn to the challenge of lifelong learning in State-Space Models (SSMs), particularly in the exemplar-free setting. We introduce a geometry-driven regularization method that operates on the infinite-dimensional Grassmannian. This framework captures the long-term dynamical behavior of SSMs over an infinite horizon and uses it to preserve prior knowledge, without relying on memory buffers or data replay. Our method achieves strong performance across multiple vision benchmarks, significantly reducing catastrophic forgetting while maintaining adaptability to new tasks.
+                    </td>
+
+                </tr>
+
+
+                <tr class="success">
+                    <td>Date</td>
+                    <td><strong>Friday, Oct 31, 2025 </strong></td>
+
+                </tr>
+                <tr class="success">
+                    <td>Time</td>
+                    <td><strong>2:00PM-3:00PM Canberra, Melbourne, Sydney</strong></td>
+
+                </tr>
+                <tr class="success">
+                    <td>Register</td>
+                    <td><strong> <a href="https://www.eventbrite.com.au/e/seminar-series-by-sydney-ai-meetup-tickets-1867500166269?aff=oddtdtcreator" target="_blank">Link</a> </strong></td>
+
+                </tr>
+                <tr class="success">
+                    <td>Delivery</td>
+                    <td><strong>Online</strong></td>
+
+                </tr>
+                <tr class="success">
+                    <td>LinkedIn</td>
+                    <td><strong> Join the LinkedIn Group <a href="https://www.linkedin.com/groups/14517465/" style="color: #2a5298;font-weight:600" target="_blank">Sydney AI Meetup Community</a> for the latest event update, discussion, and networking. </strong></td>
+
+                </tr>
+                </tbody>
+<tbody class="event-card"><tr class="info">
+                    <td>Title</td>
+                    <td><strong>Deep Declarative Networks for Shape Design</strong></td>
+                    
+                </tr>
+                <tr class="success">
+                    <td>Speaker</td>
+                    <td><img src="img/invited/2025/StephenGould.jpeg" alt="Stephen Gould" class="speaker-avatar"><strong><a href="#invited">Prof.  Stephen Gould, Australian National University </a> </strong>
+                    </td>
+                    
+                </tr>
+                <tr class="success">
+                    <td>Intro</td>
+                    <td> In this talk, Prof. Stephen will introduce the idea of embedding smooth differentiable optimisation problems inside deep learning architectures, also known as deep declarative networks. Background motivation and theory will be covered, followed by the application of differentiable optimisation to the problem of constrained shape design.
+                    </td>
+                    
+                </tr>
+              
+          
+                <tr class="success">
+                    <td>Date</td>
+                    <td><strong>Wednesday, Sep 17, 2025 </strong></td>
+                    
+                </tr>
+                <tr class="success">
+                    <td>Time</td>
+                    <td><strong>2:00PM-3:00PM Canberra, Melbourne, Sydney</strong></td>
+                    
+                </tr>
+                <tr class="success">
+                    <td>Register</td>
+                    <td><strong> <a href="https://www.eventbrite.com.au/e/seminar-series-by-sydney-ai-meetup-tickets-1653244923069?aff=oddtdtcreator" target="_blank">Link</a> </strong></td>
+                    
+                </tr>
+                <tr class="success">
+                    <td>Delivery</td>
+                    <td><strong>Online</strong></td>
+                    
+                </tr>
+                <tr class="success">
+                    <td>LinkedIn</td>
+                    <td><strong> Join the LinkedIn Group <a href="https://www.linkedin.com/groups/14517465/" style="color: #2a5298;font-weight:600" target="_blank">Sydney AI Meetup Community</a> for the latest event update, discussion, and networking. </strong></td>
+                    
+                </tr>
+                
+        
+                
+                
+            
+
+        
+                <!--
+                </tbody>
+</table>
+
+		    <table class="table" style="width:100%"> -->
+
+                
+                <tbody class="event-card"><tr class="info">
+                    <td>Topic</td>
+                    <td><strong>Seminar on AI Agents</strong></td>
+                    
+                </tr>
+                <tr class="success">
+                    <td>Speaker 1</td>
+                    <td><img src="img/invited/2025/HungLe.jpeg" alt="Hung Le" class="speaker-avatar"><strong><a href="#invited">Dr. Hung Le, Deakin University</a> </strong><br>
+                    <b>Title:</b> Memory in Autonomous Agents: From Reinforcement Learning to Large Language Models
+                        <br>
+                        <b>Intro:</b> AI agents learn to make decisions by interacting with environments to achieve goals. Effective learning requires remembering and leveraging past experiences, yet many current AI agents lack efficient memory, leading to slow and resource-intensive training. This challenge is especially pronounced in complex or uncertain environments, where partial observability, noise, and long-term dependencies make learning and decision-making difficult. In this talk, we explore how memory mechanisms have evolved from classical reinforcement learning agents to modern large language model agents, enabling faster learning, richer context representation, and more strategic exploration. Understanding this progression provides valuable insights for designing more capable, adaptive, and sample-efficient AI agents that can better handle real-world challenges.
+                    </td>
+                    
+                </tr>
+                <tr class="success">
+                    <td>Speaker 2</td>
+                    <td><img src="img/invited/2025/JianglinQiao.jpeg" alt="Jianglin Qiao" class="speaker-avatar"><strong><a href="#invited">Dr. Jianglin Qiao, University of South Australia</a> </strong>
+                        <br>
+                    <b>Title: </b>   Multi-agent Decision Making under Partial Observability <br>
+                    <b>Intro: </b> In many real-world multi-agent systems, decision-making is affected by partial observability, agents cannot access the full state of the environment and must act based on limited observations. When physical separation and mobility constraints restrict agents’ ability to explore and interact, this challenge becomes even more severe, leading to inter-agent partial observability under exploration constraints, where agents can only cooperate with nearby teammates. This situation imposes new demands on achieving effective cooperation. This presentation will first introduce the fundamental principles of multi-agent decision-making under partial observability, then provide an in-depth analysis of how inter-agent partial observability under exploration constraints impacts cooperation and credit assignment, and finally discuss multi-agent reinforcement learning as a solution for decision-making in such settings, with a focus on real-world applications in satellite environments.
+                    </td>
+                    
+                </tr>
+          
+                <tr class="success">
+                    <td>Date</td>
+                    <td><strong>Friday, Aug 29, 2025 </strong></td>
+                    
+                </tr>
+                <tr class="success">
+                    <td>Time</td>
+                    <td><strong>1:00PM-3:00PM Canberra, Melbourne, Sydney</strong></td>
+                    
+                </tr>
+                <tr class="success">
+                    <td>Register</td>
+                    <td><strong> <a href="https://www.eventbrite.com.au/e/seminar-series-by-sydney-ai-meetup-tickets-1584700735559?aff=oddtdtcreator" target="_blank">Link</a> </strong></td>
+                    
+                </tr>
+                <tr class="success">
+                    <td>Delivery</td>
+                    <td><strong>Online (You will receive the link after registration)</strong></td>
+                    
+                </tr>
+                <tr class="success">
+                    <td>LinkedIn</td>
+                    <td><strong> Join the LinkedIn Group <a href="https://www.linkedin.com/groups/14517465/" style="color: #2a5298;font-weight:600" target="_blank">Sydney AI Meetup Community</a> for the latest event update, discussion, and networking. </strong></td>
+                    
+                </tr>
+                </tbody>
+<tbody class="event-card" id="paper-highlights-2025"><tr class="info">
+                    <td>Title</td>
+                    <td><strong>AI Conference (CVPR, ICML, ICLR) Paper Highlights</strong></td>
+                    
+                </tr>
+                <tr class="success">
+                    <td>Date</td>
+                    <td><strong>Wednesday, June 25, 2025 </strong></td>
+                    
+                </tr>
+                <tr class="success">
+                    <td>Time</td>
+                    <td><strong>10:00AM-1:00PM Canberra, Melbourne, Sydney</strong></td>
+                    
+                </tr>
+                <tr class="success">
+                    <td>Register</td>
+                    <td><strong> <a href="https://www.eventbrite.com.au/e/ai-conference-paper-highlights-by-sydney-ai-meetup-tickets-1408705238289?aff=oddtdtcreator" target="_blank">Link</a> </strong></td>
+                    
+                </tr>
+                <tr class="success">
+                    <td>LinkedIn</td>
+                    <td><strong> Join the LinkedIn Group <a href="https://www.linkedin.com/groups/14517465/" style="color: #2a5298;font-weight:600" target="_blank">Sydney AI Meetup Community</a> for the latest event update, discussion, and networking. </strong></td>
+                    
+                </tr>
+         
+                
+                <tr class="success">
+                    <td>Location</td>
+                    <td><strong>Lecture Theatre 123, Level 1 School of Computer Science (J12) <br>
+                        1 Cleveland St, Darlington NSW 2008</strong></td>
+                    
+                </tr>
+                <tr class="success" style="text-align:justify" >
+                    <td>Intro</td>
+                    <td>Join us for a dynamic research sharing session spotlighting cutting-edge papers from ICLR, ICML, and CVPR 2025. This event brings together rising researchers from universities across the greater Sydney area to present and discuss their latest contributions in machine learning and computer vision. It offers a unique opportunity to engage with the vibrant local research community.
+                    </td>
+                    
+                </tr>
+
+                <!-- new item -->
+                </tbody>
+<tbody class="event-card"><tr class="info">
+                    <td>Title</td>
+                    <td><strong>Generative Modeling for Clinically Meaningful and Controllable Medical Image Synthesis</strong></td>
+                    
+                </tr>
+                <tr class="success">
+                    <td>Speaker</td>
+                    <td><img src="img/invited/2025/mingjie.li" alt="Mingjie Li" class="speaker-avatar"><strong><a href="#invited">Dr. Mingjie Li, Stanford University</a> </strong></td>
+                    
+                </tr>
+                <tr class="success">
+                    <td>Guest</td>
+                    <td><img src="img/invited/2025/suneeta.webp" alt="Suneeta Mall" class="speaker-avatar"><strong><a href="#invited">Dr. Suneeta Mall, Head of AI Engineering at Harrison AI</a> </strong></td>
+                    
+                </tr>
+                <tr class="success">
+                    <td>Date</td>
+                    <td><strong>May 21, 2025 </strong></td>
+                    
+                </tr>
+                <tr class="success">
+                    <td>Time</td>
+                    <td><strong>2:00PM-3:30PM Canberra, Melbourne, Sydney</strong></td>
+                    
+                </tr>
+                <tr class="success">
+                    <td>Register</td>
+                    <td><strong> <a href="https://www.eventbrite.sg/e/seminar-series-by-sydney-ai-meetup-tickets-1355989112939?aff=oddtdtcreator" target="_blank">Link</a> </strong></td>
+                    
+                </tr>
+                <tr class="success">
+                    <td>LinkedIn</td>
+                    <td><strong> Join the LinkedIn Group <a href="https://www.linkedin.com/groups/14517465/" style="color: #2a5298;font-weight:600" target="_blank">Sydney AI Meetup Community</a> for the latest event update, discussion, and networking. </strong></td>
+                    
+                </tr>
+                
+                <tr class="success">
+                    <td>Delivery</td>
+                    <td><strong> Online </strong></td>
+                    
+                </tr>
+
+                
+                <tr class="success" style="text-align:justify" >
+                    <td>Intro</td>
+                    <td>Synthesizing medical images that are both clinically interpretable and controllable is essential for advancing diagnostic support, disease monitoring, and automated clinical workflows. In this talk, Dr. Li will present two recent advances that address distinct yet complementary challenges in medical image synthesis. The first introduces Interpretable Counterfactual Generation (ICG)—a novel framework that jointly generates counterfactual chest X-rays and corresponding textual interpretations. Leveraging a multimodal autoregressive model, the framework enables traceable and hypothesis-driven image synthesis aligned with clinical reasoning. The second work focuses on a text-conditioned latent diffusion model that translates non-contrast CT scans into contrast-enhanced counterparts. Guided by explicit text prompts indicating desired contrast phases, the model achieves high-fidelity vascular enhancement across multiple anatomical regions and imaging conditions. Together, these approaches demonstrate how generative models can move beyond visual realism to deliver clinically meaningful, interpretable, and controllable outputs, paving the way for more trustworthy and flexible AI tools in medical imaging.
+                    </td>
+                    
+                </tr>
+                </tbody>
+</table>
+
+            <table class="table" style="width:100%">
+                
+                <tbody class="event-card"><tr class="info">
+                    <td>Title</td>
+                    <td><strong>Boosting Large Language Model Reasoning with Knowledge Graphs</strong></td>
+                    
+                </tr>
+                <tr class="success">
+                    <td>Speaker</td>
+                    <td><img src="img/invited/2025/shiruipan.jpg" alt="Shirui Pan" class="speaker-avatar"><strong><a href="#invited">Prof. Shirui Pan, Griffith University</a> </strong></td>
+                    
+                </tr>
+                <tr class="success">
+                    <td>Date</td>
+                    <td><strong>April 30, 2025 </strong></td>
+                    
+                </tr>
+                <tr class="success">
+                    <td>Time</td>
+                    <td><strong>08:00 PM Canberra, Melbourne, Sydney</strong></td>
+                    
+                </tr>
+                <tr class="success">
+                    <td>Register</td>
+                    <td><strong> <a href="https://www.eventbrite.sg/e/seminar-series-by-sydney-ai-meetup-tickets-1329254348539?aff=oddtdtcreator" target="_blank">Link</a> </strong></td>
+                    
+                </tr>
+                <tr class="success">
+                    <td>LinkedIn</td>
+                    <td><strong> Join the LinkedIn Group <a href="https://www.linkedin.com/groups/14517465/" style="color: #2a5298;font-weight:600" target="_blank">Sydney AI Meetup Community</a> for the latest event update, discussion, and networking. </strong></td>
+                    
+                </tr>
+                
+                <tr class="success">
+                    <td>Delivery</td>
+                    <td><strong> Online </strong></td>
+                    
+                </tr>
+                
+                <!-- <tr class="success">
+                    <td>Location</td>
+                    <td><strong>Lecture Theatre 123, Level 1 School of Computer Science (J12) <br>
+                        1 Cleveland St, Darlington NSW 2008</strong></td>
+                    
+                </tr> -->
+                <!-- <tr class="success">
+                    <td>Streaming</td>
+                    <td><strong><a href='https://macquarie.zoom.us/j/84885675017?pwd=kPpByNIBBzKyabS9WHin39suTzRKYL.1', target="_blank">https://macquarie.zoom.us/j/84885675017?pwd=kPpByNIBBzKyabS9WHin39suTzRKYL.1</a></strong></td>
+                    
+                </tr> -->
+                
+                <!-- <tr class="success">
+                    <td>Catering</td>
+                    <td><strong>Free light lunch, 12:30 pm to 1:00 pm</strong></td>
+                    
+                </tr> -->
+                <tr class="success" style="text-align:justify" >
+                    <td>Intro</td>
+                    <td>Large language models (LLMs) such as ChatGPT and Gemini have gained significant attention due to their emergent abilities and generalizability. However, as black-box models, they face limitations in capturing and accessing factual knowledge. In contrast, knowledge graphs (KGs) provide rich factual information in a structured format, enhancing LLMs' inference and interpretability. In this talk, I will present some recent research on integrating KGs and LLMs for faithful reasoning. Specifically, I will introduce a KG-enhanced LLM approach, Reasoning on Graphs (ROG), which leverages knowledge graphs to enable faithful and interpretable LLM reasoning. ROG follows a planning-retrieval-reasoning paradigm: first, it enables LLMs to generate a plan to retrieve the most relevant knowledge from knowledge graphs; based on the retrieved information, LLMs can then perform faithful reasoning. To further enhance performance, we also develop a graph foundation model that can be applied to new domains, enabling zero-shot reasoning. I will conclude with a brief discussion of future directions in this exciting field.
+                    </td>
+                    
+                </tr>
+                </tbody>
+</table>
+
+
+                <table class="table" style="width:100%">
+                    
+                    <tbody class="event-card"><tr class="info">
+                        <td>Title</td>
+                        <td><strong>3D Generative AI Compression with Context Models</strong></td>
+                        
+                    </tr>
+                    <tr class="success">
+                        <td>Speaker</td>
+                        <td><img src="img/invited/2025/jianfeiCai.jpg" alt="Jianfei Cai" class="speaker-avatar"><strong><a href="#invited">Prof. Jianfei Cai, Monash University</a> </strong></td>
+                        
+                    </tr>
+                    <tr class="success">
+                        <td>Date</td>
+                        <td><strong>Feb 14, 2025 </strong></td>
+                        
+                    </tr>
+                    <tr class="success">
+                        <td>Time</td>
+                        <td><strong>12:30 PM Canberra, Melbourne, Sydney</strong></td>
+                        
+                    </tr>
+                    <tr class="success">
+                        <td>Register</td>
+                        <td><strong> <a href="https://www.eventbrite.com.au/e/seminar-series-by-sydney-ai-meetup-tickets-1231751224069" target="_blank">Link</a> </strong></td>
+                        
+                    </tr>
+                    <tr class="success">
+                        <td>LinkedIn</td>
+                        <td><strong> Join the LinkedIn Group <a href="https://www.linkedin.com/groups/14517465/" style="color: #2a5298;font-weight:600" target="_blank">Sydney AI Meetup Community</a> for the latest event update, discussion, and networking. </strong></td>
+                        
+                    </tr>
+                    
+                    <tr class="success">
+                        <td>Delivery</td>
+                        <td><strong> Online and In Person</strong></td>
+                        
+                    </tr>
+                    
+                    <tr class="success">
+                        <td>Location</td>
+                        <td><strong>Lecture Theatre 123, Level 1 School of Computer Science (J12) <br>
+                            1 Cleveland St, Darlington NSW 2008</strong></td>
+                        
+                    </tr>
+                    <!-- <tr class="success">
+                        <td>Streaming</td>
+                        <td><strong><a href='https://macquarie.zoom.us/j/84885675017?pwd=kPpByNIBBzKyabS9WHin39suTzRKYL.1', target="_blank">https://macquarie.zoom.us/j/84885675017?pwd=kPpByNIBBzKyabS9WHin39suTzRKYL.1</a></strong></td>
+                        
+                    </tr> -->
+                    
+                    <tr class="success">
+                        <td>Catering</td>
+                        <td><strong>Free light lunch, 12:30 pm to 1:00 pm</strong></td>
+                        
+                    </tr>
+                    <tr class="success" style="text-align:justify" >
+                        <td>Intro</td>
+                        <td>While 3D vision is not a new field, it has recently undergone a transformation driven by significant advancements in generative models. 3D Generative AI or Spatial AI has emerged as a major focus within the 3D vision community. At its core, the field has experienced a paradigm shift with the introduction of Neural Radiance Fields (NeRF) and 3D Gaussian Splatting (3DGS), which have redefined 3D representation. Leveraging deep learning techniques and 2D image supervision, these methods have achieved remarkable results in view synthesis. However, their reliance on extensive feature sets and large network parameters poses significant storage challenges. To address this, we have developed a series of innovative approaches—CNC, HAC, and FCGS—focused on efficient and effective compression of these advanced 3D representations. Central to our work is the use of context models, which play a pivotal role in optimizing 3D compression while preserving visual quality. This talk will delve into the design principles and impact of these techniques, paving the way for more efficient 3D vision applications.
+                        </td>
+                        
+                    </tr>
+                </tbody>
+</table>
+
+		    
+		    
+
+          <!-- <div class="container">				
+                <div class="wow fadeInRightBig" data-animation-delay="200">
+                </div>
+            </div>  -->
+        </div>
+    </div>
+
+    
+
+    
+	<!-- Invited Speakers -->
+    <div id ="invited" class="content-section-a" style="padding-top:30px">
+
+        <div class="container">
+			
+            <div class="row">
+				<div class="container">
+
+                <div class="row wow fadeInRightBig"  data-animation-delay="200">
+					<h3 class="section-heading">Invited Speakers</h3>
+                    <p></p>
+                    <br>
+                </div>
+
+                <div class="row wow fadeInRightBig speaker-card"  data-animation-delay="200">
+                    <div class="col-sm-2 wow"  data-animation-delay="200">
+                        <center><img  class="img-responsive img-rounded" style="border-radius: 50%; object-fit: cover" height="150" width="150" src="img/invited/2026/yuankai_qi.jpg" alt="Yuankai Qi"></center>
+                        <h4 class="section-heading"><center><a href="https://researchers.mq.edu.au/en/persons/yuankai-qi" target="blank">Dr Yuankai Qi</a></center></h4>
+                    </div>
+                    <div class="col-sm-8 col-md-offset-1 wow" style="text-align:justify" data-animation-delay="200">
+                        <p>Dr Yuankai Qi is an ARC Future Fellow and Lecturer in Artificial Intelligence at Macquarie University. His research focuses on computer vision, multimodal learning, and embodied AI, with applications in robotics, medical imaging, and video understanding. He has published over 80 papers in leading AI and computer vision venues. His research has received several recognitions, including the ACM Multimedia 2024 Best Paper Award, ICPR 2024 Best Student Paper Award, and the CAAI Outstanding Doctoral Dissertation Award. He serves as Area Chair for flagship AI conferences, including CVPR, ICCV, NeurIPS, ICLR, ICML, and AAAI.</p>
+                    </div>
+                </div>
+
+                <div class="row wow fadeInRightBig speaker-card"  data-animation-delay="200">
+                    <div class="col-sm-2 wow"  data-animation-delay="200">
+                        <center><img  class="img-responsive img-rounded" style="border-radius: 50%; object-fit: cover" height="150" width="150" src="img/invited/2026/changyan_he.webp" alt="Changyan He"></center>
+                        <h4 class="section-heading"><center><a href="https://profiles.newcastle.edu.au/Changyan-He" target="blank">Dr Changyan He</a></center></h4>
+                    </div>
+                    <div class="col-sm-8 col-md-offset-1 wow" style="text-align:justify" data-animation-delay="200">
+                        <p>Dr Changyan He is a Lecturer (Assistant Professor) in the Discipline of Medical Engineering at the University of Newcastle, Australia. His research focuses on the development of advanced robotic systems for minimally invasive surgical procedures, including magnetic microrobots, continuum manipulators, flexible sensors, and intelligent robotic control frameworks. His work aims to transform traditional open surgeries into safer, more precise, and less invasive alternatives. Prior to joining the University of Newcastle, he worked as a postdoctoral researcher at the University of Toronto and The Hospital for Sick Children (SickKids) from 2021 to 2023, where he contributed to several projects in magnetic actuated surgical robots. Dr He received his B.E. in Mechanical and Automation Engineering from Beijing Jiaotong University in 2015 and his Ph.D. from Beihang University in 2021. He was a visiting Ph.D. student at Johns Hopkins University from 2017 to 2019, where he conducted research in surgical robotics.</p>
+                    </div>
+                </div>
+
+                <div class="row wow fadeInRightBig speaker-card"  data-animation-delay="200">
+                    <div class="col-sm-2 wow"  data-animation-delay="200">
+                        <center><img  class="img-responsive img-rounded" style="border-radius: 50%; object-fit: cover" height="150" width="150" src="img/invited/2026/melanie_li.jpg" alt="Melanie Li"></center>
+                        <h4 class="section-heading"><center><a href="https://melanieli.com.au/" target="blank">Dr Melanie Li</a></center></h4>
+                    </div>
+                    <div class="col-sm-8 col-md-offset-1 wow" style="text-align:justify" data-animation-delay="200">
+                        <p>Dr Melanie Li, PhD, is a Senior Generative AI Specialist Solutions Architect at AWS based in Sydney, Australia, where she works with customers to build solutions using state-of-the-art AI/ML tools. She has been actively involved in Agentic AI initiatives across APJ, harnessing the power of generative AI. Prior to joining AWS, Dr Li held data science roles in the financial and retail industries.</p>
+                    </div>
+                </div>
+
+                <div class="row wow fadeInRightBig speaker-card"  data-animation-delay="200">
+                    <div class="col-sm-2 wow"  data-animation-delay="200">
+                        <center><img  class="img-responsive img-rounded" style="border-radius: 50%" height="150" width="150" src="img/invited/2026/dong_gong.jpg" alt=""></center>
+                        <h4 class="section-heading"><center><a href="https://donggong1.github.io/" target="blank">Dr Dong Gong</a></center></h4>
+                    </div>
+                    <div class="col-sm-8 col-md-offset-1 wow" style="text-align:justify" data-animation-delay="200">
+                        <p>Dr. Dong Gong is a Senior Lecturer and ARC DECRA Fellow (2023&ndash;2026) at the School of Computer Science and Engineering, University of New South Wales (UNSW), where he leads a research group. He also holds an adjunct position at the Australian Institute for Machine Learning (AIML), where he was previously a Research Fellow after completing his PhD in December 2018. His research focuses on building self-improving AI systems and continual learning methods that can learn continuously, adapt reliably, and scale efficiently in open-ended and non-stationary environments, with a particular interest in developing these for LLMs, VLMs, and diffusion generative models. He has been actively serving the research community as Area Chair or reviewer for conferences such as CVPR, NeurIPS, ICML, ICLR, ICCV, and ACM MM, and was recognised as an Outstanding Area Chair for CVPR&rsquo;26 and ACM MM&rsquo;24 and an Outstanding Reviewer for NeurIPS&rsquo;18. Homepage: <a href="https://donggong1.github.io/" target="_blank">https://donggong1.github.io/</a></p>
+                    </div>
+                </div>
+
+                <div class="row wow fadeInRightBig speaker-card"  data-animation-delay="200">
+                    <div class="col-sm-2 wow"  data-animation-delay="200">
+                        <center><img  class="img-responsive img-rounded" style="border-radius: 50%" height="150" width="150" src="img/organizer/susan.png" alt=""></center>
+                        <h4 class="section-heading"><center><a href="" target="blank">Dr Susan Zhang</a></center></h4>
+                    </div>
+                    <div class="col-sm-8 col-md-offset-1 wow" style="text-align:justify" data-animation-delay="200">
+                        <p>Dr Susan Zhang, Head of Startup &amp; VC Partnerships, ANZ | Developer Programs. She is a global tech leader, TEDx speaker, and Head of Startup and VC Partnerships for ANZ at NVIDIA. Holding a PhD in Computing and Information Technology, she brings 15 years of leadership experience from Google UK, TikTok in China, Amazon, and Canva AU. She is the bestselling author of 'AI Economy', the Young Australia China Alumni of the Year, and a Judges' Commendation recipient for the Australian Ambassador's Award for Women in Leadership.</p>
+                    </div>
+                </div>
+
+                <div class="row wow fadeInRightBig speaker-card"  data-animation-delay="200">
+                    <div class="col-sm-2 wow"  data-animation-delay="200">
+                        <center><img  class="img-responsive img-rounded" style="border-radius: 50%" height="150" width="150" src="img/invited/2026/johan_barthelemy.png" alt=""></center>
+                        <h4 class="section-heading"><center><a href="" target="blank">Dr Johan Barthelemy</a></center></h4>
+                    </div>
+                    <div class="col-sm-8 col-md-offset-1 wow" style="text-align:justify" data-animation-delay="200">
+                        <p>Dr. Johan Barthelemy is passionate about applied research, intelligent video analytics, and deploying AI in embedded systems. He previously led SMART's Digital Living Lab, conducting research on AI and edge computing for internet-of-things applications (AIoT). Dr. Barthelemy has also developed large agent-based simulations for high-performance computing facilities. He is part of the Strategic Researcher Engagement team at NVIDIA.</p>
+                    </div>
+                </div>
+
+                <div class="row wow fadeInRightBig speaker-card"  data-animation-delay="200">
+
+                    <div class="col-sm-2 wow"  data-animation-delay="200">
+                        <center><img  class="img-responsive img-rounded" style="border-radius: 50%" height="150" width="150" src="img/invited/2026/ian_abraham.jpeg" alt=""></center>
+                        <h4 class="section-heading"><center><a href="" target="blank">Dr Ian Abraham</a></center></h4>
+                    </div>
+                    <div class="col-sm-8 col-md-offset-1 wow" style="text-align:justify" data-animation-delay="200">
+                        <!-- <p>   </p> -->
+                        <p>Ian Abraham is a Senior Lecturer in the School of Electrical and Computer Engineering at University of Sydney and part of the Australian Centre For Robotics (ACFR). His research sits at the intersection of robotics, optimisation, optimal control, machine learning, and artificial intelligence. His interests are in developing computational methods that enable robotic systems to intelligently interact with, explore, and learn in extreme and remote environments and through collaboration with other robots. He has been recognised with numerous prestigious awards, including an NSF CAREER award as a professor in the US. Previously he was an Assistant Professor at Yale University in the Mechanical Engineering and Computer Science Departments after spending some time as a Postdoctoral Scholar at the Robotics Institute at Carnegie Mellon University.</p>
+                    </div>
+
+
+                </div>
+
+                <div class="row wow fadeInRightBig speaker-card"  data-animation-delay="200">
+
+                    <div class="col-sm-2 wow"  data-animation-delay="200">
+                        <center><img  class="img-responsive img-rounded" style="border-radius: 50%" height="150" width="150" src="img/invited/2026/lingqiao.jpeg" alt=""></center>
+                        <h4 class="section-heading"><center><a href="" target="blank">A/Prof Lingqiao Liu</a></center></h4>
+                    </div>
+                    <div class="col-sm-8 col-md-offset-1 wow" style="text-align:justify" data-animation-delay="200">   
+                        <!-- <p>   </p> -->
+                        <p>Lingqiao Liu is an Associate Professor in the School of Computer Science at The University of Adelaide, Australia, and an Academic Member of the Australian Institute for Machine Learning (AIML). He was a recipient of the Australian Research Council (ARC) Discovery Early Career Researcher Award (DECRA) and the University of Adelaide Research Fellowship in 2016.
+
+His research spans machine learning, computer vision, and natural language processing, with the overarching goal of building practical machine learning systems that are data-efficient, robust, and generalisable in real-world environments. His earlier work focused on learning under limited supervision, including semi-supervised, unsupervised, few-shot, and zero-shot learning, as well as improving the generalisation capability of machine learning systems through domain generalisation and compositional learning. More recently, his research has shifted toward generative models across multiple modalities, with a particular focus on data-efficient learning and generalisable adaptation of generative models for different tasks and application scenarios.</p>
+                    </div>
+
+                    
+                </div>
+
+                <div class="row wow fadeInRightBig speaker-card"  data-animation-delay="200">
+                    <div class="col-sm-2 wow"  data-animation-delay="200">
+                        <center><img  class="img-responsive img-rounded" style="border-radius: 50%" height="150" width="150" src="img/invited/2025/Mehrtash.png" alt=""></center>
+                        <h4 class="section-heading"><center><a href="" target="blank">A/Prof Mehrtash Harandi</a></center></h4>
+                    </div>
+                    <div class="col-sm-8 col-md-offset-1 wow" style="text-align:justify" data-animation-delay="200">
+                        <p>Mehrtash Harandi is an Associate Professor of AI in the Department of Electrical and Computer Systems Engineering (ECSE) and the Director of the AI discipline at the Faculty of Engineering, Monash University. His research focuses on machine learning, computer vision, and optimization, with particular interests in learning with limited supervision, continual and lifelong learning, optimization over structured spaces (e.g., Riemannian geometry), and responsible AI (e.g., machine unlearning). His work aims to make AI systems more adaptable, robust, and ethically aligned.Before joining Monash, Mehrtash was a Research Scientist at National ICT Australia (NICTA) and Data61-CSIRO, where he contributed to the development of several award-winning technologies, including a face detection and recognition system that received the Best Research and Development Software award (iAward National, Australia). His research has been recognized through competitive grants, including ARC Discovery and DARPA funding.</p>
+                    </div>
+                </div>
+
+                <div class="row wow fadeInRightBig speaker-card"  data-animation-delay="200">
+                    <div class="col-sm-2 wow"  data-animation-delay="200">
+                        <center><img  class="img-responsive img-rounded" style="border-radius: 50%" height="150" width="150" src="img/invited/2025/StephenGould.jpeg" alt=""></center>
+                        <h4 class="section-heading"><center><a href="" target="blank">Prof. Stephen Gould</a></center></h4>
+                    </div>
+                    <div class="col-sm-8 col-md-offset-1 wow" style="text-align:justify" data-animation-delay="200">
+                        <p>Stephen Gould is a Professor of Computer Science at the Australian National University (ANU). He is a former Australian Research Council (ARC) Future Fellow, ARC Postdoctoral Fellow, Microsoft Faculty Fellow, Contributed Researcher at Data61, Principal Research Scientist at Amazon Inc, Director of the ARC Centre of Excellence in Robotic Vision, and Amazon Scholar. Stephen received his BSc degree in mathematics and computer science and BE degree in electrical engineering from the University of Sydney in 1994 and 1996, respectively. He received his MS degree in electrical engineering from Stanford University in 1998. He then worked in industry for several years where he co-founded Sensory Networks, which later sold to Intel in 2013. In 2005 he returned to Stanford University and was awarded his PhD degree in 2010. In November 2010, he moved back to Australia to take up a faculty position at the ANU. Stephen has broad interests in the areas of computer and robotic vision, machine learning, deep learning, structured prediction, and optimization. He teaches courses on advanced machine learning, research methods in computer science, and the craft of computing. His main research focus is on automatic semantic, dynamic and geometric understanding of images and videos.</p>
+                    </div>
+                </div>
+
+                <div class="row wow fadeInRightBig speaker-card"  data-animation-delay="200">
+                    <div class="col-sm-2 wow"  data-animation-delay="200">   
+                        <center><img  class="img-responsive img-rounded" style="border-radius: 50%" height="150" width="150" src="img/invited/2025/HungLe.jpeg" alt=""></center>
+                        <h4 class="section-heading"><center><a href="" target="blank">Dr Hung Le  </a></center></h4>
+                    </div>
+                    <div class="col-sm-8 col-md-offset-1 wow" style="text-align:justify" data-animation-delay="200">   
+                        <!-- <p>   </p> -->
+                        <p>Dr. Hung Le is an ARC DECRA Fellow and a Lecturer at Deakin University, specializing in deep reinforcement learning. He leads PhD research in machine learning, reinforcement learning and large language models at the Applied Artificial Intelligence Initiative (A2I2). His work focuses on developing neural memory-augmented agents, with applications in health, robotics, dialogue systems, and natural language processing. Dr. Le regularly publishes in top AI venues such as NeurIPS, ICLR and ICML.</p>
+                    </div>
+                </div>
+                <div class="row wow fadeInRightBig speaker-card"  data-animation-delay="200">
+                    <div class="col-sm-2 wow"  data-animation-delay="200">   
+                        <center><img  class="img-responsive img-rounded" style="border-radius: 50%" height="150" width="150" src="img/invited/2025/JianglinQiao.jpeg" alt=""></center>
+                        <h4 class="section-heading"><center><a href="" target="blank">Dr Jianglin Qiao </a></center></h4>
+                    </div>
+                    <div class="col-sm-8 col-md-offset-1 wow" style="text-align:justify" data-animation-delay="200">   
+                        <!-- <p>   </p> -->
+                        <p>Dr. Jianglin Qiao received a Bachelor of Electrical Engineering from the University of Sydney. He holds a dual-award PhD in Computer Science from Western Sydney University and Universitat Autònoma de Barcelona (UAB). He is currently a research fellow at the University of South Australia, working on a SmartSat CRC-funded project about real-time satellite tasking and resource allocation. His research mainly focuses on multi-agent systems, multi-agent reinforcement learning, and game theory with application domains in space and transportation.</p>
+                    </div>
+                </div>
+                <!-- past speakers -->
+                <div class="row wow fadeInRightBig speaker-card"  data-animation-delay="200">
+                    <div class="col-sm-2 wow"  data-animation-delay="200">   
+                        <center><img  class="img-responsive img-rounded" style="border-radius: 50%" height="150" width="150" src="img/invited/2025/mingjie.li" alt=""></center>
+                        <h4 class="section-heading"><center><a href="" target="blank">Dr Mingjie Li  </a></center></h4>
+                    </div>
+                    <div class="col-sm-8 col-md-offset-1 wow" style="text-align:justify" data-animation-delay="200">   
+                        <!-- <p>   </p> -->
+                        <p>Dr. Mingjie Li is a postdoctoral scholar at the Laboratory of Artificial Intelligence in Medicine and Biomedical Physics at Stanford University. His research focuses on medical generative modeling, with the goal of developing clinically meaningful and controllable image synthesis methods to support diagnosis and treatment planning. He received his Ph.D. from the University of Technology Sydney. His work has been published in top-tier venues including T-PAMI, CVPR, NeurIPS, and ECCV. He also serves as a regular reviewer for leading journals and conferences such as IEEE TNNLS, IEEE ToMM, CVPR, and NeurIPS.</p>
+                    </div>
+                </div>
+                <div class="row wow fadeInRightBig speaker-card"  data-animation-delay="200">
+                    <div class="col-sm-2 wow"  data-animation-delay="200">   
+                        <center><img  class="img-responsive img-rounded" style="border-radius: 50%" height="150" width="150" src="img/invited/2025/suneeta.webp" alt=""></center>
+                        <h4 class="section-heading"><center><a href="" target="blank">Dr Suneeta Mall  </a></center></h4>
+                    </div>
+                    <div class="col-sm-8 col-md-offset-1 wow" style="text-align:justify" data-animation-delay="200">   
+                        <!-- <p>   </p> -->
+                        <p>Suneeta is passionate about solving real-world problems with engineering, data, science, and machine learning. She's a PhD in applied science with a computer science and engineering background. She has extensive distributed, scalable computing and machine learning experience from IBM Software Labs, Expedita, USyd, Nearmap and more recently harrison.ai. She currently leads the AI Engineering division of harrison.ai, a clinician-led artificial intelligence medical technology company tackling some of the biggest issues in healthcare causing inequitable diagnosis today. She believes in lifelong learning and is passionate about knowledge sharing. She is also an author for O'Reilly and writes technical blogs in her spare time.</p>
+                    </div>
+                </div>
+                <div class="row wow fadeInRightBig speaker-card"  data-animation-delay="200">
+                    <div class="col-sm-2 wow"  data-animation-delay="200">   
+                        <center><img  class="img-responsive img-rounded" style="border-radius: 50%" height="150" width="150" src="img/invited/2025/shiruipan.jpg" alt=""></center>
+                        <h4 class="section-heading"><center><a href="" target="blank">Prof. Shirui Pan</a></center></h4>
+                    </div>
+                    <div class="col-sm-8 col-md-offset-1 wow" style="text-align:justify" data-animation-delay="200">   
+                        <!-- <p>   </p> -->
+                        <p>Shirui Pan received his Ph.D. in Computer Science from the University of Technology Sydney (UTS) and is a Professor in the School of Information and Communication Technology at Griffith University, Australia. His research focuses on data mining and machine learning and has been published in top venues, including Nature Machine Intelligence, KDD, and ICLR, among others. He has received several prestigious awards, including the 2024 IEEE CIS TNNLS Outstanding Paper Award, the 2020 IEEE ICDM Best Student Paper Award, the 2024 AI’s 10 to Watch recognition, and the 2024 IEEE ICDM Tao Li Award. He is also an ARC Future Fellow.</p>
+                    </div>
+                </div>
+                <div class="row wow fadeInRightBig speaker-card"  data-animation-delay="200">
+                    <div class="col-sm-2 wow"  data-animation-delay="200">   
+                        <center><img  class="img-responsive img-rounded" style="border-radius: 50%" height="150" width="150" src="img/invited/2025/jianfeiCai.jpg" alt=""></center>
+                        <h4 class="section-heading"><center><a href="" target="blank">Prof. Jianfei Cai  </a></center></h4>
+                    </div>
+                    <div class="col-sm-8 col-md-offset-1 wow" style="text-align:justify" data-animation-delay="200">   
+                        <!-- <p>   </p> -->
+                        <p>Jianfei Cai is a Professor at Faculty of IT, Monash University, where he had served as the inaugural Head for the Data Science & AI Department. Before that, he was Head of Visual and Interactive Computing Division and Head of Computer Communications Division in Nanyang Technological University (NTU). His major research interests include computer vision, deep learning and multimedia. He has successfully trained 40+ PhD students with three getting NTU SCSE Outstanding PhD thesis award and one getting Monash FIT Graduate Research Student Excellence Award. Many of his PhD students joined leading IT companies such as Meta, Apple, Amazon, Adobe and TikTok or become faculty members in reputable universities. He is a co-recipient of paper awards in ACCV, ICCM, IEEE ICIP and MMSP, and a winner of Monash FIT’s Dean's Researcher of the Year Award. He serves or has served as an Associate Editor for TPAMI, IJCV, IEEE T-IP, T-MM, and T-CSVT as well as serving as Area Chair for CVPR, ICCV, ECCV, IJCAI, ACM Multimedia, ICME, ICIP and ISCAS. He was the Chair of IEEE CAS VSPC-TC during 2016-2018. He had served as the leading TPC Chair for IEEE ICME 2012 and the best paper award committee chair & co-chair for IEEE T-MM 2020 & 2019. He is the leading General Chair for ACM Multimedia 2024, and a Fellow of IEEE.</p>
+                    </div>
+                </div>
+                
+                
+                <p>   </p>
+
+
+           	 </div>
+        	</div>
+    	</div>
+	</div>
+	
+    <!--Participating organizations-->
+    <div id="orgs" class="content-section-b" style="padding-top:30px">
+        <div class="container">
+            <div class="wow fadeInRightBig" data-animation-delay="200">
+                <h3 class="section-heading">Participating Organizations</h3>
+            </div>
+            <div class="orgs-grid">
+                <a class="org-logo" href="https://www.uts.edu.au/" target="_blank" title="University of Technology Sydney">
+                    <img src="img/orgs/uts.png" alt="University of Technology Sydney">
+                </a>
+                <a class="org-logo" href="https://www.unsw.edu.au/" target="_blank" title="UNSW Sydney">
+                    <img src="img/orgs/unsw.png" alt="UNSW Sydney">
+                </a>
+                <a class="org-logo" href="https://www.sydney.edu.au/" target="_blank" title="University of Sydney">
+                    <img src="img/orgs/usyd.png" alt="University of Sydney">
+                </a>
+                <a class="org-logo" href="https://www.mq.edu.au/" target="_blank" title="Macquarie University">
+                    <img src="img/orgs/mq.jpg" alt="Macquarie University">
+                </a>
+                <a class="org-logo" href="https://www.uow.edu.au/" target="_blank" title="University of Wollongong">
+                    <img src="img/orgs/uow.png" alt="University of Wollongong">
+                </a>
+                <a class="org-logo" href="https://www.westernsydney.edu.au/" target="_blank" title="Western Sydney University">
+                    <img src="img/orgs/wsu.png" alt="Western Sydney University">
+                </a>
+                <a class="org-logo" href="https://www.csiro.au/" target="_blank" title="CSIRO">
+                    <img src="img/orgs/csiro.png" alt="CSIRO">
+                </a>
+            </div>
+        </div>
+    </div>
+
+    <!-- Sponsor -->
+    <div id="sponsor" class="content-section-a" style="padding-top:30px">
+        <div class="container">
+            <div class="wow fadeInRightBig" data-animation-delay="200">
+                <h3 class="section-heading">Sponsors</h3>
+            </div>
+
+            <div class="sponsor-tier-row sponsor-flat-row">
+                <a class="sponsor-card sponsor-card-bronze" href="https://www.tiktok.com/" target="_blank" title="TikTok">
+                    <img src="img/sponsor/TikTok-logo-CMYK-Horizontal-Black.png" alt="TikTok">
+                </a>
+                <a class="sponsor-card sponsor-card-bronze" href="https://about.google/" target="_blank" title="Google">
+                    <img src="img/sponsor/Google logo.png" alt="Google">
+                </a>
+                <a class="sponsor-card sponsor-card-bronze sponsor-card-tall" href="https://www.unsw.edu.au/unsw-ai" target="_blank" title="UNSW AI Institute">
+                    <img src="https://www.unsw.edu.au/content/unsw-sites/au/en/unsw-ai/_jcr_content/root/responsivegrid-layout-fixed-width/responsivegrid-full-bottom/column_layout/par_2_2_50/column_layout/par_1/image.coreimg.82.700.png/1765254394386/2024-07-ai-institute-logo-800x380.png" alt="UNSW AI Institute">
+                </a>
+                <a class="sponsor-card sponsor-card-bronze" href="https://aws.amazon.com/" target="_blank" title="Amazon Web Services">
+                    <img src="img/sponsor/AWS_logo_RGB.png" alt="Amazon Web Services">
+                </a>
+                <a class="sponsor-card sponsor-card-bronze" href="https://www.uts.edu.au/about/faculty-engineering-and-information-technology" target="_blank" title="UTS Faculty of Engineering and IT">
+                    <img src="img/sponsor/UTS_faculty_eng_IT_Logo.png" alt="UTS Faculty of Engineering and IT">
+                </a>
+                <a class="sponsor-card sponsor-card-bronze" href="https://www.nvidia.com/" target="_blank" title="NVIDIA">
+                    <img src="img/sponsor/NVLogo_2D.png" alt="NVIDIA">
+                </a>
+            </div>
+        </div>
+    </div>
+
+
+	<!-- Committee -->
+    <div id="commitee" class="content-section-b" style="padding-top:30px">
+
+        <div class="container">
+            <div class="wow fadeInRightBig" data-animation-delay="200">
+                <h3 class="section-heading">Committee</h3>
+            </div>
+            <div class="committee-row">
+                <a class="committee-card" href="https://scholars.uow.edu.au/lei-wang" target="_blank">
+                    <span class="committee-role">Chair</span>
+                    <span class="committee-name">Lei Wang</span>
+                    <span class="committee-affil">University of Wollongong</span>
+                </a>
+            </div>
+            <div class="committee-row">
+                <a class="committee-card" href="https://profiles.uts.edu.au/Qiang.Wu" target="_blank">
+                    <span class="committee-role">Treasurer</span>
+                    <span class="committee-name">Qiang Wu</span>
+                    <span class="committee-affil">University of Technology Sydney</span>
+                </a>
+            </div>
+            <div class="committee-row">
+                <a class="committee-card" href="https://www.unsw.edu.au/staff/dong-gong" target="_blank">
+                    <span class="committee-role">Seminar Chair</span>
+                    <span class="committee-name">Dong Gong</span>
+                    <span class="committee-affil">UNSW</span>
+                </a>
+                <a class="committee-card" href="https://www.sydney.edu.au/engineering/about/our-people/academic-staff/c-xu.html" target="_blank">
+                    <span class="committee-role">Seminar Chair</span>
+                    <span class="committee-name">Chang Xu</span>
+                    <span class="committee-affil">University of Sydney</span>
+                </a>
+            </div>
+            <div class="committee-row">
+                <a class="committee-card" href="https://sites.google.com/site/yuankiqi/home" target="_blank">
+                    <span class="committee-role">Publicity Chair</span>
+                    <span class="committee-name">Yuankai Qi</span>
+                    <span class="committee-affil">Macquarie University</span>
+                </a>
+            </div>
+            <!-- <div class="committee-row">
+                <a class="committee-card" href="https://www.uow.edu.au/about/governance/governance-structure/university-council/susan-zhang/" target="_blank">
+                    <span class="committee-role">Industry Chair</span>
+                    <span class="committee-name">Susan Zhang</span>
+                    <span class="committee-affil">University of Wollongong</span>
+                </a>
+            </div> -->
+            <div class="committee-row committee-members">
+                <a class="committee-card" href="https://profiles.uts.edu.au/Ling.Chen" target="_blank">
+                    <span class="committee-role">Member</span>
+                    <span class="committee-name">Ling Chen</span>
+                    <span class="committee-affil">University of Technology Sydney</span>
+                </a>
+                <a class="committee-card" href="https://www.westernsydney.edu.au/staff_profiles/WSU/associate_professor_yi_guo" target="_blank">
+                    <span class="committee-role">Member</span>
+                    <span class="committee-name">Yi Guo</span>
+                    <span class="committee-affil">Western Sydney University</span>
+                </a>
+                <a class="committee-card" href="https://scholars.uow.edu.au/markus-hagenbuchner" target="_blank">
+                    <span class="committee-role">Member</span>
+                    <span class="committee-name">Markus Hagenbuchner</span>
+                    <span class="committee-affil">University of Wollongong</span>
+                </a>
+                <a class="committee-card" href="https://scholars.uow.edu.au/lam-phung" target="_blank">
+                    <span class="committee-role">Member</span>
+                    <span class="committee-name">Son Lam Phung</span>
+                    <span class="committee-affil">University of Wollongong</span>
+                </a>
+                <a class="committee-card" href="https://www.westernsydney.edu.au/staff_profiles/WSU/doctor_rosalind_wang" target="_blank">
+                    <span class="committee-role">Member</span>
+                    <span class="committee-name">Rosalind Wang</span>
+                    <span class="committee-affil">Western Sydney University</span>
+                </a>
+                <a class="committee-card" href="https://profiles.uts.edu.au/Yanjun.Zhang" target="_blank">
+                    <span class="committee-role">Member</span>
+                    <span class="committee-name">Yanjun Zhang</span>
+                    <span class="committee-affil">University of Technology Sydney</span>
+                </a>
+                <a class="committee-card" href="https://www.nvidia.com/" target="_blank">
+                    <span class="committee-role">Member</span>
+                    <span class="committee-name">Susan Zhang</span>
+                    <span class="committee-affil">NVIDIA</span>
+                </a>
+                <a class="committee-card" href="https://researchers.westernsydney.edu.au/en/persons/hao-wu" target="_blank">
+                    <span class="committee-role">Member</span>
+                    <span class="committee-name">Hao Wu</span>
+                    <span class="committee-affil">Western Sydney University</span>
+                </a>
+                <a class="committee-card" href="https://researchers.westernsydney.edu.au/en/persons/junda-lu" target="_blank">
+                    <span class="committee-role">Member</span>
+                    <span class="committee-name">Junda Lu</span>
+                    <span class="committee-affil">Western Sydney University</span>
+                </a>
+                <a class="committee-card" href="https://scholars.uow.edu.au/jie-yang" target="_blank">
+                    <span class="committee-role">Member</span>
+                    <span class="committee-name">Jack Yang</span>
+                    <span class="committee-affil">University of Wollongong</span>
+                </a>
+                <span class="committee-card">
+                    <span class="committee-role">Member</span>
+                    <span class="committee-name">Yuemin Wu</span>
+                    <span class="committee-affil">University of Sydney</span>
+                </span>
+                <span class="committee-card">
+                    <span class="committee-role">Member</span>
+                    <span class="committee-name">Yihao Zhang</span>
+                    <span class="committee-affil">Macquarie University</span>
+                </span>
+                <span class="committee-card">
+                    <span class="committee-role">Member</span>
+                    <span class="committee-name">Jack Humphreys</span>
+                    <span class="committee-affil">University of Wollongong</span>
+                </span>
+            </div>
+        </div>
+    </div>
+
+	<!-- Program Committee -->
+
+   
+        <!-- /.container -->
+
+
+    <!-- Sponsor -->
+    <!-- <div id ="sponsors" class="content-section-a" style="border-top: 0"> -->
+        <!-- <div class="container">			 -->
+            <!-- <div class="row">			 -->
+				<!--div class="col-sm-6 pull-right wow fadeInRightBig">
+                    <img class="img-responsive " src="img/ipad.png" alt="">
+                </div-->				
+                <!-- <div class="wow fadeInRightBig" data-animation-delay="200">    -->
+                    <!-- <h3 class="section-heading"> Sponsor </h3> -->
+					<!--div class="sub-title lead3">Lorem ipsum dolor sit atmet sit dolor greand fdanrh<br> sdfs sit atmet sit dolor greand fdanrh sdfs</div-->
+                    <!-- <p class="lead"  style="text-align:justify"> -->
+						<!-- <a href=" " target="_blank"><img src="img/sponsor/XXX.png" width="300"></a> -->
+					<!-- </p> -->
+					 <!--p><a class="btn btn-embossed btn-primary" href="#" role="button">View Details</a> 
+					 <a class="btn btn-embossed btn-info" href="#" role="button">Visit Website</a></p-->
+				<!-- </div>    -->
+            <!-- </div> -->
+        <!-- </div> -->
+        <!-- /.container -->
+    <!-- </div> -->
+	
+	<div id="contacts" class="content-section-c">
+		<div class="contacts-bg"></div>
+		<div class="container contacts-inner">
+			<h3 class="section-heading contacts-heading">Get in touch</h3>
+			<p class="contacts-lead">For enquiries about events, sponsorship, or speaking opportunities, reach out to the organizing committee.</p>
+			<div class="contacts-actions">
+				<a class="contacts-cta contacts-cta-primary" href="mailto:sydneyaimeetup@mq.edu.au">
+					<span class="contacts-cta-icon">&#9993;</span>
+					sydneyaimeetup@mq.edu.au
+				</a>
+				<a class="contacts-cta contacts-cta-secondary" href="https://www.linkedin.com/groups/14517465/" target="_blank">
+					Join LinkedIn Community &rarr;
+				</a>
+			</div>
+			<div class="contacts-footer">
+				&copy; Sydney AI Meetup &middot; sydneyaimeetup.org
+			</div>
+		</div>
+	</div>
+
+   
+    <footer>
+    
+    </footer>
+
+    <!-- JavaScript -->
+    <script src="js/jquery-1.10.2.js"></script>
+    <script src="js/bootstrap.js"></script>
+	<script src="js/owl.carousel.js"></script>
+	<script src="js/script.js"></script>
+	<!-- StikyMenu -->
+	<script src="js/stickUp.min.js"></script>
+	<script type="text/javascript">
+	  jQuery(function($) {
+		$(document).ready( function() {
+		  $('.navbar-default').stickUp();
+		  
+		});
+	  });
+	
+	</script>
+	<!-- Smoothscroll -->
+	<script type="text/javascript" src="js/jquery.corner.js"></script> 
+	<script src="js/wow.min.js"></script>
+	<script>
+	 new WOW().init();
+	</script>
+	<script src="js/classie.js"></script>
+	<script src="js/uiMorphingButton_inflow.js"></script>
+	<!-- Magnific Popup core JS file -->
+	<script src="js/jquery.magnific-popup.js"></script> 
+
+	<script>
+	// Collapse mobile navbar when clicking outside the navbar, or tapping a menu link.
+	(function() {
+		function closeIfOpen() {
+			var collapsed = document.querySelector('.navbar-collapse.in');
+			if (collapsed) {
+				var toggle = document.querySelector('.navbar-default .navbar-toggle');
+				if (toggle) toggle.click();
+			}
+		}
+		document.addEventListener('click', function(e) {
+			var nav = document.querySelector('nav.navbar-default');
+			if (!nav) return;
+			if (nav.contains(e.target)) {
+				// Inside navbar — only close if user tapped a menu link
+				if (e.target.closest && e.target.closest('.navbar-collapse .nav.navbar-nav a')) {
+					setTimeout(closeIfOpen, 50);
+				}
+				return;
+			}
+			closeIfOpen();
+		}, true);  // useCapture: catch the event before anything else can stop it
+	})();
+	</script>
+</body>
+
+</html>
