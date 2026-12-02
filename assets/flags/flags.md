@@ -43,6 +43,10 @@ hotlinked and no page loads an image from another origin.
   source and kept unchanged
 - `cz.svg` — Czechia (Prague), retrieved 2026-12-02 from the same `flagcdn.com`
   source and kept unchanged
+- `cn.svg` — China (Shanghai), retrieved 2026-12-02 from the same `flagcdn.com`
+  source and kept unchanged
+- `ro.svg` — Romania (Bucharest), retrieved 2026-12-02 from the same
+  `flagcdn.com` source and kept unchanged
 - `de.svg`, `my.svg`, `no.svg` and `th.svg` follow the same source and licence.
 
 `plan-event/scripts/city_index.py` fails loudly if a city in

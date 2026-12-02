@@ -1,0 +1,40 @@
+{
+ "city_slug": "bucharest-ro",
+ "city_name": "Bucharest",
+ "country": "Romania",
+ "target_date": null,
+ "date_window": "2027-01-01 to 2027-12-31",
+ "target_attendance": 50,
+ "currency": "RON",
+ "currency_assumptions": [
+  "Venue prices are stored as printed: cost_local_amount / cost_local_currency is the operator figure in RON where the page prints lei, and in EUR where the page prints euro. estimated_cost_usd is converted at the ECB reference rates for 02 Dec 2026 saved as captures/fx_ecb.xml: 1 EUR = 5.3379 RON and 1 EUR = 1.0856 USD, i.e. 1 USD = 4.917004 RON. The derivation is in fx_evidence_2026-12-02.md.",
+  "Printed hourly rates are stored in hourly_rate_local and multiplied by the eight-hour fallback (09:00-17:00) only; every such record carries cost_basis estimated_from_rate and the multiplication is stated in rate_estimate_note. Printed day bands and interval prices are stored as published_rate and are never multiplied.",
+  "No figure is adjusted for VAT, service charge or deposit in either direction. Romanian venue pages in this set generally print prices without VAT or state the VAT rate; every record carries a final_quote question naming the printed figure.",
+  "Scoring uses the 8-hour fallback window and the scorer's --event-date is the research access date 2026-12-02 because no 2027 date is selected. No 2027 date is selected or proposed anywhere in this bundle."
+ ],
+ "workflow_phase": "venue",
+ "budget_usd": 5000.0,
+ "research_completed_on": "2026-12-02",
+ "holiday_and_school_context_note": "The installed plan-event registry carries the approved RO public layer and the RO:bucuresti school layer. Public holidays read from the registry for 2027: 1 January (Fri, New Year's Day), 2 January (Sat), 6 January (Wed, Epiphany), 7 January (Thu, Synaxis of St John the Baptist), 24 January (Sun, Union Day), Good Friday 30 April (Fri), Labour Day 1 May (Sat), Easter Sunday 2 May (Sun), Easter Monday 3 May (Mon), Children's Day 1 June (Tue), Pentecost 20 June (Sun), Whit Monday 21 June (Mon), Dormition 15 August (Sun), St Andrew 30 November (Tue), National Day 1 December (Wed), Christmas 25 December (Sat) and 26 December (Sun). The RO:bucuresti school layer prints: winter break 23 December 2026-10 January 2027; February movable break 22-27 February 2027; Easter break 24 April-4 May 2027; summer break 19 June-5 September 2027. The registry's coverage rows run 2027-01-01 to 2027-09-05; the 2027/2028 school-structure order was not published at access, so 6 September 2027 onward is an audited unknown and no autumn or Christmas 2027 school break is asserted.",
+ "open_questions": [
+  "No date is selected or proposed. The whole 2027 calendar year was swept and the venue set is date-independent; every venue carries its own availability and 09:00-21:00 window question.",
+  "22 live rooms were assessed across five clusters: Centru Civic/Unirii nine, Calea Victoriei/Piața Romană five, Dorobanți/Aviatorilor three, Floreasca/Barbu Văcărescu three, Cotroceni/Palatul Parlamentului two. 17 are shortlist_ready, 5 are leads (ARCUB Sala Atelier and Grand Hotel Continental Sala Grigorescu with no printed headcount, Hotel Caro with no per-room headcount, Spaces Barbu Văcărescu whose page served a JavaScript shell, and Urban Hub whose operator capacity of 40 conflicts with a press report of 50-70), and none is eligible.",
+  "8 of 22 records carry a printed price or rate; 14 print no usable price and carry a cost_unknown question.",
+  "The priced eight range from 71.18 USD (ARCUB Sala Studio, the 350 lei/day floor of a printed band) to 1,042.16 USD for eight hours (Commons Unirii rooms at the printed 120 EUR/hour); the highest printed figure is still far inside the USD 5,000 soft budget.",
+  "Alcohol is unknown on all 22 records: no captured venue page states that a hired room may serve or sell alcohol, so no yes or no is asserted.",
+  "Food delivery is unknown on all 22 records. Catering is answered on seven (5 in_house_available, 1 outside_allowed at V7 Opera, 1 in_house_only at AMBIANCE) and unknown on 15.",
+  "Screen is confirmed on 13 records and unknown on 9; wifi is confirmed on 12 and unknown on 10; recording is likely_good on one record (ARCUB Sala Studio, printed audio-video recording suitability) and unknown on 21.",
+  "Transit is named with a station or walk time on seven records (Commons Unirii twice, Commons Romana, Capital Plaza twice, V7 Opera, AMBIANCE) and explicitly unknown on the other 15; no stop is inferred from an address or a building name.",
+  "Coordinates are sourced for 22 of 22 records: 8 building-level, 4 address-level and 10 street-level pins, each equal to a point in the saved Nominatim response for the printed address. Four of the street-level pins (ARCUB, Commons Unirii, Education Point, Courtyard) carry no house-number point in the response.",
+  "Photos: 4 verified operator images across 4 rooms (Nod twice, Herăstrău once, AMBIANCE once); 18 rooms have no identifying image and are listed in photos.raw.json.",
+  "No venue in the set prints a 09:00-21:00 interval. Three records across two venues print a daytime interval that reaches 17:00 or later (both Education Point rooms 09:00-17:30; AMBIANCE 09:00-18:00) and all three carry a window question; the other 19 records are window-unknown.",
+  "8 community records were built, each with a public page contact route: 4 active on dated 2026 in-person editions, 3 intermittent, 1 dormant.",
+  "3 organiser-dated 2027 events were captured (How to Web 5-7 October; CHEP 13-17 September; AI Expo Europe 31 October-1 November); all three print a venue.",
+  "The Palace of the Parliament (CIC) was not built into a record: the official CIC page failed TLS from the curation host and no per-room capacity or tariff page was captured; a news report of about 5,000 EUR/day for Sala Unirii is not operator evidence.",
+  "One Hub Events (onehubevents.ro) was excluded: the domain returned NXDOMAIN at access, so its cached 50-seat / 2,450 lei full-day claim has no saved response behind it."
+ ],
+ "recommendation": {
+  "selected_venue": null,
+  "rationale": "Run A evidence package only. No venue is selected and no date is proposed; the reader decides both from the evidence. The scorer tiers are recorded in venues.shortlist.json at the 8-hour fallback window (0 eligible / 17 shortlist_ready / 5 lead)."
+ }
+}
