@@ -1,0 +1,785 @@
+{
+ "schema_version": "city-reviewed-inputs/1",
+ "city_slug": "san-diego-ca-us",
+ "event_context": {
+  "attendance": 50,
+  "duration_hours": 8,
+  "preferred_duration_hours": 12,
+  "soft_budget_usd": 5000.0,
+  "start_local": "09:00"
+ },
+ "holiday_registry": {
+  "host_jurisdiction_id": "US-CA:sdusd",
+  "public_jurisdiction_id": "US-CA",
+  "comparison_public_jurisdiction_id": "US",
+  "comparison_school_jurisdiction_id": "US-CA:sfusd",
+  "edition_note": "The installed plan-event registry carries 86 jurisdiction ids including US, US-CA, US-CA:sdusd and US-CA:sfusd. Only US, US-CA and US-CA:sdusd rows are used as this city's holiday layers; US-CA:sfusd is read only to state how the district spring break differs from San Francisco. The SDUSD 2027-01-01..2027-05-26 and 2027-08-09..2028-01-07 coverage rows are attested; the summer span 2027-05-27..2027-08-08 is a derived complement and carries needs_human_verify true."
+ },
+ "local_requirements": {
+  "alcohol": {
+   "check_status": "checked",
+   "checked_on": "2026-12-02",
+   "language": "en",
+   "needs_human_verify": true,
+   "quote": "Form ABC-221 must be received at least ten (10) days before the event, but should not be submitted more than thirty (30) days in advance",
+   "source_locator": "California Department of Alcoholic Beverage Control, 'Daily Licenses' page, section 'Form ABC-221 must be received...' and the fee list '$50.00 per day / $75.00 per day'",
+   "source_title": "Daily Licenses — California Alcoholic Beverage Control",
+   "source_url": "https://www.abc.ca.gov/licensing/license-forms/form-abc-221-instructions/",
+   "value": {
+    "authority": "California Department of Alcoholic Beverage Control (ABC) with the local ABC district office",
+    "licensing_route": "A qualified non-profit organisation may apply for a Daily License (Form ABC-221) to sell or serve beer, wine and distilled spirits at a one-day event. The page prints $50.00 per day for beer and/or wine and $75.00 per day for general, requires the application 10-30 days before the event, and names the eligible organisation types (charitable, civic, cultural, fraternal, patriotic, political, religious, social, amateur sports).",
+    "event_implication": "Alcohol at a rented room is an event-licence question, never a property of the room. A hotel bar or a distillery tasting room is not a licensed permission for the hired space.",
+    "state": "route_only",
+    "unknown": "Who holds the licence for each room and whether the venue or the organiser files the ABC-221. No captured venue page names a licence holder for a hired room.",
+    "venue_level": "A route appears on 5 of 30 records (Library exclusive caterer, Casa del Prado and Balboa Park Club park approval, Mission Hills BYO bar); 25 are unknown.",
+    "source_locator_fee": "California ABC, Application Fee Schedules, Daily License rows; captured at captures/claim_abc_fees"
+   }
+  },
+  "food": {
+   "check_status": "open_question",
+   "checked_on": "2026-12-02",
+   "language": "en",
+   "needs_human_verify": true,
+   "quote": "Page not found",
+   "source_locator": "San Diego County Department of Environmental Health, food programme temporary-events path; captured at captures/claim_sd_food_404 (HTTP 404 body)",
+   "source_title": "San Diego County DEH — temporary events page (HTTP 404 at access)",
+   "source_url": "https://www.sandiegocounty.gov/content/sdc/deh/fhd/food/temp_events.html",
+   "value": {
+    "authority": "San Diego County Department of Environmental Health (DEH), Food and Housing Division",
+    "observed_rule": "No county temporary-event food rule could be read: the food hub printed navigation only and the temporary-events path returned a 404 body at access.",
+    "event_implication": "Outside food and delivery are per-venue questions and no county rule is asserted here.",
+    "state": "open_question",
+    "unknown": "Whether a DEH special-event food permit is required for the catering arrangement at each venue.",
+    "venue_level": "No captured venue page states a delivery rule (30/30 unknown); 22 state a catering arrangement."
+   }
+  }
+ },
+ "declared_gaps": [
+  "No 2027 availability, hold or quote exists anywhere in this package. Every record carries an availability question; nothing is a booking.",
+  "Nine of 30 rooms publish no price at all: Hotel Indigo, Manchester Grand Hyatt, Horton Grand, Queen Bee's, 619 Spirits, FruitCraft, Embassy Suites La Jolla, La Valencia and San Diego Marriott La Jolla.",
+  "Twenty-one are priced, but 8 of the 21 are eight-hour estimates from a printed hourly rate rather than a day or event rate: the four Balboa Park rooms, the three Central Library special-event spaces and IQ SmartCenter.",
+  "Only four rooms print a hire window that supports a 09:00-21:00 day (the four Balboa Park rooms, printed 8 a.m. to 10 p.m.); 26 records carry an explicit window unknown and a question.",
+  "Two records name a trolley stop on their own page (Downtown Works at Santa Fe Depot; Hampton Inn Downtown at Country Center); the other 28 carry an explicit transit unknown and no stop is inferred from an address.",
+  "Food delivery is unanswered on all 30 records; catering is answered on 24 and alcohol is a route on 5 with 25 unknown.",
+  "Screen is confirmed on 4 records and Wi-Fi on 15; recording is confirmed nowhere and judged likely_good nowhere, because no captured page prints a camera or recording package.",
+  "Capacity is a venue or room claim on all 30 records. Only one record prints a capacity between 40 and 49 (Central Library Mary Hollis Clark Conference Center at 46); 18 exceed 160 and are oversized for a 50-person brief.",
+  "Five upper bounds exceed the USD 5,000 soft budget: Andaz 6,750, InterContinental 8,000, University Club 10,000, Riverwalk 6,750 and the Shiley Special Events Suite 5,800.",
+  "All 30 coordinates are building-tier Nominatim matches; four Balboa Park records pin the building or the printed Pan American Road address, and the War Memorial Building was researched but not recorded because its printed address (3325 Zoo Drive) geocodes to the park's north edge rather than the Pan American Plaza building.",
+  "Photos are thin: 23 rooms carry one operator image each, all HTTP 200; 7 rooms have no image (the four Balboa Park rooms and the three Central Library rooms).",
+  "Platform coverage is absent: Tagvenue, Peerspace, Giggster and Splacer all refused or lack a San Diego page, so the venue pool is operator pages plus one listing directory (Eventective).",
+  "Two listings disagree with themselves between the directory card and the detail page: The Loft @ Spark (card $1,400-$3,750, detail $2,450-$3,950) and Handlery (card $900-$1,950, detail $3,700-$4,600); Mission Hills Venue differs too (card $596-$3,500 per meeting, detail $1,500-$4,000 per wedding). The detail-page figure is stored and the conflict is declared.",
+  "Porto Vista's listing prints \"$1,150 to $900,000 for 50 Guests\"; the upper bound is evidently a data error, so only the $1,150 lower bound is stored.",
+  "No operator page in the set announced a closure, so venues.closed.json is empty rather than populated with an invented closed venue.",
+  "The San Diego County DEH temporary-event food page returned a 404 body, so no county food-permit rule is cited.",
+  "Accessibility is stated on 20 of 30 records and unknown on 10. Seventeen captured Eventective listings print 'ADA/ACA Accessible' (the InterContinental FAQ adds 'Our venue is fully accessible'), and the three Central Library rooms rest on the building's listing plus the library policy's general accessibility statement. The four Balboa Park city pages, Andaz, Porto Vista, Horton Grand, 619 Spirits, La Valencia and Marriott La Jolla print no room-level statement and carry evidence.access 'unknown'. No accessibility question kind is stored because validation treats `accessibility` as a material kind that would re-tier the rooms; the unknown is declared here and in each record."
+ ],
+ "notes": "Run A evidence package for San Diego 2027. Research only: no store, no page, no render, no publish, no git, no registry edit, no memory-bank edit. Every source was fetched on 2026-12-02; HTML captures pair with a text extraction and PDFs with a pypdf extraction, all listed in captures/INDEX.md.",
+ "photos": {
+  "Andaz San Diego — Gallery": [
+   {
+    "url": "https://media.eventective.com/4515047_lg.jpg",
+    "source_page": "https://www.eventective.com/san-diego-ca/andaz-san-diego-736905.html",
+    "alt": null,
+    "alt_basis": "no alt text printed on the operator page",
+    "view_kind": "unknown",
+    "view_kind_basis": "keyword classification of alt text and filename, not a visual inspection",
+    "hotlink_ok": true,
+    "verified": {
+     "status": 200,
+     "content_type": "image/jpeg",
+     "checked_on": "2026-12-02"
+    },
+    "rights": "Operator-published image hotlinked from the operator page that offers this room; not copied into the repository and no further licence claimed",
+    "rights_basis": "operator_page",
+    "withheld": false
+   }
+  ],
+  "Hotel Indigo San Diego-Gaslamp Quarter — Restaurant/Lounge": [
+   {
+    "url": "https://media.eventective.com/3057334_lg.jpg",
+    "source_page": "https://www.eventective.com/san-diego-ca/hotel-indigo-san-diego-gaslamp-quarter-513948.html",
+    "alt": null,
+    "alt_basis": "no alt text printed on the operator page",
+    "view_kind": "unknown",
+    "view_kind_basis": "keyword classification of alt text and filename, not a visual inspection",
+    "hotlink_ok": true,
+    "verified": {
+     "status": 200,
+     "content_type": "image/jpeg",
+     "checked_on": "2026-12-02"
+    },
+    "rights": "Operator-published image hotlinked from the operator page that offers this room; not copied into the repository and no further licence claimed",
+    "rights_basis": "operator_page",
+    "withheld": false
+   }
+  ],
+  "IQ SmartCenter — Meeting Room": [
+   {
+    "url": "https://media.eventective.com/4230816_lg.jpg",
+    "source_page": "https://www.eventective.com/san-diego-ca/iq-smartcenter-780402.html",
+    "alt": null,
+    "alt_basis": "no alt text printed on the operator page",
+    "view_kind": "unknown",
+    "view_kind_basis": "keyword classification of alt text and filename, not a visual inspection",
+    "hotlink_ok": true,
+    "verified": {
+     "status": 200,
+     "content_type": "image/jpeg",
+     "checked_on": "2026-12-02"
+    },
+    "rights": "Operator-published image hotlinked from the operator page that offers this room; not copied into the repository and no further licence claimed",
+    "rights_basis": "operator_page",
+    "withheld": false
+   }
+  ],
+  "University Club San Diego — Club Room": [
+   {
+    "url": "https://media.eventective.com/4549552_lg.jpg",
+    "source_page": "https://www.eventective.com/san-diego-ca/university-club-san-diego-628080.html",
+    "alt": null,
+    "alt_basis": "no alt text printed on the operator page",
+    "view_kind": "unknown",
+    "view_kind_basis": "keyword classification of alt text and filename, not a visual inspection",
+    "hotlink_ok": true,
+    "verified": {
+     "status": 200,
+     "content_type": "image/jpeg",
+     "checked_on": "2026-12-02"
+    },
+    "rights": "Operator-published image hotlinked from the operator page that offers this room; not copied into the repository and no further licence claimed",
+    "rights_basis": "operator_page",
+    "withheld": false
+   }
+  ],
+  "Downtown Works — Meeting Room": [
+   {
+    "url": "https://media.eventective.com/3857514_lg.jpg",
+    "source_page": "https://www.eventective.com/san-diego-ca/downtown-works-763544.html",
+    "alt": null,
+    "alt_basis": "no alt text printed on the operator page",
+    "view_kind": "unknown",
+    "view_kind_basis": "keyword classification of alt text and filename, not a visual inspection",
+    "hotlink_ok": true,
+    "verified": {
+     "status": 200,
+     "content_type": "image/jpeg",
+     "checked_on": "2026-12-02"
+    },
+    "rights": "Operator-published image hotlinked from the operator page that offers this room; not copied into the repository and no further licence claimed",
+    "rights_basis": "operator_page",
+    "withheld": false
+   }
+  ],
+  "Porto Vista Hotel — Ballroom": [
+   {
+    "url": "https://media.eventective.com/4610673_lg.jpg",
+    "source_page": "https://www.eventective.com/san-diego-ca/porto-vista-hotel-480853.html",
+    "alt": null,
+    "alt_basis": "no alt text printed on the operator page",
+    "view_kind": "unknown",
+    "view_kind_basis": "keyword classification of alt text and filename, not a visual inspection",
+    "hotlink_ok": true,
+    "verified": {
+     "status": 200,
+     "content_type": "image/jpeg",
+     "checked_on": "2026-12-02"
+    },
+    "rights": "Operator-published image hotlinked from the operator page that offers this room; not copied into the repository and no further licence claimed",
+    "rights_basis": "operator_page",
+    "withheld": false
+   }
+  ],
+  "Courtyard San Diego Downtown/Little Italy — Meeting Room": [
+   {
+    "url": "https://media.eventective.com/4418445_lg.jpg",
+    "source_page": "https://www.eventective.com/san-diego-ca/courtyard-san-diego-downtown-little-italy-9405.html",
+    "alt": null,
+    "alt_basis": "no alt text printed on the operator page",
+    "view_kind": "unknown",
+    "view_kind_basis": "keyword classification of alt text and filename, not a visual inspection",
+    "hotlink_ok": true,
+    "verified": {
+     "status": 200,
+     "content_type": "image/jpeg",
+     "checked_on": "2026-12-02"
+    },
+    "rights": "Operator-published image hotlinked from the operator page that offers this room; not copied into the repository and no further licence claimed",
+    "rights_basis": "operator_page",
+    "withheld": false
+   }
+  ],
+  "InterContinental San Diego — Ballroom": [
+   {
+    "url": "https://media.eventective.com/4759203_lg.jpg",
+    "source_page": "https://www.eventective.com/san-diego-ca/intercontinental-san-diego-806995.html",
+    "alt": null,
+    "alt_basis": "no alt text printed on the operator page",
+    "view_kind": "unknown",
+    "view_kind_basis": "keyword classification of alt text and filename, not a visual inspection",
+    "hotlink_ok": true,
+    "verified": {
+     "status": 200,
+     "content_type": "image/jpeg",
+     "checked_on": "2026-12-02"
+    },
+    "rights": "Operator-published image hotlinked from the operator page that offers this room; not copied into the repository and no further licence claimed",
+    "rights_basis": "operator_page",
+    "withheld": false
+   }
+  ],
+  "Manchester Grand Hyatt San Diego — Meeting Room": [
+   {
+    "url": "https://media.eventective.com/4535011_lg.jpg",
+    "source_page": "https://www.eventective.com/san-diego-ca/manchester-grand-hyatt-san-diego-10720.html",
+    "alt": null,
+    "alt_basis": "no alt text printed on the operator page",
+    "view_kind": "unknown",
+    "view_kind_basis": "keyword classification of alt text and filename, not a visual inspection",
+    "hotlink_ok": true,
+    "verified": {
+     "status": 200,
+     "content_type": "image/jpeg",
+     "checked_on": "2026-12-02"
+    },
+    "rights": "Operator-published image hotlinked from the operator page that offers this room; not copied into the repository and no further licence claimed",
+    "rights_basis": "operator_page",
+    "withheld": false
+   }
+  ],
+  "Horton Grand Hotel — Event Space": [
+   {
+    "url": "https://media.eventective.com/3997555_lg.jpg",
+    "source_page": "https://www.eventective.com/san-diego-ca/horton-grand-hotel-1003.html",
+    "alt": null,
+    "alt_basis": "no alt text printed on the operator page",
+    "view_kind": "unknown",
+    "view_kind_basis": "keyword classification of alt text and filename, not a visual inspection",
+    "hotlink_ok": true,
+    "verified": {
+     "status": 200,
+     "content_type": "image/jpeg",
+     "checked_on": "2026-12-02"
+    },
+    "rights": "Operator-published image hotlinked from the operator page that offers this room; not copied into the repository and no further licence claimed",
+    "rights_basis": "operator_page",
+    "withheld": false
+   }
+  ],
+  "Hampton Inn San Diego Downtown — Meeting Room": [
+   {
+    "url": "https://media.eventective.com/4247870_lg.jpg",
+    "source_page": "https://www.eventective.com/san-diego-ca/hampton-inn-san-diego-downtown-782866.html",
+    "alt": null,
+    "alt_basis": "no alt text printed on the operator page",
+    "view_kind": "unknown",
+    "view_kind_basis": "keyword classification of alt text and filename, not a visual inspection",
+    "hotlink_ok": true,
+    "verified": {
+     "status": 200,
+     "content_type": "image/jpeg",
+     "checked_on": "2026-12-02"
+    },
+    "rights": "Operator-published image hotlinked from the operator page that offers this room; not copied into the repository and no further licence claimed",
+    "rights_basis": "operator_page",
+    "withheld": false
+   }
+  ],
+  "Queen Bee's Art and Cultural Center — Main Hall": [
+   {
+    "url": "https://media.eventective.com/4370226_lg.jpg",
+    "source_page": "https://www.eventective.com/san-diego-ca/queen-bee-s-640068.html",
+    "alt": null,
+    "alt_basis": "no alt text printed on the operator page",
+    "view_kind": "unknown",
+    "view_kind_basis": "keyword classification of alt text and filename, not a visual inspection",
+    "hotlink_ok": true,
+    "verified": {
+     "status": 200,
+     "content_type": "image/jpeg",
+     "checked_on": "2026-12-02"
+    },
+    "rights": "Operator-published image hotlinked from the operator page that offers this room; not copied into the repository and no further licence claimed",
+    "rights_basis": "operator_page",
+    "withheld": false
+   }
+  ],
+  "619 Spirits — Distillery Event Space": [
+   {
+    "url": "https://media.eventective.com/3129619_lg.jpg",
+    "source_page": "https://www.eventective.com/san-diego-ca/619-spirits-734081.html",
+    "alt": null,
+    "alt_basis": "no alt text printed on the operator page",
+    "view_kind": "unknown",
+    "view_kind_basis": "keyword classification of alt text and filename, not a visual inspection",
+    "hotlink_ok": true,
+    "verified": {
+     "status": 200,
+     "content_type": "image/jpeg",
+     "checked_on": "2026-12-02"
+    },
+    "rights": "Operator-published image hotlinked from the operator page that offers this room; not copied into the repository and no further licence claimed",
+    "rights_basis": "operator_page",
+    "withheld": false
+   }
+  ],
+  "Mission Hills Venue — Main Space": [
+   {
+    "url": "https://media.eventective.com/4421016_lg.jpg",
+    "source_page": "https://www.eventective.com/san-diego-ca/mission-hills-venue-727569.html",
+    "alt": null,
+    "alt_basis": "no alt text printed on the operator page",
+    "view_kind": "unknown",
+    "view_kind_basis": "keyword classification of alt text and filename, not a visual inspection",
+    "hotlink_ok": true,
+    "verified": {
+     "status": 200,
+     "content_type": "image/jpeg",
+     "checked_on": "2026-12-02"
+    },
+    "rights": "Operator-published image hotlinked from the operator page that offers this room; not copied into the repository and no further licence claimed",
+    "rights_basis": "operator_page",
+    "withheld": false
+   }
+  ],
+  "FruitCraft Fermentery & Distillery — Event Space": [
+   {
+    "url": "https://media.eventective.com/3054464_lg.jpg",
+    "source_page": "https://www.eventective.com/san-diego-ca/fruitcraft-fermentery-distillery-693976.html",
+    "alt": null,
+    "alt_basis": "no alt text printed on the operator page",
+    "view_kind": "unknown",
+    "view_kind_basis": "keyword classification of alt text and filename, not a visual inspection",
+    "hotlink_ok": true,
+    "verified": {
+     "status": 200,
+     "content_type": "image/jpeg",
+     "checked_on": "2026-12-02"
+    },
+    "rights": "Operator-published image hotlinked from the operator page that offers this room; not copied into the repository and no further licence claimed",
+    "rights_basis": "operator_page",
+    "withheld": false
+   }
+  ],
+  "Embassy Suites San Diego - La Jolla — Embassy Ballroom": [
+   {
+    "url": "https://media.eventective.com/4764847_lg.jpg",
+    "source_page": "https://www.eventective.com/san-diego-ca/embassy-suites-san-diego-la-jolla-10234.html",
+    "alt": null,
+    "alt_basis": "no alt text printed on the operator page",
+    "view_kind": "unknown",
+    "view_kind_basis": "keyword classification of alt text and filename, not a visual inspection",
+    "hotlink_ok": true,
+    "verified": {
+     "status": 200,
+     "content_type": "image/jpeg",
+     "checked_on": "2026-12-02"
+    },
+    "rights": "Operator-published image hotlinked from the operator page that offers this room; not copied into the repository and no further licence claimed",
+    "rights_basis": "operator_page",
+    "withheld": false
+   }
+  ],
+  "La Valencia Hotel — Event Space": [
+   {
+    "url": "https://media.eventective.com/1657533_lg.jpg",
+    "source_page": "https://www.eventective.com/san-diego-ca/la-valencia-hotel-1015.html",
+    "alt": null,
+    "alt_basis": "no alt text printed on the operator page",
+    "view_kind": "unknown",
+    "view_kind_basis": "keyword classification of alt text and filename, not a visual inspection",
+    "hotlink_ok": true,
+    "verified": {
+     "status": 200,
+     "content_type": "image/jpeg",
+     "checked_on": "2026-12-02"
+    },
+    "rights": "Operator-published image hotlinked from the operator page that offers this room; not copied into the repository and no further licence claimed",
+    "rights_basis": "operator_page",
+    "withheld": false
+   }
+  ],
+  "San Diego Marriott La Jolla — La Jolla Ballroom": [
+   {
+    "url": "https://cache.marriott.com/content/dam/marriott-renditions/SANLJ/sanlj-meeting-8616-hor-feat.jpg?output-quality=70&interpolation=p",
+    "source_page": "https://www.marriott.com/en-us/hotels/sanlj-san-diego-marriott-la-jolla/events/",
+    "alt": "La Jolla meeting space (operator image filename: sanlj-meeting)",
+    "alt_basis": "operator page meta tag; keyword match",
+    "view_kind": "interior",
+    "view_kind_basis": "keyword classification of alt text and filename, not a visual inspection",
+    "hotlink_ok": true,
+    "verified": {
+     "status": 200,
+     "content_type": "image/jpeg",
+     "checked_on": "2026-12-02"
+    },
+    "rights": "Operator-published image hotlinked from the operator page that offers this room; not copied into the repository and no further licence claimed",
+    "rights_basis": "operator_page",
+    "withheld": false
+   }
+  ],
+  "Myst Hall @ Encore Event Center": [
+   {
+    "url": "https://media.eventective.com/1685771_lg.jpg",
+    "source_page": "https://www.eventective.com/san-diego-ca/myst-hall-encore-event-center-655895.html",
+    "alt": null,
+    "alt_basis": "no alt text printed on the operator page",
+    "view_kind": "unknown",
+    "view_kind_basis": "keyword classification of alt text and filename, not a visual inspection",
+    "hotlink_ok": true,
+    "verified": {
+     "status": 200,
+     "content_type": "image/jpeg",
+     "checked_on": "2026-12-02"
+    },
+    "rights": "Operator-published image hotlinked from the operator page that offers this room; not copied into the repository and no further licence claimed",
+    "rights_basis": "operator_page",
+    "withheld": false
+   }
+  ],
+  "Dance Headquarters — Main Hall": [
+   {
+    "url": "https://media.eventective.com/3230240_lg.jpg",
+    "source_page": "https://www.eventective.com/san-diego-ca/dance-headquarters-735125.html",
+    "alt": null,
+    "alt_basis": "no alt text printed on the operator page",
+    "view_kind": "unknown",
+    "view_kind_basis": "keyword classification of alt text and filename, not a visual inspection",
+    "hotlink_ok": true,
+    "verified": {
+     "status": 200,
+     "content_type": "image/jpeg",
+     "checked_on": "2026-12-02"
+    },
+    "rights": "Operator-published image hotlinked from the operator page that offers this room; not copied into the repository and no further licence claimed",
+    "rights_basis": "operator_page",
+    "withheld": false
+   }
+  ],
+  "The Loft @ Spark Studio Soundstages": [
+   {
+    "url": "https://media.eventective.com/3707886_lg.jpg",
+    "source_page": "https://www.eventective.com/san-diego-ca/the-loft-spark-studio-soundstages-757845.html",
+    "alt": null,
+    "alt_basis": "no alt text printed on the operator page",
+    "view_kind": "unknown",
+    "view_kind_basis": "keyword classification of alt text and filename, not a visual inspection",
+    "hotlink_ok": true,
+    "verified": {
+     "status": 200,
+     "content_type": "image/jpeg",
+     "checked_on": "2026-12-02"
+    },
+    "rights": "Operator-published image hotlinked from the operator page that offers this room; not copied into the repository and no further licence claimed",
+    "rights_basis": "operator_page",
+    "withheld": false
+   }
+  ],
+  "Handlery Hotel San Diego — Event Room": [
+   {
+    "url": "https://media.eventective.com/3434158_lg.jpg",
+    "source_page": "https://www.eventective.com/san-diego-ca/handlery-hotel-san-diego-622482.html",
+    "alt": null,
+    "alt_basis": "no alt text printed on the operator page",
+    "view_kind": "unknown",
+    "view_kind_basis": "keyword classification of alt text and filename, not a visual inspection",
+    "hotlink_ok": true,
+    "verified": {
+     "status": 200,
+     "content_type": "image/jpeg",
+     "checked_on": "2026-12-02"
+    },
+    "rights": "Operator-published image hotlinked from the operator page that offers this room; not copied into the repository and no further licence claimed",
+    "rights_basis": "operator_page",
+    "withheld": false
+   }
+  ],
+  "Riverwalk Golf Club — Ballroom": [
+   {
+    "url": "https://media.eventective.com/2786558_lg.jpg",
+    "source_page": "https://www.eventective.com/san-diego-ca/riverwalk-golf-club-37071.html",
+    "alt": null,
+    "alt_basis": "no alt text printed on the operator page",
+    "view_kind": "unknown",
+    "view_kind_basis": "keyword classification of alt text and filename, not a visual inspection",
+    "hotlink_ok": true,
+    "verified": {
+     "status": 200,
+     "content_type": "image/jpeg",
+     "checked_on": "2026-12-02"
+    },
+    "rights": "Operator-published image hotlinked from the operator page that offers this room; not copied into the repository and no further licence claimed",
+    "rights_basis": "operator_page",
+    "withheld": false
+   }
+  ]
+ },
+ "venue_coordinates": {
+  "Casa del Prado — Majorca Room 101": {
+   "latitude": 32.731528,
+   "longitude": -117.1502301,
+   "tier": "building",
+   "geo_source": "https://nominatim.openstreetmap.org/search?q=1650+El+Prado%2C+San+Diego%2C+California+92101",
+   "response": "captures/geo/addr_casa_majorca.json"
+  },
+  "Balboa Park Club — Santa Fe Room": {
+   "latitude": 32.7283604,
+   "longitude": -117.153441,
+   "tier": "building",
+   "geo_source": "https://nominatim.openstreetmap.org/search?q=2144+Pan+American+Road+West%2C+San+Diego%2C+California+92101",
+   "response": "captures/geo/addr_bpclub_pan_am.json"
+  },
+  "Balboa Park Club — Ballroom": {
+   "latitude": 32.7283604,
+   "longitude": -117.153441,
+   "tier": "building",
+   "geo_source": "https://nominatim.openstreetmap.org/search?q=2144+Pan+American+Road+West%2C+San+Diego%2C+California+92101",
+   "response": "captures/geo/addr_bpclub_pan_am.json"
+  },
+  "Recital Hall, Balboa Park": {
+   "latitude": 32.728679,
+   "longitude": -117.15341,
+   "tier": "building",
+   "geo_source": "https://nominatim.openstreetmap.org/search?q=2150+Pan+American+Road+West%2C+San+Diego%2C+California+92101",
+   "response": "captures/geo/addr_recital_pan_am.json"
+  },
+  "San Diego Central Library — Neil Morgan Auditorium": {
+   "latitude": 32.7089055,
+   "longitude": -117.1541411,
+   "tier": "building",
+   "geo_source": "https://nominatim.openstreetmap.org/search?q=330+Park+Boulevard%2C+San+Diego%2C+California+92101",
+   "response": "captures/geo/addr_central_library.json"
+  },
+  "San Diego Central Library — Mary Hollis Clark Conference Center": {
+   "latitude": 32.7089055,
+   "longitude": -117.1541411,
+   "tier": "building",
+   "geo_source": "https://nominatim.openstreetmap.org/search?q=330+Park+Boulevard%2C+San+Diego%2C+California+92101",
+   "response": "captures/geo/addr_central_library.json"
+  },
+  "San Diego Central Library — Shiley Special Events Suite": {
+   "latitude": 32.7089055,
+   "longitude": -117.1541411,
+   "tier": "building",
+   "geo_source": "https://nominatim.openstreetmap.org/search?q=330+Park+Boulevard%2C+San+Diego%2C+California+92101",
+   "response": "captures/geo/addr_central_library.json"
+  },
+  "Andaz San Diego — Gallery": {
+   "latitude": 32.713885,
+   "longitude": -117.1588057,
+   "tier": "building",
+   "geo_source": "https://nominatim.openstreetmap.org/search?q=Andaz+San+Diego+hotel%2C+600+F+Street%2C+San+Diego%2C+California",
+   "response": "captures/geo/addr_andaz.json"
+  },
+  "Hotel Indigo San Diego-Gaslamp Quarter — Restaurant/Lounge": {
+   "latitude": 32.710621,
+   "longitude": -117.156181,
+   "tier": "building",
+   "geo_source": "https://nominatim.openstreetmap.org/search?q=509+9th+Avenue%2C+San+Diego%2C+California+92101",
+   "response": "captures/geo/addr_hotel_indigo.json"
+  },
+  "IQ SmartCenter — Meeting Room": {
+   "latitude": 32.71542,
+   "longitude": -117.168556,
+   "tier": "building",
+   "geo_source": "https://nominatim.openstreetmap.org/search?q=655+West+Broadway%2C+San+Diego%2C+California+92101",
+   "response": "captures/geo/addr_iq_smartcenter.json"
+  },
+  "University Club San Diego — Club Room": {
+   "latitude": 32.7180549,
+   "longitude": -117.1578641,
+   "tier": "building",
+   "geo_source": "https://nominatim.openstreetmap.org/search?q=750+B+Street%2C+San+Diego%2C+California+92101",
+   "response": "captures/geo/addr_university_club.json"
+  },
+  "Downtown Works — Meeting Room": {
+   "latitude": 32.7178495,
+   "longitude": -117.1678376,
+   "tier": "building",
+   "geo_source": "https://nominatim.openstreetmap.org/search?q=550+West+B+Street%2C+San+Diego%2C+California+92101",
+   "response": "captures/geo/addr_downtown_works.json"
+  },
+  "Porto Vista Hotel — Ballroom": {
+   "latitude": 32.7245802,
+   "longitude": -117.1669823,
+   "tier": "building",
+   "geo_source": "https://nominatim.openstreetmap.org/search?q=1835+Columbia+Street%2C+San+Diego%2C+California+92101",
+   "response": "captures/geo/addr_porto_vista.json"
+  },
+  "Courtyard San Diego Downtown/Little Italy — Meeting Room": {
+   "latitude": 32.7224925,
+   "longitude": -117.1651828,
+   "tier": "building",
+   "geo_source": "https://nominatim.openstreetmap.org/search?q=1646+Front+Street%2C+San+Diego%2C+California+92101",
+   "response": "captures/geo/addr_courtyard_little_italy.json"
+  },
+  "InterContinental San Diego — Ballroom": {
+   "latitude": 32.7164209,
+   "longitude": -117.1718095,
+   "tier": "building",
+   "geo_source": "https://nominatim.openstreetmap.org/search?q=InterContinental+San+Diego+hotel%2C+901+Bayfront+Court%2C+San+Diego%2C+California",
+   "response": "captures/geo/addr_intercontinental.json"
+  },
+  "Manchester Grand Hyatt San Diego — Meeting Room": {
+   "latitude": 32.7099011,
+   "longitude": -117.1679065,
+   "tier": "building",
+   "geo_source": "https://nominatim.openstreetmap.org/search?q=Manchester+Grand+Hyatt+San+Diego%2C+1+Market+Place%2C+San+Diego%2C+California",
+   "response": "captures/geo/addr_manchester_hyatt.json"
+  },
+  "Horton Grand Hotel — Event Space": {
+   "latitude": 32.7103053,
+   "longitude": -117.1612842,
+   "tier": "building",
+   "geo_source": "https://nominatim.openstreetmap.org/search?q=311+Island+Avenue%2C+San+Diego%2C+California+92101",
+   "response": "captures/geo/addr_horton_grand.json"
+  },
+  "Hampton Inn San Diego Downtown — Meeting Room": {
+   "latitude": 32.7212876,
+   "longitude": -117.1705864,
+   "tier": "building",
+   "geo_source": "https://nominatim.openstreetmap.org/search?q=1531+Pacific+Highway%2C+San+Diego%2C+California+92101",
+   "response": "captures/geo/addr_hampton_downtown.json"
+  },
+  "Queen Bee's Art and Cultural Center — Main Hall": {
+   "latitude": 32.7489631,
+   "longitude": -117.1285793,
+   "tier": "building",
+   "geo_source": "https://nominatim.openstreetmap.org/search?q=3925+Ohio+Street%2C+San+Diego%2C+CA+92104",
+   "response": "captures/geo/addr_queen_bees.json"
+  },
+  "619 Spirits — Distillery Event Space": {
+   "latitude": 32.750162,
+   "longitude": -117.129797,
+   "tier": "building",
+   "geo_source": "https://nominatim.openstreetmap.org/search?q=3015+Lincoln+Avenue%2C+San+Diego%2C+CA+92104",
+   "response": "captures/geo/addr_619_spirits.json"
+  },
+  "Mission Hills Venue — Main Space": {
+   "latitude": 32.7449825,
+   "longitude": -117.1862111,
+   "tier": "building",
+   "geo_source": "https://nominatim.openstreetmap.org/search?q=1919+San+Diego+Avenue%2C+San+Diego%2C+CA+92110",
+   "response": "captures/geo/addr_mission_hills_venue.json"
+  },
+  "FruitCraft Fermentery & Distillery — Event Space": {
+   "latitude": 32.7483478,
+   "longitude": -117.1496894,
+   "tier": "building",
+   "geo_source": "https://nominatim.openstreetmap.org/search?q=1477+University+Avenue%2C+San+Diego%2C+CA+92103",
+   "response": "captures/geo/addr_fruitcraft.json"
+  },
+  "Embassy Suites San Diego - La Jolla — Embassy Ballroom": {
+   "latitude": 32.8745005,
+   "longitude": -117.2083191,
+   "tier": "building",
+   "geo_source": "https://nominatim.openstreetmap.org/search?q=4550+La+Jolla+Village+Drive%2C+San+Diego%2C+CA+92122",
+   "response": "captures/geo/addr_embassy_la_jolla.json"
+  },
+  "La Valencia Hotel — Event Space": {
+   "latitude": 32.8486381,
+   "longitude": -117.27362,
+   "tier": "building",
+   "geo_source": "https://nominatim.openstreetmap.org/search?q=1132+Prospect+Street%2C+La+Jolla%2C+CA+92037",
+   "response": "captures/geo/addr_la_valencia.json"
+  },
+  "San Diego Marriott La Jolla — La Jolla Ballroom": {
+   "latitude": 32.8730831,
+   "longitude": -117.2155056,
+   "tier": "building",
+   "geo_source": "https://nominatim.openstreetmap.org/search?q=San+Diego+Marriott+La+Jolla%2C+4240+La+Jolla+Village+Drive%2C+La+Jolla%2C+California",
+   "response": "captures/geo/addr_marriott_la_jolla.json"
+  },
+  "Myst Hall @ Encore Event Center": {
+   "latitude": 32.828668,
+   "longitude": -117.145508,
+   "tier": "building",
+   "geo_source": "https://nominatim.openstreetmap.org/search?q=8253+Ronson+Road%2C+San+Diego%2C+CA+92111",
+   "response": "captures/geo/addr_myst_encore.json"
+  },
+  "Dance Headquarters — Main Hall": {
+   "latitude": 32.8333771,
+   "longitude": -117.1637303,
+   "tier": "building",
+   "geo_source": "https://nominatim.openstreetmap.org/search?q=5035+Shawline+Street%2C+San+Diego%2C+CA+92111",
+   "response": "captures/geo/addr_dance_hq.json"
+  },
+  "The Loft @ Spark Studio Soundstages": {
+   "latitude": 32.8290266,
+   "longitude": -117.145347,
+   "tier": "building",
+   "geo_source": "https://nominatim.openstreetmap.org/search?q=8283+Ronson+Road%2C+San+Diego%2C+CA+92111",
+   "response": "captures/geo/addr_spark_loft.json"
+  },
+  "Handlery Hotel San Diego — Event Room": {
+   "latitude": 32.7607386,
+   "longitude": -117.1715115,
+   "tier": "building",
+   "geo_source": "https://nominatim.openstreetmap.org/search?q=950+Hotel+Circle+North%2C+San+Diego%2C+CA+92108",
+   "response": "captures/geo/addr_handlery.json"
+  },
+  "Riverwalk Golf Club — Ballroom": {
+   "latitude": 32.7648383,
+   "longitude": -117.1749833,
+   "tier": "building",
+   "geo_source": "https://nominatim.openstreetmap.org/search?q=1150+Fashion+Valley+Road%2C+San+Diego%2C+CA+92108",
+   "response": "captures/geo/addr_riverwalk.json"
+  }
+ },
+ "sources": [
+  "https://aitinkerers.org/all_cities",
+  "https://balboapark.org/balboa-park-private-events",
+  "https://conferences.ted.com/ted2027",
+  "https://curtiscoulter.com/lsai/",
+  "https://gdg.community.dev/gdg-san-diego/",
+  "https://genesynerg.com/",
+  "https://informaconnect.com/bpi-west/",
+  "https://lu.ma/decentralized_ai_events?period=past",
+  "https://miragather.com/",
+  "https://miragather.com/?tab=side",
+  "https://miragather.com/ai",
+  "https://nominatim.openstreetmap.org/search",
+  "https://oxfordglobal.com/precision-medicine/events/pmwest",
+  "https://san-diego.aitinkerers.org/",
+  "https://www.abc.ca.gov/licensing/license-fees/application-fee-schedules/",
+  "https://www.abc.ca.gov/licensing/license-forms/form-abc-221-instructions/",
+  "https://www.biocom.org/",
+  "https://www.eventective.com/san-diego-ca/619-spirits-734081.html",
+  "https://www.eventective.com/san-diego-ca/andaz-san-diego-736905.html",
+  "https://www.eventective.com/san-diego-ca/courtyard-san-diego-downtown-little-italy-9405.html",
+  "https://www.eventective.com/san-diego-ca/dance-headquarters-735125.html",
+  "https://www.eventective.com/san-diego-ca/downtown-works-763544.html",
+  "https://www.eventective.com/san-diego-ca/embassy-suites-san-diego-la-jolla-10234.html",
+  "https://www.eventective.com/san-diego-ca/fruitcraft-fermentery-distillery-693976.html",
+  "https://www.eventective.com/san-diego-ca/hampton-inn-san-diego-downtown-782866.html",
+  "https://www.eventective.com/san-diego-ca/handlery-hotel-san-diego-622482.html",
+  "https://www.eventective.com/san-diego-ca/horton-grand-hotel-1003.html",
+  "https://www.eventective.com/san-diego-ca/hotel-indigo-san-diego-gaslamp-quarter-513948.html",
+  "https://www.eventective.com/san-diego-ca/intercontinental-san-diego-806995.html",
+  "https://www.eventective.com/san-diego-ca/iq-smartcenter-780402.html",
+  "https://www.eventective.com/san-diego-ca/la-valencia-hotel-1015.html",
+  "https://www.eventective.com/san-diego-ca/manchester-grand-hyatt-san-diego-10720.html",
+  "https://www.eventective.com/san-diego-ca/mission-hills-venue-727569.html",
+  "https://www.eventective.com/san-diego-ca/myst-hall-encore-event-center-655895.html",
+  "https://www.eventective.com/san-diego-ca/porto-vista-hotel-480853.html",
+  "https://www.eventective.com/san-diego-ca/queen-bee-s-640068.html",
+  "https://www.eventective.com/san-diego-ca/riverwalk-golf-club-37071.html",
+  "https://www.eventective.com/san-diego-ca/the-loft-spark-studio-soundstages-757845.html",
+  "https://www.eventective.com/san-diego-ca/university-club-san-diego-628080.html",
+  "https://www.marriott.com/en-us/hotels/sanlj-san-diego-marriott-la-jolla/events/",
+  "https://www.meetup.com/bitcoin-san-diego/",
+  "https://www.meetup.com/crypto-san-diego/",
+  "https://www.meetup.com/ethereum-san-diego/",
+  "https://www.meetup.com/san-diego-machine-learning/",
+  "https://www.meetup.com/sandiegoai/",
+  "https://www.meetup.com/sandiegojs/",
+  "https://www.meetup.com/the-crypto-red-pill-web3-onboarding/",
+  "https://www.pythonsd.org/",
+  "https://www.sandiego.gov/park-and-recreation/parks/regional/balboa/balboaparkclub",
+  "https://www.sandiego.gov/park-and-recreation/parks/regional/balboa/casadelprado",
+  "https://www.sandiego.gov/park-and-recreation/parks/regional/balboa/recitalhall",
+  "https://www.sandiego.gov/sites/default/files/prfeeschedule.pdf",
+  "https://www.sandiego.gov/sites/default/files/sdpl_meeting_room_policy.pdf",
+  "https://www.sandiegocounty.gov/content/sdc/deh/fhd/food/temp_events.html",
+  "https://www.smb.org/2027annualconf"
+ ]
+}
