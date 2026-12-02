@@ -1,0 +1,3629 @@
+{
+  "meta": {
+    "generator": "score_venues.py",
+    "schema_version": "2.4",
+    "budget_usd": 5000.0,
+    "target_attendance": 50,
+    "event_date": "2026-12-02",
+    "event_duration_hours": 8,
+    "weights": {
+      "budget_efficiency": 0.2,
+      "capacity_fit": 0.2,
+      "catering_flexibility": 0.15,
+      "recording_suitability": 0.15,
+      "booking_path": 0.1,
+      "evidence_freshness": 0.1,
+      "technical_readiness": 0.05,
+      "event_window_fit": 0.05
+    },
+    "tier_order": [
+      "eligible",
+      "shortlist_ready",
+      "lead"
+    ]
+  },
+  "eligible": [],
+  "shortlist_ready": [
+    {
+      "name": "W3 — W3_ Saal",
+      "city_slug": "hamburg-de",
+      "address": "Nernstweg 34, 22765 Hamburg",
+      "capacity_comfortable": 80,
+      "capacity_basis": "venue_claim",
+      "screen_status": "confirmed",
+      "wifi_status": "unknown",
+      "catering_policy": "outside_allowed",
+      "recording_suitability": "unknown",
+      "estimated_cost_usd": 428.81,
+      "cost_basis": "published_rate",
+      "cost_local_amount": 395.0,
+      "cost_local_currency": "EUR",
+      "hourly_rate_usd": null,
+      "estimated_hours": null,
+      "rate_estimate_note": null,
+      "hourly_rate_local": null,
+      "rate_currency": null,
+      "cost_rate_unit": "day",
+      "booking_url": "https://w3-hamburg.de/start/raeume/saal/",
+      "opening_hours": "Printed 2027 net prices, commercial/private column: 110.00 EUR per hour, 305.00 EUR half day (up to 4 h) and 395.00 EUR day (from 4 h), plus 19% VAT; non-profit column 60.00 / 160.00 / 270.00 EUR.",
+      "closing_time": null,
+      "max_booking_hours": null,
+      "event_window_status": "unknown",
+      "event_window_evidence": null,
+      "latitude": 53.5563734,
+      "longitude": 9.9328206,
+      "verification_question_kinds": [
+        "availability",
+        "final_quote",
+        "event_window",
+        "booking_terms",
+        "wifi"
+      ],
+      "verification_questions": [
+        "Confirm 2027 availability for a 50-person event in W3 — W3_ Saal; no 2027 availability or hold is published.",
+        "Confirm the full 2027 price for a 50-person hire in W3 — W3_ Saal, including VAT, service charge and any deposit; the printed figure is 395.00 EUR.",
+        "Confirm whether a 09:00-21:00 (12-hour) hire is possible in W3 — W3_ Saal and at what rate; no clock window is printed.",
+        "Confirm the booking terms, deposit and cancellation policy for W3 — W3_ Saal.",
+        "Confirm whether Wi-Fi is included in the W3_ Saal; the captured pages print none."
+      ],
+      "source_url": "https://w3-hamburg.de/start/raeume/saal/",
+      "source_title": "W3_ Saal — W3 Hamburg room page and 2027 price list (captures/w3preise.txt; fetched 2026-12-02)",
+      "accessed_on": "2026-12-02",
+      "needs_human_verify": true,
+      "evidence": {
+        "cluster": "St. Pauli/Altona",
+        "observed_facts": "The room page prints 'Der W3_ Saal bietet ausreichend Platz für bis zu 80 Gäste' and 'Größe: ca. 95 m²'. The saved 2027 price list (captures/w3preise.txt, pymupdf text extraction) prints the Saal row (95 m²) with 110,- € per hour, 305,- € for a half day (bis zu 4h) and 395,- € for a day (ab 4h) in the 'Gewerbliche & private Nutzung' column (the non-profit column reads 60, 160 and 270), and states 'Alle Gebühren sind Netto-Beträge und werden zzgl. 19% USt. berechnet.' It also prints 'Beamer 30,- €'. The price list adds 'bei größeren Cateringwünschen sowie am Wochenende einen Cateringunternehmen nach Wahl kontaktieren'.",
+        "inference": "A 95 m² hall with a printed 80-person capacity, a 2027-dated net day rate of 395 EUR and a rentable beamer; it is the lowest-priced 80-person hall in the set.",
+        "geo": "https://nominatim.openstreetmap.org/search?q=Nernstweg%2034,%2022765%20Hamburg",
+        "geo_tier": "building",
+        "geo_display_name": "34, Nernstweg, Ottensen, Altona, Hamburg, 22765, Deutschland",
+        "transit": "The operator's contact page prints 'Mit öffentlichen Verkehrsmitteln fahrt ihr zum Bahnhof Altona und nehmt den Ausgang „Ottenser Hauptstraße“ ... Die W3_ befindet sich an der übernächsten Straßenecke links im Nernstweg 32-34.' Source: https://w3-hamburg.de/kontakt/",
+        "access": "The room page prints 'Hochparterre, Zugang über Treppenlift möglich, barrierefreie Toilette'.",
+        "printed_price": "395.00 EUR per day",
+        "decision_checks": {
+          "catering": {
+            "state": "outside_allowed",
+            "basis": "The 2027 price list prints a coffee service for up to 25 people and directs larger catering wishes to a caterer of the hirer's choice."
+          },
+          "food_delivery": {
+            "state": "unknown",
+            "basis": "No captured page prints a food-delivery rule for this room."
+          },
+          "alcohol": {
+            "state": "unknown",
+            "basis": "No captured page states that a hired room may serve or sell alcohol; a hotel bar or restaurant licence is not evidence for a function room. This is an event-licence question."
+          }
+        }
+      },
+      "venue_tier": "shortlist_ready",
+      "tier_reasons": [],
+      "venue_flags": [
+        "wifi_unknown",
+        "availability_unconfirmed",
+        "final_quote_required",
+        "duration_unconfirmed"
+      ],
+      "score": 0.7828,
+      "score_breakdown": {
+        "budget_efficiency": {
+          "factor": 0.9142,
+          "weight": 0.2,
+          "contribution": 0.1828
+        },
+        "capacity_fit": {
+          "factor": 1.0,
+          "weight": 0.2,
+          "contribution": 0.2
+        },
+        "catering_flexibility": {
+          "factor": 1.0,
+          "weight": 0.15,
+          "contribution": 0.15
+        },
+        "recording_suitability": {
+          "factor": 0.0,
+          "weight": 0.15,
+          "contribution": 0.0
+        },
+        "booking_path": {
+          "factor": 1.0,
+          "weight": 0.1,
+          "contribution": 0.1
+        },
+        "evidence_freshness": {
+          "factor": 1.0,
+          "weight": 0.1,
+          "contribution": 0.1
+        },
+        "technical_readiness": {
+          "factor": 0.5,
+          "weight": 0.05,
+          "contribution": 0.025
+        },
+        "event_window_fit": {
+          "factor": 0.5,
+          "weight": 0.05,
+          "contribution": 0.025
+        },
+        "total": 0.7828
+      }
+    },
+    {
+      "name": "Handwerkskammer Hamburg — Holstenraum (room 207)",
+      "city_slug": "hamburg-de",
+      "address": "Holstenwall 12, 20355 Hamburg",
+      "capacity_comfortable": 60,
+      "capacity_basis": "seated",
+      "screen_status": "unknown",
+      "wifi_status": "unknown",
+      "catering_policy": "in_house_available",
+      "recording_suitability": "unknown",
+      "estimated_cost_usd": 423.38,
+      "cost_basis": "published_rate",
+      "cost_local_amount": 390.0,
+      "cost_local_currency": "EUR",
+      "hourly_rate_usd": null,
+      "estimated_hours": null,
+      "rate_estimate_note": null,
+      "hourly_rate_local": null,
+      "rate_currency": null,
+      "cost_rate_unit": "day",
+      "booking_url": "https://treffpunkt.hwk-hamburg.de/artikel/raummieten-6931,0,32.html",
+      "opening_hours": "Daily room price 390.00 EUR gross including VAT; no clock hours printed.",
+      "closing_time": null,
+      "max_booking_hours": null,
+      "event_window_status": "unknown",
+      "event_window_evidence": null,
+      "latitude": 53.5531484,
+      "longitude": 9.9769982,
+      "verification_question_kinds": [
+        "availability",
+        "final_quote",
+        "event_window",
+        "booking_terms",
+        "screen",
+        "wifi"
+      ],
+      "verification_questions": [
+        "Confirm 2027 availability for a 50-person event in Handwerkskammer Hamburg — Holstenraum (room 207); no 2027 availability or hold is published.",
+        "Confirm the full 2027 price for a 50-person hire in Handwerkskammer Hamburg — Holstenraum (room 207), including VAT, service charge and any deposit; the printed figure is 390.00 EUR.",
+        "Confirm whether a 09:00-21:00 (12-hour) hire is possible in Handwerkskammer Hamburg — Holstenraum (room 207) and at what rate; no clock window is printed.",
+        "Confirm the booking terms, deposit and cancellation policy for Handwerkskammer Hamburg — Holstenraum (room 207).",
+        "Confirm the screen or projector configuration in the Holstenraum; the price excludes Technik.",
+        "Confirm whether Wi-Fi is included in the Holstenraum; no WLAN is printed on the captured pages."
+      ],
+      "source_url": "https://treffpunkt.hwk-hamburg.de/artikel/raummieten-6931,0,32.html",
+      "source_title": "Raummieten — Treffpunkt Handwerkskammer Hamburg (fetched 2026-12-02)",
+      "accessed_on": "2026-12-02",
+      "needs_human_verify": true,
+      "evidence": {
+        "cluster": "Altstadt/Neustadt",
+        "observed_facts": "The price table prints 'Holstenraum 207 2 86 m² 3,3 m 24 33 40 60 27 48 11 - 390,00 €'. The page states prices are 'brutto je Tag inklusive der gesetzlichen Mehrwertsteuer, exklusive Technik.'",
+        "inference": "An 86 m² second-floor room with a printed 60-seat theatre capacity, the cheapest of the chamber's mid-size rooms at 390 EUR gross per day.",
+        "geo": "https://nominatim.openstreetmap.org/search?q=Holstenwall%2012,%2020355%20Hamburg",
+        "geo_tier": "building",
+        "geo_display_name": "Gewerbehaus, 12, Holstenwall, Neustadt, Hamburg-Mitte, Hamburg, 20355, Deutschland",
+        "transit": "U2 Messehallen (exit Wallanlagen, about 400 m on foot) and bus line 12 stop 'Handwerkskammer Hamburg' directly in front of the main entrance, both printed on the operator's Standort page. Source: https://treffpunkt.hwk-hamburg.de/artikel/standort-6931,39,7.html",
+        "access": "unknown",
+        "printed_price": "390.00 EUR per day",
+        "decision_checks": {
+          "catering": {
+            "state": "in_house_available",
+            "basis": "The operator navigation carries 'Cateringpauschalen', 'Buffets', 'Speisen' and 'Getränke'; no per-room catering rule is printed."
+          },
+          "food_delivery": {
+            "state": "unknown",
+            "basis": "No captured page prints a food-delivery rule for this room."
+          },
+          "alcohol": {
+            "state": "unknown",
+            "basis": "No captured page states that a hired room may serve or sell alcohol; a hotel bar or restaurant licence is not evidence for a function room. This is an event-licence question."
+          }
+        }
+      },
+      "venue_tier": "shortlist_ready",
+      "tier_reasons": [],
+      "venue_flags": [
+        "screen_unknown",
+        "wifi_unknown",
+        "availability_unconfirmed",
+        "final_quote_required",
+        "duration_unconfirmed"
+      ],
+      "score": 0.7131,
+      "score_breakdown": {
+        "budget_efficiency": {
+          "factor": 0.9153,
+          "weight": 0.2,
+          "contribution": 0.1831
+        },
+        "capacity_fit": {
+          "factor": 1.0,
+          "weight": 0.2,
+          "contribution": 0.2
+        },
+        "catering_flexibility": {
+          "factor": 0.7,
+          "weight": 0.15,
+          "contribution": 0.105
+        },
+        "recording_suitability": {
+          "factor": 0.0,
+          "weight": 0.15,
+          "contribution": 0.0
+        },
+        "booking_path": {
+          "factor": 1.0,
+          "weight": 0.1,
+          "contribution": 0.1
+        },
+        "evidence_freshness": {
+          "factor": 1.0,
+          "weight": 0.1,
+          "contribution": 0.1
+        },
+        "technical_readiness": {
+          "factor": 0.0,
+          "weight": 0.05,
+          "contribution": 0.0
+        },
+        "event_window_fit": {
+          "factor": 0.5,
+          "weight": 0.05,
+          "contribution": 0.025
+        },
+        "total": 0.7131
+      }
+    },
+    {
+      "name": "Handwerkskammer Hamburg — Gesellenzimmer (room 302)",
+      "city_slug": "hamburg-de",
+      "address": "Holstenwall 12, 20355 Hamburg",
+      "capacity_comfortable": 50,
+      "capacity_basis": "seated",
+      "screen_status": "unknown",
+      "wifi_status": "unknown",
+      "catering_policy": "in_house_available",
+      "recording_suitability": "unknown",
+      "estimated_cost_usd": 455.95,
+      "cost_basis": "published_rate",
+      "cost_local_amount": 420.0,
+      "cost_local_currency": "EUR",
+      "hourly_rate_usd": null,
+      "estimated_hours": null,
+      "rate_estimate_note": null,
+      "hourly_rate_local": null,
+      "rate_currency": null,
+      "cost_rate_unit": "day",
+      "booking_url": "https://treffpunkt.hwk-hamburg.de/artikel/raummieten-6931,0,32.html",
+      "opening_hours": "Daily room price 420.00 EUR gross including VAT; no clock hours printed.",
+      "closing_time": null,
+      "max_booking_hours": null,
+      "event_window_status": "unknown",
+      "event_window_evidence": null,
+      "latitude": 53.5531484,
+      "longitude": 9.9769982,
+      "verification_question_kinds": [
+        "availability",
+        "final_quote",
+        "event_window",
+        "booking_terms",
+        "screen",
+        "wifi"
+      ],
+      "verification_questions": [
+        "Confirm 2027 availability for a 50-person event in Handwerkskammer Hamburg — Gesellenzimmer (room 302); no 2027 availability or hold is published.",
+        "Confirm the full 2027 price for a 50-person hire in Handwerkskammer Hamburg — Gesellenzimmer (room 302), including VAT, service charge and any deposit; the printed figure is 420.00 EUR.",
+        "Confirm whether a 09:00-21:00 (12-hour) hire is possible in Handwerkskammer Hamburg — Gesellenzimmer (room 302) and at what rate; no clock window is printed.",
+        "Confirm the booking terms, deposit and cancellation policy for Handwerkskammer Hamburg — Gesellenzimmer (room 302).",
+        "Confirm the screen or projector configuration in the Gesellenzimmer; the price excludes Technik.",
+        "Confirm whether Wi-Fi is included in the Gesellenzimmer; no WLAN is printed on the captured pages."
+      ],
+      "source_url": "https://treffpunkt.hwk-hamburg.de/artikel/raummieten-6931,0,32.html",
+      "source_title": "Raummieten — Treffpunkt Handwerkskammer Hamburg (fetched 2026-12-02)",
+      "accessed_on": "2026-12-02",
+      "needs_human_verify": true,
+      "evidence": {
+        "cluster": "Altstadt/Neustadt",
+        "observed_facts": "The price table prints 'Gesellenzimmer 302 3 67 m² 3,9 m 20 36 32 50 24 40 12 - 420,00 €'. The page states 'Unsere Preise verstehen sich brutto je Tag inklusive der gesetzlichen Mehrwertsteuer, exklusive Technik.'",
+        "inference": "A 67 m² third-floor chamber room with a printed 50-seat theatre capacity at the same 420 EUR gross day price as the Haspazimmer.",
+        "geo": "https://nominatim.openstreetmap.org/search?q=Holstenwall%2012,%2020355%20Hamburg",
+        "geo_tier": "building",
+        "geo_display_name": "Gewerbehaus, 12, Holstenwall, Neustadt, Hamburg-Mitte, Hamburg, 20355, Deutschland",
+        "transit": "U2 Messehallen (exit Wallanlagen, about 400 m on foot) and bus line 12 stop 'Handwerkskammer Hamburg' directly in front of the main entrance, both printed on the operator's Standort page. Source: https://treffpunkt.hwk-hamburg.de/artikel/standort-6931,39,7.html",
+        "access": "unknown",
+        "printed_price": "420.00 EUR per day",
+        "decision_checks": {
+          "catering": {
+            "state": "in_house_available",
+            "basis": "The operator navigation carries 'Cateringpauschalen', 'Buffets', 'Speisen' and 'Getränke'; no per-room catering rule is printed."
+          },
+          "food_delivery": {
+            "state": "unknown",
+            "basis": "No captured page prints a food-delivery rule for this room."
+          },
+          "alcohol": {
+            "state": "unknown",
+            "basis": "No captured page states that a hired room may serve or sell alcohol; a hotel bar or restaurant licence is not evidence for a function room. This is an event-licence question."
+          }
+        }
+      },
+      "venue_tier": "shortlist_ready",
+      "tier_reasons": [],
+      "venue_flags": [
+        "screen_unknown",
+        "wifi_unknown",
+        "availability_unconfirmed",
+        "final_quote_required",
+        "duration_unconfirmed"
+      ],
+      "score": 0.7118,
+      "score_breakdown": {
+        "budget_efficiency": {
+          "factor": 0.9088,
+          "weight": 0.2,
+          "contribution": 0.1818
+        },
+        "capacity_fit": {
+          "factor": 1.0,
+          "weight": 0.2,
+          "contribution": 0.2
+        },
+        "catering_flexibility": {
+          "factor": 0.7,
+          "weight": 0.15,
+          "contribution": 0.105
+        },
+        "recording_suitability": {
+          "factor": 0.0,
+          "weight": 0.15,
+          "contribution": 0.0
+        },
+        "booking_path": {
+          "factor": 1.0,
+          "weight": 0.1,
+          "contribution": 0.1
+        },
+        "evidence_freshness": {
+          "factor": 1.0,
+          "weight": 0.1,
+          "contribution": 0.1
+        },
+        "technical_readiness": {
+          "factor": 0.0,
+          "weight": 0.05,
+          "contribution": 0.0
+        },
+        "event_window_fit": {
+          "factor": 0.5,
+          "weight": 0.05,
+          "contribution": 0.025
+        },
+        "total": 0.7118
+      }
+    },
+    {
+      "name": "Handwerkskammer Hamburg — Haspazimmer (room 203)",
+      "city_slug": "hamburg-de",
+      "address": "Holstenwall 12, 20355 Hamburg",
+      "capacity_comfortable": 50,
+      "capacity_basis": "seated",
+      "screen_status": "unknown",
+      "wifi_status": "unknown",
+      "catering_policy": "in_house_available",
+      "recording_suitability": "unknown",
+      "estimated_cost_usd": 455.95,
+      "cost_basis": "published_rate",
+      "cost_local_amount": 420.0,
+      "cost_local_currency": "EUR",
+      "hourly_rate_usd": null,
+      "estimated_hours": null,
+      "rate_estimate_note": null,
+      "hourly_rate_local": null,
+      "rate_currency": null,
+      "cost_rate_unit": "day",
+      "booking_url": "https://treffpunkt.hwk-hamburg.de/artikel/raummieten-6931,0,32.html",
+      "opening_hours": "Daily room price 420.00 EUR gross including VAT; no clock hours printed.",
+      "closing_time": null,
+      "max_booking_hours": null,
+      "event_window_status": "unknown",
+      "event_window_evidence": null,
+      "latitude": 53.5531484,
+      "longitude": 9.9769982,
+      "verification_question_kinds": [
+        "availability",
+        "final_quote",
+        "event_window",
+        "booking_terms",
+        "screen",
+        "wifi"
+      ],
+      "verification_questions": [
+        "Confirm 2027 availability for a 50-person event in Handwerkskammer Hamburg — Haspazimmer (room 203); no 2027 availability or hold is published.",
+        "Confirm the full 2027 price for a 50-person hire in Handwerkskammer Hamburg — Haspazimmer (room 203), including VAT, service charge and any deposit; the printed figure is 420.00 EUR.",
+        "Confirm whether a 09:00-21:00 (12-hour) hire is possible in Handwerkskammer Hamburg — Haspazimmer (room 203) and at what rate; no clock window is printed.",
+        "Confirm the booking terms, deposit and cancellation policy for Handwerkskammer Hamburg — Haspazimmer (room 203).",
+        "Confirm the screen or projector configuration in the Haspazimmer; the price excludes Technik.",
+        "Confirm whether Wi-Fi is included in the Haspazimmer; no WLAN is printed on the captured pages."
+      ],
+      "source_url": "https://treffpunkt.hwk-hamburg.de/artikel/raummieten-6931,0,32.html",
+      "source_title": "Raummieten — Treffpunkt Handwerkskammer Hamburg (fetched 2026-12-02)",
+      "accessed_on": "2026-12-02",
+      "needs_human_verify": true,
+      "evidence": {
+        "cluster": "Altstadt/Neustadt",
+        "observed_facts": "The price table on the operator page prints 'Haspazimmer 203 2 65 m² 3,4 m 20 36 32 50 24 40 12 - 420,00 €'. The page states 'Unsere Preise verstehen sich brutto je Tag inklusive der gesetzlichen Mehrwertsteuer, exklusive Technik.' The Standort page prints 'U2: Bahnstation Messehallen ... Fußweg ca. 400 m' and 'Die Haltestelle heißt „Handwerkskammer Hamburg“ und befindet sich direkt vor dem Haupteingang.'",
+        "inference": "A 65 m² chamber room with a printed 50-seat theatre capacity and a 420 EUR gross day price; equipment is excluded from the price and no Wi-Fi, screen or step-free statement is printed.",
+        "geo": "https://nominatim.openstreetmap.org/search?q=Holstenwall%2012,%2020355%20Hamburg",
+        "geo_tier": "building",
+        "geo_display_name": "Gewerbehaus, 12, Holstenwall, Neustadt, Hamburg-Mitte, Hamburg, 20355, Deutschland",
+        "transit": "U2 Messehallen (exit Wallanlagen, about 400 m on foot) and bus line 12 stop 'Handwerkskammer Hamburg' directly in front of the main entrance, both printed on the operator's Standort page. Source: https://treffpunkt.hwk-hamburg.de/artikel/standort-6931,39,7.html",
+        "access": "unknown",
+        "printed_price": "420.00 EUR per day",
+        "decision_checks": {
+          "catering": {
+            "state": "in_house_available",
+            "basis": "The operator navigation carries 'Cateringpauschalen', 'Buffets', 'Speisen' and 'Getränke'; no per-room catering rule is printed."
+          },
+          "food_delivery": {
+            "state": "unknown",
+            "basis": "No captured page prints a food-delivery rule for this room."
+          },
+          "alcohol": {
+            "state": "unknown",
+            "basis": "No captured page states that a hired room may serve or sell alcohol; a hotel bar or restaurant licence is not evidence for a function room. This is an event-licence question."
+          }
+        }
+      },
+      "venue_tier": "shortlist_ready",
+      "tier_reasons": [],
+      "venue_flags": [
+        "screen_unknown",
+        "wifi_unknown",
+        "availability_unconfirmed",
+        "final_quote_required",
+        "duration_unconfirmed"
+      ],
+      "score": 0.7118,
+      "score_breakdown": {
+        "budget_efficiency": {
+          "factor": 0.9088,
+          "weight": 0.2,
+          "contribution": 0.1818
+        },
+        "capacity_fit": {
+          "factor": 1.0,
+          "weight": 0.2,
+          "contribution": 0.2
+        },
+        "catering_flexibility": {
+          "factor": 0.7,
+          "weight": 0.15,
+          "contribution": 0.105
+        },
+        "recording_suitability": {
+          "factor": 0.0,
+          "weight": 0.15,
+          "contribution": 0.0
+        },
+        "booking_path": {
+          "factor": 1.0,
+          "weight": 0.1,
+          "contribution": 0.1
+        },
+        "evidence_freshness": {
+          "factor": 1.0,
+          "weight": 0.1,
+          "contribution": 0.1
+        },
+        "technical_readiness": {
+          "factor": 0.0,
+          "weight": 0.05,
+          "contribution": 0.0
+        },
+        "event_window_fit": {
+          "factor": 0.5,
+          "weight": 0.05,
+          "contribution": 0.025
+        },
+        "total": 0.7118
+      }
+    },
+    {
+      "name": "Seminarraum in Hamburg (SiH) — Raum 11",
+      "city_slug": "hamburg-de",
+      "address": "Mexikoring 15, 22297 Hamburg",
+      "capacity_comfortable": 48,
+      "capacity_basis": "seated",
+      "screen_status": "confirmed",
+      "wifi_status": "confirmed",
+      "catering_policy": "in_house_available",
+      "recording_suitability": "unknown",
+      "estimated_cost_usd": 277.91,
+      "cost_basis": "published_rate",
+      "cost_local_amount": 256.0,
+      "cost_local_currency": "EUR",
+      "hourly_rate_usd": null,
+      "estimated_hours": null,
+      "rate_estimate_note": null,
+      "hourly_rate_local": null,
+      "rate_currency": null,
+      "cost_rate_unit": "day",
+      "booking_url": "https://www.seminarraum-in-hamburg.de/tagungsraum-mieten/",
+      "opening_hours": "Printed day rate 256.00 EUR excluding VAT; coffee, tea and water included all day.",
+      "closing_time": null,
+      "max_booking_hours": null,
+      "event_window_status": "unknown",
+      "event_window_evidence": null,
+      "latitude": 53.601909,
+      "longitude": 10.0232421,
+      "verification_question_kinds": [
+        "availability",
+        "final_quote",
+        "event_window",
+        "booking_terms"
+      ],
+      "verification_questions": [
+        "Confirm 2027 availability for a 50-person event in Seminarraum in Hamburg (SiH) — Raum 11; no 2027 availability or hold is published.",
+        "Confirm the full 2027 price for a 50-person hire in Seminarraum in Hamburg (SiH) — Raum 11, including VAT, service charge and any deposit; the printed figure is 256.00 EUR.",
+        "Confirm whether a 09:00-21:00 (12-hour) hire is possible in Seminarraum in Hamburg (SiH) — Raum 11 and at what rate; no clock window is printed.",
+        "Confirm the booking terms, deposit and cancellation policy for Seminarraum in Hamburg (SiH) — Raum 11."
+      ],
+      "source_url": "https://www.seminarraum-in-hamburg.de/tagungsraum-mieten/",
+      "source_title": "Tagungsraum Hamburg mieten — Seminarraum in Hamburg (fetched 2026-12-02)",
+      "accessed_on": "2026-12-02",
+      "needs_human_verify": true,
+      "evidence": {
+        "cluster": "Barmbek/City Nord",
+        "observed_facts": "The room card prints 'Raum 11 (40 m²) ... Theaterbestuhlung 48 ... 256 € / Tag' and 'Inklusive: Kaffee, Tee & Wasser, Whiteboard und Marker, Flipchart und Stifte, Nutzung des Clubraums und der Terrasse'. The page prints 'Jeder Raum mit Beamer, Flipchart und Whiteboard sowie WLAN/LAN' and 'Alle Preisangaben exkl. MwSt.'",
+        "inference": "A 40 m² room printed for 48 in theatre rows at 256 EUR per day excluding VAT, with beamer, Wi-Fi and all-day coffee included; it is the lowest-priced 48-seat room in the set.",
+        "geo": "https://nominatim.openstreetmap.org/search?q=Mexikoring%2015,%2022297%20Hamburg",
+        "geo_tier": "address",
+        "geo_display_name": "Project Camper, 11-15, Mexikoring, Winterhude, Hamburg-Nord, Hamburg, 22297, Deutschland",
+        "transit": "The operator page prints 'S-Rübenkamp (Linie S1, 700 m Fußweg), U-Sengelmannstraße (Linie U1, 800 m Fußweg)'. Source: https://www.seminarraum-in-hamburg.de/tagungsraum-mieten/",
+        "access": "unknown",
+        "printed_price": "256.00 EUR per day",
+        "decision_checks": {
+          "catering": {
+            "state": "in_house_available",
+            "basis": "The page prints 'Catering: auf Wunsch und nach Ihrer Wahl' and lists catering packages; coffee, tea and water are included."
+          },
+          "food_delivery": {
+            "state": "unknown",
+            "basis": "No captured page prints a food-delivery rule for this room."
+          },
+          "alcohol": {
+            "state": "unknown",
+            "basis": "No captured page states that a hired room may serve or sell alcohol; a hotel bar or restaurant licence is not evidence for a function room. This is an event-licence question."
+          }
+        }
+      },
+      "venue_tier": "shortlist_ready",
+      "tier_reasons": [],
+      "venue_flags": [
+        "capacity_40_49",
+        "availability_unconfirmed",
+        "final_quote_required",
+        "duration_unconfirmed"
+      ],
+      "score": 0.7089,
+      "score_breakdown": {
+        "budget_efficiency": {
+          "factor": 0.9444,
+          "weight": 0.2,
+          "contribution": 0.1889
+        },
+        "capacity_fit": {
+          "factor": 0.7,
+          "weight": 0.2,
+          "contribution": 0.14
+        },
+        "catering_flexibility": {
+          "factor": 0.7,
+          "weight": 0.15,
+          "contribution": 0.105
+        },
+        "recording_suitability": {
+          "factor": 0.0,
+          "weight": 0.15,
+          "contribution": 0.0
+        },
+        "booking_path": {
+          "factor": 1.0,
+          "weight": 0.1,
+          "contribution": 0.1
+        },
+        "evidence_freshness": {
+          "factor": 1.0,
+          "weight": 0.1,
+          "contribution": 0.1
+        },
+        "technical_readiness": {
+          "factor": 1.0,
+          "weight": 0.05,
+          "contribution": 0.05
+        },
+        "event_window_fit": {
+          "factor": 0.5,
+          "weight": 0.05,
+          "contribution": 0.025
+        },
+        "total": 0.7089
+      }
+    },
+    {
+      "name": "Seminarraum in Hamburg (SiH) — Raum 12",
+      "city_slug": "hamburg-de",
+      "address": "Mexikoring 15, 22297 Hamburg",
+      "capacity_comfortable": 40,
+      "capacity_basis": "seated",
+      "screen_status": "confirmed",
+      "wifi_status": "confirmed",
+      "catering_policy": "in_house_available",
+      "recording_suitability": "unknown",
+      "estimated_cost_usd": 277.91,
+      "cost_basis": "published_rate",
+      "cost_local_amount": 256.0,
+      "cost_local_currency": "EUR",
+      "hourly_rate_usd": null,
+      "estimated_hours": null,
+      "rate_estimate_note": null,
+      "hourly_rate_local": null,
+      "rate_currency": null,
+      "cost_rate_unit": "day",
+      "booking_url": "https://www.seminarraum-in-hamburg.de/tagungsraum-mieten/",
+      "opening_hours": "Printed day rate 256.00 EUR excluding VAT; coffee, tea and water included all day.",
+      "closing_time": null,
+      "max_booking_hours": null,
+      "event_window_status": "unknown",
+      "event_window_evidence": null,
+      "latitude": 53.601909,
+      "longitude": 10.0232421,
+      "verification_question_kinds": [
+        "availability",
+        "final_quote",
+        "event_window",
+        "booking_terms"
+      ],
+      "verification_questions": [
+        "Confirm 2027 availability for a 50-person event in Seminarraum in Hamburg (SiH) — Raum 12; no 2027 availability or hold is published.",
+        "Confirm the full 2027 price for a 50-person hire in Seminarraum in Hamburg (SiH) — Raum 12, including VAT, service charge and any deposit; the printed figure is 256.00 EUR.",
+        "Confirm whether a 09:00-21:00 (12-hour) hire is possible in Seminarraum in Hamburg (SiH) — Raum 12 and at what rate; no clock window is printed.",
+        "Confirm the booking terms, deposit and cancellation policy for Seminarraum in Hamburg (SiH) — Raum 12."
+      ],
+      "source_url": "https://www.seminarraum-in-hamburg.de/tagungsraum-mieten/",
+      "source_title": "Tagungsraum Hamburg mieten — Seminarraum in Hamburg (fetched 2026-12-02)",
+      "accessed_on": "2026-12-02",
+      "needs_human_verify": true,
+      "evidence": {
+        "cluster": "Barmbek/City Nord",
+        "observed_facts": "The room card prints 'Raum 12 (42 m²) ... Theaterbestuhlung 40 ... 256 € / Tag'. The page prints that every room has a beamer, flipchart and whiteboard plus WLAN/LAN, and that all prices exclude VAT.",
+        "inference": "A 42 m² room printed for 40 in theatre rows at 256 EUR per day excluding VAT; it clears the 40-person floor but not the 50-person brief.",
+        "geo": "https://nominatim.openstreetmap.org/search?q=Mexikoring%2015,%2022297%20Hamburg",
+        "geo_tier": "address",
+        "geo_display_name": "Project Camper, 11-15, Mexikoring, Winterhude, Hamburg-Nord, Hamburg, 22297, Deutschland",
+        "transit": "The operator page prints 'S-Rübenkamp (Linie S1, 700 m Fußweg), U-Sengelmannstraße (Linie U1, 800 m Fußweg)'. Source: https://www.seminarraum-in-hamburg.de/tagungsraum-mieten/",
+        "access": "unknown",
+        "printed_price": "256.00 EUR per day",
+        "decision_checks": {
+          "catering": {
+            "state": "in_house_available",
+            "basis": "The page prints 'Catering: auf Wunsch und nach Ihrer Wahl' and lists catering packages."
+          },
+          "food_delivery": {
+            "state": "unknown",
+            "basis": "No captured page prints a food-delivery rule for this room."
+          },
+          "alcohol": {
+            "state": "unknown",
+            "basis": "No captured page states that a hired room may serve or sell alcohol; a hotel bar or restaurant licence is not evidence for a function room. This is an event-licence question."
+          }
+        }
+      },
+      "venue_tier": "shortlist_ready",
+      "tier_reasons": [],
+      "venue_flags": [
+        "capacity_40_49",
+        "availability_unconfirmed",
+        "final_quote_required",
+        "duration_unconfirmed"
+      ],
+      "score": 0.7089,
+      "score_breakdown": {
+        "budget_efficiency": {
+          "factor": 0.9444,
+          "weight": 0.2,
+          "contribution": 0.1889
+        },
+        "capacity_fit": {
+          "factor": 0.7,
+          "weight": 0.2,
+          "contribution": 0.14
+        },
+        "catering_flexibility": {
+          "factor": 0.7,
+          "weight": 0.15,
+          "contribution": 0.105
+        },
+        "recording_suitability": {
+          "factor": 0.0,
+          "weight": 0.15,
+          "contribution": 0.0
+        },
+        "booking_path": {
+          "factor": 1.0,
+          "weight": 0.1,
+          "contribution": 0.1
+        },
+        "evidence_freshness": {
+          "factor": 1.0,
+          "weight": 0.1,
+          "contribution": 0.1
+        },
+        "technical_readiness": {
+          "factor": 1.0,
+          "weight": 0.05,
+          "contribution": 0.05
+        },
+        "event_window_fit": {
+          "factor": 0.5,
+          "weight": 0.05,
+          "contribution": 0.025
+        },
+        "total": 0.7089
+      }
+    },
+    {
+      "name": "ElbFaire — SiBa (Sibiu + Basel combined)",
+      "city_slug": "hamburg-de",
+      "address": "Shanghaiallee 12, 20457 Hamburg",
+      "capacity_comfortable": 100,
+      "capacity_basis": "venue_claim",
+      "screen_status": "confirmed",
+      "wifi_status": "confirmed",
+      "catering_policy": "in_house_available",
+      "recording_suitability": "unknown",
+      "estimated_cost_usd": null,
+      "cost_basis": "unknown",
+      "cost_local_amount": null,
+      "cost_local_currency": null,
+      "hourly_rate_usd": null,
+      "estimated_hours": null,
+      "rate_estimate_note": null,
+      "hourly_rate_local": null,
+      "rate_currency": null,
+      "cost_rate_unit": "unknown",
+      "booking_url": "https://elbfaire.de/eventlocation-hamburg",
+      "opening_hours": "No room price printed; the page says the room rent is set individually in the event planning.",
+      "closing_time": null,
+      "max_booking_hours": null,
+      "event_window_status": "unknown",
+      "event_window_evidence": null,
+      "latitude": 53.5427012,
+      "longitude": 10.0022808,
+      "verification_question_kinds": [
+        "availability",
+        "final_quote",
+        "event_window",
+        "booking_terms",
+        "cost_unknown"
+      ],
+      "verification_questions": [
+        "Confirm 2027 availability for a 50-person event in ElbFaire — SiBa (Sibiu + Basel combined); no 2027 availability or hold is published.",
+        "Confirm the 2027 hire price for a 50-person event in ElbFaire — SiBa (Sibiu + Basel combined); the captured page prints no price.",
+        "Confirm whether a 09:00-21:00 (12-hour) hire is possible in ElbFaire — SiBa (Sibiu + Basel combined) and at what rate; no clock window is printed.",
+        "Confirm the booking terms, deposit and cancellation policy for ElbFaire — SiBa (Sibiu + Basel combined).",
+        "Confirm the 2027 room rent for the combined SiBa space; the operator states the rent is set individually."
+      ],
+      "source_url": "https://elbfaire.de/eventlocation-hamburg",
+      "source_title": "Eventlocation Hamburg HafenCity — ElbFaire (fetched 2026-12-02)",
+      "accessed_on": "2026-12-02",
+      "needs_human_verify": true,
+      "evidence": {
+        "cluster": "HafenCity/Speicherstadt",
+        "observed_facts": "The page prints 'Die schalldichte Faltwand zwischen Sibiu und Basel lässt sich zusammenschieben. Es entsteht ein 105 m² großer Raum ... Platz für bis zu 100 Personen bei Kinobestuhlung.' The page prints 'Kostenloses WLAN' and lists Beamer and a Bose sound system.",
+        "inference": "The combined 105 m² room with a printed 100-person cinema capacity; it is the only ElbFaire configuration that clears 50 with room to spare.",
+        "geo": "https://nominatim.openstreetmap.org/search?q=Shanghaiallee%2012,%2020457%20Hamburg",
+        "geo_tier": "address",
+        "geo_display_name": "Ökumenisches Forum Hafencity, 12, Shanghaiallee, Quartier Elbtorquartier, HafenCity, Hamburg-Mitte, Hamburg, 20457, Deutschland",
+        "transit": "The page prints 'Von der U4-Station HafenCity Universität sind es rund fünf Gehminuten'. Source: https://elbfaire.de/eventlocation-hamburg",
+        "access": "unknown",
+        "printed_price": "none printed",
+        "decision_checks": {
+          "catering": {
+            "state": "in_house_available",
+            "basis": "The page prints 'Catering aus eigener Küche' and lists tagged catering prices from 15.40 EUR net per person."
+          },
+          "food_delivery": {
+            "state": "unknown",
+            "basis": "No captured page prints a food-delivery rule for this room."
+          },
+          "alcohol": {
+            "state": "unknown",
+            "basis": "No captured page states that a hired room may serve or sell alcohol; a hotel bar or restaurant licence is not evidence for a function room. This is an event-licence question."
+          }
+        }
+      },
+      "venue_tier": "shortlist_ready",
+      "tier_reasons": [],
+      "venue_flags": [
+        "cost_unknown",
+        "availability_unconfirmed",
+        "final_quote_required",
+        "duration_unconfirmed"
+      ],
+      "score": 0.68,
+      "score_breakdown": {
+        "budget_efficiency": {
+          "factor": 0.5,
+          "weight": 0.2,
+          "contribution": 0.1
+        },
+        "capacity_fit": {
+          "factor": 1.0,
+          "weight": 0.2,
+          "contribution": 0.2
+        },
+        "catering_flexibility": {
+          "factor": 0.7,
+          "weight": 0.15,
+          "contribution": 0.105
+        },
+        "recording_suitability": {
+          "factor": 0.0,
+          "weight": 0.15,
+          "contribution": 0.0
+        },
+        "booking_path": {
+          "factor": 1.0,
+          "weight": 0.1,
+          "contribution": 0.1
+        },
+        "evidence_freshness": {
+          "factor": 1.0,
+          "weight": 0.1,
+          "contribution": 0.1
+        },
+        "technical_readiness": {
+          "factor": 1.0,
+          "weight": 0.05,
+          "contribution": 0.05
+        },
+        "event_window_fit": {
+          "factor": 0.5,
+          "weight": 0.05,
+          "contribution": 0.025
+        },
+        "total": 0.68
+      }
+    },
+    {
+      "name": "ElbFaire — Sibiu",
+      "city_slug": "hamburg-de",
+      "address": "Shanghaiallee 12, 20457 Hamburg",
+      "capacity_comfortable": 60,
+      "capacity_basis": "venue_claim",
+      "screen_status": "confirmed",
+      "wifi_status": "confirmed",
+      "catering_policy": "in_house_available",
+      "recording_suitability": "unknown",
+      "estimated_cost_usd": null,
+      "cost_basis": "unknown",
+      "cost_local_amount": null,
+      "cost_local_currency": null,
+      "hourly_rate_usd": null,
+      "estimated_hours": null,
+      "rate_estimate_note": null,
+      "hourly_rate_local": null,
+      "rate_currency": null,
+      "cost_rate_unit": "unknown",
+      "booking_url": "https://elbfaire.de/eventlocation-hamburg",
+      "opening_hours": "No room price printed; the page says the room rent is set individually in the event planning.",
+      "closing_time": null,
+      "max_booking_hours": null,
+      "event_window_status": "unknown",
+      "event_window_evidence": null,
+      "latitude": 53.5427012,
+      "longitude": 10.0022808,
+      "verification_question_kinds": [
+        "availability",
+        "final_quote",
+        "event_window",
+        "booking_terms",
+        "cost_unknown"
+      ],
+      "verification_questions": [
+        "Confirm 2027 availability for a 50-person event in ElbFaire — Sibiu; no 2027 availability or hold is published.",
+        "Confirm the 2027 hire price for a 50-person event in ElbFaire — Sibiu; the captured page prints no price.",
+        "Confirm whether a 09:00-21:00 (12-hour) hire is possible in ElbFaire — Sibiu and at what rate; no clock window is printed.",
+        "Confirm the booking terms, deposit and cancellation policy for ElbFaire — Sibiu.",
+        "Confirm the 2027 room rent for Sibiu; the operator states the rent is set individually and prints only catering prices."
+      ],
+      "source_url": "https://elbfaire.de/eventlocation-hamburg",
+      "source_title": "Eventlocation Hamburg HafenCity — ElbFaire (fetched 2026-12-02)",
+      "accessed_on": "2026-12-02",
+      "needs_human_verify": true,
+      "evidence": {
+        "cluster": "HafenCity/Speicherstadt",
+        "observed_facts": "The room list prints 'Sibiu 71 m²' and the text prints 'Je nach Bestuhlung finden bis zu 60 Teilnehmende Platz'. The page prints 'Kostenloses WLAN' and 'Ja: Beamer, Bose-Tonanlage mit zwei Mikrofonen, ein vollständiger Moderationskoffer sowie Flipcharts und Metaplanwände.'",
+        "inference": "A 71 m² daylight room with a printed 60-person capacity and printed AV and Wi-Fi, in the HafenCity; the room rent is not published.",
+        "geo": "https://nominatim.openstreetmap.org/search?q=Shanghaiallee%2012,%2020457%20Hamburg",
+        "geo_tier": "address",
+        "geo_display_name": "Ökumenisches Forum Hafencity, 12, Shanghaiallee, Quartier Elbtorquartier, HafenCity, Hamburg-Mitte, Hamburg, 20457, Deutschland",
+        "transit": "The page prints 'Von der U4-Station HafenCity Universität sind es rund fünf Gehminuten'. Source: https://elbfaire.de/eventlocation-hamburg",
+        "access": "unknown",
+        "printed_price": "none printed",
+        "decision_checks": {
+          "catering": {
+            "state": "in_house_available",
+            "basis": "The page prints 'Catering aus eigener Küche' and lists tagged catering prices from 15.40 EUR net per person."
+          },
+          "food_delivery": {
+            "state": "unknown",
+            "basis": "No captured page prints a food-delivery rule for this room."
+          },
+          "alcohol": {
+            "state": "unknown",
+            "basis": "No captured page states that a hired room may serve or sell alcohol; a hotel bar or restaurant licence is not evidence for a function room. This is an event-licence question."
+          }
+        }
+      },
+      "venue_tier": "shortlist_ready",
+      "tier_reasons": [],
+      "venue_flags": [
+        "cost_unknown",
+        "availability_unconfirmed",
+        "final_quote_required",
+        "duration_unconfirmed"
+      ],
+      "score": 0.68,
+      "score_breakdown": {
+        "budget_efficiency": {
+          "factor": 0.5,
+          "weight": 0.2,
+          "contribution": 0.1
+        },
+        "capacity_fit": {
+          "factor": 1.0,
+          "weight": 0.2,
+          "contribution": 0.2
+        },
+        "catering_flexibility": {
+          "factor": 0.7,
+          "weight": 0.15,
+          "contribution": 0.105
+        },
+        "recording_suitability": {
+          "factor": 0.0,
+          "weight": 0.15,
+          "contribution": 0.0
+        },
+        "booking_path": {
+          "factor": 1.0,
+          "weight": 0.1,
+          "contribution": 0.1
+        },
+        "evidence_freshness": {
+          "factor": 1.0,
+          "weight": 0.1,
+          "contribution": 0.1
+        },
+        "technical_readiness": {
+          "factor": 1.0,
+          "weight": 0.05,
+          "contribution": 0.05
+        },
+        "event_window_fit": {
+          "factor": 0.5,
+          "weight": 0.05,
+          "contribution": 0.025
+        },
+        "total": 0.68
+      }
+    },
+    {
+      "name": "Hotel Hafen Hamburg — Ellipse I",
+      "city_slug": "hamburg-de",
+      "address": "Seewartenstraße 9, 20459 Hamburg",
+      "capacity_comfortable": 60,
+      "capacity_basis": "venue_claim",
+      "screen_status": "confirmed",
+      "wifi_status": "confirmed",
+      "catering_policy": "in_house_available",
+      "recording_suitability": "unknown",
+      "estimated_cost_usd": null,
+      "cost_basis": "unknown",
+      "cost_local_amount": null,
+      "cost_local_currency": null,
+      "hourly_rate_usd": null,
+      "estimated_hours": null,
+      "rate_estimate_note": null,
+      "hourly_rate_local": null,
+      "rate_currency": null,
+      "cost_rate_unit": "unknown",
+      "booking_url": "https://www.hotel-hafen-hamburg.de/de/tagungen/",
+      "opening_hours": "Conference packages printed at 63.00 EUR (Business) and 76.00 EUR (First Class) per person; room hire is explicitly not included and is priced flexibly.",
+      "closing_time": null,
+      "max_booking_hours": null,
+      "event_window_status": "unknown",
+      "event_window_evidence": null,
+      "latitude": 53.5469682,
+      "longitude": 9.969637,
+      "verification_question_kinds": [
+        "availability",
+        "final_quote",
+        "event_window",
+        "booking_terms",
+        "cost_unknown"
+      ],
+      "verification_questions": [
+        "Confirm 2027 availability for a 50-person event in Hotel Hafen Hamburg — Ellipse I; no 2027 availability or hold is published.",
+        "Confirm the 2027 hire price for a 50-person event in Hotel Hafen Hamburg — Ellipse I; the captured page prints no price.",
+        "Confirm whether a 09:00-21:00 (12-hour) hire is possible in Hotel Hafen Hamburg — Ellipse I and at what rate; no clock window is printed.",
+        "Confirm the booking terms, deposit and cancellation policy for Hotel Hafen Hamburg — Ellipse I.",
+        "Confirm the 2027 room hire for Ellipse I separately from the per-person package."
+      ],
+      "source_url": "https://www.hotel-hafen-hamburg.de/de/tagungen/",
+      "source_title": "Tagungen — Hotel Hafen Hamburg (fetched 2026-12-02)",
+      "accessed_on": "2026-12-02",
+      "needs_human_verify": true,
+      "evidence": {
+        "cluster": "St. Pauli/Altona",
+        "observed_facts": "The room list prints 'Ellipse I 67 m² bis zu 60 Personen'. The package text includes 'ein für den Raum geeigneter Flatscreen oder Beamer mit Leinwand' and 'Raumbereitstellungskosten sind nicht inkludiert'. The FAQ prints free Wi-Fi at 25 Mbits/s.",
+        "inference": "A 67 m² meeting room with a printed 60-person capacity, the closest Hotel Hafen room to the 50-person brief; the room rent is not published.",
+        "geo": "https://nominatim.openstreetmap.org/search?q=Seewartenstraße%209,%2020459%20Hamburg",
+        "geo_tier": "building",
+        "geo_display_name": "Hotel Hafen Hamburg, 9, Seewartenstraße, St. Pauli, Hamburg-Mitte, Hamburg, 20459, Deutschland",
+        "transit": "The operator's contact page prints U-Bahn Landungsbrücken and the step-free alternative via U-Bahn St. Pauli. Source: https://www.hotel-hafen-hamburg.de/de/kontakt/",
+        "access": "The page prints step-free arrival from U-Bahn St. Pauli.",
+        "printed_price": "none printed",
+        "decision_checks": {
+          "catering": {
+            "state": "in_house_available",
+            "basis": "The conference packages include lunch and coffee breaks."
+          },
+          "food_delivery": {
+            "state": "unknown",
+            "basis": "No captured page prints a food-delivery rule for this room."
+          },
+          "alcohol": {
+            "state": "unknown",
+            "basis": "No captured page states that a hired room may serve or sell alcohol; a hotel bar or restaurant licence is not evidence for a function room. This is an event-licence question."
+          }
+        }
+      },
+      "venue_tier": "shortlist_ready",
+      "tier_reasons": [],
+      "venue_flags": [
+        "cost_unknown",
+        "availability_unconfirmed",
+        "final_quote_required",
+        "duration_unconfirmed"
+      ],
+      "score": 0.68,
+      "score_breakdown": {
+        "budget_efficiency": {
+          "factor": 0.5,
+          "weight": 0.2,
+          "contribution": 0.1
+        },
+        "capacity_fit": {
+          "factor": 1.0,
+          "weight": 0.2,
+          "contribution": 0.2
+        },
+        "catering_flexibility": {
+          "factor": 0.7,
+          "weight": 0.15,
+          "contribution": 0.105
+        },
+        "recording_suitability": {
+          "factor": 0.0,
+          "weight": 0.15,
+          "contribution": 0.0
+        },
+        "booking_path": {
+          "factor": 1.0,
+          "weight": 0.1,
+          "contribution": 0.1
+        },
+        "evidence_freshness": {
+          "factor": 1.0,
+          "weight": 0.1,
+          "contribution": 0.1
+        },
+        "technical_readiness": {
+          "factor": 1.0,
+          "weight": 0.05,
+          "contribution": 0.05
+        },
+        "event_window_fit": {
+          "factor": 0.5,
+          "weight": 0.05,
+          "contribution": 0.025
+        },
+        "total": 0.68
+      }
+    },
+    {
+      "name": "Hotel Hafen Hamburg — Ellipse II & III",
+      "city_slug": "hamburg-de",
+      "address": "Seewartenstraße 9, 20459 Hamburg",
+      "capacity_comfortable": 100,
+      "capacity_basis": "venue_claim",
+      "screen_status": "confirmed",
+      "wifi_status": "confirmed",
+      "catering_policy": "in_house_available",
+      "recording_suitability": "unknown",
+      "estimated_cost_usd": null,
+      "cost_basis": "unknown",
+      "cost_local_amount": null,
+      "cost_local_currency": null,
+      "hourly_rate_usd": null,
+      "estimated_hours": null,
+      "rate_estimate_note": null,
+      "hourly_rate_local": null,
+      "rate_currency": null,
+      "cost_rate_unit": "unknown",
+      "booking_url": "https://www.hotel-hafen-hamburg.de/de/tagungen/",
+      "opening_hours": "Conference packages printed at 63.00 EUR (Business) and 76.00 EUR (First Class) per person; room hire is explicitly not included and is priced flexibly.",
+      "closing_time": null,
+      "max_booking_hours": null,
+      "event_window_status": "unknown",
+      "event_window_evidence": null,
+      "latitude": 53.5469682,
+      "longitude": 9.969637,
+      "verification_question_kinds": [
+        "availability",
+        "final_quote",
+        "event_window",
+        "booking_terms",
+        "cost_unknown"
+      ],
+      "verification_questions": [
+        "Confirm 2027 availability for a 50-person event in Hotel Hafen Hamburg — Ellipse II & III; no 2027 availability or hold is published.",
+        "Confirm the 2027 hire price for a 50-person event in Hotel Hafen Hamburg — Ellipse II & III; the captured page prints no price.",
+        "Confirm whether a 09:00-21:00 (12-hour) hire is possible in Hotel Hafen Hamburg — Ellipse II & III and at what rate; no clock window is printed.",
+        "Confirm the booking terms, deposit and cancellation policy for Hotel Hafen Hamburg — Ellipse II & III.",
+        "Confirm the 2027 room hire for Ellipse II & III separately from the per-person package."
+      ],
+      "source_url": "https://www.hotel-hafen-hamburg.de/de/tagungen/",
+      "source_title": "Tagungen — Hotel Hafen Hamburg (fetched 2026-12-02)",
+      "accessed_on": "2026-12-02",
+      "needs_human_verify": true,
+      "evidence": {
+        "cluster": "St. Pauli/Altona",
+        "observed_facts": "The room list prints 'Ellipse II & III 160 m² bis zu 100 Personen'. The package text includes a flatscreen or projector with screen and states room costs are not included.",
+        "inference": "A 160 m² combinable pair of rooms with a printed 100-person capacity; it clears 50 comfortably but the rent is not published.",
+        "geo": "https://nominatim.openstreetmap.org/search?q=Seewartenstraße%209,%2020459%20Hamburg",
+        "geo_tier": "building",
+        "geo_display_name": "Hotel Hafen Hamburg, 9, Seewartenstraße, St. Pauli, Hamburg-Mitte, Hamburg, 20459, Deutschland",
+        "transit": "The operator's contact page prints U-Bahn Landungsbrücken and the step-free alternative via U-Bahn St. Pauli. Source: https://www.hotel-hafen-hamburg.de/de/kontakt/",
+        "access": "The page prints step-free arrival from U-Bahn St. Pauli.",
+        "printed_price": "none printed",
+        "decision_checks": {
+          "catering": {
+            "state": "in_house_available",
+            "basis": "The conference packages include lunch and coffee breaks."
+          },
+          "food_delivery": {
+            "state": "unknown",
+            "basis": "No captured page prints a food-delivery rule for this room."
+          },
+          "alcohol": {
+            "state": "unknown",
+            "basis": "No captured page states that a hired room may serve or sell alcohol; a hotel bar or restaurant licence is not evidence for a function room. This is an event-licence question."
+          }
+        }
+      },
+      "venue_tier": "shortlist_ready",
+      "tier_reasons": [],
+      "venue_flags": [
+        "cost_unknown",
+        "availability_unconfirmed",
+        "final_quote_required",
+        "duration_unconfirmed"
+      ],
+      "score": 0.68,
+      "score_breakdown": {
+        "budget_efficiency": {
+          "factor": 0.5,
+          "weight": 0.2,
+          "contribution": 0.1
+        },
+        "capacity_fit": {
+          "factor": 1.0,
+          "weight": 0.2,
+          "contribution": 0.2
+        },
+        "catering_flexibility": {
+          "factor": 0.7,
+          "weight": 0.15,
+          "contribution": 0.105
+        },
+        "recording_suitability": {
+          "factor": 0.0,
+          "weight": 0.15,
+          "contribution": 0.0
+        },
+        "booking_path": {
+          "factor": 1.0,
+          "weight": 0.1,
+          "contribution": 0.1
+        },
+        "evidence_freshness": {
+          "factor": 1.0,
+          "weight": 0.1,
+          "contribution": 0.1
+        },
+        "technical_readiness": {
+          "factor": 1.0,
+          "weight": 0.05,
+          "contribution": 0.05
+        },
+        "event_window_fit": {
+          "factor": 0.5,
+          "weight": 0.05,
+          "contribution": 0.025
+        },
+        "total": 0.68
+      }
+    },
+    {
+      "name": "Kunstklinik — Saal",
+      "city_slug": "hamburg-de",
+      "address": "Martinistraße 44a, 20251 Hamburg",
+      "capacity_comfortable": 100,
+      "capacity_basis": "venue_claim",
+      "screen_status": "confirmed",
+      "wifi_status": "unknown",
+      "catering_policy": "in_house_only",
+      "recording_suitability": "unknown",
+      "estimated_cost_usd": 542.8,
+      "cost_basis": "published_rate",
+      "cost_local_amount": 500.0,
+      "cost_local_currency": "EUR",
+      "hourly_rate_usd": null,
+      "estimated_hours": null,
+      "rate_estimate_note": null,
+      "hourly_rate_local": null,
+      "rate_currency": null,
+      "cost_rate_unit": "day",
+      "booking_url": "https://kunstklinik.hamburg/raumvermietung/",
+      "opening_hours": "Printed day rate 500.00 EUR Monday-Thursday and 660.00 EUR Friday-Sunday including VAT, for a day of at most 12 hours.",
+      "closing_time": null,
+      "max_booking_hours": null,
+      "event_window_status": "unknown",
+      "event_window_evidence": null,
+      "latitude": 53.5917146,
+      "longitude": 9.9817028,
+      "verification_question_kinds": [
+        "availability",
+        "final_quote",
+        "event_window",
+        "booking_terms",
+        "wifi",
+        "event_window"
+      ],
+      "verification_questions": [
+        "Confirm 2027 availability for a 50-person event in Kunstklinik — Saal; no 2027 availability or hold is published.",
+        "Confirm the full 2027 price for a 50-person hire in Kunstklinik — Saal, including VAT, service charge and any deposit; the printed figure is 500.00 EUR.",
+        "Confirm whether a 09:00-21:00 (12-hour) hire is possible in Kunstklinik — Saal and at what rate; no clock window is printed.",
+        "Confirm the booking terms, deposit and cancellation policy for Kunstklinik — Saal.",
+        "Confirm whether Wi-Fi is available in the Saal; the captured pages print none.",
+        "Confirm whether a 09:00-21:00 hire is possible; the day rate covers at most 12 hours but no clock window is printed."
+      ],
+      "source_url": "https://kunstklinik.hamburg/raumvermietung/",
+      "source_title": "Raumvermietung — Kunstklinik (fetched 2026-12-02)",
+      "accessed_on": "2026-12-02",
+      "needs_human_verify": true,
+      "evidence": {
+        "cluster": "Eimsbüttel/Eppendorf",
+        "observed_facts": "The room PDF prints 'Saal (107 qm) ... Tagungen mit bis zu 100 Personen' and 'Zusätzlich buchbar ist Moderationstechnik wie Whiteboard, Flipchart und Beamer'. The price PDF prints 'Saal (107 qm) Mo-Do ... 1 Tag (max.12 Std.) 500,-' and 'Fr-So ... 660,-'. It prints 'Catering anderer Anbieter ist leider nicht möglich!'",
+        "inference": "A 107 m² hall printed for up to 100 people with a 500 EUR inclusive day rate and a 12-hour day cap; the day cap is not a printed clock window, so the 09:00-21:00 fit stays unknown.",
+        "geo": "https://nominatim.openstreetmap.org/search?q=Martinistraße%2044a,%2020251%20Hamburg",
+        "geo_tier": "address",
+        "geo_display_name": "44a, Martinistraße, Eppendorf, Hamburg-Nord, Hamburg, 20251, Deutschland",
+        "transit": "The operator's contact page prints bus lines '20, 25 und 105 Julius-Reincke-Stieg (Bethanien)' and '22 und X22 Tarpenbekstraße'; no U- or S-Bahn stop is printed. Source: https://kunstklinik.hamburg/kontakt/",
+        "access": "The room PDF prints 'Alle Räume sind barrierefrei zugänglich, ein Rolli-WC ist vorhanden.'",
+        "printed_price": "500.00 EUR per day",
+        "decision_checks": {
+          "catering": {
+            "state": "in_house_only",
+            "basis": "The room PDF prints that the in-house Restaurant Köpke provides catering and that catering by other providers is not possible."
+          },
+          "food_delivery": {
+            "state": "unknown",
+            "basis": "No captured page prints a food-delivery rule for this room."
+          },
+          "alcohol": {
+            "state": "unknown",
+            "basis": "No captured page states that a hired room may serve or sell alcohol; a hotel bar or restaurant licence is not evidence for a function room. This is an event-licence question."
+          }
+        }
+      },
+      "venue_tier": "shortlist_ready",
+      "tier_reasons": [],
+      "venue_flags": [
+        "wifi_unknown",
+        "availability_unconfirmed",
+        "final_quote_required",
+        "duration_unconfirmed"
+      ],
+      "score": 0.6658,
+      "score_breakdown": {
+        "budget_efficiency": {
+          "factor": 0.8914,
+          "weight": 0.2,
+          "contribution": 0.1783
+        },
+        "capacity_fit": {
+          "factor": 1.0,
+          "weight": 0.2,
+          "contribution": 0.2
+        },
+        "catering_flexibility": {
+          "factor": 0.25,
+          "weight": 0.15,
+          "contribution": 0.0375
+        },
+        "recording_suitability": {
+          "factor": 0.0,
+          "weight": 0.15,
+          "contribution": 0.0
+        },
+        "booking_path": {
+          "factor": 1.0,
+          "weight": 0.1,
+          "contribution": 0.1
+        },
+        "evidence_freshness": {
+          "factor": 1.0,
+          "weight": 0.1,
+          "contribution": 0.1
+        },
+        "technical_readiness": {
+          "factor": 0.5,
+          "weight": 0.05,
+          "contribution": 0.025
+        },
+        "event_window_fit": {
+          "factor": 0.5,
+          "weight": 0.05,
+          "contribution": 0.025
+        },
+        "total": 0.6658
+      }
+    },
+    {
+      "name": "Altonaer Museum — Hörsaal",
+      "city_slug": "hamburg-de",
+      "address": "Museumstraße 23, 22765 Hamburg",
+      "capacity_comfortable": 60,
+      "capacity_basis": "seated",
+      "screen_status": "unknown",
+      "wifi_status": "unknown",
+      "catering_policy": "in_house_available",
+      "recording_suitability": "unknown",
+      "estimated_cost_usd": null,
+      "cost_basis": "unknown",
+      "cost_local_amount": null,
+      "cost_local_currency": null,
+      "hourly_rate_usd": null,
+      "estimated_hours": null,
+      "rate_estimate_note": null,
+      "hourly_rate_local": null,
+      "rate_currency": null,
+      "cost_rate_unit": "unknown",
+      "booking_url": "https://www.shmh.de/altonaer-museum/vermietung/",
+      "opening_hours": "No clock hours and no room price printed.",
+      "closing_time": null,
+      "max_booking_hours": null,
+      "event_window_status": "unknown",
+      "event_window_evidence": null,
+      "latitude": 53.5491361,
+      "longitude": 9.9343149,
+      "verification_question_kinds": [
+        "availability",
+        "final_quote",
+        "event_window",
+        "booking_terms",
+        "screen",
+        "wifi",
+        "cost_unknown"
+      ],
+      "verification_questions": [
+        "Confirm 2027 availability for a 50-person event in Altonaer Museum — Hörsaal; no 2027 availability or hold is published.",
+        "Confirm the 2027 hire price for a 50-person event in Altonaer Museum — Hörsaal; the captured page prints no price.",
+        "Confirm whether a 09:00-21:00 (12-hour) hire is possible in Altonaer Museum — Hörsaal and at what rate; no clock window is printed.",
+        "Confirm the booking terms, deposit and cancellation policy for Altonaer Museum — Hörsaal.",
+        "Confirm the screen and projection equipment in the Hörsaal.",
+        "Confirm whether Wi-Fi is available in the Hörsaal.",
+        "Confirm the 2027 hire price for the Hörsaal; no price is printed."
+      ],
+      "source_url": "https://www.shmh.de/altonaer-museum/vermietung/",
+      "source_title": "Vermietung — Altonaer Museum (fetched 2026-12-02)",
+      "accessed_on": "2026-12-02",
+      "needs_human_verify": true,
+      "evidence": {
+        "cluster": "St. Pauli/Altona",
+        "observed_facts": "The hire page prints 'Hörsaal ... 185 qm, 20,5 m x 9 m, Höhe bis 5,25m' and 'bis 60 Personen in Reihe sitzend'. It prints that the room suits 'Konferenzen, Vorträge, Workshops und Präsentationen'.",
+        "inference": "A 185 m² lecture hall with a printed 60-seat row capacity, three minutes from Altonaer Bahnhof; no price is printed.",
+        "geo": "https://nominatim.openstreetmap.org/search?q=Museumstraße%2023,%2022765%20Hamburg",
+        "geo_tier": "building",
+        "geo_display_name": "Altonaer Museum, 23, Museumstraße, Altona, Altona-Altstadt, Altona, Hamburg, 22765, Deutschland",
+        "transit": "The hire page prints 'Das Museum liegt nur drei Gehminuten vom Altonaer Bahnhof entfernt'. Source: https://www.shmh.de/altonaer-museum/vermietung/",
+        "access": "unknown",
+        "printed_price": "none printed",
+        "decision_checks": {
+          "catering": {
+            "state": "in_house_available",
+            "basis": "The hire page prints that events can be combined 'auf Wunsch auch kombiniert mit einem kulinarischen Angebot'."
+          },
+          "food_delivery": {
+            "state": "unknown",
+            "basis": "No captured page prints a food-delivery rule for this room."
+          },
+          "alcohol": {
+            "state": "unknown",
+            "basis": "No captured page states that a hired room may serve or sell alcohol; a hotel bar or restaurant licence is not evidence for a function room. This is an event-licence question."
+          }
+        }
+      },
+      "venue_tier": "shortlist_ready",
+      "tier_reasons": [],
+      "venue_flags": [
+        "cost_unknown",
+        "screen_unknown",
+        "wifi_unknown",
+        "availability_unconfirmed",
+        "final_quote_required",
+        "duration_unconfirmed"
+      ],
+      "score": 0.63,
+      "score_breakdown": {
+        "budget_efficiency": {
+          "factor": 0.5,
+          "weight": 0.2,
+          "contribution": 0.1
+        },
+        "capacity_fit": {
+          "factor": 1.0,
+          "weight": 0.2,
+          "contribution": 0.2
+        },
+        "catering_flexibility": {
+          "factor": 0.7,
+          "weight": 0.15,
+          "contribution": 0.105
+        },
+        "recording_suitability": {
+          "factor": 0.0,
+          "weight": 0.15,
+          "contribution": 0.0
+        },
+        "booking_path": {
+          "factor": 1.0,
+          "weight": 0.1,
+          "contribution": 0.1
+        },
+        "evidence_freshness": {
+          "factor": 1.0,
+          "weight": 0.1,
+          "contribution": 0.1
+        },
+        "technical_readiness": {
+          "factor": 0.0,
+          "weight": 0.05,
+          "contribution": 0.0
+        },
+        "event_window_fit": {
+          "factor": 0.5,
+          "weight": 0.05,
+          "contribution": 0.025
+        },
+        "total": 0.63
+      }
+    },
+    {
+      "name": "Altonaer Museum — Vierländer Kate",
+      "city_slug": "hamburg-de",
+      "address": "Museumstraße 23, 22765 Hamburg",
+      "capacity_comfortable": 50,
+      "capacity_basis": "seated",
+      "screen_status": "unknown",
+      "wifi_status": "unknown",
+      "catering_policy": "in_house_available",
+      "recording_suitability": "unknown",
+      "estimated_cost_usd": null,
+      "cost_basis": "unknown",
+      "cost_local_amount": null,
+      "cost_local_currency": null,
+      "hourly_rate_usd": null,
+      "estimated_hours": null,
+      "rate_estimate_note": null,
+      "hourly_rate_local": null,
+      "rate_currency": null,
+      "cost_rate_unit": "unknown",
+      "booking_url": "https://www.shmh.de/altonaer-museum/vermietung/",
+      "opening_hours": "No clock hours and no room price printed.",
+      "closing_time": null,
+      "max_booking_hours": null,
+      "event_window_status": "unknown",
+      "event_window_evidence": null,
+      "latitude": 53.5491361,
+      "longitude": 9.9343149,
+      "verification_question_kinds": [
+        "availability",
+        "final_quote",
+        "event_window",
+        "booking_terms",
+        "cost_unknown",
+        "screen",
+        "wifi"
+      ],
+      "verification_questions": [
+        "Confirm 2027 availability for a 50-person event in Altonaer Museum — Vierländer Kate; no 2027 availability or hold is published.",
+        "Confirm the 2027 hire price for a 50-person event in Altonaer Museum — Vierländer Kate; the captured page prints no price.",
+        "Confirm whether a 09:00-21:00 (12-hour) hire is possible in Altonaer Museum — Vierländer Kate and at what rate; no clock window is printed.",
+        "Confirm the booking terms, deposit and cancellation policy for Altonaer Museum — Vierländer Kate.",
+        "Confirm the 2027 hire price for the Vierländer Kate; no price is printed.",
+        "Confirm the screen and projection equipment included in Altonaer Museum — Vierländer Kate; no screen is printed on the captured pages.",
+        "Confirm whether Wi-Fi is included in Altonaer Museum — Vierländer Kate; no WLAN is printed on the captured pages."
+      ],
+      "source_url": "https://www.shmh.de/altonaer-museum/vermietung/",
+      "source_title": "Vermietung — Altonaer Museum (fetched 2026-12-02)",
+      "accessed_on": "2026-12-02",
+      "needs_human_verify": true,
+      "evidence": {
+        "cluster": "St. Pauli/Altona",
+        "observed_facts": "The hire page prints 'Vierländer Kate ... ca. 100 qm' and 'ca. 50 Personen in Reihe sitzend, je nach Nutzung sehr unterschiedlich'.",
+        "inference": "A 100 m² historic farmhouse interior printed for about 50 people in rows; it is the only Altonaer room that matches the brief exactly, but the price is not printed and the operator calls the capacity variable.",
+        "geo": "https://nominatim.openstreetmap.org/search?q=Museumstraße%2023,%2022765%20Hamburg",
+        "geo_tier": "building",
+        "geo_display_name": "Altonaer Museum, 23, Museumstraße, Altona, Altona-Altstadt, Altona, Hamburg, 22765, Deutschland",
+        "transit": "The hire page prints 'Das Museum liegt nur drei Gehminuten vom Altonaer Bahnhof entfernt'. Source: https://www.shmh.de/altonaer-museum/vermietung/",
+        "access": "unknown",
+        "printed_price": "none printed",
+        "decision_checks": {
+          "catering": {
+            "state": "in_house_available",
+            "basis": "The hire page prints that events can be combined with a culinary offer."
+          },
+          "food_delivery": {
+            "state": "unknown",
+            "basis": "No captured page prints a food-delivery rule for this room."
+          },
+          "alcohol": {
+            "state": "unknown",
+            "basis": "No captured page states that a hired room may serve or sell alcohol; a hotel bar or restaurant licence is not evidence for a function room. This is an event-licence question."
+          }
+        }
+      },
+      "venue_tier": "shortlist_ready",
+      "tier_reasons": [],
+      "venue_flags": [
+        "cost_unknown",
+        "screen_unknown",
+        "wifi_unknown",
+        "availability_unconfirmed",
+        "final_quote_required",
+        "duration_unconfirmed"
+      ],
+      "score": 0.63,
+      "score_breakdown": {
+        "budget_efficiency": {
+          "factor": 0.5,
+          "weight": 0.2,
+          "contribution": 0.1
+        },
+        "capacity_fit": {
+          "factor": 1.0,
+          "weight": 0.2,
+          "contribution": 0.2
+        },
+        "catering_flexibility": {
+          "factor": 0.7,
+          "weight": 0.15,
+          "contribution": 0.105
+        },
+        "recording_suitability": {
+          "factor": 0.0,
+          "weight": 0.15,
+          "contribution": 0.0
+        },
+        "booking_path": {
+          "factor": 1.0,
+          "weight": 0.1,
+          "contribution": 0.1
+        },
+        "evidence_freshness": {
+          "factor": 1.0,
+          "weight": 0.1,
+          "contribution": 0.1
+        },
+        "technical_readiness": {
+          "factor": 0.0,
+          "weight": 0.05,
+          "contribution": 0.0
+        },
+        "event_window_fit": {
+          "factor": 0.5,
+          "weight": 0.05,
+          "contribution": 0.025
+        },
+        "total": 0.63
+      }
+    },
+    {
+      "name": "HSBA Campus75 — Peter Möhrle Lounge",
+      "city_slug": "hamburg-de",
+      "address": "Willy-Brandt-Straße 75, 20459 Hamburg",
+      "capacity_comfortable": 100,
+      "capacity_basis": "venue_claim",
+      "screen_status": "unknown",
+      "wifi_status": "confirmed",
+      "catering_policy": "in_house_available",
+      "recording_suitability": "unknown",
+      "estimated_cost_usd": 3180.81,
+      "cost_basis": "published_rate",
+      "cost_local_amount": 2930.0,
+      "cost_local_currency": "EUR",
+      "hourly_rate_usd": null,
+      "estimated_hours": null,
+      "rate_estimate_note": null,
+      "hourly_rate_local": null,
+      "rate_currency": null,
+      "cost_rate_unit": "day",
+      "booking_url": "https://www.hsba.de/raumvermietung/",
+      "opening_hours": "Printed day rate 2,930.00 EUR plus VAT; no clock hours printed.",
+      "closing_time": null,
+      "max_booking_hours": null,
+      "event_window_status": "unknown",
+      "event_window_evidence": null,
+      "latitude": 53.5473282,
+      "longitude": 9.9870272,
+      "verification_question_kinds": [
+        "availability",
+        "final_quote",
+        "event_window",
+        "booking_terms",
+        "screen"
+      ],
+      "verification_questions": [
+        "Confirm 2027 availability for a 50-person event in HSBA Campus75 — Peter Möhrle Lounge; no 2027 availability or hold is published.",
+        "Confirm the full 2027 price for a 50-person hire in HSBA Campus75 — Peter Möhrle Lounge, including VAT, service charge and any deposit; the printed figure is 2930.00 EUR.",
+        "Confirm whether a 09:00-21:00 (12-hour) hire is possible in HSBA Campus75 — Peter Möhrle Lounge and at what rate; no clock window is printed.",
+        "Confirm the booking terms, deposit and cancellation policy for HSBA Campus75 — Peter Möhrle Lounge.",
+        "Confirm the screen and projection equipment in the Peter Möhrle Lounge; the page prints no screen model for this room."
+      ],
+      "source_url": "https://www.hsba.de/raumvermietung/",
+      "source_title": "Veranstaltungsräume mieten — HSBA Campus75 (fetched 2026-12-02)",
+      "accessed_on": "2026-12-02",
+      "needs_human_verify": true,
+      "evidence": {
+        "cluster": "Altstadt/Neustadt",
+        "observed_facts": "The room list prints 'Peter Möhrle Lounge 250 m² | max. 100 Personen | 2.930 Euro (ganztags)' and 'Dank eigener Catering-Küche ...'. The same page prints 'Highspeed-WLAN mit bis zu 1000 MBit/s' and 'Alle Preise zzgl. der gesetzlichen Mehrwertsteuer.'",
+        "inference": "A 250 m² event lounge with its own catering kitchen in the Campus75 building near Rödingsmarkt; the highest printed day rate in the set at 2,930 EUR plus VAT.",
+        "geo": "https://nominatim.openstreetmap.org/search?q=Willy-Brandt-Straße%2075,%2020459%20Hamburg",
+        "geo_tier": "building",
+        "geo_display_name": "Campus 75, 75, Willy-Brandt-Straße, Altstadt, Hamburg-Mitte, Hamburg, 20459, Deutschland",
+        "transit": "The operator page prints 'U-Bahn: Haltestelle Rödingsmarkt, Rathaus oder Jungfernstieg' and 'S-Bahn: Haltestellen Stadthausbrücke oder Jungfernstieg'. Source: https://www.hsba.de/raumvermietung/",
+        "access": "unknown",
+        "printed_price": "2930.00 EUR per day",
+        "decision_checks": {
+          "catering": {
+            "state": "in_house_available",
+            "basis": "The page prints 'Dank eigener Catering-Küche' for the Peter Möhrle Lounge."
+          },
+          "food_delivery": {
+            "state": "unknown",
+            "basis": "No captured page prints a food-delivery rule for this room."
+          },
+          "alcohol": {
+            "state": "unknown",
+            "basis": "No captured page states that a hired room may serve or sell alcohol; a hotel bar or restaurant licence is not evidence for a function room. This is an event-licence question."
+          }
+        }
+      },
+      "venue_tier": "shortlist_ready",
+      "tier_reasons": [],
+      "venue_flags": [
+        "screen_unknown",
+        "availability_unconfirmed",
+        "final_quote_required",
+        "duration_unconfirmed"
+      ],
+      "score": 0.6278,
+      "score_breakdown": {
+        "budget_efficiency": {
+          "factor": 0.3638,
+          "weight": 0.2,
+          "contribution": 0.0728
+        },
+        "capacity_fit": {
+          "factor": 1.0,
+          "weight": 0.2,
+          "contribution": 0.2
+        },
+        "catering_flexibility": {
+          "factor": 0.7,
+          "weight": 0.15,
+          "contribution": 0.105
+        },
+        "recording_suitability": {
+          "factor": 0.0,
+          "weight": 0.15,
+          "contribution": 0.0
+        },
+        "booking_path": {
+          "factor": 1.0,
+          "weight": 0.1,
+          "contribution": 0.1
+        },
+        "evidence_freshness": {
+          "factor": 1.0,
+          "weight": 0.1,
+          "contribution": 0.1
+        },
+        "technical_readiness": {
+          "factor": 0.5,
+          "weight": 0.05,
+          "contribution": 0.025
+        },
+        "event_window_fit": {
+          "factor": 0.5,
+          "weight": 0.05,
+          "contribution": 0.025
+        },
+        "total": 0.6278
+      }
+    },
+    {
+      "name": "Handwerkskammer Hamburg — Kleiner Saal (room 303)",
+      "city_slug": "hamburg-de",
+      "address": "Holstenwall 12, 20355 Hamburg",
+      "capacity_comfortable": 160,
+      "capacity_basis": "seated",
+      "screen_status": "unknown",
+      "wifi_status": "unknown",
+      "catering_policy": "in_house_available",
+      "recording_suitability": "unknown",
+      "estimated_cost_usd": 868.48,
+      "cost_basis": "published_rate",
+      "cost_local_amount": 800.0,
+      "cost_local_currency": "EUR",
+      "hourly_rate_usd": null,
+      "estimated_hours": null,
+      "rate_estimate_note": null,
+      "hourly_rate_local": null,
+      "rate_currency": null,
+      "cost_rate_unit": "day",
+      "booking_url": "https://treffpunkt.hwk-hamburg.de/artikel/raummieten-6931,0,32.html",
+      "opening_hours": "Daily room price 800.00 EUR gross including VAT; no clock hours printed.",
+      "closing_time": null,
+      "max_booking_hours": null,
+      "event_window_status": "unknown",
+      "event_window_evidence": null,
+      "latitude": 53.5531484,
+      "longitude": 9.9769982,
+      "verification_question_kinds": [
+        "availability",
+        "final_quote",
+        "event_window",
+        "booking_terms",
+        "screen",
+        "wifi"
+      ],
+      "verification_questions": [
+        "Confirm 2027 availability for a 50-person event in Handwerkskammer Hamburg — Kleiner Saal (room 303); no 2027 availability or hold is published.",
+        "Confirm the full 2027 price for a 50-person hire in Handwerkskammer Hamburg — Kleiner Saal (room 303), including VAT, service charge and any deposit; the printed figure is 800.00 EUR.",
+        "Confirm whether a 09:00-21:00 (12-hour) hire is possible in Handwerkskammer Hamburg — Kleiner Saal (room 303) and at what rate; no clock window is printed.",
+        "Confirm the booking terms, deposit and cancellation policy for Handwerkskammer Hamburg — Kleiner Saal (room 303).",
+        "Confirm the screen or projector configuration in the Kleinen Saal; the price excludes Technik.",
+        "Confirm whether Wi-Fi is included in the Kleinen Saal; no WLAN is printed on the captured pages."
+      ],
+      "source_url": "https://treffpunkt.hwk-hamburg.de/artikel/raummieten-6931,0,32.html",
+      "source_title": "Raummieten — Treffpunkt Handwerkskammer Hamburg (fetched 2026-12-02)",
+      "accessed_on": "2026-12-02",
+      "needs_human_verify": true,
+      "evidence": {
+        "cluster": "Altstadt/Neustadt",
+        "observed_facts": "The price table prints 'Kleiner Saal 303 3 150 m² 3,9 m 42 72 100 160 54 100 30 - 800,00 €'. The page states prices are 'brutto je Tag inklusive der gesetzlichen Mehrwertsteuer, exklusive Technik.'",
+        "inference": "A 150 m² third-floor hall with a printed 160-seat theatre capacity; it is oversized for 50 people but is the chamber's mid-size hall with a printed day rate.",
+        "geo": "https://nominatim.openstreetmap.org/search?q=Holstenwall%2012,%2020355%20Hamburg",
+        "geo_tier": "building",
+        "geo_display_name": "Gewerbehaus, 12, Holstenwall, Neustadt, Hamburg-Mitte, Hamburg, 20355, Deutschland",
+        "transit": "U2 Messehallen (exit Wallanlagen, about 400 m on foot) and bus line 12 stop 'Handwerkskammer Hamburg' directly in front of the main entrance, both printed on the operator's Standort page. Source: https://treffpunkt.hwk-hamburg.de/artikel/standort-6931,39,7.html",
+        "access": "unknown",
+        "printed_price": "800.00 EUR per day",
+        "decision_checks": {
+          "catering": {
+            "state": "in_house_available",
+            "basis": "The operator navigation carries 'Cateringpauschalen', 'Buffets', 'Speisen' and 'Getränke'; no per-room catering rule is printed."
+          },
+          "food_delivery": {
+            "state": "unknown",
+            "basis": "No captured page prints a food-delivery rule for this room."
+          },
+          "alcohol": {
+            "state": "unknown",
+            "basis": "No captured page states that a hired room may serve or sell alcohol; a hotel bar or restaurant licence is not evidence for a function room. This is an event-licence question."
+          }
+        }
+      },
+      "venue_tier": "shortlist_ready",
+      "tier_reasons": [],
+      "venue_flags": [
+        "screen_unknown",
+        "wifi_unknown",
+        "availability_unconfirmed",
+        "final_quote_required",
+        "duration_unconfirmed"
+      ],
+      "score": 0.6153,
+      "score_breakdown": {
+        "budget_efficiency": {
+          "factor": 0.8263,
+          "weight": 0.2,
+          "contribution": 0.1653
+        },
+        "capacity_fit": {
+          "factor": 0.6,
+          "weight": 0.2,
+          "contribution": 0.12
+        },
+        "catering_flexibility": {
+          "factor": 0.7,
+          "weight": 0.15,
+          "contribution": 0.105
+        },
+        "recording_suitability": {
+          "factor": 0.0,
+          "weight": 0.15,
+          "contribution": 0.0
+        },
+        "booking_path": {
+          "factor": 1.0,
+          "weight": 0.1,
+          "contribution": 0.1
+        },
+        "evidence_freshness": {
+          "factor": 1.0,
+          "weight": 0.1,
+          "contribution": 0.1
+        },
+        "technical_readiness": {
+          "factor": 0.0,
+          "weight": 0.05,
+          "contribution": 0.0
+        },
+        "event_window_fit": {
+          "factor": 0.5,
+          "weight": 0.05,
+          "contribution": 0.025
+        },
+        "total": 0.6153
+      }
+    },
+    {
+      "name": "HSBA Campus75 — Extra großer Raum",
+      "city_slug": "hamburg-de",
+      "address": "Willy-Brandt-Straße 75, 20459 Hamburg",
+      "capacity_comfortable": 60,
+      "capacity_basis": "venue_claim",
+      "screen_status": "unknown",
+      "wifi_status": "confirmed",
+      "catering_policy": "unknown",
+      "recording_suitability": "unknown",
+      "estimated_cost_usd": 1584.98,
+      "cost_basis": "published_rate",
+      "cost_local_amount": 1460.0,
+      "cost_local_currency": "EUR",
+      "hourly_rate_usd": null,
+      "estimated_hours": null,
+      "rate_estimate_note": null,
+      "hourly_rate_local": null,
+      "rate_currency": null,
+      "cost_rate_unit": "day",
+      "booking_url": "https://www.hsba.de/raumvermietung/",
+      "opening_hours": "Printed day rate 1,460.00 EUR plus VAT; no clock hours printed.",
+      "closing_time": null,
+      "max_booking_hours": null,
+      "event_window_status": "unknown",
+      "event_window_evidence": null,
+      "latitude": 53.5473282,
+      "longitude": 9.9870272,
+      "verification_question_kinds": [
+        "availability",
+        "final_quote",
+        "event_window",
+        "booking_terms",
+        "screen"
+      ],
+      "verification_questions": [
+        "Confirm 2027 availability for a 50-person event in HSBA Campus75 — Extra großer Raum; no 2027 availability or hold is published.",
+        "Confirm the full 2027 price for a 50-person hire in HSBA Campus75 — Extra großer Raum, including VAT, service charge and any deposit; the printed figure is 1460.00 EUR.",
+        "Confirm whether a 09:00-21:00 (12-hour) hire is possible in HSBA Campus75 — Extra großer Raum and at what rate; no clock window is printed.",
+        "Confirm the booking terms, deposit and cancellation policy for HSBA Campus75 — Extra großer Raum.",
+        "Confirm the screen and projection equipment in the Extra großer Raum; the page prints no presentation technology for this room."
+      ],
+      "source_url": "https://www.hsba.de/raumvermietung/",
+      "source_title": "Veranstaltungsräume mieten — HSBA Campus75 (fetched 2026-12-02)",
+      "accessed_on": "2026-12-02",
+      "needs_human_verify": true,
+      "evidence": {
+        "cluster": "Altstadt/Neustadt",
+        "observed_facts": "The room list prints 'Extra großer Raum 130 m² | max. 60 Personen | 1.460 € (ganztags)' and says it suits conferences in rows, cinema seating or receptions. The same page prints 'Highspeed-WLAN mit bis zu 1000 MBit/s' and 'Alle Preise zzgl. der gesetzlichen Mehrwertsteuer.'",
+        "inference": "A 130 m² conference room with a printed 60-person capacity and a 1,460 EUR day rate plus VAT; the lowest-priced Campus75 room that fits 50.",
+        "geo": "https://nominatim.openstreetmap.org/search?q=Willy-Brandt-Straße%2075,%2020459%20Hamburg",
+        "geo_tier": "building",
+        "geo_display_name": "Campus 75, 75, Willy-Brandt-Straße, Altstadt, Hamburg-Mitte, Hamburg, 20459, Deutschland",
+        "transit": "The operator page prints 'U-Bahn: Haltestelle Rödingsmarkt, Rathaus oder Jungfernstieg' and 'S-Bahn: Haltestellen Stadthausbrücke oder Jungfernstieg'. Source: https://www.hsba.de/raumvermietung/",
+        "access": "unknown",
+        "printed_price": "1460.00 EUR per day",
+        "decision_checks": {
+          "catering": {
+            "state": "unknown",
+            "basis": "No catering statement is printed for the Extra großer Raum."
+          },
+          "food_delivery": {
+            "state": "unknown",
+            "basis": "No captured page prints a food-delivery rule for this room."
+          },
+          "alcohol": {
+            "state": "unknown",
+            "basis": "No captured page states that a hired room may serve or sell alcohol; a hotel bar or restaurant licence is not evidence for a function room. This is an event-licence question."
+          }
+        }
+      },
+      "venue_tier": "shortlist_ready",
+      "tier_reasons": [],
+      "venue_flags": [
+        "screen_unknown",
+        "availability_unconfirmed",
+        "final_quote_required",
+        "duration_unconfirmed"
+      ],
+      "score": 0.5866,
+      "score_breakdown": {
+        "budget_efficiency": {
+          "factor": 0.683,
+          "weight": 0.2,
+          "contribution": 0.1366
+        },
+        "capacity_fit": {
+          "factor": 1.0,
+          "weight": 0.2,
+          "contribution": 0.2
+        },
+        "catering_flexibility": {
+          "factor": 0.0,
+          "weight": 0.15,
+          "contribution": 0.0
+        },
+        "recording_suitability": {
+          "factor": 0.0,
+          "weight": 0.15,
+          "contribution": 0.0
+        },
+        "booking_path": {
+          "factor": 1.0,
+          "weight": 0.1,
+          "contribution": 0.1
+        },
+        "evidence_freshness": {
+          "factor": 1.0,
+          "weight": 0.1,
+          "contribution": 0.1
+        },
+        "technical_readiness": {
+          "factor": 0.5,
+          "weight": 0.05,
+          "contribution": 0.025
+        },
+        "event_window_fit": {
+          "factor": 0.5,
+          "weight": 0.05,
+          "contribution": 0.025
+        },
+        "total": 0.5866
+      }
+    },
+    {
+      "name": "HSBA Campus75 — Großer Raum",
+      "city_slug": "hamburg-de",
+      "address": "Willy-Brandt-Straße 75, 20459 Hamburg",
+      "capacity_comfortable": 40,
+      "capacity_basis": "venue_claim",
+      "screen_status": "confirmed",
+      "wifi_status": "confirmed",
+      "catering_policy": "unknown",
+      "recording_suitability": "unknown",
+      "estimated_cost_usd": 1085.6,
+      "cost_basis": "published_rate",
+      "cost_local_amount": 1000.0,
+      "cost_local_currency": "EUR",
+      "hourly_rate_usd": null,
+      "estimated_hours": null,
+      "rate_estimate_note": null,
+      "hourly_rate_local": null,
+      "rate_currency": null,
+      "cost_rate_unit": "day",
+      "booking_url": "https://www.hsba.de/raumvermietung/",
+      "opening_hours": "Printed day rate 1,000.00 EUR plus VAT; no clock hours printed.",
+      "closing_time": null,
+      "max_booking_hours": null,
+      "event_window_status": "unknown",
+      "event_window_evidence": null,
+      "latitude": 53.5473282,
+      "longitude": 9.9870272,
+      "verification_question_kinds": [
+        "availability",
+        "final_quote",
+        "event_window",
+        "booking_terms"
+      ],
+      "verification_questions": [
+        "Confirm 2027 availability for a 50-person event in HSBA Campus75 — Großer Raum; no 2027 availability or hold is published.",
+        "Confirm the full 2027 price for a 50-person hire in HSBA Campus75 — Großer Raum, including VAT, service charge and any deposit; the printed figure is 1000.00 EUR.",
+        "Confirm whether a 09:00-21:00 (12-hour) hire is possible in HSBA Campus75 — Großer Raum and at what rate; no clock window is printed.",
+        "Confirm the booking terms, deposit and cancellation policy for HSBA Campus75 — Großer Raum."
+      ],
+      "source_url": "https://www.hsba.de/raumvermietung/",
+      "source_title": "Veranstaltungsräume mieten — HSBA Campus75 (fetched 2026-12-02)",
+      "accessed_on": "2026-12-02",
+      "needs_human_verify": true,
+      "evidence": {
+        "cluster": "Altstadt/Neustadt",
+        "observed_facts": "The room list prints 'Großer Raum 65 – 95 m² | max. 40 Personen | 1.000 € (ganztags)' and 'inklusive Präsentationstechnik und Moderationsmaterial'. The same page prints 'Highspeed-WLAN mit bis zu 1000 MBit/s' and 'Alle Preise zzgl. der gesetzlichen Mehrwertsteuer.'",
+        "inference": "A 65–95 m² workshop room with a printed 40-person ceiling; it is the only Campus75 room that prints presentation technology, but 40 is below the 50-person brief.",
+        "geo": "https://nominatim.openstreetmap.org/search?q=Willy-Brandt-Straße%2075,%2020459%20Hamburg",
+        "geo_tier": "building",
+        "geo_display_name": "Campus 75, 75, Willy-Brandt-Straße, Altstadt, Hamburg-Mitte, Hamburg, 20459, Deutschland",
+        "transit": "The operator page prints 'U-Bahn: Haltestelle Rödingsmarkt, Rathaus oder Jungfernstieg' and 'S-Bahn: Haltestellen Stadthausbrücke oder Jungfernstieg'. Source: https://www.hsba.de/raumvermietung/",
+        "access": "unknown",
+        "printed_price": "1000.00 EUR per day",
+        "decision_checks": {
+          "catering": {
+            "state": "unknown",
+            "basis": "No catering statement is printed for the Großen Raum."
+          },
+          "food_delivery": {
+            "state": "unknown",
+            "basis": "No captured page prints a food-delivery rule for this room."
+          },
+          "alcohol": {
+            "state": "unknown",
+            "basis": "No captured page states that a hired room may serve or sell alcohol; a hotel bar or restaurant licence is not evidence for a function room. This is an event-licence question."
+          }
+        }
+      },
+      "venue_tier": "shortlist_ready",
+      "tier_reasons": [],
+      "venue_flags": [
+        "capacity_40_49",
+        "availability_unconfirmed",
+        "final_quote_required",
+        "duration_unconfirmed"
+      ],
+      "score": 0.5716,
+      "score_breakdown": {
+        "budget_efficiency": {
+          "factor": 0.7829,
+          "weight": 0.2,
+          "contribution": 0.1566
+        },
+        "capacity_fit": {
+          "factor": 0.7,
+          "weight": 0.2,
+          "contribution": 0.14
+        },
+        "catering_flexibility": {
+          "factor": 0.0,
+          "weight": 0.15,
+          "contribution": 0.0
+        },
+        "recording_suitability": {
+          "factor": 0.0,
+          "weight": 0.15,
+          "contribution": 0.0
+        },
+        "booking_path": {
+          "factor": 1.0,
+          "weight": 0.1,
+          "contribution": 0.1
+        },
+        "evidence_freshness": {
+          "factor": 1.0,
+          "weight": 0.1,
+          "contribution": 0.1
+        },
+        "technical_readiness": {
+          "factor": 1.0,
+          "weight": 0.05,
+          "contribution": 0.05
+        },
+        "event_window_fit": {
+          "factor": 0.5,
+          "weight": 0.05,
+          "contribution": 0.025
+        },
+        "total": 0.5716
+      }
+    },
+    {
+      "name": "Zinnschmelze — Veranstaltungssaal",
+      "city_slug": "hamburg-de",
+      "address": "Maurienstraße 19, 22305 Hamburg",
+      "capacity_comfortable": 150,
+      "capacity_basis": "venue_claim",
+      "screen_status": "confirmed",
+      "wifi_status": "unknown",
+      "catering_policy": "in_house_only",
+      "recording_suitability": "unknown",
+      "estimated_cost_usd": 922.76,
+      "cost_basis": "published_rate",
+      "cost_local_amount": 850.0,
+      "cost_local_currency": "EUR",
+      "hourly_rate_usd": null,
+      "estimated_hours": null,
+      "rate_estimate_note": null,
+      "hourly_rate_local": null,
+      "rate_currency": null,
+      "cost_rate_unit": "day",
+      "booking_url": "https://zinnschmelze.de/vermietung/",
+      "opening_hours": "Printed net day rate 850.00 EUR Monday-Thursday and 1,010.00 EUR Friday-Sunday, plus 19% VAT; from 8 hours the day rate applies.",
+      "closing_time": null,
+      "max_booking_hours": null,
+      "event_window_status": "unknown",
+      "event_window_evidence": null,
+      "latitude": 53.5858326,
+      "longitude": 10.0448256,
+      "verification_question_kinds": [
+        "availability",
+        "final_quote",
+        "event_window",
+        "booking_terms",
+        "wifi",
+        "event_window"
+      ],
+      "verification_questions": [
+        "Confirm 2027 availability for a 50-person event in Zinnschmelze — Veranstaltungssaal; no 2027 availability or hold is published.",
+        "Confirm the full 2027 price for a 50-person hire in Zinnschmelze — Veranstaltungssaal, including VAT, service charge and any deposit; the printed figure is 850.00 EUR.",
+        "Confirm whether a 09:00-21:00 (12-hour) hire is possible in Zinnschmelze — Veranstaltungssaal and at what rate; no clock window is printed.",
+        "Confirm the booking terms, deposit and cancellation policy for Zinnschmelze — Veranstaltungssaal.",
+        "Confirm whether Wi-Fi is included in the Veranstaltungssaal; the captured pages print none.",
+        "Confirm whether a 09:00-21:00 hire is possible and at what rate; the price list prices 8+ hours as one day but prints no clock window."
+      ],
+      "source_url": "https://zinnschmelze.de/vermietung/",
+      "source_title": "Vermietung — Zinnschmelze (fetched 2026-12-02)",
+      "accessed_on": "2026-12-02",
+      "needs_human_verify": true,
+      "evidence": {
+        "cluster": "Barmbek/City Nord",
+        "observed_facts": "The hire page prints 'Der Veranstaltungssaal hat eine Fläche von 127m² und ist mit variablen Bestuhlungsformen für bis zu 150 Teilnehmer*innen geeignet'. The price PDF prints 'Firmen oder Gewerbliche Veranstaltungen ... Veranstaltungssaal (127 m²) ... 1 Tag / Mo.-Do. 850,00 €' and 'Preise: Netto Mietpreise zzgl. 19%' and 'Ab 8 Std.: 1 Tag'.",
+        "inference": "A 127 m² hall with a printed 150-person capacity and an 850 EUR net day rate for 8+ hours, directly at the S/U Barmbek node and step-free.",
+        "geo": "https://nominatim.openstreetmap.org/search?q=Maurienstraße%2019,%2022305%20Hamburg",
+        "geo_tier": "building",
+        "geo_display_name": "Zinnschmelze, 19, Maurienstraße, Barmbek-Nord, Hamburg-Nord, Hamburg, 22305, Deutschland",
+        "transit": "The operator page prints 'Die Zinnschmelze befindet sich in zentraler Lage direkt am S/U-Bahnhof Barmbek'. Source: https://zinnschmelze.de/vermietung/",
+        "access": "The operator page prints 'und ist barrierefrei zugänglich'.",
+        "printed_price": "850.00 EUR per day",
+        "decision_checks": {
+          "catering": {
+            "state": "in_house_only",
+            "basis": "The information sheet prints 'Für das leibliche Wohl sorgt ausschließlich unser Cateringpartner LüttLiv. Eine Eigenbewirtung oder die Beauftragung externer Caterer ist leider nicht möglich.'"
+          },
+          "food_delivery": {
+            "state": "unknown",
+            "basis": "No captured page prints a food-delivery rule for this room."
+          },
+          "alcohol": {
+            "state": "unknown",
+            "basis": "No captured page states that a hired room may serve or sell alcohol; a hotel bar or restaurant licence is not evidence for a function room. This is an event-licence question."
+          }
+        }
+      },
+      "venue_tier": "shortlist_ready",
+      "tier_reasons": [],
+      "venue_flags": [
+        "wifi_unknown",
+        "availability_unconfirmed",
+        "final_quote_required",
+        "duration_unconfirmed"
+      ],
+      "score": 0.5706,
+      "score_breakdown": {
+        "budget_efficiency": {
+          "factor": 0.8154,
+          "weight": 0.2,
+          "contribution": 0.1631
+        },
+        "capacity_fit": {
+          "factor": 0.6,
+          "weight": 0.2,
+          "contribution": 0.12
+        },
+        "catering_flexibility": {
+          "factor": 0.25,
+          "weight": 0.15,
+          "contribution": 0.0375
+        },
+        "recording_suitability": {
+          "factor": 0.0,
+          "weight": 0.15,
+          "contribution": 0.0
+        },
+        "booking_path": {
+          "factor": 1.0,
+          "weight": 0.1,
+          "contribution": 0.1
+        },
+        "evidence_freshness": {
+          "factor": 1.0,
+          "weight": 0.1,
+          "contribution": 0.1
+        },
+        "technical_readiness": {
+          "factor": 0.5,
+          "weight": 0.05,
+          "contribution": 0.025
+        },
+        "event_window_fit": {
+          "factor": 0.5,
+          "weight": 0.05,
+          "contribution": 0.025
+        },
+        "total": 0.5706
+      }
+    },
+    {
+      "name": "Zeise Kinos — small cinema (86 or 62 seats)",
+      "city_slug": "hamburg-de",
+      "address": "Friedensallee 7, 22765 Hamburg",
+      "capacity_comfortable": 62,
+      "capacity_basis": "seated",
+      "screen_status": "confirmed",
+      "wifi_status": "unknown",
+      "catering_policy": "unknown",
+      "recording_suitability": "unknown",
+      "estimated_cost_usd": null,
+      "cost_basis": "unknown",
+      "cost_local_amount": null,
+      "cost_local_currency": null,
+      "hourly_rate_usd": null,
+      "estimated_hours": null,
+      "rate_estimate_note": null,
+      "hourly_rate_local": null,
+      "rate_currency": null,
+      "cost_rate_unit": "unknown",
+      "booking_url": "https://www.zeise.de/zeisemieten",
+      "opening_hours": "Printed screening offer from 240.00 EUR for up to 20 people; the operator quotes corporate hire individually and prints no day rate or clock window.",
+      "closing_time": null,
+      "max_booking_hours": null,
+      "event_window_status": "unknown",
+      "event_window_evidence": null,
+      "latitude": 53.5540417,
+      "longitude": 9.9274018,
+      "verification_question_kinds": [
+        "availability",
+        "final_quote",
+        "event_window",
+        "booking_terms",
+        "room_assignment",
+        "cost_unknown",
+        "screen",
+        "wifi"
+      ],
+      "verification_questions": [
+        "Confirm 2027 availability for a 50-person event in Zeise Kinos — small cinema (86 or 62 seats); no 2027 availability or hold is published.",
+        "Confirm the 2027 hire price for a 50-person event in Zeise Kinos — small cinema (86 or 62 seats); the captured page prints no price.",
+        "Confirm whether a 09:00-21:00 (12-hour) hire is possible in Zeise Kinos — small cinema (86 or 62 seats) and at what rate; no clock window is printed.",
+        "Confirm the booking terms, deposit and cancellation policy for Zeise Kinos — small cinema (86 or 62 seats).",
+        "Confirm which small cinema seats 86 and which seats 62, and that the chosen room holds 50.",
+        "Confirm the 2027 corporate hire rate and the hire window; the printed 240 EUR figure covers a screening for 20.",
+        "Confirm the projection and sound package included in a corporate hire.",
+        "Confirm whether Wi-Fi is included in Zeise Kinos — small cinema (86 or 62 seats); no WLAN is printed on the captured pages."
+      ],
+      "source_url": "https://www.zeise.de/zeisemieten",
+      "source_title": "Zeise mieten! — zeise kinos (fetched 2026-12-02)",
+      "accessed_on": "2026-12-02",
+      "needs_human_verify": true,
+      "evidence": {
+        "cluster": "St. Pauli/Altona",
+        "observed_facts": "The hire page prints 'Unsere Kinos ... Nutzen Sie die große Leinwand in Kino 1 mit kleiner Bühne (330 Plätze ...) oder den persönlichen Charme der kleinen Kinos (86 oder 62 Plätze)'. It prints 'Ab 240€ für bis zu 20 Personen ... kann jeder unsere Kinos mieten' and says corporate hire is quoted individually.",
+        "inference": "A cinema auditorium printed with 86 or 62 seats; the small rooms clear 50 but the page does not say which room has which count, and the 240 EUR figure is a screening price for 20, not a day hire.",
+        "geo": "https://nominatim.openstreetmap.org/search?q=Friedensallee%207,%2022765%20Hamburg",
+        "geo_tier": "building",
+        "geo_display_name": "zeise kinos, 7, Friedensallee, Ottensen, Altona, Hamburg, 22765, Deutschland",
+        "transit": "The operator's Anfahrt page prints 'Nehmen sie die S-Bahn bis Bahnhof Altona, dann sechs Minuten zu Fuß' and the S-Bahn station Ottensen is also named. Source: https://www.zeise.de/anfahrt",
+        "access": "unknown",
+        "printed_price": "none printed",
+        "decision_checks": {
+          "catering": {
+            "state": "unknown",
+            "basis": "No catering statement is printed; the site lists a snacks and drinks bar."
+          },
+          "food_delivery": {
+            "state": "unknown",
+            "basis": "No captured page prints a food-delivery rule for this room."
+          },
+          "alcohol": {
+            "state": "unknown",
+            "basis": "No captured page states that a hired room may serve or sell alcohol; a hotel bar or restaurant licence is not evidence for a function room. This is an event-licence question."
+          }
+        }
+      },
+      "venue_tier": "shortlist_ready",
+      "tier_reasons": [],
+      "venue_flags": [
+        "cost_unknown",
+        "wifi_unknown",
+        "availability_unconfirmed",
+        "final_quote_required",
+        "duration_unconfirmed"
+      ],
+      "score": 0.55,
+      "score_breakdown": {
+        "budget_efficiency": {
+          "factor": 0.5,
+          "weight": 0.2,
+          "contribution": 0.1
+        },
+        "capacity_fit": {
+          "factor": 1.0,
+          "weight": 0.2,
+          "contribution": 0.2
+        },
+        "catering_flexibility": {
+          "factor": 0.0,
+          "weight": 0.15,
+          "contribution": 0.0
+        },
+        "recording_suitability": {
+          "factor": 0.0,
+          "weight": 0.15,
+          "contribution": 0.0
+        },
+        "booking_path": {
+          "factor": 1.0,
+          "weight": 0.1,
+          "contribution": 0.1
+        },
+        "evidence_freshness": {
+          "factor": 1.0,
+          "weight": 0.1,
+          "contribution": 0.1
+        },
+        "technical_readiness": {
+          "factor": 0.5,
+          "weight": 0.05,
+          "contribution": 0.025
+        },
+        "event_window_fit": {
+          "factor": 0.5,
+          "weight": 0.05,
+          "contribution": 0.025
+        },
+        "total": 0.55
+      }
+    },
+    {
+      "name": "HSBA Campus75 — Kombi-Lounges",
+      "city_slug": "hamburg-de",
+      "address": "Willy-Brandt-Straße 75, 20459 Hamburg",
+      "capacity_comfortable": 60,
+      "capacity_basis": "venue_claim",
+      "screen_status": "unknown",
+      "wifi_status": "confirmed",
+      "catering_policy": "unknown",
+      "recording_suitability": "unknown",
+      "estimated_cost_usd": 2670.58,
+      "cost_basis": "published_rate",
+      "cost_local_amount": 2460.0,
+      "cost_local_currency": "EUR",
+      "hourly_rate_usd": null,
+      "estimated_hours": null,
+      "rate_estimate_note": null,
+      "hourly_rate_local": null,
+      "rate_currency": null,
+      "cost_rate_unit": "day",
+      "booking_url": "https://www.hsba.de/raumvermietung/",
+      "opening_hours": "Printed day rate 2,460.00 EUR plus VAT; no clock hours printed.",
+      "closing_time": null,
+      "max_booking_hours": null,
+      "event_window_status": "unknown",
+      "event_window_evidence": null,
+      "latitude": 53.5473282,
+      "longitude": 9.9870272,
+      "verification_question_kinds": [
+        "availability",
+        "final_quote",
+        "event_window",
+        "booking_terms",
+        "screen",
+        "final_quote"
+      ],
+      "verification_questions": [
+        "Confirm 2027 availability for a 50-person event in HSBA Campus75 — Kombi-Lounges; no 2027 availability or hold is published.",
+        "Confirm the full 2027 price for a 50-person hire in HSBA Campus75 — Kombi-Lounges, including VAT, service charge and any deposit; the printed figure is 2460.00 EUR.",
+        "Confirm whether a 09:00-21:00 (12-hour) hire is possible in HSBA Campus75 — Kombi-Lounges and at what rate; no clock window is printed.",
+        "Confirm the booking terms, deposit and cancellation policy for HSBA Campus75 — Kombi-Lounges.",
+        "Confirm the screen and projection equipment in the Kombi-Lounges.",
+        "Confirm what the 2,460 EUR day rate includes for the Kombi-Lounges; the page prices it as lounge space."
+      ],
+      "source_url": "https://www.hsba.de/raumvermietung/",
+      "source_title": "Veranstaltungsräume mieten — HSBA Campus75 (fetched 2026-12-02)",
+      "accessed_on": "2026-12-02",
+      "needs_human_verify": true,
+      "evidence": {
+        "cluster": "Altstadt/Neustadt",
+        "observed_facts": "The room list prints 'Kombi-Lounges 100 m² | max. 60 Personen | 2.460 € (ganztags)' and describes them as optional lounge areas that extend the seminar rooms. The same page prints 'Highspeed-WLAN mit bis zu 1000 MBit/s' and 'Alle Preise zzgl. der gesetzlichen Mehrwertsteuer.'",
+        "inference": "A 100 m² pair of combinable lounge areas with a printed 60-person capacity; priced as a day rental but no screen or catering rule is printed for it.",
+        "geo": "https://nominatim.openstreetmap.org/search?q=Willy-Brandt-Straße%2075,%2020459%20Hamburg",
+        "geo_tier": "building",
+        "geo_display_name": "Campus 75, 75, Willy-Brandt-Straße, Altstadt, Hamburg-Mitte, Hamburg, 20459, Deutschland",
+        "transit": "The operator page prints 'U-Bahn: Haltestelle Rödingsmarkt, Rathaus oder Jungfernstieg' and 'S-Bahn: Haltestellen Stadthausbrücke oder Jungfernstieg'. Source: https://www.hsba.de/raumvermietung/",
+        "access": "unknown",
+        "printed_price": "2460.00 EUR per day",
+        "decision_checks": {
+          "catering": {
+            "state": "unknown",
+            "basis": "No catering statement is printed for the Kombi-Lounges."
+          },
+          "food_delivery": {
+            "state": "unknown",
+            "basis": "No captured page prints a food-delivery rule for this room."
+          },
+          "alcohol": {
+            "state": "unknown",
+            "basis": "No captured page states that a hired room may serve or sell alcohol; a hotel bar or restaurant licence is not evidence for a function room. This is an event-licence question."
+          }
+        }
+      },
+      "venue_tier": "shortlist_ready",
+      "tier_reasons": [],
+      "venue_flags": [
+        "screen_unknown",
+        "availability_unconfirmed",
+        "final_quote_required",
+        "duration_unconfirmed"
+      ],
+      "score": 0.5432,
+      "score_breakdown": {
+        "budget_efficiency": {
+          "factor": 0.4659,
+          "weight": 0.2,
+          "contribution": 0.0932
+        },
+        "capacity_fit": {
+          "factor": 1.0,
+          "weight": 0.2,
+          "contribution": 0.2
+        },
+        "catering_flexibility": {
+          "factor": 0.0,
+          "weight": 0.15,
+          "contribution": 0.0
+        },
+        "recording_suitability": {
+          "factor": 0.0,
+          "weight": 0.15,
+          "contribution": 0.0
+        },
+        "booking_path": {
+          "factor": 1.0,
+          "weight": 0.1,
+          "contribution": 0.1
+        },
+        "evidence_freshness": {
+          "factor": 1.0,
+          "weight": 0.1,
+          "contribution": 0.1
+        },
+        "technical_readiness": {
+          "factor": 0.5,
+          "weight": 0.05,
+          "contribution": 0.025
+        },
+        "event_window_fit": {
+          "factor": 0.5,
+          "weight": 0.05,
+          "contribution": 0.025
+        },
+        "total": 0.5432
+      }
+    },
+    {
+      "name": "Dialoghaus Hamburg — Raum FOYER 4",
+      "city_slug": "hamburg-de",
+      "address": "Alter Wandrahm 4, 20457 Hamburg",
+      "capacity_comfortable": 120,
+      "capacity_basis": "standing",
+      "screen_status": "unknown",
+      "wifi_status": "unknown",
+      "catering_policy": "unknown",
+      "recording_suitability": "unknown",
+      "estimated_cost_usd": null,
+      "cost_basis": "unknown",
+      "cost_local_amount": null,
+      "cost_local_currency": null,
+      "hourly_rate_usd": null,
+      "estimated_hours": null,
+      "rate_estimate_note": null,
+      "hourly_rate_local": null,
+      "rate_currency": null,
+      "cost_rate_unit": "unknown",
+      "booking_url": "https://dialog-in-hamburg.de/meeting-raeume/",
+      "opening_hours": "No clock hours and no room price printed.",
+      "closing_time": null,
+      "max_booking_hours": null,
+      "event_window_status": "unknown",
+      "event_window_evidence": null,
+      "latitude": 53.546213,
+      "longitude": 10.0016843,
+      "verification_question_kinds": [
+        "availability",
+        "final_quote",
+        "event_window",
+        "booking_terms",
+        "cost_unknown",
+        "screen",
+        "wifi"
+      ],
+      "verification_questions": [
+        "Confirm 2027 availability for a 50-person event in Dialoghaus Hamburg — Raum FOYER 4; no 2027 availability or hold is published.",
+        "Confirm the 2027 hire price for a 50-person event in Dialoghaus Hamburg — Raum FOYER 4; the captured page prints no price.",
+        "Confirm whether a 09:00-21:00 (12-hour) hire is possible in Dialoghaus Hamburg — Raum FOYER 4 and at what rate; no clock window is printed.",
+        "Confirm the booking terms, deposit and cancellation policy for Dialoghaus Hamburg — Raum FOYER 4.",
+        "Confirm the 2027 day rate for Foyer 4; the operator page prints no price.",
+        "Confirm the screen and projection equipment included in Dialoghaus Hamburg — Raum FOYER 4; no screen is printed on the captured pages.",
+        "Confirm whether Wi-Fi is included in Dialoghaus Hamburg — Raum FOYER 4; no WLAN is printed on the captured pages."
+      ],
+      "source_url": "https://dialog-in-hamburg.de/meeting-raeume/",
+      "source_title": "Meeting- & Veranstaltungsräume — Dialoghaus Hamburg (fetched 2026-12-02)",
+      "accessed_on": "2026-12-02",
+      "needs_human_verify": true,
+      "evidence": {
+        "cluster": "HafenCity/Speicherstadt",
+        "observed_facts": "The room list prints 'Raum FOYER 4 112 qm' and 'Geeignet für Empfang bis 120 Personen'; it is described as a lounge for breaks and breakout groups.",
+        "inference": "A 112 m² foyer lounge with a printed 120-person reception capacity, not a seated conference room; it suits a reception or breakout use rather than a 50-seat programme.",
+        "geo": "https://nominatim.openstreetmap.org/search?q=Alter%20Wandrahm%204,%2020457%20Hamburg",
+        "geo_tier": "building",
+        "geo_display_name": "Dialoghaus Hamburg, 4, Alter Wandrahm, Quartier Brooktorkai/Ericus, HafenCity, Hamburg-Mitte, Hamburg, 20457, Deutschland",
+        "transit": "The operator's Anfahrt page prints 'ca. 15 Minuten zu Fuß vom Hauptbahnhof'. Source: https://dialog-in-hamburg.de/oeffnungszeiten-anfahrt/",
+        "access": "unknown",
+        "printed_price": "none printed",
+        "decision_checks": {
+          "catering": {
+            "state": "unknown",
+            "basis": "The page prints 'Catering Optionen für das Rundum-Sorglos-Paket' but names no caterer and no rule."
+          },
+          "food_delivery": {
+            "state": "unknown",
+            "basis": "No captured page prints a food-delivery rule for this room."
+          },
+          "alcohol": {
+            "state": "unknown",
+            "basis": "No captured page states that a hired room may serve or sell alcohol; a hotel bar or restaurant licence is not evidence for a function room. This is an event-licence question."
+          }
+        }
+      },
+      "venue_tier": "shortlist_ready",
+      "tier_reasons": [],
+      "venue_flags": [
+        "cost_unknown",
+        "screen_unknown",
+        "wifi_unknown",
+        "availability_unconfirmed",
+        "final_quote_required",
+        "duration_unconfirmed"
+      ],
+      "score": 0.525,
+      "score_breakdown": {
+        "budget_efficiency": {
+          "factor": 0.5,
+          "weight": 0.2,
+          "contribution": 0.1
+        },
+        "capacity_fit": {
+          "factor": 1.0,
+          "weight": 0.2,
+          "contribution": 0.2
+        },
+        "catering_flexibility": {
+          "factor": 0.0,
+          "weight": 0.15,
+          "contribution": 0.0
+        },
+        "recording_suitability": {
+          "factor": 0.0,
+          "weight": 0.15,
+          "contribution": 0.0
+        },
+        "booking_path": {
+          "factor": 1.0,
+          "weight": 0.1,
+          "contribution": 0.1
+        },
+        "evidence_freshness": {
+          "factor": 1.0,
+          "weight": 0.1,
+          "contribution": 0.1
+        },
+        "technical_readiness": {
+          "factor": 0.0,
+          "weight": 0.05,
+          "contribution": 0.0
+        },
+        "event_window_fit": {
+          "factor": 0.5,
+          "weight": 0.05,
+          "contribution": 0.025
+        },
+        "total": 0.525
+      }
+    },
+    {
+      "name": "Internationales Maritimes Museum — Klassenzimmer",
+      "city_slug": "hamburg-de",
+      "address": "Kaispeicher B, Koreastraße 1, 20457 Hamburg",
+      "capacity_comfortable": 40,
+      "capacity_basis": "seated",
+      "screen_status": "unknown",
+      "wifi_status": "unknown",
+      "catering_policy": "unknown",
+      "recording_suitability": "unknown",
+      "estimated_cost_usd": null,
+      "cost_basis": "unknown",
+      "cost_local_amount": null,
+      "cost_local_currency": null,
+      "hourly_rate_usd": null,
+      "estimated_hours": null,
+      "rate_estimate_note": null,
+      "hourly_rate_local": null,
+      "rate_currency": null,
+      "cost_rate_unit": "unknown",
+      "booking_url": "https://imm-hamburg.de/event/",
+      "opening_hours": "Hireable 08:00-18:00, printed: 'mietbar für Veranstaltungen zwischen 08:00 bis 18:00 Uhr'.",
+      "closing_time": null,
+      "max_booking_hours": null,
+      "event_window_status": "allows_to_6",
+      "event_window_evidence": {
+        "url": "https://imm-hamburg.de/event/",
+        "title": "Veranstaltungen — Internationales Maritimes Museum Hamburg (fetched 2026-12-02)",
+        "claim": "Das Klassenzimmer ... ist mietbar für Veranstaltungen zwischen 08:00 bis 18:00 Uhr.",
+        "accessed_on": "2026-12-02"
+      },
+      "latitude": 53.543353,
+      "longitude": 9.9998236,
+      "verification_question_kinds": [
+        "availability",
+        "final_quote",
+        "event_window",
+        "booking_terms",
+        "cost_unknown",
+        "screen",
+        "wifi"
+      ],
+      "verification_questions": [
+        "Confirm 2027 availability for a 50-person event in Internationales Maritimes Museum — Klassenzimmer; no 2027 availability or hold is published.",
+        "Confirm the 2027 hire price for a 50-person event in Internationales Maritimes Museum — Klassenzimmer; the captured page prints no price.",
+        "Confirm whether a 09:00-21:00 (12-hour) hire is possible in Internationales Maritimes Museum — Klassenzimmer and at what rate; the printed interval is 08:00-18:00.",
+        "Confirm the booking terms, deposit and cancellation policy for Internationales Maritimes Museum — Klassenzimmer.",
+        "Confirm the 2027 hire price for the Klassenzimmer; no price is printed.",
+        "Confirm the screen and projection equipment included in Internationales Maritimes Museum — Klassenzimmer; no screen is printed on the captured pages.",
+        "Confirm whether Wi-Fi is included in Internationales Maritimes Museum — Klassenzimmer; no WLAN is printed on the captured pages."
+      ],
+      "source_url": "https://imm-hamburg.de/event/",
+      "source_title": "Veranstaltungen — Internationales Maritimes Museum Hamburg (fetched 2026-12-02)",
+      "accessed_on": "2026-12-02",
+      "needs_human_verify": true,
+      "evidence": {
+        "cluster": "HafenCity/Speicherstadt",
+        "observed_facts": "The event page prints 'Stuhlreihen: Max. 40 Personen', 'Gesamtfläche: 40m²' and that the room 'eignet sich für Tagungen, Workshops und Vorträge mit bis zu 40 Personen'. It prints the hire window 'zwischen 08:00 bis 18:00 Uhr'.",
+        "inference": "A 40 m² classroom with a printed 40-seat row capacity and a printed 08:00-18:00 hire window; it is the only Hamburg record with a source-backed daytime interval, but it seats 40, not 50.",
+        "geo": "https://nominatim.openstreetmap.org/search?q=Kaispeicher%20B,%20Koreastraße%201,%2020457%20Hamburg",
+        "geo_tier": "building",
+        "geo_display_name": "Internationales Maritimes Museum Hamburg, 1, Koreastraße, Quartier Brooktorkai/Ericus, HafenCity, Hamburg-Mitte, Hamburg, 20457, Deutschland",
+        "transit": "The operator's Anfahrt page prints 'U-Bahn Station “Überseequartier” (450 m)' and 'Station „Meßberg“ (800 m)'. Source: https://imm-hamburg.de/anfahrt/",
+        "access": "The page prints that the classroom is reached 'über den Haupteingang durch das Foyer sowie über zwei Fahrstühle'.",
+        "printed_price": "none printed",
+        "decision_checks": {
+          "catering": {
+            "state": "unknown",
+            "basis": "No catering statement is printed on the captured event page."
+          },
+          "food_delivery": {
+            "state": "unknown",
+            "basis": "No captured page prints a food-delivery rule for this room."
+          },
+          "alcohol": {
+            "state": "unknown",
+            "basis": "No captured page states that a hired room may serve or sell alcohol; a hotel bar or restaurant licence is not evidence for a function room. This is an event-licence question."
+          }
+        }
+      },
+      "venue_tier": "shortlist_ready",
+      "tier_reasons": [],
+      "venue_flags": [
+        "capacity_40_49",
+        "cost_unknown",
+        "screen_unknown",
+        "wifi_unknown",
+        "availability_unconfirmed",
+        "final_quote_required"
+      ],
+      "score": 0.49,
+      "score_breakdown": {
+        "budget_efficiency": {
+          "factor": 0.5,
+          "weight": 0.2,
+          "contribution": 0.1
+        },
+        "capacity_fit": {
+          "factor": 0.7,
+          "weight": 0.2,
+          "contribution": 0.14
+        },
+        "catering_flexibility": {
+          "factor": 0.0,
+          "weight": 0.15,
+          "contribution": 0.0
+        },
+        "recording_suitability": {
+          "factor": 0.0,
+          "weight": 0.15,
+          "contribution": 0.0
+        },
+        "booking_path": {
+          "factor": 1.0,
+          "weight": 0.1,
+          "contribution": 0.1
+        },
+        "evidence_freshness": {
+          "factor": 1.0,
+          "weight": 0.1,
+          "contribution": 0.1
+        },
+        "technical_readiness": {
+          "factor": 0.0,
+          "weight": 0.05,
+          "contribution": 0.0
+        },
+        "event_window_fit": {
+          "factor": 1.0,
+          "weight": 0.05,
+          "contribution": 0.05
+        },
+        "total": 0.49
+      }
+    },
+    {
+      "name": "Hotel Hafen Hamburg — Elbkuppel",
+      "city_slug": "hamburg-de",
+      "address": "Seewartenstraße 9, 20459 Hamburg",
+      "capacity_comfortable": 315,
+      "capacity_basis": "venue_claim",
+      "screen_status": "confirmed",
+      "wifi_status": "confirmed",
+      "catering_policy": "in_house_available",
+      "recording_suitability": "unknown",
+      "estimated_cost_usd": null,
+      "cost_basis": "unknown",
+      "cost_local_amount": null,
+      "cost_local_currency": null,
+      "hourly_rate_usd": null,
+      "estimated_hours": null,
+      "rate_estimate_note": null,
+      "hourly_rate_local": null,
+      "rate_currency": null,
+      "cost_rate_unit": "unknown",
+      "booking_url": "https://www.hotel-hafen-hamburg.de/de/tagungen/",
+      "opening_hours": "Conference packages printed at 63.00 EUR (Business) and 76.00 EUR (First Class) per person; room hire is explicitly not included and is priced flexibly.",
+      "closing_time": null,
+      "max_booking_hours": null,
+      "event_window_status": "unknown",
+      "event_window_evidence": null,
+      "latitude": 53.5469682,
+      "longitude": 9.969637,
+      "verification_question_kinds": [
+        "availability",
+        "final_quote",
+        "event_window",
+        "booking_terms",
+        "cost_unknown"
+      ],
+      "verification_questions": [
+        "Confirm 2027 availability for a 50-person event in Hotel Hafen Hamburg — Elbkuppel; no 2027 availability or hold is published.",
+        "Confirm the 2027 hire price for a 50-person event in Hotel Hafen Hamburg — Elbkuppel; the captured page prints no price.",
+        "Confirm whether a 09:00-21:00 (12-hour) hire is possible in Hotel Hafen Hamburg — Elbkuppel and at what rate; no clock window is printed.",
+        "Confirm the booking terms, deposit and cancellation policy for Hotel Hafen Hamburg — Elbkuppel.",
+        "Confirm the 2027 room hire for the Elbkuppel separately from the 63/76 EUR per-person package."
+      ],
+      "source_url": "https://www.hotel-hafen-hamburg.de/de/tagungen/",
+      "source_title": "Tagungen — Hotel Hafen Hamburg (fetched 2026-12-02)",
+      "accessed_on": "2026-12-02",
+      "needs_human_verify": true,
+      "evidence": {
+        "cluster": "St. Pauli/Altona",
+        "observed_facts": "The room list prints 'Elbkuppel 290 m² bis zu 315 Personen'. The package text prints 'Standardtagungstechnik mit Blöcken und Stiften, ein Flipchart mit Papier, ein für den Raum geeigneter Flatscreen oder Beamer mit Leinwand' and 'Raumbereitstellungskosten sind nicht inkludiert'. The FAQ prints 'Ja, wir versorgen Sie kostenfrei mit Highspeed Internet (25Mbits/s).'",
+        "inference": "A 290 m² domed hall with a printed 315-person capacity and printed AV in the conference package; the room rent is separate from the per-person package and is not published.",
+        "geo": "https://nominatim.openstreetmap.org/search?q=Seewartenstraße%209,%2020459%20Hamburg",
+        "geo_tier": "building",
+        "geo_display_name": "Hotel Hafen Hamburg, 9, Seewartenstraße, St. Pauli, Hamburg-Mitte, Hamburg, 20459, Deutschland",
+        "transit": "The operator's contact page prints 'Bei Ihrer Ankunft an der U-Bahn Station Landungsbrücken erreichen Sie uns am schnellsten ... Eine Alternative bietet die U-Bahn Station St. Pauli, von wo aus Sie ohne Stufen zu unserem Hotel gelangen.' Source: https://www.hotel-hafen-hamburg.de/de/kontakt/",
+        "access": "The page prints step-free arrival from U-Bahn St. Pauli.",
+        "printed_price": "none printed",
+        "decision_checks": {
+          "catering": {
+            "state": "in_house_available",
+            "basis": "The page prints Business and First Class conference packages that include lunch and coffee breaks, and says lunch is served in the Restaurant Port or the room foyer."
+          },
+          "food_delivery": {
+            "state": "unknown",
+            "basis": "No captured page prints a food-delivery rule for this room."
+          },
+          "alcohol": {
+            "state": "unknown",
+            "basis": "No captured page states that a hired room may serve or sell alcohol; a hotel bar or restaurant licence is not evidence for a function room. This is an event-licence question."
+          }
+        }
+      },
+      "venue_tier": "shortlist_ready",
+      "tier_reasons": [],
+      "venue_flags": [
+        "oversized_capacity",
+        "cost_unknown",
+        "availability_unconfirmed",
+        "final_quote_required",
+        "duration_unconfirmed"
+      ],
+      "score": 0.48,
+      "score_breakdown": {
+        "budget_efficiency": {
+          "factor": 0.5,
+          "weight": 0.2,
+          "contribution": 0.1
+        },
+        "capacity_fit": {
+          "factor": 0.0,
+          "weight": 0.2,
+          "contribution": 0.0
+        },
+        "catering_flexibility": {
+          "factor": 0.7,
+          "weight": 0.15,
+          "contribution": 0.105
+        },
+        "recording_suitability": {
+          "factor": 0.0,
+          "weight": 0.15,
+          "contribution": 0.0
+        },
+        "booking_path": {
+          "factor": 1.0,
+          "weight": 0.1,
+          "contribution": 0.1
+        },
+        "evidence_freshness": {
+          "factor": 1.0,
+          "weight": 0.1,
+          "contribution": 0.1
+        },
+        "technical_readiness": {
+          "factor": 1.0,
+          "weight": 0.05,
+          "contribution": 0.05
+        },
+        "event_window_fit": {
+          "factor": 0.5,
+          "weight": 0.05,
+          "contribution": 0.025
+        },
+        "total": 0.48
+      }
+    },
+    {
+      "name": "Museum für Kunst und Gewerbe — Spiegelsaal",
+      "city_slug": "hamburg-de",
+      "address": "Steintorplatz 1, 20099 Hamburg",
+      "capacity_comfortable": 144,
+      "capacity_basis": "seated",
+      "screen_status": "confirmed",
+      "wifi_status": "unknown",
+      "catering_policy": "unknown",
+      "recording_suitability": "unknown",
+      "estimated_cost_usd": 3799.6,
+      "cost_basis": "published_rate",
+      "cost_local_amount": 3500.0,
+      "cost_local_currency": "EUR",
+      "hourly_rate_usd": null,
+      "estimated_hours": null,
+      "rate_estimate_note": null,
+      "hourly_rate_local": null,
+      "rate_currency": null,
+      "cost_rate_unit": "day",
+      "booking_url": "https://www.mkg-hamburg.de/mieten",
+      "opening_hours": "Printed day rate 3,500.00 EUR (reduced 2,500.00 EUR for foundations, associations and NGOs), including furniture and technology, plus on-site supervision; no clock hours printed.",
+      "closing_time": null,
+      "max_booking_hours": null,
+      "event_window_status": "unknown",
+      "event_window_evidence": null,
+      "latitude": 53.5512856,
+      "longitude": 10.0093311,
+      "verification_question_kinds": [
+        "availability",
+        "final_quote",
+        "event_window",
+        "booking_terms",
+        "wifi",
+        "booking_terms"
+      ],
+      "verification_questions": [
+        "Confirm 2027 availability for a 50-person event in Museum für Kunst und Gewerbe — Spiegelsaal; no 2027 availability or hold is published.",
+        "Confirm the full 2027 price for a 50-person hire in Museum für Kunst und Gewerbe — Spiegelsaal, including VAT, service charge and any deposit; the printed figure is 3500.00 EUR.",
+        "Confirm whether a 09:00-21:00 (12-hour) hire is possible in Museum für Kunst und Gewerbe — Spiegelsaal and at what rate; no clock window is printed.",
+        "Confirm the booking terms, deposit and cancellation policy for Museum für Kunst und Gewerbe — Spiegelsaal.",
+        "Confirm whether Wi-Fi is available in the Spiegelsaal.",
+        "Confirm what the 'Betreuung vor Ort' charge adds to the printed 3,500 EUR day rate."
+      ],
+      "source_url": "https://www.mkg-hamburg.de/mieten",
+      "source_title": "Mieten — Museum für Kunst und Gewerbe Hamburg (fetched 2026-12-02)",
+      "accessed_on": "2026-12-02",
+      "needs_human_verify": true,
+      "evidence": {
+        "cluster": "Altstadt/Neustadt",
+        "observed_facts": "The hire page prints 'Spiegelsaal ... Größe 130 qm ... Reihenbestuhlung (max. 144 Personen)' and 'Technische Ausstattung: Mikrofon und Leinwand'. It prints 'Tagesmiete regulär: 3.500,00 Euro*' and 'inkl. vorhandenem Mobiliar und Technik zzgl. Betreuung vor Ort'.",
+        "inference": "A 130 m² neo-classical hall with a printed 144-seat row capacity and a printed 3,500 EUR day rate; the rate is inside the USD 5,000 soft budget at the ECB rate.",
+        "geo": "https://nominatim.openstreetmap.org/search?q=Steintorplatz%201,%2020099%20Hamburg",
+        "geo_tier": "building",
+        "geo_display_name": "Museum für Kunst und Gewerbe Hamburg, 1, Steintorplatz, St. Georg, Hamburg-Mitte, Hamburg, 20099, Deutschland",
+        "transit": "The operator's visit page prints 'Die nächstgelegenen Haltestellen sind der Hauptbahnhof mit allen U- und S-Bahnlinien sowie Bushaltestellen.' Source: https://www.mkg-hamburg.de/besuch",
+        "access": "unknown",
+        "printed_price": "3500.00 EUR per day",
+        "decision_checks": {
+          "catering": {
+            "state": "unknown",
+            "basis": "No catering statement is printed on the hire page."
+          },
+          "food_delivery": {
+            "state": "unknown",
+            "basis": "No captured page prints a food-delivery rule for this room."
+          },
+          "alcohol": {
+            "state": "unknown",
+            "basis": "No captured page states that a hired room may serve or sell alcohol; a hotel bar or restaurant licence is not evidence for a function room. This is an event-licence question."
+          }
+        }
+      },
+      "venue_tier": "shortlist_ready",
+      "tier_reasons": [],
+      "venue_flags": [
+        "wifi_unknown",
+        "availability_unconfirmed",
+        "final_quote_required",
+        "duration_unconfirmed"
+      ],
+      "score": 0.418,
+      "score_breakdown": {
+        "budget_efficiency": {
+          "factor": 0.2401,
+          "weight": 0.2,
+          "contribution": 0.048
+        },
+        "capacity_fit": {
+          "factor": 0.6,
+          "weight": 0.2,
+          "contribution": 0.12
+        },
+        "catering_flexibility": {
+          "factor": 0.0,
+          "weight": 0.15,
+          "contribution": 0.0
+        },
+        "recording_suitability": {
+          "factor": 0.0,
+          "weight": 0.15,
+          "contribution": 0.0
+        },
+        "booking_path": {
+          "factor": 1.0,
+          "weight": 0.1,
+          "contribution": 0.1
+        },
+        "evidence_freshness": {
+          "factor": 1.0,
+          "weight": 0.1,
+          "contribution": 0.1
+        },
+        "technical_readiness": {
+          "factor": 0.5,
+          "weight": 0.05,
+          "contribution": 0.025
+        },
+        "event_window_fit": {
+          "factor": 0.5,
+          "weight": 0.05,
+          "contribution": 0.025
+        },
+        "total": 0.418
+      }
+    },
+    {
+      "name": "Internationales Maritimes Museum — Deck 10",
+      "city_slug": "hamburg-de",
+      "address": "Kaispeicher B, Koreastraße 1, 20457 Hamburg",
+      "capacity_comfortable": 200,
+      "capacity_basis": "venue_claim",
+      "screen_status": "unknown",
+      "wifi_status": "unknown",
+      "catering_policy": "unknown",
+      "recording_suitability": "unknown",
+      "estimated_cost_usd": null,
+      "cost_basis": "unknown",
+      "cost_local_amount": null,
+      "cost_local_currency": null,
+      "hourly_rate_usd": null,
+      "estimated_hours": null,
+      "rate_estimate_note": null,
+      "hourly_rate_local": null,
+      "rate_currency": null,
+      "cost_rate_unit": "unknown",
+      "booking_url": "https://imm-hamburg.de/event/",
+      "opening_hours": "No clock hours and no room price printed.",
+      "closing_time": null,
+      "max_booking_hours": null,
+      "event_window_status": "unknown",
+      "event_window_evidence": null,
+      "latitude": 53.543353,
+      "longitude": 9.9998236,
+      "verification_question_kinds": [
+        "availability",
+        "final_quote",
+        "event_window",
+        "booking_terms",
+        "screen",
+        "wifi",
+        "cost_unknown"
+      ],
+      "verification_questions": [
+        "Confirm 2027 availability for a 50-person event in Internationales Maritimes Museum — Deck 10; no 2027 availability or hold is published.",
+        "Confirm the 2027 hire price for a 50-person event in Internationales Maritimes Museum — Deck 10; the captured page prints no price.",
+        "Confirm whether a 09:00-21:00 (12-hour) hire is possible in Internationales Maritimes Museum — Deck 10 and at what rate; no clock window is printed.",
+        "Confirm the booking terms, deposit and cancellation policy for Internationales Maritimes Museum — Deck 10.",
+        "Confirm the screen and projection equipment on Deck 10.",
+        "Confirm whether Wi-Fi is available on Deck 10.",
+        "Confirm the 2027 event rent for Deck 10; the operator page prints no price."
+      ],
+      "source_url": "https://imm-hamburg.de/event/",
+      "source_title": "Veranstaltungen — Internationales Maritimes Museum Hamburg (fetched 2026-12-02)",
+      "accessed_on": "2026-12-02",
+      "needs_human_verify": true,
+      "evidence": {
+        "cluster": "HafenCity/Speicherstadt",
+        "observed_facts": "The event page prints 'Deck 10 ... Kapazität: max. 200 Personen' and 'Gesamtfläche: 600m²'. It also prints that the room is divided by a glass wall and has two roof terraces.",
+        "inference": "A 600 m² top-floor museum space with a printed 200-person capacity and lift access; oversized for 50 but usable with a partial layout, and the price is not printed.",
+        "geo": "https://nominatim.openstreetmap.org/search?q=Kaispeicher%20B,%20Koreastraße%201,%2020457%20Hamburg",
+        "geo_tier": "building",
+        "geo_display_name": "Internationales Maritimes Museum Hamburg, 1, Koreastraße, Quartier Brooktorkai/Ericus, HafenCity, Hamburg-Mitte, Hamburg, 20457, Deutschland",
+        "transit": "The operator's Anfahrt page prints 'U-Bahn Station “Überseequartier” (450 m)' and 'Station „Meßberg“ (800 m)'. Source: https://imm-hamburg.de/anfahrt/",
+        "access": "Printed lift access: 'Diese befindet sich im Dachgeschoss des historischen Kaispeicher B und ist über einen geräumigen Fahrstuhl komfortabel zu erreichen.'",
+        "printed_price": "none printed",
+        "decision_checks": {
+          "catering": {
+            "state": "unknown",
+            "basis": "No catering statement is printed on the captured event page."
+          },
+          "food_delivery": {
+            "state": "unknown",
+            "basis": "No captured page prints a food-delivery rule for this room."
+          },
+          "alcohol": {
+            "state": "unknown",
+            "basis": "No captured page states that a hired room may serve or sell alcohol; a hotel bar or restaurant licence is not evidence for a function room. This is an event-licence question."
+          }
+        }
+      },
+      "venue_tier": "shortlist_ready",
+      "tier_reasons": [],
+      "venue_flags": [
+        "oversized_capacity",
+        "cost_unknown",
+        "screen_unknown",
+        "wifi_unknown",
+        "availability_unconfirmed",
+        "final_quote_required",
+        "duration_unconfirmed"
+      ],
+      "score": 0.325,
+      "score_breakdown": {
+        "budget_efficiency": {
+          "factor": 0.5,
+          "weight": 0.2,
+          "contribution": 0.1
+        },
+        "capacity_fit": {
+          "factor": 0.0,
+          "weight": 0.2,
+          "contribution": 0.0
+        },
+        "catering_flexibility": {
+          "factor": 0.0,
+          "weight": 0.15,
+          "contribution": 0.0
+        },
+        "recording_suitability": {
+          "factor": 0.0,
+          "weight": 0.15,
+          "contribution": 0.0
+        },
+        "booking_path": {
+          "factor": 1.0,
+          "weight": 0.1,
+          "contribution": 0.1
+        },
+        "evidence_freshness": {
+          "factor": 1.0,
+          "weight": 0.1,
+          "contribution": 0.1
+        },
+        "technical_readiness": {
+          "factor": 0.0,
+          "weight": 0.05,
+          "contribution": 0.0
+        },
+        "event_window_fit": {
+          "factor": 0.5,
+          "weight": 0.05,
+          "contribution": 0.025
+        },
+        "total": 0.325
+      }
+    }
+  ],
+  "lead": [
+    {
+      "name": "Dialoghaus Hamburg — Raum FLEET",
+      "city_slug": "hamburg-de",
+      "address": "Alter Wandrahm 4, 20457 Hamburg",
+      "capacity_comfortable": 0,
+      "capacity_basis": "unknown",
+      "screen_status": "unknown",
+      "wifi_status": "unknown",
+      "catering_policy": "unknown",
+      "recording_suitability": "unknown",
+      "estimated_cost_usd": null,
+      "cost_basis": "unknown",
+      "cost_local_amount": null,
+      "cost_local_currency": null,
+      "hourly_rate_usd": null,
+      "estimated_hours": null,
+      "rate_estimate_note": null,
+      "hourly_rate_local": null,
+      "rate_currency": null,
+      "cost_rate_unit": "unknown",
+      "booking_url": "https://dialog-in-hamburg.de/meeting-raeume/",
+      "opening_hours": "No clock hours and no room price printed.",
+      "closing_time": null,
+      "max_booking_hours": null,
+      "event_window_status": "unknown",
+      "event_window_evidence": null,
+      "latitude": 53.546213,
+      "longitude": 10.0016843,
+      "verification_question_kinds": [
+        "availability",
+        "final_quote",
+        "event_window",
+        "booking_terms",
+        "capacity",
+        "screen",
+        "wifi",
+        "cost_unknown"
+      ],
+      "verification_questions": [
+        "Confirm 2027 availability for a 50-person event in Dialoghaus Hamburg — Raum FLEET; no 2027 availability or hold is published.",
+        "Confirm the 2027 hire price for a 50-person event in Dialoghaus Hamburg — Raum FLEET; the captured page prints no price.",
+        "Confirm whether a 09:00-21:00 (12-hour) hire is possible in Dialoghaus Hamburg — Raum FLEET and at what rate; no clock window is printed.",
+        "Confirm the booking terms, deposit and cancellation policy for Dialoghaus Hamburg — Raum FLEET.",
+        "Confirm the seated and theatre capacity of Raum FLEET; the operator prints the area only.",
+        "Confirm the screen and projection equipment in Raum FLEET.",
+        "Confirm whether Wi-Fi is available in Raum FLEET.",
+        "Confirm the 2027 day rate for Raum FLEET; the operator page prints no price."
+      ],
+      "source_url": "https://dialog-in-hamburg.de/meeting-raeume/",
+      "source_title": "Meeting- & Veranstaltungsräume — Dialoghaus Hamburg (fetched 2026-12-02)",
+      "accessed_on": "2026-12-02",
+      "needs_human_verify": true,
+      "evidence": {
+        "cluster": "HafenCity/Speicherstadt",
+        "observed_facts": "The room list prints 'Raum FLEET 82 qm' and 'Geeignet für Meetings, Gruppenarbeiten & Vorträge'; the page prints no headcount for FLEET. The house is described as 'Insgesamt sechs Räume mit einer Gesamtfläche von knapp 600 m2'.",
+        "inference": "An 82 m² second-floor room in a converted Speicherstadt warehouse with good acoustics and fleet windows; no capacity and no price are printed, so the room is a lead.",
+        "geo": "https://nominatim.openstreetmap.org/search?q=Alter%20Wandrahm%204,%2020457%20Hamburg",
+        "geo_tier": "building",
+        "geo_display_name": "Dialoghaus Hamburg, 4, Alter Wandrahm, Quartier Brooktorkai/Ericus, HafenCity, Hamburg-Mitte, Hamburg, 20457, Deutschland",
+        "transit": "The operator's Anfahrt page prints 'ca. 15 Minuten zu Fuß vom Hauptbahnhof'. Source: https://dialog-in-hamburg.de/oeffnungszeiten-anfahrt/",
+        "access": "unknown",
+        "printed_price": "none printed",
+        "decision_checks": {
+          "catering": {
+            "state": "unknown",
+            "basis": "The page prints 'Catering Optionen für das Rundum-Sorglos-Paket' but names no caterer and no rule."
+          },
+          "food_delivery": {
+            "state": "unknown",
+            "basis": "No captured page prints a food-delivery rule for this room."
+          },
+          "alcohol": {
+            "state": "unknown",
+            "basis": "No captured page states that a hired room may serve or sell alcohol; a hotel bar or restaurant licence is not evidence for a function room. This is an event-licence question."
+          }
+        }
+      },
+      "venue_tier": "lead",
+      "tier_reasons": [
+        "material verification question(s): capacity",
+        "capacity_comfortable 0 below minimum 40"
+      ],
+      "venue_flags": [
+        "cost_unknown",
+        "screen_unknown",
+        "wifi_unknown",
+        "availability_unconfirmed",
+        "final_quote_required",
+        "duration_unconfirmed"
+      ],
+      "score": null,
+      "score_breakdown": null
+    },
+    {
+      "name": "ElbFaire — Basel",
+      "city_slug": "hamburg-de",
+      "address": "Shanghaiallee 12, 20457 Hamburg",
+      "capacity_comfortable": 30,
+      "capacity_basis": "venue_claim",
+      "screen_status": "confirmed",
+      "wifi_status": "confirmed",
+      "catering_policy": "in_house_available",
+      "recording_suitability": "unknown",
+      "estimated_cost_usd": null,
+      "cost_basis": "unknown",
+      "cost_local_amount": null,
+      "cost_local_currency": null,
+      "hourly_rate_usd": null,
+      "estimated_hours": null,
+      "rate_estimate_note": null,
+      "hourly_rate_local": null,
+      "rate_currency": null,
+      "cost_rate_unit": "unknown",
+      "booking_url": "https://elbfaire.de/eventlocation-hamburg",
+      "opening_hours": "No room price printed; the page says the room rent is set individually in the event planning.",
+      "closing_time": null,
+      "max_booking_hours": null,
+      "event_window_status": "unknown",
+      "event_window_evidence": null,
+      "latitude": 53.5427012,
+      "longitude": 10.0022808,
+      "verification_question_kinds": [
+        "availability",
+        "final_quote",
+        "event_window",
+        "booking_terms",
+        "capacity",
+        "cost_unknown"
+      ],
+      "verification_questions": [
+        "Confirm 2027 availability for a 50-person event in ElbFaire — Basel; no 2027 availability or hold is published.",
+        "Confirm the 2027 hire price for a 50-person event in ElbFaire — Basel; the captured page prints no price.",
+        "Confirm whether a 09:00-21:00 (12-hour) hire is possible in ElbFaire — Basel and at what rate; no clock window is printed.",
+        "Confirm the booking terms, deposit and cancellation policy for ElbFaire — Basel.",
+        "Confirm whether Basel can seat 50 in any layout; the operator prints about 30 people and 20 with tables.",
+        "Confirm the 2027 hire price for ElbFaire — Basel; no price is printed on the captured page."
+      ],
+      "source_url": "https://elbfaire.de/eventlocation-hamburg",
+      "source_title": "Eventlocation Hamburg HafenCity — ElbFaire (fetched 2026-12-02)",
+      "accessed_on": "2026-12-02",
+      "needs_human_verify": true,
+      "evidence": {
+        "cluster": "HafenCity/Speicherstadt",
+        "observed_facts": "The room list prints 'Basel 34 m²' and the text prints 'Rund 30 Personen finden Platz; für Schulungen mit Tischen rechnen wir mit bis zu 20.' The page prints 'Kostenloses WLAN'.",
+        "inference": "A 34 m² room printed for about 30 people; it is below the 50-person brief and is kept only as a breakout or overflow option.",
+        "geo": "https://nominatim.openstreetmap.org/search?q=Shanghaiallee%2012,%2020457%20Hamburg",
+        "geo_tier": "address",
+        "geo_display_name": "Ökumenisches Forum Hafencity, 12, Shanghaiallee, Quartier Elbtorquartier, HafenCity, Hamburg-Mitte, Hamburg, 20457, Deutschland",
+        "transit": "The page prints 'Von der U4-Station HafenCity Universität sind es rund fünf Gehminuten'. Source: https://elbfaire.de/eventlocation-hamburg",
+        "access": "unknown",
+        "printed_price": "none printed",
+        "decision_checks": {
+          "catering": {
+            "state": "in_house_available",
+            "basis": "The page prints 'Catering aus eigener Küche'."
+          },
+          "food_delivery": {
+            "state": "unknown",
+            "basis": "No captured page prints a food-delivery rule for this room."
+          },
+          "alcohol": {
+            "state": "unknown",
+            "basis": "No captured page states that a hired room may serve or sell alcohol; a hotel bar or restaurant licence is not evidence for a function room. This is an event-licence question."
+          }
+        }
+      },
+      "venue_tier": "lead",
+      "tier_reasons": [
+        "material verification question(s): capacity",
+        "capacity_comfortable 30 below minimum 40"
+      ],
+      "venue_flags": [
+        "cost_unknown",
+        "availability_unconfirmed",
+        "final_quote_required",
+        "duration_unconfirmed"
+      ],
+      "score": null,
+      "score_breakdown": null
+    },
+    {
+      "name": "Kunstklinik — Grüner Raum",
+      "city_slug": "hamburg-de",
+      "address": "Martinistraße 44a, 20251 Hamburg",
+      "capacity_comfortable": 25,
+      "capacity_basis": "venue_claim",
+      "screen_status": "confirmed",
+      "wifi_status": "unknown",
+      "catering_policy": "in_house_only",
+      "recording_suitability": "unknown",
+      "estimated_cost_usd": 217.12,
+      "cost_basis": "published_rate",
+      "cost_local_amount": 200.0,
+      "cost_local_currency": "EUR",
+      "hourly_rate_usd": null,
+      "estimated_hours": null,
+      "rate_estimate_note": null,
+      "hourly_rate_local": null,
+      "rate_currency": null,
+      "cost_rate_unit": "day",
+      "booking_url": "https://kunstklinik.hamburg/raumvermietung/",
+      "opening_hours": "Printed day rate 200.00 EUR Monday-Thursday and 300.00 EUR Friday-Sunday including VAT, for a day of at most 12 hours.",
+      "closing_time": null,
+      "max_booking_hours": null,
+      "event_window_status": "unknown",
+      "event_window_evidence": null,
+      "latitude": 53.5917146,
+      "longitude": 9.9817028,
+      "verification_question_kinds": [
+        "availability",
+        "final_quote",
+        "event_window",
+        "booking_terms",
+        "capacity",
+        "wifi"
+      ],
+      "verification_questions": [
+        "Confirm 2027 availability for a 50-person event in Kunstklinik — Grüner Raum; no 2027 availability or hold is published.",
+        "Confirm the full 2027 price for a 50-person hire in Kunstklinik — Grüner Raum, including VAT, service charge and any deposit; the printed figure is 200.00 EUR.",
+        "Confirm whether a 09:00-21:00 (12-hour) hire is possible in Kunstklinik — Grüner Raum and at what rate; no clock window is printed.",
+        "Confirm the booking terms, deposit and cancellation policy for Kunstklinik — Grüner Raum.",
+        "Confirm whether the Grüne Raum can hold 50; the operator prints up to 25.",
+        "Confirm whether Wi-Fi is included in Kunstklinik — Grüner Raum; no WLAN is printed on the captured pages."
+      ],
+      "source_url": "https://kunstklinik.hamburg/raumvermietung/",
+      "source_title": "Raumvermietung — Kunstklinik (fetched 2026-12-02)",
+      "accessed_on": "2026-12-02",
+      "needs_human_verify": true,
+      "evidence": {
+        "cluster": "Eimsbüttel/Eppendorf",
+        "observed_facts": "The room PDF prints 'Grüner Raum (34 qm): Für Seminare und Workshops ... mit bis zu 25 Personen' and 'Whiteboard und Beamer (Flipchart buchbar)'. The price PDF prints 'Grüner Raum (34 qm) Mo-Do ... 1 Tag (max.12 Std.) 200,-'.",
+        "inference": "A 34 m² seminar room printed for up to 25 people at a 200 EUR inclusive day rate; it is below the 50-person brief and is kept as a breakout room.",
+        "geo": "https://nominatim.openstreetmap.org/search?q=Martinistraße%2044a,%2020251%20Hamburg",
+        "geo_tier": "address",
+        "geo_display_name": "44a, Martinistraße, Eppendorf, Hamburg-Nord, Hamburg, 20251, Deutschland",
+        "transit": "The operator's contact page prints bus lines '20, 25 und 105 Julius-Reincke-Stieg (Bethanien)'; no U- or S-Bahn stop is printed. Source: https://kunstklinik.hamburg/kontakt/",
+        "access": "The room PDF prints 'Alle Räume sind barrierefrei zugänglich, ein Rolli-WC ist vorhanden.'",
+        "printed_price": "200.00 EUR per day",
+        "decision_checks": {
+          "catering": {
+            "state": "in_house_only",
+            "basis": "The room PDF prints that catering is provided by the in-house Restaurant Köpke and external caterers are not possible."
+          },
+          "food_delivery": {
+            "state": "unknown",
+            "basis": "No captured page prints a food-delivery rule for this room."
+          },
+          "alcohol": {
+            "state": "unknown",
+            "basis": "No captured page states that a hired room may serve or sell alcohol; a hotel bar or restaurant licence is not evidence for a function room. This is an event-licence question."
+          }
+        }
+      },
+      "venue_tier": "lead",
+      "tier_reasons": [
+        "material verification question(s): capacity",
+        "capacity_comfortable 25 below minimum 40"
+      ],
+      "venue_flags": [
+        "wifi_unknown",
+        "availability_unconfirmed",
+        "final_quote_required",
+        "duration_unconfirmed"
+      ],
+      "score": null,
+      "score_breakdown": null
+    },
+    {
+      "name": "Museum für Kunst und Gewerbe — Vestibül",
+      "city_slug": "hamburg-de",
+      "address": "Steintorplatz 1, 20099 Hamburg",
+      "capacity_comfortable": 0,
+      "capacity_basis": "unknown",
+      "screen_status": "confirmed",
+      "wifi_status": "unknown",
+      "catering_policy": "unknown",
+      "recording_suitability": "unknown",
+      "estimated_cost_usd": 3256.8,
+      "cost_basis": "published_rate",
+      "cost_local_amount": 3000.0,
+      "cost_local_currency": "EUR",
+      "hourly_rate_usd": null,
+      "estimated_hours": null,
+      "rate_estimate_note": null,
+      "hourly_rate_local": null,
+      "rate_currency": null,
+      "cost_rate_unit": "day",
+      "booking_url": "https://www.mkg-hamburg.de/mieten",
+      "opening_hours": "Printed day rate 3,000.00 EUR (reduced 2,000.00 EUR), including furniture and technology, plus on-site supervision; no clock hours printed.",
+      "closing_time": null,
+      "max_booking_hours": null,
+      "event_window_status": "unknown",
+      "event_window_evidence": null,
+      "latitude": 53.5512856,
+      "longitude": 10.0093311,
+      "verification_question_kinds": [
+        "availability",
+        "final_quote",
+        "event_window",
+        "booking_terms",
+        "capacity",
+        "wifi"
+      ],
+      "verification_questions": [
+        "Confirm 2027 availability for a 50-person event in Museum für Kunst und Gewerbe — Vestibül; no 2027 availability or hold is published.",
+        "Confirm the full 2027 price for a 50-person hire in Museum für Kunst und Gewerbe — Vestibül, including VAT, service charge and any deposit; the printed figure is 3000.00 EUR.",
+        "Confirm whether a 09:00-21:00 (12-hour) hire is possible in Museum für Kunst und Gewerbe — Vestibül and at what rate; no clock window is printed.",
+        "Confirm the booking terms, deposit and cancellation policy for Museum für Kunst und Gewerbe — Vestibül.",
+        "Confirm the seated and standing capacity of the Vestibül; the hire page prints areas and AV but no headcount.",
+        "Confirm whether Wi-Fi is available in the Vestibül."
+      ],
+      "source_url": "https://www.mkg-hamburg.de/mieten",
+      "source_title": "Mieten — Museum für Kunst und Gewerbe Hamburg (fetched 2026-12-02)",
+      "accessed_on": "2026-12-02",
+      "needs_human_verify": true,
+      "evidence": {
+        "cluster": "Altstadt/Neustadt",
+        "observed_facts": "The hire page prints 'Vestibül 200 qm' and 'Galerie 75 qm' with 'Technische Ausstattung: Mikrofon, Leinwand, Beamer'. It prints 'Tagesmiete regulär: 3.000,00 Euro*' but no headcount for the Vestibül.",
+        "inference": "A 200 m² plus 75 m² gallery with printed AV and a 3,000 EUR day rate; the operator prints no capacity, so the room is a lead until a headcount is confirmed.",
+        "geo": "https://nominatim.openstreetmap.org/search?q=Steintorplatz%201,%2020099%20Hamburg",
+        "geo_tier": "building",
+        "geo_display_name": "Museum für Kunst und Gewerbe Hamburg, 1, Steintorplatz, St. Georg, Hamburg-Mitte, Hamburg, 20099, Deutschland",
+        "transit": "The operator's visit page prints 'Die nächstgelegenen Haltestellen sind der Hauptbahnhof mit allen U- und S-Bahnlinien sowie Bushaltestellen.' Source: https://www.mkg-hamburg.de/besuch",
+        "access": "unknown",
+        "printed_price": "3000.00 EUR per day",
+        "decision_checks": {
+          "catering": {
+            "state": "unknown",
+            "basis": "No catering statement is printed on the hire page."
+          },
+          "food_delivery": {
+            "state": "unknown",
+            "basis": "No captured page prints a food-delivery rule for this room."
+          },
+          "alcohol": {
+            "state": "unknown",
+            "basis": "No captured page states that a hired room may serve or sell alcohol; a hotel bar or restaurant licence is not evidence for a function room. This is an event-licence question."
+          }
+        }
+      },
+      "venue_tier": "lead",
+      "tier_reasons": [
+        "material verification question(s): capacity",
+        "capacity_comfortable 0 below minimum 40"
+      ],
+      "venue_flags": [
+        "wifi_unknown",
+        "availability_unconfirmed",
+        "final_quote_required",
+        "duration_unconfirmed"
+      ],
+      "score": null,
+      "score_breakdown": null
+    },
+    {
+      "name": "Zinnschmelze — Tagungsraum",
+      "city_slug": "hamburg-de",
+      "address": "Maurienstraße 19, 22305 Hamburg",
+      "capacity_comfortable": 25,
+      "capacity_basis": "venue_claim",
+      "screen_status": "confirmed",
+      "wifi_status": "unknown",
+      "catering_policy": "in_house_only",
+      "recording_suitability": "unknown",
+      "estimated_cost_usd": 303.97,
+      "cost_basis": "published_rate",
+      "cost_local_amount": 280.0,
+      "cost_local_currency": "EUR",
+      "hourly_rate_usd": null,
+      "estimated_hours": null,
+      "rate_estimate_note": null,
+      "hourly_rate_local": null,
+      "rate_currency": null,
+      "cost_rate_unit": "day",
+      "booking_url": "https://zinnschmelze.de/vermietung/",
+      "opening_hours": "Printed net day rate 280.00 EUR Monday-Thursday and 280.00 EUR Friday-Sunday, plus 19% VAT; from 8 hours the day rate applies.",
+      "closing_time": null,
+      "max_booking_hours": null,
+      "event_window_status": "unknown",
+      "event_window_evidence": null,
+      "latitude": 53.5858326,
+      "longitude": 10.0448256,
+      "verification_question_kinds": [
+        "availability",
+        "final_quote",
+        "event_window",
+        "booking_terms",
+        "capacity",
+        "wifi"
+      ],
+      "verification_questions": [
+        "Confirm 2027 availability for a 50-person event in Zinnschmelze — Tagungsraum; no 2027 availability or hold is published.",
+        "Confirm the full 2027 price for a 50-person hire in Zinnschmelze — Tagungsraum, including VAT, service charge and any deposit; the printed figure is 280.00 EUR.",
+        "Confirm whether a 09:00-21:00 (12-hour) hire is possible in Zinnschmelze — Tagungsraum and at what rate; no clock window is printed.",
+        "Confirm the booking terms, deposit and cancellation policy for Zinnschmelze — Tagungsraum.",
+        "Confirm whether the Tagungsraum can hold 50; the operator prints up to 25.",
+        "Confirm whether Wi-Fi is included in Zinnschmelze — Tagungsraum; no WLAN is printed on the captured pages."
+      ],
+      "source_url": "https://zinnschmelze.de/vermietung/",
+      "source_title": "Vermietung — Zinnschmelze (fetched 2026-12-02)",
+      "accessed_on": "2026-12-02",
+      "needs_human_verify": true,
+      "evidence": {
+        "cluster": "Barmbek/City Nord",
+        "observed_facts": "The hire page prints 'der Tagungsraum ist 42m² groß und durch eine Trennwand teilbar' and the information sheet (captures/zinninfo.txt, pymupdf text extraction) prints 'Kapazität: bis zu 25 Personen'. The price PDF prints 'Tagungsraum (42 m²) ... 1 Tag / Mo.-Do. 280,00 €'.",
+        "inference": "A 42 m² meeting room for up to 25 people at 280 EUR net per day; below the 50-person brief and kept as a breakout or green room.",
+        "geo": "https://nominatim.openstreetmap.org/search?q=Maurienstraße%2019,%2022305%20Hamburg",
+        "geo_tier": "building",
+        "geo_display_name": "Zinnschmelze, 19, Maurienstraße, Barmbek-Nord, Hamburg-Nord, Hamburg, 22305, Deutschland",
+        "transit": "The operator page prints 'Die Zinnschmelze befindet sich in zentraler Lage direkt am S/U-Bahnhof Barmbek'. Source: https://zinnschmelze.de/vermietung/",
+        "access": "The operator page prints 'und ist barrierefrei zugänglich'.",
+        "printed_price": "280.00 EUR per day",
+        "decision_checks": {
+          "catering": {
+            "state": "in_house_only",
+            "basis": "The information sheet prints that only the catering partner LüttLiv may cater and external caterers are not possible."
+          },
+          "food_delivery": {
+            "state": "unknown",
+            "basis": "No captured page prints a food-delivery rule for this room."
+          },
+          "alcohol": {
+            "state": "unknown",
+            "basis": "No captured page states that a hired room may serve or sell alcohol; a hotel bar or restaurant licence is not evidence for a function room. This is an event-licence question."
+          }
+        }
+      },
+      "venue_tier": "lead",
+      "tier_reasons": [
+        "material verification question(s): capacity",
+        "capacity_comfortable 25 below minimum 40"
+      ],
+      "venue_flags": [
+        "wifi_unknown",
+        "availability_unconfirmed",
+        "final_quote_required",
+        "duration_unconfirmed"
+      ],
+      "score": null,
+      "score_breakdown": null
+    }
+  ]
+}
