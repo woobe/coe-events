@@ -1,0 +1,37 @@
+{
+ "city_slug": "paris-fr",
+ "city_name": "Paris",
+ "country": "France",
+ "target_date": null,
+ "date_window": "2027-01-01 to 2027-12-31",
+ "target_attendance": 50,
+ "currency": "EUR",
+ "currency_assumptions": [
+  "Venue prices are stored as printed: cost_local_amount / cost_local_currency is the operator figure in EUR where the page prints euros, generally HT (hors taxes). estimated_cost_usd is converted at the ECB reference rates for 04 Dec 2026, fetched 05 Dec 2026 from the ECB daily feed (https://www.ecb.europa.eu/stats/eurofxref/eurofxref-daily.xml): 1 EUR = 1.0801 USD, i.e. 1 USD = 0.925840 EUR. The raw feed response is retained in the research worker's scratch (fx-2026-12-05.xml); this card's output is limited to city_input.json and reviewed-inputs.json, so no fx_evidence file is written into the bundle.",
+  "Priced records in this set are printed day rates or day bands (8 records carry cost_rate_unit day, 1 event, and Hôtel Bowmann is recorded unit unknown with no USD conversion); no record carries an hourly rate, so no rate is multiplied by the eight-hour fallback. Printed interval, per-person and floor prices are stored as published_rate evidence and are never multiplied into the headline figure.",
+  "No figure is adjusted for VAT, service charge or deposit in either direction. French venue pages in this set generally print prices HT or state the payment terms; 9 of the 10 priced records carry a final_quote question naming the printed figure.",
+  "Scoring uses the 8-hour fallback window (09:00-17:00) and the scorer's --event-date is the research access date 2026-12-05 because no 2027 date is selected. The 12-hour preferred window (09:00-21:00) is recorded in the brief and the reviewed event context but is never scored. No 2027 date is selected or proposed anywhere in this bundle."
+ ],
+ "workflow_phase": "venue",
+ "budget_usd": 5000.0,
+ "research_completed_on": "2026-12-05",
+ "holiday_and_school_context_note": "The installed plan-event registry carries the approved FR public layer and the FR:paris school layer (Académie de Paris, Zone C). Public holidays read from the registry for 2027, with the weekdays the source prints: 1 January (Fri, Jour de l'an), 29 March (Mon, Lundi de Pâques), 1 May (Sat, Fête du travail), 6 May (Thu, Ascension), 8 May (Sat, Victoire 1945), 17 May (Mon, Lundi de Pentecôte), 14 July (Wed, Fête nationale), 15 August (Sun, Assomption), 1 November (Mon, Toussaint), 11 November (Thu, Armistice 1918) and 25 December (Sat, Jour de Noël). The source prints Vendredi Saint (26 March 2027) only as an Alsace-Moselle communal holiday and prints no substitute-day rule for any national date, so no substitute day is asserted. The FR:paris school layer prints: Christmas break 19 December 2026-4 January 2027; winter break 6-22 February 2027; spring break 3-19 April 2027; summer break from 3 July 2027 with no end date printed. The registry's FR:paris coverage rows run 2027-01-01 to 2027-06-30; the 2027/2028 edition was not published at access, so no summer end, autumn or Christmas 2027 school break is asserted.",
+ "open_questions": [
+  "No date is selected or proposed. The whole 2027 calendar year was swept and the venue set is date-independent; every venue carries its own availability question. The stub's Saturday preference is honoured as a preference, not a selection.",
+  "24 venue records were assessed across the city (three record files each hold a single-record list). 11 print a comfortable capacity inside the 50-125 target band; 1 prints no capacity figure; the remaining 12 print capacities outside the band.",
+  "10 records carry a printed day rate or day-band price (cost_basis published_rate); 14 print no usable price (cost_basis unknown), of which 12 carry the cost_unknown question kind and 5 a final_quote question (Venue at 99 Rue de Rivoli and WoMa raise cost questions under final_quote only, though their cost_evidence notes say a cost_unknown question was raised — a Run A tagging inconsistency for the packaging card to reconcile). 9 of the 10 priced records carry a final_quote question naming the printed figure. The printed figures run from 550 EUR (594.06 USD, Choose and Work — conference room Paris 15 full-day rate) to 13,500 EUR (14,581.35 USD, Philanthro-Lab day rate); two printed day figures (La Faïencerie 10,260.95 USD and Philanthro-Lab 14,581.35 USD) exceed the USD 5,000 soft budget, and 5 of the 10 are printed floors ('à partir de'), never quotes.",
+  "Alcohol is not asserted on any record: 0 of 24 publish an alcohol permission for a hired room, and every record carries alcohol unknown or a licence question. The French sale-licence and temporary-debit routes are researched in reviewed-inputs.json; who must hold the licence or the mairie authorisation stays a venue-level question.",
+  "Catering is answered on 18 of 24 records (14 in_house_available; 4 print a published external-caterer, partner or on-site-kitchen rule); 6 print no catering rule. Food delivery is unknown on 23 records and allowed-with-notice on 1.",
+  "13 of 24 records publish no event hours at all; 11 carry an event_window_status of allows_to_5 (9) or allows_to_6 (2), i.e. published hours covering the 09:00-17:00 fallback, with per-record caveats (Impact Café opens 09:30 on Saturday, so a 09:00 start is not supported there without early access). The 12-hour (09:00-21:00) preference is scored nowhere; the scorer's only scored window is the 8-hour fallback.",
+  "Screen is confirmed on 18 records and unknown on 6; wifi is confirmed on 13 and unknown on 11; recording is confirmed_good on 1 record and likely_good on 7, unknown on 16.",
+  "Transit is named with a station or walk time on 18 records; the other 6 carry no printed stop and no stop is inferred from an address. Coordinates are sourced for 24 of 24 records from a recorded geocode of the verified address; the coordinate precision tier is a store-build decision, not made here.",
+  "Photos: 10 records carry an operator photo gallery; 14 records have no identifying image. Photo records are not supplied in reviewed-inputs.json because photos.raw.json is being produced by the parallel packaging card.",
+  "10 community records were built, each with a public contact route: 5 active on dated 2026 in-person editions, 5 intermittent.",
+  "10 organiser-dated 2027 calendar rows were captured: 5 related-topic rows and 5 major_other logistics rows (including the two 2027 marathons, 7 March and 4 April, both severity none).",
+  "24 candidates were discovered in Run A; 3 were excluded, 4 access issues and 1 conflict were declared in candidates.json. No venue is a booking, a hold or a partner commitment; every price is a published figure or a floor, never a written quote."
+ ],
+ "recommendation": {
+  "selected_venue": null,
+  "rationale": "Run B brief authored from Joe's default Decentralized AI Day profile (50 attendees preferred, Saturday preference, 09:00 local start, 8-hour fallback / 12-hour preferred duration, USD 5,000 soft budget) as recorded in the paris-fr stub's date_window_note and candidates.json event_context; redirect if the four-city brief differs. No venue is selected and no date is proposed; Joe decides both from the evidence. The scorer tiers will be recorded in venues.shortlist.json at the 8-hour fallback window when the packaging/store-build card runs the scorer; this brief selects nothing and the 12-hour preference is scored nowhere."
+ }
+}

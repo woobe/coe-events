@@ -1,0 +1,217 @@
+{
+  "record": "run-a-venue-deep-dive/1",
+  "city": "paris-fr",
+  "task": "t_6c20ed99",
+  "generated_at": "2026-12-05",
+  "generated_by": "jnr-data",
+  "slug_rule_note": "slug = venue name lowercased, accents transliterated to ASCII (ô->o), non-alphanumerics to hyphens, hyphen runs collapsed: 'Hôtel Bowmann' -> 'hotel-bowmann'. Batch-1 records (t_1ad93d62) established this interpretation; this record follows it.",
+  "event_context": "Decentralized AI Day profile (from candidates.json): 50-125 attendees (50 preferred), Saturday preferred, 09:00-17:00/18:00, theatre setup plus workshop tables, soft USD 5,000 budget. No scoring in this lane.",
+  "slug": "hotel-bowmann",
+  "name": "Hôtel Bowmann",
+  "city_slug": "paris-fr",
+  "category": "hotel",
+  "venue_status": "open",
+  "venue_status_note": "Operating 5-star boutique hotel ('Hôtel 5 étoiles de 48 chambres et 5 suites, membre de Small Luxury Hotels of the World', site-wide JSON-LD on the contact page) that markets event spaces: 'l'Hôtel Bowmann met à disposition une salle de location pour vos évènements professionnels' (ABC Salles listing) and a dedicated 'Réunions & Evènements' offer on its own site ('RESERVEZ VOTRE PROCHAIN EVENEMENT A PARIS'). No closure signal on any captured page.",
+  "address": "99 Boulevard Haussmann, 75008 Paris",
+  "address_verified_from": [
+    "captures/venues/hotel-bowmann/bowmann-contact (JSON-LD PostalAddress streetAddress '99 Boulevard Haussmann' / postalCode '75008' / addressLocality 'Paris'; footer 'Hotel Bowmann Paris 99 Boulevard Haussmann 75008 Paris, France')",
+    "captures/discovery/hotel-bowmann-abcsalles.html (FAQ: 'Où se situe l'Hôtel Bowmann ? 99 boulevard Haussmann 75008'; JSON-LD PostalAddress '99 boulevard Haussmann' / '75008')",
+    "captures/venues/hotel-bowmann/bowmann-privatisation (contact block 'Hotel Bowmann Paris 99 Boulevard Haussmann 75008 Paris, France')"
+  ],
+  "capacity_comfortable": 60,
+  "capacity_basis": "seated",
+  "capacity_note": "Flagship seated figure = Restaurant 99 Haussmann 'Assis 60' (ABC Salles capacity table), the largest seated event space the hotel publishes; standing/cocktail 100 in the same space. The hotel's OWN event pages describe smaller spaces: Salon Bowmann 'Théâtre : 20 personnes / Boardroom : max. 16 personnes' (16 without projector, 10 with), Suite Prestige Eiffel 'Boardroom : 4', Penthouse Bowmann 'table pouvant accueillir jusqu'à 15 convives' + 150 m² terrace. ABC Salles prints the venue-level headline '100 pers.' (from the restaurant's standing/cocktail 100). Which space hosts a 50-125 theatre-plus-workshop event is unresolved across sources — the ABC restaurant figure (60 seated / 100 standing) is the only published capacity in or near the 50-125 band, so it is the recorded comfortable figure, with room_assignment raised as a question.",
+  "capacity_public_stated": [
+    {"space": "Venue-level headline (ABC Salles)", "capacity": "100 pers. (header also prints '4 espaces 400 m² ... 106 Dès 1400 € Accès PMR'; the '106' is unexplained in the header — the Hébergement block separately states '53 chambres 106 couchages')", "capture": "captures/discovery/hotel-bowmann-abcsalles.html", "locator": "'4 espaces 400 m² 100 pers. 106 Dès 1400 € Accès PMR' (verbatim header line)"},
+    {"space": "ABC Salles capacity table (full table recorded)", "capacity": "Salon Bowmann: Debout 0 / Assis 25 / Réunion 18 / Conférence 25; Restaurant 99 Haussmann: Debout 100 / Assis 60 / Banquet 60 / Cocktail 100; Le Jardin Bowmann: Debout 80 / Cocktail 80; Suite Bowmann + Terasse et Rooftop: Debout 35 / Assis 30 / Réunion 18 / Conférence 30 / Cocktail 35", "capture": "captures/discovery/hotel-bowmann-abcsalles.html", "locator": "Table under 'Capacités des espaces', header 'Espace / Debout / Assis / En U / Réunion / Conférence / Classe / Banquet / Cocktail'; rows render as 'Salon Bowmann 0 25 - 18 25 - - -' etc. (empty cells print '-'; source typo 'Terasse' preserved)"},
+    {"space": "ABC Salles space list", "capacity": "Salon Bowmann 28 m² - 25 personnes; Restaurant 99 Haussmann 86 m² - 100 personnes; Le Jardin Bowmann 79 m² - 80 personnes; Suite Bowmann + Terasse et Rooftop 175 m² - 35 personnes", "capture": "captures/discovery/hotel-bowmann-abcsalles.html", "locator": "'Espaces (4)' block, each space with m² + headcount (source typo 'Terasse' preserved)"},
+    {"space": "ABC Salles JSON-LD", "capacity": "maximumAttendeeCapacity 100; priceRange 'À partir de 1400 €'", "capture": "captures/discovery/hotel-bowmann-abcsalles.html", "locator": "JSON-LD LocalBusiness/EventVenue node (script text is escaped: raw '\\\"maximumAttendeeCapacity\\\":100' and '\\\"priceRange\\\":\\\"À partir de 1400 €\\\"'; values 100 and 'À partir de 1400 €' as printed)"},
+    {"space": "Salon Bowmann (hotel's own privatisation page)", "capacity": "Théâtre 20 personnes; Boardroom max. 16 personnes (16 without video projector, 10 with)", "capture": "captures/venues/hotel-bowmann/bowmann-privatisation", "locator": "'Salon Bowmann Théâtre : 20 personnes Boardroom : max. 16 personnes*' + '*Veuillez noter que pour le set-up Boardroom, le salon peut accueillir 16 personnes sans vidéo projecteur, et 10 personnes avec vidéo projecteur.'"},
+    {"space": "Suite Prestige Eiffel (hotel's own privatisation page)", "capacity": "Boardroom 4", "capture": "captures/venues/hotel-bowmann/bowmann-privatisation", "locator": "'Suite Prestige Eiffel Boardroom : 4'"},
+    {"space": "Penthouse Bowmann (hotel's own privatisation page)", "capacity": "table up to 15 convives + 150 m² private terrace (100 m² suite)", "capture": "captures/venues/hotel-bowmann/bowmann-privatisation", "locator": "'La Suite de 100m² dispose d'un grand salon, avec une table pouvant accueillir jusqu’à 15 convives, ainsi que 150m² de terrasse privative.'"},
+    {"space": "Meeting-room amenity (hotel site-wide JSON-LD)", "capacity": "Salle de réunion jusqu'à 20 personnes", "capture": "captures/venues/hotel-bowmann/bowmann-contact", "locator": "JSON-LD amenityFeature LocationFeatureSpecification 'Salle de réunion jusqu'à 20 personnes' value true"},
+    {"space": "Restaurant 99 Haussmann & Bar (hotel's own privatisation page)", "capacity": "'Configuration et capacités : Sur demande' — no capacity number published for the restaurant/bar space on the hotel's own page", "capture": "captures/venues/hotel-bowmann/bowmann-privatisation", "locator": "'99 Haussmann, Restaurant & Bar Configuration et capacités : Sur demande'"}
+  ],
+  "screen_status": "confirmed",
+  "wifi_status": "confirmed",
+  "catering_policy": "in_house_available",
+  "recording_suitability": "unknown",
+  "technical_facts": {
+    "screen": {
+      "status": "confirmed",
+      "evidence": "ABC Salles equipment list + JSON-LD amenityFeature both carry 'Écran géant' (value true). Salon Bowmann (ABC body): 'Cette salle est équipée d'un matériel de projection et de sonorisation, de paperboard et même d'une cuisine équipée.' The hotel's own privatisation page confirms a projector exists for the salon: '...le salon peut accueillir 16 personnes sans vidéo projecteur, et 10 personnes avec vidéo projecteur.'",
+      "captures": ["captures/discovery/hotel-bowmann-abcsalles.html", "captures/venues/hotel-bowmann/bowmann-privatisation"],
+      "note": "Projection/sound is published for Salon Bowmann; per-room AV for the 100-person Restaurant 99 Haussmann space is not published — folded into the room_assignment question. 'Écran géant' (giant screen) is listed as a venue equipment feature without a room or size."
+    },
+    "wifi": {
+      "status": "confirmed",
+      "evidence": "ABC Salles equipment list + JSON-LD amenityFeature carry 'Connexion Wi-Fi' (value true). Hotel's own privatisation page: 'La salle de réunion est entièrement équipée, la papeterie est également incluse ainsi que l'accès wifi.' Site-wide JSON-LD amenityFeature: 'Wi-Fi haut débit gratuit' (free high-speed Wi-Fi).",
+      "captures": ["captures/discovery/hotel-bowmann-abcsalles.html", "captures/venues/hotel-bowmann/bowmann-privatisation", "captures/venues/hotel-bowmann/bowmann-contact"],
+      "note": "No Wi-Fi capacity figure is published; 50-125-attendee capacity is a verification question."
+    },
+    "recording": {
+      "status": "unknown",
+      "evidence": "No captured page (hotel privatisation page, restaurant page, ABC Salles listing) states a recording, filming or streaming policy. The ABC listing's accepted event types are 'Réunion' and 'Séminaire résidentiel'; the hotel page lists 'Séminaire, cocktails, lancement de produit et presse, atelier, press junket, célébrations familiales…' — press/product launches imply media presence but no recording statement is printed.",
+      "captures": ["captures/venues/hotel-bowmann/bowmann-privatisation", "captures/discovery/hotel-bowmann-abcsalles.html"],
+      "note": "Recording suitability unknown; raised as a verification question (no evidence either way)."
+    },
+    "catering": {
+      "status": "in_house_available",
+      "evidence": "In-house restaurant + culinary team: 'Profitez de l'un de nos menus événementiels , ou collaborez avec notre Chef et son équipe culinaire pour créer une expérience unique pour vos invités.' + 'De la configuration des espaces aux équipements technologiques, en passant par le service traiteur et les animations, notre équipe orchestrera chaque détail.' (hotel privatisation page). Restaurant 99 Haussmann bistronomique (Chef Loic Trobrillant) with published service hours. ABC Salles: 'Restauration non imposée' + 'Traiteur extérieur autorisé' + catering-inclusive packages (déjeuner/collations; cocktail formula with wine).",
+      "captures": ["captures/venues/hotel-bowmann/bowmann-privatisation", "captures/venues/hotel-bowmann/bowmann-restaurant", "captures/discovery/hotel-bowmann-abcsalles.html"]
+    }
+  },
+  "estimated_cost_usd": null,
+  "cost_basis": "published_rate",
+  "cost_local_amount": 1400.0,
+  "cost_local_currency": "EUR",
+  "hourly_rate_usd": null,
+  "estimated_hours": null,
+  "rate_estimate_note": "A rate IS published but its unit is not stated, so no USD estimate is derived (fabricating the operand would breach the evidence rule). ABC Salles prints 'Tarif salle vide Dès 1400 €' (empty-room rate from 1 400 €) and JSON-LD priceRange 'À partir de 1400 €'; per-space empty-room rental is 'Tarif sur devis' for all four spaces. A per-person rate 'Tarif par personne Dès 90 €' is also printed (the catering-inclusive demi-journée/journée formulas are per-person). cost_rate_unit is 'unknown' — the capture never states whether 1 400 € is per day, per event or per half-day. Question raised: is the 'Tarif salle vide Dès 1400 €' a per-day rate, and which space does it cover? Once the unit is confirmed the USD comparison can be derived (at ECB 1.0801 USD/EUR, 2026-12-04, 1 400 EUR = 1 512.14 USD IF per day). Cost is never a tier gate; the confirm-cost question belongs to the scoring lane.",
+  "hourly_rate_local": null,
+  "rate_currency": null,
+  "cost_rate_unit": "unknown",
+  "cost_evidence": {
+    "value": "ABC Salles listing: 'Tarif par personne Dès 90 €' / 'Tarif salle vide Dès 1400 €' / 'Gamme tarifaire Modéré'. JSON-LD priceRange 'À partir de 1400 €'. Booking block: 'À partir de 1 400,00 € Demandez votre devis ... 1 - 100 personnes Recevoir mon devis gratuit Gratuit Sans engagement'. Per-space empty-room rental: 'Location salles vides ... Tarif sur devis' (Salon Bowmann, Restaurant 99 Haussmann, Le Jardin Bowmann, Suite Bowmann + Terasse et Rooftop). Catering-inclusive formulas (ABC): 'Formule demi journée ... 1 salle de réunion pour la demi-journée + 1 collation + 1 déjeuner'; 'Formule complète ... + 2 collations + 1 déjeuner'; 'Formule cocktail De 30 à 60 participants 1 espace de réception pour la soirée + 1 cocktail comprenant 15 pièces par pers. + 1 bouteille de vin pour 3 pers.'; 'Formule déjeuner assis De 10 à 20 participants'; 'Formule Diner assis De 10 à 20 participants'; 'Formule séminaire hébergement De 10 à 20 participants ... + 1 nuit en chambre simple'. The unit of the 1 400 € salle-vide figure is NOT stated in the capture — recorded with cost_rate_unit 'unknown' and a unit question; no USD estimate derived.",
+    "capture": "captures/discovery/hotel-bowmann-abcsalles.html",
+    "quotes": [
+      "Tarif salle vide Dès 1400 €",
+      "Tarif par personne Dès 90 €",
+      "À partir de 1 400,00 €",
+      "1 - 100 personnes",
+      "Formule cocktail De 30 à 60 participants 1 espace de réception pour la soirée + 1 cocktail comprenant 15 pièces par pers. + 1 bouteille de vin pour 3 pers.",
+      "Location salles vides"
+    ]
+  },
+  "booking_url": "https://www.hotelbowmannparis.com/fr/page/privatisation-hotel-charme-paris-8-eme.16501.html",
+  "booking_path": {
+    "official": {
+      "route": "Hotel-operated direct route (primary): the 'Réunions & Evènements' page carries 'RESERVEZ VOTRE PROCHAIN EVENEMENT A PARIS' with a contact block 'Hotel Bowmann Paris 99 Boulevard Haussmann 75008 Paris, France +33 1 40 08 00 10 reservation@hotelbowmann.com'; the contact page adds WhatsApp '06 08 84 02 04'. Event enquiries go to the hotel directly.",
+      "captures": ["captures/venues/hotel-bowmann/bowmann-privatisation", "captures/venues/hotel-bowmann/bowmann-contact"]
+    },
+    "agency": {
+      "route": "ABC Salles booking agency (secondary): 'Demander un devis' / 'Recevoir mon devis gratuit Gratuit Sans engagement' quote-request flow on the venue listing; 'N'hésitez pas à effectuer votre réservation avec le site ABC Salles.' (ABC body). ABC Salles is 'Leader de la location de salles ... depuis plus de 20 ans', contact@abcsalles.com, +33 1 49 74 98 78.",
+      "capture": "captures/discovery/hotel-bowmann-abcsalles.html"
+    },
+    "discrepancy_note": "Two booking routes (hotel direct + ABC Salles agency). Whether a free community-run Decentralized AI Day is accepted, and which route is authoritative, is a booking_terms question. The hotel page lists 'Séminaire, cocktails, lancement de produit et presse, atelier, press junket, célébrations familiales…' and the ABC listing lists 'Réunion / Séminaire résidentiel'; no editorial-line restriction appears on any captured page. Note: 'Événements dansants : Ce lieu n'accepte pas les événements dansants.' (no dance events) — a constraint, not a community-event exclusion."
+  },
+  "opening_hours": "No event-space hours are published on any captured page. Context (building/service claims, not an event window): hotel site-wide JSON-LD 'openingHours': 'Mo-Su 00:00-23:59' (24/7 hotel-building claim); restaurant 'Déjeuner & dîner, du lundi au dimanche: de 12h à 21h45'; bar/lounge 'En continue de 12h à 22h.'; 'Room Service Disponible 24h/24'; breakfast 'du lundi au vendredi de 07h à 10h30, week-end de 07h à 11h30'; check-in 15:00 / check-out 12:00.",
+  "closing_time": null,
+  "max_booking_hours": null,
+  "event_window_status": "unknown",
+  "event_window_evidence": {
+    "url": "https://www.hotelbowmannparis.com/fr/page/contact-hotel-5-etoiles-paris-8-eme.16393.html",
+    "title": "Hôtel Bowmann | Contact",
+    "accessed_on": "2026-12-05",
+    "claim": "\"openingHours\": \"Mo-Su 00:00-23:59\" (hotel site-wide JSON-LD — a 24/7 hotel-building claim, recorded as context, never as an event-window yes)"
+  },
+  "event_window": {
+    "supports_09_17_day": "unknown — no event-space booking hours are published. The hotel's site-wide JSON-LD claims 'openingHours': 'Mo-Su 00:00-23:59' (a 24/7 hotel-building claim, the same pattern the Morning Laffitte record treats as context and never as an event-window yes); restaurant service 'du lundi au dimanche: de 12h à 21h45' and bar 'En continue de 12h à 22h.' bound any catering-driven event day. A 09:00-17:00 event day (plus setup access) must be confirmed with the hotel. Question raised (availability).",
+    "note": "The 24/7 JSON-LD claim covers the hotel building/reception, not a bookable event-space window; no page states when the Salon Bowmann / Restaurant 99 Haussmann event spaces can be used or whether a Saturday 09:00-17:00 booking is standard.",
+    "capture": "captures/venues/hotel-bowmann/bowmann-contact"
+  },
+  "latitude": 48.8747578,
+  "longitude": 2.3179448,
+  "geo": {
+    "method": "Source-provided coordinates: JSON-LD GeoCoordinates on the hotel's own contact page ('latitude': '48.8747578', 'longitude': '2.3179448' — printed as strings, converted to JSON numbers here), tied to its JSON-LD PostalAddress ('99 Boulevard Haussmann' / '75008' / 'Paris') — the same address verified from three captures. Independently corroborated by one OpenStreetMap Nominatim geocode of the verified address (2026-12-05, raw response saved): house node at '99, Boulevard Haussmann, Quartier de l'Europe, Paris 8e Arrondissement' -> 48.8748500, 2.3179717 (~10 m from the source pair).",
+    "address_verified_from": "captures/venues/hotel-bowmann/bowmann-contact (JSON-LD PostalAddress + GeoCoordinates) + captures/discovery/hotel-bowmann-abcsalles.html + captures/venues/hotel-bowmann/bowmann-privatisation",
+    "nominatim_result": "Successful address query: OSM type 'house', display_name '99, Boulevard Haussmann, Quartier de l'Europe, Paris 8e Arrondissement, Paris, Île-de-France, France métropolitaine, 75008, France' -> 48.8748500, 2.3179717. Nominatim carries no venue-tagged point for Hôtel Bowmann, so the source-provided pair is the venue point.",
+    "capture": "captures/venues/hotel-bowmann/nominatim-99-boulevard-haussmann-75008.json",
+    "source_capture": "captures/venues/hotel-bowmann/bowmann-contact",
+    "failed_lookups": []
+  },
+  "photos": {
+    "operator_gallery": {
+      "source": "Hotel-operated site (hotelbowmannparis.com, Hapi CMS — JS-driven): the static capture carries ONE operator image, the reception photo 'hotel-bowmann-accueil-004.jpg', live-verified HTTP 200 on 2026-12-05 under both URL variants (hapi.mmcreation.com/hapidam/c8def208-.../hotel-bowmann-accueil-004.jpg and api.hapidam.com/share/c8def208-.../hotel-bowmann-accueil-004.jpg?size=lg). Booking agency ABC Salles lists a 27-photo gallery ('1/27 Voir toutes les photos'); 10 of those images are embedded in the static capture (media.abcsalles.com/images/1/salles/960x640/667365/hotel-bowmann-110..123.jpg), all live-verified HTTP 200 on 2026-12-05 (re-checked on any non-200; none failed).",
+      "count": 11,
+      "files": [
+        "hotel-bowmann-accueil-004.jpg",
+        "hotel-bowmann-110.jpg", "hotel-bowmann-115.jpg", "hotel-bowmann-116.jpg", "hotel-bowmann-117.jpg", "hotel-bowmann-118.jpg", "hotel-bowmann-119.jpg", "hotel-bowmann-120.jpg", "hotel-bowmann-121.jpg", "hotel-bowmann-122.jpg", "hotel-bowmann-123.jpg"
+      ],
+      "rights": "ABC Salles listing footer: '© 2026 - ABC Salles - Tous droits réservés. Reproduction interdite' (reproduction prohibited). The hotel's own site carries no explicit image-licence statement in the static capture. No photographer credits on either source. Research reference only, no redistribution rights recorded.",
+      "captures": ["captures/venues/hotel-bowmann/bowmann-contact", "captures/discovery/hotel-bowmann-abcsalles.html"],
+      "note": "Full URLs: operator image https://hapi.mmcreation.com/hapidam/c8def208-6b35-4469-86da-46d6341775b9/hotel-bowmann-accueil-004.jpg (and the api.hapidam.com/share/...?size=lg variant); agency images https://media.abcsalles.com/images/1/salles/960x640/667365/hotel-bowmann-<n>.jpg. The ABC gallery prints 27 photos but only 10 are embedded in the static capture (the rest are behind the gallery's JS); the 10 recorded files are the verified subset. Image content not visually verified (no vision tooling in this lane); URLs recorded verbatim from the captures."
+    },
+    "wikimedia": "Not used — the operator/agency galleries cover the hotel's event spaces (Salon Bowmann, Restaurant 99 Haussmann, Jardin, Suite/Penthouse); no Wikimedia image depicting a bookable room was required (rule: Wikimedia only where it depicts the room).",
+    "withheld": []
+  },
+  "food_drink_checks": {
+    "venue_catering": {
+      "status": "in_house_available",
+      "evidence": "In-house restaurant + culinary team: 'Profitez de l'un de nos menus événementiels , ou collaborez avec notre Chef et son équipe culinaire pour créer une expérience unique pour vos invités.' (hotel privatisation page); 'De la configuration des espaces aux équipements technologiques, en passant par le service traiteur et les animations, notre équipe orchestrera chaque détail.' Restaurant 99 Haussmann bistronomique (Chef Loic Trobrillant), breakfast/lunch/dinner published. ABC Salles: 'Restauration non imposée' + catering-inclusive packages. Outside caterer also permitted: 'Traiteur extérieur autorisé'.",
+      "captures": ["captures/venues/hotel-bowmann/bowmann-privatisation", "captures/venues/hotel-bowmann/bowmann-restaurant", "captures/discovery/hotel-bowmann-abcsalles.html"],
+      "quotes": ["Profitez de l'un de nos menus événementiels , ou collaborez avec notre Chef et son équipe culinaire", "Restauration non imposée", "Traiteur extérieur autorisé"]
+    },
+    "delivery_allowed": {
+      "status": "unknown",
+      "note": "No captured page states a drop-off delivery policy. Closest statement: ABC Salles 'Traiteur extérieur autorisé' (an external caterer is authorized) — that is caterer permission, not a self-arranged drop-off delivery policy; the hotel's own page routes catering through 'notre Chef et son équipe culinaire' / 'service traiteur'.",
+      "question": "Are self-arranged catering deliveries allowed into the event spaces for a private community event (ABC Salles authorises an external caterer — confirm whether a drop-off of outside food/drink by a self-arranged caterer is permitted, and any hotel kitchen/exclusivity rules)?",
+      "captures": ["captures/discovery/hotel-bowmann-abcsalles.html", "captures/venues/hotel-bowmann/bowmann-privatisation"],
+      "quotes": ["Traiteur extérieur autorisé"]
+    },
+    "alcohol_allowed": {
+      "status": "unknown_event_licence_question",
+      "note": "Event alcohol is a licence question and a hotel bar is NEVER a yes. The hotel operates Bar 99 ('Bar 99 est un bar à cocktails artisanaux enchanté, accessible par une entrée réservée aux clients de l'hôtel'; 'Notre bar et lounge En continue de 12h à 22h.') and the restaurant has a wine list ('carte de vins et de boissons'); the ABC cocktail formula includes wine ('1 bouteille de vin pour 3 pers.'). These show alcohol is served at hotel-organized events, but no captured page states a policy for a privately-organized community event. Never recorded as yes without a captured statement.",
+      "question": "What is the event alcohol position for a private community event (service licence, who may serve, permitted hours, corkage for a self-arranged caterer)? Bar 99's guest-only entrance and the hotel's own catering route do not answer this.",
+      "captures": ["captures/venues/hotel-bowmann/bowmann-privatisation", "captures/venues/hotel-bowmann/bowmann-restaurant", "captures/discovery/hotel-bowmann-abcsalles.html"],
+      "quotes": ["Bar 99 est un bar à cocktails artisanaux enchanté, accessible par une entrée réservée aux clients de l'hôtel", "1 bouteille de vin pour 3 pers."]
+    }
+  },
+  "transit": [
+    {"station": "Gare St Lazare", "lines": "rail/station (lines not stated in capture)", "walk": "9min à pied", "source": "ABC Salles listing ('Accès en transports publics')", "capture": "captures/discovery/hotel-bowmann-abcsalles.html", "locator": "'Gare St Lazare 9min à pied'"},
+    {"station": "Saint Augustin", "lines": "Métro ligne 9", "walk": "3min à pied", "source": "ABC Salles listing", "capture": "captures/discovery/hotel-bowmann-abcsalles.html", "locator": "'Saint Augustin ligne 9 - 3min à pied'"},
+    {"station": "Miromesnil", "lines": "Métro lignes 9 et 13", "walk": "4min à pied", "source": "ABC Salles listing", "capture": "captures/discovery/hotel-bowmann-abcsalles.html", "locator": "'Miromesnil ligne 9 et 13- 4min à pied'"},
+    {"station": "RER Haussmann Saint Lazare", "lines": "RER (as printed; station name verbatim from the capture)", "walk": "11min à pied", "source": "ABC Salles listing", "capture": "captures/discovery/hotel-bowmann-abcsalles.html", "locator": "'RER Haussmann Saint Lazare- 11min à pied' (verbatim; the station name is not a standard RER designation — recorded as printed, flagged for confirmation)"},
+    {"station": "Parking", "lines": "No on-site parking; nearby parking", "walk": null, "source": "ABC Salles listing + hotel site-wide JSON-LD", "capture": "captures/discovery/hotel-bowmann-abcsalles.html", "locator": "'Parking Pas de parking sur place Parking à proximité'; JSON-LD amenityFeature 'Parking sur place' value false; hotel JSON-LD 'Service voiturier de 8h à 20h' (valet 8h-20h)"},
+    {"station": "PMR access", "lines": "Step-free: 'Accès PMR au lieu : Oui'", "walk": null, "source": "ABC Salles listing + hotel site-wide JSON-LD", "capture": "captures/discovery/hotel-bowmann-abcsalles.html", "locator": "'Accès PMR : Accès PMR au lieu : Oui'; JSON-LD amenityFeature 'Accès PMR au lieu' value true"}
+  ],
+  "source_url": "https://www.abcsalles.com/lieu/hotel-bowmann",
+  "source_title": "Hôtel Bowmann : hôtel à Paris 8ème - ABC Salles",
+  "accessed_on": "2026-12-05",
+  "candidate_source": {
+    "name": "Hôtel Bowmann",
+    "source_url": "https://www.abcsalles.com/lieu/hotel-bowmann",
+    "accessed_on": "2026-12-05",
+    "capture": "captures/discovery/hotel-bowmann-abcsalles.html",
+    "capacity_public": "ABC Salles listing: 4 spaces, 400 m², 100 pers stated; Restaurant 99 Haussmann standing 100 / seated 60; Salon Bowmann 25; from 1,400 € HT empty-room",
+    "fit_reason": "Haussmannian 5-star boutique hotel (48 rooms) with bookable salon/restaurant/garden event spaces; hotel route means alcohol and catering are licence questions, never assumed yes."
+  },
+  "sources": [
+    {"url": "https://www.abcsalles.com/lieu/hotel-bowmann", "title": "Hôtel Bowmann : hôtel à Paris 8ème - ABC Salles", "http_code": 200, "accessed_on": "2026-12-05", "capture": "captures/discovery/hotel-bowmann-abcsalles.html", "role": "candidate source: header '4 espaces 400 m² 100 pers. 106 Dès 1400 € Accès PMR', full capacity table (4 spaces x 9 configurations), space list, equipment list (Paper board/Régie son/Vestiaire/Feuilles blanches/Connexion Wi-Fi/Stylo/Écran géant), tarifs (Dès 90 € per person / Dès 1400 € salle vide / Modéré), catering-inclusive formulas (cocktail with wine), 'Restauration non imposée / Traiteur extérieur autorisé', hébergement (53 chambres 106 couchages, check-in 15h/check-out 12h), transport block (Gare St Lazare 9min / Saint Augustin M9 3min / Miromesnil M9+13 4min / RER Haussmann Saint Lazare 11min), 'n'accepte pas les événements dansants', JSON-LD (maximumAttendeeCapacity 100, priceRange 'À partir de 1400 €', amenityFeature), 10-image gallery, quote route"},
+    {"url": "https://www.hotelbowmannparis.com/fr/page/privatisation-hotel-charme-paris-8-eme.16501.html", "title": "Salle de réunion et événements à Paris 8 | Hôtel Bowmann", "http_code": 200, "accessed_on": "2026-12-05", "capture": "captures/venues/hotel-bowmann/bowmann-privatisation", "role": "hotel event offer: Salon Bowmann Théâtre 20 / Boardroom 16 (10 with projector), Suite Prestige Eiffel Boardroom 4, Penthouse table 15 + 150 m² terrace, Bar 99 description, 'menus événementiels' + Chef/culinary team + service traiteur, 'Configuration et capacités : Sur demande' for restaurant/bar, contact +33 1 40 08 00 10 / reservation@hotelbowmann.com"},
+    {"url": "https://www.hotelbowmannparis.com/fr/page/restaurant-bistronomique-paris.16159.html", "title": "Restaurant bistronomique 99 Haussmann | Hôtel Bowmann", "http_code": 200, "accessed_on": "2026-12-05", "capture": "captures/venues/hotel-bowmann/bowmann-restaurant", "role": "F&B service hours: breakfast 'du lundi au vendredi de 07h à 10h30, week-end de 07h à 11h30'; 'Déjeuner & dîner, du lundi au dimanche: de 12h à 21h45'; bar/lounge 'En continue de 12h à 22h.'; 'Room Service Disponible 24h/24'; wine list; Chef Loic Trobrillant"},
+    {"url": "https://www.hotelbowmannparis.com/fr/page/contact-hotel-5-etoiles-paris-8-eme.16393.html", "title": "Hôtel Bowmann | Contact", "http_code": 200, "accessed_on": "2026-12-05", "capture": "captures/venues/hotel-bowmann/bowmann-contact", "role": "address + site-wide JSON-LD Hotel node (geo 48.8747578/2.3179448, openingHours 'Mo-Su 00:00-23:59', 48 chambres + 5 suites, SLH member, restaurant 99 Haussmann + bar + spa Terraké, amenityFeature 'Salle de réunion jusqu'à 20 personnes' / 'Wi-Fi haut débit gratuit' / 'Service voiturier de 8h à 20h' / 'Accès PMR'), contact +33 1 40 08 00 10 / reservation@hotelbowmann.com / WhatsApp 06 08 84 02 04"},
+    {"url": "https://www.hotelbowmannparis.com/", "title": "Hôtel 5 étoiles Paris 8, quartier Opéra | Hôtel Bowmann", "http_code": 200, "accessed_on": "2026-12-05", "capture": "captures/venues/hotel-bowmann/bowmann-official-home-fr", "role": "hotel home: '48 chambres et 5 suites', 5-star positioning, room categories; nav includes 'Evènements'"},
+    {"url": "https://www.hotelbowmannparis.com/en/", "title": "Hôtel Bowmann | Home | 5 star hotel Paris 8", "http_code": 200, "accessed_on": "2026-12-05", "capture": "captures/venues/hotel-bowmann/bowmann-official-home-en", "role": "English home (location confirmation: 'located 99 boulevard Haussmann in Paris 8th district')"},
+    {"url": "https://www.hotelbowmannparis.com/fr/page/faq-hotel-luxe-paris-8-eme-arrondissement.16504.html", "title": "Hôtel Bowmann | F.A.Q", "http_code": 200, "accessed_on": "2026-12-05", "capture": "captures/venues/hotel-bowmann/bowmann-faq", "role": "hotel policies (bags, extra bed 120 EUR, children, cancellation, non-smoking 200 EUR fine, no pets, direct-booking, card pre-auth, taxe de séjour 11,70 EUR/night/person 2026); no event-space hours"},
+    {"url": "https://www.hotelbowmannparis.com/fr/page/quartier-hotel-quartier-opera-paris.16476.html", "title": "Quartier | Hôtel Bowmann", "http_code": 200, "accessed_on": "2026-12-05", "capture": "captures/venues/hotel-bowmann/bowmann-quartier", "role": "neighbourhood/transport context (bus, métro, RER, tram, train, Vélib generally; no station names specific to the hotel)"},
+    {"url": "https://www.hotelbowmannparis.com/fr/page/bar-99-haussmann-paris.18409.html", "title": "Bar 99 Haussmann | Hôtel Bowmann", "http_code": 200, "accessed_on": "2026-12-05", "capture": "captures/venues/hotel-bowmann/bowmann-bar", "role": "Bar 99 page (cocktail bar; confirms the bar exists — relevant to the alcohol licence question, never a yes)"},
+    {"url": "https://nominatim.openstreetmap.org/search?q=99+Boulevard+Haussmann%2C+75008+Paris%2C+France&format=jsonv2&limit=3&addressdetails=1", "title": "Nominatim geocode response (JSON)", "http_code": 200, "accessed_on": "2026-12-05", "capture": "captures/venues/hotel-bowmann/nominatim-99-boulevard-haussmann-75008.json", "role": "coordinate corroboration: house node '99, Boulevard Haussmann'"},
+    {"url": "https://www.ecb.europa.eu/stats/eurofxref/eurofxref-daily.xml", "title": "ECB euro reference rates (USD 1.0801, 2026-12-04)", "http_code": 200, "accessed_on": "2026-12-04", "capture": "captures/venues/_fx/ecb-eur-usd-daily.xml", "role": "EUR->USD conversion rate referenced in rate_estimate_note (shared capture from earlier batches); NOT applied to a USD estimate because the 1 400 € rate's unit is unstated"}
+  ],
+  "needs_human_verify": true,
+  "verification_questions": [
+    "Booking route: hotel direct (reservation@hotelbowmann.com / +33 1 40 08 00 10) vs ABC Salles agency — which books a free community-run Decentralized AI Day, and are community events accepted? (The hotel page lists séminaire/cocktails/lancement de produit/press junket/célébrations familiales; the ABC listing lists Réunion/Séminaire résidentiel; 'n'accepte pas les événements dansants' is the only stated exclusion.)",
+    "Cost: the published 'Tarif salle vide Dès 1400 €' has no stated unit — is it per day, and which space does it cover? What is the written quote for a 09:00-17:00 day using the chosen space, including AV, staffing and catering? (Per-person formulas start at 90 €; per-space empty-room rental is 'Tarif sur devis'.)",
+    "Room assignment: which space hosts 50-125 attendees (théâtre + workshop tables)? The hotel's own spaces are small (Salon Bowmann théâtre 20 / boardroom 16; Suite Prestige Eiffel 4; Penthouse table 15); the ABC restaurant figure is 60 seated / 100 standing. Confirm the bookable space set and the theatre+workshop layout — the ABC '100 pers.' headline comes from the restaurant's standing/cocktail capacity, not a seated theatre room.",
+    "Event window: confirm event-space hours and Saturday availability. No event-space hours are published; the hotel JSON-LD 'Mo-Su 00:00-23:59' is a building claim. Is a Saturday 09:00-17:00 booking standard, and is setup access included?",
+    "Wi-Fi: 'Wi-Fi haut débit gratuit' is claimed with no capacity figure — is guest Wi-Fi sufficient for 50-125 attendees?",
+    "AV/screen: confirm projection and sound for the space used. Salon Bowmann publishes projection/sound ('matériel de projection et de sonorisation'; projector note); the 100-person Restaurant 99 Haussmann space publishes no AV — confirm.",
+    "Food/drink: catering is in-house (restaurant + chef) and ABC authorises an external caterer — are self-arranged catering deliveries allowed? What is the event alcohol position (licence, who may serve, permitted hours, corkage)? Bar 99 exists (hotel bar — never a yes) and the ABC cocktail formula includes wine."
+  ],
+  "verification_question_kinds": ["booking_terms", "final_quote", "room_assignment", "availability", "wifi", "screen", "booking_terms"],
+  "access_issues": [
+    "The hotel's own site (hotelbowmannparis.com) is JS-driven (Hapi CMS); only one operator image (the reception photo) is embedded in the static captures — the rest of the gallery is behind JS. The ABC Salles gallery prints 27 photos but only 10 are embedded in the static capture (verified 200); the remaining 17 are not recorded (not fetched — they live behind the gallery's JS carousel).",
+    "The ABC header prints '106' between '100 pers.' and 'Dès 1400 €' with no label; it is recorded verbatim and not interpreted (the Hébergement block separately states '53 chambres 106 couchages').",
+    "The ABC transport block prints 'RER Haussmann Saint Lazare- 11min à pied' — 'Haussmann Saint Lazare' is not a standard RER station designation; recorded verbatim as printed and flagged for confirmation (the other stations, Gare St Lazare / Saint Augustin M9 / Miromesnil M9+13, are standard).",
+    "The 1 400 € 'Tarif salle vide' unit is not stated anywhere in the capture — recorded with cost_rate_unit 'unknown' and a unit question; no USD estimate derived (would be 1 512.14 USD at ECB 1.0801 IF per day).",
+    "Capacity conflicts across sources (recorded, not resolved): venue headline 100 pers. (ABC, from restaurant standing/cocktail) vs the hotel's own smaller spaces (Salon Bowmann 20/16, Suite Prestige 4, Penthouse 15) vs site-wide JSON-LD 'Salle de réunion jusqu'à 20 personnes' vs ABC Salon Bowmann 25."
+  ],
+  "notes": [
+    "Hotel trajectory/positioning (site + ABC): Haussmannian 5-star boutique hotel, '48 chambres et 5 suites', 'membre de Small Luxury Hotels of the World', 99 boulevard Haussmann 75008 near Opéra/Champs-Élysées; houses restaurant bistronomique 99 Haussmann (Chef Loic Trobrillant), Bar 99, spa Terraké (pool, sauna, hammam). ABC body: 'L'idéal pour une conférence, une réunion, une journée d'études ou encore un séminaire, le Salon Bowmann saura répondre à vos besoins.'",
+    "Quote convention: quotes are recorded as exact substrings of the cited capture's rendered text (tags stripped, entities decoded, whitespace collapsed — what a reviewer re-derives from the page). Source typographic quirks are preserved verbatim (e.g. 'Terasse' typo, 'menus événementiels , ou' space-before-comma, mixed straight/curly apostrophes). JSON-LD values are cited with their raw escaped-script form noted. Every quoted string was verified present in the cited file on 2026-12-05.",
+    "capacity_public_stated records every capacity figure the captures carry, including the full ABC capacity table (4 spaces x 9 configurations) and the hotel's own per-space figures — per the hardened rule, nothing is left null against a capture that has numbers.",
+    "The hotel route is why the three food/drink checks are handled conservatively: catering in-house (restaurant + chef, outside caterer authorized by ABC), delivery unknown (caterer permission ≠ delivery policy), alcohol unknown_event_licence_question (Bar 99 is a hotel bar — never a yes).",
+    "No git commands run; candidates.json and all other read-only files untouched; no other batch's capture directories touched."
+  ]
+}

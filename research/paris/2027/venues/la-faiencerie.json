@@ -1,0 +1,222 @@
+{
+  "record": "run-a-venue-deep-dive/1",
+  "city": "paris-fr",
+  "task": "t_06068634",
+  "generated_at": "2026-12-05",
+  "generated_by": "jnr-content",
+  "slug_rule_note": "slug = venue name lowercased, non-alphanumerics to hyphens: 'La Faïencerie' -> 'la-faiencerie'. The card's rule is silent on accents: under Unicode semantics 'ï' is alphanumeric, so the literal rule would yield 'la-faïencerie'; this batch chose ASCII transliteration (ï->i) and kept filename == slug field. Round-1 correction (reviewer): batch-1 records (t_1ad93d62) did NOT establish an ASCII-transliteration precedent — they carry no slug note and preserved accents in filenames (e.g. venues/la-gaîté-lyrique.json). The cross-batch convention difference is flagged for the merge card; no file renamed unilaterally.",
+  "event_context": "Decentralized AI Day profile (from candidates.json): 50-125 attendees (50 preferred), Saturday preferred, 09:00-17:00/18:00, theatre setup plus workshop tables, soft USD 5,000 budget. No scoring in this lane.",
+  "slug": "la-faiencerie",
+  "name": "La Faïencerie",
+  "city_slug": "paris-fr",
+  "category": "historic_venue",
+  "venue_status": "open",
+  "venue_status_note": "Actively marketed event venue with current agency listings, published rates and hours. The building houses Albert School and opens to events: 'Aujourd&rsquo;hui, il abrite l&rsquo;Albert School, école innovante dédiée au business et à la data, tout en ouvrant exceptionnellement ses portes à vos <b>projets événementiels.</b>' (booking-agent listing, captures/discovery/faiencerie-lesitedelevenementiel.html — quote byte-exact including the file's <b> markup and trailing period; round-1 correction). Three booking routes list it (Lieux Atypiques — exclusive per its own FAQ; Kactus — per-person day packages and venue-only day rate; Le Site de l'Événementiel/Area Box — quote-based). No closure signal on any captured page.",
+  "address": "18 rue de Paradis, 75010 Paris",
+  "address_verified_from": [
+    "captures/discovery/faiencerie-lesitedelevenementiel.html ('ADRESSE' block: '18 rue de Paradis, Paris 10e')",
+    "captures/venues/la-faiencerie/faiencerie-kactus-gbot.html ('18 Rue de Paradis, 75010 Paris, France')",
+    "captures/venues/la-faiencerie/faiencerie-atypiques.html ('Installée au 18 rue de Paradis dans le 10e arrondissement de Paris'; JSON-LD PostalAddress '18 rue de Paradis' / '75010' / 'Paris')"
+  ],
+  "capacity_comfortable": 150,
+  "capacity_basis": "seated",
+  "capacity_note": "Flagship figure = the central amphitheatre/auditorium in théâtre/amphithéâtre configuration: 150 (Kactus capacity table 'Théâtre 150 pers.'; booking-agent listing capacity widget 'En conférence 150'; exclusive agent FAQ 'En configuration théâtre ou amphithéâtre, la capacité est de 150 personnes'). The amphitheatre detail: '150 places (88 en auditorium sur 11 rangées de 8, complétées par des bancs et des chaises)' (Lieux Atypiques). Cocktail capacity 400; sub-rooms 6-40 each fit the workshop-breakout half of the programme. Several spaces land in or below the 50-125 band; room assignment is a verification question.",
+  "capacity_public_stated": [
+    {"space": "Kactus capacity table (all published configurations)", "capacity": "Réunion 32 / Salle en U 30 / Théâtre 150 / Cabaret 45 / Rang d'école 40 / Banquet 200 / Cocktail 400", "capture": "captures/venues/la-faiencerie/faiencerie-kactus-gbot.html", "locator": "Table headed 'Capacités maximales par configuration de salle'; each value sits in its own table cell ('150 pers.', '400 pers.', '200 pers.', '45 pers.', '40 pers.', '32 pers.', '30 pers.')"},
+    {"space": "Booking-agent listing capacity widget", "capacity": "En classe / En U / En conférence 150; En réunion / En diner assis 100; En banquet / En spectacle / En soirée dansante / En cocktail 400", "capture": "captures/discovery/faiencerie-lesitedelevenementiel.html", "locator": "capacity-item widgets: 'En conférence</span></div><div class=\"lead val\">150' and 'En cocktail</span></div><div class=\"lead val\">400' (label and value in adjacent cells)"},
+    {"space": "Main space + cour (exclusive agent FAQ)", "capacity": "cocktail 400 (rez-de-chaussée + mezzanine); théâtre/amphithéâtre 150; cour intérieure cocktail 50", "capture": "captures/venues/la-faiencerie/faiencerie-atypiques.html", "locator": "JSON-LD FAQPage answer: 'La Faïencerie peut accueillir jusqu'à 400 personnes en cocktail dans l'espace principal (rez-de-chaussée et mezzanine). En configuration théâtre ou amphithéâtre, la capacité est de 150 personnes. La cour intérieure peut accueillir 50 personnes en cocktail.'"},
+    {"space": "Amphitheatre detail (exclusive agent)", "capacity": "150 places (88 en auditorium sur 11 rangées de 8, complétées par des bancs et des chaises)", "capture": "captures/venues/la-faiencerie/faiencerie-atypiques.html", "locator": "'L'amphithéâtre central : pièce maîtresse du lieu, il offre 150 places (88 en auditorium sur 11 rangées de 8, complétées par des bancs et des chaises)'"},
+    {"space": "Spaces + sub-rooms (booking-agent listing)", "capacity": "8 espaces au total: 2 salles de réunion (12 places + 6 places) + 4 salles de classe (40 places each); cocktail up to 400", "capture": "captures/discovery/faiencerie-lesitedelevenementiel.html", "locator": "'se compose de <strong>8 espaces</strong> vous permettant d\u2019accueillir jusqu\u2019a 400 personnes en cocktail. Parmi celles-ci, 2 <strong>salles de réunion</strong> de 12 places et de 6 places et 4 <strong>salles de classe</strong> de 40 places' (byte-exact: the capture prints U+2019 apostrophes in 'd\u2019accueillir' and 'jusqu\u2019a' — round-1 correction; the missing accent on 'à' is a source typo, preserved)"},
+    {"space": "Sub-rooms (Kactus)", "capacity": "8 salles pour vos sous-commissions allant de 6 à 40 personnes (accessibles sur demande uniquement)", "capture": "captures/venues/la-faiencerie/faiencerie-kactus-gbot.html", "locator": "'Le lieu dispose de 8 salles pour vos sous- commissions allant de 6 à 40 personnes (accessibles sur demande' (source splits 'sous- commissions')"},
+    {"space": "Sub-rooms (Lieux Atypiques — count conflicts with the two above)", "capacity": "12 salles de sous-commission pouvant accueillir de 6 à 40 personnes chacune", "capture": "captures/venues/la-faiencerie/faiencerie-atypiques.html", "locator": "JSON-LD FAQPage answer: 'Le lieu dispose de 12 salles de sous-commission pouvant accueillir de 6 à 40 personnes chacune, accessibles sur demande. Elles sont équipées de projecteurs et de tableaux blancs'"},
+    {"space": "Event rows (Kactus)", "capacity": "Séminaires et conférence jusqu'à 150 personnes; Cocktail déjeunatoire ou dinatoire sans limite d'heure de fin jusqu'à 400 personnes", "capture": "captures/venues/la-faiencerie/faiencerie-kactus-gbot.html", "locator": "'Événements adaptés pour ce lieu' block, both lines literal"},
+    {"space": "Snapevent listing (candidate trail — corroboration added in round 1)", "capacity": "Capacité convention 150 pers.; Capacité cocktail 400 pers.; Nombre d'assises 150; capacity table 'Capacité générale' row: Conférence 150 / Banquet 150 / Cocktail 400, plus '620 m²' + '80 m² ext.'", "capture": "captures/discovery/faiencerie-snapevent.html", "locator": "key-facts: '<span class=\"key-facts__label\">Capacité convention</span>' + '<span class=\"key-facts__value\">150 pers.</span>'; '<span class=\"key-facts__label\">Capacité cocktail</span>' + '400 pers.'; equipment accordion: '<span class=\"equipment-accordion__label\">Nombre d'assises</span><span class=\"equipment-accordion__val\">150</span>'; server-rendered table 'data-table capacity-table-full' under heading 'Configuration des espaces &amp; Capacité' (header 'Disposition'; data row 'Capacité générale' with cells '620 m²' / '80 m² ext.' / '150' / '150' / '400') — corroborates the 150/400 figures above; round-1 correction: this capture was earlier misdescribed as carrying none of these"}
+  ],
+  "screen_status": "confirmed",
+  "wifi_status": "confirmed",
+  "catering_policy": "in_house_available",
+  "recording_suitability": "likely_good",
+  "technical_facts": {
+    "screen": {
+      "status": "confirmed",
+      "evidence": "Exclusive agent equipment list: 'Vidéoprojecteur avec écran 4x4 m dans l'amphithéâtre / Scène de 3x2 m / Matériel de sonorisation (fond musical) / 5 écrans TV' and FAQ answer 'L'amphithéâtre est équipé d'un vidéoprojecteur avec écran 4x4 m, d'une régie son et lumière et d'une scène de 3x2 m. Le lieu dispose également de 5 écrans TV, du wifi, de la climatisation et du chauffage. Les salles de sous-commission sont équipées de projecteurs et de tableaux blancs.' Booking-agent listing agrees for sub-rooms: 'équipées de mobilier, de <strong>projecteur et de tableau blanc</strong>'.",
+      "captures": ["captures/venues/la-faiencerie/faiencerie-atypiques.html", "captures/discovery/faiencerie-lesitedelevenementiel.html"],
+      "note": "Amphitheatre AV is published; per-room AV for the event's own rooms is a verification question (room_assignment)."
+    },
+    "wifi": {
+      "status": "confirmed",
+      "evidence": "Exclusive agent FAQ: 'Le lieu dispose également de 5 écrans TV, du wifi, de la climatisation et du chauffage.' The booking-agent listing's room-features heading '<strong>Equ</strong>ipements techniques' (markup form as printed — the source splits the word across a strong tag; round-1 correction: the earlier quote form was a tag-to-space hybrid of the two markup fragments, a form that exists in neither the raw bytes nor the rendered text) carries a 'Wifi' item (icons8 wifi icon + '<span>Wifi</span>').",
+      "captures": ["captures/venues/la-faiencerie/faiencerie-atypiques.html", "captures/discovery/faiencerie-lesitedelevenementiel.html"],
+      "note": "No Wi-Fi capacity figure is published; 50-125-attendee capacity is a verification question."
+    },
+    "recording": {
+      "status": "likely_good",
+      "evidence": "No explicit recording statement. Both agency pages list filming among accepted event types: 'shootings photo et tournages' (Lieux Atypiques FAQ) and 'Tournage / défilés / Lancements de produits...' (Kactus).",
+      "captures": ["captures/venues/la-faiencerie/faiencerie-atypiques.html", "captures/venues/la-faiencerie/faiencerie-kactus-gbot.html"],
+      "note": "Venue hosts film shoots, so recording is plausible; no room-level recording statement — folded into the AV/room question."
+    },
+    "catering": {
+      "status": "in_house_available",
+      "evidence": "Exclusive agent FAQ: 'Le traiteur n'est pas imposé à La Faïencerie. Le lieu travaille avec des traiteurs partenaires sélectionnés selon des critères qualitatifs, proposant une gamme variée. Des formules packagées incluant restauration et pauses sont également disponibles.' Kactus publishes catering-inclusive packages (e.g. 'Journée d'étude: 1 salle de réunion pour la journée + 2 collations + 1 déjeuner'). Booking-agent listing: 'Mobilier, équipements techniques, traiteur, et prestations audiovisuelles sont disponibles'.",
+      "captures": ["captures/venues/la-faiencerie/faiencerie-atypiques.html", "captures/venues/la-faiencerie/faiencerie-kactus-gbot.html", "captures/discovery/faiencerie-lesitedelevenementiel.html"]
+    }
+  },
+  "estimated_cost_usd": 10260.95,
+  "cost_basis": "published_rate",
+  "cost_local_amount": 9500.0,
+  "cost_local_currency": "EUR",
+  "hourly_rate_usd": null,
+  "estimated_hours": null,
+  "rate_estimate_note": null,
+  "hourly_rate_local": null,
+  "rate_currency": null,
+  "cost_rate_unit": "day",
+  "cost_evidence": {
+    "value": "Kactus listing 'Tarifs Location seule — Cour + RDC haut + Mezzanine: Tarif Journée - dès 9 500 € HT; Tarif Soirée - dès 17 000 € HT' — venue-only day rate ('dès' = from; the capture renders figures with non-breaking spaces: 'dès 9&nbsp;500&nbsp;€ HT'). Headline recorded cost = full-day venue-only rate 9,500 EUR HT -> USD 10,260.95 at ECB reference rate 1.0801 USD/EUR dated 2026-12-04 (captures/venues/_fx/ecb-eur-usd-daily.xml). Kactus per-person packages (Minimum participants : 50): 'Demi-journée d’étude' dès 100 EUR HT/pers (salle demi-journée + 1 collation + 1 déjeuner); 'Journée d’étude' dès 150 EUR HT/pers (salle journée + 2 collations + 1 déjeuner); 'Demi-journée d’étude + cocktail' dès 150 EUR HT/pers; 'Journée d’étude + cocktail' dès 200 EUR HT/pers; 'Cocktail dînatoire' dès 120 EUR HT/pers (incl. '1 bouteille de vin pour 3 pers.'). (Package names print with a typographic apostrophe in the capture: 'Journée d’étude</td>'.) The other two booking routes are quote-based ('Demande de devis' / 'Demande de devis gratuit'). The full-venue day rate exceeds the USD 5,000 soft budget — cost is never a tier gate; the over-budget flag belongs to the scoring lane, not this record. A room-scale written quote (amphitheatre + sub-rooms, no full buyout) may land differently — final_quote question raised. Third price route (candidate trail, corroboration): the Snapevent listing's booking widget publishes venue period prices — 'Matinée' '7 500\u00a0€\u00a0HT', 'Après-Midi' '7 500\u00a0€\u00a0HT', 'Journée' '11 900\u00a0€\u00a0HT', 'Soirée' '14 400\u00a0€\u00a0HT' (label and price sit in adjacent data attributes 'data-period-choice-label-param' / 'data-period-choice-price-param'; each price is also a visible span) — under the notice 'Le tarif affiché correspond uniquement à la location du lieu'; SnapEvent states its budget also integrates 'Frais de gestion et d'organisation de l'événement', 'Ménage du lieu' and 'Snapper (coordinateur d'événement le jour J)', and the time slots include '1h de montage avant l'événement' plus one hour of dismantling after (the capture splits that sentence across a line break: 'et 1h de' / 'démontage après'). The Journée figure (11 900 EUR HT) is a third published data point; the Kactus venue-only day rate remains the headline cost of record. Capture: captures/discovery/faiencerie-snapevent.html.",
+    "capture": "captures/venues/la-faiencerie/faiencerie-kactus-gbot.html",
+    "quotes": [
+      "Tarifs Location seule",
+      "Cour + RDC haut + Mezzanine",
+      "dès 9&nbsp;500&nbsp;€ HT",
+      "dès 17&nbsp;000&nbsp;€ HT",
+      "Dès 150&nbsp;€&nbsp;HT&nbsp;par&nbsp;pers.",
+      "Dès 100&nbsp;€&nbsp;HT&nbsp;par&nbsp;pers.",
+      "Minimum participants : 50",
+      "1 bouteille de vin pour 3 pers."
+    ]
+  },
+  "booking_url": "https://salles-atypiques.com/lieu/la-faiencerie",
+  "booking_path": {
+    "official": {
+      "route": "None found — no official La Faïencerie website surfaced; the building houses Albert School and opens to events through booking agencies only.",
+      "captures": []
+    },
+    "agency_exclusive": {
+      "route": "Lieux Atypiques: 'Il est commercialisé en exclusivité par l'agence Lieux Atypiques' (FAQ); the venue page carries a quote-request route ('Demande de devis') and full service accompaniment ('mise à disposition de personnel (régisseur, agent de sécurité, hôtesses), location de matériel technique...').",
+      "capture": "captures/venues/la-faiencerie/faiencerie-atypiques.html"
+    },
+    "agency_listings": {
+      "route": "Kactus: 'Demande de devis' / 'Envoyez le brief de votre événement à Laurence et obtenez un devis personnalisé gratuitement !'. Le Site de l'Événementiel (Area Box): 'Demande de devis gratuit', 159 rue Saint-Maur – 75011 Paris, 01.42.71.40.79, 06.62.17.30.77, contact@areabox.fr.",
+      "captures": ["captures/venues/la-faiencerie/faiencerie-kactus-gbot.html", "captures/discovery/faiencerie-lesitedelevenementiel.html"]
+    },
+    "discrepancy_note": "Three agencies list the venue; Lieux Atypiques claims exclusive marketing. Which route is authoritative for a booking — and whether a free community-run Decentralized AI Day is accepted (the exclusive agent's page lists hackathons, conférences and cocktails d'entreprise among suitable event types; no editorial-line restriction appears on any captured page) — is a booking_terms question."
+  },
+  "opening_hours": "08:00-02:00 (exclusive sales agent's page: 'Le lieu est ouvert entre 8h et 2h, avec des soirées dansantes autorisées'). A Kactus search-engine snippet showed '07:00 - 01:00' — snippet-only, not present in the static Kactus capture; not used.",
+  "closing_time": null,
+  "max_booking_hours": null,
+  "event_window_status": "allows_to_5",
+  "event_window_evidence": {
+    "url": "https://salles-atypiques.com/lieu/la-faiencerie",
+    "title": "La Faïencerie Paris 10e – Lieu atypique avec amphithéâtre | Salles atypiques",
+    "accessed_on": "2026-12-05",
+    "claim": "Le lieu est ouvert entre 8h et 2h, avec des soirées dansantes autorisées.",
+    "capture": "captures/venues/la-faiencerie/faiencerie-atypiques.html"
+  },
+  "event_window": {
+    "supports_09_17_day": "yes — published access window 08:00-02:00 covers a 09:00-17:00 day (and a 09:00-18:00 day); the closing time 02:00 falls after midnight, so closing_time is left null and the window is recorded here.",
+    "note": "Source is the exclusive sales agent's page (not a venue-operated site). Kactus snippet '07:00 - 01:00' would widen the morning but is snippet-only. Setup access from ~08:00 on a day booking is a verification question (availability).",
+    "capture": "captures/venues/la-faiencerie/faiencerie-atypiques.html"
+  },
+  "latitude": 48.874861,
+  "longitude": 2.353711,
+  "geo": {
+    "method": "Source-provided coordinates: JSON-LD GeoCoordinates on the exclusive sales agent's venue page, tied to its JSON-LD PostalAddress ('18 rue de Paradis' / '75010' / 'Paris') — the same address verified from three captures. Independently corroborated by one OpenStreetMap Nominatim geocode of the verified address (2026-12-05, raw response saved): address-level house node at '18, Rue de Paradis, Quartier de la Porte-Saint-Denis, Paris 10e Arrondissement' -> 48.8747776, 2.3537152 (~10 m from the source pair).",
+    "address_verified_from": "captures/venues/la-faiencerie/faiencerie-atypiques.html (JSON-LD PostalAddress + GeoCoordinates) + captures/discovery/faiencerie-lesitedelevenementiel.html + captures/venues/la-faiencerie/faiencerie-kactus-gbot.html",
+    "nominatim_result": "Successful address query: OSM type 'house', display_name '18, Rue de Paradis, Quartier de la Porte-Saint-Denis, Paris 10e Arrondissement, Paris, Île-de-France, France métropolitaine, 75010, France'. Nominatim carries no venue-tagged point for La Faïencerie, so the source-provided pair is the venue point.",
+    "capture": "captures/venues/la-faiencerie/nominatim-18-rue-de-paris-75010.json",
+    "source_capture": "captures/venues/la-faiencerie/faiencerie-atypiques.html",
+    "failed_lookups": []
+  },
+  "photos": {
+    "operator_gallery": {
+      "source": "Two agency galleries (no venue-operated site exists): (1) booking-agent listing gallery — 13 images at https://www.lesitedelevenementiel.com/wp-content/uploads/2026/03/FAIENCERIE-BD-<n>.jpg; (2) exclusive sales agent gallery — 5 images at https://media.eventcare.ai/venues/la-faiencerie/photos/la-faiencerie-<n>.jpg",
+      "count": 18,
+      "files": [
+        "FAIENCERIE-BD-1.jpg", "FAIENCERIE-BD-2.jpg", "FAIENCERIE-BD-3.jpg", "FAIENCERIE-BD-4.jpg", "FAIENCERIE-BD-7.jpg", "FAIENCERIE-BD-9.jpg", "FAIENCERIE-BD-10.jpg", "FAIENCERIE-BD-15.jpg", "FAIENCERIE-BD-17.jpg", "FAIENCERIE-BD-21.jpg", "FAIENCERIE-BD-22.jpg", "FAIENCERIE-BD-23.jpg", "FAIENCERIE-BD-25.jpg",
+        "la-faiencerie-020.jpg", "la-faiencerie-050.jpg", "la-faiencerie-070.jpg", "la-faiencerie-080.jpg", "la-faiencerie-110.jpg"
+      ],
+      "rights": "Listing (1): page footer 'Copyright © 2020 Le Site de L’Evenementiel' (typographic apostrophe as printed). Listing (2): page footer '© 2026 salles-atypiques.com'. No explicit image-licence statement on either page — research reference only, no redistribution rights recorded.",
+      "captures": ["captures/discovery/faiencerie-lesitedelevenementiel.html", "captures/venues/la-faiencerie/faiencerie-atypiques.html"],
+      "note": "Image content not visually verified (no vision tooling in this lane); URLs recorded verbatim from the captures. The listing gallery also prints size-variant thumbnails (-125x125, -300x300, -500x625, -500x750, -1024x683); full-size originals listed above."
+    },
+    "wikimedia": "Not used — the agency galleries cover the venue's rooms (auditorium, mezzanine, cour, sub-rooms); no Wikimedia image depicting a bookable room was required (rule: Wikimedia only where it depicts the room).",
+    "withheld": []
+  },
+  "food_drink_checks": {
+    "venue_catering": {
+      "status": "in_house_available",
+      "evidence": "Exclusive agent FAQ: 'Le traiteur n'est pas imposé à La Faïencerie. Le lieu travaille avec des traiteurs partenaires sélectionnés selon des critères qualitatifs, proposant une gamme variée. Des formules packagées incluant restauration et pauses sont également disponibles.' Kactus publishes catering-inclusive day packages (déjeuner + collations included, min 50 participants).",
+      "captures": ["captures/venues/la-faiencerie/faiencerie-atypiques.html", "captures/venues/la-faiencerie/faiencerie-kactus-gbot.html"],
+      "quotes": ["Le traiteur n'est pas imposé à La Faïencerie", "Des formules packagées incluant restauration et pauses sont également disponibles.", "Minimum participants : 50"]
+    },
+    "delivery_allowed": {
+      "status": "unknown",
+      "note": "Closest captured statement: the exclusive agent's FAQ says the caterer is NOT imposed ('Le traiteur n'est pas imposé à La Faïencerie') — an outside caterer is not barred — but no captured page states a delivery policy (drop-off of outside food/drink).",
+      "question": "Are self-arranged catering deliveries allowed into the venue for a private community event (the agent FAQ says the caterer is not imposed — confirm this covers a self-arranged caterer, and any exclusivity/kitchen rules)?",
+      "captures": ["captures/venues/la-faiencerie/faiencerie-atypiques.html"]
+    },
+    "alcohol_allowed": {
+      "status": "unknown_event_licence_question",
+      "note": "Event alcohol is a licence question. The venue's own cocktail packages include wine ('1 bouteille de vin pour 3 pers.' — Kactus), showing alcohol is served at venue-organized events, but no captured page states a policy for a privately-organized event. Never recorded as yes without a captured statement.",
+      "question": "What is the event alcohol position for a private community event (service licence, who may serve, permitted hours, corkage for a self-arranged caterer)?",
+      "captures": ["captures/venues/la-faiencerie/faiencerie-kactus-gbot.html"],
+      "quotes": ["1 bouteille de vin pour 3 pers."]
+    }
+  },
+  "transit": [
+    {"station": "Gare de l'Est", "lines": "Métro 4, 5, 7", "walk": "6 minutes à pied", "source": "Exclusive sales agent (FAQ + body) + Kactus + booking-agent listing", "capture": "captures/venues/la-faiencerie/faiencerie-atypiques.html", "locator": "'La Gare de l'Est (lignes 4, 5 et 7) est à 6 minutes à pied' (FAQ — ASCII apostrophe as printed in the atypiques body text); Kactus: 'GARE DE L'EST : Ligne 4, 5 &amp; 7 6 minutes à pied'; listing: 'Ligne 4 &#8211; 5 &amp; 7 : Gare de l\u2019Est &#8211; 6 min à pied' (U+2019 as printed — round-1 correction: byte-exact)"},
+    {"station": "Château d'Eau", "lines": "Métro 5", "walk": "proche (agent page)", "source": "Exclusive sales agent + Kactus + booking-agent listing", "capture": "captures/venues/la-faiencerie/faiencerie-atypiques.html", "locator": "'Les stations Château d'Eau (ligne 5) et Poissonnière (ligne 7) sont également proches' (FAQ); Kactus: 'CHÂTEAU D'EAU : Ligne 5'"},
+    {"station": "Poissonnière", "lines": "Métro 7", "walk": "proche (agent page)", "source": "Exclusive sales agent + Kactus + booking-agent listing", "capture": "captures/venues/la-faiencerie/faiencerie-atypiques.html", "locator": "same FAQ sentence as above; Kactus: 'POISSONIÈRE : Ligne 7'"},
+    {"station": "RER Gare du Nord", "lines": "RER (E/B/D lines not stated in capture)", "walk": "environ 12 minutes", "source": "Exclusive sales agent FAQ", "capture": "captures/venues/la-faiencerie/faiencerie-atypiques.html", "locator": "'Le RER Gare du Nord est accessible en environ 12 minutes.'"},
+    {"station": "Bus", "lines": "32, 56, B, H, P, 31, 38, 39 (page-text order '32 56 B H P 31 38 39'; list items tag-split in the capture)", "walk": null, "source": "Exclusive sales agent page map widget", "capture": "captures/venues/la-faiencerie/faiencerie-atypiques.html", "locator": "map widget 'Bus / Lignes de bus' block (numbers render as one line in page text: 'Bus Lignes de bus 32 56 B H P 31 38 39')"},
+    {"station": "Parking Indigo Paris Alban Satragne-Magenta", "lines": "2 Sq. Alban Satragne, 75010 Paris — 5 minutes à pied", "walk": "5 minutes à pied", "source": "Kactus + booking-agent listing + exclusive agent", "capture": "captures/venues/la-faiencerie/faiencerie-kactus-gbot.html", "locator": "'Parking Indigo Paris Alban Satragne-Magenta / 5 minutes à pied / 2 Sq. Alban Satragne, 75010 Paris'; listing: 'Parking Indigo Paris Alban Satragne &#8211; Magenta &#8211; 5 minutes à pied'"},
+    {"station": "PMR access", "lines": "Step-free: 'Le lieu est situé en rez-de-chaussée pour les espaces principaux, et dispose d'un accès PMR confirmé.'", "walk": null, "source": "Exclusive sales agent FAQ", "capture": "captures/venues/la-faiencerie/faiencerie-atypiques.html", "locator": "'Oui, La Faïencerie est accessible aux personnes à mobilité réduite.' (FAQ answer)"}
+  ],
+  "source_url": "https://lesitedelevenementiel.com/privatisation-location-la-faiencerie-paris-10e",
+  "source_title": "Privatisation / Location la Faïencerie, Paris 10e",
+  "accessed_on": "2026-12-05",
+  "candidate_source": {
+    "name": "La Faïencerie",
+    "source_url": "https://lesitedelevenementiel.com/privatisation-location-la-faiencerie-paris-10e",
+    "accessed_on": "2026-12-05",
+    "capture": "captures/discovery/faiencerie-lesitedelevenementiel.html",
+    "capacity_public": "Listings: auditorium 150 people ('capacité de 150 personnes', verrière d'époque); cocktail up to 400; 8 sub-rooms from 6 to 40 places; 620-800 m² depending on source; classified historic building (Monument historique per Snapevent listing)",
+    "fit_reason": "Historic building with layered lives — former Choisy-le-Roi faience exhibition space, then the Manoir de Paris set, now home of Albert School (business/data school) — with a 150-seat amphitheatre under a period glass roof; 150-seat auditorium is the single best size match in this sweep. Hackathon linkage UNVERIFIED: a search-engine crawl of the XRPL Commons page shows it as the 2026 Paris Blockchain Week hackathon venue, but that text is absent from the static capture and YARD lists 99 Rue de Rivoli instead (see conflicts)."
+  },
+  "sources": [
+    {"url": "https://lesitedelevenementiel.com/privatisation-location-la-faiencerie-paris-10e", "title": "Privatisation / Location la Faïencerie, Paris 10e", "http_code": 200, "accessed_on": "2026-12-05", "capture": "captures/discovery/faiencerie-lesitedelevenementiel.html", "role": "candidate source: capacity widget (150/100/400), 8 spaces + sub-rooms, projecteur/tableau blanc equipment, Wifi feature, traiteur/AV available, address block, transport block, 13-image gallery, Albert School occupancy"},
+    {"url": "https://salles-atypiques.com/lieu/la-faiencerie", "title": "La Faïencerie Paris 10e – Lieu atypique avec amphithéâtre | Salles atypiques", "http_code": 200, "accessed_on": "2026-12-05", "capture": "captures/venues/la-faiencerie/faiencerie-atypiques.html", "role": "exclusive sales agent: hours 8h-2h, amphitheatre 150 (88-row detail), equipment (VP + écran 4x4 m, 5 écrans TV, wifi, clim), FAQ (capacity, privatisation, 12 sub-rooms, traiteur not imposed, transport, PMR, event types incl. hackathons), exclusive-marketing claim, 5-image gallery, JSON-LD geo"},
+    {"url": "https://www.kactus.com/fr/lieux/la-faiencerie-1", "title": "La Faïencerie - Tarifs en ligne Séminaire & Soirée (Kactus)", "http_code": 200, "accessed_on": "2026-12-05", "capture": "captures/venues/la-faiencerie/faiencerie-kactus-gbot.html", "role": "booking platform captured via Googlebot UA (both UA fetches returned full server-rendered content — see the default-UA entry below): capacity table (7 configurations), event rows (150/400), 8 sub-rooms, per-person packages (100-200 EUR, min 50), venue-only rates (Journée dès 9 500 EUR HT / Soirée dès 17 000 EUR HT), wine-in-package line, address, transport, 'Classé bâtiment historique', quote route (Laurence)"},
+    {"url": "https://kactus.com/fr/lieux/la-faiencerie-1", "title": "Kactus (default UA)", "http_code": 200, "accessed_on": "2026-12-05", "capture": "captures/venues/la-faiencerie/faiencerie-kactus-default-ua.html", "role": "second full capture of the same page (default UA, fetched from kactus.com without www): contains the same venue content as the gbot capture — 'Capacités maximales par configuration', '150 pers.', '400 pers.', 'Tarifs Location seule', 'dès 9&nbsp;500', 'Classé bâtiment historique' all verified present in the retained file. Round-1 correction: the earlier 'JS shell retained as evidence of the UA workaround' role was contradicted by the retained capture and is retracted"},
+    {"url": "https://aleou.fr/salle-seminaire/46800-la-faiencerie", "title": "La Faiencerie : lieu atypique de séminaires à Paris (75) — Aleou", "http_code": 429, "accessed_on": "2026-12-05", "capture": "captures/venues/la-faiencerie/faiencerie-aleou-429.html", "role": "rate-limited (two attempts); shell retained; no facts taken from it. Its search snippet ('Salle de réception principale de 400m² tout équipée (VP/écran déroulant/sonorisation)'; 'Mezzanine ... 4 salles de meeting (2x6 personnes et 2x12 personnes)') is snippet-only, unverified, not cited by any field"},
+    {"url": "https://www.snapevent.fr/location-de-salle/paris/faiencerie-3297", "title": "La Faïencerie à Paris : dispo et tarif pour événement pro (SnapEvent)", "http_code": null, "accessed_on": "2026-12-05", "capture": "captures/discovery/faiencerie-snapevent.html", "role": "candidate-trail listing (URL from the capture's canonical/og:url, both = https://www.snapevent.fr/location-de-salle/paris/faiencerie-3297; HTTP status not recorded by the discovery lane): server-rendered capture — capacity statements (key-facts 'Capacité convention' 150 pers. + 'Capacité cocktail' 400 pers.; 'Nombre d'assises' 150; 'capacity-table-full' disposition table), a 'Monument historique' facility badge (key-facts Type value 'Atelier / Espace avec extérieur / Hôtel particulier / Lieu ouvert à l&#039;événementiel / Monument historique / Showroom / Galerie / Verrière'), a pricing section ('Prix &amp; Réservations de la location' / 'Tarification du lieu' / period prices Matinée 7 500 / Après-Midi 7 500 / Journée 11 900 / Soirée 14 400 EUR HT, venue-only per the notice), and a photo gallery (14 unique SnapEvent-Lieu-La-faiencerie image filenames). The candidate trail's 'Monument historique per Snapevent listing' IS supported by this capture. Round-1 correction: the earlier 'JS-rendered — title and photo gallery only; contains NO capacity, Monument historique, or pricing statement' description was contradicted by the capture and is retracted"},
+    {"url": "https://nominatim.openstreetmap.org/search?q=18+rue+de+Paradis%2C+75010+Paris%2C+France&format=jsonv2&limit=3&addressdetails=1", "title": "Nominatim geocode response (JSON)", "http_code": 200, "accessed_on": "2026-12-05", "capture": "captures/venues/la-faiencerie/nominatim-18-rue-de-paris-75010.json", "role": "coordinate corroboration: address-level house node"},
+    {"url": "https://www.ecb.europa.eu/stats/eurofxref/eurofxref-daily.xml", "title": "ECB euro reference rates (USD 1.0801, 2026-12-04)", "http_code": 200, "accessed_on": "2026-12-04", "capture": "captures/venues/_fx/ecb-eur-usd-daily.xml", "role": "EUR->USD conversion rate for the rate-derived comparison (shared capture from earlier batches)"}
+  ],
+  "needs_human_verify": true,
+  "verification_questions": [
+    "Booking route: three agencies list the venue and Lieux Atypiques claims exclusive marketing ('Il est commercialisé en exclusivité par l'agence Lieux Atypiques'). Which route books a free community-run Decentralized AI Day, and are community events accepted? (The exclusive agent's page lists hackathons, conférences, assemblées générales and cocktails d'entreprise among suitable event types; no editorial-line restriction appears on any captured page.)",
+    "Cost: the only published venue-only rate is the full-buyout day rate 'dès 9 500 € HT' (Kactus) — above the USD 5,000 soft budget. What is the written quote for a 09:00-17:00 day using the amphitheatre + a subset of sub-rooms (no full buyout), including AV, staffing and catering?",
+    "Room assignment: which configuration fits 50-125 attendees (théatre + workshop tables)? Published: amphitheatre 150 (88 strict auditorium rows + benches/chairs); sub-rooms 6-40 each, listed as 8 rooms by two agencies and 12 by the third — confirm the room count and the bookable set.",
+    "Event window: confirm event-day access and setup. The exclusive agent's page states 'ouvert entre 8h et 2h' (a Kactus snippet showed '07:00 - 01:00' — snippet-only). Is setup access from ~08:00 included in a day booking, and are Saturday bookings standard?",
+    "Wi-Fi: the equipment list states 'du wifi' with no capacity figure — is guest Wi-Fi sufficient for 50-125 attendees?",
+    "AV/screen: confirm projection and sound for every space used (amphitheatre publishes vidéoprojecteur + écran 4x4 m + régie son et lumière; sub-rooms publish projecteurs + tableaux blancs).",
+    "Food/drink: catering is not imposed ('Le traiteur n'est pas imposé') — are self-arranged catering deliveries allowed, and what is the event alcohol position (licence, who may serve, permitted hours)? The venue's own cocktail packages include wine ('1 bouteille de vin pour 3 pers.')."
+  ],
+  "verification_question_kinds": ["booking_terms", "final_quote", "room_assignment", "availability", "wifi", "screen", "booking_terms"],
+  "access_issues": [
+    "aleou.fr/salle-seminaire/46800-la-faiencerie: HTTP 429 on two attempts 2026-12-05 (shell retained: captures/venues/la-faiencerie/faiencerie-aleou-429.html); no facts taken from it.",
+    "kactus.com: both UA fetches returned full server-rendered venue content. The default-UA capture (retained: captures/venues/la-faiencerie/faiencerie-kactus-default-ua.html, fetched from kactus.com without www) verifiably contains the capacity table ('Capacités maximales par configuration', '150 pers.', '400 pers.'), the rates ('Tarifs Location seule', 'dès 9&nbsp;500') and 'Classé bâtiment historique'; the Googlebot-UA capture (captures/venues/la-faiencerie/faiencerie-kactus-gbot.html, fetched from www.kactus.com) carries the same content and is what the cost/capacity fields cite. Round-1 correction: the earlier 'default UA returned a JS shell' note is retracted — contradicted by the retained evidence.",
+    "No official La Faïencerie website surfaced in search — all captured routes are agency listings; the venue has no operator-run site of its own.",
+    "captures/discovery/faiencerie-snapevent.html (candidate trail): server-rendered capture — capacity statements (key-facts 'Capacité convention' 150 pers. + 'Capacité cocktail' 400 pers.; 'Nombre d'assises' 150; 'capacity-table-full' table), a 'Monument historique' facility badge, and a pricing section ('Prix &amp; Réservations de la location'; period prices Matinée/After-Midi 7 500, Journée 11 900, Soirée 14 400 EUR HT under the notice 'Le tarif affiché correspond uniquement à la location du lieu'). Round-1 correction: the earlier 'JS-rendered — title and photo gallery only; carries no capacity/Monument historique/pricing statement' description was contradicted by the capture and is retracted.",
+    "Hackathon linkage remains UNVERIFIED (discovery-lane conflict recorded in candidates.json): an XRPL Commons organizer snippet named La Faïencerie as the 2026 Paris Blockchain Week hackathon venue but the text is absent from the static capture, and YARD lists 99 Rue de Rivoli instead. This record makes no hackathon-precedent claim; the exclusive agent's FAQ lists 'hackathons' among the event types the venue suits (venue-type fact only)."
+  ],
+  "notes": [
+    "Historic trajectory (agency pages): former Faïencerie de Choisy-le-Roi exhibition space, then the Manoir de Paris set, fully renovated by an architect, now housing Albert School and opening exceptionally to events ('Aujourd&rsquo;hui, il abrite l&rsquo;Albert School... tout en ouvrant exceptionnellement ses portes à vos <b>projets événementiels.</b>' — booking-agent listing).",
+    "Classified-historic-building provenance: Kactus states 'Classé bâtiment historique, cet espace entièrement rénové...'; Lieux Atypiques states 'bâtiment historique et entièrement rénové' / 'Bâtiment historique classé et rénové' / 'Murs de faïences d'origine'; the booking-agent listing carries a '# monument historique' tag link, and the candidate-trail Snapevent capture carries a 'Monument historique' facility badge in its key-facts Type value ('Atelier / Espace avec extérieur / Hôtel particulier / Lieu ouvert à l&#039;événementiel / Monument historique / Showroom / Galerie / Verrière') — so the candidate trail's 'Monument historique per Snapevent listing' IS supported by that capture; the statements above are the additional citations this record uses. Round-1 correction: the earlier 'does NOT appear in the Snapevent static capture (JS-rendered)' statement was wrong.",
+    "Discrepancies recorded, not resolved: (1) sub-room count 8 (booking-agent listing + Kactus) vs 12 (Lieux Atypiques); (2) surface 'environ 800 m²' (booking-agent listing meta + Lieux Atypiques body) vs '1084 m²' (Lieux Atypiques stats block; its JSON-LD carries surface_m2 total 1084 and 394 for the ground floor); (3) the auditorium roof is described as 'verrière d'époque' in one sentence and 'verrière contemporaine' in another on the same booking-agent page; (4) the candidate trail's '620 m²' surface figure IS supported by the Snapevent capture — its capacity table's 'Capacité générale' row prints '620 m²' + '80 m² ext.' (a third surface figure alongside the two above; candidates.json is read-only, so the reconciliation is recorded here only).",
+    "Quote convention: quotes are recorded as exact substrings of the cited capture. These agency pages split phrases across HTML elements and use entities, so a quote may span tags (e.g. 'En conférence</span></div><div class=\"lead val\">150') or carry entities ('9&nbsp;500&nbsp;€ HT', 'jusqu&#039;à'); the rendered page text reads as the quote suggests. Every quoted string was verified present in the cited file on 2026-12-05. Round-1 correction: the three prose quotes that differed from their captures only by apostrophe codepoint (two in the capacity entry-5 quote, one in the transit[0] listing span) were made byte-exact — the captures print U+2019, so the record now prints U+2019 (JSON \\u2019 escapes).",
+    "capacity_public_stated records every capacity figure the captures carry, including every capacity table (Kactus 7-configuration table; booking-agent widget 150/100/400; Snapevent capacity-table-full with its 'Capacité générale' row) — per the hardened rule, nothing is left null against a capture that has numbers.",
+    "No git commands run; candidates.json and all other read-only files untouched; no other batch's capture directories touched."
+  ]
+}

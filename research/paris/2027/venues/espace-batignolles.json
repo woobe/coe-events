@@ -1,0 +1,214 @@
+{
+  "record": "run-a-venue-deep-dive/1",
+  "city": "paris-fr",
+  "task": "t_06068634",
+  "generated_at": "2026-12-05",
+  "generated_by": "jnr-content",
+  "slug_rule_note": "slug = venue name lowercased, non-alphanumerics to hyphens: 'Espace Batignolles' -> 'espace-batignolles' (the name carries no accents, so no transliteration question arises for this record). Round-1 correction (reviewer): batch-1 records (t_1ad93d62) did NOT establish an ASCII-transliteration precedent — they carry no slug note and preserved accents in filenames (e.g. venues/la-gaîté-lyrique.json); the transliteration decision in this batch belongs to la-faiencerie. The cross-batch convention difference is flagged for the merge card; no file renamed unilaterally.",
+  "event_context": "Decentralized AI Day profile (from candidates.json): 50-125 attendees (50 preferred), Saturday preferred, 09:00-17:00/18:00, theatre setup plus workshop tables, soft USD 5,000 budget. No scoring in this lane.",
+  "slug": "espace-batignolles",
+  "name": "Espace Batignolles",
+  "city_slug": "paris-fr",
+  "category": "event_space_provider",
+  "venue_status": "open",
+  "venue_status_note": "Operating dedicated seminar venue in Paris 17e: published hours (Mon-Sat 08:30-23:00), published per-room price table, quote response 'sous 30 min', client testimonials on the site, and a September 2026 two-day 80-person seminar case described on its own pages. No closure signal on any captured page.",
+  "address": "18 rue La Condamine, 75017 Paris",
+  "address_note": "Address variants: the contact page and JSON-LD give '18 rue La Condamine, 75017 Paris'; the site's own pages also say the venue sits 'au 18 et au 19 rue La Condamine' (13 salles spanning both numbers), and candidates.json wrote '18-19 rue de la Condamine'. Nominatim resolves '18, Rue la Condamine' in the 17e. The recorded address is the venue's own contact-page form.",
+  "address_verified_from": [
+    "captures/venues/espace-batignolles/espace-batignolles-contact.html ('18 rue La Condamine, 75017 Paris' in the Informations pratiques block)",
+    "captures/venues/espace-batignolles/espace-batignolles-salle-europe.html ('La salle Europe est la plénière du 18 rue La Condamine'; JSON-LD PostalAddress '18 rue La Condamine' / '75017' / 'Paris')",
+    "captures/discovery/espace-batignolles-100p.html ('au 18 et au 19 rue La Condamine')"
+  ],
+  "capacity_comfortable": 150,
+  "capacity_basis": "seated",
+  "capacity_note": "Flagship figure = Salle Europe (the plenary room) in théâtre: 150 (JSON-LD maximumAttendeeCapacity 150; site FAQ 'Elle reçoit 150 personnes assises en théâtre...'). Salle Europe also takes 120 round-tables, 80 classroom, 170 cocktail. The venue's programme shape — one plenary room plus up to seven parallel workshop rooms at the same address — matches the Decentralized AI Day format (talks then breakout groups); the workshop rooms together take 145 maximum in théâtre ('Les salles d'ateliers reçoivent ensemble 145 personnes au plus, en théâtre').",
+  "capacity_public_stated": [
+    {"space": "Salle Europe (plenary)", "capacity": "150 théâtre / 120 tables rondes / 80 classe / 170 cocktail; 400 m²", "capture": "captures/venues/espace-batignolles/espace-batignolles-salle-europe.html", "locator": "'Elle reçoit 150 personnes assises en théâtre, 80 en classe, 120 autour de tables rondes et jusqu'à 170 debout pour un cocktail.' and '400 m², 150 en théâtre, 80 en classe, 170 en cocktail. Scène, régie, triple projection et micros'"},
+    {"space": "Salle Europe (JSON-LD)", "capacity": "maximumAttendeeCapacity:150", "capture": "captures/venues/espace-batignolles/espace-batignolles-salle-europe.html", "locator": "JSON-LD MeetingRoom block: 'maximumAttendeeCapacity\":150' (also present in captures/discovery/espace-batignolles-100p.html)"},
+    {"space": "Venue-wide (site meta description)", "capacity": "13 salles de 8 à 150 personnes; Salle Europe 150 théâtre / 120 tables rondes / 170 cocktail", "capture": "captures/discovery/espace-batignolles-100p.html", "locator": "'13 salles de 8 à 150 personnes, au 18 et au 19 rue La Condamine. Salle Europe : 150 personnes en théâtre, 120 en tables rondes, 170 en cocktail.'"},
+    {"space": "Venue-wide (lieu page)", "capacity": "1 000 m² d'espaces modulables; 13 salles configurables, 4 à 150 participants; 13 salles de 25 à 400 m²", "capture": "captures/venues/espace-batignolles/espace-batignolles-lieu.html", "locator": "stats block '1 000' + 'd'espaces modulables' + '13 salles configurables' + '4 à 150 participants' — these render as tag-split elements on /lieu (e.g. '4 à 150' is its own paragraph; page text reads as summarized) + '13 salles, de 25 à 400 m², dont la mezzanine Alpha (comprise avec Europe) et Arianne (Apollon et Athéna réunies)' (literal); the 1 000 m² figure is literal on the salle-europe page: 'privatisable de 1 000 m²'"},
+    {"space": "Parallel workshop rooms (combined, by disposition)", "capacity": "Sept salles (Pythagore, Platon, Socrate, Gaïa, Apollon, Athéna, Alpha): 145 théâtre / 119 classe / 108 tables rondes / 81 en U; Cinq salles (+Artémis, -Gaïa/Apollon/Athéna): 145 / 121 / 108 / 87; Six salles sans Alpha: 125 / 104 / 92 / 69; Quatre salles sans Alpha: 125 / 106 / 92 / 75", "capture": "captures/discovery/espace-batignolles-100p.html", "locator": "table 'Ce que les ateliers reçoivent ensemble' — header cells 'Répartition' / 'Théâtre' / 'Classe' / 'Tables rondes' / 'En U' (each in its own th element); row cells tag-split in the capture; FAQ sentence: 'Les salles d'ateliers reçoivent ensemble 145 personnes au plus, en théâtre'"},
+    {"space": "Priced rooms (price table, capacity column)", "capacity": "Athéna 10 / Homère 15 / Pénélope 20 / Platon 20 / Apollon 20 / Socrate 25 / Arianne 30 / Gaïa 30 / Ulysse 30 / Artémis 60 / Europe 150 (Alpha mezzanine included with Europe, not separately priced)", "capture": "captures/venues/espace-batignolles/espace-batignolles-prix.html", "locator": "table 'LE PRIX DE CHAQUE SALLE, À PARTIR DE' — columns 'Jusqu'à / L'heure / La demi-journée / La journée'; each row's capacity cell e.g. '150 pers.' for Salle Europe"},
+    {"space": "Plenary + workshops at one address", "capacity": "plenary up to 150 théâtre; up to seven workshop rooms working simultaneously", "capture": "captures/discovery/espace-batignolles-100p.html", "locator": "'Au 18 rue La Condamine, la plénière reçoit jusqu'à 150 personnes en théâtre et jusqu'à sept salles d'ateliers travaillent en même temps.'"}
+  ],
+  "screen_status": "confirmed",
+  "wifi_status": "confirmed",
+  "catering_policy": "in_house_available",
+  "recording_suitability": "confirmed_good",
+  "technical_facts": {
+    "screen": {
+      "status": "confirmed",
+      "evidence": "Venue-wide: 'Chaque salle a de quoi projeter, le Wi-Fi par la fibre et un paperboard' (price page). Salle Europe: 'trois vidéoprojecteurs reliés' + 'Écran retour' + 'La scène est une estrade de 9 m², face à trois vidéoprojecteurs reliés' (salle-europe page); discovery capture: 'L'estrade de 9 m², la régie technique, trois vidéoprojecteurs reliés, l'écran retour, six micros main HF...'.",
+      "captures": ["captures/venues/espace-batignolles/espace-batignolles-prix.html", "captures/venues/espace-batignolles/espace-batignolles-salle-europe.html", "captures/discovery/espace-batignolles-100p.html"]
+    },
+    "wifi": {
+      "status": "confirmed",
+      "evidence": "'Fibre dédiée et Wi-Fi jusqu'à 200 connexions simultanées' (salle-europe page); 'Le Wi-Fi y supporte jusqu'à 200 connexions' (discovery capture); 'le Wi-Fi par la fibre' in every room (price page).",
+      "captures": ["captures/venues/espace-batignolles/espace-batignolles-salle-europe.html", "captures/discovery/espace-batignolles-100p.html", "captures/venues/espace-batignolles/espace-batignolles-prix.html"],
+      "note": "200-connection capacity published — covers the 50-125 target band."
+    },
+    "recording": {
+      "status": "confirmed_good",
+      "evidence": "Salle Europe's included audiovisual specification lists 'Captation scène, retransmission via Teams, Zoom ou autre' (salle-europe page). Discovery capture: 'Une retransmission avec caméraman et réalisation est possible, sur devis.'",
+      "captures": ["captures/venues/espace-batignolles/espace-batignolles-salle-europe.html", "captures/discovery/espace-batignolles-100p.html"],
+      "note": "Stage capture and streaming are published room equipment; a crewed livestream is a quote item. Recording for the event itself stays a booking_terms confirmation."
+    },
+    "catering": {
+      "status": "in_house_available",
+      "evidence": "FAQ answer: 'Oui. Petit déjeuner et pauses servis en salle, déjeuner au restaurant partenaire à quelques minutes à pied, buffet ou cocktail servis en salle Europe.' Discovery capture: 'En salle Europe, un buffet ou un cocktail peut être servi sur place, jusqu'à 170 personnes debout.' Price page: meals are NOT in the room price — 'Le petit déjeuner, les pauses et le déjeuner ne sont pas compris dans le prix de la salle' (ordered à la carte on the quote).",
+      "captures": ["captures/venues/espace-batignolles/espace-batignolles-faq.html", "captures/discovery/espace-batignolles-100p.html", "captures/venues/espace-batignolles/espace-batignolles-prix.html"]
+    }
+  },
+  "estimated_cost_usd": 4536.42,
+  "cost_basis": "published_rate",
+  "cost_local_amount": 4200.0,
+  "cost_local_currency": "EUR",
+  "hourly_rate_usd": null,
+  "estimated_hours": null,
+  "rate_estimate_note": null,
+  "hourly_rate_local": null,
+  "rate_currency": null,
+  "cost_rate_unit": "day",
+  "cost_evidence": {
+    "value": "Official price page 'LE PRIX DE CHAQUE SALLE, À PARTIR DE' (columns: Jusqu'à / L'heure / La demi-journée / La journée; 'Prix « à partir de », hors taxes, pour la salle seule'): Salle Europe 150 pers. — 600 EUR/h, 3,750 EUR half-day, 4,200 EUR day. Salle-europe page states it in prose: 'La salle Europe se réserve à partir de 600&nbsp;€ HT l'heure (deux heures minimum), 3&nbsp;750&nbsp;€ HT la demi-journée, 4&nbsp;200&nbsp;€ HT la journée'. Headline recorded cost = Salle Europe full day 4,200 EUR HT -> USD 4,536.42 at ECB reference rate 1.0801 USD/EUR dated 2026-12-04 (captures/venues/_fx/ecb-eur-usd-daily.xml). Full table (EUR HT, hour/half-day/day): Athéna 10 pers. 150/250/430; Platon 20 150/390/490; Apollon 20 150/390/500; Pythagore 20 150/390/550; Socrate 25 150/430/580; Arianne 30 150/450/650; Gaïa 30 150/450/650; Homère 15 200/450/750; Pénélope 20 200/450/750; Ulysse 30 250/650/1,200; Artémis 60 500/2,000/2,750; Europe 150 600/3,750/4,200. Exclusions: 'Les pauses et le déjeuner se chiffrent au devis' — catering and any VAT are additions; a plenary+workshop day (Europe + ~4-6 workshop rooms) would sum several table rows and can exceed the USD 5,000 soft budget once VAT/catering land — final_quote question raised. The capture renders figures with non-breaking spaces ('600&nbsp;€', '4&nbsp;200&nbsp;€').",
+    "capture": "captures/venues/espace-batignolles/espace-batignolles-prix.html",
+    "quotes": [
+      "LE PRIX DE CHAQUE SALLE, À PARTIR DE",
+      "Prix « à partir de », hors taxes, pour la salle seule",
+      "600&nbsp;€",
+      "3&nbsp;750&nbsp;€",
+      "4&nbsp;200&nbsp;€",
+      "150 pers.",
+      "La salle Europe se réserve à partir de 600&nbsp;€ HT l'heure (deux heures minimum), 3&nbsp;750&nbsp;€ HT la demi-journée, 4&nbsp;200&nbsp;€ HT la journée",
+      "Les pauses et le déjeuner se chiffrent au devis"
+    ],
+    "salle_europe_rate_capture": "captures/venues/espace-batignolles/espace-batignolles-salle-europe.html"
+  },
+  "booking_url": "https://www.espace-batignolles.com/devis",
+  "booking_path": {
+    "official": {
+      "route": "Direct venue quote route: 'Demander un devis' (contact page) / 'Configurer mon devis' (price page + discovery capture) forms on the site. Quote-promise strings mapped to the capture that contains each (round-1 correction): contact page 'Devis détaillé sous 30 min', 'Devis gratuit sous 30 minutes' (page meta descriptions, x3), 'Notre équipe vous répond sous 30 minutes'; price page + discovery capture 'Recevez votre devis sous 30 minutes'; home + salle-europe pages 'Réponse sous 30 min'. Phone 01 44 69 33 44, email contact@espace-batignolles.com (contact page). Published per-room price table underpins the quote.",
+      "capture": "captures/venues/espace-batignolles/espace-batignolles-contact.html",
+      "quotes": ["01 44 69 33 44", "contact@espace-batignolles.com", "Devis détaillé sous 30 min", "Devis gratuit sous 30 minutes", "Notre équipe vous répond sous 30 minutes"],
+      "promise_quote_map": [
+        {"quote": "Recevez votre devis sous 30 minutes", "captures": ["captures/venues/espace-batignolles/espace-batignolles-prix.html", "captures/discovery/espace-batignolles-100p.html"]},
+        {"quote": "Réponse sous 30 min", "captures": ["captures/venues/espace-batignolles/espace-batignolles-home.html", "captures/venues/espace-batignolles/espace-batignolles-salle-europe.html"]}
+      ]
+    },
+    "agency": {
+      "route": "None — the venue sells direct; no booking agency appears on any captured page.",
+      "captures": []
+    }
+  },
+  "opening_hours": "Mon-Sat 08:30-23:00 ('Lun – Sam, 8h30 – 23h'; 'Ouvert du lundi au samedi de 8 h 30 à 23 h, le dimanche sur demande')",
+  "closing_time": "23:00",
+  "max_booking_hours": null,
+  "event_window_status": "allows_to_5",
+  "event_window_evidence": {
+    "url": "https://www.espace-batignolles.com/contact",
+    "title": "Contact — Espace Batignolles",
+    "accessed_on": "2026-12-05",
+    "claim": "Horaires: 'Lun – Sam, 8h30 – 23h' (Informations pratiques block).",
+    "capture": "captures/venues/espace-batignolles/espace-batignolles-contact.html"
+  },
+  "event_window": {
+    "supports_09_17_day": "yes — Monday-Saturday 08:30-23:00 fully covers a 09:00-17:00 day (and a 09:00-18:00 day); Saturday is a standard opening day, matching the event profile's Saturday preference. Sunday only 'sur demande'.",
+    "note": "Hours are the venue's own published hours on two pages (contact + salle-europe) and echoed in the discovery capture ('de 8 h 30 à 23 h, le dimanche sur demande'). Evening use is explicitly marketed — FAQ answer (captures/venues/espace-batignolles/espace-batignolles-faq.html): 'Oui : un cocktail ou un buffet en salle Europe, avec une musique d'ambiance, jusqu'à 23 h, du lundi au samedi.' max_booking_hours not published (null).",
+    "capture": "captures/venues/espace-batignolles/espace-batignolles-contact.html"
+  },
+  "latitude": 48.887481,
+  "longitude": 2.323689,
+  "geo": {
+    "method": "Source-provided coordinates: JSON-LD GeoCoordinates on the venue's own pages (salle-europe, home, lieu), tied to its JSON-LD PostalAddress ('18 rue La Condamine' / '75017' / 'Paris') — the same address verified from three captures. Independently corroborated by one OpenStreetMap Nominatim geocode of the verified address (2026-12-05, raw response saved): address-level house node at '18, Rue la Condamine, Quartier des Épinettes, Paris 17e Arrondissement' -> 48.8874928, 2.3237196 (~2.6 m from the source pair, computed; round-1 correction: the earlier '~4 m' note was off — the reviewer re-derived 2.6 m).",
+    "address_verified_from": "captures/venues/espace-batignolles/espace-batignolles-contact.html + captures/venues/espace-batignolles/espace-batignolles-salle-europe.html (JSON-LD PostalAddress + GeoCoordinates)",
+    "nominatim_result": "Successful address query: OSM type 'house', display_name '18, Rue la Condamine, Quartier des Épinettes, Paris 17e Arrondissement, Paris, Île-de-France, France métropolitaine, 75017, France'.",
+    "capture": "captures/venues/espace-batignolles/nominatim-18-rue-la-condamine-75017.json",
+    "source_capture": "captures/venues/espace-batignolles/espace-batignolles-salle-europe.html",
+    "failed_lookups": []
+  },
+  "photos": {
+    "operator_gallery": {
+      "source": "Venue's own site: /salles/europe page asset gallery (15 WebP images) + per-room Supabase images on /lieu (9 rooms) + og-image.jpg",
+      "count": 15,
+      "files": [
+        "europe-accueil-2-BKWmnGV-.webp", "europe-atelier-BlM5W5k4.webp", "europe-atelier-yoga-Ds_QId3M.webp", "europe-conference-2-Bi96mVDB.webp", "europe-conference-intervenante-a5i-hsn-.webp", "europe-conference-pupitre-5ZMLj_hv.webp", "europe-cour-cocktail-UdowZ9Gx.webp", "europe-cour-patio-BxHqlgcr.webp", "europe-table-ronde-BjO4SBcS.webp", "europe-vide-vue-entree-BWyGYo4R.webp", "europe-vide-vue-entree-C0p9T7-V.webp", "europe-vide-vue-entree-UDzle-H-.webp", "europe-vide-vue-estrade-BKA-eeif.webp", "europe-vue-alpha-Cect8QN8.webp", "europe-vue-scene-2-XKZo08Ix.webp"
+      ],
+      "url_pattern": "https://www.espace-batignolles.com/assets/<file> (WebP); per-room images at https://hudhooefmsjxorwumofn.supabase.co/storage/v1/render/image/public/salle-images/<room>/<id>.png for apollon, artemis, athena, gaia, homere, penelope, pythagore, socrate, ulysse (/lieu page); og:image https://www.espace-batignolles.com/og-image.jpg",
+      "rights": "Venue's own site; page footer '© 2026 Espace Batignolles'. No separate image-licence statement — research reference only, no redistribution rights recorded.",
+      "captures": ["captures/venues/espace-batignolles/espace-batignolles-salle-europe.html", "captures/venues/espace-batignolles/espace-batignolles-lieu.html"],
+      "note": "The /salles/europe gallery depicts the plenary room in its published configurations (conference, round-table, workshop, courtyard cocktail). Image content not visually verified (no vision tooling in this lane); URLs recorded verbatim from the captures."
+    },
+    "wikimedia": "Not used — the venue's own gallery depicts the bookable rooms; no Wikimedia image was required (rule: Wikimedia only where it depicts the room).",
+    "withheld": []
+  },
+  "food_drink_checks": {
+    "venue_catering": {
+      "status": "in_house_available",
+      "evidence": "FAQ answer: 'Oui. Petit déjeuner et pauses servis en salle, déjeuner au restaurant partenaire à quelques minutes à pied, buffet ou cocktail servis en salle Europe.' Discovery capture: 'En salle Europe, un buffet ou un cocktail peut être servi sur place, jusqu'à 170 personnes debout.' Price page: meals ordered on the quote, not in the room price.",
+      "captures": ["captures/venues/espace-batignolles/espace-batignolles-faq.html", "captures/discovery/espace-batignolles-100p.html", "captures/venues/espace-batignolles/espace-batignolles-prix.html"],
+      "quotes": ["Oui. Petit déjeuner et pauses servis en salle, déjeuner au restaurant partenaire à quelques minutes à pied, buffet ou cocktail servis en salle Europe.", "En salle Europe, un buffet ou un cocktail peut être servi sur place, jusqu'à 170 personnes debout"]
+    },
+    "delivery_allowed": {
+      "status": "unknown",
+      "note": "No captured page (price, FAQ, contact, salle-europe, lieu, home, discovery) states a delivery or outside-catering policy; the venue's model is in-house catering + partner restaurant.",
+      "question": "Are outside catering deliveries allowed (e.g. a self-arranged caterer for a community event), or is in-house/partner-restaurant catering exclusive?",
+      "captures": []
+    },
+    "alcohol_allowed": {
+      "status": "unknown_event_licence_question",
+      "note": "Event alcohol is a licence question. The venue's own F&B menu includes 'Vins et bières' (salle-europe page drinks block, paired with the menu line 'pour vos cocktails, sur demande'), and evening cocktails in Salle Europe are explicitly marketed — but no captured page states an event alcohol policy for a privately-organized event. Never recorded as yes without a captured statement.",
+      "question": "What is the event alcohol position for a private community event (service licence, who may serve, permitted hours, corkage for a self-arranged caterer)?",
+      "captures": ["captures/venues/espace-batignolles/espace-batignolles-salle-europe.html"],
+      "quotes": ["Vins et bières"]
+    }
+  },
+  "transit": [
+    {"station": "La Fourche", "lines": "Métro 13", "walk": "5 min à pied", "source": "Venue's own site (discovery capture footer + salle-europe page)", "capture": "captures/discovery/espace-batignolles-100p.html", "locator": "'Métro La Fourche &amp; Brochant (L13) à 5 min · Rome (L2) à 6 min · Pont Cardinet (L14 &amp; ligne L) à 5 min'; 'Métro La Fourche et Brochant (ligne 13) à 5 minutes à pied.'"},
+    {"station": "Brochant", "lines": "Métro 13", "walk": "5 min à pied", "source": "Venue's own site (discovery capture)", "capture": "captures/discovery/espace-batignolles-100p.html", "locator": "same sentences as above"},
+    {"station": "Rome", "lines": "Métro 2", "walk": "6 min", "source": "Venue's own site (discovery capture footer)", "capture": "captures/discovery/espace-batignolles-100p.html", "locator": "'Rome (L2) à 6 min' (same footer sentence)"},
+    {"station": "Pont Cardinet", "lines": "Métro 14 & ligne L", "walk": "5 min", "source": "Venue's own site (discovery capture footer)", "capture": "captures/discovery/espace-batignolles-100p.html", "locator": "'Pont Cardinet (L14 &amp; ligne L) à 5 min' (same footer sentence)"},
+    {"station": "Salle-europe page access line", "lines": "M° lignes 13, 14 & 2", "walk": null, "source": "Venue's own site (/salles/europe)", "capture": "captures/venues/espace-batignolles/espace-batignolles-salle-europe.html", "locator": "'M° lignes 13, 14 &amp; 2'"},
+    {"station": "PMR access", "lines": "PMR rooms: 'Ulysse, Pénélope, Homère, Alpha et une partie de la salle Europe'", "walk": null, "source": "Venue's own site (/salles/europe)", "capture": "captures/venues/espace-batignolles/espace-batignolles-salle-europe.html", "locator": "'Accessibilité Accès PMR : Ulysse, Pénélope, Homère, Alpha et une partie de la salle Europe'"}
+  ],
+  "source_url": "https://www.espace-batignolles.com/seminaire-paris/salle-seminaire-100-personnes",
+  "source_title": "Salle de séminaire 100 personnes Paris 17 — Espace Batignolles",
+  "accessed_on": "2026-12-05",
+  "candidate_source": {
+    "name": "Espace Batignolles",
+    "source_url": "https://www.espace-batignolles.com/seminaire-paris/salle-seminaire-100-personnes",
+    "accessed_on": "2026-12-05",
+    "capture": "captures/discovery/espace-batignolles-100p.html",
+    "capacity_public": "Official site: Salle Europe 150 theatre / 120 round-tables / 170 cocktail; 13 rooms from 8 to 150 people; up to 7 parallel workshop rooms (12-15 each)",
+    "fit_reason": "Dedicated seminar venue purpose-built for plenary + parallel workshop formats (talks then breakout groups) — matches the Decentralized AI Day programme shape; Mon-Sat 8:30-23:00 stated, Saturday reachable."
+  },
+  "sources": [
+    {"url": "https://www.espace-batignolles.com/seminaire-paris/salle-seminaire-100-personnes", "title": "Salle de séminaire 100 personnes — Espace Batignolles", "http_code": 200, "accessed_on": "2026-12-05", "capture": "captures/discovery/espace-batignolles-100p.html", "role": "candidate source: Salle Europe capacities (150/120/170/80), 13 salles 8-150, parallel-workshop table (145 max théâtre), Wi-Fi 200 connexions, captation/retransmission sur devis, hours (8h30-23h, dimanche sur demande), transit block, JSON-LD MeetingRoom 150, catering lines"},
+    {"url": "https://www.espace-batignolles.com/salles/europe", "title": "Salle Europe — Espace Batignolles", "http_code": 200, "accessed_on": "2026-12-05", "capture": "captures/venues/espace-batignolles/espace-batignolles-salle-europe.html", "role": "official Salle Europe page: full capacity sentence, 400 m², AV spec (3 VP, écran retour, captation scène/retransmission Teams-Zoom), 'Vins et bières' menu line, rate prose (600/3,750/4,200 EUR HT), PMR block, hours 'Lun – Sam, 8h30 – 23h', JSON-LD geo + PostalAddress, 15-image room gallery"},
+    {"url": "https://www.espace-batignolles.com/seminaire-paris/prix-salle-seminaire-paris", "title": "Prix des salles — Espace Batignolles", "http_code": 200, "accessed_on": "2026-12-05", "capture": "captures/venues/espace-batignolles/espace-batignolles-prix.html", "role": "official price page: full 12-room table (hour/half-day/day, HT, salle seule), meals-not-included rule, 'Chaque salle a de quoi projeter, le Wi-Fi par la fibre et un paperboard'"},
+    {"url": "https://www.espace-batignolles.com/contact", "title": "Contact — Espace Batignolles", "http_code": 200, "accessed_on": "2026-12-05", "capture": "captures/venues/espace-batignolles/espace-batignolles-contact.html", "role": "official contact page: address '18 rue La Condamine, 75017 Paris', phone 01 44 69 33 44, email contact@espace-batignolles.com, hours 'Lun – Sam, 8h30 – 23h', 'Devis détaillé sous 30 min'"},
+    {"url": "https://www.espace-batignolles.com/faq", "title": "FAQ — Espace Batignolles", "http_code": 200, "accessed_on": "2026-12-05", "capture": "captures/venues/espace-batignolles/espace-batignolles-faq.html", "role": "official FAQ: catering answer ('Oui. Petit déjeuner et pauses servis en salle...'), evening cocktail jusqu'à 23h du lundi au samedi, hybrid-event/streaming answers"},
+    {"url": "https://www.espace-batignolles.com/lieu", "title": "Le lieu — Espace Batignolles", "http_code": 200, "accessed_on": "2026-12-05", "capture": "captures/venues/espace-batignolles/espace-batignolles-lieu.html", "role": "venue overview: '13 salles, de 25 à 400 m²', Alpha mezzanine included with Europe, Arianne = Apollon+Athéna, per-room Supabase images"},
+    {"url": "https://www.espace-batignolles.com/", "title": "Espace Batignolles (homepage)", "http_code": 200, "accessed_on": "2026-12-05", "capture": "captures/venues/espace-batignolles/espace-batignolles-home.html", "role": "homepage: JSON-LD geo + address, footer '© 2026 Espace Batignolles', client logos"},
+    {"url": "https://nominatim.openstreetmap.org/search?q=18+rue+La+Condamine%2C+75017+Paris%2C+France&format=jsonv2&limit=3&addressdetails=1", "title": "Nominatim geocode response (JSON)", "http_code": 200, "accessed_on": "2026-12-05", "capture": "captures/venues/espace-batignolles/nominatim-18-rue-la-condamine-75017.json", "role": "coordinate corroboration: address-level house node"},
+    {"url": "https://www.ecb.europa.eu/stats/eurofxref/eurofxref-daily.xml", "title": "ECB euro reference rates (USD 1.0801, 2026-12-04)", "http_code": 200, "accessed_on": "2026-12-04", "capture": "captures/venues/_fx/ecb-eur-usd-daily.xml", "role": "EUR->USD conversion rate for the published-rate comparison (shared capture from earlier batches)"}
+  ],
+  "needs_human_verify": true,
+  "verification_questions": [
+    "Availability: is Salle Europe (+ the parallel workshop rooms it needs) free for a full-day Saturday booking in 2027, with setup access from ~08:30?",
+    "Cost/final quote: the published Salle Europe day rate is 4,200 EUR HT room-only (catering, VAT and any extra rooms à part). What is the written quote for a 09:00-17:00 day — plenary in Europe + ~4-6 workshop rooms + breakfast/pauses/lunch — and does it stay within the USD 5,000 soft budget after VAT and catering?",
+    "Room assignment: confirm the workshop-room set for 50-125 attendees (the combined workshop tables run to 145 théâtre max; Alpha mezzanine is included with Europe) and the theatre+workshop-table dispositions per room.",
+    "Booking terms: are free community-run events accepted on the published per-room rates, and is the 'devis sous 30 min' quote binding in writing?",
+    "Food/drink: is in-house/partner-restaurant catering exclusive, or are self-arranged catering deliveries allowed? What is the event alcohol position (licence, who may serve, permitted hours) — the venue's menu lists 'Vins et bières' for its own cocktail service?",
+    "Recording: confirm that self-run recording (not just the quoted crewed 'retransmission avec caméraman') is permitted in Salle Europe."
+  ],
+  "verification_question_kinds": ["availability", "final_quote", "room_assignment", "booking_terms", "booking_terms", "screen"],
+  "access_issues": [],
+  "notes": [
+    "This venue is the only one of the three batches whose operator publishes a full per-room price table — the cost evidence is a direct published rate, not a rate-derived estimate (cost_basis published_rate, cost_rate_unit day).",
+    "The candidate trail's 'up to 7 parallel workshop rooms (12-15 each)' is supported by the discovery capture ('jusqu'à sept salles d'ateliers travaillent en même temps' + the seven-room combined table row); individual per-room capacities are published in the price table's capacity column instead.",
+    "Discrepancy recorded, not resolved: venue-wide range '13 salles de 8 à 150 personnes' (site meta) vs '13 salles configurables 4 à 150 participants' (lieu page) — the smallest-room figure differs (8 vs 4); both are quoted as printed.",
+    "Quote convention: quotes are recorded as exact substrings of the cited capture; these pages split phrases across HTML elements and use entities, so a quote may span tags or carry entities ('600&nbsp;€', 'Métro La Fourche &amp; Brochant'); the rendered page text reads as the quote suggests. Every quoted string was verified present in the cited file on 2026-12-05.",
+    "capacity_public_stated records every capacity figure the captures carry, including both full tables (Salle Europe configurations + the 12-room price table + the parallel-workshop combined table) — per the hardened rule, nothing is left null against a capture that has numbers.",
+    "No git commands run; candidates.json and all other read-only files untouched; no other batch's capture directories touched."
+  ]
+}

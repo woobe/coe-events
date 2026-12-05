@@ -1,0 +1,295 @@
+{
+  "city": "paris-fr",
+  "phase": "run-a-discovery",
+  "task": "t_54a74426",
+  "generated_at": "2026-12-05",
+  "generated_by": "jnr-research",
+  "scope": "Venue CANDIDATES only. No scoring, no full venue records, no photos, no calendar, no communities. Capacity values are recorded only where publicly stated on a captured source page.",
+  "platform_note": "No active platform coverage in registry; standard web discovery used.",
+  "platform_helper_output": "venue_platform_instructions.py --city paris-fr returned: 'Bookable marketplace first-pass for paris-fr: No active platform coverage in registry; standard web discovery used.' (registry platforms Giggster/Space Cloud/Tagvenue cover new-york-ny-us, seoul-kr, boston-ma-us only).",
+  "event_context": "Decentralized AI Day profile: 50-125 attendees (50 preferred), Saturday preferred, 09:00-17:00/18:00, theatre setup plus workshop tables, soft USD 5,000 budget. Candidates are not scored or filtered against this profile in Run A discovery.",
+  "candidate_count": 24,
+  "seeds_and_gaps": {
+    "past_venues_json": "references/past_venues.json contains no paris-fr entries (checked 2026-12-05); no historical CoE venue seed exists for Paris.",
+    "trusted_venues_json": "references/trusted_venues.json contains no Paris entries (checked 2026-12-05); no trusted seed for Paris.",
+    "cities_json_hub_evidence": "paris-fr hub_evidence sources consulted: cryptomondaysparis.org (JS shell, no venue in static HTML), ethereum-france.com/evenements (association address 61 rue des Belles Feuilles 75016, not a bookable venue), necmergitur.xyz (parked-domain lander redirect, no content), parisaicommunity.tech (JS shell, no venue in static HTML), stationf.co/news/f-ai (captured: Station F F/ai AI program, published 2026-02-11, captures/discovery/stationf-f-ai-news.html)."
+  },
+  "excluded": [
+    {
+      "name": "Le 14 Avenue — Salle Galerie",
+      "reason": "Located in Marquette-lez-Lille (Lille, 59520), ~220 km from Paris — outside the 50 km metro radius. Surfaced by a Paris-oriented search; verified against its own site (Lille venue). Captures kept as evidence: captures/discovery/le14avenue-galerie.html, captures/discovery/le14avenue-home.html."
+    },
+    {
+      "name": "Bpifrance Le Hub",
+      "reason": "blog.lehub.bpifrance.fr failed DNS resolution (curl exit 6, code 000) on 2026-12-05; no capture obtainable; not carried as a candidate. Retry with a working DNS path in the deep-dive lane."
+    },
+    {
+      "name": "Île-de-France Mobilités hackathon-IA page (LLL 2024 evidence)",
+      "reason": "HTTP 403 on 2026-12-05; Liberté Living Lab hackathon track record instead supported by the Privateaser listing capture."
+    }
+  ],
+  "access_issues": [
+    "faq.stationf.co (Station F official booking FAQ): Cloudflare challenge, HTTP 403 on 2026-12-05; capture kept as evidence (captures/discovery/station-f-booking-faq.html). Station F facts taken from the Curty's booking-agent capture.",
+    "carmin.io Station F page: HTTP 403 on 2026-12-05; challenge shell retained as captures/discovery/station-f-carmin.html; no content captured.",
+    "snapevent.fr and similar Nuxt venue platforms: capacity tables are JS-rendered and absent from static captures; only static text values are recorded as capacity for those venues.",
+    "cryptomondaysparis.org and parisaicommunity.tech: client-rendered shells; no venue stated in static HTML. Community-lane sources, not venue candidates."
+  ],
+  "conflicts": [
+    {
+      "topic": "Hack The Block 2026 (Paris Blockchain Week hackathon, 11-12 April 2026) venue",
+      "detail": "YARD lists the venue as '99 Rue de Rivoli', Paris (captured: captures/discovery/hack-the-block-yard.html, JSON-LD Place name). A search-engine crawl of the organizer XRPL Commons hackathon page states 'La Faïencerie, Rue de Paradis 18, 75010, Paris', but that venue text is NOT present in the static capture (captures/discovery/hack-the-block-xrpl-commons.html). Unresolved; both venues kept visible. Verify before any deep-dive relies on the hackathon link.",
+      "recorded": "2026-12-05"
+    }
+  ],
+  "platform_channels_consulted": "Discovery channels used (French venue platforms found by web search, distinct from the registry): Privateaser, Morning, ABC Salles, Snapevent, Loc-Hall, Salles Pariisiennes, Choose and Work, Carmin (403), Kactus (search only), Whereez (search only), UbiDesk (search only), Deskeo (search only), Spacebase (search only), Auditoriums Paris (search only), EventZR (search only), aleou (search only), Zipcube (search only).",
+  "method_notes": [
+    "Platform-first step ran exactly as instructed: venue_platform_instructions.py for paris-fr returned no active platforms; the exact note 'No active platform coverage in registry; standard web discovery used.' is recorded in platform_note.",
+    "All captures saved under research/paris/2027/captures/discovery/ (HTML unless noted); _fetch.sh and _fetch.log record every fetch with HTTP code, effective URL and size, dated 2026-12-05.",
+    "Facts recorded only when present in a captured file; search-engine snippet values that could not be located in a capture are explicitly marked 'snippet-only, unverified' and never used as capacity_public.",
+    "JS-rendered platform pages (Snapevent, Choose and Work original) were re-fetched with a Googlebot UA where SSR content existed; remaining gaps are declared, not filled.",
+    "Breadth-over-depth: 24 candidates across coworking/tech hubs, universities, cultural venues, studios/galleries, makerspaces, historic venues, event-space providers, a hotel and community venues. Count is a discovery judgment, not a target.",
+    "No Paris entries existed in past_venues.json or trusted_venues.json, so the 'known historical venues' seed lane produced nothing; historical character was instead covered by verified historic buildings (La Faïencerie, La Sorbonne, Philanthro-Lab, Galerie 24B, CENTQUATRE, La Gaîté Lyrique)."
+  ],
+  "candidates": [
+    {
+      "name": "Station F",
+      "category": "coworking_tech_hub",
+      "location": "Paris 13e (campus, Bibliothèques François-Mitterrand quarter)",
+      "source_url": "https://www.curtys.com/location-de-salle-paris/station-f/",
+      "accessed_on": "2026-12-05",
+      "capture": "captures/discovery/station-f-curty.html",
+      "capacity_public": "Master Stage 352 places; campus cocktail up to 900 / dinner 500 / conference 900 (Curty's booking-agent listing)",
+      "fit_reason": "World's largest startup campus with privatizable event rooms (Master Stage, La Felicità mezzanines); hosts the F/ai AI program (announced 2026-02-11, captured separately) — strongest AI/startup ecosystem signal in Paris. Official booking FAQ is Cloudflare-blocked; booking path via agents (Curty's) needs verification."
+    },
+    {
+      "name": "Liberté Living Lab (LLL)",
+      "category": "coworking_tech_hub",
+      "location": "Paris 2e, rue d'Alexandrie (Sentier quarter), 75002",
+      "source_url": "https://privateaser.com/lieu/49317-liberte-living-lab",
+      "accessed_on": "2026-12-05",
+      "capture": "captures/discovery/liberte-living-lab-privateaser.html",
+      "capacity_public": "Up to 200 people across all spaces (Privateaser listing); 2,000 m² total",
+      "fit_reason": "Non-profit innovation third-place / living-lab that explicitly rents for hackathons, conferences and round tables; impact-tech ecosystem in central Paris. Official site liberte.paris captured (JS-heavy)."
+    },
+    {
+      "name": "Impact Café and Coworking (Serve the City Paris)",
+      "category": "coworking_tech_hub",
+      "location": "Paris 3e, 67 rue Beaubourg (next to Centre Pompidou), 75003",
+      "source_url": "https://www.servethecity.paris/2025/02/01/impact-cafe-and-coworking/",
+      "accessed_on": "2026-12-05",
+      "capture": "captures/discovery/impact-cafe-coworking-stc.html",
+      "capacity_public": null,
+      "fit_reason": "Community-run impact café + coworking with meeting space, opened February 2025; over 200 m² stated, capacity not published."
+    },
+    {
+      "name": "Le Comptoir Avalon",
+      "category": "community_venue",
+      "location": "Paris 19e, 202 avenue Jean Jaurès",
+      "source_url": "https://allevents.in/paris/afterwork-web3-02-paris-onchain/100002005534317130",
+      "accessed_on": "2026-12-05",
+      "capture": "captures/discovery/afterwork-web3-avalon-allevents.html",
+      "capacity_public": null,
+      "fit_reason": "Recurring web3 afterwork venue (Paris Onchain x Avalon series, event listed December 2026) — established web3 networking spot in the 19e; capacity not published on the captured listing."
+    },
+    {
+      "name": "Université Paris Dauphine - PSL",
+      "category": "university",
+      "location": "Paris 16e",
+      "source_url": "https://dauphine.psl.eu/entreprise/location-espaces/salles-reunion-paris-16",
+      "accessed_on": "2026-12-05",
+      "capture": "captures/discovery/dauphine-location-espaces.html",
+      "capacity_public": "Official rental page: Amphithéâtre Edgar Faure 750 places (658 m²); Salle Raymond Aron 217 places (372 m²); Salle 7 250 standing (180 m²); Hall 2 200 standing; Espace 7 100 standing; Espace 2 100 standing; Espace One 80 standing; Salle A709 73; classrooms 24-60",
+      "fit_reason": "University space-rental program for conferences, receptions and workshops with hybrid AV equipment (cameras, mics, screens); several rooms land in the 50-125 target band."
+    },
+    {
+      "name": "Sorbonne Université",
+      "category": "university",
+      "location": "Paris 6e, 21 rue de l'École de Médecine, 75006",
+      "source_url": "https://www.sorbonne-universite.fr/universite/location-despaces",
+      "accessed_on": "2026-12-05",
+      "capture": "captures/discovery/sorbonne-universite-location.html",
+      "capacity_public": null,
+      "fit_reason": "University space-rental office; Théâtre Molière Sorbonne named as a rentable cultural venue — capacity not stated in the static capture, needs deep-dive."
+    },
+    {
+      "name": "La Sorbonne (historic) - La Chancellerie des Universités de Paris",
+      "category": "historic_venue",
+      "location": "Paris 5e, 47 rue des Écoles, 75007 cedex 05",
+      "source_url": "https://www.sorbonne.fr/la-sorbonne/location-espaces/",
+      "accessed_on": "2026-12-05",
+      "capture": "captures/discovery/sorbonne-location-espaces.html",
+      "capacity_public": null,
+      "fit_reason": "Historic Grand Amphithéâtre — site of the first UN conference solemn session (19 November 1946, stated on the page) — plus Salle des Commissions and Salle des Autorités; prestige historic venue, capacities not stated in the static capture."
+    },
+    {
+      "name": "EPITA - School of Engineering and Computer Science",
+      "category": "university",
+      "location": "Le Kremlin-Bicêtre (94270), 14-16 rue Voltaire — within the 50 km metro radius",
+      "source_url": "https://gdg.community.dev/events/details/google-gdg-on-campus-epita-paris-france-presents-hackathon-build-ai-on-kaspa/cohost-gdg-on-campus-epita-paris-france/",
+      "accessed_on": "2026-12-05",
+      "capture": "captures/discovery/epita-kaspa-hackathon-gdg.html",
+      "capacity_public": "Event listing total_capacity 200 (GDG community event page); rooms KB401 + hacking rooms 1-4 named",
+      "fit_reason": "Engineering school actively hosting AI/blockchain hackathons (GDG on Campus 'Build AI on Kaspa', 28 November 2026) — proven tech-community host infrastructure."
+    },
+    {
+      "name": "Tour Initiale (Esplanade de la Défense)",
+      "category": "corporate_venue",
+      "location": "Esplanade de la Défense, Paris la Défense Cedex — within the 50 km metro radius",
+      "source_url": "https://finaxys.com/2026/09/hackathon-ia-by-finaxys/",
+      "accessed_on": "2026-12-05",
+      "capture": "captures/discovery/tour-initiale-finaxys.html",
+      "capacity_public": null,
+      "fit_reason": "Corporate tower used for the 24-hour Finaxys 'BUILD WHAT'S NEXT' AI/finance hackathon (23-24 October 2026, event capped at 40 students); venue capacity not published on the captured page."
+    },
+    {
+      "name": "CENTQUATRE-PARIS (Le 104)",
+      "category": "cultural_venue",
+      "location": "Paris 19e, 5 rue Curial, 75019",
+      "source_url": "https://104.fr/location-d-espaces",
+      "accessed_on": "2026-12-05",
+      "capture": "captures/discovery/centquatre-104-location.html",
+      "capacity_public": "Official page: Nef 1,026 m² (assis 1,000 / debout 1,780); Jardin 420 m² (assis 250); Salle 400 (assis 395 / debout 740); Salle 200 300 m² (assis 190 / debout 580); Écuries (assis 180 + 80 per travée); over 6,000 m² modulable",
+      "fit_reason": "Former municipal pompes-funèbres hall turned 6,000 m² artistic venue of the City of Paris; Salle 200 (theatre 190) fits the 50-125 target with headroom; 104factory incubator and artist ecosystem on site."
+    },
+    {
+      "name": "La Gaîté Lyrique",
+      "category": "cultural_venue",
+      "location": "Paris 3e (Arts et Métiers / Réaumur-Sébastopol)",
+      "source_url": "https://www.gaite-lyrique.net/privatisation/",
+      "accessed_on": "2026-12-05",
+      "capture": "captures/discovery/gaite-lyrique-privatisation.html",
+      "capacity_public": "Official page: 2,000 m² total privatizable, historic theatre façade; capacity figures not on the official page. Salles Pariisiennes listing: main spaces cocktail 200-900 / conference up to 600; annexes and auditoriums for groups of 100-150 (captured: captures/discovery/gaite-lyrique-sallesparisiennes.html)",
+      "fit_reason": "Historic theatre converted into a City of Paris creative venue (Arty Farty, ARTE France, makesense, SINGA, Actes Sud) for cocktails, conferences and club nights; 100-150 annex rooms match the target band."
+    },
+    {
+      "name": "Fondation Cartier pour l'art contemporain",
+      "category": "studio_gallery",
+      "location": "Paris 1er, 2 place du Palais-Royal, 75001",
+      "source_url": "https://www.fondationcartier.com/pages/privatisations",
+      "accessed_on": "2026-12-05",
+      "capture": "captures/discovery/fondation-cartier-privatisations.html",
+      "capacity_public": "Official page: modular auditorium 106 places assises (+4 PMR) in conference configuration; reception spaces 200-300 pers (200 m²) and 200-250 pers (250 m² hall)",
+      "fit_reason": "Contemporary-art foundation with a 106-seat modular auditorium — CONSTRAINT RECORDED: private events run Monday evenings, Tuesdays and Thursdays only (official page); no Saturday slot, so it fails the Saturday-preferred pattern unless dates shift."
+    },
+    {
+      "name": "Galerie Art : Concept",
+      "category": "studio_gallery",
+      "location": "Paris 3e, Marais — private passage off rue Rambuteau, near Centre Pompidou",
+      "source_url": "https://www.snapevent.fr/location-de-salle/paris/galerie-art-concept-3789",
+      "accessed_on": "2026-12-05",
+      "capture": "captures/discovery/galerie-art-concept-snapevent.html",
+      "capacity_public": null,
+      "fit_reason": "150 m² two-level Marais gallery (Olivier Dwek design) with wifi, built for press and professional events. NOTE: the platform's capacity table is JS-rendered and absent from the static capture (a search-engine crawl showed 'cocktail 100 personnes' — snippet-only, unverified; deep-dive must confirm)."
+    },
+    {
+      "name": "Galerie d'art Artivistast",
+      "category": "studio_gallery",
+      "location": "Paris 9e",
+      "source_url": "https://www.snapevent.fr/location-de-salle/paris/galerie-art-artivistast-4100",
+      "accessed_on": "2026-12-05",
+      "capture": "captures/discovery/artivistast-snapevent.html",
+      "capacity_public": "Up to 100 people (static listing text: 'Le lieu peut accueillir jusqu'à 100 personnes'); 70 m² interior",
+      "fit_reason": "Artist-run hybrid gallery in a converted former pharmacy (9e), founded by a former deputy; hosts seminars, conferences and creative workshops; 100-person stated ceiling matches the target band."
+    },
+    {
+      "name": "Galerie 24B",
+      "category": "studio_gallery",
+      "location": "Paris 1er, 24 bis rue Saint-Roch, 75001 (near Opéra / Comédie-Française)",
+      "source_url": "https://www.abcsalles.com/lieu/loft-24b",
+      "accessed_on": "2026-12-05",
+      "capture": "captures/discovery/galerie-24b-abcsalles.html",
+      "capacity_public": "ABC Salles listing: 260 m², up to 100 people (standing/cocktail 100; conference/classroom 45); from 1,500 € HT daytime",
+      "fit_reason": "17th-century monument showroom with 5 rooms near the Opéra; stone-and-beam historic character, referenced by fashion/event agencies; 100-person stated ceiling fits the target band."
+    },
+    {
+      "name": "La Faïencerie",
+      "category": "historic_venue",
+      "location": "Paris 10e, 18 rue de Paradis, 75010 (Faubourg Saint-Denis, near Gare de l'Est)",
+      "source_url": "https://lesitedelevenementiel.com/privatisation-location-la-faiencerie-paris-10e",
+      "accessed_on": "2026-12-05",
+      "capture": "captures/discovery/faiencerie-lesitedelevenementiel.html",
+      "capacity_public": "Listings: auditorium 150 people ('capacité de 150 personnes', verrière d'époque); cocktail up to 400; 8 sub-rooms from 6 to 40 places; 620-800 m² depending on source; classified historic building (Monument historique per Snapevent listing)",
+      "fit_reason": "Historic building with layered lives — former Choisy-le-Roi faience exhibition space, then the Manoir de Paris set, now home of Albert School (business/data school) — with a 150-seat amphitheatre under a period glass roof; 150-seat auditorium is the single best size match in this sweep. Hackathon linkage UNVERIFIED: a search-engine crawl of the XRPL Commons page shows it as the 2026 Paris Blockchain Week hackathon venue, but that text is absent from the static capture and YARD lists 99 Rue de Rivoli instead (see conflicts)."
+    },
+    {
+      "name": "Espace Batignolles",
+      "category": "event_space_provider",
+      "location": "Paris 17e, 18-19 rue de la Condamine, 75017 (La Fourche / Brochant / Pont Cardinet)",
+      "source_url": "https://www.espace-batignolles.com/seminaire-paris/salle-seminaire-100-personnes",
+      "accessed_on": "2026-12-05",
+      "capture": "captures/discovery/espace-batignolles-100p.html",
+      "capacity_public": "Official site: Salle Europe 150 theatre / 120 round-tables / 170 cocktail; 13 rooms from 8 to 150 people; up to 7 parallel workshop rooms (12-15 each)",
+      "fit_reason": "Dedicated seminar venue purpose-built for plenary + parallel workshop formats (talks then breakout groups) — matches the Decentralized AI Day programme shape; Mon-Sat 8:30-23:00 stated, Saturday reachable."
+    },
+    {
+      "name": "Morning Laffitte",
+      "category": "coworking_tech_hub",
+      "location": "Paris 9e, 34 rue Laffitte, 75009",
+      "source_url": "https://www.morning.fr/en/evenementiel/laffitte",
+      "accessed_on": "2026-12-05",
+      "capture": "captures/discovery/morning-laffitte.html",
+      "capacity_public": "Official site: auditorium 110 people; Grand Salon 200 m² (100 max); rooftop garden 90 max; La Brasilia 35 max; meeting rooms from 75 €/person; up to 140 attendees stated",
+      "fit_reason": "Glass-and-greenery coworking/events building mid-Paris with a 110-seat auditorium, modular salon, podcast studio and rooftop — central location, modular reconfiguration for talks + workshops."
+    },
+    {
+      "name": "Philanthro-Lab (Hôtel de la Bucherie)",
+      "category": "historic_venue",
+      "location": "Paris 5e, 15 rue de la Bûcherie, 75005 (near Notre-Dame / Île Saint-Louis)",
+      "source_url": "https://loc-hall.fr/en/lieux/le-philanthro-lab",
+      "accessed_on": "2026-12-05",
+      "capture": "captures/discovery/philanthro-lab-lochall.html",
+      "capacity_public": "Loc-Hall listing: up to 200 guests; JSON-LD 'Conference capacity' 150; Salle des Colonnes ~300 m² modular; Rotunda with 16 m ceiling (former 17th-century medical school amphitheatre)",
+      "fit_reason": "Former Ambroise Paré medical school turned philanthropy hub on the Seine — historic rotunda + modular rooms; 150 conference capacity stated; public-interest framing fits community-event tone."
+    },
+    {
+      "name": "Hôtel Bowmann",
+      "category": "hotel",
+      "location": "Paris 8e (near Champs-Élysées), 75008",
+      "source_url": "https://www.abcsalles.com/lieu/hotel-bowmann",
+      "accessed_on": "2026-12-05",
+      "capture": "captures/discovery/hotel-bowmann-abcsalles.html",
+      "capacity_public": "ABC Salles listing: 4 spaces, 400 m², 100 pers stated; Restaurant 99 Haussmann standing 100 / seated 60; Salon Bowmann 25; from 1,400 € HT empty-room",
+      "fit_reason": "Haussmannian 5-star boutique hotel (48 rooms) with bookable salon/restaurant/garden event spaces; hotel route means alcohol and catering are licence questions, never assumed yes."
+    },
+    {
+      "name": "Choose and Work — conference room Paris 15",
+      "category": "event_space_provider",
+      "location": "Paris 15e (75015), SSR listing",
+      "source_url": "https://www.chooseandwork.fr/space/czw-p1398-conferencede45a100pers-salledeconference-paris",
+      "accessed_on": "2026-12-05",
+      "capture": "captures/discovery/chooseandwork-15-conference-gbot.html",
+      "capacity_public": "SSR listing: up to 100 people conference / 60 seminar, 99 m²; openable with two adjacent rooms to 200 m²; video projection + wireless mics included; accessible; day price stated in a search-engine crawl (550 €) — snippet-only, unverified",
+      "fit_reason": "Bright 15e conference room opening onto a 7,000 m² garden, with catering and simple accommodation on site; mid-band 100-person conference capacity. Captured via Googlebot UA after the normal UA returned a JS shell."
+    },
+    {
+      "name": "Venue at 99 Rue de Rivoli (YARD listing)",
+      "category": "event_space_provider",
+      "location": "Paris 1er, 99 rue de Rivoli",
+      "source_url": "https://www.yard.global/event/hack-the-block-2026/",
+      "accessed_on": "2026-12-05",
+      "capture": "captures/discovery/hack-the-block-yard.html",
+      "capacity_public": null,
+      "fit_reason": "YARD platform lists this address as the Hack The Block 2026 (Paris Blockchain Week hackathon) venue; venue NAME unresolved (listing carries the address only) and it CONFLICTS with the organizer-side La Faïencerie listing (see conflicts). Kept visible for verification, not recommended for deep-dive until resolved."
+    },
+    {
+      "name": "Villette Makerz",
+      "category": "makerspace",
+      "location": "Paris 19e, Folie L5, Parc de la Villette, 211 avenue Jean Jaurès, 75019",
+      "source_url": "https://villettemakerz.com/",
+      "accessed_on": "2026-12-05",
+      "capture": "captures/discovery/villette-makerz.html",
+      "capacity_public": "Official site: 600 m² of modulable rooms, fablab and terraces; 8 to 130 people; in-house catering; seminars/hackathons/creative workshops on the event menu",
+      "fit_reason": "Fablab + event venue in the Folie des Merveilles by the canal: maker culture, hackathons explicitly on its event menu, 8-130 band brackets the 50-125 target; weekend opening hours stated (14:30-18:30) — Saturday fit needs verification."
+    },
+    {
+      "name": "WoMa — Fabrique de Quartier (Le 15 bis + FabLab M19)",
+      "category": "makerspace",
+      "location": "Paris 19e: 15 bis rue Léon Giraud + 134 rue d'Aubervilliers, 75019",
+      "source_url": "https://woma.fr/",
+      "accessed_on": "2026-12-05",
+      "capture": "captures/discovery/woma.html",
+      "capacity_public": null,
+      "fit_reason": "Neighbourhood makerspace/hackerspace association (laser, 3D printing, wood) with privatizable spaces and a recurring meetup/apéro calendar — community-matching atmosphere; capacity not published."
+    }
+  ]
+}

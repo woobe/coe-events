@@ -1,0 +1,245 @@
+{
+  "record": "run-a-venue-deep-dive/1",
+  "city": "paris-fr",
+  "task": "t_b472be42",
+  "generated_at": "2026-12-05",
+  "generated_by": "jnr-content",
+  "slug_rule_note": "slug = venue name lowercased, non-alphanumerics to hyphens: 'Villette Makerz' -> 'villette-makerz'. Batch-1 records (t_1ad93d62) established this interpretation; this record follows it.",
+  "event_context": "Decentralized AI Day profile (from candidates.json): 50-125 attendees (50 preferred), Saturday preferred, 09:00-17:00/18:00, theatre setup plus workshop tables, soft USD 5,000 budget. No scoring in this lane.",
+  "slug": "villette-makerz",
+  "name": "Villette Makerz",
+  "city_slug": "paris-fr",
+  "category": "makerspace",
+  "venue_status": "open",
+  "venue_status_note": "Operating fablab + event venue in the Folie des Merveilles (Folie L5), Parc de la Villette: event pages live with quote route ('Devis personnalisé sous 24h'), current weekend atelier agenda (December 2026 entries on the home page), published rate card and catering menu. Operator entity 'Makerz SAS' (contact page footer). No closure signal on any captured page.",
+  "address": "Folie L5 – Parc de la Villette, 211 avenue Jean Jaurès, 75019 Paris",
+  "address_verified_from": [
+    "captures/venues/villette-makerz/villette-makerz-contact.html ('Nous trouver' block: 'Folie L5 – Parc de la Villette' + '211 avenue Jean Jaurès' + '75019 Paris')",
+    "captures/venues/villette-makerz/villette-makerz-location-de-salle.html (FAQ answer: 'Folie L5, Gal. de la Villette, 75019 Paris.')",
+    "captures/venues/villette-makerz/vm-catalogue-privatisation.pdf ('211 Avenue Jean Jaurès, Parc de la Villette' + '75019, Paris' — pypdf text extraction; header 'FOLIE L5 PARC DE LA VILLETTE')",
+    "captures/discovery/villette-makerz.html (home footer: 'Folie L5, La Villette' — the full footer line is tag-split: 'Laboratoire collaboratif de conception' + 'et de fabrication — Folie L5, La Villette')"
+  ],
+  "capacity_comfortable": 100,
+  "capacity_basis": "seated (location-page FAQ recommends 80-100 seated 'selon la formule'; the seminar-page capacity table gives La Rotonde 90 conférence / 50 tables rondes)",
+  "capacity_note": "The venue's own pages give inconsistent ceilings — recorded, not resolved: cocktail/full-privatisation figures appear as both 130 (home page 'De 8 à 130 personnes'; seminar-page FAQ 'jusqu’à 130 personnes en cocktail'; 2022 catalogue 'La Rotonde ... 130') and 150 (location page 'De 8 à 150 personnes' + stats '8–150' + FAQ 'Jusqu&rsquo;à 150 personnes en privatisation totale, en configuration cocktail'; seminar-page table (Grande salle – Rotonde row: 150 cocktail)). Seated guidance: 'nous recommandons 80 à 100 personnes selon la formule' (location FAQ); traiteur brochure: '150 personnes debout' / '70 personnes assises' and 'De 8 à 100 personnes'. Room count also varies: '5 salles' + 'modulables' (location stats cells) vs '4 salles' (seminar-page JSON-LD + 2022 catalogue 'La Folie L5 dispose de 4 espaces privatisables et modulables') vs 'Trois salles modulables, deux terrasses' (seminar-page body). The 50-125 target band sits inside the published range (cocktail 130-150; seated 80-100; La Rotonde conférence 90); room assignment + the 130-vs-150 discrepancy are verification questions.",
+  "capacity_public_stated": [
+    {"space": "Home page (candidate source + live re-fetch)", "capacity": "600 m² entre salles modulables, fablab et terrasses. De 8 à 130 personnes, avec notre cuisine maison préparée sur place.", "capture": "captures/discovery/villette-makerz.html", "locator": "'Privatiser le lieu' block, literal sentence"},
+    {"space": "Location page headline + stats", "capacity": "De 8 à 150 personnes; 400 m² privatisable dont 150 m2 de terrasse; 5 salles modulables; 2 terrasses vue canal; 8–150 personnes", "capture": "captures/venues/villette-makerz/villette-makerz-location-de-salle.html", "locator": "intro sentence 'Privatisez notre tiers-lieu et son fablab pour vos séminaires, team buildings, anniversaires et événements privés.' + 'De 8 à 150 personnes.' + stats block cell pairs (each cell verbatim): '400 m²' + 'privatisable dont 150 m2 de terrasse'; '5 salles' + 'modulables'; '2 terrasses' + 'vue canal'; '8–150' + 'personnes'"},
+    {"space": "Location-page FAQ (maximum capacity)", "capacity": "Jusqu&rsquo;à 150 personnes en privatisation totale, en configuration cocktail. Pour un événement assis (déjeuner, séminaire), nous recommandons 80 à 100 personnes selon la formule.", "capture": "captures/venues/villette-makerz/villette-makerz-location-de-salle.html", "locator": "FAQ question 'Quelle est la capacité maximale de Villette Makerz ?' — answer literal (raw file carries &rsquo;; second sentence verbatim)"},
+    {"space": "Seminar-page capacity table (current website)", "capacity": "Grande salle – Rotonde 170 m²: cocktail 150 / tables rondes 50 / conférence 90 / table U 40; Le Cinéma 52 m²: 50 / 30 / 40 / 20; La Terrasse 33 & 100 m²: cocktail 100; Salle Boutique 27 m²: 20 / 10 / 15 / 10; Privatisation totale (tout le lieu hors résidence) 600 m²: tables rondes 110 / conférence 90 / table U 55", "capture": "captures/venues/villette-makerz/villette-makerz-seminaire.html", "locator": "table headed 'Capacités des salles en location — de 8 à 150 personnes'; column header cells 'Espace' 'Surface' 'Cocktail' 'Tables rondes' 'Conférence' 'Table U' (each a separate span; row cells are span-split in the raw HTML, e.g. 'Grande salle &#8211; Rotonde</span>...170 m²</span>...150</span>')"},
+    {"space": "Seminar-page FAQ (configuration guidance)", "capacity": "De 8 à 130 personnes selon la configuration. ... La Rotonde, notre espace principal de 170 m² avec 7 mètres sous plafond, accueille jusqu’à 130 personnes en cocktail, 90 en conférence ou 50 en tables rondes.", "capture": "captures/venues/villette-makerz/villette-makerz-seminaire.html", "locator": "FAQ question 'Combien de personnes peut accueillir Villette Makerz pour un séminaire ou un team building ?' — both fragments verbatim (CONFLICTS with the 150 figure in the table on the same page; both recorded)"},
+    {"space": "Seminar-page JSON-LD description + image caption", "capacity": "Privatisez 400 m² au Parc de la Villette pour vos séminaires et team buildings. 4 salles, 2 terrasses, fablab, traiteur maison. 8 à 130 personnes. / image caption 'Location salle théâtre 90 personnes'", "capture": "captures/venues/villette-makerz/villette-makerz-seminaire.html", "locator": "embedded schema blob: 'description':'Privatisez 400 m² au Parc de la Villette pour vos séminaires et team buildings. 4 salles, 2 terrasses, fablab, traiteur maison. 8 à 130 personnes.'; Rotonde image alt/caption 'Location salle théâtre 90 personnes'"},
+    {"space": "2022 operator catalogue PDF — fiche technique des salles (pypdf text extraction)", "capacity": "Ensemble (tout le lieu sauf la résidence) 600 m²: tables rondes 110 / conférence 90 / table U 55; La Rotonde 170 m² (7 m): cocktail 130 / 50 / 90 / 40; Le Cinéma 52 m² (3 m): 50 / 40 / 20 / 30; La Terrasse 33 m²: cocktail 30 / 20 / 20 / 20; Salle Boutique 27 m² (3 m): 20 / 10 / 15 / 10", "capture": "captures/venues/villette-makerz/vm-catalogue-privatisation.pdf", "locator": "the 'FICHE TECHNIQUE' + 'DES SALLES' headings; columns 'Location' 'Superficie' 'Capacité (personnes)' with sub-headings 'HSP*' 'Cocktail' 'Tables rondes' 'Conférence' 'Table en U' (each verbatim; 'm²' extracts as 'm 2'). PDF dated '20-09-2022' (pypdf form). CONFLICTS with the current website table: Cinéma round-tables/conférence columns (40/20 in PDF vs 30/40 on site) and Terrasse cocktail (30 in PDF vs 100 on site); Rotonde cocktail 130 agrees with the site FAQ but not the site table (150)."},
+    {"space": "Traiteur brochure PDF (current) — pypdf text extraction", "capacity": "De 8 à 100 personnes.; CAPACITÉ DE LA SALLE : 150 personnes debout (Buffet debout & cocktail) / 70 personnes assises (Buffet assis & déjeuner)", "capture": "captures/venues/villette-makerz/vm-carte-traiteur.pdf", "locator": "p.06: 'Privatisez notre tiers-lieu de 600m² entre intérieur, fablab' + 'De 8 à 100 personnes.'; p.05 lines: 'CAPACITÉ DE LA SALLE :' + '150 personnes debout' + 'Buffet debout & cocktail' + '70 personnes assises' + 'Buffet assis & déjeuner' (each verbatim)"},
+    {"space": "2022 catalogue PDF — room count", "capacity": "La Folie L5 dispose de 4 espaces privatisables et modulables", "capture": "captures/venues/villette-makerz/vm-catalogue-privatisation.pdf", "locator": "space-description column (pypdf text extraction); conflicts with '5 salles' + 'modulables' (location stats) and 'Trois salles modulables, deux terrasses' (seminar-page body)"}
+  ],
+  "screen_status": "confirmed",
+  "wifi_status": "confirmed",
+  "catering_policy": "in_house_available",
+  "recording_suitability": "likely_good",
+  "technical_facts": {
+    "screen": {
+      "status": "confirmed",
+      "evidence": "Location page 'Inclus dans toutes les locations' list: '• Vidéoprojecteur HD + écran' (plus '• Sonorisation et micros sans fil'). The 2022 catalogue lists 'MICRO, PUPITRE, PROJ' among conference keys and 'PAPERBOARDS, PROJ, POST-IT' in the workshop kit.",
+      "captures": ["captures/venues/villette-makerz/villette-makerz-location-de-salle.html", "captures/venues/villette-makerz/vm-catalogue-privatisation.pdf"],
+      "note": "Projection + screen included in ALL rentals (venue-wide statement); per-room AV for the event's own rooms is covered by the published capacity table's configuration mix (théâtre/cocktail). Rotonde image caption 'Location salle théâtre 90 personnes' confirms a théâtre configuration exists."
+    },
+    "wifi": {
+      "status": "confirmed",
+      "evidence": "Location page 'Inclus dans toutes les locations' list: '• Wifi très haut débit'.",
+      "captures": ["captures/venues/villette-makerz/villette-makerz-location-de-salle.html"],
+      "note": "No Wi-Fi capacity figure is published; 50-125-attendee capacity is a verification question."
+    },
+    "recording": {
+      "status": "likely_good",
+      "evidence": "Location page 'Prestations sur demande': '• Captation audio & vidéo'. Seminar-page conference format: 'Privatisation jusqu’à 150 invités. Captation, scénographie, accueil presse.' 2022 catalogue: teaser-to-capture production 'prestation clé en main réalisée en interne' (PDF text extraction).",
+      "captures": ["captures/venues/villette-makerz/villette-makerz-location-de-salle.html", "captures/venues/villette-makerz/villette-makerz-seminaire.html", "captures/venues/villette-makerz/vm-catalogue-privatisation.pdf"],
+      "note": "In-house audio/video capture is an on-request service; no room-level recording statement — folded into the AV/booking question."
+    },
+    "catering": {
+      "status": "in_house_available",
+      "evidence": "Home page: 'Traiteur maison' + 'Buffets, cocktails et goûters préparés sur place par notre cheffe résidente.' Location page: 'Jeanne, notre cheffe résidente, cuisine sur place pour vos événements. Buffets, plats à partager, cocktails dînatoires, petits-déjeuners et goûters' (continues: 'des produits frais de saison, majoritairement bio et issus de circuits courts'). Seminar page: 'Pas de plateaux livrés ni de prestataire à coordonner. Jeanne, notre cheffe résidente, cuisine dans nos murs' with the published per-person price list (breakfast 6-8 €, buffet 23-32 €, seated menu from 45 €, pause 6-16 €, cocktail dînatoire 23-45 €, hot drinks 3,50 € — HT). Traiteur brochure PDF (Jeanne Lepoutre, 'Responsable évènementiel & traiteur') carries the same menu with per-formule prices (debout à partir de 23 € / personne; assis froid 27 €; assis chaud 32 €; menu sur-mesure 45 €; goûters 6/10/16 €; cocktails 23/35/45 €; boissons 20 €/litre + 16 €/litre; alcool: vin 24-27 €/bouteille, Klosterbräu 6 €/50 cl).",
+      "captures": ["captures/discovery/villette-makerz.html", "captures/venues/villette-makerz/villette-makerz-location-de-salle.html", "captures/venues/villette-makerz/villette-makerz-seminaire.html", "captures/venues/villette-makerz/vm-carte-traiteur.pdf"],
+      "note": "In-house kitchen (cheffe résidente Jeanne Lepoutre per the brochure) covers the 50-125 band; own-caterer route published alongside (see delivery_allowed)."
+    }
+  },
+  "estimated_cost_usd": 1620.15,
+  "cost_basis": "published_rate",
+  "cost_local_amount": 1500.0,
+  "cost_local_currency": "EUR",
+  "hourly_rate_usd": null,
+  "estimated_hours": null,
+  "rate_estimate_note": "Rate-derived estimate: traiteur brochure p.05 'LOCATION À LA JOURNÉE :' + '10 heures' + '1 500 €' (10-hour day covers a 09:00-17:00 event day plus setup; the page does not name which room the rate buys and prints no HT notation on that page) -> USD 1,620.15 at ECB reference rate 1.0801 USD/EUR dated 2026-12-04 (captures/venues/_fx/ecb-eur-usd-daily.xml). Cross-references on the current website rate card: 'Salle de réunion (journée)' + 'à partir de 400 € HT' (meeting-room scale), 'Team building créatif (½ j, 30 pers.)' + 'à partir de 1300 € HT', 'Privatisation totale (journée)' + 'sur devis', FAQ turnkey half-day from 800 € HT (raw: 'demi-journée clé en main démarre à <strong>800 € HT</strong>') and 'Pour une privatisation totale sur une journée avec restauration et animations, le devis se construit selon votre format, généralement entre <strong>2 000 et 6 000 € HT</strong>.' Brochure half-day: 'LOCATION À LA DEMI-JOURNÉE :' + '5 à 6 heures' + '800 €'. The full-buyout figure for a 50-125 event is quote-based; final_quote question raised.",
+  "hourly_rate_local": null,
+  "rate_currency": null,
+  "cost_rate_unit": "day",
+  "cost_evidence": {
+    "value": "Published rate card (seminar page, 'Tarifs indicatifs'): 'Salle de réunion (½ journée)' + 'à partir de 250 € HT'; 'Salle de réunion (journée)' + 'à partir de 400 € HT'; 'Team building créatif (½ j, 30 pers.)' + 'à partir de 1300 € HT'; 'Privatisation totale (journée)' + 'sur devis'; 'Restauration (petit-déj, déjeuner, pause)' + 'à partir de 6 € HT / pers.'; 'Facturation Makerz SAS · TVA 20 %, déductible.' FAQ budget guidance: meeting-room-only half-day 'Pour la location d’une salle de réunion seule en demi-journée (jusqu’à 15 personnes), comptez <strong>à partir de 250 € HT</strong>'; turnkey half-day from 800 € HT; full buyout day with catering/animations 'généralement entre <strong>2 000 et 6 000 € HT</strong>'. Traiteur brochure (PDF): space hire demi-journée (5-6 h) 800 €, journée (10 h) 1 500 €, capacity 150 debout / 70 assis; catering per-person prices as listed under technical_facts.catering. Home page: 'Dès 250 € HT la demi-journée. Ateliers créatifs, conférences, hackathons.' and 'Dès 320 € avec atelier. Vernissages, fêtes de famille, crémaillères.' Headline recorded cost = brochure full-day space rate 1,500 EUR -> USD 1,620.15 (rate-derived; flagged in rate_estimate_note). The full-buyout format for the target event is quote-based — written quote question raised.",
+    "capture": "captures/venues/villette-makerz/villette-makerz-seminaire.html",
+    "quotes": [
+      "Tarifs indicatifs",
+      "Salle de réunion (½ journée)",
+      "à partir de 250 € HT",
+      "Salle de réunion (journée)",
+      "à partir de 400 € HT",
+      "Team building créatif (½ j, 30 pers.)",
+      "à partir de 1300 € HT",
+      "Privatisation totale (journée)",
+      "sur devis",
+      "Restauration (petit-déj, déjeuner, pause)",
+      "à partir de 6 € HT / pers.",
+      "Facturation Makerz SAS · TVA 20 %, déductible.",
+      "généralement entre <strong>2 000 et 6 000 € HT</strong>",
+      "demi-journée clé en main démarre à <strong>800 € HT</strong>",
+      "Pour la location d’une salle de réunion seule en demi-journée (jusqu’à 15 personnes), comptez <strong>à partir de 250 € HT</strong>"
+    ],
+    "home_page_quotes": {
+      "capture": "captures/discovery/villette-makerz.html",
+      "quotes": [
+        "Dès 250 € HT la demi-journée. Ateliers créatifs, conférences, hackathons.",
+        "Dès 320 € avec atelier. Vernissages, fêtes de famille, crémaillères."
+      ]
+    },
+    "pdf_quotes": [
+      {"capture": "captures/venues/villette-makerz/vm-carte-traiteur.pdf", "page": 5, "quotes": ["LOCATION À LA DEMI-JOURNÉE :", "5 à 6 heures", "800 €", "LOCATION À LA JOURNÉE :", "10 heures", "1 500 €", "CAPACITÉ DE LA SALLE :", "150 personnes debout", "70 personnes assises"]},
+      {"capture": "captures/venues/villette-makerz/vm-catalogue-privatisation.pdf", "page": null, "quotes": ["211 Avenue Jean Jaurès, Parc de la Villette", "arthur@villettemakerz.com 06 66 01 33 80"]}
+    ],
+    "contact_phone_quotes": {
+      "capture": "captures/venues/villette-makerz/vm-carte-traiteur.pdf",
+      "page": 19,
+      "quotes": ["Jeanne Lepoutre", "Responsable évènementiel & traiteur", "06 48 37 15 54"]
+    }
+  },
+  "booking_url": "https://villettemakerz.com/location-de-salle-paris-19/",
+  "booking_path": {
+    "official": {
+      "route": "Operator site quote route: 'Recevoir un devis sous 24h' / 'Devis personnalisé sous 24h ouvrées. Visite gratuite et sans engagement.' + 'Contact : espaces@villettemakerz.com' with an on-page quote form (seminar page fields: 'Nom complet', 'Email professionnel', 'Date souhaitée', 'Nombre de participants', 'Type d'événement' — required asterisks render in separate spans); contact-page form routes by subject ('Location de salle' option). Visits: 'Nous vous accueillons sur rendez-vous du lundi au vendredi, idéalement entre 10h et 17h.' Phone routes: 2022 catalogue 'arthur@villettemakerz.com 06 66 01 33 80'; traiteur brochure 'Jeanne Lepoutre' / 'Responsable évènementiel & traiteur' / '06 48 37 15 54'. Billing entity: 'Makerz SAS' + '86 quai de la Loire, 75019 Paris' + 'TVA FR20834563009' + 'SIREN 834 563 009'.",
+      "capture": "captures/venues/villette-makerz/villette-makerz-seminaire.html",
+      "quotes": ["Recevoir un devis sous 24h", "Devis personnalisé sous 24h ouvrées. Visite gratuite et sans engagement.", "Contact : espaces@villettemakerz.com", "Nous vous accueillons sur rendez-vous du lundi au vendredi, idéalement entre 10h et 17h.", "Makerz SAS", "86 quai de la Loire, 75019 Paris", "TVA FR20834563009", "SIREN 834 563 009"]
+    },
+    "agency": {
+      "route": "None — operator sells direct; no booking agency appears on any captured page.",
+      "captures": []
+    }
+  },
+  "opening_hours": "Lun–Ven 9h–18h; Week-end 14h30–18h30 (contact page 'Nous trouver' block — the venue's general opening hours; no separate event-space hours are published)",
+  "closing_time": null,
+  "max_booking_hours": null,
+  "event_window_status": "unknown",
+  "event_window_evidence": null,
+  "event_window": {
+    "supports_09_17_day": "weekday yes / Saturday unconfirmed — the published opening hours ('Lun–Ven 9h–18h'; 'Week-end 14h30–18h30') cover a 09:00-17:00 day on weekdays (opening 9h, closing 18h); the published WEEKEND window (14h30–18h30) does NOT cover a 09:00 Saturday start. Whether private events can access the venue outside published hours (e.g., a full Saturday 09:00-17:00 day, with setup) is not stated on any captured page — verification question (availability).",
+    "note": "The candidate trail already flagged this ('weekend opening hours stated (14:30-18:30) — Saturday fit needs verification'). The weekend hours correspond to the public atelier agenda (home page weekend ateliers '14:30 - 18:30'); a privately-booked Saturday may run different hours, but no captured page says so. closing_time left null: the published times are general opening hours, not a separately published event closing.",
+    "capture": "captures/venues/villette-makerz/villette-makerz-contact.html"
+  },
+  "latitude": 48.892427,
+  "longitude": 2.3880301,
+  "geo": {
+    "method": "Source-provided location link: the operator's own 'Voir sur Google Maps' short link (https://maps.app.goo.gl/fhHS8PxT3Hfc65Fz7, on the home page) resolves (HTTP 200, 2026-12-05) to a Google Maps place labelled 'Villette Makerz | Coworking, Fablab & Événementiel' whose URL carries the place point coordinates 48.892427, 2.3880301 (!3d48.892427!4d2.3880301). Address verified from the contact page ('Folie L5 – Parc de la Villette' + '211 avenue Jean Jaurès' + '75019 Paris'), the location-page FAQ ('Folie L5, Gal. de la Villette, 75019 Paris.') and the 2022 catalogue ('211 Avenue Jean Jaurès, Parc de la Villette' + '75019, Paris'). Independently corroborated by one OpenStreetMap Nominatim venue-name query (2026-12-05, raw response saved): a VENUE-TAGGED point — OSM node amenity=arts_centre named 'Villette Makerz', display_name 'Villette Makerz, Galerie de l'Ourcq, Quartier du Pont-de-Flandre, Paris 19e Arrondissement, Paris, Île-de-France, France métropolitaine, 75019, France' -> 48.8923413, 2.3880579 (~10 m from the source pair).",
+    "address_verified_from": "captures/venues/villette-makerz/villette-makerz-contact.html + villette-makerz-location-de-salle.html + vm-catalogue-privatisation.pdf + maps-link-resolution.txt",
+    "nominatim_result": "Successful venue query: first hit is the venue-tagged arts_centre point named 'Villette Makerz' on the Galerie de l'Ourcq. Note: a Nominatim STREET-NUMBER query for 211 avenue Jean Jaurès, 75019 Paris returns OSM way 'Le Zénith' (the concert hall at that street number) — a house-number mapping quirk, not a venue conflict; the venue point above is the venue-tagged source pair, ~450 m from the Zénith way. Recorded as an address-search finding.",
+    "capture": "captures/venues/villette-makerz/nominatim-villette-makerz-venue.json",
+    "source_capture": "captures/venues/villette-makerz/maps-link-resolution.txt",
+    "failed_lookups": ["Nominatim address query 211 avenue Jean Jaurès, 75019 Paris, France (nominatim-211-av-jean-jaures-75019.json): no house-number node for Villette Makerz — first hit 'Le Zénith' (way), second a restaurant node '211' ~20 m from the venue point; the venue-tagged name query (nominatim-villette-makerz-venue.json) is the successful lookup."]
+  },
+  "photos": {
+    "operator_gallery": {
+      "source": "Operator site images (WordPress/Jetpack CDN i0.wp.com) across the event pages: 8 venue-image URLs live-verified HTTP 200 on 2026-12-05 (verification list saved with statuses). Content set: exterior/Folie L5 shots (2023 + 2026 uploads), Rotonde room photo, event/workshop photos, one 2019 plan image.",
+      "count": 8,
+      "files": [
+        "Exterieur-3-Plan-large-scaled-e1697707820499.jpeg (2023/10, exterior)",
+        "Exterieur-7-Batiment-de-face--scaled-e1697616143687.jpeg (2023/10, building face)",
+        "Exterieur-3-Plan-large-scaled-e1777901266378.jpg (2026/05, exterior)",
+        "Rotonde-1-scaled-e1777900656785.jpg (2026/05, La Rotonde room — caption 'Location salle théâtre 90 personnes')",
+        "IMG_5921-1.JPG-scaled.jpg (2026/05)",
+        "Atelier-Serigraphie-Anniversaire-a-la-Villette.png (2026/05, workshop)",
+        "WhatsApp-Image-2025-06-20-a-10.49.49_3e41fe56.jpg (event photo)",
+        "Plan-ok-08.jpg (2019/09, plan image)"
+      ],
+      "url_pattern": "https://i0.wp.com/villettemakerz.com/wordpress/wp-content/uploads/<path>?fit=<w>%2C<h>&ssl=1 (URLs recorded verbatim from the captures; exact full URLs in image-verification-20261205.txt)",
+      "rights": "Operator's own site (WordPress + Jetpack CDN); no image-licence statement on the pages — research reference only, no redistribution rights recorded.",
+      "captures": ["captures/venues/villette-makerz/villette-makerz-location-de-salle.html", "captures/venues/villette-makerz/villette-makerz-seminaire.html", "captures/venues/villette-makerz/villette-makerz-anniversaire.html", "captures/venues/villette-makerz/image-verification-20261205.txt"],
+      "note": "Image content not visually verified (no vision tooling in this lane); each of the 8 URLs live-verified HTTP 200 (statuses recorded). Partner logos and screenshot images on the same pages were excluded (not venue imagery)."
+    },
+    "wikimedia": "Not used — the operator gallery depicts the venue (exterior + La Rotonde room); no Wikimedia image depicting a bookable room was required (rule: Wikimedia only where it depicts the room).",
+    "withheld": []
+  },
+  "food_drink_checks": {
+    "venue_catering": {
+      "status": "in_house_available",
+      "evidence": "Home page: 'Traiteur maison' + 'Buffets, cocktails et goûters préparés sur place par notre cheffe résidente.' Location page: 'Jeanne, notre cheffe résidente, cuisine sur place pour vos événements.' Seminar page: 'Pas de plateaux livrés ni de prestataire à coordonner. Jeanne, notre cheffe résidente, cuisine dans nos murs' with the published per-person price list. Traiteur brochure PDF (Jeanne Lepoutre, 'Responsable évènementiel & traiteur') carries the full menu.",
+      "captures": ["captures/discovery/villette-makerz.html", "captures/venues/villette-makerz/villette-makerz-location-de-salle.html", "captures/venues/villette-makerz/villette-makerz-seminaire.html", "captures/venues/villette-makerz/vm-carte-traiteur.pdf"],
+      "quotes": ["Traiteur maison", "Buffets, cocktails et goûters préparés sur place par notre cheffe résidente.", "Jeanne, notre cheffe résidente"]
+    },
+    "delivery_allowed": {
+      "status": "allowed_with_notice",
+      "note": "Location-page FAQ: 'Peut-on venir avec son propre traiteur ?' — answer: 'Oui. Notre cuisine n’est pas imposée : si vous avez déjà un prestataire ou une contrainte particulière, nous pouvez échanger avec vous pour faire venir votre service traiteur. Prévenez-nous simplement en amont pour organiser les accès et la logistique.' (raw file carries &rsquo; forms). Seminar-page FAQ agrees: 'Vous restez libre de venir avec votre propre prestataire si vous avez déjà un accord-cadre.'",
+      "question": "Confirm the logistics terms for a self-arranged caterer at a free community event (access window, kitchen/office use, any fee).",
+      "captures": ["captures/venues/villette-makerz/villette-makerz-location-de-salle.html", "captures/venues/villette-makerz/villette-makerz-seminaire.html"],
+      "quotes": ["Notre cuisine n’est pas imposée", "faire venir votre service traiteur", "Prévenez-nous simplement en amont pour organiser les accès et la logistique.", "Vous restez libre de venir avec votre propre prestataire si vous avez déjà un accord-cadre"]
+    },
+    "alcohol_allowed": {
+      "status": "unknown_event_licence_question",
+      "note": "Event alcohol is a licence question. The venue's own traiteur brochure sells alcohol at venue-organized events ('BOISSONS ALCOOLISÉES': vin naturel 24-27 €/bouteille, Klosterbräu 6 €/50 cl, vin biologique 24 €/bouteille, pétillant naturel; alongside 'BOISSONS SANS ALCOOL' 16-20 €/litre), showing alcohol is served at venue events — but no captured page states a policy for a privately-organized event. Never recorded as yes without a captured statement.",
+      "question": "What is the event alcohol position for a private community event (service licence, who may serve, permitted hours, corkage for a self-arranged caterer)?",
+      "captures": ["captures/venues/villette-makerz/vm-carte-traiteur.pdf"],
+      "quotes": ["BOISSONS SANS ALCOOL", "BOISSONS ALCOOLISÉES", "6 € / bouteille de 50 cl"]
+    }
+  },
+  "transit": [
+    {"station": "Porte de Pantin", "lines": "Métro ligne 5 et 7 (5 min à pied)", "walk": "5 min à pied", "source": "Seminar page transit block + location-page FAQ", "capture": "captures/venues/villette-makerz/villette-makerz-seminaire.html", "locator": "raw HTML is label-split: 'Métro' label + 'ligne 5 et 7, Porte de Pantin (5 min à pied)' (verbatim); location FAQ: 'Métro 5 ou 7 (Porte de Pantin), Tramway T3b, Bus 75, 151. Parking public à 5 min à pied.' (verbatim)"},
+    {"station": "Porte de Pantin", "lines": "Tramway T3b", "walk": null, "source": "Seminar page transit block", "capture": "captures/venues/villette-makerz/villette-makerz-seminaire.html", "locator": "'Tramway' label + 'T3b, Porte de Pantin' (verbatim; label-split raw)"},
+    {"station": "Porte de Pantin / Porte de la Villette (bus)", "lines": "Bus 75, 151 (Porte de Pantin); 139, 150, 152 (Porte de la Villette — 2022 catalogue)", "walk": null, "source": "Seminar page + 2022 catalogue PDF", "capture": "captures/venues/villette-makerz/villette-makerz-seminaire.html", "locator": "'Bus' label + '75, 151' (verbatim; label-split raw); the 2022 catalogue access map lists bus 75/151 (Porte de Pantin) and 139/150/152 (Porte de la Villette) — the catalogue PDF font renders those lines with homoglyph characters in text extraction (recorded as an artifact; not quoted)"},
+    {"station": "Gare du Nord", "lines": "10 minutes (location page)", "walk": "à 10 minutes de la Gare du Nord", "source": "Location page 'Accès simple' card", "capture": "captures/venues/villette-makerz/villette-makerz-location-de-salle.html", "locator": "'Métro 5 et 7, tramway T3b, parking, Vélib'. à 10 minutes de la Gare du Nord.' (verbatim)"},
+    {"station": "Vélib' / Parking / Airports", "lines": "Vélib' stations at the park entrance; Parking Indigo Parc de la Villette; CDG 35 min via RER B + métro 5", "walk": null, "source": "Seminar page transit block", "capture": "captures/venues/villette-makerz/villette-makerz-seminaire.html", "locator": "'Vélib' label + 'stations à l’entrée du parc'; 'Parking' label + 'Indigo Parc de la Villette'; 'Aéroports' label + 'CDG à 35 min en RER B + métro 5' (each verbatim; label-split raw)"}
+  ],
+  "source_url": "https://villettemakerz.com/",
+  "source_title": "Fablab & lieu événementiel au Parc de la Villette | Villette Makerz",
+  "accessed_on": "2026-12-05",
+  "candidate_source": {
+    "name": "Villette Makerz",
+    "source_url": "https://villettemakerz.com/",
+    "accessed_on": "2026-12-05",
+    "capture": "captures/discovery/villette-makerz.html",
+    "capacity_public": "Official site: 600 m² of modulable rooms, fablab and terraces; 8 to 130 people; in-house catering; seminars/hackathons/creative workshops on the event menu",
+    "fit_reason": "Fablab + event venue in the Folie des Merveilles by the canal: maker culture, hackathons explicitly on its event menu, 8-130 band brackets the 50-125 target; weekend opening hours stated (14:30-18:30) — Saturday fit needs verification."
+  },
+  "sources": [
+    {"url": "https://villettemakerz.com/", "title": "Fablab & lieu événementiel au Parc de la Villette | Villette Makerz", "http_code": 200, "accessed_on": "2026-12-05", "capture": "captures/venues/villette-makerz/villette-makerz-home.html", "role": "operator home (live re-fetch of the candidate source): 'De 8 à 130 personnes' privatization block, 'Dès 250 € HT la demi-journée', 'Dès 320 € avec atelier', 'Traiteur maison', stats (12 000 visiteurs/an, 150 ateliers/an, 10 années, 60 membres), weekend atelier agenda (Dec 2026), maps link"},
+    {"url": "https://villettemakerz.com/location-de-salle-paris-19/", "title": "Location de salle Paris 19 — Lieu atypique Parc de la Villette", "http_code": 200, "accessed_on": "2026-12-05", "capture": "captures/venues/villette-makerz/villette-makerz-location-de-salle.html", "role": "main event page: 'De 8 à 150 personnes', stats (400 m² privatisable / 5 salles / 2 terrasses / 8–150), included-equipment list (Vidéoprojecteur HD + écran, Sonorisation et micros sans fil, Wifi très haut débit, Mobilier modulable, Accueil et vestiaire, Accès aux terrasses), on-request services (Captation audio & vidéo...), capacity FAQ (150 cocktail / 80-100 assis), booking lead time FAQ, PMR FAQ, single-room rental FAQ, own-caterer FAQ, transit FAQ, catering prices, 'espaces@villettemakerz.com', 'Devis personnalisé sous 24h'"},
+    {"url": "https://villettemakerz.com/location-de-salle-paris-19/location-salle-seminaire-paris-19/", "title": "Location salle séminaire & team building Paris 19", "http_code": 200, "accessed_on": "2026-12-05", "capture": "captures/venues/villette-makerz/villette-makerz-seminaire.html", "role": "B2B event page: capacity table (Rotonde 150/50/90/40 etc.), rate card (250/400/1300 € HT, privatisation sur devis, restauration 6 € HT), FAQ budget range (2 000-6 000 € HT), hackathon format ('Hackathon (lieu d’accueil)' — 1 à 5 jours), catering price list, transit block, quote form, JSON-LD description ('8 à 130 personnes', '4 salles'), Rotonde image caption 'Location salle théâtre 90 personnes'"},
+    {"url": "https://villettemakerz.com/location-de-salle-paris-19/location-salle-anniversaire-paris-19/", "title": "Location salle anniversaire Paris 19", "http_code": 200, "accessed_on": "2026-12-05", "capture": "captures/venues/villette-makerz/villette-makerz-anniversaire.html", "role": "private-parties page: venue images (incl. Rotonde + atelier photos), transit block repeat"},
+    {"url": "https://villettemakerz.com/contact", "title": "Nous contacter | Villette Makerz", "http_code": 200, "accessed_on": "2026-12-05", "capture": "captures/venues/villette-makerz/villette-makerz-contact.html", "role": "contact page: address 'Folie L5 – Parc de la Villette' + '211 avenue Jean Jaurès' + '75019 Paris', opening hours 'Lun–Ven 9h–18h' / 'Week-end 14h30–18h30', subject-routed emails (espaces@/fab@/atelier@/impact@/hello@), Makerz SAS legal block (86 quai de la Loire, TVA FR20834563009, SIREN 834 563 009)"},
+    {"url": "https://maps.app.goo.gl/fhHS8PxT3Hfc65Fz7", "title": "Google Maps place resolution (operator 'Voir sur Google Maps' link)", "http_code": 200, "accessed_on": "2026-12-05", "capture": "captures/venues/villette-makerz/maps-link-resolution.txt", "role": "source-provided location: resolves to place 'Villette Makerz | Coworking, Fablab & Événementiel' with coordinates 48.892427, 2.3880301"},
+    {"url": "https://nominatim.openstreetmap.org/search?q=Villette%20Makerz%2C%20Paris&format=jsonv2&limit=3&addressdetails=1", "title": "Nominatim geocode response (JSON)", "http_code": 200, "accessed_on": "2026-12-05", "capture": "captures/venues/villette-makerz/nominatim-villette-makerz-venue.json", "role": "coordinate corroboration: venue-tagged arts_centre point 'Villette Makerz' (48.8923413, 2.3880579)"},
+    {"url": "https://nominatim.openstreetmap.org/search?q=211%20avenue%20Jean%20Jaur%C3%A8s%2C%2075019%20Paris%2C%20France&format=jsonv2&limit=3&addressdetails=1", "title": "Nominatim geocode response (JSON)", "http_code": 200, "accessed_on": "2026-12-05", "capture": "captures/venues/villette-makerz/nominatim-211-av-jean-jaures-75019.json", "role": "address-search finding: no Villette Makerz house node; first hit 'Le Zénith' way at 211 Avenue Jean Jaurès (recorded as failed house-number lookup)"},
+    {"url": "https://drive.google.com/file/d/1IUG98FVMlIHvLLM3VKZjYiqbT3_WY4hC/view", "title": "Villette Makerz — catalogue événementiel (PDF, dated 20-09-2022)", "http_code": 200, "accessed_on": "2026-12-05", "capture": "captures/venues/villette-makerz/vm-catalogue-privatisation.pdf", "role": "2022 operator catalogue (linked from the seminar page as 'catalogue complet de privatisation'): fiche technique table (Rotonde 130 cocktail etc.), 4 espaces privatisables, hackathon/team-building/learning-expedition menu, traiteur selection, contact + access map (bus 75/151/139/150/152, parking). Downloaded via Google Drive export link."},
+    {"url": "https://drive.google.com/file/d/1tUCYA6xvSb4ptJAHNYGVojVj45Zs9PU8/view", "title": "Villette Makerz — carte traiteur (PDF, current)", "http_code": 200, "accessed_on": "2026-12-05", "capture": "captures/venues/villette-makerz/vm-carte-traiteur.pdf", "role": "current catering brochure (linked from the location page as 'plaquette traiteur' / seminar page 'carte traiteur'): space-hire rates (800 € demi-j 5-6 h / 1 500 € j 10 h), capacity 150 debout / 70 assis, 'De 8 à 100 personnes', full catering price list incl. alcohol section; contact Jeanne Lepoutre 06 48 37 15 54. Downloaded via Google Drive export link."},
+    {"url": "https://www.ecb.europa.eu/stats/eurofxref/eurofxref-daily.xml", "title": "ECB euro reference rates (USD 1.0801, 2026-12-04)", "http_code": 200, "accessed_on": "2026-12-04", "capture": "captures/venues/_fx/ecb-eur-usd-daily.xml", "role": "EUR->USD conversion rate for the rate-derived comparison (shared capture from earlier batches)"}
+  ],
+  "needs_human_verify": true,
+  "verification_questions": [
+    "Capacity discrepancy: the venue's own pages publish both 130 and 150 for the full-privatisation cocktail figure (and the 2022 catalogue says 130) — which figure governs a 50-125 booking, and what is the theatre/configuration for La Rotonde (table says 150 cocktail; FAQ says 130 cocktail / 90 conférence; image caption says 'Location salle théâtre 90 personnes')?",
+    "Room assignment: which rooms combine for 50-125 attendees (théâtre + workshop tables)? Published: La Rotonde 170 m² (conférence 90), Le Cinéma 52 m², La Salle Boutique 27 m², terrasses; the 2022 catalogue mentions 'ATELIERS EN SOUS-GROUPES (JUSQU’À 6 ESPACES)' — confirm the parallel-workshop capacity.",
+    "Availability/event window: published hours are Lun–Ven 9h–18h / Week-end 14h30–18h30 — can a Saturday 09:00-17:00 private event (plus setup) be booked outside the published weekend hours?",
+    "Cost/final quote: the full-buyout day is 'sur devis' (FAQ range 'généralement entre <strong>2 000 et 6 000 € HT</strong>' with catering/animations; brochure space-only day 1 500 €) — what is the written quote for a 09:00-17:00 day with the rooms this event needs?",
+    "Booking terms: are free community-run events accepted through the quote form / espaces@villettemakerz.com (hackathons are explicitly on the event menu: 'Ateliers créatifs, conférences, hackathons' and 'Hackathon (lieu d’accueil)' — 1 à 5 jours)?",
+    "Wi-Fi: 'Wifi très haut débit' is included — is it sufficient for 50-125 attendees running demo workloads?",
+    "Food/drink: confirm the self-arranged-caterer logistics (access window, fees) and the event alcohol position (licence, who may serve, permitted hours) — the venue's own brochure sells wine/beer at venue events."
+  ],
+  "verification_question_kinds": ["room_assignment", "room_assignment", "availability", "final_quote", "booking_terms", "wifi", "booking_terms"],
+  "access_issues": [
+    "Capacity figures are inconsistent across the operator's own pages (130 vs 150 cocktail; Cinéma and Terrasse columns differ between the 2022 PDF and the current site; room count 3 vs 4 vs 5) — recorded in full, not resolved.",
+    "The two operator PDFs (catalogue + carte traiteur) live on Google Drive behind 'view' links; captured via the Drive export endpoint (HTTP 200). Pages 7/9/12/14 of the carte traiteur are image-only (need OCR); their per-formule prices are covered by the text pages + website price list.",
+    "No official rate card exists for a full-venue day booking ('Privatisation totale (journée)' + 'sur devis'); the recorded headline cost is the brochure's space-only day rate, flagged rate-derived.",
+    "Nominatim street-number search for 211 avenue Jean Jaurès returns 'Le Zénith' (house-number mapping quirk); the venue point comes from the venue-tagged name query + the operator's own maps link (recorded in geo.failed_lookups).",
+    "The 2022 catalogue PDF's access-map lines render with homoglyph characters in text extraction (bus numbers/Porte de Pantin line) — recorded as an artifact; those lines are not quoted, only described."
+  ],
+  "notes": [
+    "Hackathon fit (venue-type fact only): hackathons are explicitly on the operator's event menu — home page 'Dès 250 € HT la demi-journée. Ateliers créatifs, conférences, hackathons.'; seminar page format card 'Hackathon (lieu d’accueil)' + '1 à 5 jours. Tables modulables, restauration maison en continu, espaces de pause.'; 2022 catalogue 'HACKATHON, TEAM BULDING, NUMÉRIQUE' (sic). No claim is made about any specific past hackathon.",
+    "Quote convention: quotes are recorded as exact substrings of the cited capture; these WordPress/Elementor pages split phrases across HTML elements and use entities, so a quote may span tags (e.g. 'demi-journée clé en main démarre à <strong>800 € HT</strong>') or carry entities ('Jusqu&rsquo;à 150 personnes'). Apostrophe forms differ per page and each quote matches its own file (e.g. U+2019 in 'jusqu’à 130 personnes en cocktail', ASCII in some labels). PDF quotes are pypdf text extraction with whitespace normalized, page locators given. Every quoted string was verified present in the cited file on 2026-12-05.",
+    "capacity_public_stated records every capacity figure the captures carry — home 8-130, location page 8-150 + stats + FAQ (150 cocktail / 80-100 assis), seminar table (full 5-row table), seminar FAQ (130 cocktail), seminar JSON-LD (8 à 130 + image caption 'Location salle théâtre 90 personnes'), 2022 catalogue fiche technique (full table), traiteur brochure (150 debout / 70 assis; 8-100) — per the hardened rule, nothing is left null against a capture that has numbers.",
+    "Cost honesty: the headline USD figure is a rate-derived estimate from the brochure's 10-hour day rate (1 500 EUR), flagged with cost_rate_unit 'day' and a full cross-reference note; the target format (full buyout, 50-125 pax) is quote-based.",
+    "No git commands run; candidates.json and all other read-only files untouched; no other batch's capture directories touched."
+  ]
+}

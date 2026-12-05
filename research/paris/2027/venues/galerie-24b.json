@@ -1,0 +1,472 @@
+{
+  "record": "run-a-venue-deep-dive/1",
+  "city": "paris-fr",
+  "task": "t_8d8cba7d",
+  "generated_at": "2026-12-05",
+  "generated_by": "jnr-data",
+  "slug_rule_note": "slug = venue name lowercased, non-alphanumerics to hyphens: 'Galerie 24B' -> 'galerie-24b'. The ABC Salles URL slug is 'loft-24b'; the card rule keys on the venue NAME, so the record file is galerie-24b.json (the URL slug is preserved in source_url).",
+  "event_context": "Decentralized AI Day profile (from candidates.json): 50-125 attendees (50 preferred), Saturday preferred, 09:00-17:00/18:00, theatre setup plus workshop tables, soft USD 5,000 budget. No scoring in this lane.",
+  "slug": "galerie-24b",
+  "name": "Galerie 24B",
+  "city_slug": "paris-fr",
+  "category": "studio_gallery",
+  "venue_status": "open",
+  "venue_status_note": "Operating private gallery / art centre: the official site 24b.paris (Wayback snapshot 2026-08-12, captured) shows an active exhibition programme for the 2026 rentrée ('13.08.2026 – 06.09.2026' Vernassa/Parvillé collaboration, extenSo within 'Traversées du Marais', Mordin September, Blondel October) and an Instagram feed (instagram.com/galerie24b). The LIVE site was unreachable from this host on 2026-12-05 (see access_issues); no closure signal in the snapshot — an active programme, not a closure. Event hire is listed on ABC Salles and Kactus.",
+  "address": "24 bis rue Saint-Roch, 75001 Paris",
+  "address_verified_from": [
+    "captures/venues/galerie-24b/abcsalles-listing.html (listing JSON-LD: \"streetAddress\":\"24 Bis rue Saint-Roch\"; visible block '24 Bis rue Saint-Roch 75001 Paris 1er')",
+    "captures/venues/galerie-24b/kactus-listing-espace.html (Kactus listing: '24 Rue Saint-Roch, 75001 Paris, France' — prints '24 Rue Saint-Roch', WITHOUT the 'bis')"
+  ],
+  "address_note": "The candidate location field and the ABC Salles listing agree on '24 bis rue Saint-Roch, 75001'. Kactus prints '24 Rue Saint-Roch' (no 'bis') — a bis-number discrepancy recorded, not resolved. The gallery's own site (24b.paris) was unreachable live on 2026-12-05; the Wayback snapshot home page does not print the street address, and a search-engine crawl of 24b.paris/mues showed 'Galerie 24b. 24 bis rue saint roch 75001 Paris' (snippet-only, not captured).",
+  "capacity_comfortable": 100,
+  "capacity_basis": "seated",
+  "capacity_note": "The ABC Salles capacity table (visible HTML + JSON-LD) publishes: Debout 100 / Assis 100 / En U 45 / Réunion 45 / Conférence 45 / Classe 45 / Banquet 100 / Cocktail 100 for the single 260 m² 'Salle' (maximumAttendeeCapacity 100). The seated (Assis) 100 figure is recorded as capacity_comfortable with basis 'seated' per the candidate source. CONFLICT: Kactus (same venue/address) publishes much lower maxima (Réunion 50, Théâtre 50, Cabaret 40, Banquet 40, Cocktail 40) over 250 m² and 4 salles + 1 chambre — recorded, not resolved. Note the conference/classroom configurations (45) sit below the 50-attendee floor on the primary listing (capacity question).",
+  "capacity_public_stated": [
+    {
+      "space": "Visible capacity table ('Capacités des espaces')",
+      "capacity": "Salle: Debout 100 / Assis 100 / En U 45 / Réunion 45 / Conférence 45 / Classe 45 / Banquet 100 / Cocktail 100",
+      "capture": "captures/venues/galerie-24b/abcsalles-listing.html",
+      "locator": "Debout"
+    },
+    {
+      "space": "JSON-LD (same capture)",
+      "capacity": "maximumAttendeeCapacity 100; cocktail 100; banquet 100; conférence 45; classe 45; réunion 45; en U 45",
+      "capture": "captures/venues/galerie-24b/abcsalles-listing.html",
+      "locator": "\"maximumAttendeeCapacity\":100"
+    },
+    {
+      "space": "Devis card",
+      "capacity": "25 - 100 personnes",
+      "capture": "captures/venues/galerie-24b/abcsalles-listing.html",
+      "locator": "25 - 100 personnes"
+    },
+    {
+      "space": "Kactus 'Capacités maximales par configuration de salle'",
+      "capacity": "Réunion 50 / Salle en U 50 / Théâtre 50 / Cabaret 40 / Rang d'école 50 / Banquet 40 / Cocktail 40",
+      "capture": "captures/venues/galerie-24b/kactus-listing-espace.html",
+      "locator": "50 pers"
+    }
+  ],
+  "screen_status": "confirmed",
+  "wifi_status": "confirmed",
+  "catering_policy": "outside_allowed",
+  "recording_suitability": "unknown",
+  "technical_facts": {
+    "screen": {
+      "status": "confirmed",
+      "evidence": "JSON-LD amenityFeature lists '\"name\":\"Vidéoprojecteur\"' (true) and '\"name\":\"Écran géant\"' (true); the visible AV inventory names 'Panasonic ptae4000', 'Deux écrans de projection : 2m50x1m40', a Sony 4K Bravia and a Samsung 32\" plasma, plus 'QSC' sound and 8 paires of BOSE speakers.",
+      "capture": "captures/venues/galerie-24b/abcsalles-listing.html",
+      "note": "Listing-published AV inventory; the event-day AV package is a final-quote item."
+    },
+    "wifi": {
+      "status": "confirmed",
+      "evidence": "JSON-LD amenityFeature '\"name\":\"Connexion Wi-Fi\"' (true); visible equipment text: 'wifi fibre sur les deux niveaux'.",
+      "capture": "captures/venues/galerie-24b/abcsalles-listing.html",
+      "note": "Guest Wi-Fi throughput for 50-125 attendees is not quantified; no question raised (confirmed)."
+    },
+    "recording": {
+      "status": "unknown",
+      "evidence": null,
+      "note": "No recording statement on any captured page. The listings market 'projections de films' and Kactus mentions 'shootings, tournages' — filming, not event recording/streaming.",
+      "captures": []
+    },
+    "catering": {
+      "status": "outside_allowed",
+      "evidence": "The listing's Restauration block states 'Restauration non imposée' and 'Traiteur extérieur autorisé'. Kactus lists 'Cuisine événementielle' among services and sells catering-inclusive formulas (journée d'étude dès Dès 50&nbsp;€&nbsp;HT&nbsp;par&nbsp;pers./pers). catering_policy mapped to outside_allowed on the explicit policy statement.",
+      "captures": [
+        "captures/venues/galerie-24b/abcsalles-listing.html",
+        "captures/venues/galerie-24b/kactus-listing-espace.html"
+      ]
+    }
+  },
+  "estimated_cost_usd": 1620.15,
+  "cost_basis": "published_rate",
+  "booking_url": "https://www.abcsalles.com/lieu/loft-24b",
+  "cost_local_amount": 1500.0,
+  "cost_local_currency": "EUR",
+  "hourly_rate_usd": null,
+  "estimated_hours": null,
+  "rate_estimate_note": null,
+  "hourly_rate_local": null,
+  "rate_currency": null,
+  "cost_rate_unit": "day",
+  "cost_evidence": {
+    "published_rates": [
+      {
+        "period": "Journée (hours not published on the listing)",
+        "rate": "A partir de 1500€ HT en journée.",
+        "capture": "captures/venues/galerie-24b/abcsalles-listing.html"
+      },
+      {
+        "period": "Soirée",
+        "rate": "A partir de 2000€ HT en soirée.",
+        "capture": "captures/venues/galerie-24b/abcsalles-listing.html"
+      },
+      {
+        "period": "Cocktail dînatoire (per person)",
+        "rate": "A partir de 27€ HT / personne pour un cocktail dînatoire.",
+        "capture": "captures/venues/galerie-24b/abcsalles-listing.html"
+      },
+      {
+        "period": "Tarif par personne",
+        "rate": "Tarif par personne / Sur devis",
+        "capture": "captures/venues/galerie-24b/abcsalles-listing.html"
+      },
+      {
+        "period": "Tarif salle vide",
+        "rate": "Tarif salle vide Dès 1500 €",
+        "capture": "captures/venues/galerie-24b/abcsalles-listing.html"
+      },
+      {
+        "period": "Kactus location seule — Salle Principale au RC",
+        "rate": "1/2 Journée dès 1&nbsp;000&nbsp;€ HT; Journée dès 1&nbsp;250&nbsp;€ HT; Soirée dès 2&nbsp;000&nbsp;€ HT",
+        "capture": "captures/venues/galerie-24b/kactus-listing-espace.html"
+      },
+      {
+        "period": "Kactus formules par personne",
+        "rate": "Journée d'étude Dès 50&nbsp;€&nbsp;HT&nbsp;par&nbsp;pers.; Journée d'étude + cocktail Dès 80&nbsp;€&nbsp;HT&nbsp;par&nbsp;pers.",
+        "capture": "captures/venues/galerie-24b/kactus-listing-espace.html"
+      }
+    ],
+    "note": "Payment terms: 'acompte de 30% sera à verser à la signature et le solde 1 semaine avant l'événement'; payment by virement only; gamme tarifaire 'Modéré'. Recorded headline cost = the daytime floor (1,500 EUR HT, 'en journée'); USD conversion: ECB reference rate 1.0801 USD/EUR dated 2026-12-04 (captures/venues/_fx/ecb-eur-usd-daily.xml), rounded half-up to 0.01 USD. USD conversion. CONFLICT: Kactus prices the same venue's Salle Principale Journée at dès 1&nbsp;250&nbsp;€ HT — recorded, not resolved; final quote required (final_quote question)."
+  },
+  "booking_path": {
+    "detail": "Booking runs through the listing platforms: ABC Salles 'Demandez votre devis' / 'Recevoir mon devis gratuit' with contact 'Service Conciergerie' (languages: Allemand - Anglais - Français); Kactus 'Demander un devis'. The gallery's own site (24b.paris) has 'Contact' and 'Privatisations' nav items (placeholder '#' links in the archived snapshot; live site unreachable 2026-12-05) — no public hire route published there. No hourly room hire published.",
+    "captures": [
+      "captures/venues/galerie-24b/abcsalles-listing.html",
+      "captures/venues/galerie-24b/kactus-listing-espace.html",
+      "captures/venues/galerie-24b/wayback-24b-paris-20260812.html"
+    ]
+  },
+  "opening_hours": "No opening/closing hours are published on the ABC Salles listing. The Kactus listing for the same venue prints an availability window '07:00 - 23:00'. The gallery's own site (Wayback snapshot 2026-08-12) publishes exhibition dates only, no opening hours. A search snippet of the since-404'd Kactus listing 'galerie-24b-lieu-d-art...' showed '07:00 - 01:00' (snippet-only, not captured) — recorded as unresolved platform variation.",
+  "closing_time": "23:00",
+  "max_booking_hours": 16,
+  "event_window_status": "allows_to_5",
+  "event_window_evidence": {
+    "url": "https://www.kactus.com/fr/lieux/espace-galerie-24b",
+    "title": "Espace Galerie 24b. - Tarifs en ligne Séminaire",
+    "accessed_on": "2026-12-05",
+    "claim": "Kactus availability window '07:00 - 23:00' for the venue at 24 Rue Saint-Roch contains a 09:00-17:00 event day. CAVEAT: this is the secondary platform listing (the ABC Salles candidate source publishes no hours), and its other facts conflict with ABC Salles — see conflicts."
+  },
+  "event_window": {
+    "supports_09_17_day": "likely yes — the Kactus window 07:00 - 23:00 contains 09:00-17:00, but the primary candidate source (ABC Salles) publishes no hours at all and the two platform listings disagree on the venue's facts; event hours are a booking_terms/availability question, not a published guarantee.",
+    "note": "closing_time 23:00 = the Kactus window end (secondary source); max_booking_hours 16 on the same basis. The former Kactus listing snippet ('07:00 - 01:00', 18h) is snippet-only and not used."
+  },
+  "latitude": 48.8657302,
+  "longitude": 2.3326542,
+  "geo": {
+    "method": "Source-provided coordinates + Nominatim attempts. The ABC Salles listing's own JSON-LD carries geo GeoCoordinates (\"geo\":{\"@type\":\"GeoCoordinates\",\"latitude\":48.8657302,\"longitude\":2.3326542}) alongside the verified address in the same capture; the Kactus listing's static map pins 48.8657406,2.3326502 (~1 m away). Nominatim could NOT resolve a building point for 24 bis rue Saint-Roch (all queries returned street-level results only; recorded below).",
+    "address_verified_from": "captures/venues/galerie-24b/abcsalles-listing.html ('\"streetAddress\":\"24 Bis rue Saint-Roch\"')",
+    "nominatim_result": "Recorded pair = the ABC Salles listing pin (48.8657302, 2.3326542), corroborated by the Kactus static-map pin (48.8657406, 2.3326502). Both are platform pins at street level on rue Saint-Roch — NOT a building-verified point for number 24 bis. Nominatim returned three Rue Saint-Roch street segments (pedestrian/residential ways) for the address query and unrelated galleries (Colbert, Sainte-Foy, Saint-Jean) for the venue-name query.",
+    "capture": "captures/venues/galerie-24b/abcsalles-listing.html",
+    "capture_kactus_pin": "captures/venues/galerie-24b/kactus-listing-espace.html",
+    "failed_lookups": [
+      "'Galerie 24B, Paris' (venue-name query) -> unrelated galleries only, no venue point (captures/venues/galerie-24b/nominatim-venue-name.json)",
+      "'24 bis rue Saint-Roch, 75001 Paris, France' (address query) -> street-level Rue Saint-Roch ways only, no house-number point (captures/venues/galerie-24b/nominatim-24-bis-rue-saint-roch-75001.json)",
+      "structured query street='24 bis rue Saint-Roch', city=Paris, postalcode=75001 -> same street-level results only (captures/venues/galerie-24b/nominatim-structured-24-rue-saint-roch.json)"
+    ]
+  },
+  "photos": {
+    "operator_gallery": {
+      "source": "ABC Salles listing photo gallery (platform-hosted venue images); Kactus modal gallery",
+      "photo_label": "1/15 + 'Voir toutes les photos' (ABC Salles); Afficher toutes les photos (7) (Kactus)",
+      "venue_images": [
+        "https://media.abcsalles.com/images/1/salles/960x640/661602/galerie-24b-10.png",
+        "https://media.abcsalles.com/images/1/salles/960x640/661602/galerie-24b-14.jpg",
+        "https://media.abcsalles.com/images/1/salles/960x640/661602/galerie-24b-15.jpg",
+        "https://media.abcsalles.com/images/1/salles/960x640/661602/galerie-24b-17.jpg",
+        "https://media.abcsalles.com/images/1/salles/960x640/661602/galerie-24b-18.jpg",
+        "https://media.abcsalles.com/images/1/salles/960x640/661602/galerie-24b-19.jpg",
+        "https://media.abcsalles.com/images/1/salles/960x640/661602/galerie-24b-20.jpg",
+        "https://media.abcsalles.com/images/1/salles/960x640/661602/galerie-24b-21.jpg",
+        "https://media.abcsalles.com/images/1/salles/960x640/661602/galerie-24b-22.jpg",
+        "https://media.abcsalles.com/images/1/salles/960x640/661602/galerie-24b-23.jpg",
+        "https://media.abcsalles.com/images/1/salles/720x540/661602/galerie-24b-10.png"
+      ],
+      "note": "The ABC Salles gallery counter says 15 photos; the static capture carries 11 unique venue image URLs (galerie-24b-10.png in two sizes, -14, -15, -17..-23) — the rest are lazy-loaded. Kactus photos are behind a modal ('Afficher toutes les photos (7)'; no direct image URLs in static HTML). Image content not visually verified (no vision tooling in this lane); URLs recorded verbatim from the capture.",
+      "captures": [
+        "captures/venues/galerie-24b/abcsalles-listing.html",
+        "captures/venues/galerie-24b/kactus-listing-espace.html"
+      ]
+    },
+    "wikimedia": "Checked and not used (captures/venues/galerie-24b/commons-search.json, captures/venues/galerie-24b/commons-search-rue-saint-roch.json, captures/venues/galerie-art-concept/commons-fileinfo-street-candidates.json): Commons has no image of the venue; 'rue Saint-Roch Paris 1er' returns street-level photos — e.g. 'F5586 Paris 1er rue Saint Roch n26 rwk.jpg' (CC BY 4.0, Mbzt — 'N°26 de la rue Saint-Roch, Paris 1er.', a street view near the address) and passage/plaque photos. None depicts the room; the rule admits Wikimedia only where it depicts the room.",
+    "withheld": [],
+    "rights": "Platform-hosted venue images (media.abcsalles.com); no image licence statement on the captured page — research reference only, no redistribution rights recorded."
+  },
+  "food_drink_checks": {
+    "venue_catering": {
+      "status": "restauration_non_imposee;_traiteur_exterieur_autorise;_event_kitchen_per_kactus",
+      "detail": "The listing's Restauration block: 'Restauration non imposée' + 'Traiteur extérieur autorisé' (catering is optional and outside caterers are explicitly allowed). Kactus lists 'Cuisine événementielle' among the venue's services and sells catering-inclusive formulas (journée d'étude Dès 50&nbsp;€&nbsp;HT&nbsp;par&nbsp;pers./pers). No venue-run restaurant is published.",
+      "capture": "captures/venues/galerie-24b/abcsalles-listing.html",
+      "quotes": [
+        "Restauration non imposée",
+        "Traiteur extérieur autorisé"
+      ]
+    },
+    "delivery_allowed": {
+      "status": "unknown",
+      "detail": "No catering-delivery policy stated. 'Traiteur extérieur autorisé' covers outside caterers, not a delivery policy per se; no loading/delivery statement on the listing. Question for the venue (folded into the booking_terms question).",
+      "capture": null,
+      "quotes": []
+    },
+    "alcohol_allowed": {
+      "status": "unknown_event_licence_question",
+      "detail": "No captured page states whether alcohol may be served at private events. This is an event-licence question for the venue/'Service Conciergerie' (route: ABC Salles devis form); never assumed yes. Kactus lists an 'Oenologie' activity category — a wine-activity tag, not an alcohol-service policy.",
+      "capture": "captures/venues/galerie-24b/abcsalles-listing.html",
+      "quotes": []
+    }
+  },
+  "transit": [
+    {
+      "station": "Tuileries",
+      "lines": "métro ligne 1",
+      "walk": null,
+      "source": "ABC Salles listing 'Accès en transports publics' block",
+      "capture": "captures/venues/galerie-24b/abcsalles-listing.html",
+      "locator": "Metro : Tuileries ligne 1, Pyramides ligne 7"
+    },
+    {
+      "station": "Pyramides",
+      "lines": "métro ligne 7 (ABC Salles: 'Pyramides ligne 7'; Kactus: 4 min walk)",
+      "walk": "4 min.",
+      "source": "Kactus 'Pour se déplacer' block ('Pyramides 4 min.') + ABC Salles transit block",
+      "capture": "captures/venues/galerie-24b/kactus-listing-espace.html",
+      "locator": "Pyramides"
+    },
+    {
+      "station": "Bus 68 / 21 (arrêt 'Pypramides' — source typo for Pyramides)",
+      "lines": "bus",
+      "walk": null,
+      "source": "ABC Salles listing transit block",
+      "capture": "captures/venues/galerie-24b/abcsalles-listing.html",
+      "locator": "Bus : 68 et 21, arrêt Pypramides"
+    },
+    {
+      "station": "Parking Saemes, 15 rue des Pyramides",
+      "lines": "car park",
+      "walk": null,
+      "source": "ABC Salles listing 'Accès en voiture' block",
+      "capture": "captures/venues/galerie-24b/abcsalles-listing.html",
+      "locator": "15 rue des Pyramides"
+    },
+    {
+      "station": "Auber (RER A)",
+      "lines": "RER A",
+      "walk": "11 min. (Kactus)",
+      "source": "Kactus 'Pour se déplacer' block",
+      "capture": "captures/venues/galerie-24b/kactus-listing-espace.html",
+      "locator": "Auber"
+    },
+    {
+      "station": "Musée d'Orsay (RER C)",
+      "lines": "RER C",
+      "walk": "14 min. (Kactus)",
+      "source": "Kactus 'Pour se déplacer' block",
+      "capture": "captures/venues/galerie-24b/kactus-listing-espace.html",
+      "locator": "Musée d&#39;Orsay"
+    }
+  ],
+  "source_url": "https://www.abcsalles.com/lieu/loft-24b",
+  "source_title": "Galerie 24B : showroom à Paris 1er - ABC Salles",
+  "accessed_on": "2026-12-05",
+  "candidate_source": {
+    "name": "Galerie 24B",
+    "source_url": "https://www.abcsalles.com/lieu/loft-24b",
+    "accessed_on": "2026-12-05",
+    "capture": "captures/discovery/galerie-24b-abcsalles.html",
+    "capacity_public": "ABC Salles listing: 260 m², up to 100 people (standing/cocktail 100; conference/classroom 45); from 1,500 € HT daytime",
+    "fit_reason": "17th-century monument showroom with 5 rooms near the Opéra; stone-and-beam historic character, referenced by fashion/event agencies; 100-person stated ceiling fits the target band.",
+    "deep_dive_resolution": "Confirmed from the capture: the candidate's capacity summary matches the listing (Assis/Débout 100, conférence/classe 45, 'Dès 1500 €' / 'A partir de 1500€ HT en journée.'). The deep-dive capture is BYTE-IDENTICAL to the discovery capture. New facts beyond the candidate: seated 100 + banquet/cocktail 100, the 30% deposit terms, the explicit no-PMR-access and no-dance-events policies, and the Kactus cross-listing conflicts (250 m²/18th c./lower capacities/lower rate)."
+  },
+  "sources": [
+    {
+      "url": "https://www.abcsalles.com/lieu/loft-24b",
+      "title": "Galerie 24B : showroom à Paris 1er - ABC Salles",
+      "http_code": 200,
+      "accessed_on": "2026-12-05",
+      "capture": "captures/venues/galerie-24b/abcsalles-listing.html",
+      "role": "candidate source: capacity table (HTML + JSON-LD), rate grid + deposit terms, catering policy, PMR/dance restrictions, transit, JSON-LD geo pin, 11 venue photo URLs"
+    },
+    {
+      "url": "https://www.kactus.com/fr/lieux/espace-galerie-24b",
+      "title": "Espace Galerie 24b. - Tarifs en ligne Séminaire",
+      "http_code": 200,
+      "accessed_on": "2026-12-05",
+      "capture": "captures/venues/galerie-24b/kactus-listing-espace.html",
+      "role": "secondary platform listing (same venue/address): 07:00-23:00 window, conflicting capacities/area/century, location-seule rate grid, catering formulas, static-map pin"
+    },
+    {
+      "url": "https://kactus.com/fr/lieux/galerie-24b-lieu-d-art-et-d-exception-pour-vos-evenements",
+      "title": "(404 — page gone)",
+      "http_code": 404,
+      "accessed_on": "2026-12-05",
+      "capture": "captures/venues/galerie-24b/kactus-listing-art.html",
+      "role": "recorded 404: a former Kactus listing for the venue (search snippet showed '07:00 - 01:00' hours; snippet-only, not captured)"
+    },
+    {
+      "url": "http://24b.paris/",
+      "title": "vingtquatreb (official gallery site)",
+      "http_code": 0,
+      "accessed_on": "2026-12-05",
+      "capture": null,
+      "role": "LIVE SITE UNREACHABLE from this host (repeated connection failures; one HEAD succeeded before blocking) — see access_issues; no capture possible"
+    },
+    {
+      "url": "http://web.archive.org/web/20260812232043/https://www.24b.paris/",
+      "title": "vingtquatreb (Wayback snapshot 2026-08-12)",
+      "http_code": 200,
+      "accessed_on": "2026-12-05",
+      "capture": "captures/venues/galerie-24b/wayback-24b-paris-20260812.html",
+      "role": "official-site fallback: active exhibition programme (rentrée 2026), 'Privatisations' nav item (placeholder link), Instagram feed"
+    },
+    {
+      "url": "http://web.archive.org/web/2026/https://www.24b.paris/mues",
+      "title": "(Wayback 404)",
+      "http_code": 404,
+      "accessed_on": "2026-12-05",
+      "capture": "captures/venues/galerie-24b/wayback-mues.html",
+      "role": "recorded 404: /mues not archived at the requested snapshot"
+    },
+    {
+      "url": "http://web.archive.org/web/2026/https://www.24b.paris/contact",
+      "title": "(Wayback 404)",
+      "http_code": 404,
+      "accessed_on": "2026-12-05",
+      "capture": "captures/venues/galerie-24b/wayback-contact-guess.html",
+      "role": "recorded 404: /contact not archived at the requested snapshot"
+    },
+    {
+      "url": "https://nominatim.openstreetmap.org/search?format=jsonv2&limit=3&addressdetails=1&q=Galerie%2024B%2C%20Paris",
+      "title": "Nominatim geocode response (venue-name query)",
+      "http_code": 200,
+      "accessed_on": "2026-12-05",
+      "capture": "captures/venues/galerie-24b/nominatim-venue-name.json",
+      "role": "failed lookup: unrelated galleries only (Colbert, Sainte-Foy, Saint-Jean)"
+    },
+    {
+      "url": "https://nominatim.openstreetmap.org/search?format=jsonv2&limit=3&addressdetails=1&q=24%20bis%20rue%20Saint-Roch%2C%2075001%20Paris%2C%20France",
+      "title": "Nominatim geocode response (address query)",
+      "http_code": 200,
+      "accessed_on": "2026-12-05",
+      "capture": "captures/venues/galerie-24b/nominatim-24-bis-rue-saint-roch-75001.json",
+      "role": "failed lookup: street-level Rue Saint-Roch ways only, no house-number point"
+    },
+    {
+      "url": "https://nominatim.openstreetmap.org/search?format=jsonv2&limit=3&addressdetails=1&street=24%20bis%20rue%20Saint-Roch&city=Paris&postalcode=75001&country=France",
+      "title": "Nominatim geocode response (structured query)",
+      "http_code": 200,
+      "accessed_on": "2026-12-05",
+      "capture": "captures/venues/galerie-24b/nominatim-structured-24-rue-saint-roch.json",
+      "role": "failed lookup: same street-level results"
+    },
+    {
+      "url": "https://commons.wikimedia.org/w/api.php?action=query&list=search&srsearch=Galerie%2024B%20Paris&srnamespace=6&srlimit=10&format=json",
+      "title": "Commons search (venue name)",
+      "http_code": 200,
+      "accessed_on": "2026-12-05",
+      "capture": "captures/venues/galerie-24b/commons-search.json",
+      "role": "Wikimedia check: no venue images"
+    },
+    {
+      "url": "https://commons.wikimedia.org/w/api.php?action=query&list=search&srsearch=rue%20Saint-Roch%20Paris%201er&srnamespace=6&srlimit=10&format=json",
+      "title": "Commons search (street)",
+      "http_code": 200,
+      "accessed_on": "2026-12-05",
+      "capture": "captures/venues/galerie-24b/commons-search-rue-saint-roch.json",
+      "role": "Wikimedia check: street-level photos only (incl. 'N°26 de la rue Saint-Roch', CC BY 4.0)"
+    },
+    {
+      "url": "https://commons.wikimedia.org/w/api.php?action=query&titles=File:Paris%20passage%20sainte%20avoye1.jpg%7CFile:F5586%20Paris%201er%20rue%20Saint%20Roch%20n26%20rwk.jpg&prop=imageinfo&iiprop=url%7Cextmetadata&format=json",
+      "title": "Commons fileinfo (street-candidate images)",
+      "http_code": 200,
+      "accessed_on": "2026-12-05",
+      "capture": "captures/venues/galerie-art-concept/commons-fileinfo-street-candidates.json",
+      "role": "descriptions/licences of the two street-level candidates (not room images; not used)"
+    }
+  ],
+  "needs_human_verify": true,
+  "verification_questions": [
+    "Which capacity and configuration govern a 50-125 attendee day event? ABC Salles prints Assis/Débout 100 (conférence/classe 45); Kactus prints maxima of 50/40 over 250 m² and 4 salles + 1 chambre. Confirm the room layout, seated capacity and which listing describes the bookable space.",
+    "Request a final quote: ABC Salles 'A partir de 1500€ HT en journée.' vs Kactus Journée 'dès 1&nbsp;250&nbsp;€ HT' — the platforms disagree; confirm what 'journée' covers (hours, setup/teardown, AV) and the 30% deposit terms ('acompte de 30%').",
+    "What are the actual event hours and is a Saturday bookable in 2027? The candidate source publishes NO hours; the Kactus window '07:00 - 23:00' is the only captured window (and a former Kactus listing snippet showed 07:00-01:00).",
+    "Catering: confirm the outside-caterer/delivery position ('Traiteur extérieur autorisé' is published; deliveries unaddressed) and what Kactus's 'Cuisine événementielle' + formulas actually include.",
+    "Alcohol: what is the venue/'Service Conciergerie' position on alcohol service for a private community event (licence question)? No statement on any captured page.",
+    "Is the space suitable for recording/streaming? No statement on any captured page.",
+    "Accessibility: the listing states 'Pas d&#39;accès PMR' / FAQ 'Accès PMR au lieu': Non — confirm whether the venue can accommodate any accessibility needs (Kactus separately lists an 'Accès PMR' service tag, contradicting the ABC Salles policy).",
+    "The listing states 'Ce lieu n&#39;accepte pas les événements dansants.' — confirm this restriction does not affect a daytime community event (no dancing planned, but the policy boundary should be known)."
+  ],
+  "verification_question_kinds": [
+    "capacity",
+    "final_quote",
+    "availability",
+    "booking_terms",
+    "booking_terms",
+    "other_material",
+    "accessibility",
+    "booking_terms"
+  ],
+  "access_issues": [
+    "http://24b.paris/ (the gallery's own site) was unreachable from this host on 2026-12-05: repeated GET attempts returned connection failures (exit 000) across browser UA, Googlebot UA and no UA, http and https, plain and -L; a single HEAD request succeeded earlier in the session before the site stopped responding. No live capture was possible; the Wayback snapshot of 2026-08-12 is the recorded official-site evidence.",
+    "https://kactus.com/fr/lieux/galerie-24b-lieu-d-art-et-d-exception-pour-vos-evenements returns HTTP 404 (captured) — a former Kactus listing for the venue; a search snippet of it showed hours '07:00 - 01:00' (snippet-only, not captured).",
+    "Nominatim carries no building point for 24 bis rue Saint-Roch: the venue-name query returned unrelated galleries and both address queries returned only street-level Rue Saint-Roch ways (all captured; the recorded coordinates are the listing's own JSON-LD pin, street-level)."
+  ],
+  "conflicts": [
+    {
+      "field": "century + area + room count",
+      "detail": "ABC Salles: 'Monument du 17ème siècle', '260 m²', 'Avec ses 5 salles' vs Kactus: 'monument historique du XVIIIe siècle siècle de 250 m²', '4 Salles' + '1 chambre cathédrale en sous-sol' (and 'Répartie sur 5 salles (2 RDC, 3 en sous-sol)'). Both captured; recorded, not resolved.",
+      "captures": [
+        "captures/venues/galerie-24b/abcsalles-listing.html",
+        "captures/venues/galerie-24b/kactus-listing-espace.html"
+      ]
+    },
+    {
+      "field": "capacity",
+      "detail": "ABC Salles: Assis/Débout 100, cocktail/banquet 100, conference/classroom 45 vs Kactus: Réunion/ Théâtre/Rang d'école 50, Cabaret/Banquet/Cocktail 40. Both captured; recorded, not resolved.",
+      "captures": [
+        "captures/venues/galerie-24b/abcsalles-listing.html",
+        "captures/venues/galerie-24b/kactus-listing-espace.html"
+      ]
+    },
+    {
+      "field": "day rate",
+      "detail": "ABC Salles: 'A partir de 1500€ HT en journée.' vs Kactus: 'Tarif Journée - dès 1&nbsp;250&nbsp;€ HT'. Both captured; recorded, not resolved.",
+      "captures": [
+        "captures/venues/galerie-24b/abcsalles-listing.html",
+        "captures/venues/galerie-24b/kactus-listing-espace.html"
+      ]
+    },
+    {
+      "field": "availability window",
+      "detail": "ABC Salles publishes no hours; captured Kactus listing: '07:00 - 23:00'; former Kactus listing (404 now) search snippet showed '07:00 - 01:00' (snippet-only). Recorded, not resolved.",
+      "captures": [
+        "captures/venues/galerie-24b/abcsalles-listing.html",
+        "captures/venues/galerie-24b/kactus-listing-espace.html"
+      ]
+    },
+    {
+      "field": "house number",
+      "detail": "ABC Salles + candidate + official-site snippet: '24 bis rue Saint-Roch' vs Kactus: '24 Rue Saint-Roch' (no bis). Recorded, not resolved.",
+      "captures": [
+        "captures/venues/galerie-24b/abcsalles-listing.html",
+        "captures/venues/galerie-24b/kactus-listing-espace.html"
+      ]
+    },
+    {
+      "field": "PMR access",
+      "detail": "ABC Salles: 'Pas d&#39;accès PMR' + FAQ 'Accès PMR au lieu: Non' vs Kactus services list an 'Accès PMR' tag. Recorded, not resolved; the ABC Salles policy statement is taken as the listing's own claim.",
+      "captures": [
+        "captures/venues/galerie-24b/abcsalles-listing.html",
+        "captures/venues/galerie-24b/kactus-listing-espace.html"
+      ]
+    }
+  ],
+  "notes": [
+    "The venue is a private contemporary-art gallery/centre ('Le 24b ... une galerie et centre d'art contemporain privé au centre de Paris dirigé par Emmanuel Bouvet' — galerieparville.fr search snippet, snippet-only not captured; Kactus has an 'Emmanuel vous parle de son lieu' video block). Event hire is platform-listed.",
+    "Historic character from the listing: 'Monument du 17ème siècle', 'Monument historique', 'Pierres apparentes'; Kactus adds 'voûtes en pierre' and '4 m de hauteur sous plafond'.",
+    "The listing markets the venue to fashion/beauty/food event agencies ('Référencé par des agences événementielles, en particulier dans le secteur de la mode, de la beauté, de la décoration, du fooding') and for 'séminaires, des conférences, des workshops'.",
+    "Singularities from the listing: 'Monument historique' + 'Pierres apparentes'; restrictions: 'Ce lieu n&#39;accepte pas les événements dansants.' and 'Pas d&#39;accès PMR'.",
+    "Contact languages per the listing: Allemand / Anglais / Français ('Service Conciergerie').",
+    "The discovery-lane capture (captures/discovery/galerie-24b-abcsalles.html) is BYTE-IDENTICAL to the deep-dive re-fetch (same SHA-256 prefix 0f2a839c015f283a).",
+    "No git commands run; candidates.json and all other read-only files untouched; no other batch's capture directories touched."
+  ]
+}

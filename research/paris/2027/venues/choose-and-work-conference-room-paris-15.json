@@ -1,0 +1,198 @@
+{
+  "record": "run-a-venue-deep-dive/1",
+  "city": "paris-fr",
+  "task": "t_6c20ed99",
+  "generated_at": "2026-12-05",
+  "generated_by": "jnr-data",
+  "slug_rule_note": "slug = venue name lowercased, the em-dash separator '—' treated as a non-alphanumeric collapsed to a single hyphen (batch-1 records collapsed ' - ' the same way), non-alphanumerics to hyphens, hyphen runs collapsed: 'Choose and Work — conference room Paris 15' -> 'choose-and-work-conference-room-paris-15'. Batch-1 records (t_1ad93d62) established this interpretation; this record follows it.",
+  "event_context": "Decentralized AI Day profile (from candidates.json): 50-125 attendees (50 preferred), Saturday preferred, 09:00-17:00/18:00, theatre setup plus workshop tables, soft USD 5,000 budget. No scoring in this lane.",
+  "slug": "choose-and-work-conference-room-paris-15",
+  "name": "Choose and Work — conference room Paris 15",
+  "city_slug": "paris-fr",
+  "category": "event_space_provider",
+  "venue_status": "open",
+  "venue_status_note": "Live, bookable conference room on the Choose & Work meeting-room platform. The operator's own space page (chooseandwork.fr, space no. CZW-P1398) carries a priced offer valid 2026-11-25 through 2027-11-25 (JSON-LD validFrom/validThrough), a booking-request route ('Demande de réservation' / 'Demander un devis') and published space hours. The page speaks in the operator's voice ('notre salle de conférence', 'Notre centre d'accueil'). No closure signal on the captured page.",
+  "address": "Rue Violet, 75015 Paris",
+  "address_verified_from": [
+    "captures/discovery/chooseandwork-15-conference-gbot.html ('N° de l'espace : CZW-P1398 Rue Violet, 75015, PARIS, France'; 'Situation géographique Rue Violet, 75015, PARIS, France'; JSON-LD PostalAddress streetAddress 'Rue Violet' / postalCode '75015' / addressLocality 'PARIS')",
+    "No house number is published on any captured page — the address is street-level only ('Rue Violet, 75015'). The operator's map pin (JSON-LD GeoCoordinates + the embedded Google Maps iframe q=48.8464224,2.2921087) is the only precise location signal."
+  ],
+  "capacity_comfortable": 100,
+  "capacity_basis": "seated",
+  "capacity_note": "Flagship figure = Théâtre/conférence 100 pers. (the room's own configuration widget 'U 60 pers. Théâtre 100 pers.' and the description 'jusqu'à 100 personnes en format conférence et 60 personnes en séminaire'). The U/seminar configuration is 60. The room 'peut également s'ouvrir avec deux autres salles pour donner un espace de 200 m²' (expandable with two adjacent rooms). 100 seated is inside the 50-125 target band; the theatre-plus-workshop-tables half of the programme would use the 99 m² room plus the two openable adjacent rooms — room assignment is a verification question.",
+  "capacity_public_stated": [
+    {"space": "Page title (operator space page)", "capacity": "up to 100 people, 99 m²", "capture": "captures/discovery/chooseandwork-15-conference-gbot.html", "locator": "'Salle de conférence, PARIS 75015, jusqu'à 100 personnes, 99 m²' (page title, verbatim)"},
+    {"space": "Configuration widget (operator space page)", "capacity": "U 60 pers. / Théâtre 100 pers.", "capture": "captures/discovery/chooseandwork-15-conference-gbot.html", "locator": "'Superficie 99 m² U 60 pers. Théâtre 100 pers.' (verbatim configuration block)"},
+    {"space": "Description (operator space page + JSON-LD)", "capacity": "conference 100 / seminar 60; openable with two other rooms to 200 m²", "capture": "captures/discovery/chooseandwork-15-conference-gbot.html", "locator": "'notre salle de conférence peut accueillir jusqu'à 100 personnes en format conférence et 60 personnes en séminaire' + 'cette salle peut également s'ouvrir avec deux autres salles pour donner un espace de 200 m²'"},
+    {"space": "JSON-LD MeetingRoom node", "capacity": "name 'Salle de conférence, PARIS 75015, jusqu'à 100 personnes, 99 m²'; description repeats conference 100 / seminar 60 / 200 m² openable", "capture": "captures/discovery/chooseandwork-15-conference-gbot.html", "locator": "JSON-LD '@type': 'MeetingRoom', name + description (clean JSON; values as printed)"}
+  ],
+  "screen_status": "confirmed",
+  "wifi_status": "confirmed",
+  "catering_policy": "in_house_available",
+  "recording_suitability": "unknown",
+  "technical_facts": {
+    "screen": {
+      "status": "confirmed",
+      "evidence": "Operator description: 'Équipée en vidéo projection et de micros y compris sans fils' (equipped with video projection and microphones including wireless — source typo 'sans fils' preserved). The candidate trail's 'video projection + wireless mics included' is confirmed verbatim in the capture.",
+      "captures": ["captures/discovery/chooseandwork-15-conference-gbot.html"],
+      "note": "Video projection is published as included; screen size, sound system and per-room AV for the 100-person configuration are not stated — folded into the screen/room question."
+    },
+    "wifi": {
+      "status": "confirmed",
+      "evidence": "The space's 'Caractéristiques du lieu' feature list (rendered + JSON-LD amenityFeature) carries 'Wifi' (value true).",
+      "captures": ["captures/discovery/chooseandwork-15-conference-gbot.html"],
+      "note": "No Wi-Fi capacity figure is published; 50-125-attendee capacity is a verification question."
+    },
+    "recording": {
+      "status": "unknown",
+      "evidence": "No captured page states a recording, filming or streaming policy. The feature list carries 'Signalétique personnalisée' (custom signage) and 'Accueil multilingue', but nothing about recording.",
+      "captures": ["captures/discovery/chooseandwork-15-conference-gbot.html"],
+      "note": "Recording suitability unknown; raised as a verification question (no evidence either way)."
+    },
+    "catering": {
+      "status": "in_house_available",
+      "evidence": "Feature list carries 'Restauration sur place' (on-site catering, value true) and 'Restauration à proximité' (catering nearby, value true). Operator description: 'Notre centre d'accueil propose également la restauration et une hôtellerie simple et paisible.' (the reception centre also offers catering and simple, peaceful accommodation).",
+      "captures": ["captures/discovery/chooseandwork-15-conference-gbot.html"],
+      "note": "On-site catering is claimed ('Restauration sur place' + 'Notre centre d'accueil propose également la restauration'); menu, price and whether it is in-house or a partner service are not stated — folded into the catering question."
+    }
+  },
+  "estimated_cost_usd": 594.06,
+  "cost_basis": "published_rate",
+  "cost_local_amount": 550.0,
+  "cost_local_currency": "EUR",
+  "hourly_rate_usd": null,
+  "estimated_hours": null,
+  "rate_estimate_note": "Headline recorded cost = the operator's published full-day rate 'Tarifs HT à partir de : Journée: 550 €' (page text) = JSON-LD Offer price 550 EUR, unitCode 'DAY', name 'Journée: ', validFrom 2026-11-25 / validThrough 2027-11-25, priceRange '€550' -> 550 EUR HT -> 594.06 USD at ECB reference rate 1.0801 USD/EUR dated 2026-12-04 (captures/venues/_fx/ecb-eur-usd-daily.xml). cost_rate_unit 'day' (JSON-LD unitCode 'DAY'; the ≤ full-day 'Journée' format). 'HT' = hors taxes (excl. VAT); 'à partir de' = from. This is well under the USD 5,000 soft budget. IMPORTANT UPGRADE vs the candidate trail: candidates.json recorded the 550 € day price as 'stated in a search-engine crawl (550 €) — snippet-only, unverified'; the Googlebot SSR capture now carries it verbatim in the page text AND in the JSON-LD Offer, so the value is capture-verified (the cited line contains the claimed value), not snippet-only.",
+  "hourly_rate_local": null,
+  "rate_currency": null,
+  "cost_rate_unit": "day",
+  "cost_evidence": {
+    "value": "Operator space page: 'Tarifs HT à partir de : Journée: 550 €' (page text, printed twice — main block and sticky bar) + JSON-LD Offer {name 'Journée: ', price 550, priceCurrency 'EUR', availability InStock, validFrom '2026-11-25', validThrough '2027-11-25', priceSpecification UnitPriceSpecification {price 550, priceCurrency 'EUR', unitCode 'DAY'}} + JSON-LD priceRange '€550'. The 550 € is a full-day ('Journée') rate, HT (excl. VAT), 'à partir de' (from). The candidate trail's snippet-only 550 € is now capture-verified in both the page text and the JSON-LD. No per-hour rate is published for this space (the two 'Espaces à proximité' cards — Issy-les-Moulineaux spaces 10354 and 10359 — print 'À partir de 770 € /demi-journée' and 'À partir de 250 € /heure', but those are DIFFERENT venues, not this room, and are not used).",
+    "capture": "captures/discovery/chooseandwork-15-conference-gbot.html",
+    "quotes": [
+      "Tarifs HT à partir de : Journée: 550 €",
+      "\"priceRange\": \"€550\"",
+      "\"unitCode\": \"DAY\"",
+      "\"price\": 550",
+      "\"validFrom\": \"2026-11-25\"",
+      "\"validThrough\": \"2027-11-25\""
+    ]
+  },
+  "booking_url": "https://www.chooseandwork.fr/space/czw-p1398-conferencede45a100pers-salledeconference-paris",
+  "booking_path": {
+    "official": {
+      "route": "Operator platform (primary and only route captured): the Choose & Work space page carries 'Demande de réservation' (booking request) and 'Demander un devis' (quote request) beside the 550 € Journée rate; the operator is Choose & Work (footer 'Copyright © 2026 Choose & Work', France HQ '3, rue du Colonel Moll – 75017 PARIS', phone '+33 (0) 1 80 522 522'). Booking runs through the operator's own platform; no separate venue-operated site exists for this room.",
+      "captures": ["captures/discovery/chooseandwork-15-conference-gbot.html"]
+    },
+    "discrepancy_note": "Single booking route (the Choose & Work platform). Whether a free community-run Decentralized AI Day is accepted at the published 550 € Journée rate, and what the written quote covers (AV, catering, staffing), is a booking_terms / final_quote question. The space is part of a 'centre d'accueil' that also offers 'restauration et une hôtellerie simple' — the operator's full offer may bundle services the 550 € day rate does not."
+  },
+  "opening_hours": "JSON-LD openingHoursSpecification on the operator's space page (the only published hours for this space): Saturday 08:30-17:00; Monday-Friday 08:30-18:00 (dayOfWeek entries Saturday, Monday, Tuesday, Wednesday, Thursday, Friday — all opens 08:30). No Sunday entry is published. These are the operator's structured-data space hours; event-day access and setup are not separately stated.",
+  "closing_time": null,
+  "max_booking_hours": null,
+  "event_window_status": "allows_to_5",
+  "event_window_evidence": {
+    "url": "https://www.chooseandwork.fr/space/czw-p1398-conferencede45a100pers-salledeconference-paris",
+    "title": "Salle de conférence, PARIS 75015, jusqu'à 100 personnes, 99 m²",
+    "accessed_on": "2026-12-05",
+    "claim": "JSON-LD openingHoursSpecification on the Choose & Work space page: dayOfWeek 'Saturday' with opens '08:30' and closes '17:00'; dayOfWeek 'Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday' with opens '08:30' and closes '18:00'; no Sunday entry is published. Every published day opens at or before 09:00 and closes at or after 17:00, so a 09:00-17:00 day fits — but Saturday closes exactly at 17:00 (zero margin at close, no teardown time printed).",
+    "capture": "captures/discovery/chooseandwork-15-conference-gbot.html"
+  },
+  "event_window": {
+    "supports_09_17_day": "yes — the operator's published space hours cover a 09:00-17:00 day on every published day: Saturday '08:30'-'17:00' covers it exactly (opens 08:30 ≤ 09:00; closes 17:00 = the event end time — ZERO margin at close, teardown time not printed); Monday-Friday '08:30'-'18:00' covers it with margin (and a 09:00-18:00 day). No Sunday hours are published. Setup access before 09:00 is limited to 30 minutes on Saturday (08:30 open) — confirm setup/teardown (availability).",
+    "note": "The hours are the operator's JSON-LD openingHoursSpecification for the space (the most specific published interval available for this room); they are structured-data claims, not a printed event-booking window. Saturday is the preferred event day and it closes exactly at 17:00, so a 09:00-17:00 Saturday event ends at closing with no teardown margin — a setup/teardown question is raised. Status recorded 'allows_to_5' (covers the 8-hour 09:00-17:00 programme); the 9-hour 09:00-18:00 variant is covered Mon-Fri only, not Saturday.",
+    "capture": "captures/discovery/chooseandwork-15-conference-gbot.html"
+  },
+  "latitude": 48.8464224,
+  "longitude": 2.2921087,
+  "geo": {
+    "method": "Source-provided coordinates: JSON-LD GeoCoordinates on the operator's space page ('latitude': 48.8464224, 'longitude': 2.2921087 — clean JSON numbers), tied to its JSON-LD PostalAddress (streetAddress 'Rue Violet' / postalCode '75015' / addressLocality 'PARIS'), and independently rendered by the page's own embedded map ('Open in Google Maps' iframe src 'https://www.google.com/maps/embed/v1/place?...q=48.8464224,2.2921087&zoom=15' — the same pair). The address is street-level only (no house number published), so the operator's pin is the venue point. Corroborated by one OpenStreetMap Nominatim geocode of 'Rue Violet, 75015 Paris' (2026-12-05, raw response saved): two street-level residential nodes — 'Rue Violet, Quartier de Grenelle' -> 48.8462237, 2.2918439 (~30 m from the source pin) and 'Rue Violet, Dupleix' -> 48.8483617, 2.2937137 (~230 m). Rue Violet spans two quartiers; the operator pin sits on the Grenelle-side segment. Nominatim returns no house-number node (the address carries no house number).",
+    "address_verified_from": "captures/discovery/chooseandwork-15-conference-gbot.html (JSON-LD PostalAddress + GeoCoordinates + embedded Google Maps iframe q=48.8464224,2.2921087)",
+    "nominatim_result": "Successful street-level query (no house number to resolve): OSM type 'residential', display_name 'Rue Violet, Quartier de Grenelle, Paris 15e Arrondissement, Paris, Île-de-France, France métropolitaine, 75015, France' -> 48.8462237, 2.2918439, plus a second 'Rue Violet, Dupleix' node -> 48.8483617, 2.2937137. The operator-provided pin (48.8464224, 2.2921087) is the venue point; the Grenelle street node is ~30 m away.",
+    "capture": "captures/venues/choose-and-work-conference-room-paris-15/nominatim-rue-violet-75015.json",
+    "source_capture": "captures/discovery/chooseandwork-15-conference-gbot.html",
+    "failed_lookups": ["No house-number geocode is possible — the published address is street-level only ('Rue Violet, 75015', no number). Nominatim returned street-level residential nodes for two quartiers (Grenelle ~30 m from the operator pin; Dupleix ~230 m); neither is a venue-tagged point, so the operator-provided pair is recorded as the venue coordinate."]
+  },
+  "photos": {
+    "operator_gallery": {
+      "source": "Operator platform gallery (Choose & Work, the room's operator): 3 images on the operator's S3 bucket (chooseandwork.s3.eu-west-3.amazonaws.com/img/places/987081b0-18e6-4b89-89df-2056be31a2d2/), recorded EXACTLY as the capture prints them — the JSON-LD image array and og:image/twitter:image all end the keys with a trailing '.' and NO file extension. Every one of the 3 as-recorded URLs was live-verified HTTP 200 on 2026-12-05 (re-checked on any non-200; none failed). The guessed extensions (.jpg/.jpeg/.webp appended to each key) all returned HTTP 403 (S3 denies the non-existent keys) — recorded so the trailing-dot keys are not mistaken for broken links.",
+      "count": 3,
+      "files": [
+        "normal_paris-salle-de-conf%C3%A9rence-czw-p1398-001.",
+        "normal_salle-de-conf%C3%A9rence-100-personnes-czw-p1398-002.",
+        "normal_salle-de-conf%C3%A9rence-classique-czw-p1398-003."
+      ],
+      "rights": "Operator footer: 'Copyright © 2026 Choose & Work. Tous droits réservés.' No photographer credits. Research reference only, no redistribution rights recorded.",
+      "captures": ["captures/discovery/chooseandwork-15-conference-gbot.html"],
+      "note": "Full URLs (verbatim from the capture, trailing '.' is part of the S3 key): https://chooseandwork.s3.eu-west-3.amazonaws.com/img/places/987081b0-18e6-4b89-89df-2056be31a2d2/normal_paris-salle-de-conf%C3%A9rence-czw-p1398-001. (and ...-002. / ...-003.). All three verified HTTP 200 on 2026-12-05; the .jpg/.jpeg/.webp variants each verified HTTP 403. Image content not visually verified (no vision tooling in this lane); URLs recorded verbatim from the captures. The two 'Espaces à proximité' cards (Issy-les-Moulineaux spaces) carry their own S3 images with normal extensions — those are different venues and are not recorded here."
+    },
+    "wikimedia": "Not used — the operator gallery covers the bookable room; no Wikimedia image depicting this room was required (rule: Wikimedia only where it depicts the room).",
+    "withheld": []
+  },
+  "food_drink_checks": {
+    "venue_catering": {
+      "status": "in_house_available",
+      "evidence": "Feature list carries 'Restauration sur place' (on-site catering, value true) and 'Restauration à proximité' (catering nearby, value true). Operator description: 'Notre centre d'accueil propose également la restauration et une hôtellerie simple et paisible.' (the reception centre also offers catering and simple, peaceful accommodation).",
+      "captures": ["captures/discovery/chooseandwork-15-conference-gbot.html"],
+      "quotes": ["Restauration sur place", "Notre centre d'accueil propose également la restauration et une hôtellerie simple et paisible."]
+    },
+    "delivery_allowed": {
+      "status": "unknown",
+      "note": "No captured page states a delivery or outside-caterer policy. The closest statements are 'Restauration sur place' (on-site catering offered) and 'Restauration à proximité' (catering nearby) — neither confirms nor denies a self-arranged drop-off delivery.",
+      "question": "Are self-arranged catering deliveries allowed into the room for a private community event (the centre offers 'restauration sur place' — confirm whether an outside caterer or a drop-off of outside food/drink is permitted, and any kitchen/exclusivity rules)?",
+      "captures": ["captures/discovery/chooseandwork-15-conference-gbot.html"]
+    },
+    "alcohol_allowed": {
+      "status": "unknown_event_licence_question",
+      "note": "Event alcohol is a licence question and is never a yes without a captured statement. No captured page states an event alcohol policy. The centre offers 'restauration' (catering) — whether alcohol is served, and the licence position for a privately-organised community event, are unstated.",
+      "question": "What is the event alcohol position for a private community event (service licence, who may serve, permitted hours, corkage for a self-arranged caterer)? The centre's catering offer does not answer this.",
+      "captures": ["captures/discovery/chooseandwork-15-conference-gbot.html"]
+    }
+  },
+  "transit": [
+    {"station": "unknown — no station is published on the space page", "lines": "The 'Situation géographique' block shows only 'Rue Violet, 75015, PARIS, France' + an 'Open in Google Maps' embed (q=48.8464224,2.2921087); no metro/RER/bus station or walking time is printed anywhere on the captured page.", "walk": null, "source": "Operator space page (absence recorded, not inferred)", "capture": "captures/discovery/chooseandwork-15-conference-gbot.html", "locator": "'Situation géographique Rue Violet, 75015, PARIS, France Open in Google Maps PARIS' — no transit block"},
+    {"station": "QUESTION (transit):", "lines": "What is the nearest metro/RER station (and walking time) to the Rue Violet space? Explicit unknown + question recorded per the per-record transit rule — a street-level address with no published transit cannot be resolved from the capture, and no authoritative source was captured this run.", "walk": null, "source": "verification question", "capture": "captures/discovery/chooseandwork-15-conference-gbot.html", "locator": "n/a — raised as a verification question (transit)"}
+  ],
+  "source_url": "https://www.chooseandwork.fr/space/czw-p1398-conferencede45a100pers-salledeconference-paris",
+  "source_title": "Salle de conférence, PARIS 75015, jusqu'à 100 personnes, 99 m²",
+  "accessed_on": "2026-12-05",
+  "candidate_source": {
+    "name": "Choose and Work — conference room Paris 15",
+    "source_url": "https://www.chooseandwork.fr/space/czw-p1398-conferencede45a100pers-salledeconference-paris",
+    "accessed_on": "2026-12-05",
+    "capture": "captures/discovery/chooseandwork-15-conference-gbot.html",
+    "capacity_public": "SSR listing: up to 100 people conference / 60 seminar, 99 m²; openable with two adjacent rooms to 200 m²; video projection + wireless mics included; accessible; day price stated in a search-engine crawl (550 €) — snippet-only, unverified",
+    "fit_reason": "Bright 15e conference room opening onto a 7,000 m² garden, with catering and simple accommodation on site; mid-band 100-person conference capacity. Captured via Googlebot UA after the normal UA returned a JS shell."
+  },
+  "sources": [
+    {"url": "https://www.chooseandwork.fr/space/czw-p1398-conferencede45a100pers-salledeconference-paris", "title": "Salle de conférence, PARIS 75015, jusqu'à 100 personnes, 99 m² (Choose & Work space CZW-P1398; captured via Googlebot UA after the default UA returned a JS shell)", "http_code": 200, "accessed_on": "2026-12-05", "capture": "captures/discovery/chooseandwork-15-conference-gbot.html", "role": "candidate source + operator space page: title 'jusqu'à 100 personnes, 99 m²', 'N° de l'espace : CZW-P1398 Rue Violet, 75015', configuration 'Superficie 99 m² U 60 pers. Théâtre 100 pers.', description (conference 100 / seminar 60 / 200 m² openable / 'jardin de 7 000 m²' / 'vidéo projection et de micros y compris sans fils' / 'restauration et une hôtellerie simple'), feature list (Accès handicapés/ERP/Signalétique personnalisée/Accueil visiteurs/Accueil multilingue/Lumière de jour/Wifi/Accès terrasse-balcon/Restauration sur place/Restauration à proximité), 'Tarifs HT à partir de : Journée: 550 €', JSON-LD MeetingRoom (geo 48.8464224/2.2921087, openingHoursSpecification Sat 08:30-17:00 + Mon-Fri 08:30-18:00 no Sunday, Offer 550 EUR DAY valid 2026-11-25→2027-11-25, priceRange '€550', amenityFeature), 3-image S3 gallery (trailing-dot keys), 'Demande de réservation'/'Demander un devis', operator footer + HQ '3, rue du Colonel Moll – 75017 PARIS' + '+33 (0) 1 80 522 522'"},
+    {"url": "https://nominatim.openstreetmap.org/search?q=Rue+Violet%2C+75015+Paris%2C+France&format=jsonv2&limit=3&addressdetails=1", "title": "Nominatim geocode response (JSON)", "http_code": 200, "accessed_on": "2026-12-05", "capture": "captures/venues/choose-and-work-conference-room-paris-15/nominatim-rue-violet-75015.json", "role": "coordinate corroboration: two street-level residential nodes (Grenelle ~30 m from the operator pin; Dupleix ~230 m); no house-number node (address is street-level only)"},
+    {"url": "https://www.ecb.europa.eu/stats/eurofxref/eurofxref-daily.xml", "title": "ECB euro reference rates (USD 1.0801, 2026-12-04)", "http_code": 200, "accessed_on": "2026-12-04", "capture": "captures/venues/_fx/ecb-eur-usd-daily.xml", "role": "EUR->USD conversion rate for the rate-derived comparison (shared capture from earlier batches)"}
+  ],
+  "needs_human_verify": true,
+  "verification_questions": [
+    "Booking terms: the only route is the Choose & Work platform ('Demande de réservation' / 'Demander un devis' at the 550 € Journée rate) — is a free community-run Decentralized AI Day accepted, and what does the written quote cover (AV, catering, staffing)? The space is part of a 'centre d'accueil' that also offers 'restauration et une hôtellerie simple'.",
+    "Cost: the published 'Tarifs HT à partir de : Journée: 550 €' is 'from' and HT (excl. VAT) — confirm the written quote for a 09:00-17:00 day including AV, catering and any staffing. (550 EUR HT = 594.06 USD at ECB 1.0801, 2026-12-04 — well under the USD 5,000 soft budget.)",
+    "Room assignment: the 99 m² room (Théâtre 100 / U 60) 'peut également s'ouvrir avec deux autres salles pour donner un espace de 200 m²' — confirm the workshop-table configuration and which adjacent rooms open for a 50-125 theatre-plus-workshop event.",
+    "Event window / availability: Saturday closes exactly at 17:00 (zero margin for a 09:00-17:00 day; setup limited to 30 min from the 08:30 open) and no Sunday hours are published — confirm event-day access, setup and teardown, and whether a Saturday 09:00-17:00 booking is standard.",
+    "Screen/AV: 'vidéo projection et de micros y compris sans fils' is included — confirm screen size, sound system and per-room AV for the 100-person configuration.",
+    "Wi-Fi: 'Wifi' is listed with no capacity figure — is guest Wi-Fi sufficient for 50-125 attendees?",
+    "Transit: no station is published on the space page (explicit unknown) — what is the nearest metro/RER station and walking time to the Rue Violet space?",
+    "Food/drink: the centre offers 'restauration sur place' — what is the catering menu/price, are self-arranged deliveries allowed, and what is the event alcohol position (licence, who may serve, permitted hours)?"
+  ],
+  "verification_question_kinds": ["booking_terms", "final_quote", "room_assignment", "availability", "screen", "wifi", "transit", "booking_terms"],
+  "access_issues": [
+    "The space page is JS-rendered: the default UA returned a 4 739-byte JS shell (the discovery _fetch.log line 'chooseandwork-15-conference | 200 | 4739' records that first attempt); the capture file on disk (111 005 bytes) is the Googlebot-UA SSR version that carries the full content. The discovery lane re-fetched with Googlebot UA per its method note; the static shell was not separately retained under this batch's capture directory.",
+    "The operator's 3 S3 image keys end with a trailing '.' and NO file extension (the JSON-LD image array + og:image/twitter:image all print them that way). All 3 as-recorded URLs verified HTTP 200 on 2026-12-05; the guessed .jpg/.jpeg/.webp variants each verified HTTP 403. Recorded exactly as printed so the trailing-dot keys are not mistaken for broken links.",
+    "The address is street-level only ('Rue Violet, 75015', no house number) — no house-number geocode is possible; the operator's map pin is the venue point and Nominatim corroborates only at street level (two quartier segments).",
+    "No transit information is published on the space page (no metro/RER/bus station or walking time) — recorded as an explicit unknown + question per the per-record transit rule; no authoritative transit source was captured this run.",
+    "The 550 € day price was 'snippet-only, unverified' in candidates.json (from a search-engine crawl); this deep-dive VERIFIES it in the Googlebot SSR capture (page text 'Tarifs HT à partir de : Journée: 550 €' + JSON-LD Offer price 550 unitCode DAY) — the value is now capture-backed, not snippet-only.",
+    "The two 'Espaces à proximité' cards (Issy-les-Moulineaux spaces 10354 'À partir de 770 € /demi-journée' and 10359 'À partir de 250 € /heure') are DIFFERENT venues shown as nearby suggestions; their prices are not this room's rates and are not used."
+  ],
+  "notes": [
+    "Operator/venue: a 99 m² conference room (space no. CZW-P1398) on the Choose & Work meeting-room platform, Rue Violet 75015, described as 'Lieu de travail calme pour vos conférences dans Paris 15 ème', 'lumineuse et donne accès directement sur le jardin de 7 000 m²'. The operator's 'centre d'accueil' also offers 'la restauration et une hôtellerie simple et paisible'. Choose & Work is a meeting-room/coworking network (HQ '3, rue du Colonel Moll – 75017 PARIS', '+33 (0) 1 80 522 522').",
+    "Quote convention: quotes are recorded as exact substrings of the cited capture's rendered text (tags stripped, entities decoded, whitespace collapsed — what a reviewer re-derives from the page); JSON-LD values are cited in their clean-JSON form (this page's JSON-LD is not escaped, unlike the ABC Salles capture). Source typographic quirks are preserved verbatim (e.g. 'sans fils' typo, '15 ème', 'Journée: ' with trailing space in the offer name). Every quoted string was verified present in the cited file on 2026-12-05.",
+    "capacity_public_stated records every capacity figure the capture carries (title 100/99 m², configuration widget U 60 / Théâtre 100, description conference 100 / seminar 60 / 200 m² openable, JSON-LD MeetingRoom) — per the hardened rule, nothing is left null against a capture that has numbers.",
+    "The 550 € Journée rate is the only rate for THIS room; it is capture-verified (page text + JSON-LD Offer), upgrading the candidate trail's 'snippet-only, unverified' status. cost_rate_unit 'day' from the JSON-LD unitCode 'DAY'.",
+    "No git commands run; candidates.json and all other read-only files untouched; no other batch's capture directories touched."
+  ]
+}

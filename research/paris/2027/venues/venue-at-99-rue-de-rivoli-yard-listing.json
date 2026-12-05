@@ -1,0 +1,228 @@
+{
+  "record": "run-a-venue-deep-dive/1",
+  "city": "paris-fr",
+  "task": "t_b472be42",
+  "generated_at": "2026-12-05",
+  "generated_by": "jnr-content",
+  "slug_rule_note": "slug = venue name lowercased, non-alphanumerics to hyphens: 'Venue at 99 Rue de Rivoli (YARD listing)' -> 'venue-at-99-rue-de-rivoli-yard-listing'. Batch-1 records (t_1ad93d62) established this interpretation; this record follows it. The record keeps the candidate name for traceability; the address resolves to Les Salles du Carrousel (Le Carrousel du Louvre), operated by Viparis — see identified_as.",
+  "event_context": "Decentralized AI Day profile (from candidates.json): 50-125 attendees (50 preferred), Saturday preferred, 09:00-17:00/18:00, theatre setup plus workshop tables, soft USD 5,000 budget. No scoring in this lane.",
+  "slug": "venue-at-99-rue-de-rivoli-yard-listing",
+  "name": "Venue at 99 Rue de Rivoli (YARD listing)",
+  "identified_as": "Les Salles du Carrousel (Le Carrousel du Louvre), 99 rue de Rivoli, 75001 Paris — event spaces operated by Viparis. The YARD listing carries the address only (its JSON-LD Place name is literally '99 Rue de Rivoli'); the operator's own site at the same address names the venue 'Les Salles du Carrousel'. The venue name on the listing itself remains unresolved.",
+  "city_slug": "paris-fr",
+  "category": "event_space_provider",
+  "venue_status": "open",
+  "venue_status_note": "Actively marketed event venue: Viparis operator pages live (home/Espaces/Accès/Solutions/Traiteur), quote form 'Demander un devis' on the venue pages, named sales contact ('Félicia SANCHEZ', 'Chargée commerciale pré-vente'). The YARD event listing it comes from is a past event ('This is a past event.' — Hack The Block 2026, 11-12 April 2026). No closure signal on any captured page.",
+  "address": "99 rue de Rivoli, 75001 Paris (Le Carrousel du Louvre - Les Salles du Carrousel)",
+  "address_verified_from": [
+    "captures/venues/venue-at-99-rue-de-rivoli-yard-listing/yard-hack-the-block-2026.html (location definition list: 'Address' label + '99 Rue de Rivoli' value, 'City' label + 'Paris' value; JSON-LD Place name '\"name\":\"99 Rue de Rivoli\"' with PostalAddress addressLocality 'Paris')",
+    "captures/venues/venue-at-99-rue-de-rivoli-yard-listing/viparis-salles-du-carrousel.html ('Adresse' block lines: 'Le Carrousel du Louvre - Les Salles du Carrousel' + '99 rue de Rivoli' + '75001 Paris')",
+    "captures/venues/venue-at-99-rue-de-rivoli-yard-listing/viparis-carrousel-acces.html (heading 'Les accès aux Salles du Carrousel' + address lines '99 rue de Rivoli' + '75001 Paris')",
+    "captures/venues/venue-at-99-rue-de-rivoli-yard-listing/viparis-carrousel-espaces.html (embedded venue payload carries the literal string '99 Rue de Rivoli, 75001 Paris')",
+    "captures/venues/venue-at-99-rue-de-rivoli-yard-listing/maps-link-resolution.txt (the YARD 'Google Maps View location' link resolves to a Google Maps place labelled '99 Rue de Rivoli, 75001 Paris, France')",
+    "captures/venues/venue-at-99-rue-de-rivoli-yard-listing/nominatim-99-rue-de-rivoli-75001.json (OSM house node display_name '99, Rue de Rivoli, Saint-Germain-l'Auxerrois, Paris 1er Arrondissement, Paris, Île-de-France, France métropolitaine, 75001, France')"
+  ],
+  "capacity_comfortable": 450,
+  "capacity_basis": "cocktail (Foyer A — the smallest published unit; no published unit falls in the 50-125 band)",
+  "capacity_note": "Every published capacity figure is far above the 50-125 target band: the venue's smallest published unit is Foyer A at 450 cocktail (fiche technique PDF); the four event spaces run 500-4 000 and the venue-wide claim is '6 635 m² d'espaces réceptifs accueillant de 500 à 4 000 personnes'. The operator offers the site 'en privatisation et semi-privatisation' — whether a small semi-privatisation fits 50-125 is a verification question (room_assignment). capacity_comfortable records the smallest published unit so the scoring lane sees the floor of the published range, not the flagship figure.",
+  "capacity_public_stated": [
+    {"space": "Venue-wide (operator home page)", "capacity": "6 635 m² d'espaces réceptifs accueillant de 500 à 4 000 personnes; 4 espaces polyvalents de 750 à 1 900 m²; Des gradins rétractables de 500 à 2 200 places", "capture": "captures/venues/venue-at-99-rue-de-rivoli-yard-listing/viparis-salles-du-carrousel.html", "locator": "home-page stat lines, each a literal string on the page"},
+    {"space": "Le Foyer", "capacity": "1 310 m²; ceiling height 5.30 m; divisible en deux parties; vestiaire", "capture": "captures/venues/venue-at-99-rue-de-rivoli-yard-listing/viparis-carrousel-espaces.html", "locator": "'Le Foyer' block: '1 310 m²' + 'Hauteur maximale sous plafond : 5.30 m' + 'Espace sécable' + 'Un vestiaire' (height line is plain in the raw file)"},
+    {"space": "Espace Le Nôtre", "capacity": "1900 m²; ceiling height 6,27 m; Des gradins rétractables de 500 à 1 600 places; Des prosceniums", "capture": "captures/venues/venue-at-99-rue-de-rivoli-yard-listing/viparis-carrousel-espaces.html", "locator": "'Espace Le Nôtre' block: '1900 m²' + height value '6,27 m' (raw line 'Hauteur maximale sous plafond&nbsp;: 6,27 m&nbsp;') + 'Des gradins rétractables de 500 à 1 600 places'"},
+    {"space": "Espace Gabriel", "capacity": "750 m²; ceiling height 6,33 m; Un gradin de 520 personnes; Peut être réuni à l'espace Delorme pour créer un espace de 2500 m² pouvant accueillir 2200 personnes", "capture": "captures/venues/venue-at-99-rue-de-rivoli-yard-listing/viparis-carrousel-espaces.html", "locator": "'Espace Gabriel' block: '750 m²' + height value '6,33 m' (raw 'Hauteur maximale sous plafond&nbsp;: 6,33 m&nbsp;') + 'Un gradin de 520 personnes' + the 2500 m²/2200 personnes sentence (verbatim)"},
+    {"space": "Espace Soufflot", "capacity": "925 m²; ceiling height 6,20 m; Office traiteur séparé; Coursive technique; Monte-charges", "capture": "captures/venues/venue-at-99-rue-de-rivoli-yard-listing/viparis-carrousel-espaces.html", "locator": "'Espace Soufflot' block: '925 m²' + height value '6,20 m' (raw 'Hauteur maximale sous plafond&nbsp;: &nbsp;6,20 m&nbsp;') + 'Office traiteur séparé' + 'Coursive technique' + 'Monte-charges'"},
+    {"space": "Espace Delorme", "capacity": "1 600 m²; ceiling height 6,33 m; Des gradins rétractables de 500 à 1 200 places; Des prosceniums", "capture": "captures/venues/venue-at-99-rue-de-rivoli-yard-listing/viparis-carrousel-espaces.html", "locator": "'Espace Delorme' block: '1 600 m²' + height value '6,33 m' (raw 'Hauteur maximale sous plafond&nbsp;: &nbsp;&nbsp;6,33 m&nbsp;') + 'Des gradins rétractables de 500 à 1 200 places'"},
+    {"space": "Operator fiche technique PDF — full capacity table (pypdf text extraction; PDF named 'FICHE TECHNIQUE - TECHNICAL SHEET_CDL_FR-EN.pdf' in the page payload; doc ref 'CSC2503-1')", "capacity": "Le Nôtre 1 900 m² / 6,27 m: théâtre 1 600, classe 1 000, cocktail 1 600, repas assis 1 400; Soufflot 925 m² / 6,20 m: 500 / 260 / 800 / 600, gradins n/a; Gabriel 750 m² / 6,33 m: 500 / 300, cocktail n/a, repas assis n/a, gradins 520; Delorme 1 600 m² / 6,33 m: 1 380 / 780 / 1 400 / 1 000; Gabriel+Delorme 2 500 m² / 6,33 m: 2 300 / 1 470 / 2 400 / 1 800, gradins 2 200; Foyer A 530 m² / 5,30 m: cocktail 450; Foyer B 780 m² / 5,30 m (column alignment of the 450 value ambiguous across the two text extractors — not recorded)", "capture": "captures/venues/venue-at-99-rue-de-rivoli-yard-listing/viparis-fiche-technique.pdf", "locator": "capacity table; header cells 'CAPACITÉ*' 'SURFACE' 'HAUTEUR MAX. SOUS PLAFOND' 'THÉÂTRE' 'CLASSE' 'COCKTAIL' 'REPAS ASSIS' 'GRADINS' (each verified in the PDF text); footnotes: 'L'effectif total est limité à 6 478 personnes dans son ensemble (public et personnel d'exploitation compris)' (U+2019 apostrophes as printed) + '* non contractuel' + 'Delorme en gradins et Gabriel à plat'. PDF quotes are pypdf text extraction with whitespace normalized."},
+    {"space": "Event structure (operator Espaces page)", "capacity": "4 espaces modernes et élégants desservis par un Foyer majestueux; offered 'en privatisation et semi-privatisation'", "capture": "captures/venues/venue-at-99-rue-de-rivoli-yard-listing/viparis-carrousel-espaces.html", "locator": "'Tous les espaces des Salles du Carrousel' intro paragraph"},
+    {"space": "YARD listing (candidate source)", "capacity": "none published — the listing carries the address only, no capacity figure", "capture": "captures/discovery/hack-the-block-yard.html", "locator": "whole page: no capacity statement (address-only venue listing)"}
+  ],
+  "screen_status": "unknown",
+  "wifi_status": "unknown",
+  "catering_policy": "unknown",
+  "recording_suitability": "unknown",
+  "technical_facts": {
+    "screen": {
+      "status": "unknown",
+      "evidence": "Venue-level AV equipment is published: 'Les Salles du Carrousel ont été équipées en partenariat avec Magnum, fournisseur de solutions haut de gamme ; il offre à ce titre des solutions techniques audiovisuelles à la pointe de la technologie.' (Audiovisuel & Multimédia solution page). No per-room screen/projector inventory appears in any static capture.",
+      "captures": ["captures/venues/venue-at-99-rue-de-rivoli-yard-listing/viparis-solutions-audiovisuel.html"],
+      "note": "AV equipment statement is venue-level only; per-room screen inventory for the booked space is a verification question (screen)."
+    },
+    "wifi": {
+      "status": "unknown",
+      "evidence": "No Wi-Fi statement on any captured page.",
+      "captures": [],
+      "note": "Event Wi-Fi for 50-125 attendees is a verification question (wifi)."
+    },
+    "recording": {
+      "status": "unknown",
+      "evidence": "No recording statement on any captured page. The venue hosts 'salons, défilés, conférences, assemblées générales, lancements de produit, …' (Espaces page) and an 'Audiovisuel & Multimédia' solution page exists, but no static capture states a recording/captation policy.",
+      "captures": ["captures/venues/venue-at-99-rue-de-rivoli-yard-listing/viparis-carrousel-espaces.html", "captures/venues/venue-at-99-rue-de-rivoli-yard-listing/viparis-solutions-audiovisuel.html"],
+      "note": "Recording suitability is a verification question (screen/AV)."
+    },
+    "catering": {
+      "status": "partner_caterers_published",
+      "evidence": "The operator publishes a partner-caterer page ('Les traiteurs'): Fleur de Mets ('Traiteur éco-responsable haut de gamme', 'Capacité jusqu’à 7000 couverts' — U+2019 as printed), Grand Chemin Traiteur, Kardamone Réceptions, Lenôtre, Le Traiteur Té, Maison à table, and others. Espace Soufflot carries an 'Office traiteur séparé'. No in-house kitchen is stated on any page.",
+      "captures": ["captures/venues/venue-at-99-rue-de-rivoli-yard-listing/viparis-solutions-traiteurs.html", "captures/venues/venue-at-99-rue-de-rivoli-yard-listing/viparis-carrousel-espaces.html"],
+      "note": "Catering is arranged through the operator's partner network (and a dedicated catering office in Soufflot); whether a free community-run event may use the partner route or bring its own caterer is a verification question (booking_terms)."
+    }
+  },
+  "estimated_cost_usd": null,
+  "cost_basis": "unknown",
+  "cost_local_amount": null,
+  "cost_local_currency": null,
+  "hourly_rate_usd": null,
+  "estimated_hours": null,
+  "rate_estimate_note": null,
+  "hourly_rate_local": null,
+  "rate_currency": null,
+  "cost_rate_unit": "unknown",
+  "cost_evidence": {
+    "published_rates": [],
+    "note": "No rate is published on any captured page. Booking is quote-based: 'Demander un devis' form on the venue pages, named contact 'Félicia SANCHEZ' ('Chargée commerciale pré-vente') with 'sales@viparis.com'. No USD conversion invented; cost stays unknown (cost_unknown / final_quote question raised)."
+  },
+  "booking_url": "https://www.viparis.com/nos-lieux/les-salles-du-carrousel",
+  "booking_path": {
+    "official": {
+      "route": "Viparis operator site (venue pages): quote form 'Demander un devis' + 'sales@viparis.com' + named contact 'Félicia SANCHEZ' ('Chargée commerciale pré-vente'; bio: 'Membre de l'équipe Viparis depuis janvier 2024, mon rôle consiste à prendre en charge toutes les demandes entrantes pour vos projets d'événements' — ASCII apostrophes as printed).",
+      "capture": "captures/venues/venue-at-99-rue-de-rivoli-yard-listing/viparis-salles-du-carrousel.html",
+      "quotes": ["Demander un devis", "sales@viparis.com", "Félicia SANCHEZ", "Chargée commerciale pré-vente", "Membre de l'équipe Viparis depuis janvier 2024"]
+    },
+    "event_listing_registration": {
+      "route": "The YARD listing's registration route is the hackathon's own sign-up, not a venue booking: JSON-LD offers URL 'https://airtable.com/appIq1Ns8GmpH5BcL/pag5gaCIywHmPexBZ/form' and organizer URL 'https://www.parisblockchainweek.com/hackathon' (the latter now resolves to the Signal Week 2027 site — captured 2026-12-05; it carries no 2026 hackathon venue information).",
+      "capture": "captures/venues/venue-at-99-rue-de-rivoli-yard-listing/yard-hack-the-block-2026.html"
+    },
+    "discrepancy_note": "Hackathon-venue conflict UNRESOLVED from captures (discovery-lane conflict recorded in candidates.json): YARD lists '99 Rue de Rivoli' for Hack The Block 2026; an organizer-side snippet quoted in candidates.json named 'La Faïencerie, Rue de Paradis 18, 75010, Paris' but that text is absent from the static organizer capture (captures/discovery/hack-the-block-xrpl-commons.html gives only the place values 'Paris, Île-de-France' under its 'Where'/'Place' definition-list labels, and JSON-LD '\"name\":\"Paris, Île-de-France\"'). This record makes no hackathon-precedent claim; the venue identification rests on the address resolving to the Viparis-operated Les Salles du Carrousel."
+  },
+  "opening_hours": null,
+  "closing_time": null,
+  "max_booking_hours": null,
+  "event_window_status": "unknown",
+  "event_window_evidence": null,
+  "event_window": {
+    "supports_09_17_day": "unknown — no event-day opening/closing hours are published on any captured page (the venue pages carry no hours block). Whether a 09:00-17:00 event day plus setup access is available is a verification question (availability).",
+    "note": "The site sits inside the Le Carrousel du Louvre shopping centre: 'Les Salles du Carrousel se situent dans le centre de shopping Le Carrousel du Louvre. Plusieurs accès piétons sont possibles :' (Accès page). The shopping centre's hours are not the event-space hours and are not recorded as such.",
+    "capture": "captures/venues/venue-at-99-rue-de-rivoli-yard-listing/viparis-carrousel-acces.html"
+  },
+  "latitude": 48.862766,
+  "longitude": 2.3348007,
+  "geo": {
+    "method": "Source-provided location link: the YARD listing's 'Google Maps View location' anchor (href 'https://maps.app.goo.gl/scezXFdhJhryfGpc7') resolves (HTTP 200, 2026-12-05) to a Google Maps place labelled '99 Rue de Rivoli, 75001 Paris, France' whose URL carries the place point coordinates 48.862766, 2.3348007 (!3d48.862766!4d2.3348007). Address verified from the same YARD capture ('99 Rue de Rivoli' + JSON-LD PostalAddress) and the Viparis operator pages ('99 rue de Rivoli' + '75001 Paris'; the Espaces-page payload also carries the literal '99 Rue de Rivoli, 75001 Paris'). Independently corroborated by one OpenStreetMap Nominatim geocode of the verified address (2026-12-05, raw response saved): address-level house node at '99, Rue de Rivoli, Saint-Germain-l'Auxerrois, Paris 1er Arrondissement, Paris, Île-de-France, France métropolitaine, 75001, France' -> 48.8627337, 2.3348359 (~4 m from the source pair).",
+    "address_verified_from": "captures/venues/venue-at-99-rue-de-rivoli-yard-listing/yard-hack-the-block-2026.html + viparis-salles-du-carrousel.html + viparis-carrousel-acces.html + viparis-carrousel-espaces.html + maps-link-resolution.txt + nominatim-99-rue-de-rivoli-75001.json",
+    "nominatim_result": "Successful address query: OSM type 'house', display_name '99, Rue de Rivoli, Saint-Germain-l'Auxerrois, Paris 1er Arrondissement, Paris, Île-de-France, France métropolitaine, 75001, France'. Nominatim carries no venue-tagged point for the event spaces, so the source-provided pair is the venue point.",
+    "capture": "captures/venues/venue-at-99-rue-de-rivoli-yard-listing/nominatim-99-rue-de-rivoli-75001.json",
+    "source_capture": "captures/venues/venue-at-99-rue-de-rivoli-yard-listing/maps-link-resolution.txt",
+    "payload_marker_note": "The Nuxt payload embedded in the Espaces page also contains a venue-marker pair (48.8627829, 2.3302223) attached to a stock 'lieu' image entity; its context is unclear and it sits ~350 m west of the address point — NOT used. The recorded point is the YARD-resolved Google place point, corroborated by the Nominatim house node.",
+    "failed_lookups": []
+  },
+  "photos": {
+    "operator_gallery": {
+      "source": "Viparis keekpeek DAM embedded in the Salles du Carrousel pages (82 distinct base assets across 19 media folders; URL pattern https://assets3.keepeek.com/medias/domain361/<folder>/<asset>-large.jpg). A fixed sample of one -large.jpg rendition per folder (19 URLs) was live-verified HTTP 200 on 2026-12-05; the full verification list is saved with statuses.",
+      "count": 19,
+      "files": [
+        "media100079/23746-er113iqdfn-large.jpg",
+        "media100080/24100-5fv1qf2db2-large.jpg",
+        "media100081/24337-htn4o1d01c-large.jpg",
+        "media100082/24874-xtvr8gb748-large.jpg",
+        "media100083/24937-heimu514et-large.jpg",
+        "media100084/25234-28wbr0pvl3-large.jpg",
+        "media100085/25681-i366w3mhtq-large.jpg",
+        "media100086/25936-bc97eajqfn-large.jpg",
+        "media100089/26878-vj7oe624ur-large.jpg",
+        "media100090/27205-trmbpaeawt-large.jpg",
+        "media100091/27301-rdyvy8rv7b-large.jpg",
+        "media100093/27976-42a25vf59n-large.jpg",
+        "media100096/28960-r8teal4kk5-large.jpg",
+        "media100125/37767-g4g0oi9eim-large.jpg",
+        "media100144/43241-cj3sudh9cv-large.jpg",
+        "media100149/44945-c8nfh9l549",
+        "media100166/49981-wuxkhgnh5n-large.jpg",
+        "media100177/53112-x59bh24ulq-large.jpg",
+        "media100181/54595-54mngb4oms-large.jpg"
+      ],
+      "rights": "Operator's own DAM (assets3.keepeek.com, Viparis domain361); no image-licence statement on the pages — research reference only, no redistribution rights recorded.",
+      "captures": ["captures/venues/venue-at-99-rue-de-rivoli-yard-listing/viparis-carrousel-espaces.html", "captures/venues/venue-at-99-rue-de-rivoli-yard-listing/keepeek-gallery-verified-20261205.txt"],
+      "note": "Image content not visually verified (no vision tooling in this lane); URLs recorded verbatim from the captures, one per DAM folder, each live-verified HTTP 200 (statuses recorded in keepeek-gallery-verified-20261205.txt). The DAM embeds 82 distinct base assets; the remaining assets were not individually verified. The YARD hero image (https://www.yard.global/media/2025/12/hack-the-block-2026-34383.jpg, verified HTTP 200) is event-listing imagery on a third-party platform, not an operator room photo — recorded as context only."
+    },
+    "wikimedia": "Not used — Commons searches for Salles du Carrousel and Carrousel du Louvre interior (both captured 2026-12-05: commons-search-carrousel.json, commons-search-carrousel-louvre.json) returned Place du Carrousel square / shopping-centre imagery, nothing clearly depicting a bookable event room; the operator gallery is recorded instead (rule: Wikimedia only where it depicts the room).",
+    "withheld": []
+  },
+  "food_drink_checks": {
+    "venue_catering": {
+      "status": "partner_caterers_published",
+      "evidence": "Operator partner-caterer page ('Les traiteurs'): Fleur de Mets 'Capacité jusqu’à 7000 couverts' (U+2019 as printed), Grand Chemin Traiteur, Kardamone Réceptions, Lenôtre, Le Traiteur Té, Maison à table; Espace Soufflot carries an 'Office traiteur séparé'. No in-house kitchen stated.",
+      "captures": ["captures/venues/venue-at-99-rue-de-rivoli-yard-listing/viparis-solutions-traiteurs.html", "captures/venues/venue-at-99-rue-de-rivoli-yard-listing/viparis-carrousel-espaces.html"],
+      "quotes": ["Capacité jusqu’à 7000 couverts", "Office traiteur séparé"],
+      "question": "Can a free community-run event book through the operator's partner-caterer route, and are there minimum-spend or exclusivity conditions at this venue class?"
+    },
+    "delivery_allowed": {
+      "status": "unknown",
+      "note": "No captured page states a delivery or outside-catering policy.",
+      "question": "Are self-arranged catering deliveries allowed into the venue (the partner-caterer page does not state an exclusivity rule)?",
+      "captures": []
+    },
+    "alcohol_allowed": {
+      "status": "unknown_event_licence_question",
+      "note": "Event alcohol is a licence question. No captured page states an alcohol policy for events at this venue. Never recorded as yes without a captured statement.",
+      "question": "What is the event alcohol position for a privately-organized community event (service licence, who may serve, permitted hours)?",
+      "captures": []
+    }
+  },
+  "transit": [
+    {"station": "Palais Royal – Musée du Louvre", "lines": "Métro 1 et 7 (station, sortie 6)", "walk": null, "source": "Viparis Accès page", "capture": "captures/venues/venue-at-99-rue-de-rivoli-yard-listing/viparis-carrousel-acces.html", "locator": "'METRO' block: 'Lignes 1 et 7, station Palais Royal – Musée du Louvre - sortie 6' (verbatim)"},
+    {"station": "Palais Royal – Musée du Louvre / Palais Royal – Comédie Française / Musée du Louvre (bus)", "lines": "Bus 21, 27, 39, 48, 67, 68, 69, 72, 81, 95", "walk": null, "source": "Viparis Accès page", "capture": "captures/venues/venue-at-99-rue-de-rivoli-yard-listing/viparis-carrousel-acces.html", "locator": "'BUS' block: 'Lignes 21, 27, 39, 48, 67, 68, 69, 72, 81, 95, arrêts Palais Royal – Musée du Louvre ou Palais Royal – Comédie Française ou Musée du Louvre' (verbatim)"},
+    {"station": "Access note", "lines": "The venue sits inside the Le Carrousel du Louvre shopping centre; 'Plusieurs accès piétons sont possibles'.", "walk": null, "source": "Viparis Accès page", "capture": "captures/venues/venue-at-99-rue-de-rivoli-yard-listing/viparis-carrousel-acces.html", "locator": "'Les Salles du Carrousel se situent dans le centre de shopping Le Carrousel du Louvre. Plusieurs accès piétons sont possibles :' (verbatim)"}
+  ],
+  "source_url": "https://www.yard.global/event/hack-the-block-2026/",
+  "source_title": "Hack The Block 2026 | YARD",
+  "accessed_on": "2026-12-05",
+  "candidate_source": {
+    "name": "Venue at 99 Rue de Rivoli (YARD listing)",
+    "source_url": "https://www.yard.global/event/hack-the-block-2026/",
+    "accessed_on": "2026-12-05",
+    "capture": "captures/discovery/hack-the-block-yard.html",
+    "capacity_public": null,
+    "fit_reason": "YARD platform lists this address as the Hack The Block 2026 (Paris Blockchain Week hackathon) venue; venue NAME unresolved (listing carries the address only) and it CONFLICTS with the organizer-side La Faïencerie listing (see conflicts). Kept visible for verification, not recommended for deep-dive until resolved."
+  },
+  "sources": [
+    {"url": "https://www.yard.global/event/hack-the-block-2026/", "title": "Hack The Block 2026 | YARD", "http_code": 200, "accessed_on": "2026-12-05", "capture": "captures/venues/venue-at-99-rue-de-rivoli-yard-listing/yard-hack-the-block-2026.html", "role": "candidate source (re-fetched live; same byte size as the discovery capture): event listing with address-only venue ('99 Rue de Rivoli'), JSON-LD Place name, past-event notice ('This is a past event.'), free access ('Free access'), Airtable registration URL, organizer URL, Google Maps link, hero image"},
+    {"url": "https://maps.app.goo.gl/scezXFdhJhryfGpc7", "title": "Google Maps place resolution (YARD 'View location' link)", "http_code": 200, "accessed_on": "2026-12-05", "capture": "captures/venues/venue-at-99-rue-de-rivoli-yard-listing/maps-link-resolution.txt", "role": "source-provided location: resolves to place '99 Rue de Rivoli, 75001 Paris, France' with coordinates 48.862766, 2.3348007"},
+    {"url": "https://nominatim.openstreetmap.org/search?q=99+rue+de+Rivoli%2C+75001+Paris%2C+France&format=jsonv2&limit=3&addressdetails=1", "title": "Nominatim geocode response (JSON)", "http_code": 200, "accessed_on": "2026-12-05", "capture": "captures/venues/venue-at-99-rue-de-rivoli-yard-listing/nominatim-99-rue-de-rivoli-75001.json", "role": "coordinate corroboration: address-level house node"},
+    {"url": "https://www.viparis.com/nos-lieux/les-salles-du-carrousel", "title": "Les Salles du Carrousel | Accueil | VIPARIS", "http_code": 200, "accessed_on": "2026-12-05", "capture": "captures/venues/venue-at-99-rue-de-rivoli-yard-listing/viparis-salles-du-carrousel.html", "role": "operator home: address block ('Le Carrousel du Louvre - Les Salles du Carrousel' + '99 rue de Rivoli' + '75001 Paris'), venue-wide capacities (6 635 m² / 500-4 000 / 4 espaces 750-1 900 m² / gradins 500-2 200), quote form, sales contact"},
+    {"url": "https://www.viparis.com/nos-lieux/les-salles-du-carrousel/espaces", "title": "Les Salles du Carrousel | Espaces | VIPARIS", "http_code": 200, "accessed_on": "2026-12-05", "capture": "captures/venues/venue-at-99-rue-de-rivoli-yard-listing/viparis-carrousel-espaces.html", "role": "per-room capacities (Foyer 1 310 m²; Le Nôtre 1900 m² gradins 500-1 600; Gabriel 750 m² gradin 520; Soufflot 925 m² Office traiteur séparé; Delorme 1 600 m² gradins 500-1 200), privatisation/semi-privatisation, event types, fiche technique PDF link, embedded keekpeek DAM + venue payload ('99 Rue de Rivoli, 75001 Paris')"},
+    {"url": "https://www.viparis.com/nos-lieux/les-salles-du-carrousel/acces", "title": "Les Salles du Carrousel | Accès | Viparis", "http_code": 200, "accessed_on": "2026-12-05", "capture": "captures/venues/venue-at-99-rue-de-rivoli-yard-listing/viparis-carrousel-acces.html", "role": "address block, shopping-centre context, metro lines 1 et 7 station Palais Royal – Musée du Louvre sortie 6, bus lines 21/27/39/48/67/68/69/72/81/95"},
+    {"url": "https://www.viparis.com/nos-lieux/les-salles-du-carrousel/solutions", "title": "Les Salles du Carrousel | Solutions | Viparis", "http_code": 200, "accessed_on": "2026-12-05", "capture": "captures/venues/venue-at-99-rue-de-rivoli-yard-listing/viparis-carrousel-solutions.html", "role": "solutions index (traiteurs / RSE / audiovisuel sub-page links)"},
+    {"url": "https://www.viparis.com/nos-lieux/les-salles-du-carrousel/solutions/audiovisuel-multimedia-salles-du-carrousel", "title": "Audiovisuel & Multimédia | Salles du Carrousel", "http_code": 200, "accessed_on": "2026-12-05", "capture": "captures/venues/venue-at-99-rue-de-rivoli-yard-listing/viparis-solutions-audiovisuel.html", "role": "venue-level AV equipment statement (Magnum partnership); page partially JS-rendered"},
+    {"url": "https://www.viparis.com/nos-lieux/les-salles-du-carrousel/solutions/lestraiteurscdl", "title": "Les Salles du Carrousel | Traiteur | VIPARIS", "http_code": 200, "accessed_on": "2026-12-05", "capture": "captures/venues/venue-at-99-rue-de-rivoli-yard-listing/viparis-solutions-traiteurs.html", "role": "partner-caterer page (Fleur de Mets up to 7000 couverts, Grand Chemin, Kardamone, Lenôtre, Le Traiteur Té, Maison à table, ...)"},
+    {"url": "https://assets3.keepeek.com/medias/domain361/media100181/54595-r8qpis7pwi.pdf", "title": "FICHE TECHNIQUE - TECHNICAL SHEET_CDL_FR-EN.pdf (Les Salles du Carrousel, ref CSC2503-1)", "http_code": 200, "accessed_on": "2026-12-05", "capture": "captures/venues/venue-at-99-rue-de-rivoli-yard-listing/viparis-fiche-technique.pdf", "role": "operator technical sheet: full capacity table (théâtre/classe/cocktail/repas assis/gradins per space), 6 478-person venue limit, non-binding notice"},
+    {"url": "https://www.parisblockchainweek.com/hackathon", "title": "Signal Week (Formerly Paris Blockchain Week) | July 2027", "http_code": 200, "accessed_on": "2026-12-05", "capture": "captures/venues/venue-at-99-rue-de-rivoli-yard-listing/pbw-hackathon-page.html", "role": "organizer URL from the YARD JSON-LD; as of 2026-12-05 it resolves to the Signal Week 2027 site — no 2026 hackathon venue information; recorded as an access finding"},
+    {"url": "https://commons.wikimedia.org/w/api.php?action=query&list=search&srsearch=Salles%20du%20Carrousel&srnamespace=6&srlimit=10&format=json", "title": "Wikimedia Commons search (JSON)", "http_code": 200, "accessed_on": "2026-12-05", "capture": "captures/venues/venue-at-99-rue-de-rivoli-yard-listing/commons-search-carrousel.json", "role": "Wikimedia room check: no image clearly depicting a bookable event room"},
+    {"url": "https://commons.wikimedia.org/w/api.php?action=query&list=search&srsearch=Carrousel%20du%20Louvre%20interior&srnamespace=6&srlimit=8&format=json", "title": "Wikimedia Commons search (JSON)", "http_code": 200, "accessed_on": "2026-12-05", "capture": "captures/venues/venue-at-99-rue-de-rivoli-yard-listing/commons-search-carrousel-louvre.json", "role": "Wikimedia room check (second query): shopping-centre/square imagery only"},
+    {"url": "https://www.ecb.europa.eu/stats/eurofxref/eurofxref-daily.xml", "title": "ECB euro reference rates (USD 1.0801, 2026-12-04)", "http_code": 200, "accessed_on": "2026-12-04", "capture": "captures/venues/_fx/ecb-eur-usd-daily.xml", "role": "EUR->USD conversion reference (shared capture; not applied — no rate published)"}
+  ],
+  "needs_human_verify": true,
+  "verification_questions": [
+    "Venue identity/booking: the YARD listing names only the address; the address resolves to Les Salles du Carrousel (Viparis). Which Viparis route books a free community-run Decentralized AI Day (quote form / sales@viparis.com), and are community events accepted at this venue class?",
+    "Capacity fit: every published unit is ≥450 (Foyer A cocktail 450; spaces 500-4 000). Is there a smaller bookable configuration for 50-125 attendees (semi-privatisation detail)?",
+    "Cost: no rate is published — what is the written quote for a 09:00-17:00 day (space + AV + staffing + catering)?",
+    "Event window: no event-day hours are published — what access/setup times does a day booking include, and are Saturday bookings standard?",
+    "Screen/AV: the venue is 'équipées en partenariat avec Magnum' — confirm per-room screen/projection/sound for the booked space.",
+    "Wi-Fi: no statement — is guest Wi-Fi for 50-125 attendees available and sufficient?",
+    "Food/drink: catering runs through partner caterers ('Capacité jusqu’à 7000 couverts' route) — can a private community event use the partner route or bring its own caterer, and what is the event alcohol position (licence, who may serve, permitted hours)?",
+    "Hackathon-venue conflict (context only): YARD lists 99 Rue de Rivoli for Hack The Block 2026; an organizer-side snippet quoted in candidates.json named La Faïencerie but the text is absent from the static capture. If the hackathon precedent is ever used, the actual 2026 venue must be confirmed with the organizer."
+  ],
+  "verification_question_kinds": ["booking_terms", "room_assignment", "final_quote", "availability", "screen", "wifi", "booking_terms"],
+  "access_issues": [
+    "The YARD listing carries no venue name — address only ('99 Rue de Rivoli'); the venue identification rests on the Viparis operator site at the same address.",
+    "The organizer URL in the YARD JSON-LD (parisblockchainweek.com/hackathon) resolves to the Signal Week 2027 site as of 2026-12-05 — no 2026 hackathon venue information there (capture retained: pbw-hackathon-page.html).",
+    "VIPARIS AV solution page is partially JS-rendered; the static capture carries the Magnum equipment statement but not a full AV inventory.",
+    "Hackathon-venue conflict remains UNRESOLVED from captures (discovery-lane conflict recorded in candidates.json); this record makes no hackathon-precedent claim.",
+    "Fiche technique PDF: the Foyer B row's column alignment is ambiguous across the two text extractors (the 450 value's column is not certain) — recorded as not-certain rather than guessed; all other table values are recorded."
+  ],
+  "notes": [
+    "Identification chain: YARD event listing (venue = address only) -> address 99 rue de Rivoli, 75001 Paris verified on the Viparis operator site ('99 rue de Rivoli' + '75001 Paris'; the Espaces-page payload also carries '99 Rue de Rivoli, 75001 Paris') -> coordinates from the listing's own Google Maps link (place point 48.862766, 2.3348007) corroborated by a Nominatim house node (~4 m).",
+    "Capacity honesty: the fiche technique PDF capacity table is recorded in full (hardened rule — no null against a capture that has numbers). The smallest published unit (Foyer A, 450 cocktail) is recorded as capacity_comfortable so the scoring lane sees the floor of the published range; no published unit falls in the 50-125 band.",
+    "Quote convention: quotes are recorded as exact substrings of the cited capture; entity/nbsp forms are preserved where the raw file uses them (e.g. 'Hauteur maximale sous plafond&nbsp;: 6,27 m&nbsp;', 'Capacité jusqu’à 7000 couverts' with U+2019, \"Membre de l'équipe Viparis depuis janvier 2024\" with ASCII apostrophes — the raw files differ per page and each quote matches its own file). PDF quotes are pypdf text extraction with whitespace normalized and page/ref locators given. Every quoted string was verified present in the cited file on 2026-12-05.",
+    "capacity_public_stated records every capacity figure the captures carry, including the full fiche-technique table — per the hardened rule, nothing is left null against a capture that has numbers.",
+    "No git commands run; candidates.json and all other read-only files untouched; no other batch's capture directories touched."
+  ]
+}
