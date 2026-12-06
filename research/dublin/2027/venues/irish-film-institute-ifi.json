@@ -1,0 +1,214 @@
+{
+  "record": "run-a-venue-deep-dive/1",
+  "city": "dublin-ie",
+  "task": "t_6720c1c3",
+  "generated_at": "2026-12-05",
+  "generated_by": "jnr-research",
+  "slug_rule_note": "slug = venue name lowercased, non-alphanumerics to hyphens (card rule), applied with the batch-1 interpretation (hyphen runs collapsed, no words dropped): 'Irish Film Institute (IFI)' -> 'irish-film-institute-ifi'. The parentheses become hyphens; the '(IFI)' token is kept as 'ifi'.",
+  "event_context": "Decentralized AI Day profile (from candidates.json event_context): 50-125 attendees (50 preferred), Saturday preferred, 09:00-17:00 preferred / 09:00-18:00 acceptable (8-9h event duration), soft USD 5,000 budget, whole-2027 planning window, EUR local currency. No scoring in this lane.",
+  "slug": "irish-film-institute-ifi",
+  "name": "Irish Film Institute (IFI)",
+  "city_slug": "dublin-ie",
+  "category": "science_cultural_venue",
+  "venue_status": "open",
+  "venue_status_note": "Active venue: the IFI operates as a working cinema and hire venue. The live venue-hire page (ifi.ie/about-ifi/venue-hire) is current (re-fetched 2026-12-05, HTTP 200) and the venue-hire brochure PDF is live and byte-identical to the discovery capture (SHA-256 36e8997ad0664992dfb6669f90a8734e095ca83b4858885e6542345f5edc45ea, both copies). No closure signal on any captured page.",
+  "address": "6 Eustace Street, Temple Bar, D02 PD85, Ireland",
+  "address_note": "DISCREPANCY FLAGGED (not resolved): the discovery candidate's location field says 'Temple Bar quarter, Dublin (Eccles Street site per IFI pages)', but no captured IFI page or listing mentions Eccles Street (zero grep hits across all four IFI HTML captures); every current source prints Eustace Street. The IFI contact page prints 'Irish Film Institute, 6 Eustace Street, Temple Bar, D02 PD85, Ireland.'; the venue-hire and plan-your-visit footers print 'Irish Film Institute6 Eustace Street, Temple Bar, D02 PD85, Ireland' (name and address joined without a space — recorded as printed); the Cvent listing prints '6 Eustace Street Temple Bar, Dublin, Ireland, D02 PD85'; DesignMyNight prints 'Irish Film Institute, 6, Eustace St, Temple Bar, D02 PD85'; the Nominatim hit displays '6, Eustace Street, Temple Bar ... D02 PD85'. The recorded address follows the captures.",
+  "address_verified_from": [
+    "captures/venues/irish-film-institute-ifi/ifi-contact-us.html ('Irish Film Institute, 6 Eustace Street, Temple Bar, D02 PD85, Ireland.')",
+    "captures/venues/irish-film-institute-ifi/ifi-venue-hire-refetch.html (footer: 'Irish Film Institute6 Eustace Street, Temple Bar, D02 PD85, Ireland')",
+    "captures/venues/irish-film-institute-ifi/ifi-plan-your-visit.html ('6 Eustace Street, Temple Bar, Dublin 2')",
+    "captures/venues/irish-film-institute-ifi/ifi-cvent-listing.html ('6 Eustace Street Temple Bar, Dublin, Ireland, D02 PD85')",
+    "captures/venues/irish-film-institute-ifi/geo-irish-film-institute-ifi.json (Nominatim hit, Eircode D02 PD85)"
+  ],
+  "capacity_comfortable": 258,
+  "capacity_basis": "seated",
+  "capacity_note": "capacity_comfortable 258 / seated records the Cvent listing's venue-wide claim 'Seating capacity' 258 (with 'Standing capacity' 422 and 'The largest capacity is 422 people standing or 258 people seated.') — a THIRD-PARTY LISTING claim, not an operator figure. The operator publishes NO capacity figures: the venue-hire page states none, and the venue-hire brochure deck is 13 image-only pages with no text layer (raw content-stream probe on the byte-identical refetch: 0 text-show operators; the discovery text extraction was 211 characters of page markers; PDF metadata (sidecar capture captures/venues/irish-film-institute-ifi/ifi-venue-hire-deck-refetch.metadata.txt): Title 'Venue Hire Slide Deck (Web).pdf', Creator/Producer 'Canva', Author 'Irish Film Institute'). The Cvent listing also prints 'The venue has 3 meeting rooms.' with no per-room breakdown; the DesignMyNight private-hire table renders empty in the static capture (no figures recorded). Per-screen/per-space capacities are therefore unknown — a material capacity question is raised. HARDENED-RULE NOTE: nothing is left null against a capture that states numbers — the Cvent capture's figures are recorded here, attributed as listing claims.",
+  "capacity_public_stated": [
+    {"space": "Operator venue-hire page", "capacity": "No capacity figures published on the page (description + ENQUIRIES + contact blocks only)", "capture": "captures/venues/irish-film-institute-ifi/ifi-venue-hire-refetch.html", "locator": "page body: 'With a bright, spacious foyer full of charm, character and atmosphere, coupled with refurbished screens, and an outdoor terrace...' + 'You can find comprehensive details on our venue hire offer in our brochure...'"},
+    {"space": "Operator venue-hire brochure deck", "capacity": "13 image-only pages; no text layer; no capacity readable from the capture", "capture": "captures/venues/irish-film-institute-ifi/ifi-venue-hire-deck-refetch.pdf", "locator": "byte-identical to the discovery capture (SHA-256 36e8997a…); discovery text extraction captures/discovery/ifi-venue-hire-deck.txt (211 characters, page markers only); raw content-stream probe found 0 text-show operators on 2026-12-05"},
+    {"space": "Cvent listing (third-party listing claims)", "capacity": "'Standing capacity' 422 / 'Seating capacity' 258 / 'Built' 1992 (labels and values printed adjacently) / 'The venue has 3 meeting rooms.' / 'The largest capacity is 422 people standing or 258 people seated.' / 'The venue can accommodate up to 422 people standing or 258 people seated.'", "capture": "captures/venues/irish-film-institute-ifi/ifi-cvent-listing.html", "locator": "venue-details block + meeting-space summary + FAQ answers"},
+    {"space": "DesignMyNight listing", "capacity": "Private Hire table present but renders with no capacity values in the static capture (the value cells print 0, 0 and three dash placeholders); no figures recorded", "capture": "captures/venues/irish-film-institute-ifi/ifi-designmynight-listing.html", "locator": "'Private Hire' table (printed column headers Name, Type, Capacity Seated, Capacity Standing, Cost, Min spend Midweek*, Min spend Weekend*)"}
+  ],
+  "screen_status": "confirmed",
+  "wifi_status": "unknown",
+  "catering_policy": "in_house_available",
+  "recording_suitability": "unknown",
+  "technical_facts": {
+    "screen": {
+      "status": "confirmed",
+      "evidence": "The operator's venue-hire page publishes screens as part of the hire offer: 'With a bright, spacious foyer full of charm, character and atmosphere, coupled with refurbished screens, and an outdoor terrace, the IFI offers a picturesque, historic and flexible backdrop to any private event.' and '...coupled with state of the art technology and refurbished interiors makes for a truly unique experience.' The venue is a working cinema (Cvent venue type 'Movie theater').",
+      "note": "Per-space AV detail for a private hire is NOT published: the Cvent FAQ answers 'What A/V equipment is included with room rental?' with 'No Information Available'. The brochure deck (image-only) may carry per-screen specs that cannot be read from this capture. Question raised for the booked space.",
+      "captures": ["captures/venues/irish-film-institute-ifi/ifi-venue-hire-refetch.html", "captures/venues/irish-film-institute-ifi/ifi-cvent-listing.html"],
+      "question": "For the booked space, what screen/projection, sound and microphones are provided, and is the brochure's per-screen specification available in text?"
+    },
+    "wifi": {
+      "status": "unknown",
+      "evidence": null,
+      "note": "No operator-published Wi-Fi statement. The Cvent FAQ notes 'Internet is available, but whether Wi-Fi is free is not specified.' — a listing clarification, not an operator statement.",
+      "captures": ["captures/venues/irish-film-institute-ifi/ifi-cvent-listing.html"],
+      "question": "Is guest-accessible Wi-Fi available for 50-125 attendees in the booked space, and is it free?"
+    },
+    "recording": {
+      "status": "unknown",
+      "evidence": null,
+      "note": "No recording/streaming policy or equipment statement is published on any captured page for private events (the Cvent A/V question answers 'No Information Available'; the brochure deck is unreadable from this capture).",
+      "captures": ["captures/venues/irish-film-institute-ifi/ifi-cvent-listing.html"],
+      "question": "Is self-run recording/streaming of a private event permitted, and what equipment does the venue provide?"
+    },
+    "catering": {
+      "status": "in_house_available",
+      "evidence": "The operator publishes an on-site IFI Café Bar with opening hours (plan-your-visit: Restaurant 'Open Monday – Sunday 12pm – 9.30pm', 'Lunch Menu served 12pm – 4pm', 'Dinner Menu served 4pm – 9.30pm', 'Brunch Menu served Saturdays and Sundays only, 12pm – 4pm', 'Vegan and Gluten Free options available'; Coffee Dock 'Monday – Sunday: 10am – 9pm'; Bar 'Sunday – Thursday 12pm – 11pm' / 'Friday & Saturday 12pm – 11.30pm') and a contact route (venue-hire footer 'IFI Café Barcafebar@irishfilm.ie'). The Cvent listing states 'An onsite restaurant and onsite catering are available.' (listing claim).",
+      "note": "The published Café Bar facts are public-house catering; the private-event catering arrangement (bar service for hires, refreshment breaks, external caterers) is not published. Question raised.",
+      "captures": ["captures/venues/irish-film-institute-ifi/ifi-plan-your-visit.html", "captures/venues/irish-film-institute-ifi/ifi-venue-hire-refetch.html", "captures/venues/irish-film-institute-ifi/ifi-cvent-listing.html"]
+    }
+  },
+  "estimated_cost_usd": null,
+  "cost_basis": "unknown",
+  "cost_local_amount": null,
+  "cost_local_currency": null,
+  "hourly_rate_usd": null,
+  "estimated_hours": null,
+  "rate_estimate_note": null,
+  "hourly_rate_local": null,
+  "rate_currency": null,
+  "cost_rate_unit": "unknown",
+  "cost_evidence": {
+    "value": "No venue-hire rate is published in any captured text: the venue-hire page points to the brochure for 'comprehensive details', and the brochure deck is image-only (rates may be inside the slide images but cannot be read from this machine — no vision/OCR tooling in this lane). Cost stays unknown with a cost_unknown question and a rate-card request to hire@irishfilm.ie; no rate-derived estimate is possible.",
+    "captures": ["captures/venues/irish-film-institute-ifi/ifi-venue-hire-refetch.html", "captures/venues/irish-film-institute-ifi/ifi-venue-hire-deck-refetch.pdf"]
+  },
+  "booking_url": null,
+  "booking_path": {
+    "official": {
+      "route": "Email the venue-hire team after reviewing the brochure: 'You can find comprehensive details on our venue hire offer in our brochure. Once you have reviewed those details and know what you require, please email hire@irishfilm.ie.' (hire@irishfilm.ie, 01 679 5744 — venue-hire and contact-us footers). 'Please note that this is not a confirmed reservation. Early booking is advised to ensure the date you require is available.' The brochure PDF is downloadable from the venue-hire page ('Venue Hire brochure' / 'IFI Venue Hire brochure' / 'pdf2.3 MBDownload' link labels; the live link is https://cms.ifi.ie/uploads/downloads/Venue-Hire-Slide-Deck-Web.pdf.pdf — the doubled '.pdf.pdf' extension is printed by the operator).",
+      "captures": ["captures/venues/irish-film-institute-ifi/ifi-venue-hire-refetch.html", "captures/venues/irish-film-institute-ifi/ifi-contact-us.html"],
+      "quotes": ["hire@irishfilm.ie", "a minimum of 3 weeks’ notice is required for any venue hire request", "Please note that this is not a confirmed reservation.", "Early booking is advised to ensure the date you require is available."]
+    },
+    "agency": {
+      "route": "Cvent Supplier Network listing for the Irish Film Institute (venue id 9b643e91-e956-4ff5-a11f-6c0052a0a520, 'Request a quote and book' path) and DesignMyNight event-space listing ('Enquire about private hire' / 'Book & Enquire'). The DesignMyNight private-hire table renders empty in the static capture.",
+      "captures": ["captures/venues/irish-film-institute-ifi/ifi-cvent-listing.html", "captures/venues/irish-film-institute-ifi/ifi-designmynight-listing.html"]
+    }
+  },
+  "opening_hours": null,
+  "closing_time": null,
+  "max_booking_hours": null,
+  "event_window_status": "unknown",
+  "event_window_evidence": null,
+  "event_window": {
+    "supports_09_17_day": "unknown — no venue-hire opening/closing hours are published on any captured page. The published hours are outlet/box-office hours, not a hire window: Restaurant 'Open Monday – Sunday 12pm – 9.30pm'; Coffee Dock 'Monday – Sunday: 10am – 9pm'; Bar 'Sunday – Thursday 12pm – 11pm' / 'Friday & Saturday 12pm – 11.30pm'; Cinema Box Office 'Call us between 12.30pm - 21.00pm to book tickets.' Whether a 09:00-17:00 (or 09:00-18:00) private hire day is supported must be asked of the venue.",
+    "note": "opening_hours / closing_time / max_booking_hours stay null because no hire window is published; the event_window verification question asks the venue directly. The venue-hire page's only timing statement is the booking-notice rule ('a minimum of 3 weeks’ notice is required for any venue hire request').",
+    "capture": "captures/venues/irish-film-institute-ifi/ifi-plan-your-visit.html; captures/venues/irish-film-institute-ifi/ifi-venue-hire-refetch.html"
+  },
+  "latitude": 53.3446727,
+  "longitude": -6.265281,
+  "geo": {
+    "source_url": "https://nominatim.openstreetmap.org/search?q=6+Eustace+Street%2C+Temple+Bar%2C+Dublin+2%2C+Ireland&format=json&limit=3&addressdetails=1",
+    "method": "Nominatim geocode (2026-12-05, descriptive User-Agent coe-events-venue-research/1.0): amenity/cinema hit 'Irish Film Institute, 6, Eustace Street, Temple Bar, Royal Exchange A ED, Dublin, County Dublin, Leinster, D02 PD85, Ireland' at 53.3446727, -6.2652810 — the venue itself (cinema), and the Eircode D02 PD85 matches the venue's own published Eircode.",
+    "address_verified_from": "captures/venues/irish-film-institute-ifi/ifi-contact-us.html ('Irish Film Institute, 6 Eustace Street, Temple Bar, D02 PD85, Ireland.')",
+    "capture": "captures/venues/irish-film-institute-ifi/geo-irish-film-institute-ifi.json",
+    "geo_tier": "venue point (amenity/cinema); the pin marks the IFI building at 6 Eustace Street",
+    "failed_lookups": [
+      "Nominatim returned HTTP 629 (a Varnish cache error; the transient error body was not retained — the successful retry overwrote the same output file) on the first geocode attempt on 2026-12-05 with a browser User-Agent; the retry with a descriptive User-Agent returned 200 JSON. Both attempts are logged in _fetch.log."
+    ]
+  },
+  "photos": {
+    "operator_gallery": {
+      "source": "The IFI's own pages on ifi.ie (Venue Hire page), cms.ifi.ie CDN images",
+      "count": 9,
+      "images": [
+        {"url": "https://cms.ifi.ie/uploads/banners/Banner-Headers-1940x1090-24.png", "source_page": "captures/venues/irish-film-institute-ifi/ifi-venue-hire-refetch.html", "alt": "", "alt_basis": "no alt text on the operator page; the file is the Venue Hire page banner header", "view_kind": null, "view_kind_basis": "no alt text; content not visually verified (no vision tooling in this lane) — view_kind left null rather than guessed (no placeholders)", "verified": {"status": 200, "content_type": "image/png", "checked_on": "2026-12-05"}, "rights": "Operator-published image on cms.ifi.ie (the IFI's own CMS); hotlinked from the operator Venue Hire page, not copied into the repository and no further licence claimed", "rights_basis": "operator_page", "withheld": false},
+        {"url": "https://cms.ifi.ie/uploads/banners/Screenshot-2026-08-12-at-14.09.34.png", "source_page": "captures/venues/irish-film-institute-ifi/ifi-venue-hire-refetch.html", "alt": "", "alt_basis": "no alt text on the operator page", "view_kind": null, "view_kind_basis": "no alt text; content not visually verified — view_kind left null rather than guessed", "verified": {"status": 200, "content_type": "image/png", "checked_on": "2026-12-05"}, "rights": "Operator-published image on cms.ifi.ie; hotlinked from the operator Venue Hire page, not copied into the repository and no further licence claimed", "rights_basis": "operator_page", "withheld": false},
+        {"url": "https://cms.ifi.ie/uploads/banners/Screenshot-2026-08-12-at-14.08.27.png", "source_page": "captures/venues/irish-film-institute-ifi/ifi-venue-hire-refetch.html", "alt": "", "alt_basis": "no alt text on the operator page", "view_kind": null, "view_kind_basis": "no alt text; content not visually verified — view_kind left null rather than guessed", "verified": {"status": 200, "content_type": "image/png", "checked_on": "2026-12-05"}, "rights": "Operator-published image on cms.ifi.ie; hotlinked from the operator Venue Hire page, not copied into the repository and no further licence claimed", "rights_basis": "operator_page", "withheld": false},
+        {"url": "https://cms.ifi.ie/uploads/general/Frame-5893.png", "source_page": "captures/venues/irish-film-institute-ifi/ifi-venue-hire-refetch.html", "alt": "", "alt_basis": "no alt text on the operator page", "view_kind": null, "view_kind_basis": "no alt text; content not visually verified — view_kind left null rather than guessed", "verified": {"status": 200, "content_type": "image/png", "checked_on": "2026-12-05"}, "rights": "Operator-published image on cms.ifi.ie; hotlinked from the operator Venue Hire page, not copied into the repository and no further licence claimed", "rights_basis": "operator_page", "withheld": false},
+        {"url": "https://cms.ifi.ie/uploads/general/Frame-5897.png", "source_page": "captures/venues/irish-film-institute-ifi/ifi-venue-hire-refetch.html", "alt": "", "alt_basis": "no alt text on the operator page", "view_kind": null, "view_kind_basis": "no alt text; content not visually verified — view_kind left null rather than guessed", "verified": {"status": 200, "content_type": "image/png", "checked_on": "2026-12-05"}, "rights": "Operator-published image on cms.ifi.ie; hotlinked from the operator Venue Hire page, not copied into the repository and no further licence claimed", "rights_basis": "operator_page", "withheld": false},
+        {"url": "https://cms.ifi.ie/uploads/general/Frame-5899.png", "source_page": "captures/venues/irish-film-institute-ifi/ifi-venue-hire-refetch.html", "alt": "", "alt_basis": "no alt text on the operator page", "view_kind": null, "view_kind_basis": "no alt text; content not visually verified — view_kind left null rather than guessed", "verified": {"status": 200, "content_type": "image/png", "checked_on": "2026-12-05"}, "rights": "Operator-published image on cms.ifi.ie; hotlinked from the operator Venue Hire page, not copied into the repository and no further licence claimed", "rights_basis": "operator_page", "withheld": false},
+        {"url": "https://cms.ifi.ie/uploads/general/Frame-5909.png", "source_page": "captures/venues/irish-film-institute-ifi/ifi-venue-hire-refetch.html", "alt": "", "alt_basis": "no alt text on the operator page", "view_kind": null, "view_kind_basis": "no alt text; content not visually verified — view_kind left null rather than guessed", "verified": {"status": 200, "content_type": "image/png", "checked_on": "2026-12-05"}, "rights": "Operator-published image on cms.ifi.ie; hotlinked from the operator Venue Hire page, not copied into the repository and no further licence claimed", "rights_basis": "operator_page", "withheld": false},
+        {"url": "https://cms.ifi.ie/uploads/general/b86053b8d54a2b858d1da84ffe0fd00157f18c4b.png", "source_page": "captures/venues/irish-film-institute-ifi/ifi-venue-hire-refetch.html", "alt": "", "alt_basis": "no alt text on the operator page", "view_kind": null, "view_kind_basis": "no alt text; content not visually verified — view_kind left null rather than guessed", "verified": {"status": 200, "content_type": "image/png", "checked_on": "2026-12-05"}, "rights": "Operator-published image on cms.ifi.ie; hotlinked from the operator Venue Hire page, not copied into the repository and no further licence claimed", "rights_basis": "operator_page", "withheld": false},
+        {"url": "https://cms.ifi.ie/uploads/general/431ec5e1306b8ec68bf875c4a6f26475be268d82.jpg", "source_page": "captures/venues/irish-film-institute-ifi/ifi-venue-hire-refetch.html", "alt": "", "alt_basis": "no alt text on the operator page", "view_kind": null, "view_kind_basis": "no alt text; content not visually verified — view_kind left null rather than guessed", "verified": {"status": 200, "content_type": "image/jpeg", "checked_on": "2026-12-05"}, "rights": "Operator-published image on cms.ifi.ie; hotlinked from the operator Venue Hire page, not copied into the repository and no further licence claimed", "rights_basis": "operator_page", "withheld": false}
+      ],
+      "rights": "Operator-published images on cms.ifi.ie (the IFI's own CMS); hotlinked from the operator Venue Hire page, not copied into the repository and no further licence claimed",
+      "rights_basis": "operator_page",
+      "note": "Operator gallery first: all nine images are the venue's own (cms.ifi.ie) and printed on the Venue Hire page; every URL was live-verified HTTP 200 on 2026-12-05 (content types as recorded per image). The operator page carries no alt text on these images, so view_kind is left null rather than guessed — image content was NOT visually verified (no vision tooling in this lane), and no placeholders were invented. Withheld (explicit record): https://cms.ifi.ie/uploads/banners/programme-3.jpg — alt 'IFI Venue Hire brochure', verified HTTP 200 image/jpeg (13,888,701 bytes) on 2026-12-05 but withheld as a venue photo because it is the brochure cover thumbnail (a document cover, not a space view). The Cvent and DesignMyNight listings also carry images, but the operator gallery covers the venue, so listing images are not recorded.",
+      "captures": ["captures/venues/irish-film-institute-ifi/ifi-venue-hire-refetch.html"]
+    },
+    "wikimedia": "Not used — the operator page depicts the venue; the rule admits Wikimedia only where it depicts a room the operator gallery does not cover.",
+    "withheld": [
+      {"url": "https://cms.ifi.ie/uploads/banners/programme-3.jpg", "alt": "IFI Venue Hire brochure", "reason": "brochure cover thumbnail (alt 'IFI Venue Hire brochure') — a document cover image, not a venue/space view; live-verified HTTP 200 image/jpeg (13,888,701 bytes) on 2026-12-05, so the verification is recorded, but it is not recorded as a venue photo", "verified": {"status": 200, "content_type": "image/jpeg", "checked_on": "2026-12-05"}}
+    ]
+  },
+  "food_drink_checks": {
+    "venue_catering": {
+      "status": "cafe_bar_published",
+      "evidence": "The IFI publishes an on-site Café Bar with hours and a contact route: plan-your-visit 'IFI Café Bar Opening Hours' — Restaurant 'Open Monday – Sunday 12pm – 9.30pm', 'Lunch Menu served 12pm – 4pm', 'Dinner Menu served 4pm – 9.30pm', 'Brunch Menu served Saturdays and Sundays only, 12pm – 4pm', 'Vegan and Gluten Free options available'; Coffee Dock 'Monday – Sunday: 10am – 9pm'; Bar 'Sunday – Thursday 12pm – 11pm' / 'Friday & Saturday 12pm – 11.30pm'; 'Contact Us for Bookings'. The venue-hire footer gives 'IFI Café Barcafebar@irishfilm.ie'. The Cvent listing states 'An onsite restaurant and onsite catering are available.' (listing claim).",
+      "question": "For a private hire, is the Café Bar available for private catering/service (bar service, refreshment breaks), and what are the arrangements for a 50-125 person event?",
+      "captures": ["captures/venues/irish-film-institute-ifi/ifi-plan-your-visit.html", "captures/venues/irish-film-institute-ifi/ifi-venue-hire-refetch.html", "captures/venues/irish-film-institute-ifi/ifi-cvent-listing.html"],
+      "quotes": ["Open Monday – Sunday 12pm – 9.30pm", "Monday – Sunday: 10am – 9pm", "Sunday – Thursday 12pm – 11pm", "Friday & Saturday 12pm – 11.30pm", "An onsite restaurant and onsite catering are available."]
+    },
+    "delivery_allowed": {
+      "status": "unknown",
+      "note": "No captured page states a food-delivery rule for private events.",
+      "question": "Are self-arranged catering deliveries allowed for a private event, and under what conditions?",
+      "captures": []
+    },
+    "alcohol_allowed": {
+      "status": "unknown_event_licence_question",
+      "note": "The IFI operates a licensed Café Bar (published bar hours: 'Sunday – Thursday 12pm – 11pm' / 'Friday & Saturday 12pm – 11.30pm') and the Cvent listing carries an 'Alcohol allowed' field — a third-party listing claim. No captured page states an event alcohol policy for private hire; alcohol service at a private event is an event-licence question, never assumed.",
+      "question": "What is the event alcohol position for a private hire (bar service included? own-licence/corkage? permitted hours)?",
+      "captures": ["captures/venues/irish-film-institute-ifi/ifi-plan-your-visit.html", "captures/venues/irish-film-institute-ifi/ifi-cvent-listing.html"]
+    }
+  },
+  "transit": [
+    {"station": "Tara Street (DART)", "lines": null, "note": "IFI's own plan-your-visit page: 'The nearest DART stop to the IFI is Tara Street Station.'", "question": null, "source": "https://ifi.ie/plan-your-visit", "captures": ["captures/venues/irish-film-institute-ifi/ifi-plan-your-visit.html"]},
+    {"station": "Westmoreland / Trinity (Luas Green line) and Jervis (Luas Red line)", "lines": "Green + Red", "note": "'The nearest LUAS tram stop is Westmoreland or Trinity (Green line) and Jervis (Red line).'", "question": null, "source": "https://ifi.ie/plan-your-visit", "captures": ["captures/venues/irish-film-institute-ifi/ifi-plan-your-visit.html"]},
+    {"station": "Dublin Bus — College Green, Dame Street, Lord Edward Street", "lines": "13, 14, 15A, 16, 27, 65, 65B, 68, 77A, 80, 122, 150, 151", "note": "'The following Dublin Bus routes stop on College Green, Dame Street and Lord Edward Street, near or close to the IFI: 13, 14, 15A, 16, 27, 65, 65B, 68, 77A, 80, 122, 150, 151.'", "question": null, "source": "https://ifi.ie/plan-your-visit", "captures": ["captures/venues/irish-film-institute-ifi/ifi-plan-your-visit.html"]},
+    {"station": "Barnardo Square (Dublin Bikes)", "lines": null, "note": "'The nearest Dublin Bikes station is at Barnardo Square on Dame Street.'", "question": null, "source": "https://ifi.ie/plan-your-visit", "captures": ["captures/venues/irish-film-institute-ifi/ifi-plan-your-visit.html"]},
+    {"station": "Fleet Street Car Park (discounted parking)", "lines": null, "note": "'If you do choose to park in the city centre, Park Rite offer discounted parking rates for Fleet Street Car Park. ... Discount tickets can be collected from the IFI Box Office.'", "question": null, "source": "https://ifi.ie/plan-your-visit", "captures": ["captures/venues/irish-film-institute-ifi/ifi-plan-your-visit.html"]}
+  ],
+  "source_url": "https://ifi.ie/about-ifi/venue-hire",
+  "source_title": "IFI | Venue Hire",
+  "accessed_on": "2026-12-05",
+  "candidate_source": {
+    "name": "Irish Film Institute (IFI)",
+    "source_url": "https://ifi.ie/about-ifi/venue-hire",
+    "accessed_on": "2026-12-05",
+    "capture": "captures/discovery/ifi-venue-hire.html; captures/discovery/ifi-venue-hire-deck.pdf; captures/discovery/ifi-venue-hire-deck.txt",
+    "capacity_published": null,
+    "fit_reason": "Home of Irish film in Temple Bar: hire page describes a bright foyer, refurbished screens and an outdoor terrace as a historic, flexible event backdrop; the venue-hire slide deck is image-only (no text layer), so no capacities could be captured for the deep-dive lane."
+  },
+  "sources": [
+    {"url": "https://ifi.ie/about-ifi/venue-hire", "title": "IFI | Venue Hire", "http_code": 200, "accessed_on": "2026-12-05", "capture": "captures/venues/irish-film-institute-ifi/ifi-venue-hire-refetch.html (re-fetch; discovery capture captures/discovery/ifi-venue-hire.html)", "role": "candidate source: hire description ('refurbished screens', 'outdoor terrace', '18th century Quaker Meeting House', 'state of the art technology'), ENQUIRIES route (hire@irishfilm.ie, 'a minimum of 3 weeks’ notice', 'not a confirmed reservation'), brochure download link, footer address '6 Eustace Street ... D02 PD85' and contacts"},
+    {"url": "https://cms.ifi.ie/uploads/downloads/Venue-Hire-Slide-Deck-Web.pdf.pdf", "title": "IFI Venue Hire brochure (Venue Hire Slide Deck (Web).pdf)", "http_code": 200, "accessed_on": "2026-12-05", "capture": "captures/venues/irish-film-institute-ifi/ifi-venue-hire-deck-refetch.pdf (byte-identical to the discovery capture, SHA-256 36e8997a…; discovery text extraction captures/discovery/ifi-venue-hire-deck.txt, 211 characters)", "role": "the operator's venue-hire detail document: 13 image-only pages, no text layer — capacities and rates inside the slide images cannot be read from this machine"},
+    {"url": "https://ifi.ie/plan-your-visit", "title": "Plan Your Visit | IFI", "http_code": 200, "accessed_on": "2026-12-05", "capture": "captures/venues/irish-film-institute-ifi/ifi-plan-your-visit.html", "role": "address ('6 Eustace Street, Temple Bar, Dublin 2'), transit (Tara Street DART; Westmoreland/Trinity + Jervis LUAS; bus routes; Dublin Bikes; Fleet Street Car Park), Café Bar/Restaurant/Coffee Dock/Bar hours, box-office phone window ('Call us between 12.30pm - 21.00pm to book tickets.')"},
+    {"url": "https://ifi.ie/about-ifi/contact-us", "title": "Contact Us | IFI", "http_code": 200, "accessed_on": "2026-12-05", "capture": "captures/venues/irish-film-institute-ifi/ifi-contact-us.html", "role": "address line ('Irish Film Institute, 6 Eustace Street, Temple Bar, D02 PD85, Ireland.'), Venue Hire contact (hire@irishfilm.ie, 01 679 5744), Cinema Box Office contact"},
+    {"url": "https://www.cvent.com/venues/dublin/movie-theatre/irish-film-institute/venue-9b643e91-e956-4ff5-a11f-6c0052a0a520", "title": "Irish Film Institute - Cvent", "http_code": 200, "accessed_on": "2026-12-05", "capture": "captures/venues/irish-film-institute-ifi/ifi-cvent-listing.html", "role": "third-party listing claims: 'Standing capacity' 422 / 'Seating capacity' 258 / 'Built' 1992 (labels and values printed adjacently) / 'The venue has 3 meeting rooms.' / 'The largest capacity is 422 people standing or 258 people seated.', amenities ('Internet access', 'Wheelchair accessible'), 'Alcohol allowed'/'Onsite catering' fields, 'An onsite restaurant and onsite catering are available.', A/V FAQ 'No Information Available', address '6 Eustace Street Temple Bar, Dublin, Ireland, D02 PD85'"},
+    {"url": "https://www.designmynight.com/dublin/event-space/temple-bar/irish-film-institute", "title": "Irish Film Institute: Event Space in Temple Bar | DesignMyNight", "http_code": 200, "accessed_on": "2026-12-05", "capture": "captures/venues/irish-film-institute-ifi/ifi-designmynight-listing.html", "role": "third-party listing: address 'Irish Film Institute, 6, Eustace St, Temple Bar, D02 PD85', Private Hire section (table renders empty in the static capture — no figures recorded), 'Enquire about private hire' route"},
+    {"url": "https://nominatim.openstreetmap.org/search?q=6+Eustace+Street%2C+Temple+Bar%2C+Dublin+2%2C+Ireland&format=json&limit=3&addressdetails=1", "title": "Nominatim geocode response (JSON)", "http_code": 200, "accessed_on": "2026-12-05", "capture": "captures/venues/irish-film-institute-ifi/geo-irish-film-institute-ifi.json", "role": "coordinate capture: venue point (amenity/cinema, 'Irish Film Institute, 6, Eustace Street ... D02 PD85')"}
+  ],
+  "needs_human_verify": true,
+  "verification_questions": [
+    "The operator publishes no per-room capacities (the venue-hire page states none; the brochure deck is 13 image-only pages with no text layer). The Cvent listing gives venue-wide figures only: 'The largest capacity is 422 people standing or 258 people seated.' and 'The venue has 3 meeting rooms.' Request the per-screen/per-space capacities and the brochure details from hire@irishfilm.ie (01 679 5744), and confirm which space(s) a 50-125 person day would use.",
+    "No venue-hire rate is published in any captured text (the brochure deck is image-only; rates may be inside the slide images but cannot be read from this capture). Request a written rate card/quote for a 50-125 person day.",
+    "No hire opening/closing hours are published (the only published hours are the Café Bar/Restaurant/Coffee Dock outlet hours — Restaurant 'Open Monday – Sunday 12pm – 9.30pm', Bar 'Sunday – Thursday 12pm – 11pm' / 'Friday & Saturday 12pm – 11.30pm' — and the box-office phone window 'Call us between 12.30pm - 21.00pm to book tickets.'). Confirm the bookable event window, whether a 09:00-17:00 day is supported, set-up time, and Saturday availability.",
+    "Confirm Saturday availability in 2027: the IFI is a working cinema and the hire page states 'Early booking is advised to ensure the date you require is available.' and 'a minimum of 3 weeks’ notice is required for any venue hire request'.",
+    "Confirm the AV/screen/projector provision for the booked space: the hire page publishes 'refurbished screens' and 'state of the art technology' for the cinema, but per-space detail for a private hire is not published (the Cvent A/V question answers 'No Information Available').",
+    "Confirm guest-accessible Wi-Fi for 50-125 attendees: no operator statement; the Cvent FAQ notes 'Internet is available, but whether Wi-Fi is free is not specified.'",
+    "Confirm the booking terms: enquiry by email to hire@irishfilm.ie after reviewing the brochure, 'a minimum of 3 weeks’ notice is required', 'Please note that this is not a confirmed reservation.'; deposit, cancellation, insurance; whether self-run recording/streaming is permitted (no recording policy is published); and whether a free community-run event is accepted.",
+    "Catering and alcohol: the IFI publishes an on-site Café Bar (Restaurant 'Open Monday – Sunday 12pm – 9.30pm'; Cvent: 'An onsite restaurant and onsite catering are available.') — confirm the private-event catering arrangements. Alcohol: no captured page states an event alcohol policy for private hire (the venue operates a licensed Café Bar; the Cvent 'Alcohol allowed' field is a third-party listing claim) — an event-licence question, never assumed."
+  ],
+  "verification_question_kinds": ["capacity", "cost_unknown", "event_window", "availability", "screen", "wifi", "booking_terms", "booking_terms"],
+  "access_issues": [
+    "ifi-venue-hire-deck.pdf (Venue Hire Slide Deck): 13 image-only pages with no text layer — the discovery text extraction yielded 211 characters (page markers; captures/discovery/ifi-venue-hire-deck.txt) and a raw content-stream probe on the 2026-12-05 byte-identical refetch (SHA-256 36e8997a…) found 0 text-show operators. PDF metadata (sidecar capture captures/venues/irish-film-institute-ifi/ifi-venue-hire-deck-refetch.metadata.txt): Title 'Venue Hire Slide Deck (Web).pdf', Creator/Producer 'Canva', Author 'Irish Film Institute'. Any capacities or rates printed inside the deck's slide images cannot be read from this machine (no vision/OCR tooling in this lane). A web search indexed prose from the deck (charity-income language about private-hire income funding the IFI's non-commercial activities) that is NOT present in the PDF's text layer; per the evidence rules, search-snippet values are not recorded — they are noted here only to explain why the deck's contents could not be recovered.",
+    "DesignMyNight's private-hire table renders with no capacity values in the static capture (the five value cells print 0, 0 and three dash placeholders); no DesignMyNight figures are recorded.",
+    "The discovery candidate's location field says 'Eccles Street site per IFI pages'; no captured IFI page or listing mentions Eccles Street (zero hits across all four IFI HTML captures) — every current source prints 6 Eustace Street. Recorded as printed; the discrepancy is flagged, not resolved.",
+    "Nominatim returned HTTP 629 (a Varnish cache error; the transient error body was not retained — the successful retry overwrote the same output file) on the first geocode attempt (browser User-Agent) on 2026-12-05; the retry with a descriptive User-Agent returned 200. Both attempts are logged in _fetch.log.",
+    "Box-office phone discrepancy between the IFI's own pages (recorded, not resolved): the venue-hire and contact-us footers print '01 679 5744' for the Cinema Box Office while plan-your-visit prints '01 679 3477' ('boxoffice@irishfilm.ie01 679 3477')."
+  ],
+  "notes": [
+    "HARDENED-RULE NOTE: the operator captures publish no capacity figures (venue-hire page text; image-only brochure deck), but the Cvent listing capture carries venue-wide figures ('Standing capacity 422' / 'Seating capacity 258' / 'The venue has 3 meeting rooms.') — they are recorded in capacity_public_stated and capacity_comfortable, attributed as third-party listing claims. Nothing is left null against a capture that states numbers.",
+    "The venue-hire page footer prints the name and address without a space ('Irish Film Institute6 Eustace Street,') — quoted as printed, not corrected.",
+    "The brochure deck is the operator's own detail document ('You can find comprehensive details on our venue hire offer in our brochure.'); its slide images are unreadable from this machine, so per-room capacities and rates stay unknown with explicit questions rather than guesses.",
+    "The Cvent listing's auto-generated answer 'The available room types are Double rooms, Single rooms, and Suites.' is listing boilerplate for a movie theatre and is NOT recorded as a venue fact.",
+    "Quote convention: quotes are recorded as they appear in the cited capture's rendered text (HTML entities decoded); every quoted string was verified present in the cited file on 2026-12-05.",
+    "No git commands run; candidates.json and all other read-only files untouched; no other batch's capture directories touched. Helper scripts live in worker scratch (~/repo_dev/local/hermes-scratch/jnr-research/venue-b3/), not the research tree."
+  ]
+}

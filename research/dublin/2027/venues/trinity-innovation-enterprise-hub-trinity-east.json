@@ -1,0 +1,231 @@
+{
+  "record": "run-a-venue-deep-dive/1",
+  "city": "dublin-ie",
+  "task": "t_e90c3022",
+  "generated_at": "2026-12-05",
+  "generated_by": "jnr-dev",
+  "slug_rule_note": "slug = venue name lowercased, non-alphanumerics to hyphens (card rule), applied with the batch-1 interpretation (hyphen runs collapsed, no words dropped): 'Trinity Innovation & Enterprise Hub (Trinity East)' -> 'trinity-innovation-enterprise-hub-trinity-east'. The '&' and the parentheses become hyphens; hyphen runs collapse.",
+  "event_context": "Decentralized AI Day profile (from candidates.json): 50-125 attendees (50 preferred), Saturday preferred, 09:00-17:00/18:00, theatre setup plus workshop tables, soft USD 5,000 budget. No scoring in this lane.",
+  "slug": "trinity-innovation-enterprise-hub-trinity-east",
+  "name": "Trinity Innovation & Enterprise Hub (Trinity East)",
+  "city_slug": "dublin-ie",
+  "category": "university_innovation_hub",
+  "venue_status": "open",
+  "venue_status_note": "Active venue-hire operation: the guide PDF is live on tcd.ie (re-fetched 2026-12-05, byte-identical to the discovery capture, SHA-256 31079b1896e4071dcc54bd468c2784b82c54652f29fc52fc10aade296403a52d); the live Trinity Innovation Hub page and the Workspace and Facilities page are live; the hub page markets 'Host Your Event - High-Impact Event and Venue Hire' as a 'dedicated venue hire service'; all eight Stripe 'Book here' payment links in the guide returned HTTP 200 on 2026-12-05. No closure signal on any captured page.",
+  "address": "4 Grand Canal Quay, Dublin 2, D02 HR22",
+  "address_note": "The guide prints three spaces with three addresses: the Trinity East Hub 'Address: 4 Grand Canal Quay, Dublin 2, D02 HR22' (page 5, 'located on Grand Canal, across from Bolands Mills'); the Innovation Workspace at Trinity Business School 'Address: 182 Pearse Street, Dublin 2, D02 F6N2' (page 8, '1st floor of Portal, Trinity Business School'); and Unit18 at Trinity East 'Address: Macken Street, Dublin 2, D02 VE83' (page 10). The candidate names the Trinity East hub, so the recorded address is the 4 Grand Canal Quay one; the other two are covered in capacity_public_stated and the room_assignment question.",
+  "address_verified_from": [
+    "captures/discovery/tcd-innovation-hub-guide.pdf (page 5: 'Address: 4 Grand Canal Quay, Dublin 2, D02' / 'HR22'; extraction captures/discovery/tcd-innovation-hub-guide.txt)",
+    "captures/venues/trinity-innovation-enterprise-hub-trinity-east/nominatim-4-grand-canal-quay.json (Nominatim building hit 'The Malthouse, 1-4, Grand Canal Quay')"
+  ],
+  "capacity_comfortable": 70,
+  "capacity_basis": "seated",
+  "capacity_note": "The candidate-named Trinity East hub's in-band room is the Events Space: 'Capacity: 70 (Theatre Style), 48 (Workshop)' — 70 theatre is inside the 50-125 band; the 48 workshop configuration sits just below the 50 floor. The hub also has a Boardroom (20), a Large ThinkTank (6), a Small ThinkTank (3), an adjacent exhibition space (6) and 8 large meeting rooms (no headcount printed). The Trinity Business School spaces (a different building, 182 Pearse Street) add in-band options: Classroom 119 '150 (Theatre) / 100 (Workshop) / 180 (Reception)' and the live page's 'main room ... up to 150 in theatre style, 100 in workshop style, or 180 standing'; Unit18 is a 300+ m² multipurpose space with no published headcount. The full table is in capacity_public_stated; the space choice is the room_assignment question.",
+  "capacity_public_stated": [
+    {"space": "Events Space (Trinity East hub)", "capacity": "70 (Theatre Style), 48 (Workshop)", "capture": "captures/discovery/tcd-innovation-hub-guide.pdf", "locator": "page 3 Events Space block: 'Capacity: 70 (Theatre Style), 48 (Workshop)' (extraction captures/discovery/tcd-innovation-hub-guide.txt line 55)"},
+    {"space": "Boardroom (Trinity East hub)", "capacity": "20 people", "capture": "captures/discovery/tcd-innovation-hub-guide.pdf", "locator": "page 3 Boardroom block: 'Capacity: 20 people' (txt line 40)"},
+    {"space": "Large ThinkTank Meeting Room (Trinity East hub)", "capacity": "6", "capture": "captures/discovery/tcd-innovation-hub-guide.pdf", "locator": "page 3: 'Large ThinkTank Meeting Room (6     )' (txt line 33; the '(6 )' is the printed capacity marker)"},
+    {"space": "Small ThinkTank Meeting Room (Trinity East hub)", "capacity": "3 people", "capture": "captures/discovery/tcd-innovation-hub-guide.pdf", "locator": "page 3: 'Small ThinkTank Meeting Room  (3    )' + 'Capacity: 3 people' (txt lines 70-71)"},
+    {"space": "Adjacent exhibition space (Trinity East hub)", "capacity": "6 people", "capture": "captures/discovery/tcd-innovation-hub-guide.pdf", "locator": "page 3: 'Adjacent exhibition space available  at full day rate of €700 +VAT' + 'Capacity: 6 people' (txt lines 61-63)"},
+    {"space": "Large meeting rooms (Trinity East hub)", "capacity": "8 large meeting rooms (no per-room headcount printed)", "capture": "captures/discovery/tcd-innovation-hub-guide.pdf", "locator": "page 3: 'Rooms: 8 large meeting rooms' + '4 of the 8 rooms are suitable for videoconferencing' (txt lines 64-66)"},
+    {"space": "Innovation Workspace main room (Trinity Business School)", "capacity": "up to 150 theatre / 100 workshop / 180 standing (live page); the guide prints no capacity for the Main Space", "capture": "captures/venues/trinity-innovation-enterprise-hub-trinity-east/tie-workspace-facilities.html", "locator": "'The main room accommodates up to 150 in theatre style, 100 in workshop style, or 180 standing and is ideal for conferences, workshops, networking.'"},
+    {"space": "Classroom 119 (Trinity Business School)", "capacity": "150 (Theatre) / 100 (Workshop) / 180 (Reception)", "capture": "captures/discovery/tcd-innovation-hub-guide.pdf", "locator": "page 6: 'Classroom 119 ... Capacity: 150 (Theatre)  / 100 (Workshop) / 180 (Reception)' (txt line 160)"},
+    {"space": "Classroom 115 (Trinity Business School)", "capacity": "42 (Workshop Style)", "capture": "captures/discovery/tcd-innovation-hub-guide.pdf", "locator": "page 6: 'Classroom 115 ... Capacity: 42 (Workshop Style)' (txt lines 148-150)"},
+    {"space": "Unit18 (Trinity East)", "capacity": "300+ square metre ground-floor unit (no headcount printed)", "capture": "captures/discovery/tcd-innovation-hub-guide.pdf", "locator": "page 9: 'Since opening this 300+' / 'square metre ground-floor unit' (txt lines 245-246)"},
+    {"space": "Innovation Workspace structure (live page)", "capacity": "a main room and two classrooms; classrooms 42 workshop style", "capture": "captures/venues/trinity-innovation-enterprise-hub-trinity-east/tie-workspace-facilities.html", "locator": "'Located on the 1st floor of Portal, Trinity Business School, our event space comprising of a main room and two classrooms.' + 'The classrooms accommodate 42 workshop style and are ideal for workshops, seminars and collaborative meetings.'"}
+  ],
+  "screen_status": "confirmed",
+  "wifi_status": "unknown",
+  "catering_policy": "delivery_allowed",
+  "recording_suitability": "likely_good",
+  "technical_facts": {
+    "screen": {
+      "status": "confirmed",
+      "evidence": "Events Space: '2 x 98\" Screens'; the 8 large meeting rooms: '65\" wall-mounted screen'; Boardroom: '2 x 86\" Clevertouch interactive touchscreens' + 'In-built PC and dual screens'; Classroom 119: 'Led screen (32:9, 7 × 1.9 metres)'; Classrooms 115/119: 'Double screen (32:9 aspect ratio, 2 x 4K HD)'.",
+      "captures": ["captures/discovery/tcd-innovation-hub-guide.pdf", "captures/venues/trinity-innovation-enterprise-hub-trinity-east/tie-workspace-facilities.html"]
+    },
+    "wifi": {
+      "status": "unknown",
+      "evidence": null,
+      "note": "No event Wi-Fi statement on any captured page. The hub page's 'High-speed connectivity' belongs to the co-working/hot-desking offer ('Hotdesking Flexible, drop-in access to shared workspace and high-speed connectivity'), not to a hired event.",
+      "captures": ["captures/venues/trinity-innovation-enterprise-hub-trinity-east/tie-innovation-hub-page.html"],
+      "question": "Is guest-accessible Wi-Fi available for 50-125 attendees in the booked space, and how is it provided?"
+    },
+    "recording": {
+      "status": "likely_good",
+      "evidence": "Events Space publishes '2 mounted Cameras, (presenter and room facing)' + 'Videoconferencing available' + 'AV System (4 lapels, 2 hand-held microphones)'; the guide says 'For hybrid meetings, please inform us in advance to arrange a room with in-built PC and videoconferencing'. Boardroom: 'Videoconferencing available'.",
+      "note": "Camera + videoconferencing equipment is published room equipment, so recording capability is likely good; a recording/streaming PERMISSION policy is not stated on any captured page — question raised.",
+      "captures": ["captures/discovery/tcd-innovation-hub-guide.pdf"]
+    },
+    "catering": {
+      "status": "delivery_allowed",
+      "evidence": "The approved-caterer list (Workspace--Facilities-Catering_Apr2026.pdf) opens 'Work with our approved caterers to deliver quality service for your event' and 'Delivered catering services for events within Trinity’s main campus and satellite sites.' Per-room rules in the guide: Events Space + the ThinkTank rooms 'Catering not permitted in the room'; Boardroom 'Catering permitted in the boardroom mezzanine'; Classroom 119 'Full catering permitted — to be arranged by the hirer'; Classroom 115 'Tea/coffee service permitted — to be arranged by the hirer'.",
+      "note": "Delivered catering via the approved list is the documented route; the Events Space itself prints 'Catering not permitted in the room', so the catering area for the booked space is a question.",
+      "captures": ["captures/venues/trinity-innovation-enterprise-hub-trinity-east/tie-catering-list.pdf", "captures/discovery/tcd-innovation-hub-guide.pdf"]
+    }
+  },
+  "estimated_cost_usd": 918.085,
+  "cost_basis": "published_rate",
+  "cost_local_amount": 850.0,
+  "cost_local_currency": "EUR",
+  "hourly_rate_usd": null,
+  "estimated_hours": null,
+  "rate_estimate_note": null,
+  "hourly_rate_local": null,
+  "rate_currency": null,
+  "cost_rate_unit": "day",
+  "cost_evidence": {
+    "value": "Headline recorded cost = Trinity East Events Space full-day rate: €850 + VAT (guide page 3: '€850 + VAT' / '(full day)'). Half-day/evening is €600 + VAT. USD conversion: 850 EUR × 1.0801 USD/EUR (ECB euro reference rate, dated 2026-12-04, captures/venues/_fx/ecb-eur-usd-daily.xml) = 918.085 USD (exact product, unrounded). The recorded amount is the VAT-exclusive room rate; 'Currently conference fees are subject to 23% VAT' is an addition, as are any catering/support charges.",
+    "full_rate_table_EUR_HT": [
+      {"space": "Events Space (Trinity East)", "rate": "€600 + VAT (half-day/evening) / €850 + VAT (full day)"},
+      {"space": "Adjacent exhibition space (Trinity East)", "rate": "€500 + VAT (half-day/evening) / €700 + VAT (full day)"},
+      {"space": "Large ThinkTank Meeting Room (6) (Trinity East)", "rate": "€450 + VAT"},
+      {"space": "Boardroom (capacity 20) (Trinity East)", "rate": "€650 + VAT (full day)"},
+      {"space": "Small ThinkTank / small meeting rooms (Trinity East)", "rate": "two printed pairs: '€100  + VAT' / '€150  + VAT (full day)' and '€125  + VAT' / '€200  + VAT (full day)'"},
+      {"space": "Innovation Workspace Main Space (Trinity Business School)", "rate": "€1.800 + VAT (half-day) / €3.000 + VAT (full day) — the guide prints the European thousands convention '€1.800'/'€3.000' (= €1,800 / €3,000)"},
+      {"space": "Classroom 119 (Trinity Business School)", "rate": "€400 + VAT (half-day) / €600 + VAT (full day)"},
+      {"space": "Classroom 115 (Trinity Business School)", "rate": "€400 + VAT (half-day) / €600 + VAT (full day)"},
+      {"space": "Unit18 (Trinity East)", "rate": "€300 + VAT (half-day) / €500 + VAT (full day)"}
+    ],
+    "terms_verbatim": [
+      "The rates listed herein apply to the use of the facilities and include room set-up, as well as access to all in-situ audio-visual equipment and furniture. Rates are fixed and do not vary based on attendee numbers.",
+      "A half-day booking runs from 9:00 a.m. to 1:00 p.m. or 1:30 p.m. to 5:30 p.m. A full-day booking runs from 9:00 a.m. to 5:30 p.m. Evening hours 6:30 pm to 9:30 pm. Additional rates may be applied for events support staff for out of hours, please contact us for a quotation.",
+      "VAT will be applied at the prevailing rate, at date of invoice. Currently conference fees are subject to 23% VAT.",
+      "Quoted rates apply for 2025/26 only.",
+      "A non-refundable deposit will be required before a conference/room booking is accepted as firm and guaranteed by Trinity Innovation & Enterprise. This will be 50% of the estimated total cost. A balancing invoice will be issued no later than 24hrs after the event. Payment is due within 2 weeks.",
+      "Credit Cards are not currently accepted by Trinity Innovation & Enterprise. Payments will incur a payment charge of 3.5% on to of the gross amount charged.",
+      "Cancellation over 4 weeks prior to the event - 50% of total charge",
+      "Cancellation under 2 weeks prior to the event - 100% of total charge",
+      "The hirer must hold and produce evidence of insurance to Trinity Innovation & Enterprise for Public Liability insurance with a limit of €6,500,000"
+    ],
+    "capture": "captures/discovery/tcd-innovation-hub-guide.pdf",
+    "capture_note": "Terms are from the guide's 'Terms & Conditions' page (page 11; extraction captures/discovery/tcd-innovation-hub-guide.txt lines 298-374). PDF text-layer quotes are line-wrapped in the extraction; they are quoted as rendered sentences.",
+    "fx_capture": "captures/venues/_fx/ecb-eur-usd-daily.xml"
+  },
+  "booking_url": null,
+  "booking_path": {
+    "official": {
+      "route": "Direct booking via the guide's 'Book here' Stripe payment links (8 links on page 3, one per bookable room/duration; all returned HTTP 200 on 2026-12-05 — the per-link room mapping is not derivable from the PDF text layer, so no single booking_url is recorded). Enquiry routes: 'ENQUIRE NOW' (Trinity East hub), 'SEND AN ENQUIRY' (Innovation Workspace), mailto portal@tcd.ie (guide pages 3 and 12), and for Unit18 'To enquire about using Unit18, email Mary Colclough, Community Engagement Manager: unit18@tcd.ie'. The live hub page also carries an 'Express Your Interest Here' form (tcd.ie/innovation/trinity-innovation-hub/express-interest-in-innovation-hub/). Catering is quoted by contacting the approved suppliers directly.",
+      "captures": ["captures/discovery/tcd-innovation-hub-guide.pdf", "captures/venues/trinity-innovation-enterprise-hub-trinity-east/tie-innovation-hub-page.html", "captures/venues/trinity-innovation-enterprise-hub-trinity-east/tie-express-interest.html", "captures/venues/trinity-innovation-enterprise-hub-trinity-east/tie-catering-list.pdf"],
+      "quotes": ["Book here", "ENQUIRE NOW", "SEND AN ENQUIRY", "portal@tcd.ie", "unit18@tcd.ie", "Express Your Interest Here", "For Evening Events and Buffets please contact the suppliers directly with all requirements to obtain quotes and pricing."],
+      "stripe_links_page3": ["https://buy.stripe.com/00w4gy3IF6g88D18XcfIs02", "https://buy.stripe.com/28EeVc6UReMEf1pc9ofIs04", "https://buy.stripe.com/7sYcN47YV33WaL9a1gfIs06", "https://buy.stripe.com/9B64gybb77kc2eD4GWfIs03", "https://buy.stripe.com/bJe28qfrn6g8dXlgpEfIs08", "https://buy.stripe.com/eVq00ienj1ZSdXlehwfIs05", "https://buy.stripe.com/eVq5kC92Zawo7yXb5kfIs00", "https://buy.stripe.com/eVqdR8frngUMg5tc9ofIs07"]
+    },
+    "agency": {
+      "route": "None — the venue sells direct; no booking agency appears on any captured page.",
+      "captures": []
+    }
+  },
+  "opening_hours": "Trinity East hub (guide page 3): 'Full day: 0900-1730h  l  Half day: 0900-1300h/1400-1730h  l  Evening: 1800-2130h'. Guide Terms (page 11): 'A half-day booking runs from 9:00 a.m. to 1:00 p.m. or 1:30 p.m. to 5:30 p.m. A full-day booking runs from 9:00 a.m. to 5:30 p.m. Evening hours 6:30 pm to 9:30 pm.' Innovation Workspace + Unit18 (guide pages 6 and 9): 'Full day: 0930-1730h. Half day: 0900-1300h/1400-1730h. Evening out-of-hours available 1830-2130h subject to supplement. Price on request.'",
+  "closing_time": "21:30",
+  "max_booking_hours": null,
+  "event_window_status": "allows_to_5",
+  "event_window_evidence": {
+    "url": "https://www.tcd.ie/media/tcd/innovation/Single-Guide-to-Meetings--Events-Space-180826.pdf",
+    "title": "Guide to Trinity Innovation & Enterprise Meetings & Events Spaces",
+    "accessed_on": "2026-12-05",
+    "claim": "Trinity East hub full-day booking window is 09:00-17:30 ('Full day: 0900-1730h'), which fully covers a 09:00-17:00 day; evening hours run to 21:30. The guide Terms fix 'A full-day booking runs from 9:00 a.m. to 5:30 p.m.'",
+    "capture": "captures/discovery/tcd-innovation-hub-guide.pdf"
+  },
+  "event_window": {
+    "supports_09_17_day": "yes — the Trinity East full-day booking 09:00-17:30 fully covers a 09:00-17:00 day (and the evening block runs to 21:30). Note: the Innovation Workspace and Unit18 full day runs 09:30-17:30 (a 09:00 start is not a published full-day unit there; a 09:00-13:00 half day exists). A 9-hour 09:00-18:00 day is not a clean published unit anywhere: the full day ends 17:30 and evening hours start 18:00 (Trinity East) or 18:30 (Workspace/Unit18, 'subject to supplement').",
+    "note": "These are the operator's published booking windows, not general opening hours. The Trinity East evening start is printed as 18:00 on page 3 ('Evening: 1800-2130h') and 6:30 pm in the Terms ('Evening hours 6:30 pm to 9:30 pm') — a 30-minute discrepancy recorded, not resolved. max_booking_hours is not printed as a number (the windows are 8.5h full-day / 4h half-day / 3.5h evening), so it stays null.",
+    "capture": "captures/discovery/tcd-innovation-hub-guide.pdf"
+  },
+  "latitude": 53.3413803,
+  "longitude": -6.2396235,
+  "geo": {
+    "source_url": "https://www.google.com/maps/place/Dublin,+D02+HR22/@53.3410764,-6.2413707,17.07z/data=!4m6!3m5!1s0x48670e935438ed7d:0x7e7ba42adc13f4c3!8m2!3d53.3413803!4d-6.2396235!16s%2Fg%2F11cr_xr4sp",
+    "method": "Source-provided coordinates: the guide's own Google Maps place link for the venue Eircode D02 HR22 (page 5 link annotation: https://www.google.com/maps/place/Dublin,+D02+HR22/@53.3410764,-6.2413707,17.07z/data=!4m6!3m5!1s0x48670e935438ed7d:0x7e7ba42adc13f4c3!8m2!3d53.3413803!4d-6.2396235!16s%2Fg%2F11cr_xr4sp) — the !3d/!4d parameters give 53.3413803, -6.2396235. Corroborated by one OpenStreetMap Nominatim geocode of '4 Grand Canal Quay, Dublin 2, D02 HR22, Ireland' (2026-12-05).",
+    "address_verified_from": "captures/discovery/tcd-innovation-hub-guide.pdf (page 5: 'Address: 4 Grand Canal Quay, Dublin 2, D02 HR22')",
+    "nominatim_result": "Building hit 'The Malthouse, 1-4, Grand Canal Quay, South Dock Ward 1986, Dublin, County Dublin, Leinster, D02 FF61, Éire / Ireland' at 53.3407351, -6.2390577 (81 m from the source pair) + street hit 'Grand Canal Quay' at 53.3415814, -6.2389966.",
+    "capture": "captures/venues/trinity-innovation-enterprise-hub-trinity-east/nominatim-4-grand-canal-quay.json",
+    "geo_tier": "place (source-provided Google Maps link at the venue Eircode); the pin marks the Trinity East hub building",
+    "failed_lookups": []
+  },
+  "photos": {
+    "operator_gallery": {
+      "source": "Trinity's own pages on tcd.ie (terminalfour CDN images), printed on the Workspace and Facilities page and the Trinity Innovation Hub page",
+      "count": 4,
+      "images": [
+        {"url": "https://pxl01-tcdie.terminalfour.net/fit-in/1019x9999/filters:format(webp)/filters:quality(100)/prod01/channel_3/media/tcd/innovation/images/Innovation-Hub-at-TRinirty-East.png", "source_page": "captures/venues/trinity-innovation-enterprise-hub-trinity-east/tie-workspace-facilities.html", "alt": "Selection of photos showing the workspace inside Trinity's Innovation Hub", "view_kind": "interior", "view_kind_basis": "operator alt text on the Workspace and Facilities page", "verified": {"status": 200, "content_type": "image/webp", "checked_on": "2026-12-05"}, "rights": "Operator-published image; hotlinked from the operator page, not copied into the repository and no further licence claimed", "rights_basis": "operator_page", "withheld": false, "note": "the operator filename carries the typo 'TRinirty' (recorded verbatim)"},
+        {"url": "https://pxl01-tcdie.terminalfour.net/fit-in/1019x9999/filters:format(webp)/filters:quality(100)/prod01/channel_3/media/tcd/portal/images/Unit-18-at-Trinity-East.png", "source_page": "captures/venues/trinity-innovation-enterprise-hub-trinity-east/tie-workspace-facilities.html", "alt": "Photos of the event workspace and meeting rooms at Unit 18 in Trinity East", "view_kind": "interior", "view_kind_basis": "operator alt text on the Workspace and Facilities page", "verified": {"status": 200, "content_type": "image/webp", "checked_on": "2026-12-05"}, "rights": "Operator-published image; hotlinked from the operator page, not copied into the repository and no further licence claimed", "rights_basis": "operator_page", "withheld": false},
+        {"url": "https://pxl01-tcdie.terminalfour.net/fit-in/1019x9999/filters:format(webp)/filters:quality(100)/prod01/channel_3/media/tcd/portal/images/innovation-workspace-at-TBS.png", "source_page": "captures/venues/trinity-innovation-enterprise-hub-trinity-east/tie-workspace-facilities.html", "alt": "Photos of the innovation workspace and classrooms at Trinity Innovation and Enterprise", "view_kind": "interior", "view_kind_basis": "operator alt text on the Workspace and Facilities page", "verified": {"status": 200, "content_type": "image/webp", "checked_on": "2026-12-05"}, "rights": "Operator-published image; hotlinked from the operator page, not copied into the repository and no further licence claimed", "rights_basis": "operator_page", "withheld": false},
+        {"url": "https://pxl01-tcdie.terminalfour.net/fit-in/1500x9999/filters:no_upscale()/filters:format(webp)/filters:quality(100)/prod01/channel_3/media/tcd/tangent/Trinity-Portal-Trinity-East.png", "source_page": "captures/venues/trinity-innovation-enterprise-hub-trinity-east/tie-innovation-hub-page.html", "alt": "", "view_kind": null, "view_kind_basis": "no alt text on the operator page; the operator filename names the Portal building at Trinity East (venue context, not a room view)", "verified": {"status": 200, "content_type": "image/webp", "checked_on": "2026-12-05"}, "rights": "Operator-published image; hotlinked from the operator page, not copied into the repository and no further licence claimed", "rights_basis": "operator_page", "withheld": false}
+      ],
+      "rights": "Operator-published images on tcd.ie; hotlinked from the operator pages, not copied into the repository and no further licence claimed",
+      "rights_basis": "operator_page",
+      "note": "Image content not visually verified (no vision tooling in this lane); URLs recorded verbatim from the captures; every URL live-verified HTTP 200 image/webp on 2026-12-05. The guide PDF's own floor-plan/entrance images are not hotlinkable (embedded in the PDF) and are not recorded as photos.",
+      "captures": ["captures/venues/trinity-innovation-enterprise-hub-trinity-east/tie-workspace-facilities.html", "captures/venues/trinity-innovation-enterprise-hub-trinity-east/tie-innovation-hub-page.html"]
+    },
+    "wikimedia": "Not used — the operator pages depict the spaces; the rule admits Wikimedia only where it depicts a room the operator gallery does not cover.",
+    "withheld": []
+  },
+  "food_drink_checks": {
+    "venue_catering": {
+      "status": "approved_caterers_published",
+      "evidence": "The approved-caterer list opens 'Work with our approved caterers to deliver quality service for your event' and 'Delivered catering services for events within Trinity’s main campus and satellite sites.' Events/buffet suppliers: Sweet Cicely, Kevin Commins | KC Deli, Gourmet Food Parlour, Berman & Wallace, Relish Cuisine ('only available for evening events and buffets'), Naomi's Kitchen. Meeting suppliers: Café Sol, KC Peaches Ireland Ltd (with a delivery schedule). Per-room rules: Events Space + ThinkTank rooms 'Catering not permitted in the room'; Boardroom 'Catering permitted in the boardroom mezzanine'; Classroom 119 'Full catering permitted — to be arranged by the hirer'; Classroom 115 'Tea/coffee service permitted — to be arranged by the hirer'.",
+      "question": "Which catering areas are available for the booked space — the Events Space prints 'Catering not permitted in the room' — and are the approved caterers required or merely offered?",
+      "captures": ["captures/venues/trinity-innovation-enterprise-hub-trinity-east/tie-catering-list.pdf", "captures/discovery/tcd-innovation-hub-guide.pdf"],
+      "quotes": ["Work with our approved caterers to deliver quality service for your event", "Delivered catering services for events within Trinity’s main campus and satellite sites.", "Catering not permitted in the room", "Catering permitted in the boardroom mezzanine", "Full catering permitted — to be arranged by the hirer"]
+    },
+    "delivery_allowed": {
+      "status": "unknown",
+      "note": "The approved list documents delivered catering via approved suppliers (contact the suppliers directly for quotes). Whether self-arranged delivery outside the approved list is permitted is not stated on any captured page.",
+      "question": "Are self-arranged catering deliveries (a caterer outside the approved list) allowed, or is the approved-caterer route exclusive?",
+      "captures": ["captures/venues/trinity-innovation-enterprise-hub-trinity-east/tie-catering-list.pdf"]
+    },
+    "alcohol_allowed": {
+      "status": "unknown_event_licence_question",
+      "note": "Event alcohol is a licence question. No captured page (guide, live pages, catering list) states an event alcohol policy; the catering list is food/buffet only. Never recorded as yes without a captured statement.",
+      "question": "What is the event alcohol position for a private community event at Trinity East (licence, who may serve, permitted hours)?",
+      "captures": []
+    }
+  },
+  "transit": [
+    {"station": "unknown", "lines": null, "note": "No station or stop is printed for the Trinity East hub on any captured page. The guide gives a road/walking description ('The new Innovation Hub is located on Grand Canal, across from Bolands Mills. As you approach the Grand Canal Bridge from Pearse St, with the city centre behind you, turn right onto Grand Canal Quay and the building is on your right hand side.') and a Google Maps link, plus 'Please note that no parking is available on site.' The Events Space description uses the area phrase 'in Grand Canal Dock, the heart of Dublin's Silicon Docks' — a location phrase, not a transit statement.", "question": "Which station/stop is nearest 4 Grand Canal Quay (D02 HR22), and what access do you recommend for 50-125 attendees (no Dart/Luas/bus stop is printed on any captured page)?", "source": "explicit unknown", "captures": ["captures/discovery/tcd-innovation-hub-guide.pdf"]}
+  ],
+  "source_url": "https://www.tcd.ie/media/tcd/innovation/Single-Guide-to-Meetings--Events-Space-180826.pdf",
+  "source_title": "Guide to Trinity Innovation & Enterprise Meetings & Events Spaces",
+  "accessed_on": "2026-12-05",
+  "candidate_source": {
+    "name": "Trinity Innovation & Enterprise Hub (Trinity East)",
+    "source_url": "https://www.tcd.ie/media/tcd/innovation/Single-Guide-to-Meetings--Events-Space-180826.pdf",
+    "accessed_on": "2026-12-05",
+    "capture": "captures/discovery/tcd-innovation-hub-guide.pdf; captures/discovery/tcd-innovation-hub-guide.txt",
+    "capacity_published": "Guide (Trinity Innovation & Enterprise): Trinity East Hub — Events Space 70 theatre style / 48 workshop, €600 half-day / €850 full day + VAT; Large ThinkTank Meeting Room (6) and Boardroom (capacity 20) at €450 + VAT and €650 + VAT (full day) as printed; small meeting rooms from €100 + VAT; adjacent exhibition space (capacity 6) €700 full day / €500 half-day + VAT. The same guide also lists two further TIE spaces: Innovation Workspace at Trinity Business School — Main Space €1,800 half-day / €3,000 full day + VAT (the guide prints '€1.800'/'€3.000'), Classroom 119 (150 theatre / 100 workshop / 180 reception) and Classroom 115 (42 workshop) at €400 half-day / €600 full day each — and Unit18 at Trinity East (multipurpose, 300+ m²) at €300 half-day / €500 full day + VAT. The Hub's own top published rate is €850; the €3,000 figure is the Business School Main Space full-day rate. Guide terms: quoted rates apply for 2025/26 only; conference fees subject to 23% VAT.",
+    "fit_reason": "Trinity's innovation venue in Grand Canal Dock, marketed as a hub for collaborative events, high-energy workshops and networking in the heart of Silicon Docks; the 48-70 event space fits the 50-pax target and published half-day/full-day rates are captured."
+  },
+  "sources": [
+    {"url": "https://www.tcd.ie/media/tcd/innovation/Single-Guide-to-Meetings--Events-Space-180826.pdf", "title": "Guide to Trinity Innovation & Enterprise Meetings & Events Spaces", "http_code": 200, "accessed_on": "2026-12-05", "capture": "captures/discovery/tcd-innovation-hub-guide.pdf (extraction captures/discovery/tcd-innovation-hub-guide.txt); deep-dive verify copy captures/venues/trinity-innovation-enterprise-hub-trinity-east/tie-guide-pdf-verify.pdf (byte-identical, SHA-256 31079b18…)", "role": "candidate source: rates (€600/€850 Events Space + full table), capacities (70/48, 20, 6, 3, 6, 8 rooms, 150/100/180, 42), booking windows (full day 0900-1730h etc.), Terms & Conditions (2025/26 rates, 23% VAT, 50% deposit, cancellation, €6.5m insurance), addresses, Google Maps coordinate link, 8 Stripe 'Book here' links"},
+    {"url": "https://www.tcd.ie/media/tcd/innovation/Trinity-Innovation-Hub-Brochure-Web.pdf", "title": "Trinity Innovation Hub Brochure (web edition)", "http_code": 200, "accessed_on": "2026-12-05", "capture": "captures/venues/trinity-innovation-enterprise-hub-trinity-east/tie-hub-brochure-web.pdf (extraction tie-hub-brochure-web.txt)", "role": "web brochure edition of the hub guide (same rates/capacity/Terms; hub-only scope); same 8 Stripe links + Google Maps coordinate link on its pages 2 and 4"},
+    {"url": "https://www.tcd.ie/innovation/trinity-innovation-hub/", "title": "Trinity Innovation Hub - Trinity Innovation | Trinity College Dublin", "http_code": 200, "accessed_on": "2026-12-05", "capture": "captures/venues/trinity-innovation-enterprise-hub-trinity-east/tie-innovation-hub-page.html", "role": "live hub page: 'Host Your Event - High-Impact Event and Venue Hire' venue-hire service, Meeting Room Rental / Boardroom Rental, co-working amenities ('high-speed connectivity' for hot-desking), 'Express Your Interest Here', Portal building photo"},
+    {"url": "https://www.tcd.ie/innovation/news-and-events/workspace-and-facilities/", "title": "Workspace and Facilities - Trinity Innovation | Trinity College Dublin", "http_code": 200, "accessed_on": "2026-12-05", "capture": "captures/venues/trinity-innovation-enterprise-hub-trinity-east/tie-workspace-facilities.html", "role": "live workspace page: Innovation Workspace 'main room ... up to 150 in theatre style, 100 in workshop style, or 180 standing' + classrooms 42 workshop; Unit18 300+ m²; 'For Event Bookings' links (Catering List, Screen Template, Trinity PO guide, Emergency Procedures); contact 'Trinity Innovation House 4 Front square' / acrosbie@tcd.ie; 3 space photos"},
+    {"url": "https://www.tcd.ie/innovation/trinity-innovation-hub/express-interest-in-innovation-hub/", "title": "Express Interest in Innovation Hub - Trinity Innovation | Trinity College Dublin", "http_code": 200, "accessed_on": "2026-12-05", "capture": "captures/venues/trinity-innovation-enterprise-hub-trinity-east/tie-express-interest.html", "role": "express-interest form page (form is JS-rendered; static text minimal) — an interest route, purpose not specified as event booking"},
+    {"url": "https://www.tcd.ie/media/tcd/innovation/Workspace--Facilities-Catering_Apr2026.pdf", "title": "Catering for your Meetings and Events (approved caterers, Apr 2026)", "http_code": 200, "accessed_on": "2026-12-05", "capture": "captures/venues/trinity-innovation-enterprise-hub-trinity-east/tie-catering-list.pdf (extraction tie-catering-list.txt)", "role": "approved-caterer list: delivered catering for events/buffets + meetings (Sweet Cicely, KC Deli, Gourmet Food Parlour, Berman & Wallace, Relish Cuisine, Naomi's Kitchen; Café Sol, KC Peaches), contact-the-supplier quote route, delivery schedule"},
+    {"url": "https://www.tcd.ie/media/tcd/portal/Floor-Plan--Trinity-East---2026-new.pdf", "title": "Trinity East floor plan (2026)", "http_code": 200, "accessed_on": "2026-12-05", "capture": "captures/venues/trinity-innovation-enterprise-hub-trinity-east/tie-floor-plan-trinity-east.pdf (extraction tie-floor-plan-trinity-east.txt)", "role": "building floor plan linked from the live hub page ('Download the Floor Plans'); text layer carries room codes (LG.001-014 offices, LG.T01-T06/GF.T01-T06 meeting rooms, phone booths, kitchenette) + 'Areas unusable for events or restricted zones'"},
+    {"url": "https://nominatim.openstreetmap.org/search?q=4+Grand+Canal+Quay%2C+Dublin+2%2C+D02+HR22%2C+Ireland&format=jsonv2&limit=3&addressdetails=1", "title": "Nominatim geocode response (JSON)", "http_code": 200, "accessed_on": "2026-12-05", "capture": "captures/venues/trinity-innovation-enterprise-hub-trinity-east/nominatim-4-grand-canal-quay.json", "role": "coordinate corroboration at the verified address ('The Malthouse, 1-4, Grand Canal Quay' + 'Grand Canal Quay' street)"},
+    {"url": "https://www.ecb.europa.eu/stats/eurofxref/eurofxref-daily.xml", "title": "ECB euro reference rates (USD 1.0801, 2026-12-04)", "http_code": 200, "accessed_on": "2026-12-05", "capture": "captures/venues/_fx/ecb-eur-usd-daily.xml", "role": "EUR->USD conversion rate for the published-rate comparison (850 EUR × 1.0801 = 918.085 USD)"}
+  ],
+  "needs_human_verify": true,
+  "verification_questions": [
+    "The quoted rates apply for 2025/26 only (guide Terms). What are the 2027 rates for the Events Space (published 2025/26: €600 + VAT half-day/evening, €850 + VAT full day) and the other spaces, and is the quote binding in writing for a 09:00-17:00 day?",
+    "Is a full-day Saturday booking in 2027 available at Trinity East (published full day 09:00-17:30; evening 18:00-21:30)? Any out-of-hours supplement for events support staff?",
+    "Which space fits a 50-125 attendee day: the Events Space (70 theatre / 48 workshop — the workshop configuration is below the 50 floor) with its breakout meeting rooms, or the Innovation Workspace Main Space / Classroom 119 at Trinity Business School (150 theatre / 100 workshop / 180 reception per the guide)? Unit18 (300+ m², no published headcount) is the community-facing multipurpose space.",
+    "Confirm the booking terms: 50% non-refundable deposit, cancellation (50% over 4 weeks / 100% under 2 weeks), Public Liability insurance €6,500,000, no credit cards + 3.5% payment charge — and whether a free community-run event is accepted on these terms.",
+    "No event Wi-Fi statement on any captured page; confirm guest-accessible Wi-Fi for 50-125 attendees in the booked space.",
+    "Confirm self-run recording/streaming is permitted (the Events Space publishes '2 mounted Cameras, (presenter and room facing)' + 'Videoconferencing available' for hybrid meetings; no recording policy is printed).",
+    "Catering: the Events Space prints 'Catering not permitted in the room'; the approved caterer list offers delivered catering — which areas are available for the booked space, and are self-arranged deliveries allowed? Alcohol: no captured page states an event alcohol position (a university hall is an event-licence question).",
+    "Confirm the booked space's window for a 09:00-17:00 day: the Trinity East full day is 09:00-17:30 (covers 17:00); the Workspace/Unit18 full day starts 09:30 (a 09:00 start is not a published full-day unit there); evening hours 18:00-21:30 (Trinity East) / 18:30-21:30 subject to supplement (Workspace/Unit18). A 9-hour 09:00-18:00 day is not a clean published unit — confirm options."
+  ],
+  "verification_question_kinds": ["final_quote", "availability", "room_assignment", "booking_terms", "wifi", "screen", "booking_terms", "event_window"],
+  "access_issues": [],
+  "notes": [
+    "The candidate record's capacity_published figures are all confirmed by the guide capture (Events Space 70/48, €600/€850; Large ThinkTank 6 €450; Boardroom 20 €650; small rooms from €100; exhibition 6 €700/€500; Main Space €1.800/€3.000; Classroom 119 150/100/180; Classroom 115 42; Unit18 300+ m² €300/€500; 'Quoted rates apply for 2025/26 only'; 23% VAT) and the deep-dive adds the live-page capacities (main room 150/100/180), the approved-caterer list, the floor plan and the venue-hire service description. Nothing is left null against a capture that states numbers.",
+    "The guide's small meeting rooms print two half-day/full-day pairs under the Small ThinkTank section ('€100  + VAT' / '€150  + VAT (full day)' and '€125  + VAT' / '€200  + VAT (full day)'); the page carries '(half-day/evening)' markers. Recorded verbatim; the per-tier mapping is not derivable from the PDF text layer.",
+    "The guide prints no capacity for the Innovation Workspace Main Space; the live Workspace and Facilities page prints 'The main room accommodates up to 150 in theatre style, 100 in workshop style, or 180 standing' and 'The classrooms accommodate 42 workshop style', while the guide assigns 150/100/180 to Classroom 119 and 42 workshop to Classroom 115. Both wordings are recorded as printed (discrepancy noted, not resolved).",
+    "The guide PDF deep-dive verify copy (tie-guide-pdf-verify.pdf) is byte-identical to the discovery capture (SHA-256 31079b1896e4071dcc54bd468c2784b82c54652f29fc52fc10aade296403a52d), confirming the candidate source URL is still live and unchanged.",
+    "Quote convention: quotes are recorded as they appear in the cited capture; the guide PDF's text extraction is line-wrapped, so a quote may span extraction lines and is quoted as a rendered sentence; the live tcd.ie pages split phrases across elements and carry entities (e.g. 'Trinity&#8217;s'), so the rendered page text reads as the quote suggests. Every quoted string was verified present in the cited file on 2026-12-05.",
+    "The 8 Stripe 'Book here' links are recorded in booking_path (all HTTP 200 on 2026-12-05) but no single booking_url is set: the per-link room/duration mapping is not derivable from the PDF text layer, and the express-interest page's purpose is not specified as event booking.",
+    "No git commands run; candidates.json and all other read-only files untouched; no other batch's capture directories touched."
+  ]
+}

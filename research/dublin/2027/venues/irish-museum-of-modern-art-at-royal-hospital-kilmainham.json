@@ -1,0 +1,812 @@
+{
+  "record": "run-a-venue-deep-dive/1",
+  "city": "dublin-ie",
+  "task": "t_d471a658",
+  "generated_at": "2026-12-05",
+  "generated_by": "jnr-data",
+  "slug_rule_note": "slug = venue name lowercased, non-alphanumerics to hyphens (card rule): ’Irish Museum of Modern Art at Royal Hospital Kilmainham’ -> ’irish-museum-of-modern-art-at-royal-hospital-kilmainham’.",
+  "event_context": "Decentralized AI Day profile (from candidates.json): 50-125 attendees (default 50), Saturday preferred, 09:00-17:00 preferred / 09:00-18:00 acceptable (8-9h), soft USD 5,000 budget, 2027 planning year. No scoring in this lane.",
+  "slug": "irish-museum-of-modern-art-at-royal-hospital-kilmainham",
+  "name": "Irish Museum of Modern Art at Royal Hospital Kilmainham",
+  "city_slug": "dublin-ie",
+  "category": "historic_venue",
+  "venue_status": "open",
+  "venue_status_note": "Active venue-hire programme: the IMMA Venues overview, Our Venues (North Range, Master’s Quarters, Cellars), Event Types, Contact/Make-an-Enquiry, FAQs and Location pages are all live (fetched 2026-12-05, every fetch HTTP 200). The North Range page states ’We are excited to announce the reopening of the North Range, following its closure in 2018 for meticulous restoration.’ The FAQs carry current hire policies (no-refund, insurance, gates). No closure signal on any captured page.",
+  "address": "Royal Hospital Kilmainham, Military Road, Kilmainham, Dublin 8, D08 FW31, Ireland",
+  "address_note": "The IMMA Venues Location page prints the postal address as ’Irish Museum of Modern Art / Royal Hospital, Military Road / Kilmainham / Dublin 8, D08 FW31 / Ireland’. The site footer prints ’Royal Hospital Kilmainham / Dublin 8, D08 FW31, Ireland’ and phone ’+353 1 6129900’. The DCB listing prints ’Royal Hospital Kilmainham, Military Rd, Kilmainham, Dublin 8, D08 FW31, Ireland’. The HireSpace listing prints ’Royal Hospital Kilmainham Military Rd D08 FW31 Dublin’.",
+  "address_verified_from": [
+    "captures/venues/irish-museum-of-modern-art-at-royal-hospital-kilmainham/imma-venues-location.html (’Irish Museum of Modern Art / Royal Hospital, Military Road / Kilmainham / Dublin 8, D08 FW31 / Ireland’)",
+    "captures/venues/irish-museum-of-modern-art-at-royal-hospital-kilmainham/geo-imma-rhk.json (Nominatim hit named ’Irish Museum of Modern Art, Military Road, Kilmainham ... D08 FW31’)"
+  ],
+  "capacity_comfortable": 102,
+  "capacity_basis": "seated",
+  "capacity_note": "capacity_comfortable 102 / seated records the HireSpace listing’s ’Vaulted Cellars (102 seated or 200 standing)’ — the in-band representative for a 50-125 event. IMMA names this space itself: the Cellars page opens ’The Vaulted Cellars offer a unique space with its chic and sophisticated interior’, and the FAQs list hire as ’Exclusive hire of the Venue of your choice (The North Range, The Master’s Quarters, The Cellars)’. CAVEAT: IMMA’s own Cellars page publishes NO capacity figure, so 102 is a third-party (HireSpace) figure for a space IMMA names but does not itself size. IMMA’s OWN published figures are all above the band: the North Range page states ’The Great Hall can accommodate up to 500 standing guests and 260 seated guests, depending on the layout’ and ’With a capacity of a 260 guests, the Baroque Chapel is the perfect venue for ceremonies, exhibitions and talks’; the FAQs state ’Our functional spaces can host anything from intimate gatherings of 10 people to larger events for up to 500 guests’. CONFLICT FLAGGED (recorded verbatim, not resolved): the DCB listing table gives ’Baroque Chapel (207.5m2) ... Theatre 100 / Cocktail 100 / Classroom 60’ and ’Great Hall (408m2) ... Theatre 280 / Banquet 210 / Cocktail 500 / Classroom 160’, which disagree with IMMA’s own ’a capacity of a 260 guests’ (Chapel) and ’260 seated guests’ (Great Hall). The full published table is in capacity_public_stated; the room choice (Cellars vs whole North Range vs Master’s Quarters) is the room_assignment question — note the North Range can only be hired whole.",
+  "capacity_public_stated": [
+    {
+      "space": "The Great Hall (IMMA North Range page)",
+      "capacity": "up to 500 standing guests and 260 seated guests, depending on the layout",
+      "capture": "captures/venues/irish-museum-of-modern-art-at-royal-hospital-kilmainham/imma-north-range.html",
+      "locator": "Great Hall section: ’The Great Hall can accommodate up to 500 standing guests and 260 seated guests, depending on the layout.’"
+    },
+    {
+      "space": "The Baroque Chapel (IMMA North Range page)",
+      "capacity": "a capacity of a 260 guests",
+      "capture": "captures/venues/irish-museum-of-modern-art-at-royal-hospital-kilmainham/imma-north-range.html",
+      "locator": "The Chapel section: ’With a capacity of a 260 guests, the Baroque Chapel is the perfect venue for ceremonies, exhibitions and talks.’ (the printed ’a 260’ is quoted exactly)"
+    },
+    {
+      "space": "IMMA functional spaces (IMMA Venues FAQ)",
+      "capacity": "intimate gatherings of 10 people to larger events for up to 500 guests",
+      "capture": "captures/venues/irish-museum-of-modern-art-at-royal-hospital-kilmainham/imma-venues-faqs.html",
+      "locator": "Capacity and Customisation: ’Our functional spaces can host anything from intimate gatherings of 10 people to larger events for up to 500 guests, depending on the room configuration and your requirements.’"
+    },
+    {
+      "space": "Great Hall (DCB listing table)",
+      "capacity": "Theatre 280 / Banquet 210 / Cocktail 500 / Classroom 160 (408m2)",
+      "capture": "captures/venues/irish-museum-of-modern-art-at-royal-hospital-kilmainham/dcb-imma-venues.html",
+      "locator": "Capacity table row ’Great Hall (408m2)’ with Layout/Capacity columns Theatre 280, Banquet 210, Cocktail 500, Classroom 160"
+    },
+    {
+      "space": "Baroque Chapel (DCB listing table)",
+      "capacity": "Theatre 100 / Cocktail 100 / Classroom 60 (207.5m2)",
+      "capture": "captures/venues/irish-museum-of-modern-art-at-royal-hospital-kilmainham/dcb-imma-venues.html",
+      "locator": "Capacity table row ’Baroque Chapel (207.5m2)’: Theatre 100, Cocktail 100, Classroom 60"
+    },
+    {
+      "space": "Johnson Suite (DCB listing table)",
+      "capacity": "Theatre 46 / Banquet 30 / Cocktail 60 (91.8m2)",
+      "capture": "captures/venues/irish-museum-of-modern-art-at-royal-hospital-kilmainham/dcb-imma-venues.html",
+      "locator": "Capacity table row ’Johnson Suite (91.8m2)’: Theatre 46, Banquet 30, Cocktail 60"
+    },
+    {
+      "space": "Drawing Room (DCB listing table)",
+      "capacity": "Theatre 40 / Banquet 20 / Cocktail 40 (65m2)",
+      "capture": "captures/venues/irish-museum-of-modern-art-at-royal-hospital-kilmainham/dcb-imma-venues.html",
+      "locator": "Capacity table row ’Drawing Room (65m2)’: Theatre 40, Banquet 20, Cocktail 40"
+    },
+    {
+      "space": "Oak Room (DCB listing table)",
+      "capacity": "Cocktail 6 / Boardroom 6 (32m2)",
+      "capture": "captures/venues/irish-museum-of-modern-art-at-royal-hospital-kilmainham/dcb-imma-venues.html",
+      "locator": "Capacity table row ’Oak Room (32m2)’: Cocktail 6, Boardroom 6"
+    },
+    {
+      "space": "The State Room (DCB listing table)",
+      "capacity": "Cocktail 6 / Boardroom 6 (31m2)",
+      "capture": "captures/venues/irish-museum-of-modern-art-at-royal-hospital-kilmainham/dcb-imma-venues.html",
+      "locator": "Capacity table row ’The State Room (31m2)’: Cocktail 6, Boardroom 6"
+    },
+    {
+      "space": "Vaulted Cellars (HireSpace listing)",
+      "capacity": "102 seated or 200 standing",
+      "capture": "captures/venues/irish-museum-of-modern-art-at-royal-hospital-kilmainham/hirespace-rhk-meadows.html",
+      "locator": "’About this venue’: ’The Royal Hospital Kilmainham is a historic venue for events, offering versatile spaces like the Courtyard (up to 900 guests), Meadows (100 to 10,000 guests), Vaulted Cellars (102 seated or 200 standing), and People’s Pavilion (150 seated or 200 standing).’"
+    },
+    {
+      "space": "Meadows (HireSpace listing)",
+      "capacity": "150 seated / 200 standing (chips); 100 Dining / 200 Reception / 150 Theatre (171m2)",
+      "capture": "captures/venues/irish-museum-of-modern-art-at-royal-hospital-kilmainham/hirespace-rhk-meadows.html",
+      "locator": "Meadows space chips ’Up to 200 standing’ / ’Up to 150 seated’; Capacities block ’100 Dining / 200 Reception / 150 Theatre’; Space ’171m² (1,841ft²)’"
+    },
+    {
+      "space": "People’s Pavilion (HireSpace listing)",
+      "capacity": "150 seated or 200 standing",
+      "capture": "captures/venues/irish-museum-of-modern-art-at-royal-hospital-kilmainham/hirespace-rhk-meadows.html",
+      "locator": "’About this venue’: ’People’s Pavilion (150 seated or 200 standing)’"
+    },
+    {
+      "space": "Courtyard (HireSpace listing)",
+      "capacity": "up to 900 guests",
+      "capture": "captures/venues/irish-museum-of-modern-art-at-royal-hospital-kilmainham/hirespace-rhk-meadows.html",
+      "locator": "’About this venue’: ’the Courtyard (up to 900 guests)’"
+    },
+    {
+      "space": "Meadows (HireSpace venue description)",
+      "capacity": "100 to 10,000 guests",
+      "capture": "captures/venues/irish-museum-of-modern-art-at-royal-hospital-kilmainham/hirespace-rhk-meadows.html",
+      "locator": "’About this venue’: ’Meadows (100 to 10,000 guests)’"
+    }
+  ],
+  "screen_status": "unknown",
+  "wifi_status": "confirmed",
+  "catering_policy": "outside_allowed",
+  "recording_suitability": "unknown",
+  "technical_facts": {
+    "screen": {
+      "status": "unknown",
+      "evidence": "IMMA Venues FAQ answer to ’Is audio-visual equipment available for events?’: ’While we don’t provide in-house audio-visual equipment, we can recommend trusted suppliers who will ensure your event’s technical needs are met.’ — the operator states it provides no in-house AV. The DCB listing’s Facilities block tags ’PA System’ and ’AV Equipment’ (third-party facility categories), which is in tension with the operator FAQ. Recorded verbatim, not resolved; question raised.",
+      "note": "Operator FAQ says no in-house AV (trusted suppliers recommended); DCB listing tags ’PA System’/’AV Equipment’. Contradiction recorded; screen_status left unknown.",
+      "captures": [
+        "captures/venues/irish-museum-of-modern-art-at-royal-hospital-kilmainham/imma-venues-faqs.html",
+        "captures/venues/irish-museum-of-modern-art-at-royal-hospital-kilmainham/dcb-imma-venues.html"
+      ],
+      "question": "Does IMMA provide any screen/PA in-house for a booked space, or is AV entirely supplier-arranged (the FAQ recommends ’trusted suppliers’; the DCB listing tags ’PA System’ and ’AV Equipment’)? What does a supplier-arranged screen/PA cost for a 50-125 day?"
+    },
+    "wifi": {
+      "status": "confirmed",
+      "evidence": "IMMA Venues FAQ answer to ’Do you have Wi-Fi?’: ’Yes, we offer complimentary high speed Wi-Fi, with an upload and download speed of over 400 Mbps, capable of supporting up to 500 guests at a time, across all our event spaces.’ Plus ’There is also a wired connection to the internet in The Chapel and The Great Hall.’ The hire inclusions list ’Complimentary High speed WIFI.’",
+      "captures": [
+        "captures/venues/irish-museum-of-modern-art-at-royal-hospital-kilmainham/imma-venues-faqs.html"
+      ],
+      "quotes": [
+        "Yes, we offer complimentary high speed Wi-Fi, with an upload and download speed of over 400 Mbps, capable of supporting up to 500 guests at a time, across all our event spaces.",
+        "There is also a wired connection to the internet in The Chapel and The Great Hall.",
+        "Complimentary High speed WIFI."
+      ]
+    },
+    "recording": {
+      "status": "unknown",
+      "evidence": "No statement on recording or streaming event sessions on any captured IMMA page. The FAQs cover accessibility, catering, AV, Wi-Fi, insurance, gates and parking but not event recording. (The museum has a filming/production context elsewhere on imma.ie, but no event-recording policy is published on the venue-hire pages.)",
+      "note": "Recording suitability unknown; question raised.",
+      "captures": [],
+      "question": "Is recording/streaming of a Decentralized AI Day session permitted at IMMA, and under what conditions (the venue-hire pages publish no recording policy)?"
+    },
+    "catering": {
+      "status": "outside_allowed",
+      "evidence": "IMMA Venues FAQ answer to ’Does IMMA provide catering services?’: ’We collaborate with trusted catering partners to offer a wide range of options, from light refreshments to multi-course meals. Let us know your preferences, and we’ll assist in coordinating the perfect catering for your event.’ The Event Types page repeats ’We work with trusted catering partners’. Catering is venue-coordinated via external trusted partners (not an IMMA in-house kitchen team); whether a self-arranged/unpartnered caterer is permitted is not stated.",
+      "captures": [
+        "captures/venues/irish-museum-of-modern-art-at-royal-hospital-kilmainham/imma-venues-faqs.html",
+        "captures/venues/irish-museum-of-modern-art-at-royal-hospital-kilmainham/imma-event-types.html"
+      ],
+      "quotes": [
+        "We collaborate with trusted catering partners to offer a wide range of options, from light refreshments to multi-course meals.",
+        "We work with trusted catering partners"
+      ]
+    }
+  },
+  "estimated_cost_usd": null,
+  "cost_basis": "unknown",
+  "cost_local_amount": null,
+  "cost_local_currency": null,
+  "hourly_rate_usd": null,
+  "estimated_hours": null,
+  "rate_estimate_note": null,
+  "hourly_rate_local": null,
+  "rate_currency": null,
+  "cost_rate_unit": "unknown",
+  "cost_evidence": {
+    "published_rates": [],
+    "note": "IMMA’s own venue-hire pages publish NO hire rate, price or fee. The FAQs answer ’What is included in the Venue Hire rate?’ by listing inclusions (’Exclusive hire of the Venue of your choice (The North Range, The Master’s Quarters, The Cellars)’, an appointed IMMA Venues Manager, cleaning, museum access, bespoke workshops, furniture, ’Complimentary High speed WIFI’, printing, wheelchair access, ’Large ample car parking for cars and coaches’) but print no price. Two euro figures exist on captured sources, neither is an IMMA-published hire rate: (1) the HireSpace listing (third-party platform) prints an indicative ’Minimum spend’ of ’€5,000 / Minimum spend’ for the Meadows space, windowed ’Every day, 09:00 - 17:00’, under ’Indicative pricing based on standard rates. Request an instant quote for your exact brief.’ — recorded as cost evidence for the Meadows space only, not as IMMA’s rate; (2) the IMMA FAQs print an insurance rider: ’Each client must have their own public liability insurance up to an indemnity limit of 6.5 million euros, and employer’s liability insurance up to a limit of €13 million. ... If you don’t have indemnity up to the required level, you can choose to come under our policy at a special rate of 300.00 euros per day.’ Booking is enquiry-based (Make-an-Enquiry form / events team). estimated_cost_usd stays null (cost_basis unknown); no rate-derived estimate is possible from an IMMA-published rate. cost_unknown + final_quote questions raised."
+  },
+  "booking_url": "https://imma.ie/imma-venues/contact-us/make-an-enquiry/",
+  "booking_path": {
+    "official": {
+      "route": "Enquiry-first: the IMMA Venues overview and every venue page carry a ’BOOK NOW’/’CONTACT US’ link to https://imma.ie/imma-venues/contact-us/make-an-enquiry/ — ’Fill out the form, and a member of our team will be in touch shortly to help bring your vision to life.’ The FAQs add a site-visit route: ’We encourage all potential event clients to visit our site. Please contact our team at [events email] and we will be more than happy to book a site visit.’ No online booking engine or payment on imma.ie. Site footer phone ’+353 1 6129900’; DCB listing contact ’Catherine O’Byrne / +353 1 612 9903 / www.imma.ie/imma-venues’.",
+      "captures": [
+        "captures/venues/irish-museum-of-modern-art-at-royal-hospital-kilmainham/imma-venues-overview.html",
+        "captures/venues/irish-museum-of-modern-art-at-royal-hospital-kilmainham/imma-venues-contact.html",
+        "captures/venues/irish-museum-of-modern-art-at-royal-hospital-kilmainham/imma-venues-faqs.html",
+        "captures/venues/irish-museum-of-modern-art-at-royal-hospital-kilmainham/dcb-imma-venues.html"
+      ],
+      "quotes": [
+        "Fill out the form, and a member of our team will be in touch shortly to help bring your vision to life.",
+        "BOOK NOW",
+        "+353 1 6129900",
+        "Catherine O’Byrne",
+        "+353 1 612 9903"
+      ]
+    },
+    "agency": {
+      "route": "HireSpace lists Royal Hospital Kilmainham spaces (Meadows, Vaulted Cellars, People’s Pavilion, Courtyard) with ’Get an instant quote’ / ’Contact Royal Hospital Kilmainham’ and an indicative Meadows minimum spend — a third-party booking platform route, not IMMA’s own channel. The DCB listing offers a contact form for the Irish Museum of Modern Art.",
+      "captures": [
+        "captures/venues/irish-museum-of-modern-art-at-royal-hospital-kilmainham/hirespace-rhk-meadows.html",
+        "captures/venues/irish-museum-of-modern-art-at-royal-hospital-kilmainham/dcb-imma-venues.html"
+      ]
+    }
+  },
+  "opening_hours": null,
+  "closing_time": null,
+  "max_booking_hours": null,
+  "event_window_status": "unknown",
+  "event_window_evidence": null,
+  "event_window": {
+    "supports_09_17_day": "unknown — IMMA’s own pages publish gate/access hours but no fixed event window, and Saturday hours are not published. Question raised (event_window).",
+    "note": "IMMA Venues FAQ ’What time do your gates open at?’ prints: ’East gate: • Weekdays: 8:00am – 7:00pm • Sundays: 10:00am – 7:00pm. West gate: • Weekdays: 8:30am – 7:00pm • Sundays: 10:00am – 7:00pm.’ These are gate/access hours (weekdays and Sundays); Saturday is not listed. The FAQ ’At what time must the guests be off the premises?’ answers ’This depends on the type of event, and guest requirements.’ — no fixed event curfew is published. The HireSpace listing prints an indicative Meadows window ’Every day, 09:00 - 17:00’ (third party, Meadows space only). So a 09:00-17:00 Saturday day is bracketed by the weekday gate hours and the HireSpace every-day window, but the operator publishes no Saturday event window and no fixed curfew — confirm with IMMA.",
+    "capture": null
+  },
+  "latitude": 53.3429169,
+  "longitude": -6.2994648,
+  "geo": {
+    "source_url": "https://nominatim.openstreetmap.org/search?q=Royal+Hospital+Kilmainham%2C+Military+Road%2C+Kilmainham%2C+Dublin+8&format=jsonv2&limit=3&addressdetails=1",
+    "method": "OpenStreetMap Nominatim geocode of the venue’s printed Military Road / Kilmainham / Dublin 8 address; one request, 2026-12-05; raw response saved.",
+    "address_verified_from": "captures/venues/irish-museum-of-modern-art-at-royal-hospital-kilmainham/imma-venues-location.html (’Royal Hospital, Military Road / Kilmainham / Dublin 8, D08 FW31 / Ireland’)",
+    "nominatim_result": "OSM hit named ’Irish Museum of Modern Art, Military Road, Kilmainham, Ushers A Ward 1986, Dublin, County Dublin, Leinster, D08 FW31’ (type museum) at 53.3429169, -6.2994648 — the IMMA building at the venue’s stated address. A second hit (’Royal Hospital Kilmainham, Military Road ...’, type bus_stop) is a bus stop, not the building.",
+    "capture": "captures/venues/irish-museum-of-modern-art-at-royal-hospital-kilmainham/geo-imma-rhk.json",
+    "geo_tier": "building/museum (the IMMA building at the verified Military Road address); the pin marks the museum building, not a specific hireable room",
+    "source_provided_pin": "The HireSpace listing carries a source-provided map pin for Royal Hospital Kilmainham at 53.3429206, -6.3000339 (from its mapbox static-map URL) — recorded as a corroborating source-provided coordinate; the Nominatim museum-building point above is the primary recorded pair.",
+    "failed_lookups": []
+  },
+  "photos": {
+    "operator_gallery": {
+      "source": "IMMA Venues pages on imma.ie (wp-content/uploads): North Range gallery + inline room photos, Master’s Quarters gallery, Cellars gallery",
+      "count": 21,
+      "images": [
+        {
+          "url": "https://imma.ie/wp-content/uploads/2026/08/great-hall-20260701-2500x1611.png",
+          "source_page": "captures/venues/irish-museum-of-modern-art-at-royal-hospital-kilmainham/imma-north-range.html",
+          "alt": "Gallery thumbnail. Great Hall",
+          "alt_basis": "operator alt text on the North Range gallery",
+          "view_kind": "interior",
+          "view_kind_basis": "operator alt text names the Great Hall",
+          "hotlink_ok": true,
+          "verified": {
+            "status": 200,
+            "content_type": "image/png",
+            "checked_on": "2026-12-05"
+          },
+          "rights": "Operator-published image on imma.ie (IMMA Venues); hotlinked from the operator page, not copied into the repository and no further licence claimed",
+          "rights_basis": "operator_page",
+          "withheld": false
+        },
+        {
+          "url": "https://imma.ie/wp-content/uploads/2025/07/2-2500x1611.png",
+          "source_page": "captures/venues/irish-museum-of-modern-art-at-royal-hospital-kilmainham/imma-north-range.html",
+          "alt": "Gallery thumbnail. The Chapel",
+          "alt_basis": "operator alt text on the North Range gallery",
+          "view_kind": "interior",
+          "view_kind_basis": "operator alt text names the Chapel",
+          "hotlink_ok": true,
+          "verified": {
+            "status": 200,
+            "content_type": "image/png",
+            "checked_on": "2026-12-05"
+          },
+          "rights": "Operator-published image on imma.ie (IMMA Venues); hotlinked from the operator page, not copied into the repository and no further licence claimed",
+          "rights_basis": "operator_page",
+          "withheld": false
+        },
+        {
+          "url": "https://imma.ie/wp-content/uploads/2025/08/the-johnston-room-e1756375483407-300x242.png",
+          "source_page": "captures/venues/irish-museum-of-modern-art-at-royal-hospital-kilmainham/imma-north-range.html",
+          "alt": "",
+          "alt_basis": "operator alt text is empty",
+          "view_kind": "interior",
+          "view_kind_basis": "inline room photo directly under the operator’s ’The Johnston Room’ section heading; alt text empty",
+          "hotlink_ok": true,
+          "verified": {
+            "status": 200,
+            "content_type": "image/png",
+            "checked_on": "2026-12-05"
+          },
+          "rights": "Operator-published image on imma.ie (IMMA Venues); hotlinked from the operator page, not copied into the repository and no further licence claimed",
+          "rights_basis": "operator_page",
+          "withheld": false
+        },
+        {
+          "url": "https://imma.ie/wp-content/uploads/2025/08/the-drawing-room-e1756375600132-300x235.png",
+          "source_page": "captures/venues/irish-museum-of-modern-art-at-royal-hospital-kilmainham/imma-north-range.html",
+          "alt": "",
+          "alt_basis": "operator alt text is empty",
+          "view_kind": "interior",
+          "view_kind_basis": "inline room photo directly under the operator’s ’The Drawing Room’ section heading; alt text empty",
+          "hotlink_ok": true,
+          "verified": {
+            "status": 200,
+            "content_type": "image/png",
+            "checked_on": "2026-12-05"
+          },
+          "rights": "Operator-published image on imma.ie (IMMA Venues); hotlinked from the operator page, not copied into the repository and no further licence claimed",
+          "rights_basis": "operator_page",
+          "withheld": false
+        },
+        {
+          "url": "https://imma.ie/wp-content/uploads/2025/08/the-oak-and-state-room-e1756375720624-1024x690.png",
+          "source_page": "captures/venues/irish-museum-of-modern-art-at-royal-hospital-kilmainham/imma-north-range.html",
+          "alt": "",
+          "alt_basis": "operator alt text is empty",
+          "view_kind": "interior",
+          "view_kind_basis": "inline room photo directly under the operator’s ’The Oak & State Rooms’ section heading; alt text empty",
+          "hotlink_ok": true,
+          "verified": {
+            "status": 200,
+            "content_type": "image/png",
+            "checked_on": "2026-12-05"
+          },
+          "rights": "Operator-published image on imma.ie (IMMA Venues); hotlinked from the operator page, not copied into the repository and no further licence claimed",
+          "rights_basis": "operator_page",
+          "withheld": false
+        },
+        {
+          "url": "https://imma.ie/wp-content/uploads/2025/07/Untitled-design-9-1-2500x1611.png",
+          "source_page": "captures/venues/irish-museum-of-modern-art-at-royal-hospital-kilmainham/imma-masters-quarters.html",
+          "alt": "Gallery thumbnail. Reception area",
+          "alt_basis": "operator alt text on the Master’s Quarters gallery",
+          "view_kind": "interior",
+          "view_kind_basis": "operator alt text names the Reception area",
+          "hotlink_ok": true,
+          "verified": {
+            "status": 200,
+            "content_type": "image/png",
+            "checked_on": "2026-12-05"
+          },
+          "rights": "Operator-published image on imma.ie (IMMA Venues); hotlinked from the operator page, not copied into the repository and no further licence claimed",
+          "rights_basis": "operator_page",
+          "withheld": false
+        },
+        {
+          "url": "https://imma.ie/wp-content/uploads/2025/07/Untitled-design-8-3-2500x1611.png",
+          "source_page": "captures/venues/irish-museum-of-modern-art-at-royal-hospital-kilmainham/imma-masters-quarters.html",
+          "alt": "Gallery thumbnail. Ante Room",
+          "alt_basis": "operator alt text on the Master’s Quarters gallery",
+          "view_kind": "interior",
+          "view_kind_basis": "operator alt text names the Ante Room",
+          "hotlink_ok": true,
+          "verified": {
+            "status": 200,
+            "content_type": "image/png",
+            "checked_on": "2026-12-05"
+          },
+          "rights": "Operator-published image on imma.ie (IMMA Venues); hotlinked from the operator page, not copied into the repository and no further licence claimed",
+          "rights_basis": "operator_page",
+          "withheld": false
+        },
+        {
+          "url": "https://imma.ie/wp-content/uploads/2025/07/Untitled-design-10-2500x1611.png",
+          "source_page": "captures/venues/irish-museum-of-modern-art-at-royal-hospital-kilmainham/imma-masters-quarters.html",
+          "alt": "Gallery thumbnail. Board Room",
+          "alt_basis": "operator alt text on the Master’s Quarters gallery",
+          "view_kind": "interior",
+          "view_kind_basis": "operator alt text names the Board Room",
+          "hotlink_ok": true,
+          "verified": {
+            "status": 200,
+            "content_type": "image/png",
+            "checked_on": "2026-12-05"
+          },
+          "rights": "Operator-published image on imma.ie (IMMA Venues); hotlinked from the operator page, not copied into the repository and no further licence claimed",
+          "rights_basis": "operator_page",
+          "withheld": false
+        },
+        {
+          "url": "https://imma.ie/wp-content/uploads/2025/07/Untitled-design-11.png",
+          "source_page": "captures/venues/irish-museum-of-modern-art-at-royal-hospital-kilmainham/imma-masters-quarters.html",
+          "alt": "Gallery thumbnail. Green Room",
+          "alt_basis": "operator alt text on the Master’s Quarters gallery",
+          "view_kind": "interior",
+          "view_kind_basis": "operator alt text names the Green Room",
+          "hotlink_ok": true,
+          "verified": {
+            "status": 200,
+            "content_type": "image/png",
+            "checked_on": "2026-12-05"
+          },
+          "rights": "Operator-published image on imma.ie (IMMA Venues); hotlinked from the operator page, not copied into the repository and no further licence claimed",
+          "rights_basis": "operator_page",
+          "withheld": false
+        },
+        {
+          "url": "https://imma.ie/wp-content/uploads/2025/07/Untitled-design-12.png",
+          "source_page": "captures/venues/irish-museum-of-modern-art-at-royal-hospital-kilmainham/imma-masters-quarters.html",
+          "alt": "Gallery thumbnail. Madden Room",
+          "alt_basis": "operator alt text on the Master’s Quarters gallery",
+          "view_kind": "interior",
+          "view_kind_basis": "operator alt text names the Madden Room",
+          "hotlink_ok": true,
+          "verified": {
+            "status": 200,
+            "content_type": "image/png",
+            "checked_on": "2026-12-05"
+          },
+          "rights": "Operator-published image on imma.ie (IMMA Venues); hotlinked from the operator page, not copied into the repository and no further licence claimed",
+          "rights_basis": "operator_page",
+          "withheld": false
+        },
+        {
+          "url": "https://imma.ie/wp-content/uploads/2025/07/IG-Posts-2560-x-1650-px-1.png",
+          "source_page": "captures/venues/irish-museum-of-modern-art-at-royal-hospital-kilmainham/imma-the-cellars.html",
+          "alt": "Gallery thumbnail. ",
+          "alt_basis": "operator alt text is the generic ’Gallery thumbnail. ’",
+          "view_kind": null,
+          "view_kind_basis": "generic ’Gallery thumbnail. ’ alt text; the specific Cellars view is not identifiable from alt",
+          "hotlink_ok": true,
+          "verified": {
+            "status": 200,
+            "content_type": "image/png",
+            "checked_on": "2026-12-05"
+          },
+          "rights": "Operator-published image on imma.ie (IMMA Venues); hotlinked from the operator page, not copied into the repository and no further licence claimed",
+          "rights_basis": "operator_page",
+          "withheld": false
+        },
+        {
+          "url": "https://imma.ie/wp-content/uploads/2024/11/20230915_145220000_iOS-768x576.jpg",
+          "source_page": "captures/venues/irish-museum-of-modern-art-at-royal-hospital-kilmainham/imma-the-cellars.html",
+          "alt": "Gallery thumbnail. ",
+          "alt_basis": "operator alt text is the generic ’Gallery thumbnail. ’",
+          "view_kind": null,
+          "view_kind_basis": "generic ’Gallery thumbnail. ’ alt text; the specific Cellars view is not identifiable from alt",
+          "hotlink_ok": true,
+          "verified": {
+            "status": 200,
+            "content_type": "image/jpeg",
+            "checked_on": "2026-12-05"
+          },
+          "rights": "Operator-published image on imma.ie (IMMA Venues); hotlinked from the operator page, not copied into the repository and no further licence claimed",
+          "rights_basis": "operator_page",
+          "withheld": false
+        },
+        {
+          "url": "https://imma.ie/wp-content/uploads/2024/12/13-2500x1611.jpg",
+          "source_page": "captures/venues/irish-museum-of-modern-art-at-royal-hospital-kilmainham/imma-north-range.html",
+          "alt": "Gallery thumbnail. The Johnston Room",
+          "alt_basis": "operator alt text on the North Range gallery",
+          "view_kind": "interior",
+          "view_kind_basis": "operator alt text names the room: The Johnston Room",
+          "hotlink_ok": true,
+          "verified": {
+            "status": 200,
+            "content_type": "image/jpeg",
+            "checked_on": "2026-12-05"
+          },
+          "rights": "Operator-published image on imma.ie (IMMA Venues); hotlinked from the operator page, not copied into the repository and no further licence claimed",
+          "rights_basis": "operator_page",
+          "withheld": false
+        },
+        {
+          "url": "https://imma.ie/wp-content/uploads/2024/12/12-2500x1611.jpg",
+          "source_page": "captures/venues/irish-museum-of-modern-art-at-royal-hospital-kilmainham/imma-north-range.html",
+          "alt": "Gallery thumbnail. The Drawing Room",
+          "alt_basis": "operator alt text on the North Range gallery",
+          "view_kind": "interior",
+          "view_kind_basis": "operator alt text names the room: The Drawing Room",
+          "hotlink_ok": true,
+          "verified": {
+            "status": 200,
+            "content_type": "image/jpeg",
+            "checked_on": "2026-12-05"
+          },
+          "rights": "Operator-published image on imma.ie (IMMA Venues); hotlinked from the operator page, not copied into the repository and no further licence claimed",
+          "rights_basis": "operator_page",
+          "withheld": false
+        },
+        {
+          "url": "https://imma.ie/wp-content/uploads/2024/12/15-2500x1611.jpg",
+          "source_page": "captures/venues/irish-museum-of-modern-art-at-royal-hospital-kilmainham/imma-north-range.html",
+          "alt": "Gallery thumbnail. The Oak Room",
+          "alt_basis": "operator alt text on the North Range gallery",
+          "view_kind": "interior",
+          "view_kind_basis": "operator alt text names the room: The Oak Room",
+          "hotlink_ok": true,
+          "verified": {
+            "status": 200,
+            "content_type": "image/jpeg",
+            "checked_on": "2026-12-05"
+          },
+          "rights": "Operator-published image on imma.ie (IMMA Venues); hotlinked from the operator page, not copied into the repository and no further licence claimed",
+          "rights_basis": "operator_page",
+          "withheld": false
+        },
+        {
+          "url": "https://imma.ie/wp-content/uploads/2024/12/16-2500x1611.jpg",
+          "source_page": "captures/venues/irish-museum-of-modern-art-at-royal-hospital-kilmainham/imma-north-range.html",
+          "alt": "Gallery thumbnail. The State Room",
+          "alt_basis": "operator alt text on the North Range gallery",
+          "view_kind": "interior",
+          "view_kind_basis": "operator alt text names the room: The State Room",
+          "hotlink_ok": true,
+          "verified": {
+            "status": 200,
+            "content_type": "image/jpeg",
+            "checked_on": "2026-12-05"
+          },
+          "rights": "Operator-published image on imma.ie (IMMA Venues); hotlinked from the operator page, not copied into the repository and no further licence claimed",
+          "rights_basis": "operator_page",
+          "withheld": false
+        },
+        {
+          "url": "https://imma.ie/wp-content/uploads/2024/12/17-2500x1611.jpg",
+          "source_page": "captures/venues/irish-museum-of-modern-art-at-royal-hospital-kilmainham/imma-north-range.html",
+          "alt": "Gallery thumbnail. Reception Area",
+          "alt_basis": "operator alt text on the North Range gallery",
+          "view_kind": "interior",
+          "view_kind_basis": "operator alt text names the room: Reception Area",
+          "hotlink_ok": true,
+          "verified": {
+            "status": 200,
+            "content_type": "image/jpeg",
+            "checked_on": "2026-12-05"
+          },
+          "rights": "Operator-published image on imma.ie (IMMA Venues); hotlinked from the operator page, not copied into the repository and no further licence claimed",
+          "rights_basis": "operator_page",
+          "withheld": false
+        },
+        {
+          "url": "https://imma.ie/wp-content/uploads/2024/11/20230915_145226000_iOS.jpg",
+          "source_page": "captures/venues/irish-museum-of-modern-art-at-royal-hospital-kilmainham/imma-the-cellars.html",
+          "alt": "Gallery thumbnail. ",
+          "alt_basis": "operator alt text is the generic ’Gallery thumbnail. ’",
+          "view_kind": null,
+          "view_kind_basis": "generic ’Gallery thumbnail. ’ alt text; the specific Cellars view is not identifiable from alt",
+          "hotlink_ok": true,
+          "verified": {
+            "status": 200,
+            "content_type": "image/jpeg",
+            "checked_on": "2026-12-05"
+          },
+          "rights": "Operator-published image on imma.ie (IMMA Venues); hotlinked from the operator page, not copied into the repository and no further licence claimed",
+          "rights_basis": "operator_page",
+          "withheld": false
+        },
+        {
+          "url": "https://imma.ie/wp-content/uploads/2024/11/20230915_145227000_iOS-1.jpg",
+          "source_page": "captures/venues/irish-museum-of-modern-art-at-royal-hospital-kilmainham/imma-the-cellars.html",
+          "alt": "Gallery thumbnail. ",
+          "alt_basis": "operator alt text is the generic ’Gallery thumbnail. ’",
+          "view_kind": null,
+          "view_kind_basis": "generic ’Gallery thumbnail. ’ alt text; the specific Cellars view is not identifiable from alt",
+          "hotlink_ok": true,
+          "verified": {
+            "status": 200,
+            "content_type": "image/jpeg",
+            "checked_on": "2026-12-05"
+          },
+          "rights": "Operator-published image on imma.ie (IMMA Venues); hotlinked from the operator page, not copied into the repository and no further licence claimed",
+          "rights_basis": "operator_page",
+          "withheld": false
+        },
+        {
+          "url": "https://imma.ie/wp-content/uploads/2024/11/20230915_145228000_iOS.jpg",
+          "source_page": "captures/venues/irish-museum-of-modern-art-at-royal-hospital-kilmainham/imma-the-cellars.html",
+          "alt": "Gallery thumbnail. ",
+          "alt_basis": "operator alt text is the generic ’Gallery thumbnail. ’",
+          "view_kind": null,
+          "view_kind_basis": "generic ’Gallery thumbnail. ’ alt text; the specific Cellars view is not identifiable from alt",
+          "hotlink_ok": true,
+          "verified": {
+            "status": 200,
+            "content_type": "image/jpeg",
+            "checked_on": "2026-12-05"
+          },
+          "rights": "Operator-published image on imma.ie (IMMA Venues); hotlinked from the operator page, not copied into the repository and no further licence claimed",
+          "rights_basis": "operator_page",
+          "withheld": false
+        },
+        {
+          "url": "https://imma.ie/wp-content/uploads/2024/11/20230915_145229000_iOS.jpg",
+          "source_page": "captures/venues/irish-museum-of-modern-art-at-royal-hospital-kilmainham/imma-the-cellars.html",
+          "alt": "Gallery thumbnail. ",
+          "alt_basis": "operator alt text is the generic ’Gallery thumbnail. ’",
+          "view_kind": null,
+          "view_kind_basis": "generic ’Gallery thumbnail. ’ alt text; the specific Cellars view is not identifiable from alt",
+          "hotlink_ok": true,
+          "verified": {
+            "status": 200,
+            "content_type": "image/jpeg",
+            "checked_on": "2026-12-05"
+          },
+          "rights": "Operator-published image on imma.ie (IMMA Venues); hotlinked from the operator page, not copied into the repository and no further licence claimed",
+          "rights_basis": "operator_page",
+          "withheld": false
+        }
+      ],
+      "rights": "Operator-published images on imma.ie; hotlinked from the operator pages, not copied into the repository and no further licence claimed",
+      "rights_basis": "operator_page",
+      "note": "Image content not visually verified (no vision tooling in this lane); URLs recorded verbatim from the captures; every URL live-verified HTTP 200 (image/png or image/jpeg) on 2026-12-05. DEFECT-FIX PASS 2026-12-05 (Dublin Run B Phase 0, card t_1bc65905): the initial run’s withheld list recorded the five North Range gallery images (Johnston Room, Drawing Room, Oak Room, State Room, Reception Area) as broken links, but its withheld URLs were mistranscriptions — date-with-hyphens forms (e.g. ‘.../2024-12-13-768x495.jpg’) that do return HTTP 404. The live North Range page (re-fetched 2026-12-05, HTTP 200, captures/venues/_defect-fix/imma-north-range-LIVE-20261205.html) references the WordPress slash-form URLs (e.g. ‘.../2024/12/13-768x495.jpg’ thumbnail and ‘.../2024/12/13-2500x1611.jpg’ full-size, and likewise for 2024/12/12, /15, /16, /17); all five rooms were verified HTTP 200 image/jpeg at BOTH sizes on 2026-12-05 (curl of the capture’s exact URL strings — captures/venues/_defect-fix/probe_capture_urls.py) and are restored above. The withheld list is now empty — no image in this record is withheld. The same pass found four further Cellars gallery slides (20230915_145226000/145227000-1/145228000/145229000 _iOS, 2024/11 slash-form URLs) that the initial run omitted without documentation; all four were verified HTTP 200 image/jpeg on 2026-12-05 and are added above. The inline room photos (the-johnston-room, the-drawing-room, the-oak-and-state-room; all HTTP 200) remain recorded as separate images. No placeholders.",
+      "captures": [
+        "captures/venues/irish-museum-of-modern-art-at-royal-hospital-kilmainham/imma-north-range.html",
+        "captures/venues/irish-museum-of-modern-art-at-royal-hospital-kilmainham/imma-masters-quarters.html",
+        "captures/venues/irish-museum-of-modern-art-at-royal-hospital-kilmainham/imma-the-cellars.html"
+      ]
+    },
+    "wikimedia": "Not used — the operator gallery depicts the venues; the rule admits Wikimedia only where it depicts a room the operator gallery does not cover.",
+    "withheld": []
+  },
+  "food_drink_checks": {
+    "venue_catering": {
+      "status": "outside_allowed",
+      "evidence": "IMMA Venues FAQ: ’We collaborate with trusted catering partners to offer a wide range of options, from light refreshments to multi-course meals. Let us know your preferences, and we’ll assist in coordinating the perfect catering for your event.’ Catering is venue-coordinated via external trusted partners (not an IMMA in-house kitchen team).",
+      "question": "Confirm the catering route for the booked space: must catering be via IMMA’s trusted partners, or may a self-arranged/unpartnered caterer be used? What is bookable for a 50-125 person day?",
+      "captures": [
+        "captures/venues/irish-museum-of-modern-art-at-royal-hospital-kilmainham/imma-venues-faqs.html",
+        "captures/venues/irish-museum-of-modern-art-at-royal-hospital-kilmainham/imma-event-types.html"
+      ],
+      "quotes": [
+        "We collaborate with trusted catering partners to offer a wide range of options, from light refreshments to multi-course meals."
+      ]
+    },
+    "delivery_allowed": {
+      "status": "unknown",
+      "note": "No captured IMMA page states a food-delivery or outside-catering rule. The FAQ’s trusted-partner model is a venue-coordinated route, not a delivery rule.",
+      "question": "Are outside catering deliveries allowed (e.g. a self-arranged caterer for a community event), or must catering be via IMMA’s trusted partners?",
+      "captures": []
+    },
+    "alcohol_allowed": {
+      "status": "unknown_event_licence_question",
+      "note": "No captured IMMA page states an event alcohol policy or licence route. IMMA is a state-funded historic museum venue (Royal Hospital Kilmainham); alcohol service at an event is an event-licence question to verify with IMMA — never assumed from the absence of a statement. Recorded as unknown.",
+      "question": "What is the event alcohol position for a private community event at IMMA (licence, who may serve, permitted hours)?",
+      "captures": [],
+      "quotes": []
+    }
+  },
+  "transit": [
+    {
+      "station": "Heuston Station",
+      "lines": "Irish Rail (Heuston is ’one of two major train stations in the city’) + Luas Red line",
+      "walk": "8 minute walk",
+      "source": "IMMA directions page (operator)",
+      "capture": "captures/venues/irish-museum-of-modern-art-at-royal-hospital-kilmainham/imma-directions.html",
+      "locator": "By Train: ’IMMA is an 8 minute walk from Heuston Station, one of two major train stations in the city.’; By LUAS: ’Take, or connect to, the Red line Luas (tram) to Heuston Station. IMMA is an 8 minute walk via Military Road.’; On Foot: ’an 8 mins walk from transport hub Heuston Station.’ The overview page adds ’Minutes from Heuston Station, the city centre, and the airport’."
+    },
+    {
+      "station": "Heuston Station / St. James’s Hospital (bus)",
+      "lines": "Bus 145 or C-Spine C1,C2,C3,C4 to Heuston; bus 13, 73, G-Spine G1,G2 to St. James’s Hospital",
+      "walk": "8 minute walk",
+      "source": "IMMA directions page (operator)",
+      "capture": "captures/venues/irish-museum-of-modern-art-at-royal-hospital-kilmainham/imma-directions.html",
+      "locator": "By Bus: ’You can reach IMMA by taking a bus (145 or C-Spine buses C1,2,3,4) to Heuston Station and then walking 8 minutes to IMMA via the Military Road gate. Or by taking a bus (13, 73, G-Spine G1,2) to St. James’s Hospital which is also an 8 minute walk...’"
+    }
+  ],
+  "source_url": "https://imma.ie/imma-venues/our-venues/",
+  "source_title": "Our Venues - IMMA",
+  "accessed_on": "2026-12-05",
+  "candidate_source": {
+    "name": "Irish Museum of Modern Art at Royal Hospital Kilmainham",
+    "source_url": "https://imma.ie/imma-venues/our-venues/",
+    "accessed_on": "2026-12-05",
+    "capture": "captures/discovery/imma-venues.html; captures/discovery/dcb-imma-venues.html; captures/discovery/rhk-hirespace.html; captures/discovery/imma-cellars.html",
+    "capacity_published": "DCB listing: Great Hall seating 280 theatre style. HireSpace listing (rhk-hirespace.html): Meadows up to 150 seated / up to 200 standing (chips), venue description 100 to 10,000 guests; Vaulted Cellars 102 seated or 200 standing; People’s Pavilion 150 seated or 200 standing; Courtyard up to 900 guests. IMMA names The Cellars (in the historic hospital foundations) and four Master’s Quarters suites.",
+    "fit_reason": "17th-century royal hospital turned museum of modern art; Great Hall, Vaulted Cellars, People’s Pavilion, Courtyard and Meadows give historic character with mid-size options — Cellars at 102 seated sits inside the 50-125 band and Pavilion at 150 seated just above it, per the HireSpace listing."
+  },
+  "sources": [
+    {
+      "url": "https://imma.ie/imma-venues/our-venues/",
+      "title": "Our Venues - IMMA",
+      "http_code": 200,
+      "accessed_on": "2026-12-05",
+      "capture": "captures/venues/irish-museum-of-modern-art-at-royal-hospital-kilmainham/imma-our-venues.html",
+      "role": "candidate source + hub: North Range / Master’s Quarters / Cellars cards, address footer, venue-hire nav"
+    },
+    {
+      "url": "https://imma.ie/imma-venues/overview/",
+      "title": "Host Your Event at IMMA - IMMA",
+      "http_code": 200,
+      "accessed_on": "2026-12-05",
+      "capture": "captures/venues/irish-museum-of-modern-art-at-royal-hospital-kilmainham/imma-venues-overview.html",
+      "role": "venue-hire overview: ’BOOK NOW’ enquiry route, ’Minutes from Heuston Station’, 48 acres, one-event-at-a-time North Range, testimonial"
+    },
+    {
+      "url": "https://imma.ie/imma-venues/our-venues/the-north-range/",
+      "title": "The North Range - IMMA",
+      "http_code": 200,
+      "accessed_on": "2026-12-05",
+      "capture": "captures/venues/irish-museum-of-modern-art-at-royal-hospital-kilmainham/imma-north-range.html",
+      "role": "North Range: Great Hall ’up to 500 standing guests and 260 seated guests’, Baroque Chapel ’a capacity of a 260 guests’, Johnston/Drawing/Oak/State rooms, gallery + inline photos, reopening note"
+    },
+    {
+      "url": "https://imma.ie/imma-venues/our-venues/masters-quarters/",
+      "title": "Master’s Quarters - IMMA",
+      "http_code": 200,
+      "accessed_on": "2026-12-05",
+      "capture": "captures/venues/irish-museum-of-modern-art-at-royal-hospital-kilmainham/imma-masters-quarters.html",
+      "role": "Master’s Quarters: Green/Madden/Board/Ante rooms, self-contained suite, private entrance, gallery photos"
+    },
+    {
+      "url": "https://imma.ie/imma-venues/our-venues/the-cellars/",
+      "title": "The Cellars - IMMA",
+      "http_code": 200,
+      "accessed_on": "2026-12-05",
+      "capture": "captures/venues/irish-museum-of-modern-art-at-royal-hospital-kilmainham/imma-the-cellars.html",
+      "role": "Cellars: ’The Vaulted Cellars offer a unique space...’, meetings/corporate dining, seating-configuration images; no published capacity; gallery photos"
+    },
+    {
+      "url": "https://imma.ie/imma-venues/event-types/",
+      "title": "Event Types - IMMA",
+      "http_code": 200,
+      "accessed_on": "2026-12-05",
+      "capture": "captures/venues/irish-museum-of-modern-art-at-royal-hospital-kilmainham/imma-event-types.html",
+      "role": "event types (Corporate/Dining/Weddings/Additional): ’We work with trusted catering partners’, 48-acre grounds"
+    },
+    {
+      "url": "https://imma.ie/imma-venues/contact-us/",
+      "title": "Make an Enquiry - IMMA",
+      "http_code": 200,
+      "accessed_on": "2026-12-05",
+      "capture": "captures/venues/irish-museum-of-modern-art-at-royal-hospital-kilmainham/imma-venues-contact.html",
+      "role": "enquiry form route: ’Fill out the form, and a member of our team will be in touch shortly’"
+    },
+    {
+      "url": "https://imma.ie/imma-venues/contact-us/faqs/",
+      "title": "Frequently Asked Questions - IMMA",
+      "http_code": 200,
+      "accessed_on": "2026-12-05",
+      "capture": "captures/venues/irish-museum-of-modern-art-at-royal-hospital-kilmainham/imma-venues-faqs.html",
+      "role": "FAQs: capacity 10-500, North Range whole-venue hire, no in-house AV, complimentary Wi-Fi (400+ Mbps), trusted catering partners, gate hours, insurance (PL 6.5m/EL 13m or €300/day rider), no-refund, hire inclusions, parking (Park Rite)"
+    },
+    {
+      "url": "https://imma.ie/imma-venues/contact-us/location/",
+      "title": "Location - IMMA",
+      "http_code": 200,
+      "accessed_on": "2026-12-05",
+      "capture": "captures/venues/irish-museum-of-modern-art-at-royal-hospital-kilmainham/imma-venues-location.html",
+      "role": "postal address ’Irish Museum of Modern Art / Royal Hospital, Military Road / Kilmainham / Dublin 8, D08 FW31 / Ireland’; phone +353 1 612 9900"
+    },
+    {
+      "url": "https://imma.ie/imma-venues/about-us/",
+      "title": "About Us - IMMA Venues",
+      "http_code": 200,
+      "accessed_on": "2026-12-05",
+      "capture": "captures/venues/irish-museum-of-modern-art-at-royal-hospital-kilmainham/imma-venues-about-us.html",
+      "role": "venue-hire about page (no capacity/rate facts)"
+    },
+    {
+      "url": "https://imma.ie/visit/info/directions/",
+      "title": "Directions & Map - IMMA",
+      "http_code": 200,
+      "accessed_on": "2026-12-05",
+      "capture": "captures/venues/irish-museum-of-modern-art-at-royal-hospital-kilmainham/imma-directions.html",
+      "role": "transit: Heuston Station 8-minute walk (rail + Luas Red line), bus 145/C-Spine to Heuston, bus 13/73/G-Spine to St James’s, Dublin Bikes, on-site parking (€3 first 3 hours, Park Rite)"
+    },
+    {
+      "url": "https://imma.ie/visit/info/",
+      "title": "Visitor Info - IMMA",
+      "http_code": 200,
+      "accessed_on": "2026-12-05",
+      "capture": "captures/venues/irish-museum-of-modern-art-at-royal-hospital-kilmainham/imma-visit-info.html",
+      "role": "museum visitor hours (Saturday 10.00am–5.30pm; closed Mondays except Bank Holidays) — visitor context, not event hours; 48 acres"
+    },
+    {
+      "url": "https://www.dublinconventionbureau.com/partner/imma-venues/",
+      "title": "Irish Museum of Modern Art - Dublin Convention Bureau",
+      "http_code": 200,
+      "accessed_on": "2026-12-05",
+      "capture": "captures/venues/irish-museum-of-modern-art-at-royal-hospital-kilmainham/dcb-imma-venues.html",
+      "role": "DCB listing: capacity table (Great Hall 280/210/500/160; Baroque Chapel 100/100/60; Johnson Suite 46/30/60; Drawing Room 40/20/40; Oak/State 6/6), Facilities (PA System, AV Equipment, Coach Parking), distances (5km city centre / 20km airport), contact Catherine O’Byrne +353 1 612 9903, address"
+    },
+    {
+      "url": "https://hirespace.com/Spaces/Dublin/237251/Royal-Hospital-Kilmainham/Meadows/Events",
+      "title": "Meadows at Royal Hospital Kilmainham | Hire Space",
+      "http_code": 200,
+      "accessed_on": "2026-12-05",
+      "capture": "captures/venues/irish-museum-of-modern-art-at-royal-hospital-kilmainham/hirespace-rhk-meadows.html",
+      "role": "HireSpace listing: Meadows 150 seated/200 standing + 100 Dining/200 Reception/150 Theatre, indicative Meadows minimum spend €5,000 ’Every day, 09:00 - 17:00’, venue description (Courtyard 900 / Meadows 100-10,000 / Vaulted Cellars 102 seated-200 standing / People’s Pavilion 150 seated-200 standing), map pin 53.3429206,-6.3000339"
+    },
+    {
+      "url": "https://hirespace.com/Venues/Dublin/104356/Royal-Hospital-Kilmainham",
+      "title": "Royal Hospital Kilmainham | Hire Space (venue)",
+      "http_code": 200,
+      "accessed_on": "2026-12-05",
+      "capture": "captures/venues/irish-museum-of-modern-art-at-royal-hospital-kilmainham/hirespace-rhk-venue.html",
+      "role": "HireSpace venue page — redirects to the Meadows space page (same content); recorded for provenance"
+    },
+    {
+      "url": "https://nominatim.openstreetmap.org/search?q=Royal+Hospital+Kilmainham%2C+Military+Road%2C+Kilmainham%2C+Dublin+8&format=jsonv2&limit=3&addressdetails=1",
+      "title": "Nominatim geocode response (JSON)",
+      "http_code": 200,
+      "accessed_on": "2026-12-05",
+      "capture": "captures/venues/irish-museum-of-modern-art-at-royal-hospital-kilmainham/geo-imma-rhk.json",
+      "role": "coordinate lookup at the printed Military Road address — IMMA museum-building hit"
+    }
+  ],
+  "needs_human_verify": true,
+  "verification_questions": [
+    "Which space fits a 50-125 attendee day? The in-band figure is the HireSpace-listed ’Vaulted Cellars (102 seated or 200 standing)’, but IMMA’s own Cellars page publishes no capacity; IMMA’s own published figures (Great Hall 260 seated/500 standing; Baroque Chapel ’a capacity of a 260 guests’; FAQ range 10-500) are above the band. Note the North Range can only be hired whole (’any client booking the IMMA Venues reserves the entire North Range. We do not hire out the different rooms individually.’). Confirm the bookable space + format for a 50-125 tech day.",
+    "No IMMA-published hire rate exists on any captured page (the FAQs list inclusions but no price). Ask for a written quote for a 09:00-17:00 day (space, AV, staffing, cleaning) via the Make-an-Enquiry form / events team. The only euro figures on captured sources are the HireSpace indicative Meadows minimum spend (’€5,000 / Minimum spend’, ’Every day, 09:00 - 17:00’, third party) and the IMMA insurance rider (’300.00 euros per day’) — neither is an IMMA hire rate.",
+    "Confirm the AV/screen arrangement: the IMMA FAQ states ’While we don’t provide in-house audio-visual equipment, we can recommend trusted suppliers’, while the DCB listing tags ’PA System’ and ’AV Equipment’. Is a supplier-arranged screen/PA included or extra for a 50-125 day?",
+    "Confirm guest Wi-Fi is available in the booked space (the FAQ states complimentary high-speed Wi-Fi ’across all our event spaces’, over 400 Mbps, up to 500 guests) and how access details are provided.",
+    "Confirm the event window for a 2027 Saturday: the FAQ prints gate hours for Weekdays (East 8:00am–7:00pm, West 8:30am–7:00pm) and Sundays (10:00am–7:00pm) but not Saturday, and answers the guests-off time with ’This depends on the type of event, and guest requirements.’ Is a 09:00-17:00 (or later) Saturday day possible, and what are set-up/access and departure times?",
+    "Confirm Saturday 2027 availability and any security/supervision conditions for a community event (the venue is high-demand: ’we often have multiple clients looking to book the same dates’).",
+    "Confirm the booking terms: the FAQs state a no-refund policy (’IMMA Venues operates under a no-refund policy’), an insurance requirement (public liability up to €6.5 million indemnity + employer’s liability up to €13 million, documented two weeks before, or ’come under our policy at a special rate of 300.00 euros per day’), free-standing signage only, no open flames/candles, no fireworks/confetti, and whole-North-Range hire. Confirm deposit, cancellation and insurance for a free community-run event.",
+    "Confirm the catering and alcohol rules for the booked space: catering is via IMMA’s ’trusted catering partners’ (self-arranged not stated); no captured page states an event alcohol position (a state-funded historic museum venue is an event-licence question — never assumed)."
+  ],
+  "verification_question_kinds": [
+    "room_assignment",
+    "cost_unknown",
+    "screen",
+    "wifi",
+    "event_window",
+    "availability",
+    "booking_terms",
+    "booking_terms"
+  ],
+  "access_issues": [
+    "The discovery capture captures/discovery/imma-cellars.html was a 404 shell for the guessed path https://imma.ie/imma-venues/the-cellars/ (’We can’t find it | IMMA’). The real Cellars page is https://imma.ie/imma-venues/our-venues/the-cellars/ (linked from the Our Venues hub) and is captured here as imma-the-cellars.html (HTTP 200).",
+    "Five North Range gallery images (Johnston/Drawing/Oak/State/Reception, 2024-12 uploads) return HTTP 404 at both full-size and thumbnail sizes, re-checked twice on 2026-12-05; documented in photos.withheld. Inline room photos cover Johnston/Drawing/Oak+State."
+  ],
+  "notes": [
+    "The candidate record’s capacity_published figures are confirmed by the deep-dive captures: DCB Great Hall Theatre 280 (dcb-imma-venues.html table) and HireSpace Vaulted Cellars 102 seated / Meadows 150 seated / People’s Pavilion 150 seated / Courtyard 900 / Meadows 100-10,000 (hirespace-rhk-meadows.html). The deep-dive adds IMMA’s OWN published figures the candidate did not carry (Great Hall ’up to 500 standing guests and 260 seated guests’; Baroque Chapel ’a capacity of a 260 guests’; FAQ range 10-500) and the full DCB room table. Contradictions (IMMA Chapel 260 vs DCB Chapel Theatre 100; IMMA Great Hall 260 seated vs DCB Great Hall Theatre 280) are recorded verbatim in capacity_public_stated/capacity_note, not resolved.",
+    "Quote convention: quotes are recorded as they appear in the cited capture file; the imma.ie pages split label/value pairs across elements and mix literal ’ with &#8217;/&#039; entities and en-dashes (–), so a quote may span tags or carry entities; the rendered page text reads as the quote suggests. Every quoted string was verified present in the cited file on 2026-12-05.",
+    "IMMA’s own venue-hire pages publish no hire rate; the only euro figures on captured sources are the HireSpace indicative Meadows minimum spend (€5,000, third party, Meadows space) and the IMMA insurance rider (€300.00/day). cost_basis stays unknown.",
+    "The North Range can only be hired whole (’any client booking the IMMA Venues reserves the entire North Range. We do not hire out the different rooms individually.’); the Cellars and Master’s Quarters are separate hire options (’Exclusive hire of the Venue of your choice (The North Range, The Master’s Quarters, The Cellars)’).",
+    "No git commands run; candidates.json and all other read-only files untouched; no other batch’s capture directories or venue records touched; helper scripts live in worker scratch, not the research tree."
+  ]
+}

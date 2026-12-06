@@ -1,0 +1,241 @@
+{
+  "record": "run-a-venue-deep-dive/1",
+  "city": "dublin-ie",
+  "task": "t_6720c1c3",
+  "generated_at": "2026-12-05",
+  "generated_by": "jnr-research",
+  "slug_rule_note": "slug = venue name lowercased, non-alphanumerics to hyphens (card rule), applied with the batch-1 interpretation (hyphen runs collapsed, no words dropped): 'Royal Irish Academy' -> 'royal-irish-academy'.",
+  "event_context": "Decentralized AI Day profile (from candidates.json event_context): 50-125 attendees (50 preferred), Saturday preferred, 09:00-17:00 preferred / 09:00-18:00 acceptable (8-9h event duration), soft USD 5,000 budget, whole-2027 planning window, EUR local currency. No scoring in this lane.",
+  "slug": "royal-irish-academy",
+  "name": "Royal Irish Academy",
+  "city_slug": "dublin-ie",
+  "category": "historic_venue",
+  "venue_status": "open",
+  "venue_status_note": "Active venue: the live hire page and the Room Rental Policy (Revised April 2026) are current (both re-fetched 2026-12-05, HTTP 200; the policy PDF is byte-identical to the discovery capture, SHA-256 554513ffb1672c55398eff971175f9e7f1836333f307b30bc3fc4ad744f8ac19). The Academy operates a public events programme (events listed for December 2026 on the captured pages) and states 'The Royal Irish Academy is open to the public. Everyone is welcome at the Royal Irish Academy.' No closure signal on any captured page.",
+  "address": "19 Dawson Street, Dublin 2, D02 HH58",
+  "address_note": "The policy PDF prints the Eircode without a space ('Royal Irish Academy, 19 Dawson Street, Dublin 2, D02HH58'); the contact page and its Access Officer block print '19 Dawson Street, Dublin 2, D02 HH58'; the hire page footer prints '19 Dawson Street'. Nominatim returns 'D02 NX79' for the same building (19 Dawson Street) — Eircode discrepancy recorded, not resolved (granularity, same pattern as the Science Gallery D02 W085/D02 FP30 note).",
+  "address_verified_from": [
+    "captures/venues/royal-irish-academy/ria-contact-us.html ('19 Dawson Street, Dublin 2, D02 HH58' + 'Phone: +353 1 6090600')",
+    "captures/venues/royal-irish-academy/ria-room-rental-policy-refetch.txt ('All promotional content should merely state that the event venue is - Royal Irish Academy, 19 Dawson Street, Dublin 2, D02HH58.')",
+    "captures/venues/royal-irish-academy/ria-hire-a-room-refetch.html (footer '19 Dawson Street')",
+    "captures/venues/royal-irish-academy/geo-royal-irish-academy.json (Nominatim building hit at 19 Dawson Street)"
+  ],
+  "capacity_comfortable": 110,
+  "capacity_basis": "seated",
+  "capacity_note": "capacity_comfortable 110 / seated records the Meeting Room's lecture-style capacity — both official sources agree: the policy rates table prints '110 people lecture style' and the live hire page prints 'Up to 110 people lecture style'. It is the in-band room for a 50-125 event (the candidate's fit reason: 'the 110-seat Meeting Room lands in the target band'). The full policy table and the hire page's per-room descriptions are in capacity_public_stated. CONFLICT FLAGGED (not resolved): the hire page's Members' Room paragraph prints 'it can accommodate up to 60 people for a reception or 40 people lecture style or up to 20 people boardroom style' — the same figures as the policy's combined 'Council & Members Rooms' row — and says the linked rooms 'together they can hold 110', a figure not present in the policy table (the policy's Meeting Room is the 110 figure). Both sources are recorded as printed. The policy also warns 'Entry may be restricted due to capacity'.",
+  "capacity_public_stated": [
+    {"space": "Meeting Room", "capacity": "110 people lecture style (policy rates table); 'Up to 110 people lecture style' (live hire page) — both official sources agree", "capture": "captures/venues/royal-irish-academy/ria-room-rental-policy-refetch.pdf (extraction captures/venues/royal-irish-academy/ria-room-rental-policy-refetch.txt, page 3 rates table: 'Meeting Room €1,537.50 €953.25 110 people lecture style'); captures/venues/royal-irish-academy/ria-hire-a-room-refetch.html", "locator": "policy page 3 rates table row + hire page 'The Meeting Room' section"},
+    {"space": "Members Room", "capacity": "35 people reception style / 20 people lecture style / 20 people boardroom style (policy rates table)", "capture": "captures/venues/royal-irish-academy/ria-room-rental-policy-refetch.pdf (extraction .../ria-room-rental-policy-refetch.txt, page 3)", "locator": "policy page 3 rates table row: 'Members Room €738 €461.25' + capacity lines"},
+    {"space": "Council Room", "capacity": "25 people reception style / 20 people lecture style / 20 people boardroom style (policy rates table)", "capture": "captures/venues/royal-irish-academy/ria-room-rental-policy-refetch.pdf (extraction .../ria-room-rental-policy-refetch.txt, page 3)", "locator": "policy page 3 rates table row: 'Council Room €738 €461.25' + capacity lines"},
+    {"space": "Council & Members Rooms (combined)", "capacity": "60 people reception style / 40 people lecture style / 20 people boardroom style (policy rates table)", "capture": "captures/venues/royal-irish-academy/ria-room-rental-policy-refetch.pdf (extraction .../ria-room-rental-policy-refetch.txt, page 3)", "locator": "policy page 3 rates table row: 'Council & Members Rooms €1,107 €707.25' + capacity lines"},
+    {"space": "Gold Room", "capacity": "10 people boardroom style (policy rates table); 'holds up to 10 people' (live hire page)", "capture": "captures/venues/royal-irish-academy/ria-room-rental-policy-refetch.pdf (extraction .../ria-room-rental-policy-refetch.txt, page 3); captures/venues/royal-irish-academy/ria-hire-a-room-refetch.html", "locator": "policy page 3 rates table row 'Gold Room €615 €461.25 10 people boardroom style' + hire page 'The Gold Room' section"},
+    {"space": "Members' Room / Council Room (live hire page descriptions)", "capacity": "'it can accommodate up to 60 people for a reception or 40 people lecture style or up to 20 people boardroom style' (front reception room paragraph) + 'This room can hold up to 20 people boardroom style and is often used for launches/receptions with the Members Room and together they can hold 110.' — CONFLICT with the policy table flagged in capacity_note, recorded as printed", "capture": "captures/venues/royal-irish-academy/ria-hire-a-room-refetch.html", "locator": "'The Members' Room and Council Room' section"},
+    {"space": "Building (context, no figures)", "capacity": "'The Royal Irish Academy is housed in a fine red brick building dating from c.1756 which is four bays wide and there are four storeys over basement. The building houses the library, administrative offices and meeting rooms of the Royal Irish Academy. The Academy allows the use of these meeting rooms by external bodies when its own activities permit.'", "capture": "captures/venues/royal-irish-academy/ria-hire-a-room-refetch.html", "locator": "'Hire a room' page introduction"}
+  ],
+  "screen_status": "confirmed",
+  "wifi_status": "unknown",
+  "catering_policy": "unknown",
+  "recording_suitability": "likely_good",
+  "technical_facts": {
+    "screen": {
+      "status": "confirmed",
+      "evidence": "The live hire page publishes per-room AV: Meeting Room 'equipped with projector with long throw lens and screen. Podium with microphone, 4 additional wired microphones on platform at front of room. Three roving microphones available.'; Members'/Council 'Two wireless mics are available, TV screen for presentations and camera available.' + 'Hybrid meeting facilities are also available for this room.'; Gold Room 'with screen and camera for hybrid meetings.'",
+      "note": "Caveat published with the Meeting Room equipment: 'The RIA are not in a position to offer technical AV services and if professional video output is required we recommend using an external AV company.' Screen provision is confirmed; AV SUPPORT is not offered in-house.",
+      "captures": ["captures/venues/royal-irish-academy/ria-hire-a-room-refetch.html"],
+      "question": "For a 50-125 day, is an external AV company required or recommended (the Academy publishes no technical AV services), and what does that cost?"
+    },
+    "wifi": {
+      "status": "unknown",
+      "evidence": "The hire page publishes: 'The Academy offers eduroam wireless Internet access for academic visitors to Academy House, and also for RIA staff visiting other eduroam locations.'",
+      "note": "eduroam requires credentials from a participating institution; for a general 50-125 community event most attendees could not use it. No guest-Wi-Fi statement is published, so wifi_status stays unknown for event purposes while the eduroam fact is recorded as published.",
+      "captures": ["captures/venues/royal-irish-academy/ria-hire-a-room-refetch.html"],
+      "question": "Is guest-accessible Wi-Fi available for 50-125 attendees (eduroam covers academic visitors with institutional credentials only)?"
+    },
+    "recording": {
+      "status": "likely_good",
+      "evidence": "Hire page: 'Camera for streaming or basic recording available using client's own staff and computer.' (Meeting Room) + 'TV screen for presentations and camera available.' (Members'/Council) + 'with screen and camera for hybrid meetings.' (Gold Room). Policy: 'Intellectual property rights for event content remain with the organiser/speakers, who are also responsible for permissions related to recording, distribution, and use. Attendees may be photographed or recorded, and organisers must inform them in advance, ensuring GDPR compliance.'",
+      "note": "Recording capability is published (client-operated camera for streaming/basic recording); no in-house AV service ('The RIA are not in a position to offer technical AV services'); permissions/GDPR responsibility sits with the organiser. Recording is therefore likely good with the client's own kit — permission policy question raised.",
+      "captures": ["captures/venues/royal-irish-academy/ria-hire-a-room-refetch.html", "captures/venues/royal-irish-academy/ria-room-rental-policy-refetch.pdf"],
+      "question": "Confirm self-run recording/streaming for a 50-125 event using the client's own camera/staff/computer, and whether the Academy requires notification or anything else."
+    },
+    "catering": {
+      "status": "unknown",
+      "evidence": "Policy: 'Limited in-house catering for boardroom meetings with up to 20 attendees may be available upon request. Please note that such catering is limited to light refreshments, including tea, coffee, and a selection of simple biscuits.' + 'The Customer is responsible for managing attendee access, accessibility needs (via accessofficer@ria.ie), and all logistical arrangements including room layout and catering, in consultation with RIA.' + 'caterers may access the premises from 8:30am with 24 hours’ notice.'",
+      "note": "In-house catering is published as LIMITED (boardroom meetings up to 20 attendees, light refreshments only). The Customer-responsibility clause and the caterer-access clause indicate self-arranged catering is the expected route, but no explicit delivery permission statement is published — catering_policy stays unknown with the facts recorded and a question raised.",
+      "captures": ["captures/venues/royal-irish-academy/ria-room-rental-policy-refetch.pdf", "captures/venues/royal-irish-academy/ria-hire-a-room-refetch.html"]
+    }
+  },
+  "estimated_cost_usd": 1660.65375,
+  "cost_basis": "published_rate",
+  "cost_local_amount": 1537.5,
+  "cost_local_currency": "EUR",
+  "hourly_rate_usd": null,
+  "estimated_hours": null,
+  "rate_estimate_note": null,
+  "hourly_rate_local": null,
+  "rate_currency": null,
+  "cost_rate_unit": "day",
+  "cost_evidence": {
+    "value": "Headline recorded cost = Meeting Room working-day rate: €1,537.50 (policy PDF page 3 rates table: 'Meeting Room €1,537.50 €953.25 110 people lecture style'; '*Working Day 09.00 – 17.30'). The rate is VAT-inclusive: 'All room hire charges outlined below are inclusive of VAT at the standard rate of 23%.' USD conversion: 1537.5 EUR × 1.0801 USD/EUR (ECB euro reference rate, dated 2026-12-04, captures/venues/_fx/ecb-eur-usd-daily.xml) = 1660.65375 USD (exact product, unrounded). The evening rate is €953.25 ('**Evening 18.00-21.00'); 'Half-Day rates are available at 50% of above rates.' The recorded amount is the full working-day rate for the in-band Meeting Room (09:00-17:30 covers a 09:00-17:00 day). Additions not in the rate: any external AV company ('The RIA are not in a position to offer technical AV services'), catering beyond the limited in-house service. The live hire page prints the same figures without thousands separators ('Meeting Room €1537.50/€953.25') — recorded as printed; amounts identical.",
+    "full_rate_table_EUR_incl_vat": [
+      {"room": "Meeting Room", "rate": "€1,537.50 working day / €953.25 evening", "capacity": "110 people lecture style"},
+      {"room": "Members Room", "rate": "€738 / €461.25", "capacity": "35 people reception style / 20 people lecture style / 20 people boardroom style"},
+      {"room": "Council Room", "rate": "€738 / €461.25", "capacity": "25 people reception style / 20 people lecture style / 20 people boardroom style"},
+      {"room": "Council & Members Rooms", "rate": "€1,107 / €707.25", "capacity": "60 people reception style / 40 people lecture style / 20 people boardroom style"},
+      {"room": "Gold Room", "rate": "€615 / €461.25", "capacity": "10 people boardroom style"}
+    ],
+    "terms_verbatim": [
+      "All room hire charges outlined below are inclusive of VAT at the standard rate of 23%.",
+      "*Working Day 09.00 – 17.30",
+      "**Evening 18.00-21.00",
+      "Half-Day rates are available at 50% of above rates.",
+      "The Academy's public rooms are available for hire at established rates, subject to the Academy's absolute discretion and room availability.",
+      "Priority for the use of rooms will be given to Academy events, Members of the Academy, and income generating activities. The Facilities Manager oversees the room hire agreements.",
+      "Under no circumstances can rooms be released for external use without hire costs (i.e. free) unless approved by the Executive Director or the Director of Corporate Services.",
+      "Special interest groups (i.e. political parties, lobbying or campaigning groups, and political candidates) are prohibited from renting Academy premises during election and referendum campaign periods.",
+      "RIA is open to the public Monday to Friday, 9:00am – 5:00pm; non-staff may not enter before 9:00am, though caterers may access the premises from 8:30am with 24 hours' notice.",
+      "Limited in-house catering for boardroom meetings with up to 20 attendees may be available upon request. Please note that such catering is limited to light refreshments, including tea, coffee, and a selection of simple biscuits.",
+      "The Customer is responsible for managing attendee access, accessibility needs (via accessofficer@ria.ie), and all logistical arrangements including room layout and catering, in consultation with RIA.",
+      "Intellectual property rights for event content remain with the organiser/speakers, who are also responsible for permissions related to recording, distribution, and use. Attendees may be photographed or recorded, and organisers must inform them in advance, ensuring GDPR compliance.",
+      "The Customer should, at the request of the Academy, produce a Certificate of Insurance for inspection.",
+      "All electrical equipment brought into the venue should have a current Portable Appliance Test certificate.",
+      "The Royal Irish Academy is a non-smoking venue, and the use of e-cigarettes and vapes is also prohibited within its premises.",
+      "Property left on-site beyond 24 hours will incur a daily charge of €200.",
+      "All promotional content should merely state that the event venue is - Royal Irish Academy, 19 Dawson Street, Dublin 2, D02HH58.",
+      "The completed form must be emailed to roomhire@ria.ie prior to the event.",
+      "Entry may be restricted due to capacity, and organisers must ensure attendees follow a respectful code of conduct",
+      "Note: Additional time may be allocated by arrangement for the setting up of the rooms to your requirements."
+    ],
+    "capture": "captures/venues/royal-irish-academy/ria-room-rental-policy-refetch.pdf (clean text extraction: captures/venues/royal-irish-academy/ria-room-rental-policy-refetch.txt; byte-identical to the discovery capture, SHA-256 554513ffb1672c55398eff971175f9e7f1836333f307b30bc3fc4ad744f8ac19; the discovery extraction captures/discovery/ria-room-rental-policy-2026.txt quotes the same bytes)",
+    "fx_capture": "captures/venues/_fx/ecb-eur-usd-daily.xml (ECB euro reference rates, time='2026-12-04', currency='USD' rate='1.0801'; the latest ECB reference rate as of Saturday 2026-12-05)"
+  },
+  "booking_url": null,
+  "booking_path": {
+    "official": {
+      "route": "The Academy's own published route: 'For further information regarding the Academy & its facilities please contact the Facilities team on 01-6090600 or email roomhire@ria.ie' (hire page) and the policy's agreement step: 'The Customer is required to sign the below, indicating their agreement to abide by the terms and conditions of this policy. The completed form must be emailed to roomhire@ria.ie prior to the event.' 'The Facilities Manager oversees the room hire agreements.' No online booking path is published.",
+      "captures": ["captures/venues/royal-irish-academy/ria-hire-a-room-refetch.html", "captures/venues/royal-irish-academy/ria-room-rental-policy-refetch.pdf"],
+      "quotes": ["roomhire@ria.ie", "01-6090600", "The Facilities Manager oversees the room hire agreements.", "The completed form must be emailed to roomhire@ria.ie prior to the event."]
+    },
+    "agency": {
+      "route": "None — the Academy sells direct; no booking agency appears on any captured page.",
+      "captures": []
+    }
+  },
+  "opening_hours": "Hire windows (policy PDF page 3): '*Working Day 09.00 – 17.30' / '**Evening 18.00-21.00' ('Half-Day rates are available at 50% of above rates.'). Academy public opening hours (contact page): 'Monday – Thursday: 9.00am – 5.30pm' / 'Fridays: 9.00am – 5.00pm'; the policy PDF states 'RIA is open to the public Monday to Friday, 9:00am – 5:00pm' — a wording difference between the two official RIA pages, recorded, not resolved.",
+  "closing_time": "21:00",
+  "max_booking_hours": null,
+  "event_window_status": "allows_to_5",
+  "event_window_evidence": {
+    "url": "https://www.ria.ie/assets/uploads/2026/04/RIA-Room-Rental-Policy-Revised-April-2026.pdf",
+    "title": "RIA Room Rental Policy – Revised April 2026",
+    "accessed_on": "2026-12-05",
+    "claim": "'*Working Day 09.00 – 17.30' fully covers a 09:00-17:00 day; the evening window '**Evening 18.00-21.00' extends the venue to 21:00. A 9-hour 09:00-18:00 day is not a single published window (the working day ends 17:30; the evening window starts 18:00).",
+    "capture": "captures/venues/royal-irish-academy/ria-room-rental-policy-refetch.pdf (extraction captures/venues/royal-irish-academy/ria-room-rental-policy-refetch.txt, page 3)"
+  },
+  "event_window": {
+    "supports_09_17_day": "yes — the working-day hire window 09:00-17:30 ('*Working Day 09.00 – 17.30') fully covers a 09:00-17:00 day; the evening window 18:00-21:00 exists as a separate unit. A 9-hour 09:00-18:00 day is not a single published window (the working day ends 17:30; the evening starts 18:00).",
+    "note": "Saturday availability is not addressed by the 'Working Day' label: the Academy's public hours are Monday-Friday ('Monday – Thursday: 9.00am – 5.30pm' and 'Fridays: 9.00am – 5.00pm' on the contact page; 'Monday to Friday, 9:00am – 5:00pm' in the policy), so a Saturday hire would need the Academy's agreement (question raised). closing_time 21:00 is the evening window's end; max_booking_hours stays null because the windows are printed as clock times, not a number (the working day spans 09:00-17:30). 'Additional time may be allocated by arrangement for the setting up of the rooms to your requirements.'",
+    "capture": "captures/venues/royal-irish-academy/ria-room-rental-policy-refetch.pdf; captures/venues/royal-irish-academy/ria-contact-us.html"
+  },
+  "latitude": 53.3406962,
+  "longitude": -6.2578338,
+  "geo": {
+    "source_url": "https://nominatim.openstreetmap.org/search?q=19+Dawson+Street%2C+Dublin+2%2C+D02+HH58%2C+Ireland&format=json&limit=3&addressdetails=1",
+    "method": "Nominatim geocode (2026-12-05, descriptive User-Agent coe-events-venue-research/1.0): building hit 'Royal Irish Academy, 19, Dawson Street, Mansion House B Ward 1986, Dublin, County Dublin, Leinster, D02 NX79, Ireland' (class building, type yes) at 53.3406962, -6.2578338; a second hit is the Academy library (amenity/library) at 53.3407218, -6.2582056 with the same display address. EIRCODE DISCREPANCY (recorded, not resolved): the RIA's own pages print 'D02 HH58' while Nominatim returns 'D02 NX79' for the same building.",
+    "address_verified_from": "captures/venues/royal-irish-academy/ria-contact-us.html ('19 Dawson Street, Dublin 2, D02 HH58'); captures/venues/royal-irish-academy/ria-room-rental-policy-refetch.txt ('Royal Irish Academy, 19 Dawson Street, Dublin 2, D02HH58')",
+    "capture": "captures/venues/royal-irish-academy/geo-royal-irish-academy.json",
+    "geo_tier": "building (Nominatim building hit at the verified address); the pin marks the Academy building at 19 Dawson Street",
+    "failed_lookups": [
+      "Nominatim returned HTTP 629 (a Varnish cache error; the transient error body was not retained — the successful retry overwrote the same output file) on the first geocode attempt on 2026-12-05 with a browser User-Agent; the retry with a descriptive User-Agent returned 200 JSON. Both attempts are logged in _fetch.log."
+    ]
+  },
+  "photos": {
+    "operator_gallery": {
+      "source": "The Academy's own pages on ria.ie (Hire a room page), /assets/uploads/ images",
+      "count": 4,
+      "images": [
+        {"url": "https://www.ria.ie/assets/uploads/2025/01/Figure-4-320x180.jpg", "source_page": "captures/venues/royal-irish-academy/ria-hire-a-room-refetch.html", "alt": "The Meeting Room of the Royal Irish Academy, designed by Frederick Villiers Clarendon, 1851-54.", "alt_basis": "operator alt text on the Hire a room page (names the Meeting Room)", "view_kind": "interior", "view_kind_basis": "operator alt text names the room interior (Meeting Room)", "verified": {"status": 200, "content_type": "image/jpeg", "checked_on": "2026-12-05"}, "rights": "Operator-published image on ria.ie; hotlinked from the operator Hire a room page, not copied into the repository and no further licence claimed", "rights_basis": "operator_page", "withheld": false},
+        {"url": "https://www.ria.ie/assets/uploads/2025/02/22664-031-320x180.jpg", "source_page": "captures/venues/royal-irish-academy/ria-hire-a-room-refetch.html", "alt": "Members' Room in the Royal Irish Academy with table, chairs and fire place", "alt_basis": "operator alt text on the Hire a room page (names the Members' Room)", "view_kind": "interior", "view_kind_basis": "operator alt text names the room interior (Members' Room)", "verified": {"status": 200, "content_type": "image/jpeg", "checked_on": "2026-12-05"}, "rights": "Operator-published image on ria.ie; hotlinked from the operator Hire a room page, not copied into the repository and no further licence claimed", "rights_basis": "operator_page", "withheld": false},
+        {"url": "https://www.ria.ie/assets/uploads/2025/02/22664-029-320x180.jpg", "source_page": "captures/venues/royal-irish-academy/ria-hire-a-room-refetch.html", "alt": "Image of Council Room in Royal Irish Academy with tables, chairs, bookcases and fireplace", "alt_basis": "operator alt text on the Hire a room page (names the Council Room)", "view_kind": "interior", "view_kind_basis": "operator alt text names the room interior (Council Room)", "verified": {"status": 200, "content_type": "image/jpeg", "checked_on": "2026-12-05"}, "rights": "Operator-published image on ria.ie; hotlinked from the operator Hire a room page, not copied into the repository and no further licence claimed", "rights_basis": "operator_page", "withheld": false},
+        {"url": "https://www.ria.ie/assets/uploads/2025/02/22664-009-320x180.jpg", "source_page": "captures/venues/royal-irish-academy/ria-hire-a-room-refetch.html", "alt": "Gold Room in Royal Irish Academy with bookcases lining walls, table and chairs", "alt_basis": "operator alt text on the Hire a room page (names the Gold Room)", "view_kind": "interior", "view_kind_basis": "operator alt text names the room interior (Gold Room)", "verified": {"status": 200, "content_type": "image/jpeg", "checked_on": "2026-12-05"}, "rights": "Operator-published image on ria.ie; hotlinked from the operator Hire a room page, not copied into the repository and no further licence claimed", "rights_basis": "operator_page", "withheld": false}
+      ],
+      "rights": "Operator-published images on ria.ie; hotlinked from the operator Hire a room page, not copied into the repository and no further licence claimed",
+      "rights_basis": "operator_page",
+      "note": "Operator gallery first: all four images are the Academy's own (ria.ie) and printed on the Hire a room page; every URL was live-verified HTTP 200 image/jpeg on 2026-12-05. Alt text is descriptive (each names its room), so view_kind 'interior' is alt-based. Image content not visually verified (no vision tooling in this lane); URLs and alts recorded verbatim from the capture. The contact page also links a 'Virtual Tour of Royal Irish Academy' — not captured, not recorded as a photo. No image is withheld.",
+      "captures": ["captures/venues/royal-irish-academy/ria-hire-a-room-refetch.html"]
+    },
+    "wikimedia": "Not used — the operator page depicts the rooms; the rule admits Wikimedia only where it depicts a room the operator gallery does not cover.",
+    "withheld": []
+  },
+  "food_drink_checks": {
+    "venue_catering": {
+      "status": "limited_in_house_published",
+      "evidence": "Policy: 'Limited in-house catering for boardroom meetings with up to 20 attendees may be available upon request. Please note that such catering is limited to light refreshments, including tea, coffee, and a selection of simple biscuits.' + 'The Customer is responsible for managing ... all logistical arrangements including room layout and catering, in consultation with RIA.' + 'caterers may access the premises from 8:30am with 24 hours' notice.'",
+      "question": "For a 50-125 event, who caters — the limited in-house light-refreshment service (published for boardroom meetings up to 20), self-arranged catering in consultation with RIA, or approved suppliers?",
+      "captures": ["captures/venues/royal-irish-academy/ria-room-rental-policy-refetch.pdf", "captures/venues/royal-irish-academy/ria-hire-a-room-refetch.html"],
+      "quotes": ["Limited in-house catering for boardroom meetings with up to 20 attendees may be available upon request.", "such catering is limited to light refreshments, including tea, coffee, and a selection of simple biscuits.", "all logistical arrangements including room layout and catering, in consultation with RIA", "caterers may access the premises from 8:30am with 24 hours' notice"]
+    },
+    "delivery_allowed": {
+      "status": "caterer_access_published",
+      "note": "The policy publishes caterer premises access ('caterers may access the premises from 8:30am with 24 hours' notice') and makes the Customer responsible for catering 'in consultation with RIA' — evidence that catering by arrangement happens — but no explicit statement that external deliveries are permitted is published on any captured page.",
+      "question": "Are self-arranged external caterers/deliveries permitted for a 50-125 event, and under what approval and access rules?",
+      "captures": ["captures/venues/royal-irish-academy/ria-room-rental-policy-refetch.pdf"]
+    },
+    "alcohol_allowed": {
+      "status": "unknown_event_licence_question",
+      "note": "No captured page states an event alcohol policy; the Academy's terms cover catering, insurance, conduct and smoking but are silent on drink service. The Academy is a private membership institution; alcohol service at a private event is a licence question, never assumed.",
+      "question": "What is the event alcohol position for a private hire (licence, who may serve, permitted hours, corkage)?",
+      "captures": []
+    }
+  },
+  "transit": [
+    {"station": "Luas — 'to Dawson Street' (contact page wording)", "lines": null, "note": "'By Luas to Dawson Street – One minute's walk from the Academy.' (the contact page's wording; no Luas stop name is printed)", "question": "Which Luas stop does the Academy mean by 'to Dawson Street'?", "source": "https://www.ria.ie/about/contact-us/", "captures": ["captures/venues/royal-irish-academy/ria-contact-us.html"]},
+    {"station": "Pearse (DART)", "lines": null, "note": "'By DART – Pearse Station is a fourteen-minute walk from the Academy.'", "question": null, "source": "https://www.ria.ie/about/contact-us/", "captures": ["captures/venues/royal-irish-academy/ria-contact-us.html"]},
+    {"station": "Bus — St Stephens Green, Dawson Street or Nassau Street", "lines": null, "note": "'By Bus to St Stephens Green, Dawson Street or Nassau Street.' + 'The Aircoach service, which leaves every fifteen minutes from Dublin Airport, stops on Kildare Street which is a 5-minute walk from the Royal Irish Academy. The Aircoach service to Dublin Airport departs from Nassau Street Stop 403 outside Trinity College. Allow an hour for your journey.'", "question": null, "source": "https://www.ria.ie/about/contact-us/", "captures": ["captures/venues/royal-irish-academy/ria-contact-us.html"]}
+  ],
+  "source_url": "https://www.ria.ie/about/contact-us/hire-a-room",
+  "source_title": "Hire a room - Royal Irish Academy",
+  "accessed_on": "2026-12-05",
+  "candidate_source": {
+    "name": "Royal Irish Academy",
+    "source_url": "https://www.ria.ie/about/contact-us/hire-a-room",
+    "accessed_on": "2026-12-05",
+    "capture": "captures/discovery/ria-hire-a-room.html; captures/discovery/ria-room-rental-policy-2026.pdf; captures/discovery/ria-room-rental-policy-2026.txt",
+    "capacity_published": "Room Rental Policy (revised April 2026, VAT-inclusive): Meeting Room 110 lecture style (€1,537.50 working day / €953.25 evening); Members' Room 20 lecture / 35 reception; Council Room 20 lecture / 25 reception; Council + Members combined 40 lecture / 60 reception; Gold Room 10 boardroom.",
+    "fit_reason": "Ireland's leading academy of sciences and humanities, hireable in an 18th-century red-brick building on Dawson Street; the 110-seat Meeting Room lands in the target band, eduroam wifi is offered to academic visitors, and a published rate card makes budget checks deterministic."
+  },
+  "sources": [
+    {"url": "https://www.ria.ie/about/contact-us/hire-a-room/", "title": "Hire a room - Royal Irish Academy", "http_code": 200, "accessed_on": "2026-12-05", "capture": "captures/venues/royal-irish-academy/ria-hire-a-room-refetch.html (re-fetch; discovery capture captures/discovery/ria-hire-a-room.html. The candidate's source_url has no trailing slash; the live page resolves at the trailing-slash form, fetched 2026-12-05 HTTP 200)", "role": "candidate source: room descriptions (Meeting Room 'Up to 110 people lecture style' + projector/screen/microphones + 'The RIA are not in a position to offer technical AV services'; Members'/Council 'up to 60 people for a reception or 40 people lecture style or up to 20 people boardroom style' + 'together they can hold 110'; Gold Room 'holds up to 10 people'), eduroam statement, 'Open hours and costs' section (rates printed without thousands separators: 'Meeting Room €1537.50/€953.25'), contact ('Facilities team on 01-6090600 or email roomhire@ria.ie'), building description ('fine red brick building dating from c.1756')"},
+    {"url": "https://www.ria.ie/assets/uploads/2026/04/RIA-Room-Rental-Policy-Revised-April-2026.pdf", "title": "RIA Room Rental Policy – Revised April 2026", "http_code": 200, "accessed_on": "2026-12-05", "capture": "captures/venues/royal-irish-academy/ria-room-rental-policy-refetch.pdf (byte-identical to the discovery capture, SHA-256 554513ff…; clean text extraction captures/venues/royal-irish-academy/ria-room-rental-policy-refetch.txt generated 2026-12-05; the discovery extraction captures/discovery/ria-room-rental-policy-2026.txt quotes the same bytes)", "role": "hire conditions + rate card: 'All room hire charges outlined below are inclusive of VAT at the standard rate of 23%.'; full rates table (Meeting Room €1,537.50/€953.25 110 lecture; Members €738/€461.25; Council €738/€461.25; Council & Members €1,107/€707.25; Gold €615/€461.25); '*Working Day 09.00 – 17.30' / '**Evening 18.00-21.00' / half-day 50%; free-hire clause; priority clause; catering clause; recording/IP clause; insurance/PAT/non-smoking/€200 clauses; public hours 'Monday to Friday, 9:00am – 5:00pm'; caterer access from 8:30am; agreement form to roomhire@ria.ie; address '19 Dawson Street, Dublin 2, D02HH58'"},
+    {"url": "https://www.ria.ie/about/contact-us/", "title": "Contact Us - Royal Irish Academy", "http_code": 200, "accessed_on": "2026-12-05", "capture": "captures/venues/royal-irish-academy/ria-contact-us.html", "role": "public opening hours ('Monday – Thursday: 9.00am – 5.30pm' and 'Fridays: 9.00am – 5.00pm'), address ('19 Dawson Street, Dublin 2, D02 HH58' + 'Phone: +353 1 6090600'), transit (Luas 'to Dawson Street' wording, DART Pearse fourteen-minute walk, bus St Stephens Green/Dawson Street/Nassau Street, Aircoach Kildare Street), Access Officer block ('Access Officer: Agata Western')"},
+    {"url": "https://nominatim.openstreetmap.org/search?q=19+Dawson+Street%2C+Dublin+2%2C+D02+HH58%2C+Ireland&format=json&limit=3&addressdetails=1", "title": "Nominatim geocode response (JSON)", "http_code": 200, "accessed_on": "2026-12-05", "capture": "captures/venues/royal-irish-academy/geo-royal-irish-academy.json", "role": "coordinate capture: building hit at 19 Dawson Street (Eircode D02 NX79 from Nominatim vs D02 HH58 on RIA pages — discrepancy recorded) + library hit"},
+    {"url": "https://www.ecb.europa.eu/stats/eurofxref/eurofxref-daily.xml", "title": "ECB euro reference rates (USD 1.0801, 2026-12-04)", "http_code": 200, "accessed_on": "2026-12-05", "capture": "captures/venues/_fx/ecb-eur-usd-daily.xml (shared capture, already in the tree from batch 1; time='2026-12-04', currency='USD' rate='1.0801')", "role": "EUR->USD conversion for the published-rate comparison (1537.5 EUR × 1.0801 = 1660.65375 USD)"}
+  ],
+  "needs_human_verify": true,
+  "verification_questions": [
+    "The rate card is 'Revised April 2026' — confirm the 2027 rates for the Meeting Room (published working day €1,537.50 / evening €953.25, VAT inclusive; 'Half-Day rates are available at 50% of above rates.') and whether a written quote is binding for a 09:00-17:00 day.",
+    "Confirm Saturday availability in 2027: the hire window '*Working Day 09.00 – 17.30' is labelled 'Working Day' while the Academy's public hours are Monday-Friday ('Monday – Thursday: 9.00am – 5.30pm' and 'Fridays: 9.00am – 5.00pm'), so a Saturday hire needs the Academy's agreement; room priority also goes to 'Academy events, Members of the Academy, and income generating activities'.",
+    "Which room fits a 50-125 attendee day: the Meeting Room (110 lecture style — the in-band room, both official sources agree) with the Council/Members rooms as breakouts, or the combined Council & Members (policy table: 60 reception / 40 lecture / 20 boardroom)? The hire page's Members' Room paragraph prints 'up to 60 people for a reception or 40 people lecture style or up to 20 people boardroom style' and says the linked rooms 'together they can hold 110' — figures that differ from the policy table; confirm the current per-room figures.",
+    "Confirm the booking terms: the signed agreement form 'must be emailed to roomhire@ria.ie prior to the event'; the free-hire clause ('Under no circumstances can rooms be released for external use without hire costs (i.e. free) unless approved by the Executive Director or the Director of Corporate Services.'); Certificate of Insurance; PAT certificate for electrical equipment; the €200/day property-left charge; the non-smoking rule; and whether a free community-run event is accepted on these terms.",
+    "Confirm guest-accessible Wi-Fi for 50-125 attendees: the published Wi-Fi is eduroam 'for academic visitors to Academy House' (institutional credentials); no general guest-Wi-Fi statement is published.",
+    "Confirm the booked room's AV for the event: the Meeting Room publishes 'projector with long throw lens and screen', a podium microphone, 4 wired microphones and 3 roving microphones, but 'The RIA are not in a position to offer technical AV services and if professional video output is required we recommend using an external AV company' — is external AV required or recommended for a 50-125 day, and at what cost?",
+    "Confirm the booked window: the working day 09:00-17:30 covers a 09:00-17:00 day; a 9-hour 09:00-18:00 day is not a single published window (the working day ends 17:30; the evening window '**Evening 18.00-21.00' starts at 18:00). 'Additional time may be allocated by arrangement for the setting up of the rooms' — confirm the set-up allocation.",
+    "Catering and alcohol: in-house catering is published as 'Limited in-house catering for boardroom meetings with up to 20 attendees' (light refreshments only) while 'The Customer is responsible for ... all logistical arrangements including room layout and catering, in consultation with RIA' and 'caterers may access the premises from 8:30am with 24 hours' notice' — for a 50-125 event, who caters and are self-arranged caterers/deliveries allowed? Alcohol: no captured page states an event alcohol position — a licence question, never assumed."
+  ],
+  "verification_question_kinds": ["final_quote", "availability", "room_assignment", "booking_terms", "wifi", "screen", "event_window", "booking_terms"],
+  "access_issues": [
+    "Nominatim returned HTTP 629 (a Varnish cache error; the transient error body was not retained — the successful retry overwrote the same output file) on the first geocode attempt (browser User-Agent) on 2026-12-05; the retry with a descriptive User-Agent returned 200. Both attempts are logged in _fetch.log.",
+    "pypdf is not installed on this machine's python3 (3.14.7); a clean text extraction of the re-fetched policy PDF was generated with 'uv run --with pypdf' (captures/venues/royal-irish-academy/ria-room-rental-policy-refetch.txt, 4 pages). The discovery extraction (captures/discovery/ria-room-rental-policy-2026.txt) comes from byte-identical PDF bytes (SHA-256 554513ff… verified 2026-12-05); quotes were checked against both.",
+    "Eircode discrepancy (recorded, not resolved): the RIA's own pages print 'D02 HH58' (policy: 'D02HH58' without a space) while Nominatim returns 'D02 NX79' for 19 Dawson Street.",
+    "The candidate's source_url has no trailing slash ('https://www.ria.ie/about/contact-us/hire-a-room'); the live page was fetched at the trailing-slash form ('.../hire-a-room/', HTTP 200, 2026-12-05)."
+  ],
+  "notes": [
+    "HARDENED-RULE NOTE: the candidate's capacity_published figures are all confirmed verbatim by the cited policy capture (Meeting Room 110 lecture €1,537.50/€953.25; Members' 35 reception/20 lecture/20 boardroom; Council 25 reception/20 lecture/20 boardroom; combined 60 reception/40 lecture/20 boardroom; Gold 10 boardroom) and are recorded in capacity_public_stated and the cost rate table. Nothing is left null against a capture that states numbers.",
+    "Rate printing discrepancy (recorded, not resolved): the policy PDF prints '€1,537.50' (thousands separator) while the live hire page prints '€1537.50/€953.25' (no separator) — amounts identical.",
+    "CONFLICT FLAGGED (not resolved): the hire page's Members' Room paragraph figures (60 reception / 40 lecture / 20 boardroom; 'together they can hold 110') vs the policy table (Members' alone 35/20/20; combined 60/40/20; the 110 figure belongs to the Meeting Room). Both official sources are recorded as printed; the room_assignment question asks the Academy to confirm.",
+    "Public-hours wording difference (recorded, not resolved): contact page 'Monday – Thursday: 9.00am – 5.30pm' and 'Fridays: 9.00am – 5.00pm' vs policy 'RIA is open to the public Monday to Friday, 9:00am – 5:00pm'.",
+    "The free-hire clause matters for a community event: 'Under no circumstances can rooms be released for external use without hire costs (i.e. free) unless approved by the Executive Director or the Director of Corporate Services.' — the booking_terms question asks whether a free community-run event is accepted (the recorded cost is the published paid rate).",
+    "Quote convention: the policy PDF's text extraction is line-wrapped, so a quote may span extraction lines and is quoted as a rendered sentence; apostrophes/quotes are normalised for the presence audit (the capture bytes keep the original typographic characters). Every quoted string was verified present in the cited capture on 2026-12-05.",
+    "No git commands run; candidates.json and all other read-only files untouched; no other batch's capture directories touched. Helper scripts live in worker scratch (~/repo_dev/local/hermes-scratch/jnr-research/venue-b3/), not the research tree."
+  ]
+}

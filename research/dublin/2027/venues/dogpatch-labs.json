@@ -1,0 +1,221 @@
+{
+  "record": "run-a-venue-deep-dive/1",
+  "city": "dublin-ie",
+  "task": "t_930e2143",
+  "generated_at": "2026-12-05",
+  "generated_by": "jnr-research",
+  "slug_rule_note": "slug = venue name lowercased, non-alphanumerics to hyphens (card rule), applied with the batch-1 interpretation (hyphen runs collapsed, no words dropped): 'Dogpatch Labs' -> dogpatch-labs.",
+  "event_context": "Decentralized AI Day profile (from candidates.json event_context): 50-125 attendees (50 preferred), Saturday preferred, 09:00-17:00 preferred / 09:00-18:00 acceptable (8-9h event duration), soft USD 5,000 budget, whole-2027 planning window, EUR local currency. No scoring in this lane.",
+  "slug": "dogpatch-labs",
+  "name": "Dogpatch Labs",
+  "city_slug": "dublin-ie",
+  "category": "coworking_tech_hub",
+  "venue_status": "open",
+  "venue_status_note": "Active site: home, FAQ, community and about pages all re-fetched HTTP 200 on 2026-12-05. The footer copyright line reads '© 2022 Dogpatch Labs' (stale copyright, as printed) and the homepage news items carry 2024 dates (April 2024, March 2024) — the site content dates from roughly 2024 but every page is live. The CHQ Building's own site (chq.ie — which per search results lists Dogpatch and describes its dedicated events space, The Vaults) is unreachable from this machine: the 2026-12-05 retry failed with an OpenSSL SSL handshake error (curl code 35), matching the discovery sweep's failures (connection failures code 000 on chq.ie and www.chq.ie; the http variant 302-redirected to a BT block page). The Vaults is therefore claimed here from Dogpatch's own about page, not from chq.ie. No closure signal on any captured page.",
+  "address": "The CHQ Building, Custom House Quay, Dublin 1, D01 Y6H7, Ireland",
+  "address_note": "The site footer (all four captured pages) prints 'The CHQ Building, Custom House Quay, Dublin 1, D01 Y6H7 Ireland' with 'Email: info@dogpatchlabs.com'. The about page adds the building history: 'Formerly known as Stack A, it was built in 1820 as a wine and tobacco warehouse with vaults beneath to store wine.' Nominatim's 'CHQ' hit returns 'CHQ, Custom House Quay, North Dock C ED, Dublin, County Dublin, Leinster, Éire / Ireland' — the street (Custom House Quay) matches the published address; the separate OSM 'Dogpatch Labs' node (Mayor Street Lower, George's Dock, IFSC) does NOT match the published street and is recorded as a failed lookup, not used. No street number is published on any captured page.",
+  "address_verified_from": [
+    "captures/venues/dogpatch-labs/dogpatch-labs-refetch.html (footer 'The CHQ Building, Custom House Quay, Dublin 1, D01 Y6H7 Ireland')",
+    "captures/venues/dogpatch-labs/dogpatch-about.html (same footer + 'historic chq Building' description)",
+    "captures/venues/dogpatch-labs/geo-chq-building.json (Nominatim 'CHQ' hit on Custom House Quay)"
+  ],
+  "capacity_comfortable": null,
+  "capacity_basis": null,
+  "capacity_note": "NO headcount capacity is published on any captured page — the only figures Dogpatch publishes are FLOOR AREAS, recorded verbatim in capacity_public_stated (hardened rule: the captures carry numbers, so the numbers are recorded, labelled as area figures, never nulled away): 'almost 40,000 sq. ft in size over 3 levels' (hub total), 'the 13,000 sq. ft of space' (Ground Floor), 'grew to 22,000 sq. ft' (The Vaults phase) and '8,000 sq. foot indoor bright space for workshops and events' (The Urban Garden). None of these is a seated/standing headcount, and no room-by-room capacity table exists, so capacity_comfortable stays null with a capacity question raised. The Vaults ('our dedicated events and meeting space') and The Urban Garden ('an events space for the community') are the two event-capable spaces named by the operator; both are described without headcount figures.",
+  "capacity_public_stated": [
+    {"space": "Hub total (about page)", "capacity": "'Having expanded now to almost 40,000 sq. ft in size over 3 levels' + 'allowing Dogpatch Labs to become Ireland's largest startup hub at 40,000 sq. ft' (area figures, not headcount)", "capture": "captures/venues/dogpatch-labs/dogpatch-about.html", "locator": "about page 'Our Story' timeline ('...To Startup Hub') + 'The Urban Garden' section"},
+    {"space": "Ground Floor (about page)", "capacity": "'A former furniture store located on the north end of the chq Building, the 13,000 sq. ft of space began development in January 2015.' (area figure, not headcount)", "capture": "captures/venues/dogpatch-labs/dogpatch-about.html", "locator": "about page 'Our Space' → Ground Floor tab"},
+    {"space": "The Vaults phase (about page)", "capacity": "'The development of The Vaults in partnership with Ulster Bank represents the second stage in the evolution of Dogpatch Labs as it grew to 22,000 sq. ft.' (area figure, not headcount)", "capture": "captures/venues/dogpatch-labs/dogpatch-about.html", "locator": "about page 'Our Space' → The Vaults tab"},
+    {"space": "The Urban Garden (community page)", "capacity": "'8,000 sq. foot indoor bright space for workshops and events' (area figure, not headcount)", "capture": "captures/venues/dogpatch-labs/dogpatch-community.html", "locator": "community page slider item titled 'The Urban Garden'"},
+    {"space": "Homepage stats block", "capacity": "the homepage stats block carries 250+ Startups, 500+ Members and 30+ Nationalities (community counts, not capacity); the about page's parallel claim is 'We're home to over 250 startups and over 500 Members.'", "capture": "captures/venues/dogpatch-labs/dogpatch-labs-refetch.html; captures/venues/dogpatch-labs/dogpatch-about.html", "locator": "homepage stats block + about page 'From Furniture Store...' section"}
+  ],
+  "screen_status": "unknown",
+  "wifi_status": "unknown",
+  "catering_policy": "unknown",
+  "recording_suitability": "unknown",
+  "technical_facts": {
+    "screen": {
+      "status": "unknown",
+      "evidence": "No AV/screen/projector statement appears on any captured page (home, FAQ, community, about). The only 'screen' matches in the captured HTML are CSS class names (screen-reader-text, @media screen), not venue facts.",
+      "note": "Recorded as unknown against genuinely silent sources; The Vaults is described as a 'world-class events and meeting room space' but no equipment list is published.",
+      "captures": [],
+      "question": "What AV/screen/projector equipment does The Vaults (or the Urban Garden) provide for a 50-125 session, and is it in-house or hire?"
+    },
+    "wifi": {
+      "status": "unknown",
+      "evidence": "No Wi-Fi statement appears on any captured page.",
+      "note": "Recorded as unknown against genuinely silent sources.",
+      "captures": [],
+      "question": "Is guest-accessible Wi-Fi available for 50-125 attendees in The Vaults / the CHQ Building (nothing about Wi-Fi is published on any captured page)?"
+    },
+    "recording": {
+      "status": "unknown",
+      "evidence": "No recording/streaming policy appears on any captured page.",
+      "note": "Recorded as unknown against genuinely silent sources.",
+      "captures": [],
+      "question": "May a private hire event record/stream sessions, and does Dogpatch provide any recording support?"
+    },
+    "catering": {
+      "status": "unknown",
+      "evidence": "No event-catering statement appears on any captured page. The closest published facts are building/community context: the about page says the CHQ Building 'is home to EPIC, the interactive visitor experience that showcases the unique global journey of the Irish people, as well as a number of delicious food and coffee outlets' (building outlets, not Dogpatch event catering), and the community page says 'Community spaces and a private bar in our Urban Garden' (a member community space).",
+      "note": "Recorded as unknown against genuinely silent sources; the building-outlet and private-bar facts are recorded as context, not as a catering service.",
+      "captures": ["captures/venues/dogpatch-labs/dogpatch-about.html", "captures/venues/dogpatch-labs/dogpatch-community.html"],
+      "question": "Is catering available for a 50-125 event at Dogpatch (venue-arranged, CHQ building outlets, or organiser-arranged), and at what cost?"
+    }
+  },
+  "estimated_cost_usd": null,
+  "cost_basis": "unknown",
+  "cost_local_amount": null,
+  "cost_local_currency": null,
+  "hourly_rate_usd": null,
+  "estimated_hours": null,
+  "rate_estimate_note": null,
+  "hourly_rate_local": null,
+  "rate_currency": null,
+  "cost_rate_unit": "unknown",
+  "cost_evidence": {
+    "value": "No event-hire rate is published on any captured page (home, FAQ, community, about). The published contact routes are membership/community-oriented: the FAQ's membership answer routes to an enquiry form ('please complete the enquiry form' — linked to https://dogpatchlabs.com/join-us/), the tour answer gives community@dogpatchlabs.com, and the footer gives info@dogpatchlabs.com. No rate card, no hire page, no booking form for external events. Recorded cost: null with a confirm-cost question (cost_basis unknown).",
+    "terms_verbatim": [
+      "If you are interested in becoming a member of Dogpatch Labs, please complete the enquiry form",
+      "All applications are subject to curation process.",
+      "You can book a tour by emailing community@dogpatchlabs.com",
+      "Email: info@dogpatchlabs.com"
+    ],
+    "capture": "captures/venues/dogpatch-labs/dogpatch-faq.html; captures/venues/dogpatch-labs/dogpatch-labs-refetch.html",
+    "fx_capture": "not used — no published rate to convert"
+  },
+  "booking_url": null,
+  "booking_path": {
+    "official": {
+      "route": "NO event-hire booking route is published. The published routes are membership/community-oriented: the FAQ's membership answer says 'If you are interested in becoming a member of Dogpatch Labs, please complete the enquiry form' (the 'enquiry form' link targets https://dogpatchlabs.com/join-us/) 'All applications are subject to curation process.'; the tour answer says 'You can book a tour by emailing community@dogpatchlabs.com'; the footer carries 'Email: info@dogpatchlabs.com'. The Vaults is described as 'our dedicated events and meeting space' and The Urban Garden 'also serves as an events space for the community', but no external-event hire page, route, rates or capacity is published anywhere on dogpatchlabs.com.",
+      "captures": ["captures/venues/dogpatch-labs/dogpatch-faq.html", "captures/venues/dogpatch-labs/dogpatch-about.html", "captures/venues/dogpatch-labs/dogpatch-labs-refetch.html"],
+      "quotes": ["please complete the enquiry form", "All applications are subject to curation process.", "You can book a tour by emailing community@dogpatchlabs.com", "info@dogpatchlabs.com", "our dedicated events and meeting space"]
+    },
+    "agency": {
+      "route": "None — no agency or platform booking route appears on any captured page. (The CHQ Building's own site chq.ie, which lists Dogpatch and The Vaults per search results, is unreachable from this machine — SSL handshake failure on the 2026-12-05 retry; see access_issues.)",
+      "captures": []
+    }
+  },
+  "opening_hours": null,
+  "closing_time": null,
+  "max_booking_hours": null,
+  "event_window_status": "unknown",
+  "event_window_evidence": {
+    "url": "https://dogpatchlabs.com/faq/",
+    "title": "Frequently Asked Questions | Dogpatch Labs",
+    "accessed_on": "2026-12-05",
+    "claim": "The FAQ publishes ACCESS hours (not event-hire hours): 'Dogpatch Labs is accessible during the following hours:' followed by 'Monday – Friday from 7am – 12am', 'Saturdays from 9.30am – 11pm' and 'Sundays from 10am – 10pm', plus 'Please note that 24 hour access can be arranged on request.' These are the space's accessibility hours under the General FAQ tab, not a published private-event window.",
+    "capture": "captures/venues/dogpatch-labs/dogpatch-faq.html"
+  },
+  "event_window": {
+    "supports_09_17_day": "unknown — no event-hire hours are published on any captured page. The published hours are member access hours: 'Dogpatch Labs is accessible during the following hours:' — 'Monday – Friday from 7am – 12am', 'Saturdays from 9.30am – 11pm', 'Sundays from 10am – 10pm' — with 'Please note that 24 hour access can be arranged on request.' The Saturday opening (9.30am) does not cover a 09:00 start, but 24-hour access is available on request — so a 09:00-17:00 Saturday day is plausible ONLY via the on-request arrangement, which is not a published window. A private event window (including set-up) must be asked of Dogpatch. Question raised (event_window).",
+    "note": "opening_hours/closing_time/max_booking_hours stay null because the published hours are member access hours, not a hire window; they are recorded verbatim here as published. The FAQ's 'Events - Facilities' tab carries parking, luggage and wheelchair questions only — no event-hours question exists.",
+    "capture": "captures/venues/dogpatch-labs/dogpatch-faq.html"
+  },
+  "latitude": 53.3487788,
+  "longitude": -6.2478458,
+  "geo": {
+    "source_url": "https://nominatim.openstreetmap.org/search?q=CHQ+Building%2C+Custom+House+Quay%2C+Dublin&format=json&limit=5&addressdetails=1",
+    "method": "Nominatim geocode (2026-12-05, descriptive User-Agent coe-events-venue-research/1.0). The operator publishes NO coordinates on any captured page. First hit 'CHQ, Custom House Quay, North Dock C ED, Dublin, County Dublin, Leinster, Éire / Ireland' (class shop, type mall) at 53.3487788, -6.2478458 — the street (Custom House Quay) matches the operator's published address 'The CHQ Building, Custom House Quay, Dublin 1, D01 Y6H7 Ireland', and the name matches the building Dogpatch says it is 'proud to be housed inside' ('Formerly known as Stack A, it was built in 1820 as a wine and tobacco warehouse with vaults beneath to store wine.'). A second hit, 'Urban Brewing, Custom House Quay', is a tenant of the same street, not used.",
+    "address_verified_from": "captures/venues/dogpatch-labs/dogpatch-labs-refetch.html (footer 'The CHQ Building, Custom House Quay, Dublin 1, D01 Y6H7 Ireland'); captures/venues/dogpatch-labs/dogpatch-about.html ('housed inside the iconic and historic CHQ')",
+    "capture": "captures/venues/dogpatch-labs/geo-chq-building.json",
+    "geo_tier": "building/complex feature (OSM 'CHQ' shop/mall hit on the verified street 'Custom House Quay'; operator publishes no coordinates; the hit carries no Eircode, so verification is street-level, not Eircode-level)",
+    "failed_lookups": [
+      "The bare-name Nominatim query (q=Dogpatch Labs, Dublin) returned a single hit — an OSM node for Dogpatch Labs on Mayor Street Lower, George's Dock, International Financial Services Centre, North Dock C ED, Dublin at 53.3492920, -6.2476101 (class office, type company; captured in geo-dogpatch-labs.json) — the street (Mayor Street Lower / George's Dock / IFSC) does NOT match the operator's published address (Custom House Quay), so this node is recorded as a failed lookup and NOT used (it sits ~55 m from the CHQ hit).",
+      "No Eircode appears on the OSM 'CHQ' hit, so the coordinate rests on street-name verification alone — recorded as a geo_tier limitation."
+    ]
+  },
+  "photos": {
+    "operator_gallery": {
+      "source": "Dogpatch Labs' own site (dogpatchlabs.com) — the about page 'Our Space' tab galleries and the community page slider",
+      "count": 6,
+      "images": [
+        {"url": "https://dogpatchlabs.com/wp-content/uploads/2016/10/vaults-640x400-c-default.jpg", "source_page": "captures/venues/dogpatch-labs/dogpatch-about.html", "alt": "", "alt_basis": "the img tag in the about page 'Our Space' → The Vaults tab gallery carries no alt attribute", "view_kind": null, "view_kind_basis": "no alt attribute; the asset filename ('vaults') indicates The Vaults event space but the view is not visually verified (no vision tooling in this lane)", "verified": {"status": 200, "content_type": "image/jpeg", "checked_on": "2026-12-05"}, "rights": "Operator-published image on dogpatchlabs.com (about page); hotlinked from the operator page, not copied into the repository and no further licence claimed", "rights_basis": "operator_page", "withheld": false},
+        {"url": "https://dogpatchlabs.com/wp-content/uploads/2016/10/vaults_2-640x400-c-default.jpg", "source_page": "captures/venues/dogpatch-labs/dogpatch-about.html", "alt": "", "alt_basis": "the img tag in the about page 'Our Space' → The Vaults tab gallery carries no alt attribute", "view_kind": null, "view_kind_basis": "no alt attribute; the asset filename ('vaults_2') indicates The Vaults event space but the view is not visually verified", "verified": {"status": 200, "content_type": "image/jpeg", "checked_on": "2026-12-05"}, "rights": "Operator-published image on dogpatchlabs.com (about page); hotlinked from the operator page, not copied into the repository and no further licence claimed", "rights_basis": "operator_page", "withheld": false},
+        {"url": "https://dogpatchlabs.com/wp-content/uploads/2016/10/the_mezz_1-640x400-c-default.jpg", "source_page": "captures/venues/dogpatch-labs/dogpatch-about.html", "alt": "", "alt_basis": "the img tag in the about page 'Our Space' → Mezzanine/Urban Garden tab gallery carries no alt attribute", "view_kind": null, "view_kind_basis": "no alt attribute; the asset filename ('the_mezz_1') indicates the Mezzanine Floor but the view is not visually verified", "verified": {"status": 200, "content_type": "image/jpeg", "checked_on": "2026-12-05"}, "rights": "Operator-published image on dogpatchlabs.com (about page); hotlinked from the operator page, not copied into the repository and no further licence claimed", "rights_basis": "operator_page", "withheld": false},
+        {"url": "https://dogpatchlabs.com/wp-content/uploads/2016/10/the_mezz_2-640x400-c-default.jpg", "source_page": "captures/venues/dogpatch-labs/dogpatch-about.html", "alt": "", "alt_basis": "the img tag in the about page 'Our Space' → Mezzanine/Urban Garden tab gallery carries no alt attribute", "view_kind": null, "view_kind_basis": "no alt attribute; the asset filename ('the_mezz_2') indicates the Mezzanine Floor but the view is not visually verified", "verified": {"status": 200, "content_type": "image/jpeg", "checked_on": "2026-12-05"}, "rights": "Operator-published image on dogpatchlabs.com (about page); hotlinked from the operator page, not copied into the repository and no further licence claimed", "rights_basis": "operator_page", "withheld": false},
+        {"url": "https://dogpatchlabs.com/wp-content/uploads/2020/03/UG_4.jpg", "source_page": "captures/venues/dogpatch-labs/dogpatch-community.html", "alt": null, "alt_basis": "CSS background-image on the community page slider item titled 'Take a Virtual Tour'; no img tag, no alt attribute", "view_kind": null, "view_kind_basis": "background-image asset ('UG_4') indicates the Urban Garden but the view is not visually verified", "verified": {"status": 200, "content_type": "image/jpeg", "checked_on": "2026-12-05"}, "rights": "Operator-published image on dogpatchlabs.com (community page); hotlinked from the operator page, not copied into the repository and no further licence claimed", "rights_basis": "operator_page", "withheld": false},
+        {"url": "https://dogpatchlabs.com/wp-content/uploads/2021/07/community_hero_6.jpg", "source_page": "captures/venues/dogpatch-labs/dogpatch-community.html", "alt": null, "alt_basis": "CSS background-image on the community page slider item titled 'The Urban Garden' (text '8,000 sq. foot indoor bright space for workshops and events'); no img tag, no alt attribute", "view_kind": null, "view_kind_basis": "background-image asset ('community_hero_6') sits under the Urban Garden slide title but the view is not visually verified", "verified": {"status": 200, "content_type": "image/jpeg", "checked_on": "2026-12-05"}, "rights": "Operator-published image on dogpatchlabs.com (community page); hotlinked from the operator page, not copied into the repository and no further licence claimed", "rights_basis": "operator_page", "withheld": false}
+      ],
+      "rights": "Operator-published images on dogpatchlabs.com; hotlinked, not copied into the repository and no further licence claimed",
+      "rights_basis": "operator_page (per image above)",
+      "note": "Operator gallery first: the about page 'Our Space' section carries tab galleries for Ground Floor / The Vaults / The Urban Garden (The Vaults tab shows vaults-640x400 + vaults_2; the Mezzanine/Urban Garden tab shows the_mezz_1 + the_mezz_2); the community page slider carries UG_4 ('Take a Virtual Tour' slide) and community_hero_6 ('The Urban Garden' slide). Every URL was live-verified HTTP 200 image/jpeg on 2026-12-05. No image is withheld. The homepage's 'photo_grid_oct_18_colour' infobox image (a 2018 community photo grid) is NOT recorded as a space photo — it depicts community events rather than bookable space. Image content not visually verified (no vision tooling in this lane).",
+      "captures": ["captures/venues/dogpatch-labs/dogpatch-about.html", "captures/venues/dogpatch-labs/dogpatch-community.html"]
+    },
+    "wikimedia": "Not used — the operator's own pages depict the space; the rule admits Wikimedia only where it depicts a room the operator gallery does not cover.",
+    "withheld": []
+  },
+  "food_drink_checks": {
+    "venue_catering": {
+      "status": "unknown",
+      "evidence": "No event-catering statement appears on any captured page. Published context only: the about page says the CHQ Building 'is home to EPIC, the interactive visitor experience that showcases the unique global journey of the Irish people, as well as a number of delicious food and coffee outlets' (building outlets); the community page says 'Community spaces and a private bar in our Urban Garden' (a member community space).",
+      "question": "Is catering available for a 50-125 event at Dogpatch (venue-arranged, CHQ building outlets, or organiser-arranged), and at what cost?",
+      "captures": ["captures/venues/dogpatch-labs/dogpatch-about.html", "captures/venues/dogpatch-labs/dogpatch-community.html"],
+      "quotes": ["as well as a number of delicious food and coffee outlets", "Community spaces and a private bar in our Urban Garden"]
+    },
+    "delivery_allowed": {
+      "status": "unknown",
+      "note": "No captured page states a delivery or external-caterer rule.",
+      "question": "Are self-arranged external caterers/deliveries permitted for a 50-125 event, and under what approval and access rules?",
+      "captures": []
+    },
+    "alcohol_allowed": {
+      "status": "unknown_event_licence_question",
+      "note": "No captured page states an event alcohol policy. The closest published fact is 'Community spaces and a private bar in our Urban Garden' (community page) — a member community bar, NOT an event alcohol permission, and never to be read as a yes for a private hire. Dogpatch is a tenant of the CHQ Building (a third party owns the building); alcohol service at a private event is an event-licence question involving both Dogpatch and the building, never assumed.",
+      "question": "What is the event alcohol position for a private hire at The Vaults / the Urban Garden (licence, who may serve, permitted hours, corkage), and does the CHQ Building's own licence policy constrain it?",
+      "captures": ["captures/venues/dogpatch-labs/dogpatch-community.html"],
+      "quotes": ["Community spaces and a private bar in our Urban Garden"]
+    }
+  },
+  "transit": [
+    {"station": null, "lines": "Luas, DART and bus routes (published statement; no station or stop names)", "note": "The about page publishes 'Situated on the banks of the Liffey and within the historic chq Building, Dogpatch Labs is the heart of the tech and financial ecosystem. We are well connected by Luas, DART and bus routes.' — no station, stop or route names are published anywhere on the captured pages. Parking (FAQ, 'Events - Facilities' tab): 'Parking is available in the IFSC car park at Hilton Garden Inn – see here for details.' (the 'here' link targets https://goo.gl/sy4fG6). Accessibility (FAQ): 'Yes, we have a wheelchair accessible lift for users. Please inform the front desk on arrival.'", "question": "What are the nearest Luas/DART/bus stops for a 50-125 attendee day at the CHQ Building, Custom House Quay?", "source": "https://dogpatchlabs.com/about/", "captures": ["captures/venues/dogpatch-labs/dogpatch-about.html", "captures/venues/dogpatch-labs/dogpatch-faq.html"]}
+  ],
+  "source_url": "https://dogpatchlabs.com/",
+  "source_title": "Dogpatch Labs | Startup Hub",
+  "accessed_on": "2026-12-05",
+  "candidate_source": {
+    "name": "Dogpatch Labs",
+    "source_url": "https://dogpatchlabs.com/",
+    "accessed_on": "2026-12-05",
+    "capture": "captures/discovery/dogpatch-labs.html",
+    "capacity_published": null,
+    "fit_reason": "Startup hub in the historic CHQ Building at the heart of Dublin's Digital Docklands, with a mission to accelerate the Irish startup ecosystem — the strongest community-signal venue in the city-centre docklands; an event space ('The Vaults') is advertised on chq.ie, which was unreachable this run (see access issues), so it is not claimed here."
+  },
+  "sources": [
+    {"url": "https://dogpatchlabs.com/", "title": "Dogpatch Labs | Startup Hub", "http_code": 200, "accessed_on": "2026-12-05", "capture": "captures/venues/dogpatch-labs/dogpatch-labs-refetch.html (re-fetch; 58,789 bytes vs the discovery capture's 58,790 — dynamic content only)", "role": "candidate source: hero 'Dogpatch Labs is a startup hub, located in the heart of Dublin's Digital Docklands.'; mission block 'By providing a platform for entrepreneurship and innovation, our mission is to accelerate the development of Ireland's startup ecosystem.'; the stats block carries 250+ Startups, 500+ Members and 30+ Nationalities; footer address 'The CHQ Building, Custom House Quay, Dublin 1, D01 Y6H7 Ireland' + 'Email: info@dogpatchlabs.com' + '© 2022 Dogpatch Labs'; meta description carrying the 'historic chq Building' wording"},
+    {"url": "https://dogpatchlabs.com/about/", "title": "About | Dogpatch Labs (Our Story / Our Space / Our Location)", "http_code": 200, "accessed_on": "2026-12-05", "capture": "captures/venues/dogpatch-labs/dogpatch-about.html", "role": "operator history + spaces: 'Dogpatch Labs is a startup hub, located in the historic chq Building and in the heart of Dublin's Digital Docklands.'; 'We're home to over 250 startups and over 500 Members.'; 'almost 40,000 sq. ft in size over 3 levels'; 'Dogpatch opened in March 2015'; 'The second phase of development, with the help of Ulster Bank, gave us The Vaults, our dedicated events and meeting space.'; 'The conversion of 200-year-old former whiskey vaults into a world-class events and meeting room space enables greater community involvement in Dogpatch.'; 'Since the launch of The Vaults in November 2015, there have been hundreds of diverse events and thousands of attendees who have come through our doors.'; 'The Urban Garden also serves as an events space for the community hosting meetups, hackathons, innovation workshops and our monthly programme First Fridays For Startups.'; 'the 13,000 sq. ft of space' (Ground Floor); CHQ history ('Formerly known as Stack A, it was built in 1820 as a wine and tobacco warehouse with vaults beneath to store wine.' + 'The building is home to EPIC, the interactive visitor experience that showcases the unique global journey of the Irish people, as well as a number of delicious food and coffee outlets.'); transit 'We are well connected by Luas, DART and bus routes.'; The Vaults/Mezzanine gallery images"},
+    {"url": "https://dogpatchlabs.com/faq/", "title": "Frequently Asked Questions | Dogpatch Labs", "http_code": 200, "accessed_on": "2026-12-05", "capture": "captures/venues/dogpatch-labs/dogpatch-faq.html", "role": "FAQ tabs 'Events - Facilities' / 'General' / 'Membership': access hours ('Dogpatch Labs is accessible during the following hours:' — 'Monday – Friday from 7am – 12am', 'Saturdays from 9.30am – 11pm', 'Sundays from 10am – 10pm' — plus 'Please note that 24 hour access can be arranged on request.'); parking ('Parking is available in the IFSC car park at Hilton Garden Inn – see here for details.'); cloakroom; wheelchair lift; tour route ('You can book a tour by emailing community@dogpatchlabs.com'); membership enquiry ('please complete the enquiry form' → https://dogpatchlabs.com/join-us/; 'All applications are subject to curation process.'). NO event-hire or event-hours question exists on the page."},
+    {"url": "https://dogpatchlabs.com/community/", "title": "Community | Dogpatch Labs", "http_code": 200, "accessed_on": "2026-12-05", "capture": "captures/venues/dogpatch-labs/dogpatch-community.html", "role": "community page: 'Community spaces and a private bar in our Urban Garden'; '8,000 sq. foot indoor bright space for workshops and events' (Urban Garden slider); 'We are host to a wide range of tech events – developer meetups, workshops, innovation summits and Demo Days to mention a few.'; slider background images (UG_4 'Take a Virtual Tour', community_hero_6 'The Urban Garden')"},
+    {"url": "https://chq.ie/", "title": "The chq Building (unreachable — SSL handshake failure)", "http_code": 0, "accessed_on": "2026-12-05", "capture": "captures/venues/dogpatch-labs/.curlerr-chq-ie-retry.html (curl error text 'OpenSSL/3.0.13: error:0A000410:SSL routines::sslv3 alert handshake failure'; no output file was written because the SSL handshake failed before any response body — _fetch.log records the attempt as code 000)", "role": "the CHQ Building's own site (which per search results lists Dogpatch Labs and describes its dedicated events space, The Vaults) is unreachable from this machine on retry (2026-12-05); the discovery sweep also failed (connection failures code 000 on chq.ie and www.chq.ie; http variant 302-redirected to a BT block page). The Vaults is claimed from Dogpatch's own about page instead."},
+    {"url": "https://nominatim.openstreetmap.org/search?q=CHQ+Building%2C+Custom+House+Quay%2C+Dublin&format=json&limit=5&addressdetails=1", "title": "Nominatim geocode response (JSON)", "http_code": 200, "accessed_on": "2026-12-05", "capture": "captures/venues/dogpatch-labs/geo-chq-building.json", "role": "coordinate capture: 'CHQ' hit (shop/mall) on Custom House Quay at 53.3487788, -6.2478458 — street matches the published address; plus 'Urban Brewing, Custom House Quay' (tenant, not used)"},
+    {"url": "https://nominatim.openstreetmap.org/search?q=Dogpatch+Labs%2C+Dublin&format=json&limit=5&addressdetails=1", "title": "Nominatim geocode response (JSON) — failed lookup", "http_code": 200, "accessed_on": "2026-12-05", "capture": "captures/venues/dogpatch-labs/geo-dogpatch-labs.json", "role": "recorded failed lookup: the OSM 'Dogpatch Labs' node (Mayor Street Lower, George's Dock, IFSC) at 53.3492920, -6.2476101 does not match the operator's published street (Custom House Quay); not used"}
+  ],
+  "needs_human_verify": true,
+  "verification_questions": [
+    "Is The Vaults (or the Urban Garden) bookable by an external organiser for a 50-125 community event, and what is the booking route? No event-hire page, route or rates are published on dogpatchlabs.com — the published routes are membership enquiry (join-us form), tours (community@dogpatchlabs.com) and the general mailbox (info@dogpatchlabs.com).",
+    "No event-hire rate is published on any captured page; request a written 2027 quote for a 50-125 person day (The Vaults / Urban Garden) and confirm what it covers (AV, staff, set-up, cleaning, building access out of member hours).",
+    "Which space fits a 50-125 attendee day and at what headcount capacity? Dogpatch publishes only floor areas ('almost 40,000 sq. ft' hub, '13,000 sq. ft' Ground Floor, '22,000 sq. ft' Vaults phase, '8,000 sq. foot' Urban Garden) and no headcount figures — confirm the seated/standing capacity of The Vaults and the Urban Garden.",
+    "Confirm the booked window: no event-hire hours are published; the published hours are member access hours ('Monday – Friday from 7am – 12am', 'Saturdays from 9.30am – 11pm', 'Sundays from 10am – 10pm' + '24 hour access can be arranged on request') — confirm a 09:00-17:00 Saturday window including set-up, and whether the on-request 24-hour access covers it.",
+    "Catering and alcohol: no event-catering or alcohol policy is published; the closest facts are the CHQ building's 'delicious food and coffee outlets' and the Urban Garden's 'private bar' (a member community space) — confirm the catering routes and the event alcohol/licence position (Dogpatch is a CHQ Building tenant; the building's own licence policy may constrain it). A private-event alcohol position is a licence question, never assumed.",
+    "Confirm guest-accessible Wi-Fi and AV for 50-125 attendees (nothing about Wi-Fi, screens or projectors is published on any captured page).",
+    "Confirm recording/streaming permissions for a private hire (no recording policy is published on any captured page).",
+    "Confirm transit and parking for attendees: the about page publishes 'We are well connected by Luas, DART and bus routes.' but names no station or stop; parking points to the IFSC car park at Hilton Garden Inn — confirm the nearest stops for a 50-125 attendee day."
+  ],
+  "verification_question_kinds": ["availability", "cost_unknown", "room_assignment", "event_window", "booking_terms", "wifi", "booking_terms", "availability"],
+  "access_issues": [
+    "chq.ie (the CHQ Building's own site, which per search results lists Dogpatch Labs and 'Their dedicated events space, The Vaults') is unreachable from this machine: the 2026-12-05 retry failed with an OpenSSL SSL handshake error (curl code 35); the discovery sweep recorded connection failures (code 000) on chq.ie and www.chq.ie and a 302 to a BT block page for the http variant. The Vaults is claimed from Dogpatch's own about page; the chq.ie search snippet is not a capture and is not relied on.",
+    "The candidate's fit_reason said The Vaults 'is not claimed here' because chq.ie was unreachable; the deep-dive supersedes that caveat — Dogpatch's OWN about page (captured) describes The Vaults in the operator's words ('gave us The Vaults, our dedicated events and meeting space'), so the space is claimed from the operator page, not the snippet.",
+    "The discovery capture of the homepage (captures/discovery/dogpatch-labs.html, 58,790 bytes) and the re-fetch (58,789 bytes) differ by one byte of dynamic content; all venue content identical.",
+    "The FAQ's membership sentence renders as 'please complete the enquiry form .  All applications are subject to curation process.' with the link boundary spacing as printed; quoted fragments avoid the boundary spacing.",
+    "The site's footer copyright line reads '© 2022 Dogpatch Labs' and the homepage news items carry 2024 dates — recorded as printed; no closure signal.",
+    "The OSM 'Dogpatch Labs' node (Mayor Street Lower, George's Dock) does not match the published street (Custom House Quay) — recorded as a failed lookup; the coordinate rests on the street-matching 'CHQ' hit, which carries no Eircode (street-level verification only)."
+  ],
+  "notes": [
+    "HARDENED-RULE NOTE: Dogpatch publishes NO headcount capacity on any captured page; the only numbers are floor areas, all recorded verbatim in capacity_public_stated and labelled as area figures (hub 'almost 40,000 sq. ft' / '40,000 sq. ft', Ground Floor '13,000 sq. ft', Vaults phase '22,000 sq. ft', Urban Garden '8,000 sq. foot'). capacity_comfortable stays null because no headcount figure exists to record — this is a genuine absence, not a null written against a capture that states headcount numbers.",
+    "The two event-capable spaces named by the operator: The Vaults ('our dedicated events and meeting space'; 'The conversion of 200-year-old former whiskey vaults into a world-class events and meeting room space'; 'Since the launch of The Vaults in November 2015, there have been hundreds of diverse events and thousands of attendees who have come through our doors.') and The Urban Garden ('also serves as an events space for the community hosting meetups, hackathons, innovation workshops and our monthly programme First Fridays For Startups'; '8,000 sq. foot indoor bright space for workshops and events'; 'Community spaces and a private bar in our Urban Garden'). Neither has a published hire route, rate or headcount capacity.",
+    "Community signal (the candidate's strongest fit reason) is confirmed by the captures: 'Join Ireland's largest tech community...' (homepage), 'We're home to over 250 startups and over 500 Members.' (about), 'We are host to a wide range of tech events – developer meetups, workshops, innovation summits and Demo Days to mention a few.' (community), NDRC national-accelerator role (about: 'In 2021 Dogpatch entered another exciting phase, as we were chosen by the Government to run the NDRC, Ireland's national accelerator programme.').",
+    "Coordinates are a street-level Nominatim hit ('CHQ' on Custom House Quay) because the operator publishes no coordinates and the Eircode-matching bare-name node fails street verification; recorded with the limitation explicit.",
+    "No git commands run; candidates.json and all other read-only files untouched; no other batch's capture directories touched. Helper scripts live in worker scratch (~/repo_dev/local/hermes-scratch/jnr-research/venue-b6/), not the research tree.",
+    "Quote convention: quotes are rendered sentences as printed on the pages; apostrophes/quotes are normalised for the presence audit (the capture bytes keep the original typographic characters, e.g. 'Ireland's' with a curly apostrophe). Every quoted string was verified present in the cited capture on 2026-12-05."
+  ]
+}

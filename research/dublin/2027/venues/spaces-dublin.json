@@ -1,0 +1,436 @@
+{
+  "record": "run-a-venue-deep-dive/1",
+  "city": "dublin-ie",
+  "task": "t_930e2143",
+  "generated_at": "2026-12-05",
+  "generated_by": "jnr-research",
+  "slug_rule_note": "slug = venue name lowercased, non-alphanumerics to hyphens (card rule), applied with the batch-1 interpretation (hyphen runs collapsed, no words dropped): 'Spaces Dublin' -> spaces-dublin.",
+  "event_context": "Decentralized AI Day profile (from candidates.json event_context): 50-125 attendees (50 preferred), Saturday preferred, 09:00-17:00 preferred / 09:00-18:00 acceptable (8-9h event duration), soft USD 5,000 budget, whole-2027 planning window, EUR local currency. No scoring in this lane.",
+  "slug": "spaces-dublin",
+  "name": "Spaces Dublin",
+  "city_slug": "dublin-ie",
+  "category": "coworking_tech_hub",
+  "venue_status": "open",
+  "venue_status_note": "Active operator: the city meeting-rooms page and the Dublin centre pages are live (footer 'Copyright © 2026 Spaces group company. All rights reserved.'); the city page prints '20 Locations' for Dublin and carries six named Dublin centre cards with addresses. The Regus/IWG group context is published on the operator's own pages: the Harcourt Centre address prints 'Regus House, Harcourt Centre, Block 4 Harcourt Road' and the All Access product text references 'our global network of Regus locations'. Direct HTTP fetches of spacesworks.com are currently intercepted by an Incapsula bot challenge (see access_issues); the same-day discovery capture (2026-12-05 16:43 UTC, HTTP 200, 1,823,028 bytes per the discovery _fetch.log) plus r.jina.ai proxy re-checks kept in this capture directory evidence the live site. No closure signal on any captured page.",
+  "address": "Operator-level record: multiple Dublin centres. Profile centre (matching the candidate's 'Dublin Docklands and Grand Canal Square' location): 77 Sir John Rogerson's Quay, Block C Grand Canal Docklands, Dublin, D02 VK60 (Spaces centre 4695).",
+  "address_note": "The candidate source is the city-level meeting-rooms page, which prints no single address; it carries '20 Locations' for Dublin, 16 named area tiles (Dublin Docklands, Grand Canal Dock, Georges Street, Harcourt Street, Baggot Street, St. Stephen's Green, IFSC (International Financial Services Centre), Ballsbridge, Merrion Square, Smithfield, Hatch Street, Trinity College Area, Blackrock, Citywest Business Campus, Cherrywood Business Park, East Point Business Park — plus a 'Load more areas' control) and six centre cards with printed addresses: Ormond House 'Ormond Building 31-36 Ormond Quay Upper, Dublin, Dublin, D07 EE37, IRL'; Setanta House '1 Setanta Place Setanta House, Dublin, D02 V968, IRL'; Five Lamps Place 'Five Lamps Place 77-80 Amiens Street, Dublin, D01 A7V2, IRL'; Pembroke House 'Upper Pembroke Street 28-32, Dublin, Dublin, D02 NT28, IRL'; 77 Sir John Rogerson's Quay '77 Sir John Rogerson's Quay Block C Grand Canal Docklands, Dublin, Dublin, D02 VK60, IRL'; Harcourt Centre 'Regus House, Harcourt Centre, Block 4 Harcourt Road, Dublin, Dublin, D02 HW77, IRL'. The profile centre (77 Sir John Rogerson's Quay — the 'Dublin Docklands'/'Grand Canal Dock' centre, on the operator's own words 'Located in the heart of Dublin's Silicon Docks') carries the record's coordinates.",
+  "address_verified_from": [
+    "captures/discovery/spaces-dublin-meeting-rooms.html (six centre cards with printed addresses + '20 Locations' + area tiles)",
+    "captures/venues/spaces-dublin/spaces-centre-4695-jina.txt ('77 Sir John Rogerson's Quay Block C Grand Canal Docklands, Dublin, Dublin, D02 VK60, IRL')",
+    "captures/venues/spaces-dublin/geo-sjr-quay-building.json (Nominatim street hit at Eircode D02 VK60 — matches the centre's published Eircode)"
+  ],
+  "capacity_comfortable": null,
+  "capacity_basis": null,
+  "capacity_note": "NO in-band (50-125) headcount figure is published anywhere in the captures. The only headcount statements are the FAQ's 'Room capacities range from intimate (2–5 people) to large (20+).' and the marketing line naming a 'small meeting room for four people' and a 'large conference room for ten' ('our spaces are designed to accommodate various capacities and purposes.') — both recorded verbatim in capacity_public_stated (hardened rule: the capture carries numbers, so the numbers are recorded, never nulled away). The 'Event spaces' room type ('lounges and larger venues for talks, town halls, and launches') and the large-event FAQ ('We support conferences and events across our network daily.') publish NO figures, and the booking flow's live per-room capacities are visible only inside the JS booking app (the static/proxy render shows a 'Loading...' shell). capacity_comfortable stays null with a room_assignment question raised: which centre and room/event space hosts 50-125 attendees.",
+  "capacity_public_stated": [
+    {
+      "space": "Dublin meeting rooms (city-level FAQ)",
+      "capacity": "'Room capacities range from intimate (2–5 people) to large (20+).' (the page's only headcount range statement; it tops out at '20+')",
+      "capture": "captures/discovery/spaces-dublin-meeting-rooms.html",
+      "locator": "FAQ 'What types of rooms can I book in Dublin City?' answer (rendered + JSON-LD)"
+    },
+    {
+      "space": "Dublin meeting rooms (city-level marketing)",
+      "capacity": "the marketing line names a 'small meeting room for four people' and a 'large conference room for ten', saying 'our spaces are designed to accommodate various capacities and purposes.'",
+      "capture": "captures/discovery/spaces-dublin-meeting-rooms.html",
+      "locator": "'Flexible and Fully Equipped Meeting Spaces' section"
+    },
+    {
+      "space": "Event spaces / large events (no figures)",
+      "capacity": "'Event spaces — lounges and larger venues for talks, town halls, and launches.' + 'I'm planning a conference or large-scale event in Dublin City — can you help? Absolutely. We support conferences and events across our network daily.' — no capacity figures published for either",
+      "capture": "captures/discovery/spaces-dublin-meeting-rooms.html",
+      "locator": "room-types list + large-event FAQ"
+    },
+    {
+      "space": "Profile centre 77 Sir John Rogerson's Quay (no figures)",
+      "capacity": "No capacity figures on the centre page — the 'Meeting rooms' section prints 'Prices from€ 39 Per hour' with no room sizes or headcounts",
+      "capture": "captures/venues/spaces-dublin/spaces-centre-4695-jina.txt",
+      "locator": "centre page 'Meeting rooms' product section"
+    }
+  ],
+  "screen_status": "confirmed",
+  "wifi_status": "unknown",
+  "catering_policy": "in_house_available",
+  "recording_suitability": "unknown",
+  "technical_facts": {
+    "screen": {
+      "status": "confirmed",
+      "evidence": "City meeting-rooms page equipment FAQ: 'Every room includes modern furniture and business-grade video conferencing as standard.' On request, the page lists 'Whiteboards & flip charts', 'Large-format screens & projectors' and 'Hybrid meeting tools and premium AV'. The marketing block also lists 'Projectors and screens for presentations', 'Video conferencing facilities for remote meetings' and 'Whiteboards and TVs for interactive sessions'.",
+      "note": "Screens/projectors are published as standard or on-request equipment across the Dublin meeting rooms; no per-room screen sizes or resolutions are published. The marketing block marks 'come equipped with' with an asterisk whose footnote is not defined on the captured page — recorded as printed.",
+      "captures": [
+        "captures/discovery/spaces-dublin-meeting-rooms.html"
+      ],
+      "question": null
+    },
+    "wifi": {
+      "status": "unknown",
+      "evidence": "No WiFi statement covers the Docklands/Grand Canal centres or the profile centre. The ONLY WiFi sentence on the captured city page sits inside the Blackrock location description (a Dublin-suburb centre: 'a village in the Republic of Ireland and a suburb of Dublin', '9 km from Dublin city centre'): 'Choose where you want to plug in and work without interruptions knowing you can rely on business grade WiFi throughout the building.' The four captured centre pages (4695, 11530, 126, 3435) carry no WiFi/internet statement at all.",
+      "note": "Recorded unknown for the profile venue against the genuinely silent centre pages; the Blackrock sentence is recorded verbatim and attributed, NOT applied to the Docklands/Grand Canal centres. The FAQ amenities list ('Meeting rooms sit within fully serviced Spaces (and partner) locations, with access to:' — reception and front-of-house, communal areas, quiet relaxation zones, 'Kitchens with tea and coffee', offices, restrooms, printing) does not mention WiFi.",
+      "captures": [
+        "captures/discovery/spaces-dublin-meeting-rooms.html"
+      ],
+      "question": "Is business-grade WiFi available to 50-125 attendees at the Docklands/Grand Canal centre(s) (the only WiFi statement on the captured pages sits inside the Blackrock location description)?"
+    },
+    "recording": {
+      "status": "unknown",
+      "evidence": "No recording/streaming policy appears on any captured page. Published AV context: 'Every room includes modern furniture and business-grade video conferencing as standard' + 'Hybrid meeting tools and premium AV' on request + 'Expect advanced AV for hybrid attendees' (boardroom FAQ).",
+      "note": "Video conferencing is published as standard, but recording/streaming of sessions is not addressed; recorded unknown against genuinely silent sources.",
+      "captures": [
+        "captures/discovery/spaces-dublin-meeting-rooms.html"
+      ],
+      "question": "May a private hire event record/stream sessions, and does Spaces provide recording support for hybrid events?"
+    },
+    "catering": {
+      "status": "catering_arranged_on_request_published",
+      "evidence": "City meeting-rooms page: 'It also gives time to arrange catering, refreshments, or tech exactly as you need.' (advance-booking FAQ) + 'Expect advanced AV for hybrid attendees, a front-of-house team to welcome guests, and refreshments or full catering on request.' (boardroom FAQ) + 'On the day, we can assist with setup, AV procurement, delegate welcome, and catering.' (large-event FAQ). Self-serve context: 'Kitchens with tea and coffee' (amenities list) + 'On-site café or restaurant' under 'Selected centers may also offer'.",
+      "note": "Catering is published as venue-arranged on request (suppliers unspecified); the amenity kitchens are self-serve tea/coffee, not event catering. Whether the organiser may bring their own caterer is not published (see the delivery check). The catering_policy field value in_house_available encodes catering-available-through-the-venue per the batch vocabulary; the precise published status is catering arranged on request.",
+      "captures": [
+        "captures/discovery/spaces-dublin-meeting-rooms.html"
+      ],
+      "question": null
+    }
+  },
+  "estimated_cost_usd": 235.894,
+  "cost_basis": "published_rate",
+  "cost_local_amount": 218.4,
+  "cost_local_currency": "EUR",
+  "hourly_rate_usd": null,
+  "estimated_hours": 8,
+  "rate_estimate_note": "RATE-DERIVED ESTIMATE (flagged): the profile centre (77 Sir John Rogerson's Quay, Spaces 4695) publishes 'Prices from€ 39 Per hour' for meeting rooms; a full-day 09:00-17:00 booking is 8 hours -> 8 x 39 = 312 (list); the published full-day discount 'Full day (09:00–17:00): 30% off' / 'If you're booking a full day, you'll automatically receive a 30% discount versus the hourly rate.' -> 312 x 0.7 = 218.40 EUR; USD at the ECB 2026-12-04 USD rate 1.0801 (captures/venues/_fx/ecb-eur-usd-daily.xml) -> 218.4 x 1.0801 = 235.894 USD. CAVEATS (all published): the rate is a 'from' rate — 'Prices shown are based on our lowest available rates for each product in the location or area shown.'; 'Pricing varies by location, room size, attendee numbers, and any extras like catering or hybrid tech.'; the actual room rate for a 50-125 event must be quoted. Context: the city-wide from-rate is '€ 25 per hour' ('With Spaces, you can reserve a meeting room in Dublin City from € 25 per hour.') — a full day at the city from-rate would be 25 x 8 = 200 list, x 0.7 = 140 EUR; recorded for context, NOT used as the estimate (the estimate uses the profile centre's published 39/hour).",
+  "hourly_rate_local": 39.0,
+  "rate_currency": "EUR",
+  "cost_rate_unit": "day",
+  "cost_evidence": {
+    "value": "Published 'from' rates (no quote for a specific room/day): city meeting-rooms page 'Prices from € 25 Per hour' (hero block; the JSON-LD sentence 'With Spaces, you can reserve a meeting room in Dublin City from € 25 per hour.') + 'Pricing varies by location, room size, attendee numbers, and any extras like catering or hybrid tech.' + automatic discounts 'Morning (09:00–13:00): 20% off', 'Afternoon (13:00–17:00): 20% off' and 'Full day (09:00–17:00): 30% off' + 'If you're booking a full day, you'll automatically receive a 30% discount versus the hourly rate.'; profile centre (4695) 'Prices from€ 39 Per hour'. Footnote: 'Prices shown are based on our lowest available rates for each product in the location or area shown. For monthly plans, daily prices are shown for comparison only. These plans are billed monthly and require a minimum commitment. Prices vary by services and contract term, are subject to availability and may change. Terms and conditions apply.' The rate-derived full-day estimate (218.40 EUR / 235.894 USD) is flagged in rate_estimate_note with cost_rate_unit 'day'.",
+    "terms_verbatim": [
+      "With Spaces, you can reserve a meeting room in Dublin City from € 25 per hour.",
+      "Pricing varies by location, room size, attendee numbers, and any extras like catering or hybrid tech.",
+      "Full day (09:00–17:00): 30% off",
+      "If you're booking a full day, you'll automatically receive a 30% discount versus the hourly rate.",
+      "Prices shown are based on our lowest available rates for each product in the location or area shown.",
+      "Prices from€ 39 Per hour"
+    ],
+    "capture": "captures/discovery/spaces-dublin-meeting-rooms.html; captures/venues/spaces-dublin/spaces-centre-4695-jina.txt",
+    "fx_capture": "captures/venues/_fx/ecb-eur-usd-daily.xml (ECB reference rates, Cube time 2026-12-04, USD rate 1.0801)"
+  },
+  "booking_url": "https://www.spacesworks.com/en-gb/meeting-rooms/meeting-rooms-booking-rd?paginationSize=100&searchRangeInMilesTo=5&locale=en-gb&countryCode=GB&location=Dublin, Ireland&countryName=United Kingdom&centreNumber=",
+  "booking_path": {
+    "official": {
+      "route": "Online booking flow + contact routes, all published on the operator's own pages. (1) 'Book online' on the city page links to the meeting-rooms booking app (the href as printed carries countryCode=GB / countryName=United Kingdom parameters; the 4695 centre page's 'Book online' href carries countryCode=US / countryName=United States / centreNumber=4695 — both as printed). The app is JavaScript-driven: the static/proxy render shows a 'Loading...' shell, and its Final URL carries default parameters 'date=2026-12-07&timeFrom=09:00&timeUntil=17:00&numberOfPeople=1&spaceType=meetingRoom' — live per-room availability and rates are visible only inside the app. (2) 'For multi-day events, contact us or book via the app and we’ll coordinate the details.' (3) 'Contact us' contact form (the page's contact links carry locationNumber=3435 for the city page). (4) Centre pages carry 'Book a tour' (contact-form#...book_a_tour=true). No phone booking route is published on the captured pages.",
+      "captures": [
+        "captures/discovery/spaces-dublin-meeting-rooms.html",
+        "captures/venues/spaces-dublin/spaces-centre-4695-jina.txt",
+        "captures/venues/spaces-dublin/spaces-booking-4695-jina.txt",
+        "captures/venues/spaces-dublin/spaces-meeting-rooms-jina.txt"
+      ],
+      "quotes": [
+        "Book online",
+        "For multi-day events, contact us or book via the app and we’ll coordinate the details.",
+        "Check live availability or connect with our local event space experts in Dublin City for tailored advice and venue tours."
+      ]
+    },
+    "agency": {
+      "route": "None — Spaces sells direct (operator site + booking app + contact form); no agency or marketplace listing was captured for this venue.",
+      "captures": []
+    }
+  },
+  "opening_hours": null,
+  "closing_time": null,
+  "max_booking_hours": null,
+  "event_window_status": "allows_to_5",
+  "event_window_evidence": {
+    "url": "https://www.spacesworks.com/en/ie/dublin/meeting-rooms",
+    "title": "Professional Meeting Rooms in Dublin | Spaces",
+    "accessed_on": "2026-12-05",
+    "claim": "The published full-day booking window is exactly 09:00-17:00: the pricing FAQ's automatic discounts are 'Morning (09:00–13:00): 20% off', 'Afternoon (13:00–17:00): 20% off' and 'Full day (09:00–17:00): 30% off', and the booking flow's default parameters carry timeFrom=09:00 and timeUntil=17:00. 'All rooms are available by the hour or the day.' Centre-specific reception/opening hours are NOT published on any captured page — the rate window is the published interval.",
+    "capture": "captures/discovery/spaces-dublin-meeting-rooms.html; captures/venues/spaces-dublin/spaces-booking-4695-jina.txt"
+  },
+  "event_window": {
+    "supports_09_17_day": "yes — the published full-day booking window is exactly 09:00-17:00 ('Full day (09:00–17:00): 30% off'; 'Morning (09:00–13:00): 20% off' and 'Afternoon (13:00–17:00): 20% off'; the booking flow's default parameters carry timeFrom=09:00 and timeUntil=17:00), which is the 09:00-17:00 day itself; 'All rooms are available by the hour or the day.' Centre-specific reception/opening hours are not published on any captured page (the rate window is the published interval) — confirm the centre's physical hours for a 50-125 day (event_window question).",
+    "note": "opening_hours/closing_time/max_booking_hours stay null because no centre opening/closing hours are published; the published 09:00-17:00 full-day rate window is recorded here as the published interval. Saturday availability is not addressed by the rate window (the discounts are defined by time-of-day, not day-of-week) — Saturday booking feasibility goes to the availability question.",
+    "capture": "captures/discovery/spaces-dublin-meeting-rooms.html; captures/venues/spaces-dublin/spaces-booking-4695-jina.txt"
+  },
+  "latitude": 53.3456226,
+  "longitude": -6.2333029,
+  "geo": {
+    "source_url": "https://nominatim.openstreetmap.org/search?q=Sir+John+Rogerson%27s+Quay%2C+Dublin+Docklands&format=json&limit=5&addressdetails=1",
+    "method": "Nominatim geocode (2026-12-05, descriptive User-Agent coe-events-venue-research/1.0). The operator publishes NO coordinates on any captured page. The street hit for Sir John Rogerson's Quay, Dublin Docklands (South Dock Ward 1986, Dublin, County Dublin, Leinster) carries Eircode D02 VK60 at 53.3456226, -6.2333029 — that Eircode matches the profile centre's published address Eircode (the centre page prints 77 Sir John Rogerson's Quay, Block C Grand Canal Docklands, Dublin, D02 VK60, IRL). The coordinate is for the profile centre (77 Sir John Rogerson's Quay), NOT the whole operator (20 Locations city-wide; six Dublin centre cards).",
+    "address_verified_from": "captures/venues/spaces-dublin/spaces-centre-4695-jina.txt ('77 Sir John Rogerson's Quay Block C Grand Canal Docklands, Dublin, Dublin, D02 VK60, IRL'); captures/discovery/spaces-dublin-meeting-rooms.html (centre card '77 Sir John Rogerson's Quay Block C Grand Canal Docklands, Dublin, Dublin, D02 VK60, IRL')",
+    "capture": "captures/venues/spaces-dublin/geo-sjr-quay-building.json",
+    "geo_tier": "street hit at the verified Eircode D02 VK60 (no building-level OSM hit for 77 Sir John Rogerson's Quay in the response; the operator publishes no coordinates)",
+    "failed_lookups": [
+      "The first query (77 Sir John Rogerson's Quay, Dublin) returned a single hit — Land Registry Ireland at 77, Sir John Rogerson's Quay, Dublin Docklands, South Dock Ward 1986, Dublin, County Dublin, Leinster, D02 F540 (53.3454758, -6.2334492; captures/venues/spaces-dublin/geo-77-sir-john-rogersons-quay.json): the building name and street number match the centre address but the Eircode (D02 F540) does NOT match the centre's published D02 VK60; recorded as an alternative hit, not used (it sits ~15 m from the Eircode-matching street hit).",
+      "No building-level OSM feature for 77 Sir John Rogerson's Quay appeared in any response; the coordinate rests on the street-level hit at the verified Eircode."
+    ]
+  },
+  "photos": {
+    "operator_gallery": {
+      "source": "Spaces' own centre page for the profile centre (spacesworks.com/en/ie/4695, 77 Sir John Rogerson's Quay) — operator CDN assets.iwgplc.com",
+      "count": 4,
+      "images": [
+        {
+          "url": "https://assets.iwgplc.com/image/upload/c_fill,f_auto,q_auto,w_768,h_257//CentreImagery/4695/4695_5.jpg",
+          "source_page": "captures/venues/spaces-dublin/spaces-centre-4695-jina.txt",
+          "alt": "77 Sir John Rogerson's Quay",
+          "alt_basis": "proxy-render alt text on the centre page hero image (names the centre, not the view)",
+          "view_kind": null,
+          "view_kind_basis": "alt names the centre but not interior/exterior; view not visually verified (no vision tooling in this lane)",
+          "verified": {
+            "status": 200,
+            "content_type": "image/jpeg",
+            "checked_on": "2026-12-05"
+          },
+          "rights": "Operator-published image on spacesworks.com (centre 4695 page, assets.iwgplc.com CDN); hotlinked from the operator page, not copied into the repository and no further licence claimed",
+          "rights_basis": "operator_page",
+          "withheld": false
+        },
+        {
+          "url": "https://assets.iwgplc.com/image/upload/c_fill,f_auto,q_auto,w_494,h_494//CentreImagery/4695/4695_2.jpg",
+          "source_page": "captures/venues/spaces-dublin/spaces-centre-4695-jina.txt",
+          "alt": "slide 1",
+          "alt_basis": "proxy-render alt text on the centre gallery slide (a generic slide-N carousel label)",
+          "view_kind": null,
+          "view_kind_basis": "alt 'slide 1' is a generic carousel label; view not visually verified",
+          "verified": {
+            "status": 200,
+            "content_type": "image/jpeg",
+            "checked_on": "2026-12-05"
+          },
+          "rights": "Operator-published image on spacesworks.com (centre 4695 page, assets.iwgplc.com CDN); hotlinked from the operator page, not copied into the repository and no further licence claimed",
+          "rights_basis": "operator_page",
+          "withheld": false
+        },
+        {
+          "url": "https://assets.iwgplc.com/image/upload/c_fill,f_auto,q_auto,w_494,h_494//CentreImagery/4695/4695_1.jpg",
+          "source_page": "captures/venues/spaces-dublin/spaces-centre-4695-jina.txt",
+          "alt": "slide 7",
+          "alt_basis": "proxy-render alt text on the centre gallery slide (a generic slide-N carousel label)",
+          "view_kind": null,
+          "view_kind_basis": "alt 'slide 7' is a generic carousel label; view not visually verified",
+          "verified": {
+            "status": 200,
+            "content_type": "image/jpeg",
+            "checked_on": "2026-12-05"
+          },
+          "rights": "Operator-published image on spacesworks.com (centre 4695 page, assets.iwgplc.com CDN); hotlinked from the operator page, not copied into the repository and no further licence claimed",
+          "rights_basis": "operator_page",
+          "withheld": false
+        },
+        {
+          "url": "https://assets.iwgplc.com/image/upload/c_fill,f_auto,q_auto,w_322,h_241//v1754989564/WebsiteImagery/Gallery/MR_4.jpg",
+          "source_page": "captures/venues/spaces-dublin/spaces-centre-4695-jina.txt",
+          "alt": "Spaces Meeting Rooms",
+          "alt_basis": "proxy-render alt text on the 'Meeting rooms' product image (names the product, not a specific room)",
+          "view_kind": null,
+          "view_kind_basis": "alt 'Spaces Meeting Rooms' names the product category; it is a generic marketing meeting-room image, not necessarily this centre's room; view not visually verified",
+          "verified": {
+            "status": 200,
+            "content_type": "image/jpeg",
+            "checked_on": "2026-12-05"
+          },
+          "rights": "Operator-published image on spacesworks.com (centre 4695 page, assets.iwgplc.com CDN); hotlinked from the operator page, not copied into the repository and no further licence claimed",
+          "rights_basis": "operator_page",
+          "withheld": false
+        }
+      ],
+      "rights": "Operator-published images on spacesworks.com (assets.iwgplc.com CDN); hotlinked, not copied into the repository and no further licence claimed",
+      "rights_basis": "operator_page (per image above)",
+      "note": "Operator gallery first: the profile centre's own page (4695) carries the hero (4695_5, alt '77 Sir John Rogerson's Quay') and an 11-slide gallery; the four recorded images are the hero, two 4695_* gallery slides (4695_2, 4695_1) and the 'Meeting rooms' product image (MR_4, alt 'Spaces Meeting Rooms'). The gallery's remaining slides include 'Fallbacks' images of OTHER cities' Spaces locations (theme/template fallback assets — e.g. London Monument, Toronto Gladstone, Regus Israel) which are NOT photos of this centre and are not recorded. The discovery capture (captures/discovery/spaces-dublin-meeting-rooms.html) carries the same hero asset at a smaller rendition (w_321,h_180 — also verified HTTP 200 image/jpeg on 2026-12-05). Every recorded URL was live-verified HTTP 200 on 2026-12-05. No image is withheld. Image content not visually verified (no vision tooling in this lane).",
+      "captures": [
+        "captures/venues/spaces-dublin/spaces-centre-4695-jina.txt",
+        "captures/discovery/spaces-dublin-meeting-rooms.html"
+      ]
+    },
+    "wikimedia": "Not used — the operator's centre page depicts the venue; the rule admits Wikimedia only where it depicts a room the operator gallery does not cover.",
+    "withheld": []
+  },
+  "food_drink_checks": {
+    "venue_catering": {
+      "status": "catering_arranged_on_request_published",
+      "evidence": "'It also gives time to arrange catering, refreshments, or tech exactly as you need.' + 'Expect advanced AV for hybrid attendees, a front-of-house team to welcome guests, and refreshments or full catering on request.' + 'On the day, we can assist with setup, AV procurement, delegate welcome, and catering.' Self-serve context: 'Kitchens with tea and coffee' + 'On-site café or restaurant' (Selected centers may also offer).",
+      "question": "For a 50-125 event, which catering routes and suppliers are available at the Docklands/Grand Canal centre(s), what do they cost, and can the organiser bring their own caterer instead?",
+      "captures": [
+        "captures/discovery/spaces-dublin-meeting-rooms.html"
+      ],
+      "quotes": [
+        "It also gives time to arrange catering, refreshments, or tech exactly as you need.",
+        "refreshments or full catering on request",
+        "On the day, we can assist with setup, AV procurement, delegate welcome, and catering.",
+        "Kitchens with tea and coffee"
+      ]
+    },
+    "delivery_allowed": {
+      "status": "unknown",
+      "note": "No captured page states an event delivery or external-caterer rule. The closest copy is generic office-lifestyle text inside a location description ('Feeling hungry? Why not order in for your team or take guests out to lunch at the many cuisine options within walking distance of your office space?') — individuals ordering lunch at an office, NOT an event catering/delivery policy.",
+      "question": "Are self-arranged external caterers/deliveries permitted for a 50-125 event, and under what approval and access rules?",
+      "captures": [
+        "captures/discovery/spaces-dublin-meeting-rooms.html"
+      ],
+      "quotes": [
+        "Feeling hungry? Why not order in for your team or take guests out to lunch at the many cuisine options within walking distance of your office space?"
+      ]
+    },
+    "alcohol_allowed": {
+      "status": "unknown_event_licence_question",
+      "note": "No captured page states an event alcohol position: zero matches for alcohol/licence/wine across the city page and the four captured centre pages. Spaces is a serviced coworking operator inside third-party buildings; alcohol service at a private event is an event-licence question (centre licence, who may serve, permitted hours, corkage), never assumed.",
+      "question": "What is the event alcohol position for a private full-venue hire at the Docklands/Grand Canal centre(s) (licence, who may serve, permitted hours, corkage)?",
+      "captures": []
+    }
+  },
+  "transit": [
+    {
+      "station": "Grand Canal Dock (DART + commuter rail)",
+      "lines": "DART; commuter rail",
+      "note": "'Seamlessly connected to the rest of Dublin, this location offers unmatched convenience. Grand Canal Dock station is just a short distance away, providing access to DART and commuter rail services.' — the page's own wording ('just a short distance away'); no walk time is published.",
+      "question": null,
+      "source": "https://www.spacesworks.com/en/ie/4695",
+      "captures": [
+        "captures/venues/spaces-dublin/spaces-centre-4695-jina.txt"
+      ]
+    },
+    {
+      "station": "Mayor Square - NCI (Luas Red Line)",
+      "lines": "Red Line",
+      "note": "'For tram users, the Luas Red Line stops at Mayor Square - NCI, keeping the Docklands well within reach.' — the page's own wording; no walk time is published.",
+      "question": null,
+      "source": "https://www.spacesworks.com/en/ie/4695",
+      "captures": [
+        "captures/venues/spaces-dublin/spaces-centre-4695-jina.txt"
+      ]
+    },
+    {
+      "station": "Parking (not transit)",
+      "lines": null,
+      "note": "The FAQ amenities list puts 'On-site parking' under 'Selected centers may also offer' (centre-dependent, not confirmed for the profile centre); the city page's 'On-site Parking' amenity description reads 'On‑site or in‑building parking for members and guests.' No attendee-parking confirmation for the Docklands centre is published.",
+      "question": "Is on-site or nearby attendee parking available at the Docklands/Grand Canal centre for a 50-125 day?",
+      "source": "https://www.spacesworks.com/en/ie/dublin/meeting-rooms",
+      "captures": [
+        "captures/discovery/spaces-dublin-meeting-rooms.html"
+      ]
+    }
+  ],
+  "source_url": "https://www.spacesworks.com/en/ie/dublin/meeting-rooms",
+  "source_title": "Professional Meeting Rooms in Dublin | Spaces",
+  "accessed_on": "2026-12-05",
+  "candidate_source": {
+    "name": "Spaces Dublin",
+    "source_url": "https://www.spacesworks.com/en/ie/dublin/meeting-rooms",
+    "accessed_on": "2026-12-05",
+    "capture": "captures/discovery/spaces-dublin-meeting-rooms.html",
+    "capacity_published": null,
+    "fit_reason": "International coworking chain with Dublin meeting-room inventory in the Docklands and Grand Canal Square (Silicon Docks), offering everything from small boardrooms to large conference venues; no capacities are published on the captured page."
+  },
+  "sources": [
+    {
+      "url": "https://www.spacesworks.com/en/ie/dublin/meeting-rooms",
+      "title": "Professional Meeting Rooms in Dublin | Spaces",
+      "http_code": 200,
+      "accessed_on": "2026-12-05",
+      "capture": "captures/discovery/spaces-dublin-meeting-rooms.html (discovery capture, 2026-12-05 16:43 UTC, 1,823,028 bytes, HTTP 200 per the discovery _fetch.log; the 2026-12-05 direct re-fetch was intercepted by an Incapsula bot challenge — see access_issues — and the r.jina.ai proxy re-check captures/venues/spaces-dublin/spaces-meeting-rooms-jina.txt corroborates every city-level fact quoted here)",
+      "role": "candidate source: meeting-room rental hero 'Prices from € 25 Per hour' + '20 Locations'; 'Our stylish spaces in key commercial hubs like Dublin Docklands and Grand Canal Square offer everything from small boardrooms to large conference venues.'; the marketing block marks 'strategically located' with an undefined asterisk and places the rooms in 'most prominent commercial areas, ensuring easy access and convenience'; area blurbs for Dublin Docklands, Grand Canal Square and Grafton Street; equipment ('Projectors and screens for presentations', 'business-grade video conferencing as standard', 'Large-format screens & projectors' on request); booking FAQs (hour-or-day, 30% full-day discount, one hour to a full week, 24-hour set-up notice, 'arrange catering, refreshments, or tech'); pricing FAQ ('from € 25 per hour', 'Morning (09:00–13:00): 20% off', 'Afternoon (13:00–17:00): 20% off', 'Full day (09:00–17:00): 30% off'); large-event FAQ ('We support conferences and events across our network daily.' + 'On the day, we can assist with setup, AV procurement, delegate welcome, and catering.'); room types ('Event spaces — lounges and larger venues for talks, town halls, and launches', 'Room capacities range from intimate (2–5 people) to large (20+)'); amenities ('Kitchens with tea and coffee', 'On-site café or restaurant' selected centres); six Dublin centre cards with addresses; 'Copyright © 2026 Spaces group company. All rights reserved.'; 'Prices shown are based on our lowest available rates for each product in the location or area shown.' footnote; Blackrock location description carrying the only WiFi sentence"
+    },
+    {
+      "url": "https://www.spacesworks.com/en/ie/4695",
+      "title": "Coworking, Offices, and Meeting Rooms at 77 Sir John Rogerson's Quay (D02 VK60)",
+      "http_code": 200,
+      "accessed_on": "2026-12-05",
+      "capture": "captures/venues/spaces-dublin/spaces-centre-4695-jina.txt (r.jina.ai proxy render; the direct fetch spaces-centre-4695.html returned the 212-byte Incapsula challenge shell)",
+      "role": "profile centre (the 'Dublin Docklands'/'Grand Canal Dock' centre matching the candidate location): 'Enjoy proximity to the Bord Gáis Energy Theatre and the CHQ Building, enhancing your business image and productivity.'; 'Prices from€ 39 Per hour' for meeting rooms; address 77 Sir John Rogerson's Quay, Block C Grand Canal Docklands, Dublin, D02 VK60, IRL; the centre 'places your business at the epicenter of innovation and opportunity' in Dublin's Silicon Docks; transit 'Grand Canal Dock station is just a short distance away, providing access to DART and commuter rail services.' + 'For tram users, the Luas Red Line stops at Mayor Square - NCI, keeping the Docklands well within reach.'; centre gallery images (4695_5 hero, 4695_* slides, MR_4 product image)"
+    },
+    {
+      "url": "https://www.spacesworks.com/en/ie/11530",
+      "title": "Office Space, Coworking & Meeting Rooms at Five Lamps Place (D01 A7V2)",
+      "http_code": 200,
+      "accessed_on": "2026-12-05",
+      "capture": "captures/venues/spaces-dublin/spaces-centre-11530-jina.txt (proxy render; direct fetch returned the Incapsula shell)",
+      "role": "second Dublin centre card (Five Lamps Place, 77-80 Amiens Street, D01 A7V2) — recorded for the centre inventory; no profile-relevant facts beyond the address"
+    },
+    {
+      "url": "https://www.spacesworks.com/en/ie/126",
+      "title": "Coworking, Offices, and Meeting Rooms at Harcourt Centre (D02 HW77)",
+      "http_code": 200,
+      "accessed_on": "2026-12-05",
+      "capture": "captures/venues/spaces-dublin/spaces-centre-126-jina.txt (proxy render; direct fetch returned the Incapsula shell)",
+      "role": "third Dublin centre card (Harcourt Centre, 'Regus House, Harcourt Centre, Block 4 Harcourt Road', D02 HW77) — recorded for the centre inventory; the 'Regus House' name is the published Regus/IWG group context"
+    },
+    {
+      "url": "https://www.spacesworks.com/en/ie/3435",
+      "title": "Coworking, Offices, and Meeting Rooms at Ormond House (D07 EE37)",
+      "http_code": 200,
+      "accessed_on": "2026-12-05",
+      "capture": "captures/venues/spaces-dublin/spaces-centre-3435-jina.txt (proxy render; direct fetch returned the Incapsula shell)",
+      "role": "fourth Dublin centre card (Ormond House, 'Ormond Building 31-36 Ormond Quay Upper', D07 EE37) — recorded for the centre inventory; Ormond House is also the locationNumber the city page's contact links carry"
+    },
+    {
+      "url": "https://www.spacesworks.com/en-gb/meeting-rooms/meeting-rooms-booking-rd?paginationSize=100&searchRangeInMilesTo=5&locale=en-gb&countryCode=US&location=77%20Sir%20John%20Rogerson%27s%20Quay&countryName=United%20States&centreNumber=4695",
+      "title": "On Demand Workspace (booking app — 'Loading...' shell)",
+      "http_code": 200,
+      "accessed_on": "2026-12-05",
+      "capture": "captures/venues/spaces-dublin/spaces-booking-4695-jina.txt (proxy render of the 'Book online' flow)",
+      "role": "booking flow: JS app rendering a 'Loading...' shell in static capture; Final URL carries default parameters 'date=2026-12-07&timeFrom=09:00&timeUntil=17:00&numberOfPeople=1&spaceType=meetingRoom' — the 09:00/17:00 defaults evidence the published full-day window; live per-room availability and rates visible only inside the app"
+    },
+    {
+      "url": "https://nominatim.openstreetmap.org/search?q=Sir+John+Rogerson%27s+Quay%2C+Dublin+Docklands&format=json&limit=5&addressdetails=1",
+      "title": "Nominatim geocode response (JSON)",
+      "http_code": 200,
+      "accessed_on": "2026-12-05",
+      "capture": "captures/venues/spaces-dublin/geo-sjr-quay-building.json",
+      "role": "coordinate capture: street hit for Sir John Rogerson's Quay, Dublin Docklands (South Dock Ward 1986, Dublin, County Dublin, Leinster) carrying Eircode D02 VK60 at 53.3456226, -6.2333029 — the Eircode matches the centre's published D02 VK60"
+    },
+    {
+      "url": "https://nominatim.openstreetmap.org/search?q=77+Sir+John+Rogerson%27s+Quay%2C+Dublin&format=json&limit=5&addressdetails=1",
+      "title": "Nominatim geocode response (JSON) — alternative hit",
+      "http_code": 200,
+      "accessed_on": "2026-12-05",
+      "capture": "captures/venues/spaces-dublin/geo-77-sir-john-rogersons-quay.json",
+      "role": "recorded alternative: a Land Registry Ireland hit at 77, Sir John Rogerson's Quay, Dublin Docklands (D02 F540) at 53.3454758, -6.2334492 — building name/street number match but the Eircode does not match the centre's published D02 VK60; not used"
+    },
+    {
+      "url": "https://www.ecb.europa.eu/stats/eurofxref/eurofxref-daily.xml",
+      "title": "ECB euro reference exchange rates (daily)",
+      "http_code": 200,
+      "accessed_on": "2026-12-05",
+      "capture": "captures/venues/_fx/ecb-eur-usd-daily.xml (shared FX capture, Cube time 2026-12-04)",
+      "role": "EUR->USD conversion for the rate-derived estimate: USD rate 1.0801"
+    }
+  ],
+  "needs_human_verify": true,
+  "verification_questions": [
+    "Request a written 2027 quote for a 50-125 person full day (09:00-17:00) at the Docklands/Grand Canal centre(s): the published rates are 'from' rates ('Prices shown are based on our lowest available rates for each product in the location or area shown.'; 'Pricing varies by location, room size, attendee numbers, and any extras like catering or hybrid tech.') — confirm the actual room rate, what it covers, and that the 'Full day (09:00–17:00): 30% off' discount applies.",
+    "Which centre and room/event space hosts 50-125 attendees? The published headcount range tops out at 'Room capacities range from intimate (2–5 people) to large (20+).' for meeting rooms and the 'Event spaces' category ('lounges and larger venues for talks, town halls, and launches') publishes no figures — confirm the centre(s) and room(s) with a 50-125 capacity (the booking app's live capacities are visible only inside the app).",
+    "Confirm the centre's physical opening/closing hours for a 09:00-17:00 day: the published full-day rate window is exactly 09:00-17:00, but no centre reception/opening hours are published on any captured page.",
+    "Catering and alcohol: 'refreshments or full catering on request' — confirm the catering routes, suppliers and costs; alcohol: no captured page states an event alcohol position — a licence question (centre licence, who may serve, permitted hours, corkage), never assumed.",
+    "Confirm guest-accessible WiFi for 50-125 attendees at the Docklands/Grand Canal centre(s): the only WiFi statement on the captured pages ('business grade WiFi throughout the building') sits inside the Blackrock location description, a different centre.",
+    "Confirm recording/streaming permissions for a private hire ('business-grade video conferencing as standard' and 'Hybrid meeting tools and premium AV' on request are published, but no recording policy).",
+    "Confirm the booking terms for a full-venue 50-125 booking: the booking flow is an online app (static render 'Loading...'), and the site's legal framing states 'Spaces contracts are not rental agreements, leases or tenancies...' — what agreement, deposit, insurance and cancellation terms apply?",
+    "Confirm transit and parking for attendees: Grand Canal Dock station and Mayor Square - NCI (Luas Red Line) are published for the 77 Sir John Rogerson's Quay centre ('just a short distance away' — no walk time); 'On-site parking' is listed only under 'Selected centers may also offer' — confirm the walk time and attendee parking."
+  ],
+  "verification_question_kinds": [
+    "cost_unknown",
+    "room_assignment",
+    "event_window",
+    "booking_terms",
+    "wifi",
+    "booking_terms",
+    "booking_terms",
+    "availability"
+  ],
+  "access_issues": [
+    "Direct HTTP fetches of spacesworks.com are intercepted by an Incapsula bot challenge on 2026-12-05: the coe-events UA returned HTTP 200 with a 212-byte JS challenge shell (kept: spaces-dublin-meeting-rooms-refetch.html, spaces-centre-4695.html, spaces-centre-11530.html, spaces-centre-126.html, spaces-centre-3435.html), and browser UAs (Firefox/Chrome) returned 1,158/1,159-byte challenge shells. Evidence carried instead: the same-day discovery capture (captures/discovery/spaces-dublin-meeting-rooms.html, 2026-12-05 16:43 UTC, 1,823,028 bytes, HTTP 200 per the discovery _fetch.log) plus r.jina.ai proxy re-checks kept in this capture directory (meeting-rooms page, four centre pages, booking flow). The proxy re-checks are third-party-rendered text of the operator's pages, labelled as such in every citation.",
+    "The booking flow is a JavaScript app: the static/proxy render shows a 'Loading...' shell; the booking URL's Final URL carries default parameters (date=2026-12-07, timeFrom=09:00, timeUntil=17:00, numberOfPeople=1, spaceType=meetingRoom); live per-room availability and rates are visible only inside the app.",
+    "The city meeting-rooms page embeds location descriptions for centres beyond the six Dublin centre cards (e.g. Blackrock, Donnybrook House, Rathmines copy); the 'business grade WiFi' and 'order in' sentences sit inside those location descriptions and are attributed accordingly (Blackrock; the Rathmines block), NOT to the Docklands/Grand Canal centres.",
+    "The discovery capture's 'Book online' href carries countryCode=GB / countryName=United Kingdom parameters (as printed); the 4695 centre page's 'Book online' href carries countryCode=US / countryName=United States / centreNumber=4695 (as printed). Both quoted as printed.",
+    "Centre-page mapping verified from the proxy titles: 4695 = 77 Sir John Rogerson's Quay (D02 VK60); 11530 = Five Lamps Place (D01 A7V2); 126 = Harcourt Centre (D02 HW77); 3435 = Ormond House (D07 EE37).",
+    "The 4695 centre gallery carries 'Fallbacks' images of other cities' Spaces locations (theme/template fallback assets); not recorded as centre photos.",
+    "The marketing block carries an undefined asterisk (after 'strategically located' and after 'come equipped with') — the footnote is not defined on the captured page; recorded as printed."
+  ],
+  "notes": [
+    "HARDENED-RULE NOTE: the candidate's capacity_published=null and its fit_reason clause that no capacities are published on the captured page are corrected by this deep-dive — the cited capture DOES carry capacity statements: 'Room capacities range from intimate (2–5 people) to large (20+).' (FAQ) and the marketing line naming a 'small meeting room for four people' and a 'large conference room for ten' ('our spaces are designed to accommodate various capacities and purposes.') (marketing). Both are recorded verbatim in capacity_public_stated. None is an in-band (50-125) figure — the published range tops out at '20+' — so capacity_comfortable stays null with a room_assignment question; nothing is left null against a capture that states numbers.",
+    "Cost derivation (re-derivable from the captures): profile centre 4695 'Prices from€ 39 Per hour'; full day 09:00-17:00 = 8 hours -> 8 x 39 = 312 (list); published 'Full day (09:00–17:00): 30% off' / 'you'll automatically receive a 30% discount versus the hourly rate.' -> 312 x 0.7 = 218.40 EUR; USD at ECB 2026-12-04 rate 1.0801 -> 218.4 x 1.0801 = 235.894. Caveats published: 'from' rates are 'our lowest available rates for each product in the location or area shown'; 'Pricing varies by location, room size, attendee numbers, and any extras like catering or hybrid tech.' City-wide from-rate context: 'from € 25 per hour' -> full day 25 x 8 = 200 list, x 0.7 = 140 EUR (context only, not the estimate).",
+    "The record's coordinates are for the profile centre (77 Sir John Rogerson's Quay — the 'Dublin Docklands'/'Grand Canal Dock' centre matching the candidate's location, 'Located in the heart of Dublin's Silicon Docks'), not the whole operator (20 Locations city-wide; six Dublin centre cards with addresses recorded in address_note).",
+    "The WiFi sentence ('business grade WiFi throughout the building') sits inside the Blackrock location description ('a village in the Republic of Ireland and a suburb of Dublin' and '9 km from Dublin city centre'), not the Docklands/Grand Canal centres — wifi_status stays unknown for the profile venue with the sentence recorded verbatim and attributed.",
+    "The candidate's fit_reason (reproduced verbatim in candidate_source) is confirmed by the captures: 'Our stylish spaces in key commercial hubs like Dublin Docklands and Grand Canal Square offer everything from small boardrooms to large conference venues.' + the page names 'conference room in the Dublin Docklands', 'boardroom in Grand Canal Square' and 'meeting space near Grafton Street' ('we have you covered').",
+    "No git commands run; candidates.json and all other read-only files untouched; no other batch's capture directories touched. Helper scripts live in worker scratch (~/repo_dev/local/hermes-scratch/jnr-research/venue-b6/), not the research tree.",
+    "Quote convention: quotes are rendered sentences as printed on the pages; apostrophes/quotes are normalised for the presence audit (the capture bytes keep the original typographic characters, e.g. curly apostrophes and en dashes). Every quoted string was verified present in the cited capture on 2026-12-05."
+  ]
+}

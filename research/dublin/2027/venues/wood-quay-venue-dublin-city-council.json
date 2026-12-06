@@ -1,0 +1,491 @@
+{
+  "record": "run-a-venue-deep-dive/1",
+  "city": "dublin-ie",
+  "task": "t_930e2143",
+  "generated_at": "2026-12-05",
+  "generated_by": "jnr-research",
+  "slug_rule_note": "slug = venue name lowercased, non-alphanumerics to hyphens (card rule), applied with the batch-1 interpretation (hyphen runs collapsed, no words dropped): Wood Quay Venue (Dublin City Council) -> wood-quay-venue-dublin-city-council (the same interpretation produced irish-film-institute-ifi from Irish Film Institute (IFI)).",
+  "event_context": "Decentralized AI Day profile (from candidates.json event_context): 50-125 attendees (50 preferred), Saturday preferred, 09:00-17:00 preferred / 09:00-18:00 acceptable (8-9h event duration), soft USD 5,000 budget, whole-2027 planning window, EUR local currency. No scoring in this lane.",
+  "slug": "wood-quay-venue-dublin-city-council",
+  "name": "Wood Quay Venue (Dublin City Council)",
+  "city_slug": "dublin-ie",
+  "category": "historic_venue",
+  "venue_status": "open",
+  "venue_status_note": "Active DCC venue page: re-fetched HTTP 200 on 2026-12-05 (179,712 bytes; differs from the discovery capture only in dynamic tokens — theme_token, map id, views_dom_id and the Cloudflare email-protection hash — content identical); the page footer carries '© 2026 Dublin City Council' and og:updated_time 'Wed, 03/09/2025 - 15:13'. The dedicated site listed in the Dublin Convention Bureau directory (www.woodquayvenue.ie) does not resolve: both http and https attempts failed with 'Could not resolve host' (curl code 000) on 2026-12-05; the DCC page remains the live operator surface. The Cvent listing's embedded profile carries '\"offeringStatus\":\"DENIED\"' (a Cvent-internal sales status, not a venue closure). No closure signal on any captured page.",
+  "address": "Wood Quay Venue, Dublin City Council, Civic Offices, Wood Quay, Dublin 8, Co. Dublin, Ireland",
+  "address_note": "The venue page Address block prints the lines 'Wood Quay Venue' / 'Dublin City Council' / 'Civic Offices' / 'Wood Quay' / 'Dublin 8' / 'Co. Dublin' / 'Ireland'. The DCC footer prints 'Civic Offices' / 'Wood Quay' / 'Dublin 8' / 'D08 RF3F' / 'Ireland' with 'Telephone Number 01 222 2222'. The DCB directory prints 'Dublin City Council, Civic Offices, Wood Quay, Dublin 8'. The DCC councilmeetings location page for the headquarters prints 'Dublin City Council HQ, Wood Quay, Dublin 2, Civic Offices' in its title — a Dublin 2 vs Dublin 8 postcode-district disagreement between two DCC-owned pages; both are recorded as printed and the venue page's 'Dublin 8' is carried here. Nominatim's 'Wood Quay Venue' hit returns 'Wood Quay, Wood Quay A ED, Dublin, County Dublin, Leinster, D08 RF3F' — the Eircode (D08 RF3F) matches the DCC footer. No street number is published on any captured page.",
+  "address_verified_from": [
+    "captures/venues/wood-quay-venue-dublin-city-council/wood-quay-refetch.html ('Wood Quay Venue Dublin City Council Civic Offices Wood Quay Dublin 8 Co. Dublin Ireland' + footer 'Civic Offices Wood Quay Dublin 8 D08 RF3F Ireland')",
+    "captures/venues/wood-quay-venue-dublin-city-council/wqv-dcb-directory.html ('Dublin City Council, Civic Offices, Wood Quay, Dublin 8')",
+    "captures/venues/wood-quay-venue-dublin-city-council/geo-wood-quay-venue.json (Nominatim hit at Wood Quay, D08 RF3F)"
+  ],
+  "capacity_comfortable": 120,
+  "capacity_basis": "seated",
+  "capacity_note": "capacity_comfortable 120 / seated records the two published seated figures that agree: the Cvent listing's 'Seating capacity 120' (with 'Standing capacity 200' and the prose 'a capacity for up to 200 people and 120 seated') and the DCB directory's Meeting Space table 'Theatre' cell 120 — the in-band figure for a 50-125 event. The operator page (dublincity.ie) publishes NO capacity figures at all (services and facilities lists only), so both seated figures are listing claims (Cvent = platform listing; DCB directory = destination body), not DCC figures. HARDENED-RULE NOTE: the candidate's capacity_published was null because the discovery captures carried no numbers; the deep-dive captures do (Cvent listing + DCB directory + the 2023 DCB partner snapshot), and all of their figures are recorded in capacity_public_stated — nothing is left null against a capture that states numbers. CONFLICTS FLAGGED (each recorded as printed): (1) Cocktail capacity — the DCB directory table prints '-' for Cocktail while the 2023 DCB partner snapshot prints 'Cocktail' 180 and the Cvent meeting-space data prints COCKTAIL_ROUNDS 200; (2) the Cvent 'Largest room 1 sq. ft.' rendering is a platform placeholder (the embedded JSON shows totalSpace imperialValue 1 with measurementUnit 'Sq. Ft.'), not a measured floor area — the DCB directory's '400sqm' floor space is the only real area figure; (3) hire-day wording — the DCC page meta description says 'daytime, evening and Saturday events' while the DCB directory says 'daytime, evening events' (no Saturday).",
+  "capacity_public_stated": [
+    {
+      "space": "City Wall Space (Cvent listing)",
+      "capacity": "'It is a state-of-the-art meeting and conference facility with a capacity for up to 200 people and 120 seated.' + Venue Details 'Standing capacity 200' / 'Seating capacity 120' / 'Meeting rooms 1'; embedded meeting-room data: City Wall Space maxCapacity 200, BANQUET_ROUNDS 120, COCKTAIL_ROUNDS 200",
+      "capture": "captures/venues/wood-quay-venue-dublin-city-council/wqv-cvent.html",
+      "locator": "Cvent venue profile 'About us' paragraph + 'Venue Details' block + embedded meetingRooms JSON"
+    },
+    {
+      "space": "City Wall Space (DCB directory, live)",
+      "capacity": "Meeting Space table row 'City Wall Space': '20 x 20m' length x width, '10m' ceiling height, '400sqm' floor space; 'U Shape' 40 / 'Theatre' 120 / 'Classroom' 64 / 'Boardroom' 40 / 'Banquet' '-' / 'Reception' '-' / 'Cocktail' '-' / 'Cabaret' '-' (table cells as printed)",
+      "capture": "captures/venues/wood-quay-venue-dublin-city-council/wqv-dcb-directory.html",
+      "locator": "DCB Dublin Directory page 58, 'Meeting Space' table"
+    },
+    {
+      "space": "City Wall Space (DCB partner snapshot, 2023-09-30)",
+      "capacity": "'City Wall Space (400m 2 )' with 'Layout | Capacity |' rows: 'Theatre' 120 / 'U Shape' 40 / 'Cocktail' 180 / 'Boardroom' 40 / 'Classroom' 64 (as printed); facility tags 'AV Equipment' and 'Team Building External Space'; 'Distance from Dublin City Centre : 0km' / 'Distance from Dublin Airport : 10.5km'",
+      "capture": "captures/venues/wood-quay-venue-dublin-city-council/wqv-dcb-partner-wayback.html",
+      "locator": "Wayback snapshot of the (now 404) DCB partner page city-wall-space-wood-quay-venue, capacity table + facility tags"
+    },
+    {
+      "space": "Operator page (dublincity.ie)",
+      "capacity": "No capacity figures published on the venue page — the 'Services' list ('Exhibitions', 'Lectures', 'Security', 'Support Staff', 'Workshops') and 'Facilities' list ('Flexible Layouts', 'Flipchart', 'Microphones', 'MS Office', 'Projector', 'Wheelchair Accessible', 'Wi-Fi') carry no numbers",
+      "capture": "captures/venues/wood-quay-venue-dublin-city-council/wood-quay-refetch.html",
+      "locator": "venue page Services + Facilities blocks"
+    }
+  ],
+  "screen_status": "confirmed",
+  "wifi_status": "confirmed",
+  "catering_policy": "unknown",
+  "recording_suitability": "unknown",
+  "technical_facts": {
+    "screen": {
+      "status": "confirmed",
+      "evidence": "Operator venue page Facilities list: 'Projector'.",
+      "note": "The facilities list prints 'Projector'; no separate 'screen' wording and no per-room AV detail (sizes, resolutions, mic counts) is published. The 2023 DCB partner snapshot also carries an 'AV Equipment' facility tag (platform listing, historical).",
+      "captures": [
+        "captures/venues/wood-quay-venue-dublin-city-council/wood-quay-refetch.html",
+        "captures/venues/wood-quay-venue-dublin-city-council/wqv-dcb-partner-wayback.html"
+      ],
+      "question": null
+    },
+    "wifi": {
+      "status": "confirmed",
+      "evidence": "Operator venue page Facilities list: 'Wi-Fi'.",
+      "note": "The facilities list prints 'Wi-Fi'; no guest bandwidth, network name or access detail is published. The Cvent FAQ 'Is high-speed internet available in all meeting rooms?' answers 'No Information Available' (platform silence, not a venue statement).",
+      "captures": [
+        "captures/venues/wood-quay-venue-dublin-city-council/wood-quay-refetch.html",
+        "captures/venues/wood-quay-venue-dublin-city-council/wqv-cvent.html"
+      ],
+      "question": "Confirm guest-accessible Wi-Fi for 50-125 attendees (the operator page publishes 'Wi-Fi' in its facilities list but no guest-access detail)."
+    },
+    "recording": {
+      "status": "unknown",
+      "evidence": "No recording/streaming policy appears on any captured page (operator page, DCC landing page, DCB directory, Cvent listing).",
+      "note": "Recorded as unknown against genuinely silent sources; the venue hosts DCC council meetings ('The Liffey Room, Wood Quay Venue, Civic Offices' — councilmeetings.dublincity.ie title), which hints at recorded public meetings but no event recording policy is published.",
+      "captures": [],
+      "question": "May a private hire event record/stream sessions, and what AV support does the venue provide for that?"
+    },
+    "catering": {
+      "status": "unknown",
+      "evidence": "No catering statement appears on any captured page: the operator page's Services/Facilities lists do not mention catering, and the Cvent FAQ 'Do these venues allow outside catering?' answers 'No Information Available' (platform silence, not a venue statement).",
+      "note": "Recorded as unknown against genuinely silent sources.",
+      "captures": [
+        "captures/venues/wood-quay-venue-dublin-city-council/wood-quay-refetch.html",
+        "captures/venues/wood-quay-venue-dublin-city-council/wqv-cvent.html"
+      ],
+      "question": "Is catering available for a 50-125 event (venue-arranged, approved suppliers, or organiser-arranged), and at what cost?"
+    }
+  },
+  "estimated_cost_usd": null,
+  "cost_basis": "unknown",
+  "cost_local_amount": null,
+  "cost_local_currency": null,
+  "hourly_rate_usd": null,
+  "estimated_hours": null,
+  "rate_estimate_note": null,
+  "hourly_rate_local": null,
+  "rate_currency": null,
+  "cost_rate_unit": "unknown",
+  "cost_evidence": {
+    "value": "No venue-hire rate is published on any captured page (operator venue page, DCC hire landing page, DCC business-events hub, DCB directory, or the Cvent listing — the Cvent 'Request quote' route is the platform's, and the listing carries no rate card). The hire route is contact-based: the venue page's Contact Details block carries the venue mailbox (Cloudflare-obfuscated on the page; it decodes to woodquayvenue@dublincity.ie, the same address the DCB directory prints in plain text) and the DCC footer carries 'Telephone Number 01 222 2222'; the DCB directory prints '+353 1 222 2857' with contacts 'Ailish McCarthy/Mark McLoughlin'. Recorded cost: null with a confirm-cost question (cost_basis unknown).",
+    "terms_verbatim": [
+      "Wood Quay Venue is available to hire for daytime, evening and Saturday events.",
+      "woodquayvenue@dublincity.ie",
+      "+353 1 222 2857",
+      "01 222 2222",
+      "Dublin City Council has rooms and venues available for the likes of conferences, workshops and weddings."
+    ],
+    "capture": "captures/venues/wood-quay-venue-dublin-city-council/wood-quay-refetch.html; captures/venues/wood-quay-venue-dublin-city-council/wqv-dcb-directory.html; captures/venues/wood-quay-venue-dublin-city-council/dcc-hire-venue-or-park-refetch.html",
+    "fx_capture": "not used — no published rate to convert"
+  },
+  "booking_url": null,
+  "booking_path": {
+    "official": {
+      "route": "DCC direct, contact-based. The venue page's Contact Details block carries the venue mailbox (obfuscated on the page as '[email protected]'; the Cloudflare data-cfemail hash decodes to woodquayvenue@dublincity.ie — the same address the DCB directory prints in plain text). The DCB directory prints '+353 1 222 2857' with named contacts 'Ailish McCarthy/Mark McLoughlin'. The DCC footer carries 'Telephone Number 01 222 2222' (rendered as a tel:012222222 link; the page does not label it as a main line). No online booking form or rate card is published on any captured page; the DCC business-events hub page describes its own scope as 'Find out how to apply for a business licence, find business supports, pay rates or host an event in a Dublin City Council park or venue.' (meta name=\"description\" on https://www.dublincity.ie/business-and-events — verbatim; re-fetched 2026-12-05 HTTP 200, captures/venues/_defect-fix/dcc-business-events-LIVE-20261205.html; the same wording is in the Run A capture dcc-business-events.html; the hub's own links include /business-and-events/hosting-event-dublin and do not link the Wood Quay venue page directly). The venue page also carries a 'Get Directions' link to Google Maps ('https://www.google.ie/maps/dir/?api=1&destination=Wood Quay Venue,Dublin City Council, Dublin 8').",
+      "captures": [
+        "captures/venues/wood-quay-venue-dublin-city-council/wood-quay-refetch.html",
+        "captures/venues/wood-quay-venue-dublin-city-council/wqv-dcb-directory.html",
+        "captures/venues/wood-quay-venue-dublin-city-council/dcc-business-events.html",
+        "captures/venues/_defect-fix/dcc-business-events-LIVE-20261205.html"
+      ],
+      "quotes": [
+        "woodquayvenue@dublincity.ie",
+        "+353 1 222 2857",
+        "01 222 2222",
+        "Ailish McCarthy/Mark McLoughlin",
+        "Find out how to apply for a business licence, find business supports, pay rates or host an event in a Dublin City Council park or venue."
+      ]
+    },
+    "agency": {
+      "route": "None — DCC sells the venue direct; the DCB directory entry is a destination-body listing (informational), and the Cvent listing is a platform profile whose 'Request quote' button routes to the venue, not an agency rate.",
+      "captures": [
+        "captures/venues/wood-quay-venue-dublin-city-council/wqv-dcb-directory.html",
+        "captures/venues/wood-quay-venue-dublin-city-council/wqv-cvent.html"
+      ]
+    }
+  },
+  "opening_hours": null,
+  "closing_time": null,
+  "max_booking_hours": null,
+  "event_window_status": "unknown",
+  "event_window_evidence": {
+    "url": "https://www.dublincity.ie/business-and-events/hire-venue-or-park-event/wood-quay-venue",
+    "title": "Wood Quay Venue | Dublin City Council",
+    "accessed_on": "2026-12-05",
+    "claim": "The operator page publishes the hire offer without clock times: the page meta description states 'Wood Quay Venue is available to hire for daytime, evening and Saturday events.' (also carried in the og:description and twitter:description blocks). The DCB directory's variant of the same sentence omits Saturday: 'City Wall Space is available to hire for daytime, evening events.' No opening/closing clock times for hire are published on any captured page.",
+    "capture": "captures/venues/wood-quay-venue-dublin-city-council/wood-quay-refetch.html; captures/venues/wood-quay-venue-dublin-city-council/wqv-dcb-directory.html"
+  },
+  "event_window": {
+    "supports_09_17_day": "unknown — the operator page publishes the hire offer ('Wood Quay Venue is available to hire for daytime, evening and Saturday events.') but no opening/closing clock times for hire on any captured page; a 09:00 start and a 17:00 end are not covered by any published interval. The venue demonstrably hosts working-day activity (the DCC councilmeetings site names 'The Liffey Room, Wood Quay Venue, Civic Offices' as a meeting location), but hours are not published. Question raised (event_window).",
+    "note": "opening_hours/closing_time/max_booking_hours stay null because no hire window is published. Wording conflict recorded: the DCC page says 'daytime, evening and Saturday events' while the DCB directory says 'daytime, evening events' (no Saturday) — the operator page is carried as primary. The Saturday wording matters for this programme (Saturday preferred day).",
+    "capture": "captures/venues/wood-quay-venue-dublin-city-council/wood-quay-refetch.html; captures/venues/wood-quay-venue-dublin-city-council/wqv-dcb-directory.html; captures/venues/wood-quay-venue-dublin-city-council/dcc-liffey-room-location.html"
+  },
+  "latitude": 53.344229874547,
+  "longitude": -6.2708973884583,
+  "geo": {
+    "source_url": "https://www.dublincity.ie/business-and-events/hire-venue-or-park-event/wood-quay-venue",
+    "method": "OPERATOR-PUBLISHED COORDINATES (primary): the DCC venue page's geolocation block carries data-lat=\"53.344229874547\" data-lng=\"-6.2708973884583\", the matching meta latitude/longitude tags, and the visible 'Locate' heading '53.344229874547, -6.2708973884583'. CORROBORATION: (1) Nominatim geocode (2026-12-05, descriptive User-Agent coe-events-venue-research/1.0) first hit 'Wood Quay Venue, Wood Quay, Wood Quay A ED, Dublin, County Dublin, Leinster, D08 RF3F, Éire / Ireland' (class amenity, type events_venue) at 53.3441786, -6.2711093 — the Eircode (D08 RF3F) matches the DCC footer and the point sits ~15 m from the operator point; (2) the Cvent listing's embedded profile carries latitude 53.344253, longitude -6.270847 (~5 m from the operator point). All three points agree within ~20 m at the verified Eircode D08 RF3F.",
+    "address_verified_from": "captures/venues/wood-quay-venue-dublin-city-council/wood-quay-refetch.html (footer 'Civic Offices Wood Quay Dublin 8 D08 RF3F Ireland'); captures/venues/wood-quay-venue-dublin-city-council/wqv-dcb-directory.html ('Dublin City Council, Civic Offices, Wood Quay, Dublin 8')",
+    "capture": "captures/venues/wood-quay-venue-dublin-city-council/wood-quay-refetch.html (operator geolocation block); captures/venues/wood-quay-venue-dublin-city-council/geo-wood-quay-venue.json (Nominatim); captures/venues/wood-quay-venue-dublin-city-council/wqv-cvent.html (Cvent embedded profile coordinates)",
+    "geo_tier": "operator-published point (DCC page geolocation block), corroborated by a Nominatim amenity/events_venue hit at the same Eircode D08 RF3F and by the Cvent listing's embedded coordinates",
+    "failed_lookups": []
+  },
+  "photos": {
+    "operator_gallery": {
+      "source": "The operator's own page (dublincity.ie venue page) + the Cvent venue listing images",
+      "count": 7,
+      "images": [
+        {
+          "url": "https://www.dublincity.ie/sites/default/files/styles/inline_image/public/media/file-uploads/2018-05/Theatre_Style.jpg.webp?itok=_9MD0BJ8",
+          "source_page": "captures/venues/wood-quay-venue-dublin-city-council/wood-quay-refetch.html",
+          "alt": "Wood Quay Venue Theatre style set up",
+          "alt_basis": "the image tag's alt attribute on the venue page",
+          "view_kind": "theatre-style setup",
+          "view_kind_basis": "alt text 'Wood Quay Venue Theatre style set up' names the setup; view not visually verified (no vision tooling in this lane)",
+          "verified": {
+            "status": 200,
+            "content_type": "image/webp",
+            "checked_on": "2026-12-05"
+          },
+          "rights": "Operator-published image on dublincity.ie (venue page); hotlinked from the operator page, not copied into the repository and no further licence claimed",
+          "rights_basis": "operator_page",
+          "withheld": false
+        },
+        {
+          "url": "https://custom.cvent.com/CSN/9a731c33-aea8-40db-b09a-46240bc6a883/images/0efe3d6691f9419a9879f0a8f307b641.png",
+          "source_page": "captures/venues/wood-quay-venue-dublin-city-council/wqv-cvent.html",
+          "alt": "Venue image",
+          "alt_basis": "Cvent listing image alt text (generic)",
+          "view_kind": null,
+          "view_kind_basis": "alt 'Venue image' is generic platform text; view not visually verified",
+          "verified": {
+            "status": 200,
+            "content_type": "image/png",
+            "checked_on": "2026-12-05"
+          },
+          "rights": "Cvent venue-listing image; hotlinked from the listing, not copied into the repository and no further licence claimed",
+          "rights_basis": "platform_listing",
+          "withheld": false
+        },
+        {
+          "url": "https://custom.cvent.com/CSN/9a731c33-aea8-40db-b09a-46240bc6a883/images/3ee8753c9f5c44699cacf02cdcce2088.png",
+          "source_page": "captures/venues/wood-quay-venue-dublin-city-council/wqv-cvent.html",
+          "alt": "Venue image",
+          "alt_basis": "Cvent listing image alt text (generic)",
+          "view_kind": null,
+          "view_kind_basis": "alt 'Venue image' is generic platform text; view not visually verified",
+          "verified": {
+            "status": 200,
+            "content_type": "image/png",
+            "checked_on": "2026-12-05"
+          },
+          "rights": "Cvent venue-listing image; hotlinked from the listing, not copied into the repository and no further licence claimed",
+          "rights_basis": "platform_listing",
+          "withheld": false
+        },
+        {
+          "url": "https://custom.cvent.com/CSN/9a731c33-aea8-40db-b09a-46240bc6a883/images/84c2c647fe794691914928d14c1f6268.png",
+          "source_page": "captures/venues/wood-quay-venue-dublin-city-council/wqv-cvent.html",
+          "alt": "Venue image",
+          "alt_basis": "Cvent listing image alt text (generic); the embedded profile JSON identifies this file as the venue's 'ofrgImage' (original gallery image)",
+          "view_kind": null,
+          "view_kind_basis": "alt 'Venue image' is generic platform text; view not visually verified",
+          "verified": {
+            "status": 200,
+            "content_type": "image/png",
+            "checked_on": "2026-12-05"
+          },
+          "rights": "Cvent venue-listing image; hotlinked from the listing, not copied into the repository and no further licence claimed",
+          "rights_basis": "platform_listing",
+          "withheld": false
+        },
+        {
+          "url": "https://custom.cvent.com/CSN/9a731c33-aea8-40db-b09a-46240bc6a883/images/e0b27d164451472c815b01b2b8094809.png",
+          "source_page": "captures/venues/wood-quay-venue-dublin-city-council/wqv-cvent.html",
+          "alt": "Venue image",
+          "alt_basis": "Cvent listing image alt text (generic)",
+          "view_kind": null,
+          "view_kind_basis": "alt 'Venue image' is generic platform text; view not visually verified",
+          "verified": {
+            "status": 200,
+            "content_type": "image/png",
+            "checked_on": "2026-12-05"
+          },
+          "rights": "Cvent venue-listing image; hotlinked from the listing, not copied into the repository and no further licence claimed",
+          "rights_basis": "platform_listing",
+          "withheld": false
+        },
+        {
+          "url": "https://custom.cvent.com/CSN/9a731c33-aea8-40db-b09a-46240bc6a883/images/f95862e427964f6ebb9e74c32d496149.png",
+          "source_page": "captures/venues/wood-quay-venue-dublin-city-council/wqv-cvent.html",
+          "alt": "Venue image",
+          "alt_basis": "Cvent listing image alt text (generic)",
+          "view_kind": null,
+          "view_kind_basis": "alt 'Venue image' is generic platform text; view not visually verified",
+          "verified": {
+            "status": 200,
+            "content_type": "image/png",
+            "checked_on": "2026-12-05"
+          },
+          "rights": "Cvent venue-listing image; hotlinked from the listing, not copied into the repository and no further licence claimed",
+          "rights_basis": "platform_listing",
+          "withheld": false
+        },
+        {
+          "url": "https://custom.cvent.com/CSN/9a731c33-aea8-40db-b09a-46240bc6a883/images/fb10d69d41d249eaa641ecbb92df90d6.png",
+          "source_page": "captures/venues/wood-quay-venue-dublin-city-council/wqv-cvent.html",
+          "alt": "Venue image",
+          "alt_basis": "Cvent listing image alt text (generic)",
+          "view_kind": null,
+          "view_kind_basis": "alt 'Venue image' is generic platform text; view not visually verified",
+          "verified": {
+            "status": 200,
+            "content_type": "image/png",
+            "checked_on": "2026-12-05"
+          },
+          "rights": "Cvent venue-listing image; hotlinked from the listing, not copied into the repository and no further licence claimed",
+          "rights_basis": "platform_listing",
+          "withheld": false
+        }
+      ],
+      "rights": "Operator-published image on dublincity.ie + Cvent venue-listing images; hotlinked, not copied into the repository and no further licence claimed",
+      "rights_basis": "operator_page + platform_listing (per image above)",
+      "note": "Operator gallery first: the DCC venue page carries one image ('Theatre_Style.jpg.webp', alt 'Wood Quay Venue Theatre style set up'); the six further images are the Cvent listing's venue gallery (all alt 'Venue image'; the listing renders 'View gallery (1)' and 'View gallery (4)' controls). Every URL was live-verified HTTP 200 on 2026-12-05 (the operator image at image/webp, the Cvent images at image/png). No image is withheld. Image content not visually verified (no vision tooling in this lane). The DCB directory page is a flipbook render carrying no venue photographs.",
+      "captures": [
+        "captures/venues/wood-quay-venue-dublin-city-council/wood-quay-refetch.html",
+        "captures/venues/wood-quay-venue-dublin-city-council/wqv-cvent.html"
+      ]
+    },
+    "wikimedia": "Not used — the operator and Cvent pages depict the venue; the rule admits Wikimedia only where it depicts a room the operator gallery does not cover.",
+    "withheld": []
+  },
+  "food_drink_checks": {
+    "venue_catering": {
+      "status": "unknown",
+      "evidence": "No catering statement appears on any captured page: the operator page's Services ('Exhibitions', 'Lectures', 'Security', 'Support Staff', 'Workshops') and Facilities lists do not mention catering, and the Cvent FAQ 'Do these venues allow outside catering?' answers 'No Information Available' (platform silence, not a venue statement).",
+      "question": "For a 50-125 event, is catering available (venue-arranged, approved suppliers, or organiser-arranged), and at what cost?",
+      "captures": [
+        "captures/venues/wood-quay-venue-dublin-city-council/wood-quay-refetch.html",
+        "captures/venues/wood-quay-venue-dublin-city-council/wqv-cvent.html"
+      ],
+      "quotes": [
+        "Do these venues allow outside catering?",
+        "No Information Available"
+      ]
+    },
+    "delivery_allowed": {
+      "status": "unknown",
+      "note": "No captured page states a delivery or external-caterer rule.",
+      "question": "Are self-arranged external caterers/deliveries permitted for a 50-125 event, and under what approval and access rules?",
+      "captures": []
+    },
+    "alcohol_allowed": {
+      "status": "unknown_event_licence_question",
+      "note": "No captured page states an event alcohol policy: the operator page is silent on drink service, and the Cvent FAQ 'What is the venue's policy on alcohol service?' answers 'No Information Available' (platform silence, not a venue statement). Wood Quay Venue is a council-run civic venue in the DCC Civic Offices; alcohol service at a private event is an event-licence question, never assumed.",
+      "question": "What is the event alcohol position for a private hire at a DCC civic venue (licence, who may serve, permitted hours, corkage)?",
+      "captures": [
+        "captures/venues/wood-quay-venue-dublin-city-council/wqv-cvent.html"
+      ],
+      "quotes": [
+        "What is the venue's policy on alcohol service?",
+        "No Information Available"
+      ]
+    }
+  },
+  "transit": [
+    {
+      "station": null,
+      "lines": null,
+      "note": "No transit directions are published on any captured page. The venue page carries a 'Get Directions' link to Google Maps ('https://www.google.ie/maps/dir/?api=1&destination=Wood Quay Venue,Dublin City Council, Dublin 8') but names no station, stop or route; the two DCC councilmeetings location pages for the venue render title + navigation only (no directions content in the fetched HTML). The Cvent listing's 'gettingHere' field is empty and its embedded distance data covers airports only ('Distance from Dublin Airport : 10.5km' — DCB partner snapshot; the Cvent listing renders 'Paid Parking' under parking in the area).",
+      "question": "What are the nearest bus/Luas/DART stops for a 50-125 attendee day at Wood Quay Venue, and is there attendee parking?",
+      "source": null,
+      "captures": [
+        "captures/venues/wood-quay-venue-dublin-city-council/wood-quay-refetch.html",
+        "captures/venues/wood-quay-venue-dublin-city-council/dcc-liffey-room-location.html",
+        "captures/venues/wood-quay-venue-dublin-city-council/wqv-dcb-partner-wayback.html"
+      ]
+    }
+  ],
+  "source_url": "https://www.dublincity.ie/business-and-events/hire-venue-or-park-event/wood-quay-venue",
+  "source_title": "Wood Quay Venue | Dublin City Council",
+  "accessed_on": "2026-12-05",
+  "candidate_source": {
+    "name": "Wood Quay Venue (Dublin City Council)",
+    "source_url": "https://www.dublincity.ie/business-and-events/hire-venue-or-park-event/wood-quay-venue",
+    "accessed_on": "2026-12-05",
+    "capture": "captures/discovery/dcc-wood-quay-venue.html; captures/discovery/dcc-hire-venue-or-park.html",
+    "capacity_published": null,
+    "fit_reason": "State-of-the-art conference/meeting/exhibition/performance facility in the Civic Offices, with a stretch of the original Hiberno-Norse (Viking) city wall dating from 1100 AD on site; the page explicitly offers daytime, evening and Saturday hire — the only captured venue that names Saturday events."
+  },
+  "sources": [
+    {
+      "url": "https://www.dublincity.ie/business-and-events/hire-venue-or-park-event/wood-quay-venue",
+      "title": "Wood Quay Venue | Dublin City Council",
+      "http_code": 200,
+      "accessed_on": "2026-12-05",
+      "capture": "captures/venues/wood-quay-venue-dublin-city-council/wood-quay-refetch.html (re-fetch; differs from the discovery capture only in dynamic tokens — theme_token, map id, views_dom_id, cfemail hash — content identical)",
+      "role": "candidate source: venue description ('spectacular state-of-the-art conference/ meeting/ exhibition/ performance facility featuring a stretch of the original Hiberno Norse (Viking) City Wall dating from 1100 AD'), hire offer meta description ('available to hire for daytime, evening and Saturday events'), Services list, Facilities list ('Projector', 'Wi-Fi'), Address block, footer address/phone (D08 RF3F, 01 222 2222), operator-published coordinates (geolocation block), 'Get Directions' link, og:updated_time 'Wed, 03/09/2025 - 15:13'"
+    },
+    {
+      "url": "https://www.dublincity.ie/business-and-events/hire-venue-or-park-event",
+      "title": "Hire an Indoor Event Space | Dublin City Council",
+      "http_code": 200,
+      "accessed_on": "2026-12-05",
+      "capture": "captures/venues/wood-quay-venue-dublin-city-council/dcc-hire-venue-or-park-refetch.html",
+      "role": "DCC hire landing page: 'Dublin City Council has rooms and venues available for the likes of conferences, workshops and weddings.' + the Wood Quay Venue card ('Wood Quay Venue is a spectacular state-of-the-art conference/meeting/ exhibition/ performance facility') beside City Hall and the O'Brien Institute; no booking route or rates"
+    },
+    {
+      "url": "https://www.dublincity.ie/business-and-events/hosting-event-dublin/hire-indoor-event-space",
+      "title": "Hire an Indoor Event Space | Dublin City Council (current path)",
+      "http_code": 200,
+      "accessed_on": "2026-12-05",
+      "capture": "captures/venues/wood-quay-venue-dublin-city-council/dcc-hire-indoor-event-space.html",
+      "role": "the current-path variant of the DCC hire landing page (same content, 164,012 bytes); fetched to confirm the candidate URL's path still resolves"
+    },
+    {
+      "url": "https://www.dublincity.ie/business-and-events",
+      "title": "Business and Events | Dublin City Council",
+      "http_code": 200,
+      "accessed_on": "2026-12-05",
+      "capture": "captures/venues/wood-quay-venue-dublin-city-council/dcc-business-events.html",
+      "role": "DCC business-events hub: 'Dublin City Council provides a range of supports and services to businesses.' — the section routes business users to event hires in a Dublin City Council park or venue; no rates or booking form"
+    },
+    {
+      "url": "https://cvent.com/venues/dublin/special-event-venue/wood-quay-venue/venue-9a731c33-aea8-40db-b09a-46240bc6a883",
+      "title": "Wood Quay Venue - Cvent",
+      "http_code": 200,
+      "accessed_on": "2026-12-05",
+      "capture": "captures/venues/wood-quay-venue-dublin-city-council/wqv-cvent.html",
+      "role": "platform listing: 'capacity for up to 200 people and 120 seated', 'Standing capacity 200' / 'Seating capacity 120' / 'Meeting rooms 1', City Wall Space meeting-room data (maxCapacity 200 / BANQUET_ROUNDS 120 / COCKTAIL_ROUNDS 200), embedded profile coordinates (53.344253, -6.270847), 'Paid Parking', FAQ answers 'No Information Available' for outside catering / alcohol policy / high-speed internet, six gallery images, venue website field 'http://www.woodquayvenue.ie/'"
+    },
+    {
+      "url": "https://dublinconventionbureau.com/dublindirectory/The-Dublin-Directory/HTML/files/assets/basic-html/page-58.html",
+      "title": "Dublin Convention Bureau - The Dublin Directory (page 58)",
+      "http_code": 200,
+      "accessed_on": "2026-12-05",
+      "capture": "captures/venues/wood-quay-venue-dublin-city-council/wqv-dcb-directory.html",
+      "role": "destination-body directory: contacts 'Ailish McCarthy/Mark McLoughlin', '+353 1 222 2857', 'woodquayvenue@dublincity.ie', 'www.woodquayvenue.ie'; description variant ('state of the art', '1100AD'); 'City Wall Space is available to hire for daytime, evening events.' (no Saturday); Meeting Space table (City Wall Space: 20 x 20m, 10m ceiling, 400sqm; U Shape 40 / Theatre 120 / Classroom 64 / Boardroom 40 / Banquet-Reception-Cocktail-Cabaret '-'); '10km to Dublin Airport'"
+    },
+    {
+      "url": "https://dublinconventionbureau.com/partner/city-wall-space-wood-quay-venue",
+      "title": "City Wall Space Wood Quay Venue - Dublin Convention Bureau (404)",
+      "http_code": 404,
+      "accessed_on": "2026-12-05",
+      "capture": "captures/venues/wood-quay-venue-dublin-city-council/wqv-dcb-partner.html (404 shell kept as evidence)",
+      "role": "the DCB partner page now returns 404; its 2023-09-30 Wayback snapshot is kept instead (below)"
+    },
+    {
+      "url": "http://web.archive.org/web/20230930185158/https://www.dublinconventionbureau.com/partner/city-wall-space-wood-quay-venue/",
+      "title": "City Wall Space Wood Quay Venue - Dublin Convention Bureau (Wayback 2023-09-30)",
+      "http_code": 200,
+      "accessed_on": "2026-12-05",
+      "capture": "captures/venues/wood-quay-venue-dublin-city-council/wqv-dcb-partner-wayback.html (availability probe: wqv-dcb-partner-wayback.json)",
+      "role": "historical DCB partner snapshot: capacity table 'City Wall Space (400m 2 )' — Theatre 120 / U Shape 40 / Cocktail 180 / Boardroom 40 / Classroom 64; facility tags 'AV Equipment' / 'Team Building External Space'; 'Distance from Dublin City Centre : 0km' / 'Distance from Dublin Airport : 10.5km'"
+    },
+    {
+      "url": "http://www.woodquayvenue.ie/",
+      "title": "Wood Quay Venue (dedicated site — DNS failure)",
+      "http_code": 0,
+      "accessed_on": "2026-12-05",
+      "capture": "captures/venues/wood-quay-venue-dublin-city-council/.curlerr-woodquayvenue-ie.html + .curlerr-woodquayvenue-ie-https.html (curl error text 'Could not resolve host: www.woodquayvenue.ie'; no output file was written because the connection failed at DNS before any response body — _fetch.log records both the http and https attempts as code 000)",
+      "role": "the dedicated site listed in the DCB directory and the Cvent profile does not resolve (both http and https, curl code 000); recorded as an access issue, not a venue fact"
+    },
+    {
+      "url": "https://councilmeetings.dublincity.ie/mgLocationDetails.aspx?RID=7",
+      "title": "Location details - The Liffey Room, Wood Quay Venue, Civic Offices",
+      "http_code": 200,
+      "accessed_on": "2026-12-05",
+      "capture": "captures/venues/wood-quay-venue-dublin-city-council/dcc-liffey-room-location.html",
+      "role": "DCC councilmeetings location page naming 'The Liffey Room, Wood Quay Venue, Civic Offices' as a meeting location — evidence the venue hosts DCC working-day meetings; the fetched HTML renders title + navigation only (no directions/contact content)"
+    },
+    {
+      "url": "https://councilmeetings.dublincity.ie/mgLocationDetails.aspx?RID=25",
+      "title": "Location details - Dublin City Council HQ, Wood Quay, Dublin 2",
+      "http_code": 200,
+      "accessed_on": "2026-12-05",
+      "capture": "captures/venues/wood-quay-venue-dublin-city-council/dcc-hq-location.html",
+      "role": "DCC councilmeetings HQ location page; its title prints 'Dublin City Council HQ, Wood Quay, Dublin 2, Civic Offices' — the Dublin 2 vs Dublin 8 postcode-district disagreement with the venue page, recorded as printed"
+    },
+    {
+      "url": "https://nominatim.openstreetmap.org/search?q=Wood+Quay+Venue%2C+Dublin&format=json&limit=5&addressdetails=1",
+      "title": "Nominatim geocode response (JSON)",
+      "http_code": 200,
+      "accessed_on": "2026-12-05",
+      "capture": "captures/venues/wood-quay-venue-dublin-city-council/geo-wood-quay-venue.json",
+      "role": "coordinate corroboration: amenity/events_venue hit 'Wood Quay Venue, Wood Quay, Wood Quay A ED, Dublin, County Dublin, Leinster, D08 RF3F' at 53.3441786, -6.2711093 (Eircode matches the DCC footer)"
+    }
+  ],
+  "needs_human_verify": true,
+  "verification_questions": [
+    "No venue-hire rate is published on any captured page (hire is contact-based: woodquayvenue@dublincity.ie / +353 1 222 2857 per the DCB directory, DCC main line 01 222 2222); request a written 2027 quote for a 50-125 person day (City Wall Space, or the Liffey Room if separately hireable) and confirm what the quote covers (AV, staff, set-up, cleaning).",
+    "Confirm the hire window: the operator page says 'Wood Quay Venue is available to hire for daytime, evening and Saturday events.' but publishes no clock times — confirm the earliest access and latest clear times for a 09:00-17:00 day, and confirm Saturday availability in 2027 (the DCB directory's variant of the sentence omits Saturday).",
+    "Which space fits a 50-125 attendee day: City Wall Space (Cvent 'Seating capacity 120' / 'Standing capacity 200'; DCB directory table 'Theatre' 120, '400sqm') — and confirm the current figures with DCC, plus the cocktail discrepancy (DCB directory '-' vs 2023 partner snapshot 180 vs Cvent 200).",
+    "Catering and alcohol: no captured page states a catering or alcohol position (the Cvent FAQ answers 'No Information Available' to both) — confirm what catering routes exist and the event alcohol/licence position for a private hire at a DCC civic venue; a council venue's alcohol position is a licence question, never assumed.",
+    "Confirm guest-accessible Wi-Fi for 50-125 attendees (the operator page publishes 'Wi-Fi' in its facilities list but no guest-access detail).",
+    "Confirm recording/streaming permissions for a private hire (no recording policy is published on any captured page).",
+    "Confirm the booking terms: no booking form or terms are published on the venue page — what agreement, deposit, insurance and cancellation terms apply to a private hire, and is public-liability insurance required?",
+    "Confirm transit and parking for attendees: no station/stop information is published on any captured page — what are the nearest bus/Luas/DART stops and is there attendee parking (the Cvent listing renders 'Paid Parking' under parking in the area)?"
+  ],
+  "verification_question_kinds": [
+    "cost_unknown",
+    "event_window",
+    "room_assignment",
+    "booking_terms",
+    "wifi",
+    "booking_terms",
+    "booking_terms",
+    "availability"
+  ],
+  "access_issues": [
+    "The dedicated site www.woodquayvenue.ie (listed in the DCB directory and the Cvent profile's website field) does not resolve: both http and https attempts failed with 'Could not resolve host' (curl code 000) on 2026-12-05; the curl error files (.curlerr-woodquayvenue-ie.html, .curlerr-woodquayvenue-ie-https.html) and the _fetch.log code-000 lines are kept in the capture directory — no output file was written because the connection failed at DNS before any response body. The DCC venue page remains the live operator surface.",
+    "The DCB partner page /partner/city-wall-space-wood-quay-venue returns HTTP 404 on live fetch (2026-12-05; 404 shell kept). Its capacity table is carried from the 2023-09-30 Wayback snapshot (availability probe captured beside it), clearly dated.",
+    "The search-result path dublincity.ie/business/venues-hire/wood-quay-venue resolves to the DCC homepage, not the venue page; the candidate source URL (hire-venue-or-park-event/wood-quay-venue) remains the canonical live page (HTTP 200, content identical to the discovery capture).",
+    "The venue page email is Cloudflare-obfuscated ('[email protected]'); the data-cfemail hash decodes to woodquayvenue@dublincity.ie, independently confirmed by the DCB directory's plain-text printing of the same address.",
+    "The DCC councilmeetings location pages (RID=7 Liffey Room, RID=25 HQ) render title + navigation only — the promised 'directions, contact details, and links to maps' content is not in the fetched HTML (server-side form state); no directions were invented from them.",
+    "Postcode-district disagreement between two DCC-owned pages: the venue page prints 'Dublin 8' (footer Eircode D08 RF3F) while the councilmeetings HQ page title prints 'Dublin 2'; both recorded as printed, the venue page carried.",
+    "Re-fetch vs discovery capture: byte differences are dynamic tokens only (theme_token, map id, views_dom_id, cfemail hash); all venue content identical."
+  ],
+  "notes": [
+    "HARDENED-RULE NOTE: every capacity figure in this record is quoted verbatim from its cited capture — Cvent listing ('capacity for up to 200 people and 120 seated'; 'Standing capacity 200' / 'Seating capacity 120'; embedded City Wall Space maxCapacity 200 / BANQUET_ROUNDS 120 / COCKTAIL_ROUNDS 200), DCB directory Meeting Space table ('Theatre' 120, '400sqm', U Shape 40, Classroom 64, Boardroom 40, Banquet/Reception/Cocktail/Cabaret '-'), and the dated 2023 DCB partner snapshot (Theatre 120 / U Shape 40 / Cocktail 180 / Boardroom 40 / Classroom 64). The candidate's capacity_published=null reflected the discovery captures (which carry no numbers); the deep-dive captures do, and nothing is left null against them.",
+    "The candidate's fit_reason claim (reproduced verbatim in candidate_source) that the page offers daytime, evening and Saturday hire is confirmed by the re-fetched operator page: the meta description states 'Wood Quay Venue is available to hire for daytime, evening and Saturday events.' The DCB directory variant omits Saturday — recorded as a wording conflict, operator page primary.",
+    "The venue name in DCC/Cvent/DCB sources is also carried as 'City Wall Space' (the hireable room within Wood Quay Venue, per the DCB directory and the 2023 partner snapshot) and the councilmeetings site names 'The Liffey Room' within the venue; the record keeps the candidate name and notes these room names.",
+    "Coordinates are operator-published (DCC page geolocation block: 53.344229874547, -6.2708973884583), corroborated by the Nominatim events_venue hit at the same Eircode D08 RF3F (~15 m) and the Cvent embedded profile (~5 m); all three agree within ~20 m.",
+    "No git commands run; candidates.json and all other read-only files untouched; no other batch's capture directories touched. Helper scripts live in worker scratch (~/repo_dev/local/hermes-scratch/jnr-research/venue-b6/), not the research tree.",
+    "Quote convention: quotes are rendered sentences as printed on the pages; apostrophes/quotes are normalised for the presence audit (the capture bytes keep the original typographic characters). Every quoted string was verified present in the cited capture on 2026-12-05."
+  ]
+}

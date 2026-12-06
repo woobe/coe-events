@@ -1,0 +1,230 @@
+{
+  "record": "run-a-venue-deep-dive/1",
+  "city": "dublin-ie",
+  "task": "t_e90c3022",
+  "generated_at": "2026-12-05",
+  "generated_by": "jnr-dev",
+  "slug_rule_note": "slug = venue name lowercased, non-alphanumerics to hyphens (card rule), applied with the batch-1 interpretation (hyphen runs collapsed, no words dropped): 'Trinity College Dublin - Events Programme' -> 'trinity-college-dublin-events-programme'. The ' - ' separator collapses to a single hyphen.",
+  "event_context": "Decentralized AI Day profile (from candidates.json): 50-125 attendees (50 preferred), Saturday preferred, 09:00-17:00/18:00, theatre setup plus workshop tables, soft USD 5,000 budget. No scoring in this lane.",
+  "slug": "trinity-college-dublin-events-programme",
+  "name": "Trinity College Dublin - Events Programme",
+  "city_slug": "dublin-ie",
+  "category": "university",
+  "venue_status": "open",
+  "venue_status_note": "Active events programme: the conferences-events hub, eleven venue pages, the FAQ, the enquiry form, the brochure-request form and the contact page are all live (fetched 2026-12-05, every fetch HTTP 200); the hub page carries dateModified 2026-11-27. The FAQ routes enquiries to the Events team ('contact you within 24-48 hours'). No closure signal on any captured page.",
+  "address": "College Green, Dublin 2, D02 PN40, Ireland",
+  "address_note": "The contact page prints the campus address as 'College Green / Dublin 2 / D02 PN40 / Ireland' (one address block, line-broken). Venue-specific addresses are not printed on the venue pages except the Pearse Street references: the Biomedical Sciences Institute 'is on Pearse Street, close to Pearse Station' and Hamilton is 'a short walk from Pearse Station'; the hub card for BSI says 'on Pearse Street'. The programme spans the main campus (Front Square / College Green venues) and the Pearse Street sites.",
+  "address_verified_from": [
+    "captures/venues/trinity-college-dublin-events-programme/tcd-contact-us.html ('College Green<br /> Dublin 2<br /> D02 PN40<br /> Ireland' in the contact block)",
+    "captures/venues/trinity-college-dublin-events-programme/nominatim-trinity-college-dublin.json (Nominatim result named 'Trinity College Dublin')"
+  ],
+  "capacity_comfortable": 100,
+  "capacity_basis": "seated",
+  "capacity_note": "Multi-venue programme (eleven venues): the in-band representative is 100 seated — the Trinity Conference Centre's Swift Theatre / Uí Chadhain Theatre / Classrooms ('Up to 100 guests'), whose FAQ adds 'a boardroom and 30 classrooms seating between 5 and 100'; Hamilton's Maxwell Theatre ('Up to 100 guests') and Regent House ('140 standing, 80 seated') are the other in-band rooms. The flagship rooms exceed the band (Burke 400 / 550 streamed, Dargan 500, McNabb 185, Maharry 135, Examination Hall 400 seated or standing, Dining Hall 250 seated / 450 standing, Long Room 200 standing, Chapel 300, Museum Building 150, BSI theatres 300 each). The full published table is in capacity_public_stated; the room choice is the room_assignment question.",
+  "capacity_public_stated": [
+    {"space": "Trinity Conference Centre (quick stats)", "capacity": "400 in a single theatre, or 550 with live streaming between the Burke and Emmet Theatres", "capture": "captures/venues/trinity-college-dublin-events-programme/tcd-conference-centre.html", "locator": "quick-stats pair: label 'Max capacity' / value '400 in a single theatre, or 550 with live streaming between the Burke and Emmet Theatres'"},
+    {"space": "Trinity Conference Centre (room table, 'Layout capacities')", "capacity": "Burke Theatre Up to 400 guests; Synge Theatre Up to 200 guests; Emmet Theatre Up to 150 guests; Davis Theatre Up to 200 guests; Swift Theatre Up to 100 guests; Uí Chadhain Theatre Up to 100 guests; Boardroom Up to 25 guests; Classrooms Up to 100 guests", "capture": "captures/venues/trinity-college-dublin-events-programme/tcd-conference-centre.html", "locator": "room rows: name div + capacity div, e.g. '<div class=\"capacity\">Up to 400 guests<br /> 100m²</div>' under 'Burke Theatre'; every row prints the same '100m²' (template value — see notes)"},
+    {"space": "Trinity Conference Centre (FAQ)", "capacity": "largest theatre seats 400; streaming to 550; 'a boardroom and 30 classrooms seating between 5 and 100'", "capture": "captures/venues/trinity-college-dublin-events-programme/tcd-conference-centre.html", "locator": "FAQ answers: 'The largest theatre seats 400, and live streaming between the Burke and Emmet Theatres can bring your capacity up to 550.' and 'Yes. There is a boardroom and 30 classrooms seating between 5 and 100.'"},
+    {"space": "Trinity Business School (quick stats + room table)", "capacity": "Max capacity 600; Dargan Auditorium Up to 500 guests; McNabb Theatre Up to 185 guests; Maharry Theatre Up to 135 guests", "capture": "captures/venues/trinity-college-dublin-events-programme/tcd-business-school.html", "locator": "quick-stats label 'Max capacity' / value '600'; 'Layout capacities' rows: 'Dargan Auditorium' 'Up to 500 guests', 'McNabb Theatre' 'Up to 185 guests', 'Maharry Theatre' 'Up to 135 guests'"},
+    {"space": "Hamilton Conference Centre (quick stats + room table + FAQ)", "capacity": "Max capacity 300; MacNeill Theatre Up to 300 guests; Joly Theatre Up to 200 guests; Maxwell Theatre Up to 100 guests; Synge Theatre Up to 66 guests; Salmon Theatre Up to 66 guests; FAQ: theatres seat from 66 up to 300 delegates", "capture": "captures/venues/trinity-college-dublin-events-programme/tcd-hamilton.html", "locator": "quick-stats label 'Max capacity' / value '300'; 'Layout capacities' rows for MacNeill/Joly/Maxwell/Synge/Salmon; FAQ answer 'The theatres seat from 66 up to 300 delegates.'"},
+    {"space": "Trinity Biomedical Sciences Institute (quick stats + room table)", "capacity": "Max capacity 300; Tercentenary Up to 300 guests; Stanley Quek Theatre Up to 300 guests", "capture": "captures/venues/trinity-college-dublin-events-programme/tcd-biomedical.html", "locator": "quick-stats label 'Max capacity' / value '300'; 'Layout capacities' rows: 'Tercentenary' 'Up to 300 guests', 'Stanley Quek Theatre' 'Up to 300 guests'"},
+    {"space": "Examination Hall", "capacity": "400 seated or standing", "capture": "captures/venues/trinity-college-dublin-events-programme/tcd-examination-hall.html", "locator": "quick-stats label 'Max capacity' / value '400 seated or standing'"},
+    {"space": "The Long Room", "capacity": "200 standing", "capture": "captures/venues/trinity-college-dublin-events-programme/tcd-long-room.html", "locator": "quick-stats label 'Max capacity' / value '200 standing'"},
+    {"space": "Trinity Chapel", "capacity": "300", "capture": "captures/venues/trinity-college-dublin-events-programme/tcd-chapel.html", "locator": "quick-stats label 'Max capacity' / value '300'"},
+    {"space": "The Dining Hall", "capacity": "450 standing, 250 seated", "capture": "captures/venues/trinity-college-dublin-events-programme/tcd-dining-hall.html", "locator": "quick-stats label 'Max capacity' / value '450 standing, 250 seated'"},
+    {"space": "Regent House", "capacity": "140 standing, 80 seated", "capture": "captures/venues/trinity-college-dublin-events-programme/tcd-regent-house.html", "locator": "quick-stats label 'Max capacity' / value '140 standing, 80 seated'"},
+    {"space": "Museum Building", "capacity": "150", "capture": "captures/venues/trinity-college-dublin-events-programme/tcd-museum-building.html", "locator": "quick-stats label 'Max capacity' / value '150'"},
+    {"space": "The 1592", "capacity": "45, or two private dining rooms seating 14 each", "capture": "captures/venues/trinity-college-dublin-events-programme/tcd-the-1592.html", "locator": "quick-stats label 'Max capacity' / value '45, or two private dining rooms seating 14 each'"},
+    {"space": "Venue programme (hub card)", "capacity": "up to 400 delegates", "capture": "captures/venues/trinity-college-dublin-events-programme/tcd-conferences-events.html", "locator": "Trinity Conference Centre card: 'Host up to 400 delegates in our state-of-the-art conference, in the heart of the city.'"},
+    {"space": "Venue programme (hub meta description)", "capacity": "up to 1,000 guests", "capture": "captures/venues/trinity-college-dublin-events-programme/tcd-conferences-events.html", "locator": "meta description: 'City-centre venues for up to 1,000 guests, with on-campus accommodation.'"},
+    {"space": "Largest conference space (FAQ)", "capacity": "up to 1,000 delegates in shared adjoining spaces", "capture": "captures/venues/trinity-college-dublin-events-programme/tcd-faqs.html", "locator": "answer to 'What is the maximum capacity of your largest conference space?': 'We can accommodate up to 1,000 delegates in shared adjoining spaces'"}
+  ],
+  "screen_status": "confirmed",
+  "wifi_status": "unknown",
+  "catering_policy": "in_house_available",
+  "recording_suitability": "unknown",
+  "technical_facts": {
+    "screen": {
+      "status": "confirmed",
+      "evidence": "Conference Centre and Hamilton quick stats: 'Tech' = 'AV in every theatre, large screen, projector, lectern, handheld and lapel microphones'; Examination Hall: 'Inbuilt PA system, lectern and two free-standing microphones'; Regent House: 'LCD projector, screen, podium and microphone'; BSI: 'Advanced AV in all rooms, with video conferencing linking the two theatres and seminar rooms'; Business School: 'Tech' = 'State-of-the-art facilities'. Per-room AV varies: the Chapel lists only 'Microphones available' and The 1592 'A microphone is available on request'.",
+      "captures": ["captures/venues/trinity-college-dublin-events-programme/tcd-conference-centre.html", "captures/venues/trinity-college-dublin-events-programme/tcd-hamilton.html", "captures/venues/trinity-college-dublin-events-programme/tcd-examination-hall.html", "captures/venues/trinity-college-dublin-events-programme/tcd-regent-house.html", "captures/venues/trinity-college-dublin-events-programme/tcd-biomedical.html", "captures/venues/trinity-college-dublin-events-programme/tcd-business-school.html", "captures/venues/trinity-college-dublin-events-programme/tcd-chapel.html", "captures/venues/trinity-college-dublin-events-programme/tcd-the-1592.html"]
+    },
+    "wifi": {
+      "status": "unknown",
+      "evidence": null,
+      "note": "No Wi-Fi statement on any captured page (keyword scan of all 26 captured pages: no 'wifi', 'eduroam', 'internet' or 'broadband' hit in event context).",
+      "captures": [],
+      "question": "Is guest-accessible Wi-Fi available for 50-125 attendees in the booked space, and how is it provided?"
+    },
+    "recording": {
+      "status": "unknown",
+      "evidence": "No statement on recording conference sessions on any captured page. The filming-production page covers production filming: 'cobblestone squares and modern spaces for period dramas, TV, adverts and photo shoots, with crew support'. The Long Room prints 'Live acoustic music permitted, lectern with microphone available'.",
+      "note": "Recording suitability unknown; question raised.",
+      "captures": ["captures/venues/trinity-college-dublin-events-programme/tcd-filming.html", "captures/venues/trinity-college-dublin-events-programme/tcd-long-room.html"]
+    },
+    "catering": {
+      "status": "in_house_available",
+      "evidence": "FAQ answer to 'Who provides catering for events at Trinity?': 'All catering on campus is provided by Trinity’s in-house catering team. From early morning meetings to evening receptions, our team will make sure your guests are well looked after throughout the day, with a choice of menus made with high-quality ingredients and options for vegetarian, vegan and gluten-free diets.' Fallback: 'If our in-house team isn’t available for your date, we’ll put you in touch with one of our trusted preferred suppliers, so you can be confident your guests are in good hands.' The eat page lists on-campus outlets (The Buttery, Perch Café, Enquire Restaurant) with their own opening hours.",
+      "captures": ["captures/venues/trinity-college-dublin-events-programme/tcd-faqs.html", "captures/venues/trinity-college-dublin-events-programme/tcd-eat.html"]
+    }
+  },
+  "estimated_cost_usd": null,
+  "cost_basis": "unknown",
+  "cost_local_amount": null,
+  "cost_local_currency": null,
+  "hourly_rate_usd": null,
+  "estimated_hours": null,
+  "rate_estimate_note": null,
+  "hourly_rate_local": null,
+  "rate_currency": null,
+  "cost_rate_unit": "unknown",
+  "cost_evidence": {
+    "published_rates": [],
+    "note": "No hire rate, price or fee is printed on any captured page (hub, 11 venue pages, FAQ, contact, enquiry form, brochure-request, eat, filming, accessibility, delegate-experience, choose-event-type, venue-hire-partnerships). The only € figures on the book-now page are Book of Kells visitor-ticket prices ('From €33.50', 'From €21.50', 'From €16', 'From €65', 'From €19', 'From €6.50', plus a 'SAVE €5' banner); the eat page carries no € figures; the Business School page prints 'this modern €80 million campus building was officially opened in 2019' — a building-cost statement, not a hire rate. Booking is quote-based (enquiry form / events@tcd.ie; the Events team 'finalise your bespoke proposal'). estimated_cost_usd stays null (cost_basis unknown); no rate-derived estimate is possible without a published rate."
+  },
+  "booking_url": "https://www.visittrinity.ie/make-an-enquiry/",
+  "booking_path": {
+    "official": {
+      "route": "Enquiry-first: FAQ answer 'To get started, please complete our Enquiry Form. Our Events team will review your requirements and contact you within 24-48 hours. From there, we will pair you with a dedicated Events Manager to arrange site visits, discuss tailored layouts, and finalise your bespoke proposal.' Enquiry page: 'Please complete the enquiry form, or contact us at events@tcd.ie.' Contact page: 'Meetings &amp; Events contact' — events@tcd.ie / +353 18964477; 'General Enquiries contact' — enquiries@tcd.ie. Brochures are gated behind the request-a-brochure form ('you’ll be able to download our brochures covering Trinity&#8217;s venues, facilities and specifications'). No online booking engine or payment on the captured site.",
+      "captures": ["captures/venues/trinity-college-dublin-events-programme/tcd-faqs.html", "captures/venues/trinity-college-dublin-events-programme/tcd-make-an-enquiry.html", "captures/venues/trinity-college-dublin-events-programme/tcd-contact-us.html", "captures/venues/trinity-college-dublin-events-programme/tcd-request-a-brochure.html"],
+      "quotes": ["To get started, please complete our Enquiry Form.", "Please complete the enquiry form, or contact us at", "events@tcd.ie", "+353 18964477", "Meetings &amp; Events contact"]
+    },
+    "agency": {
+      "route": "None — the venue sells direct through the Events team; no booking agency appears on any captured page.",
+      "captures": []
+    }
+  },
+  "opening_hours": null,
+  "closing_time": null,
+  "max_booking_hours": null,
+  "event_window_status": "unknown",
+  "event_window_evidence": null,
+  "event_window": {
+    "supports_09_17_day": "unknown — no event opening/closing hours are printed on any captured page; question raised (event_window).",
+    "note": "The pages print hire-AVAILABILITY windows, not daily hours: Conference Centre 'Early May to end of August, with limited availability through the year'; Business School 'Outside of teaching times'; Hamilton 'Outside the academic term' (FAQ: 'The theatres can be booked for events and conferences outside the academic term.'); BSI 'When not in use for teaching'; Dining Hall 'When not in use during the academic year'; Regent House 'Outside the academic year'. Whether a 09:00-17:00 Saturday (or later) day is possible in 2027 must be confirmed with the Events team.",
+    "capture": null
+  },
+  "latitude": 53.3437061,
+  "longitude": -6.2544278,
+  "geo": {
+    "source_url": "https://nominatim.openstreetmap.org/search?q=Trinity+College+Dublin%2C+College+Green%2C+Dublin+2%2C+Ireland&format=jsonv2&limit=3&addressdetails=1",
+    "method": "OpenStreetMap Nominatim geocode of the campus printed on the contact page ('College Green / Dublin 2 / D02 PN40 / Ireland'); one request, 2026-12-05; raw response saved.",
+    "address_verified_from": "captures/venues/trinity-college-dublin-events-programme/tcd-contact-us.html ('College Green<br /> Dublin 2<br /> D02 PN40<br /> Ireland')",
+    "nominatim_result": "OSM way 311466843 (category 'amenity', type 'university') named 'Trinity College Dublin' at 53.3437061, -6.2544278 — the campus point.",
+    "capture": "captures/venues/trinity-college-dublin-events-programme/nominatim-trinity-college-dublin.json",
+    "geo_tier": "campus (amenity point); the pin marks the campus, not a specific hireable room — the documented venues span the main campus and the Pearse Street sites (see address_note)",
+    "failed_lookups": []
+  },
+  "photos": {
+    "operator_gallery": {
+      "source": "Visit Trinity venue pages + conferences-events hub (wp-content/uploads images on visittrinity.ie)",
+      "count": 9,
+      "images": [
+        {"url": "https://www.visittrinity.ie/wp-content/uploads/2023/01/venue-trinity-conference-centre-featured.jpg", "source_page": "captures/venues/trinity-college-dublin-events-programme/tcd-conferences-events.html", "alt": "view of lecture theatre in trinity conference centre", "view_kind": "interior", "view_kind_basis": "operator alt text on the hub page", "verified": {"status": 200, "content_type": "image/jpeg", "checked_on": "2026-12-05"}, "rights": "Operator-published image; hotlinked from the operator page, not copied into the repository and no further licence claimed", "rights_basis": "operator_page", "withheld": false},
+        {"url": "https://www.visittrinity.ie/wp-content/uploads/2023/01/venue-trinity-business-school-featured.jpg", "source_page": "captures/venues/trinity-college-dublin-events-programme/tcd-conferences-events.html", "alt": "entrance to the trinity business school", "view_kind": "exterior", "view_kind_basis": "operator alt text on the hub page", "verified": {"status": 200, "content_type": "image/jpeg", "checked_on": "2026-12-05"}, "rights": "Operator-published image; hotlinked from the operator page, not copied into the repository and no further licence claimed", "rights_basis": "operator_page", "withheld": false},
+        {"url": "https://www.visittrinity.ie/wp-content/uploads/2023/01/venue-hamilton-conference-centre-featured.jpg", "source_page": "captures/venues/trinity-college-dublin-events-programme/tcd-conferences-events.html", "alt": "stairs leading up to the hamilton conference centre tcd", "view_kind": "exterior", "view_kind_basis": "operator alt text on the hub page", "verified": {"status": 200, "content_type": "image/jpeg", "checked_on": "2026-12-05"}, "rights": "Operator-published image; hotlinked from the operator page, not copied into the repository and no further licence claimed", "rights_basis": "operator_page", "withheld": false},
+        {"url": "https://www.visittrinity.ie/wp-content/uploads/2023/01/venue-trinity-chapel-featured.jpg", "source_page": "captures/venues/trinity-college-dublin-events-programme/tcd-conferences-events.html", "alt": "trinity chapel with stained glass windows and wood panelling", "view_kind": "interior", "view_kind_basis": "operator alt text on the hub page", "verified": {"status": 200, "content_type": "image/jpeg", "checked_on": "2026-12-05"}, "rights": "Operator-published image; hotlinked from the operator page, not copied into the repository and no further licence claimed", "rights_basis": "operator_page", "withheld": false},
+        {"url": "https://www.visittrinity.ie/wp-content/uploads/2023/01/3W2A6893altcp003-1.jpg", "source_page": "captures/venues/trinity-college-dublin-events-programme/tcd-hamilton.html", "alt": "plants overflowing from a white railing from high above", "view_kind": "interior", "view_kind_basis": "operator alt text on the Hamilton page", "verified": {"status": 200, "content_type": "image/jpeg", "checked_on": "2026-12-05"}, "rights": "Operator-published image; hotlinked from the operator page, not copied into the repository and no further licence claimed", "rights_basis": "operator_page", "withheld": false},
+        {"url": "https://www.visittrinity.ie/wp-content/uploads/2023/01/Trinity-Business-School-Landscape_0000s_0000_Layer-9.jpg", "source_page": "captures/venues/trinity-college-dublin-events-programme/tcd-business-school.html", "alt": "downwards view of businesspeople in a lobby at an event", "view_kind": "interior", "view_kind_basis": "operator alt text on the Business School page", "verified": {"status": 200, "content_type": "image/jpeg", "checked_on": "2026-12-05"}, "rights": "Operator-published image; hotlinked from the operator page, not copied into the repository and no further licence claimed", "rights_basis": "operator_page", "withheld": false},
+        {"url": "https://www.visittrinity.ie/wp-content/uploads/2023/01/SM_1561_0370_web_PhotoBySteMurray.jpg", "source_page": "captures/venues/trinity-college-dublin-events-programme/tcd-long-room.html", "alt": "Brian Boru's harp on display in the Long Room", "alt_note": "the capture file carries the apostrophe as &#039; ('Brian Boru&#039;s harp on display in the Long Room'); the rendered alt reads as recorded", "view_kind": "interior", "view_kind_basis": "operator alt text on the Long Room page", "verified": {"status": 200, "content_type": "image/jpeg", "checked_on": "2026-12-05"}, "rights": "Operator-published image; hotlinked from the operator page, not copied into the repository and no further licence claimed", "rights_basis": "operator_page", "withheld": false},
+        {"url": "https://www.visittrinity.ie/wp-content/uploads/2023/01/Atrium2.jpg", "source_page": "captures/venues/trinity-college-dublin-events-programme/tcd-dining-hall.html", "alt": "the atrium venue in trinity college dublin", "view_kind": "interior", "view_kind_basis": "operator alt text on the Dining Hall page", "verified": {"status": 200, "content_type": "image/jpeg", "checked_on": "2026-12-05"}, "rights": "Operator-published image; hotlinked from the operator page, not copied into the repository and no further licence claimed", "rights_basis": "operator_page", "withheld": false},
+        {"url": "https://www.visittrinity.ie/wp-content/uploads/2023/01/1592-About.jpg", "source_page": "captures/venues/trinity-college-dublin-events-programme/tcd-the-1592.html", "alt": "Image of tables, chairs and a chandelier in the 1592 Restaurant at Trinity", "view_kind": "interior", "view_kind_basis": "operator alt text on The 1592 page", "verified": {"status": 200, "content_type": "image/jpeg", "checked_on": "2026-12-05"}, "rights": "Operator-published image; hotlinked from the operator page, not copied into the repository and no further licence claimed", "rights_basis": "operator_page", "withheld": false}
+      ],
+      "rights": "Operator-published images on visittrinity.ie; hotlinked from the operator pages, not copied into the repository and no further licence claimed",
+      "rights_basis": "operator_page",
+      "note": "Image content not visually verified (no vision tooling in this lane); URLs recorded verbatim from the captures; every URL live-verified HTTP 200 image/jpeg on 2026-12-05. One representative image per major venue type (theatre interior, business-school entrance, Hamilton entrance/stairs, chapel interior, Hamilton interior detail, business-school lobby, Long Room, Dining Hall atrium, The 1592).",
+      "captures": ["captures/venues/trinity-college-dublin-events-programme/tcd-conferences-events.html", "captures/venues/trinity-college-dublin-events-programme/tcd-hamilton.html", "captures/venues/trinity-college-dublin-events-programme/tcd-business-school.html", "captures/venues/trinity-college-dublin-events-programme/tcd-long-room.html", "captures/venues/trinity-college-dublin-events-programme/tcd-dining-hall.html", "captures/venues/trinity-college-dublin-events-programme/tcd-the-1592.html"]
+    },
+    "wikimedia": "Not used — the operator gallery depicts the venues; the rule admits Wikimedia only where it depicts a room the operator gallery does not cover.",
+    "withheld": []
+  },
+  "food_drink_checks": {
+    "venue_catering": {
+      "status": "in_house_available",
+      "evidence": "FAQ answer: 'All catering on campus is provided by Trinity’s in-house catering team.' with a preferred-supplier fallback ('If our in-house team isn’t available for your date, we’ll put you in touch with one of our trusted preferred suppliers'). The eat page lists on-campus outlets (The Buttery, Perch Café, Enquire Restaurant).",
+      "question": "Confirm the catering route for the booked space (in-house team vs preferred supplier) and what is bookable for a 50-125 person day.",
+      "captures": ["captures/venues/trinity-college-dublin-events-programme/tcd-faqs.html", "captures/venues/trinity-college-dublin-events-programme/tcd-eat.html"],
+      "quotes": ["All catering on campus is provided by Trinity’s in-house catering team.", "we’ll put you in touch with one of our trusted preferred suppliers"]
+    },
+    "delivery_allowed": {
+      "status": "unknown",
+      "note": "No captured page states a delivery or outside-catering policy. The FAQ's preferred-supplier fallback is an in-house substitute route, not a delivery rule.",
+      "question": "Are outside catering deliveries allowed (e.g. a self-arranged caterer for a community event), or is the in-house/preferred-supplier route exclusive?",
+      "captures": []
+    },
+    "alcohol_allowed": {
+      "status": "unknown_event_licence_question",
+      "note": "Event alcohol is a licence question. No captured page states an event alcohol policy; the only venue-use statement in that family is the Long Room's 'Live acoustic music permitted, lectern with microphone available' (music, not alcohol). Never recorded as yes without a captured statement.",
+      "question": "What is the event alcohol position for a private community event (licence, who may serve, permitted hours)?",
+      "captures": ["captures/venues/trinity-college-dublin-events-programme/tcd-long-room.html"],
+      "quotes": ["Live acoustic music permitted, lectern with microphone available"]
+    }
+  },
+  "transit": [
+    {"station": "Pearse Station", "lines": null, "walk": "just a short walk", "source": "Visit Trinity venue pages (Hamilton Conference Centre; Trinity Biomedical Sciences Institute)", "capture": "captures/venues/trinity-college-dublin-events-programme/tcd-hamilton.html", "locator": "page intro: 'a bright, modern venue just a short walk from Pearse Station'; FAQ answer to 'What is the nearest train station?': 'Pearse Station is just a short walk away'"},
+    {"station": "Pearse Station", "lines": null, "walk": "close to", "source": "Visit Trinity venue page (Trinity Biomedical Sciences Institute)", "capture": "captures/venues/trinity-college-dublin-events-programme/tcd-biomedical.html", "locator": "FAQ answer: 'The Institute is on Pearse Street, close to Pearse Station.'"},
+    {"station": "unknown (main campus)", "lines": null, "note": "No station or stop is printed for the main-campus venues (Conference Centre, Examination Hall, Long Room, Chapel, Dining Hall, Regent House, Museum Building, The 1592) on any captured page; the contact and accessibility pages carry no transit block.", "question": "Which station/stop is nearest the main-campus venues, and what access do you recommend for 50-125 attendees (no Luas/bus/Dart stop is printed on visittrinity.ie)?", "source": "explicit unknown", "captures": []}
+  ],
+  "source_url": "https://www.visittrinity.ie/conferences-events/",
+  "source_title": "Conference & Event Venues Dublin | Trinity College Dublin",
+  "accessed_on": "2026-12-05",
+  "candidate_source": {
+    "name": "Trinity College Dublin - Events Programme",
+    "source_url": "https://www.visittrinity.ie/conferences-events/",
+    "accessed_on": "2026-12-05",
+    "capture": "captures/discovery/tcd-conferences-events.html; captures/discovery/tcd-conference-centre.html; captures/discovery/tcd-business-school.html; captures/discovery/tcd-hamilton.html; captures/discovery/tcd-biomedical.html",
+    "capacity_published": "Trinity Conference Centre: host up to 400 delegates; Burke Theatre up to 400 guests, or 550 with live streaming between Burke and Emmet Theatres. Trinity Business School: max capacity 600; Dargan Auditorium up to 500 guests. Hamilton Conference Centre: MacNeill Theatre up to 300, Joly up to 200, Maxwell up to 100, Synge/Salmon up to 66. Trinity Biomedical Sciences Institute: two tiered theatres up to 300 each.",
+    "fit_reason": "Ireland's oldest university runs a dedicated events team across heritage and modern rooms (Conference Centre, Business School, Hamilton, Biomedical Sciences Institute, Examination Hall, Long Room, Chapel); several rooms land in or near the 50-125 band and the campus sits beside the city centre."
+  },
+  "sources": [
+    {"url": "https://www.visittrinity.ie/conferences-events/", "title": "Conference & Event Venues Dublin | Trinity College Dublin", "http_code": 200, "accessed_on": "2026-12-05", "capture": "captures/venues/trinity-college-dublin-events-programme/tcd-conferences-events.html", "role": "candidate source + hub: venue cards (11 venues), 'up to 1,000 guests, with on-campus accommodation', Events team, brochure gate"},
+    {"url": "https://www.visittrinity.ie/venue/trinity-conference-centre/", "title": "Trinity Conference Centre | Conference Venue Dublin", "http_code": 200, "accessed_on": "2026-12-05", "capture": "captures/venues/trinity-college-dublin-events-programme/tcd-conference-centre.html", "role": "Conference Centre: room table (Burke/Synge/Emmet/Davis/Swift/Uí Chadhain/Boardroom/Classrooms), quick stats (400/550 streamed), FAQ (550 streaming; boardroom + 30 classrooms 5-100), availability window"},
+    {"url": "https://www.visittrinity.ie/venue/trinity-business-school/", "title": "Trinity Business School | Meeting & Event Venue Dublin", "http_code": 200, "accessed_on": "2026-12-05", "capture": "captures/venues/trinity-college-dublin-events-programme/tcd-business-school.html", "role": "Business School: room table (Dargan 500/McNabb 185/Maharry 135), quick stats (max 600), availability 'Outside of teaching times'"},
+    {"url": "https://www.visittrinity.ie/venue/hamilton-conference-centre/", "title": "Hamilton Conference Centre Hire | Trinity College Dublin", "http_code": 200, "accessed_on": "2026-12-05", "capture": "captures/venues/trinity-college-dublin-events-programme/tcd-hamilton.html", "role": "Hamilton: room table (MacNeill/Joly/Maxwell/Synge/Salmon), FAQ (66-300 delegates; outside academic term; Pearse Station), interior photo"},
+    {"url": "https://www.visittrinity.ie/venue/trinity-biomedical-sciences-institute/", "title": "Trinity Biomedical Sciences Institute | Venue Hire Dublin", "http_code": 200, "accessed_on": "2026-12-05", "capture": "captures/venues/trinity-college-dublin-events-programme/tcd-biomedical.html", "role": "BSI: room table (Tercentenary/Stanley Quek 300 each), advanced AV + video conferencing, 'on Pearse Street, close to Pearse Station'"},
+    {"url": "https://www.visittrinity.ie/venue/examination-hall/", "title": "Examination Hall Hire | Trinity College Dublin Venue", "http_code": 200, "accessed_on": "2026-12-05", "capture": "captures/venues/trinity-college-dublin-events-programme/tcd-examination-hall.html", "role": "Examination Hall: 400 seated or standing, PA system, Front Square landmark"},
+    {"url": "https://www.visittrinity.ie/venue/the-long-room/", "title": "The Long Room Venue Hire | Trinity College Dublin", "http_code": 200, "accessed_on": "2026-12-05", "capture": "captures/venues/trinity-college-dublin-events-programme/tcd-long-room.html", "role": "Long Room: 200 standing, live acoustic music permitted, Long Room photo"},
+    {"url": "https://www.visittrinity.ie/venue/trinity-chapel/", "title": "Trinity Chapel | Venue Hire at Trinity College Dublin", "http_code": 200, "accessed_on": "2026-12-05", "capture": "captures/venues/trinity-college-dublin-events-programme/tcd-chapel.html", "role": "Chapel: 300, graduate-wedding condition, not wheelchair accessible"},
+    {"url": "https://www.visittrinity.ie/venue/dining-hall/", "title": "Dining Hall Hire | Trinity College Dublin Event Venue", "http_code": 200, "accessed_on": "2026-12-05", "capture": "captures/venues/trinity-college-dublin-events-programme/tcd-dining-hall.html", "role": "Dining Hall: 450 standing / 250 seated, atrium access, academic-year availability"},
+    {"url": "https://www.visittrinity.ie/venue/regent-house/", "title": "Regent House Hire | Trinity College Dublin Event Venue", "http_code": 200, "accessed_on": "2026-12-05", "capture": "captures/venues/trinity-college-dublin-events-programme/tcd-regent-house.html", "role": "Regent House: 140 standing / 80 seated, LCD projector + screen + podium + microphone"},
+    {"url": "https://www.visittrinity.ie/venue/museum-building/", "title": "Museum Building Hire | Trinity College Dublin Event Venue", "http_code": 200, "accessed_on": "2026-12-05", "capture": "captures/venues/trinity-college-dublin-events-programme/tcd-museum-building.html", "role": "Museum Building: 150, filming/photography/receptions"},
+    {"url": "https://www.visittrinity.ie/venue/the-1592/", "title": "The 1592 | Event Space Hire at Trinity College Dublin", "http_code": 200, "accessed_on": "2026-12-05", "capture": "captures/venues/trinity-college-dublin-events-programme/tcd-the-1592.html", "role": "The 1592: 45 / two private dining rooms seating 14 each, microphone on request"},
+    {"url": "https://www.visittrinity.ie/conferences-events/faqs/", "title": "Venue Hire & Conference FAQs | Trinity College Dublin", "http_code": 200, "accessed_on": "2026-12-05", "capture": "captures/venues/trinity-college-dublin-events-programme/tcd-faqs.html", "role": "FAQ: enquiry route (24-48h + Events Manager), max capacity 1,000 in shared adjoining spaces, in-house catering + preferred-supplier fallback"},
+    {"url": "https://www.visittrinity.ie/conferences-events/choose-your-event-type/", "title": "Event Types at Trinity College Dublin | Venue Hire", "http_code": 200, "accessed_on": "2026-12-05", "capture": "captures/venues/trinity-college-dublin-events-programme/tcd-choose-event-type.html", "role": "event-type overview (no capacity/rate facts)"},
+    {"url": "https://www.visittrinity.ie/conferences-events/your-delegate-experience/", "title": "Conference Delegate Experiences | Trinity College Dublin", "http_code": 200, "accessed_on": "2026-12-05", "capture": "captures/venues/trinity-college-dublin-events-programme/tcd-delegate-experience.html", "role": "delegate experience (Book of Kells visits, theatre show, accommodation; no capacity/rate facts)"},
+    {"url": "https://www.visittrinity.ie/book-now/", "title": "Book of Kells Experience | Tickets | Visit Trinity", "http_code": 200, "accessed_on": "2026-12-05", "capture": "captures/venues/trinity-college-dublin-events-programme/tcd-book-now.html", "role": "visitor-attraction booking (Book of Kells tickets + opening hours — not event hire; source of the € ticket prices recorded in cost_evidence)"},
+    {"url": "https://www.visittrinity.ie/make-an-enquiry/", "title": "Event & Venue Hire Enquiry | Trinity College Dublin", "http_code": 200, "accessed_on": "2026-12-05", "capture": "captures/venues/trinity-college-dublin-events-programme/tcd-make-an-enquiry.html", "role": "enquiry form route: 'Please complete the enquiry form, or contact us at events@tcd.ie'"},
+    {"url": "https://www.visittrinity.ie/request-a-brochure/", "title": "Event & Venue Hire Enquiry | Trinity College Dublin", "http_code": 200, "accessed_on": "2026-12-05", "capture": "captures/venues/trinity-college-dublin-events-programme/tcd-request-a-brochure.html", "role": "gated brochure request (venues/facilities/specifications brochures behind the form)"},
+    {"url": "https://www.visittrinity.ie/contact-us/", "title": "Contact Us | Visit Trinity College Dublin", "http_code": 200, "accessed_on": "2026-12-05", "capture": "captures/venues/trinity-college-dublin-events-programme/tcd-contact-us.html", "role": "contact page: campus address 'College Green / Dublin 2 / D02 PN40 / Ireland'; Meetings & Events events@tcd.ie / +353 18964477; General Enquiries enquiries@tcd.ie"},
+    {"url": "https://www.visittrinity.ie/accessibility/", "title": "Accessibility", "http_code": 200, "accessed_on": "2026-12-05", "capture": "captures/venues/trinity-college-dublin-events-programme/tcd-accessibility.html", "role": "accessibility page (no transit block; no event hours)"},
+    {"url": "https://www.visittrinity.ie/filming-production/", "title": "Filming Locations Dublin | Film at Trinity College Dublin", "http_code": 200, "accessed_on": "2026-12-05", "capture": "captures/venues/trinity-college-dublin-events-programme/tcd-filming.html", "role": "production-filming page ('period dramas, TV, adverts and photo shoots, with crew support') — not an event-recording policy"},
+    {"url": "https://www.visittrinity.ie/eat/", "title": "Eat at Trinity College Dublin | Visit Trinity", "http_code": 200, "accessed_on": "2026-12-05", "capture": "captures/venues/trinity-college-dublin-events-programme/tcd-eat.html", "role": "on-campus dining outlets (The Buttery, Perch Café, Enquire Restaurant) with their own opening hours"},
+    {"url": "https://www.visittrinity.ie/venue-hire-partnerships/", "title": "Venue Hire Dublin | Events & Partnerships at Trinity College", "http_code": 200, "accessed_on": "2026-12-05", "capture": "captures/venues/trinity-college-dublin-events-programme/tcd-venue-hire-partnerships.html", "role": "partnership page (no capacity/rate facts)"},
+    {"url": "https://www.visittrinity.ie/conferences-events/explore-trinitys-venues/", "title": "Event Venues in Dublin City Centre | Trinity College Dublin", "http_code": 200, "accessed_on": "2026-12-05", "capture": "captures/venues/trinity-college-dublin-events-programme/tcd-explore-venues.html", "role": "venues explore page: venue cards with 'Up to' summaries (Long Room 200, Examination Hall 400, Dining Hall 450, Regent House 140, The 1592 45, Chapel 300, Museum Building 150) — corroborate the venue pages"},
+    {"url": "https://www.visittrinity.ie/event-type/conferences/", "title": "Conference Venues Dublin | Trinity College Dublin", "http_code": 200, "accessed_on": "2026-12-05", "capture": "captures/venues/trinity-college-dublin-events-programme/tcd-event-type-conferences.html", "role": "conferences event-type page: venue cards ('Up to 400' Conference Centre, 'Up to 300' Hamilton, 'Up to 500' Business School — the Business School card prints 500 vs the page's 'Max capacity 600', see notes)"},
+    {"url": "https://www.visittrinity.ie/event-type/corporate-events-and-meetings/", "title": "Corporate Event Venues Dublin | Trinity College Dublin", "http_code": 200, "accessed_on": "2026-12-05", "capture": "captures/venues/trinity-college-dublin-events-programme/tcd-event-type-corporate.html", "role": "corporate event-type page: venue cards ('Up to 140' Regent House etc.) + banqueting-team mention"},
+    {"url": "https://nominatim.openstreetmap.org/search?q=Trinity+College+Dublin%2C+College+Green%2C+Dublin+2%2C+Ireland&format=jsonv2&limit=3&addressdetails=1", "title": "Nominatim geocode response (JSON)", "http_code": 200, "accessed_on": "2026-12-05", "capture": "captures/venues/trinity-college-dublin-events-programme/nominatim-trinity-college-dublin.json", "role": "coordinate lookup at the printed campus address"}
+  ],
+  "needs_human_verify": true,
+  "verification_questions": [
+    "Is a full-day Saturday booking in 2027 available? The pages print hire-availability windows, not dates: Conference Centre 'Early May to end of August, with limited availability through the year'; Business School 'Outside of teaching times'; Hamilton 'Outside the academic term'; BSI 'When not in use for teaching'; Dining Hall 'When not in use during the academic year'; Regent House 'Outside the academic year'. Confirm the 2027 Saturday window and any security/supervision conditions for a community event.",
+    "Which space fits a 50-125 attendee day? Published in-band rooms: Conference Centre Swift/Uí Chadhain Theatres + Classrooms 'Up to 100 guests' (FAQ: 'a boardroom and 30 classrooms seating between 5 and 100'); Hamilton Maxwell 'Up to 100 guests' + Synge/Salmon 'Up to 66 guests'; Regent House '80 seated'. Also confirm the nearest transit for the chosen space — no station is printed for the main-campus venues (Pearse Station is documented only for Hamilton and BSI).",
+    "No hire rate is published on any captured page (the € figures on visittrinity.ie are Book of Kells visitor-ticket prices). Ask for a written quote for a 09:00-17:00 day (space, AV, staffing, cleaning) via the enquiry form / events@tcd.ie.",
+    "Obtain a written, binding quote — the FAQ says the Events team 'finalise your bespoke proposal'; confirm what the quote includes (AV, staffing, cleaning) and whether it is binding for a free community-run event.",
+    "No Wi-Fi statement on any captured page; confirm guest-accessible Wi-Fi for 50-125 attendees in the booked space and how it is provided.",
+    "Confirm the AV package included for the booked space (the quick-stats list 'Tech' = 'AV in every theatre, large screen, projector, lectern, handheld and lapel microphones' for the Conference Centre and Hamilton, but the Chapel lists only 'Microphones available' and The 1592 'A microphone is available on request') and the booking terms (deposit, cancellation, insurance) — none are published on visittrinity.ie.",
+    "No event opening/closing hours are printed on any captured page; confirm the booked space's permitted hours — is a 09:00-17:00 day (or later) possible, and what are set-up/access times?",
+    "Confirm the catering and alcohol rules for the booked space: the FAQ states all catering is by Trinity's in-house team (with a trusted-preferred-supplier fallback); no captured page states a delivery rule or an event alcohol position (a university hall is an event-licence question)."
+  ],
+  "verification_question_kinds": ["availability", "room_assignment", "cost_unknown", "final_quote", "wifi", "booking_terms", "event_window", "booking_terms"],
+  "access_issues": [],
+  "notes": [
+    "The candidate record's capacity_published figures are all confirmed by the deep-dive captures (Burke 400 / 550 streamed; Dargan 500; Business School max 600; Hamilton MacNeill 300 / Joly 200 / Maxwell 100 / Synge-Salmon 66; BSI two theatres 300 each) and the deep-dive adds the full room tables plus the seven further venues the candidate record did not enumerate (Examination Hall 400, Long Room 200 standing, Chapel 300, Dining Hall 450 standing/250 seated, Regent House 140 standing/80 seated, Museum Building 150, The 1592 45). Nothing is left null against a capture that states numbers.",
+    "The Conference Centre room-table rows print '100m²' for every room (a template value on the operator's page); areas are not separately reliable, so capacities are quoted and areas are not.",
+    "The event-type/explore venue cards summarise Trinity Business School as 'Up to 500' while the Business School page's quick stats print 'Max capacity 600' (room table: Dargan Auditorium 'Up to 500 guests'); both figures are printed on TCD's own pages — recorded, not resolved. The cards also summarise the other venues ('Up to 400' Conference Centre, 'Up to 300' Hamilton, 'Up to 400' Examination Hall, 'Up to 450' Dining Hall, 'Up to 200' Long Room, 'Up to 300' Chapel, 'Up to 140' Regent House, 'Up to 150' Museum Building, 'Up to 45' The 1592), consistent with the venue pages.",
+    "Quote convention: quotes are recorded as they appear in the cited capture file; the visittrinity.ie pages split label/value pairs across elements and mix literal ’ with &#8217;/&#039; entities, so a quote may span tags or carry entities; the rendered page text reads as the quote suggests. Every quoted string was verified present in the cited file on 2026-12-05.",
+    "The conferences brochure is gated behind the request-a-brochure form ('you’ll be able to download our brochures covering Trinity&#8217;s venues, facilities and specifications') — not fetched; the enquiry route is recorded instead.",
+    "The discovery captures (captures/discovery/tcd-conferences-events.html and the four tcd venue captures) are the same URLs as this record's deep-dive re-fetches (all HTTP 200 both times); this record cites the deep-dive captures, and candidate_source cites the discovery captures.",
+    "No git commands run; candidates.json and all other read-only files untouched; no other batch's capture directories touched."
+  ]
+}

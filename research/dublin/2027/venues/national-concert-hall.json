@@ -1,0 +1,219 @@
+{
+  "record": "run-a-venue-deep-dive/1",
+  "city": "dublin-ie",
+  "task": "t_6720c1c3",
+  "generated_at": "2026-12-05",
+  "generated_by": "jnr-research",
+  "slug_rule_note": "slug = venue name lowercased, non-alphanumerics to hyphens (card rule), applied with the batch-1 interpretation (hyphen runs collapsed, no words dropped): 'National Concert Hall' -> 'national-concert-hall'.",
+  "event_context": "Decentralized AI Day profile (from candidates.json event_context): 50-125 attendees (50 preferred), Saturday preferred, 09:00-17:00 preferred / 09:00-18:00 acceptable (8-9h event duration), soft USD 5,000 budget, whole-2027 planning window, EUR local currency. No scoring in this lane.",
+  "slug": "national-concert-hall",
+  "name": "National Concert Hall",
+  "city_slug": "dublin-ie",
+  "category": "science_cultural_venue",
+  "venue_status": "open",
+  "venue_status_note": "Active venue: the live nch.ie site operates a full events programme (events listed through December 2026 and January 2027 on the captured homepage) and a Plan Your Visit section. nch.ie publishes NO venue-hire page: /venue-hire/ returned HTTP 404 on re-check 2026-12-05 (kept: nch-venue-hire-404-recheck.html, 48,252 bytes; the discovery capture nch-venue-hire.html recorded the same 404) and the 515-URL sitemap (nch-sitemap.xml) contains no 'hire' path. No closure signal on any captured page. Redevelopment context: nch.ie carries a 'Creating a world-renowned music campus for Ireland' programme — 'It is now in significant need of a comprehensive refurbishment to meet the diverse needs of today's audience' — with no closure or phase dates published on the captured pages (see notes).",
+  "address": "Earlsfort Terrace, Dublin 2, D02 N527, Ireland",
+  "address_note": "The NCH's own footer prints 'Earlsfort Terrace, Dublin 2, D02 N527, Ireland' (contact-us page and every Plan Your Visit page). The DCB partner listing prints the venue name twice in its address line: 'National Concert Hall, National Concert Hall, Earlsfort Terrace, Saint Kevin's, Dublin 2, Ireland' (recorded as printed). The Cvent listing prints 'Earlsfort Terrace, Dublin, Ireland, D02 N527'. The OSM/Nominatim venue hit displays the street address as '2, Hatch Street Upper' for the same D02 N527 building (OSM addressing; the venue's own address is Earlsfort Terrace).",
+  "address_verified_from": [
+    "captures/venues/national-concert-hall/nch-contact-us.html ('Earlsfort Terrace, Dublin 2, D02 N527, Ireland' in the Find Us footer)",
+    "captures/venues/national-concert-hall/nch-dcb-refetch.html ('National Concert Hall, National Concert Hall, Earlsfort Terrace, Saint Kevin's, Dublin 2, Ireland')",
+    "captures/venues/national-concert-hall/nch-cvent-listing.html ('Earlsfort Terrace, Dublin, Ireland, D02 N527')",
+    "captures/venues/national-concert-hall/geo-national-concert-hall-dublin.json (Nominatim venue hit, Eircode D02 N527)"
+  ],
+  "capacity_comfortable": 100,
+  "capacity_basis": "seated",
+  "capacity_note": "capacity_comfortable 100 / seated records the DCB listing's Carolan Room 'Theatre 100' row — the in-band seated figure for a 50-125 event (the candidate's own fit reason names 'Carolan (Theatre 100, Banquet 70, Cocktail 110) and John Field Banquet 110' as the rooms inside the 50-125 band). The venue headline is the Main Auditorium 'Theatre 1200' (the listing prints the room name 'The Main Auiditorium' — typo recorded as printed). The full DCB capacity table is recorded verbatim in capacity_public_stated and was re-fetched 2026-12-05 (nch-dcb-refetch.html; table identical to the discovery capture captures/discovery/nch-dcb.html, including the printed 'Auiditorium' typo and every figure). The Cvent listing adds third-party listing claims: Main Auditorium max 1200, John Field room max 450, Carolan Room max 110 / Theater 100, Upper Balcony max 300, The Iveagh Room max 60, The Terrace Café max 120, 'Standing capacity' 1,200 and 'Built' 1981 (label and value printed adjacently in the listing). HARDENED-RULE NOTE: nothing is left null against a capture that states numbers — the candidate's capacity_published figures are all confirmed by the cited DCB capture.",
+  "capacity_public_stated": [
+    {"space": "Main Auditorium (printed 'The Main Auiditorium')", "capacity": "Theatre 1200", "capture": "captures/venues/national-concert-hall/nch-dcb-refetch.html", "locator": "capacity table row: 'The Main Auiditorium' followed by 'Theatre' and '1200' (the listing prints the typo 'Auiditorium'); identical table in the discovery capture captures/discovery/nch-dcb.html"},
+    {"space": "John Field Room", "capacity": "Theatre 250 / Banquet 110 / Cocktail 450", "capture": "captures/venues/national-concert-hall/nch-dcb-refetch.html", "locator": "capacity table rows: 'John Field Room' + 'Theatre' '250' + 'Banquet' '110' + 'Cocktail' '450'"},
+    {"space": "The Carolan Room", "capacity": "Theatre 100 / Banquet 70 / Cocktail 110 / Boardroom 22", "capture": "captures/venues/national-concert-hall/nch-dcb-refetch.html", "locator": "capacity table rows: 'The Carolan Room' + 'Theatre' '100' + 'Banquet' '70' + 'Cocktail' '110' + 'Boardroom' '22'"},
+    {"space": "Iveagh Room", "capacity": "Cocktail 40 / Classroom 40", "capture": "captures/venues/national-concert-hall/nch-dcb-refetch.html", "locator": "capacity table rows: 'Iveagh Room' + 'Cocktail' '40' + 'Classroom' '40'"},
+    {"space": "Cvent listing meeting-space table (third-party listing claims)", "capacity": "Main Auditorium max 1200; John Field room max 450; Carolan Room max 110 / Theater 100; Upper Balcony max 300; The Iveagh Room max 60; The Terrace Café max 120; venue details 'Standing capacity' 1,200 and 'Built' 1981 (printed adjacently)", "capture": "captures/venues/national-concert-hall/nch-cvent-listing.html", "locator": "meeting-space table (printed column headers Name, Room size, Maximum capacity, Theater; every room-size cell prints the placeholder '1 sq. ft.' — not recorded as a fact) + venue-details block ('Standing capacity' '1,200', 'Built' '1981')"},
+    {"space": "DCB listing description (room names, no figures)", "capacity": "'With our Main Auditorium, John Field Room, Carolan Room and Iveagh Room there is a significant choice for hirers depending on the requirements of the event.'", "capture": "captures/venues/national-concert-hall/nch-dcb-refetch.html", "locator": "description paragraph"},
+    {"space": "NCH contact page (room names, no figures)", "capacity": "'The NCH Box Office is open 2 hours prior to Main Stage events. 1 hour prior to John Field Room, Kevin Barry Recital Room or Studio events on Sundays and Bank Holidays (including Good Friday).' — names Main Stage, John Field Room, Kevin Barry Recital Room and Studio spaces", "capture": "captures/venues/national-concert-hall/nch-contact-us.html", "locator": "Opening Hours block"}
+  ],
+  "screen_status": "unknown",
+  "wifi_status": "unknown",
+  "catering_policy": "in_house_available",
+  "recording_suitability": "unknown",
+  "technical_facts": {
+    "screen": {
+      "status": "unknown",
+      "evidence": "No per-room screen detail is published on any captured page. The DCB listing's Facilities block tags 'AV Equipment'; the listing description says 'From equipment hire to specialised lighting, our on-site team will be happy to discuss all your requirements.' The Cvent listing's amenities tag 'Lighting'.",
+      "captures": ["captures/venues/national-concert-hall/nch-dcb-refetch.html", "captures/venues/national-concert-hall/nch-cvent-listing.html"],
+      "question": "Is a screen/projector provided in the booked room, and what does the venue's 'AV Equipment' facility tag and 'equipment hire' offer actually cover?"
+    },
+    "wifi": {
+      "status": "unknown",
+      "evidence": null,
+      "note": "No operator-published Wi-Fi statement on any nch.ie page. The Cvent listing tags 'Internet access' and its FAQ answers 'Internet is available, but the context does not specify whether it is free Wi-Fi.' — a third-party listing claim, not an operator statement.",
+      "captures": ["captures/venues/national-concert-hall/nch-cvent-listing.html"],
+      "question": "Is guest-accessible Wi-Fi available for 50-125 attendees in the booked space, and is it free?"
+    },
+    "recording": {
+      "status": "unknown",
+      "evidence": "The published rules are audience-facing: FAQ 'Photography and recording during performances is not permitted unless the artist indicates otherwise on the night. You are very welcome to take photos at the end of the concert to mark the occasion.'; ticket Terms 'Glasses, bottles, cameras and recording equipment etc. are not allowed in the auditorium.' No recording/streaming policy for private hire is published on any captured page.",
+      "note": "Recording capability for a private community event is not published; the audience rules do not directly govern a private hire, but they show auditorium restrictions exist. Question raised.",
+      "captures": ["captures/venues/national-concert-hall/nch-faqs.html", "captures/venues/national-concert-hall/nch-terms-conditions.html"],
+      "question": "Is self-run recording/streaming of a private event permitted, and what equipment (cameras, microphones, streaming) does the venue provide?"
+    },
+    "catering": {
+      "status": "in_house_available",
+      "evidence": "The DCB listing says the venue accommodates '...a range of entertainment, business and social events, from seminars and meetings to conferences and banquet dinners.' The operator publishes The Terrace Restaurant (morning/lunch/dinner/drinks menus, phone +353 14170090, OpenTable reservations), four bars ('We have four bars situated within the building offering a full selection of wines, champagne, spirits, beers juices and soft drinks.') including a 'Coffee Dock Area' offering 'a large selection of coffees, teas, soft drinks, juices, pastries, soup, sandwiches and other delights'; the FAQ confirms 'There are four bars, a tea coffee/snack bar and our onsite restaurant, The Terrace, at the National Concert Hall, all of which open before concerts and again during intervals.' FAQ also: 'Food and drink are not permitted in the auditorium.'",
+      "note": "The published F&B facts are outlet/performance-facing; the private-event catering arrangement (who caters a hired room, whether The Terrace serves private functions) is not published. The 'banquet dinners' statement is the published basis for in_house_available.",
+      "captures": ["captures/venues/national-concert-hall/nch-dcb-refetch.html", "captures/venues/national-concert-hall/nch-terrace-restaurant.html", "captures/venues/national-concert-hall/nch-bars-at-the-nch.html", "captures/venues/national-concert-hall/nch-faqs.html"]
+    }
+  },
+  "estimated_cost_usd": null,
+  "cost_basis": "unknown",
+  "cost_local_amount": null,
+  "cost_local_currency": null,
+  "hourly_rate_usd": null,
+  "estimated_hours": null,
+  "rate_estimate_note": null,
+  "hourly_rate_local": null,
+  "rate_currency": null,
+  "cost_rate_unit": "unknown",
+  "cost_evidence": {
+    "value": "No venue-hire rate is published on any captured page: nch.ie has no venue-hire page (/venue-hire HTTP 404 on re-check 2026-12-05; the 515-URL sitemap carries no hire path), and neither the DCB partner listing nor the Cvent listing prints a rate. Cost stays unknown with a cost_unknown question and a final-quote request; no rate-derived estimate is possible.",
+    "captures": ["captures/venues/national-concert-hall/nch-venue-hire-404-recheck.html", "captures/venues/national-concert-hall/nch-sitemap.xml", "captures/venues/national-concert-hall/nch-dcb-refetch.html", "captures/venues/national-concert-hall/nch-cvent-listing.html"]
+  },
+  "booking_url": null,
+  "booking_path": {
+    "official": {
+      "route": "The DCB partner listing (the venue's own Dublin Convention Bureau page) is the published hire contact route: 'Caroline Feehily' '+353 1 417 0077' 'www.nch.ie' with an enquiry form ('Use the form below to contact the National Concert Hall'). nch.ie itself publishes no venue-hire page; general enquiries go through the nch.ie contact form, info@nch.ie, +3531 417 0077 (Box Office +3531 417 0000 is ticketing).",
+      "captures": ["captures/venues/national-concert-hall/nch-dcb-refetch.html", "captures/venues/national-concert-hall/nch-contact-us.html"],
+      "quotes": ["Caroline Feehily", "+353 1 417 0077", "www.nch.ie", "Use the form below to contact the National Concert Hall", "info@nch.ie"]
+    },
+    "agency": {
+      "route": "Cvent Supplier Network listing for The National Concert Hall (venue id 54f59141-0e15-47f7-af0a-b81d16eba9f1) with a 'Contact us' / request-quote path. No other booking agency appears on any captured page.",
+      "captures": ["captures/venues/national-concert-hall/nch-cvent-listing.html"]
+    }
+  },
+  "opening_hours": null,
+  "closing_time": null,
+  "max_booking_hours": null,
+  "event_window_status": "unknown",
+  "event_window_evidence": null,
+  "event_window": {
+    "supports_09_17_day": "unknown — no venue-hire opening/closing hours are published on any captured page. The published hours are outlet/box-office hours, not a hire window: Box Office 'Monday to Friday 10.00AM – 6.00PM' (phonelines 'Monday to Friday 10.00AM – 4.00PM'); The Terrace 'opens Monday to Friday 9:30am to 3pm serving a Morning Menu from 9:30am to 12pm & a Lunch Menu from 12pm to 3pm', 'reopens at 5:30pm to 7:30pm serving dinner for Main Stage performances only', and 'is open on Saturday and Sundays for Main Stage performances only'; bars 'open 90 minutes hours prior to Main Stage concerts' (printed wording). Whether a 09:00-17:00 (or 09:00-18:00) private hire day is supported must be asked of the venue.",
+    "note": "opening_hours / closing_time / max_booking_hours stay null because no hire window is published; the event_window verification question asks the venue directly.",
+    "capture": "captures/venues/national-concert-hall/nch-contact-us.html; captures/venues/national-concert-hall/nch-terrace-restaurant.html; captures/venues/national-concert-hall/nch-bars-at-the-nch.html"
+  },
+  "latitude": 53.334749,
+  "longitude": -6.2590836,
+  "geo": {
+    "source_url": "https://nominatim.openstreetmap.org/search?q=National+Concert+Hall%2C+Dublin%2C+Ireland&format=json&limit=5&addressdetails=1",
+    "method": "Nominatim geocode (2026-12-05, descriptive User-Agent coe-events-venue-research/1.0): amenity/theatre hit 'National Concert Hall, 2, Hatch Street Upper, Saint Kevins Ward 1986, Dublin, County Dublin, Leinster, D02 N527, Ireland' at 53.3347490, -6.2590836 — the Eircode D02 N527 matches the venue's own published Eircode (nch.ie footer 'Earlsfort Terrace, Dublin 2, D02 N527, Ireland'). Corroborating hits in the same capture set: 'National Concert Hall visitor parking' (amenity/parking, 53.3347888, -6.2583685, 'Earlsfort Terrace') and the 'Earlsfort Terrace' street hit (highway/secondary, 53.3350094, -6.2579523).",
+    "address_verified_from": "captures/venues/national-concert-hall/nch-contact-us.html ('Earlsfort Terrace, Dublin 2, D02 N527, Ireland'); captures/venues/national-concert-hall/nch-dcb-refetch.html ('Earlsfort Terrace, Saint Kevin's, Dublin 2')",
+    "capture": "captures/venues/national-concert-hall/geo-national-concert-hall-dublin.json (venue hit); captures/venues/national-concert-hall/geo-national-concert-hall.json (visitor-parking hit); captures/venues/national-concert-hall/geo-earlsfort-terrace-street.json (street hit)",
+    "geo_tier": "venue point (amenity/theatre). OSM street addressing prints '2, Hatch Street Upper' for the same D02 N527 building; the venue's own address is Earlsfort Terrace. The pin marks the NCH building.",
+    "failed_lookups": [
+      "First query 'National Concert Hall, Earlsfort Terrace, Dublin 2, Ireland' (limit 3) returned only the 'National Concert Hall visitor parking' amenity — no hall hit; re-queried as 'National Concert Hall, Dublin, Ireland' (limit 5), which returned the venue point.",
+      "Nominatim returned HTTP 629 (a Varnish cache error; the transient error body was not retained — the successful retry overwrote the same output file) for the first geocode attempts on 2026-12-05 with a browser User-Agent; the retry with a descriptive User-Agent returned 200 JSON. Both attempts are logged in _fetch.log."
+    ]
+  },
+  "photos": {
+    "operator_gallery": {
+      "source": "The NCH's own pages on nch.ie (Plan Your Visit, Getting to the NCH, The Terrace Restaurant), /media/ CDN images",
+      "count": 6,
+      "images": [
+        {"url": "https://www.nch.ie/media/q0qhfik0/national-concert-hall-3.jpg?width=1280", "source_page": "captures/venues/national-concert-hall/nch-getting-to-the-nch.html", "alt": "Wide shot of National Concert Hall building taken from across the street", "alt_basis": "operator alt text on the Getting to the NCH page", "view_kind": "exterior", "view_kind_basis": "operator alt text describes a wide exterior shot of the building", "verified": {"status": 200, "content_type": "image/jpeg", "checked_on": "2026-12-05"}, "rights": "Operator-published image on nch.ie; hotlinked from the operator page, not copied into the repository and no further licence claimed", "rights_basis": "operator_page", "withheld": false},
+        {"url": "https://www.nch.ie/media/qfvcoxwm/national-concert-hall-1.jpg?width=640", "source_page": "captures/venues/national-concert-hall/nch-plan-your-visit.html", "alt": "Outdoor image of front entrance to NCH with pink flowers at left of image", "alt_basis": "operator alt text on the Plan Your Visit page", "view_kind": "entrance", "view_kind_basis": "operator alt text describes the front entrance", "verified": {"status": 200, "content_type": "image/jpeg", "checked_on": "2026-12-05"}, "rights": "Operator-published image on nch.ie; hotlinked from the operator page, not copied into the repository and no further licence claimed", "rights_basis": "operator_page", "withheld": false},
+        {"url": "https://www.nch.ie/media/2redqyqr/national-concert-hall-2.jpg?width=640", "source_page": "captures/venues/national-concert-hall/nch-plan-your-visit.html", "alt": "Outdoor shot of the doors and pillars at the front of the National Concert Hall", "alt_basis": "operator alt text on the Plan Your Visit page", "view_kind": "entrance", "view_kind_basis": "operator alt text describes the front doors and pillars", "verified": {"status": 200, "content_type": "image/jpeg", "checked_on": "2026-12-05"}, "rights": "Operator-published image on nch.ie; hotlinked from the operator page, not copied into the repository and no further licence claimed", "rights_basis": "operator_page", "withheld": false},
+        {"url": "https://www.nch.ie/media/stodbpp5/national-concert-hall-4.jpg?width=640", "source_page": "captures/venues/national-concert-hall/nch-plan-your-visit.html", "alt": "Outdoor image of NCH door with National Concert Hall/An Ceoláras Náisiúnta in gold lettering", "alt_basis": "operator alt text on the Plan Your Visit page", "view_kind": "entrance", "view_kind_basis": "operator alt text describes the NCH door with bilingual gold lettering", "verified": {"status": 200, "content_type": "image/jpeg", "checked_on": "2026-12-05"}, "rights": "Operator-published image on nch.ie; hotlinked from the operator page, not copied into the repository and no further licence claimed", "rights_basis": "operator_page", "withheld": false},
+        {"url": "https://www.nch.ie/media/bdzk2yx4/image00001.jpeg?width=640", "source_page": "captures/venues/national-concert-hall/nch-plan-your-visit.html", "alt": "Close-up image of salmon mousse", "alt_basis": "operator alt text on the Plan Your Visit page", "view_kind": "food_drink", "view_kind_basis": "operator alt text describes a dish (The Terrace food photography on the Plan Your Visit page)", "verified": {"status": 200, "content_type": "image/jpeg", "checked_on": "2026-12-05"}, "rights": "Operator-published image on nch.ie; hotlinked from the operator page, not copied into the repository and no further licence claimed", "rights_basis": "operator_page", "withheld": false},
+        {"url": "https://www.nch.ie/media/5yudzapi/image00016.jpeg?width=1280", "source_page": "captures/venues/national-concert-hall/nch-terrace-restaurant.html", "alt": "Image00016", "alt_basis": "generic operator alt text 'Image00016' on The Terrace Restaurant page; the view is not identifiable from the alt", "view_kind": null, "view_kind_basis": "generic alt text; view not identifiable (no placeholders — view_kind left null rather than guessed)", "verified": {"status": 200, "content_type": "image/jpeg", "checked_on": "2026-12-05"}, "rights": "Operator-published image on nch.ie; hotlinked from the operator page, not copied into the repository and no further licence claimed", "rights_basis": "operator_page", "withheld": false}
+      ],
+      "rights": "Operator-published images on nch.ie; hotlinked from the operator pages, not copied into the repository and no further licence claimed",
+      "rights_basis": "operator_page",
+      "note": "Operator gallery first: all six images are the venue's own (nch.ie /media/ CDN) and every URL was live-verified HTTP 200 image/jpeg on 2026-12-05. Image content not visually verified (no vision tooling in this lane); URLs and alts recorded verbatim from the captures. Not recorded: the homepage event images (tickets.nch.ie performance promo art, e.g. 'NCH Landmarks : Mundy – Jelly Legs & 24 Star Hotel') and the no-alt sign cards (sign-001/002/003.jpg) — performance/gift-card promo art and unidentifiable cards, not hire-space views. The DCB listing and the Cvent listing also carry venue images, but the operator gallery covers the venue, so listing images are not recorded.",
+      "captures": ["captures/venues/national-concert-hall/nch-getting-to-the-nch.html", "captures/venues/national-concert-hall/nch-plan-your-visit.html", "captures/venues/national-concert-hall/nch-terrace-restaurant.html"]
+    },
+    "wikimedia": "Not used — the operator pages depict the venue; the rule admits Wikimedia only where it depicts a room the operator gallery does not cover.",
+    "withheld": []
+  },
+  "food_drink_checks": {
+    "venue_catering": {
+      "status": "in_house_outlets_published",
+      "evidence": "The DCB listing says the venue accommodates '...seminars and meetings to conferences and banquet dinners.' The operator publishes The Terrace Restaurant (reservations 'Call The Terrace directly on +353 14170090' / 'Book your table here via OpenTable'; hours 'The Terrace restaurant opens Monday to Friday 9:30am to 3pm...'), four bars ('We have four bars situated within the building offering a full selection of wines, champagne, spirits, beers juices and soft drinks.') and a Coffee Dock Area ('...pastries, soup, sandwiches and other delights'); the FAQ confirms 'There are four bars, a tea coffee/snack bar and our onsite restaurant, The Terrace, at the National Concert Hall...' and states 'Food and drink are not permitted in the auditorium.'",
+      "question": "For a private 09:00-17:00 hire, what catering arrangement applies — The Terrace/banquet service for private events, or self-arranged catering — and are the outlets open on a non-performance day?",
+      "captures": ["captures/venues/national-concert-hall/nch-dcb-refetch.html", "captures/venues/national-concert-hall/nch-terrace-restaurant.html", "captures/venues/national-concert-hall/nch-bars-at-the-nch.html", "captures/venues/national-concert-hall/nch-faqs.html"],
+      "quotes": ["banquet dinners", "We have four bars situated within the building offering a full selection of wines, champagne, spirits, beers juices and soft drinks.", "There are four bars, a tea coffee/snack bar and our onsite restaurant, The Terrace, at the National Concert Hall, all of which open before concerts and again during intervals.", "Food and drink are not permitted in the auditorium."]
+    },
+    "delivery_allowed": {
+      "status": "unknown",
+      "note": "No captured page states a food-delivery rule for private events.",
+      "question": "Are self-arranged catering deliveries allowed for a private event, and under what conditions?",
+      "captures": []
+    },
+    "alcohol_allowed": {
+      "status": "unknown_event_licence_question",
+      "note": "The NCH operates four licensed bars for performances (published bar descriptions: '...a full selection of wines, champagne, spirits, beers juices and soft drinks.') and the Cvent listing carries an 'Alcohol allowed' field — a third-party listing claim. No captured page states an event alcohol policy for private hire; alcohol service at a private event is an event-licence question, never assumed.",
+      "question": "What is the event alcohol position for a private hire (bar service included? own-licence/corkage? permitted hours)?",
+      "captures": ["captures/venues/national-concert-hall/nch-bars-at-the-nch.html", "captures/venues/national-concert-hall/nch-cvent-listing.html"]
+    }
+  },
+  "transit": [
+    {"station": "Harcourt (Luas)", "lines": "Green Line", "note": "NCH's own Getting to the NCH page: 'Take the Luas to the closest stop to the NCH - Harcourt, and make your way to Earlsfort Terrace via Hatch Street.'", "question": null, "source": "https://www.nch.ie/plan-your-visit/getting-to-the-nch/", "captures": ["captures/venues/national-concert-hall/nch-getting-to-the-nch.html"]},
+    {"station": "Pearse (DART)", "lines": null, "note": "'Our nearest DART station is Pearse Station.'", "question": null, "source": "https://www.nch.ie/plan-your-visit/getting-to-the-nch/", "captures": ["captures/venues/national-concert-hall/nch-getting-to-the-nch.html"]},
+    {"station": "Dublin Bus — Earlsfort Terrace and Leeson Street", "lines": null, "note": "'There are a number of buses that stop directly on Earlsfort Terrace, where the NCH is located. There are also buses stopping on Leeson Street just around the corner. Use the Transport for Ireland website to figure out the best bus journey for you.' (no route numbers published)", "question": "Which bus routes stop directly on Earlsfort Terrace for a 09:00 start?", "source": "https://www.nch.ie/plan-your-visit/getting-to-the-nch/", "captures": ["captures/venues/national-concert-hall/nch-getting-to-the-nch.html"]},
+    {"station": "Dublin Bikes — directly outside the NCH; bike racks at the front", "lines": null, "note": "'There is a Dublin Bikes station located directly outside the NCH as well as others on Hatch Street & St Stephen's Green East, both just a short stroll away from the Hall.' + 'There is a bike rack situated at the front of the NCH.'", "question": null, "source": "https://www.nch.ie/plan-your-visit/getting-to-the-nch/", "captures": ["captures/venues/national-concert-hall/nch-getting-to-the-nch.html"]}
+  ],
+  "source_url": "https://www.dublinconventionbureau.com/partner/national-concert-hall/",
+  "source_title": "National Concert Hall - Dublin Convention Bureau",
+  "accessed_on": "2026-12-05",
+  "candidate_source": {
+    "name": "National Concert Hall",
+    "source_url": "https://www.dublinconventionbureau.com/partner/national-concert-hall/",
+    "accessed_on": "2026-12-05",
+    "capture": "captures/discovery/nch-dcb.html; captures/discovery/nch-venue-hire.html; captures/discovery/nch-home.html",
+    "capacity_published": "DCB listing capacity table (nch-dcb.html): Main Auditorium Theatre 1200 (the listing prints 'Auiditorium'); John Field Room Theatre 250 / Banquet 110 / Cocktail 450; Carolan Room Theatre 100 / Banquet 70 / Cocktail 110 / Boardroom 22; Iveagh Room Cocktail 40 / Classroom 40.",
+    "fit_reason": "National cultural institution whose DCB listing names the Main Auditorium plus John Field, Carolan and Iveagh Rooms for conferences, meetings and banquets, with a full capacity table captured; Carolan (Theatre 100, Banquet 70, Cocktail 110) and John Field Banquet 110 sit inside the 50-125 band, Iveagh (40) just below it; NCH's own /venue-hire path 404s."
+  },
+  "sources": [
+    {"url": "https://www.dublinconventionbureau.com/partner/national-concert-hall/", "title": "National Concert Hall - Dublin Convention Bureau", "http_code": 200, "accessed_on": "2026-12-05", "capture": "captures/venues/national-concert-hall/nch-dcb-refetch.html (re-fetch; discovery capture captures/discovery/nch-dcb.html)", "role": "candidate source: capacity table (Main Auditorium/The Main Auiditorium Theatre 1200; John Field 250/110/450; Carolan 100/70/110/22; Iveagh 40/40), venue description ('banquet dinners'; 'Main Auditorium, John Field Room, Carolan Room and Iveagh Room'), contact block ('Caroline Feehily' '+353 1 417 0077'), facilities ('AV Equipment', 'Coach Parking', 'Distance from Dublin City Centre : 0km', 'Distance from Dublin Airport : 14km'), address 'Earlsfort Terrace, Saint Kevin's, Dublin 2'"},
+    {"url": "https://www.nch.ie/contact-us/", "title": "Contact us | National Concert Hall", "http_code": 200, "accessed_on": "2026-12-05", "capture": "captures/venues/national-concert-hall/nch-contact-us.html", "role": "address ('Earlsfort Terrace, Dublin 2, D02 N527, Ireland'), phones (+3531 417 0077 general / +3531 417 0000 Box Office), box-office hours ('Box Office: Monday to Friday 10.00AM – 6.00PM'), room names ('Main Stage events', 'John Field Room, Kevin Barry Recital Room or Studio events')"},
+    {"url": "https://www.nch.ie/plan-your-visit/getting-to-the-nch/", "title": "Getting to the NCH | National Concert Hall", "http_code": 200, "accessed_on": "2026-12-05", "capture": "captures/venues/national-concert-hall/nch-getting-to-the-nch.html", "role": "transit (Luas Harcourt, DART Pearse, buses on Earlsfort Terrace/Leeson Street, Dublin Bikes outside the NCH, bike racks), exterior building photo"},
+    {"url": "https://www.nch.ie/plan-your-visit/", "title": "Plan Your Visit | National Concert Hall", "http_code": 200, "accessed_on": "2026-12-05", "capture": "captures/venues/national-concert-hall/nch-plan-your-visit.html", "role": "venue images (entrance/door/exterior shots + The Terrace dish photo), location description ('Earlsfort Terrace in Dublin's city centre... National Concert Hall Quarter')"},
+    {"url": "https://www.nch.ie/plan-your-visit/food-drink/bars-at-the-nch/", "title": "Bars at the NCH | National Concert Hall", "http_code": 200, "accessed_on": "2026-12-05", "capture": "captures/venues/national-concert-hall/nch-bars-at-the-nch.html", "role": "four bars + Coffee Dock Area descriptions and opening rule ('Bars open 90 minutes hours prior to Main Stage concerts.' — printed wording)"},
+    {"url": "https://www.nch.ie/plan-your-visit/food-drink/the-terrace-restaurant/", "title": "The Terrace Restaurant | National Concert Hall", "http_code": 200, "accessed_on": "2026-12-05", "capture": "captures/venues/national-concert-hall/nch-terrace-restaurant.html", "role": "The Terrace hours (Mon-Fri 9:30am-3pm; dinner 5:30pm-7:30pm Main Stage only; Sat/Sun Main Stage only), reservations (+353 14170090, OpenTable), restaurant photo"},
+    {"url": "https://www.nch.ie/plan-your-visit/food-drink/", "title": "Food & Drink | National Concert Hall", "http_code": 200, "accessed_on": "2026-12-05", "capture": "captures/venues/national-concert-hall/nch-food-drink.html", "role": "F&B overview ('Whether you just want to have a drink before or after your concert... we have the perfect option for you at the NCH.')"},
+    {"url": "https://www.nch.ie/plan-your-visit/faqs/", "title": "FAQs | National Concert Hall", "http_code": 200, "accessed_on": "2026-12-05", "capture": "captures/venues/national-concert-hall/nch-faqs.html", "role": "dining options, 'Food and drink are not permitted in the auditorium.', performance recording/photography rule, smoking ban"},
+    {"url": "https://www.nch.ie/terms-conditions/", "title": "Terms & Conditions | National Concert Hall", "http_code": 200, "accessed_on": "2026-12-05", "capture": "captures/venues/national-concert-hall/nch-terms-conditions.html", "role": "ticket terms: 'Glasses, bottles, cameras and recording equipment etc. are not allowed in the auditorium.' (audience-facing; no private-hire terms published)"},
+    {"url": "https://www.nch.ie/venue-hire/", "title": "National Concert Hall — /venue-hire (HTTP 404)", "http_code": 404, "accessed_on": "2026-12-05", "capture": "captures/venues/national-concert-hall/nch-venue-hire-404-recheck.html (48,252-byte 404 shell; discovery capture captures/discovery/nch-venue-hire.html recorded the same 404)", "role": "re-check confirming nch.ie publishes no venue-hire page"},
+    {"url": "https://www.nch.ie/sitemap.xml", "title": "National Concert Hall sitemap", "http_code": 200, "accessed_on": "2026-12-05", "capture": "captures/venues/national-concert-hall/nch-sitemap.xml", "role": "515 URLs; zero 'hire' paths — the site-wide confirmation that no venue-hire page exists"},
+    {"url": "https://www.cvent.com/venues/dublin/entertainment-venue/the-national-concert-hall/venue-54f59141-0e15-47f7-af0a-b81d16eba9f1", "title": "The National Concert Hall - Cvent", "http_code": 200, "accessed_on": "2026-12-05", "capture": "captures/venues/national-concert-hall/nch-cvent-listing.html", "role": "third-party listing claims: meeting-space table (Main Auditorium max 1200; John Field max 450; Carolan max 110/Theater 100; Upper Balcony max 300; Iveagh max 60; Terrace Café max 120), 'Standing capacity' 1,200 / 'Built' 1981 (printed adjacently), amenities ('Internet access', 'Lighting', 'Onsite restaurant', 'Wheelchair accessible'), 'Alcohol allowed'/'Onsite catering' fields, Eircode D02 N527, 'It has 4 rooms to cater to your events.'"},
+    {"url": "https://www.nch.ie/about-us/creating-a-world-renowned-music-campus-for-ireland/", "title": "Creating a world-renowned music campus for Ireland | National Concert Hall", "http_code": 200, "accessed_on": "2026-12-05", "capture": "captures/venues/national-concert-hall/nch-redevelopment-programme.html", "role": "redevelopment programme context ('It is now in significant need of a comprehensive refurbishment...'; 'opened its doors for the first time in 1981'); no closure/phase dates published"},
+    {"url": "https://www.nch.ie/about-us/creating-a-world-renowned-music-campus-for-ireland/project-highlights/", "title": "Project Highlights | National Concert Hall", "http_code": 200, "accessed_on": "2026-12-05", "capture": "captures/venues/national-concert-hall/nch-project-highlights.html", "role": "programme highlights ('Complete replacement of all mechanical and electrical services and the provision of solar panels and heat pumps'; 'Improved stage and backstage facilities... including the restoration of the 1865 block adjacent to the main auditorium')"},
+    {"url": "https://nominatim.openstreetmap.org/search?q=National+Concert+Hall%2C+Dublin%2C+Ireland&format=json&limit=5&addressdetails=1", "title": "Nominatim geocode response (JSON)", "http_code": 200, "accessed_on": "2026-12-05", "capture": "captures/venues/national-concert-hall/geo-national-concert-hall-dublin.json (+ geo-national-concert-hall.json, geo-earlsfort-terrace-street.json)", "role": "coordinate capture: venue point (amenity/theatre, D02 N527) + visitor-parking and street corroborations"},
+    {"url": "https://www.nch.ie/", "title": "Home | National Concert Hall", "http_code": 200, "accessed_on": "2026-12-05", "capture": "captures/venues/national-concert-hall/nch-home-live.html", "role": "live homepage: operating venue (events through Dec 2026/Jan 2027); no hire link in the navigation"}
+  ],
+  "needs_human_verify": true,
+  "verification_questions": [
+    "No venue-hire rate is published on any captured page (nch.ie has no venue-hire page — /venue-hire HTTP 404 on re-check 2026-12-05; the DCB partner listing and the Cvent listing carry no rates). Request a written quote for a 50-125 person 09:00-17:00 day, and confirm what it includes (AV, staffing, catering, set-up time).",
+    "Which room fits a 50-125 attendee day: the Carolan Room (DCB table: Theatre 100 / Banquet 70 / Cocktail 110 / Boardroom 22) or the John Field Room (Banquet 110)? The Cvent listing adds an Upper Balcony (max 300), The Iveagh Room (max 60) and The Terrace Café (max 120) that the DCB table does not name — confirm the current bookable room set and configurations.",
+    "No venue-hire opening/closing hours are published on any captured page. Confirm the bookable window for a private event (including set-up time) and whether a 09:00-17:00 day and a 09:00-18:00 day are supported; the only published hours are the box office ('Box Office: Monday to Friday 10.00AM – 6.00PM'), The Terrace restaurant and the bars (performance-linked).",
+    "Confirm Saturday availability in 2027 for a private community event: the NCH is a working concert hall with a comprehensive redevelopment programme under way ('It is now in significant need of a comprehensive refurbishment to meet the diverse needs of today's audience'), and no closure or phase dates are published on the captured pages.",
+    "Confirm screen/projection provision for the booked room: the DCB listing tags 'AV Equipment' as a facility and the description mentions 'equipment hire to specialised lighting', but no per-room screen detail is published.",
+    "Confirm guest-accessible Wi-Fi for 50-125 attendees: the Cvent listing tags 'Internet access' and its FAQ notes 'Internet is available, but the context does not specify whether it is free Wi-Fi.'; no operator-published Wi-Fi statement exists.",
+    "Confirm the booking path and terms: the DCB partner listing names 'Caroline Feehily' (+353 1 417 0077) and carries an enquiry form; nch.ie itself publishes no venue-hire page. Deposit, cancellation, insurance, and whether a free community-run event is accepted.",
+    "Catering and alcohol: the venue publishes The Terrace restaurant, four bars and a coffee dock, and the DCB listing says the venue accommodates 'banquet dinners' — confirm the private-event catering arrangement. No captured page states an event alcohol policy for private hire (the venue operates licensed bars for performances; the Cvent 'Alcohol allowed' field is a third-party listing claim) — an event-licence question, never assumed.",
+    "Confirm whether self-run recording/streaming of a private event is permitted and what equipment is available: the published rules are audience-facing ('Photography and recording during performances is not permitted unless the artist indicates otherwise on the night.'; ticket T&Cs: 'Glasses, bottles, cameras and recording equipment etc. are not allowed in the auditorium.')."
+  ],
+  "verification_question_kinds": ["cost_unknown", "room_assignment", "event_window", "availability", "screen", "wifi", "booking_terms", "booking_terms", "booking_terms"],
+  "access_issues": [
+    "nch.ie/venue-hire/ returned HTTP 404 on re-check 2026-12-05 (kept: nch-venue-hire-404-recheck.html, 48,252 bytes; the discovery capture recorded the same 404). NCH's own site publishes no venue-hire page — the 515-URL sitemap contains zero 'hire' paths. Capacity and hire facts therefore come from the DCB partner listing (candidate source), the Cvent listing, and the venue's own Plan Your Visit/contact pages.",
+    "Nominatim returned HTTP 629 (a Varnish cache error; the transient error body was not retained — the successful retries overwrote the same output files) for the first geocode attempts on 2026-12-05 with a browser User-Agent; all geocodes succeeded on retry with a descriptive User-Agent (coe-events-venue-research/1.0). Both attempts are logged in _fetch.log.",
+    "The first Nominatim query ('National Concert Hall, Earlsfort Terrace, Dublin 2, Ireland') returned only the 'National Concert Hall visitor parking' amenity; the re-query ('National Concert Hall, Dublin, Ireland') returned the venue's amenity/theatre point (D02 N527)."
+  ],
+  "notes": [
+    "HARDENED-RULE NOTE (the card's NCH warning): the candidate's capacity_published is confirmed verbatim by the cited DCB capture — every figure (1200/250/110/450; 100/70/110/22; 40/40) is recorded in capacity_public_stated with its table row, and the re-fetch (nch-dcb-refetch.html) is content-identical to the discovery capture including the printed 'Auiditorium' typo. Nothing is left null against a capture that states numbers.",
+    "The DCB listing prints the venue name twice in its address line ('National Concert Hall, National Concert Hall, Earlsfort Terrace, Saint Kevin's, Dublin 2, Ireland') — recorded as printed, not corrected.",
+    "The bars page prints 'Bars open 90 minutes hours prior to Main Stage concerts.' — a typo in the original ('90 minutes hours'); quoted as printed.",
+    "The Cvent listing's room-size column prints '1 sq. ft.' for every room — a listing placeholder, recorded as such and not treated as a fact. Its 'Alcohol allowed'/'Onsite catering' fields and room table are third-party listing claims, attributed as such throughout.",
+    "Redevelopment context: nch.ie's 'Creating a world-renowned music campus for Ireland' programme describes a once-in-a-generation refurbishment ('Various iterations of these plans commenced almost 25 years ago.'); no closure or phase dates are published on the captured pages, so the building's 2027 status is an availability question, not a recorded fact.",
+    "Quote convention: quotes are recorded as they appear in the cited capture's rendered text (HTML entities decoded, e.g. the DCB page's 'clients’ needs' typographic apostrophe); every quoted string was verified present in the cited file on 2026-12-05.",
+    "No git commands run; candidates.json and all other read-only files untouched; no other batch's capture directories touched. Helper scripts live in worker scratch (~/repo_dev/local/hermes-scratch/jnr-research/venue-b3/), not the research tree."
+  ]
+}

@@ -1,0 +1,552 @@
+{
+  "record": "run-a-venue-deep-dive/1",
+  "city": "dublin-ie",
+  "task": "t_d471a658",
+  "generated_at": "2026-12-05",
+  "generated_by": "jnr-data",
+  "slug_rule_note": "slug = venue name lowercased, non-alphanumerics to hyphens (card rule): ’Dublin City Hall’ -> ’dublin-city-hall’.",
+  "event_context": "Decentralized AI Day profile (from candidates.json): 50-125 attendees (default 50), Saturday preferred, 09:00-17:00 preferred / 09:00-18:00 acceptable (8-9h), soft USD 5,000 budget, 2027 planning year. No scoring in this lane.",
+  "slug": "dublin-city-hall",
+  "name": "Dublin City Hall",
+  "city_slug": "dublin-ie",
+  "category": "historic_venue",
+  "venue_status": "open",
+  "venue_status_note": "Open for bookings: the DCC corporate-events page states ’City Hall is now open to event bookings for 2029.’ The DCB listing is live. The operator site named on the DCB listing (www.dublincityhall.ie) is down/404 (see access_issues); the live operator hire route is the DCC page on dublincity.ie. No closure signal on any captured page.",
+  "address": "Dame Street, Dublin City, Co Dublin, Republic of Ireland",
+  "address_note": "The DCB listing prints the address as ’Dame Street, Dublin City, Co Dublin, Republic of Ireland’. The DCC corporate-events page does not print a City Hall street address (its footer is the DCC Civic Offices, Wood Quay). The Nominatim hit for ’Dublin City Hall’ returns ’Cork Hill, Royal Exchange A ED, Dublin ... D02 W889’ (City Hall sits at the Dame Street / Cork Hill junction).",
+  "address_verified_from": [
+    "captures/venues/dublin-city-hall/cityhall-dcb.html (’Dame Street, Dublin City, Co Dublin, Republic of Ireland’)",
+    "captures/venues/dublin-city-hall/geo-dublin-city-hall-2.json (Nominatim hit named ’Dublin City Hall, Cork Hill ... D02 W889’, type townhall)"
+  ],
+  "capacity_comfortable": 180,
+  "capacity_basis": "seated",
+  "capacity_note": "capacity_comfortable 180 / seated records the DCC operator page’s ’Maximum Capacity: 180 seated conference style’ (and ’180 seated banquet style’); the same page’s intro states ’Our spacious main hall can accommodate hundreds of guests. 150-180 for a seated dinner / 180 seated conference style / 300 for cocktail receptions’. This is the operator’s published capacity for the hireable Rotunda main hall. BAND NOTE: 180 seated is above the 50-125 target band (the hall is larger than a 50-pax day needs). The DCB listing gives a conflicting Rotunda table (’Theatre 200 / Banquet 200 / Cocktail 400 / Classroom 50’) and adds ’intimate dinners for 50 in its atmospheric vaults’ — the vaults (50 dinners) is a smaller in-band space. CONFLICT FLAGGED (recorded verbatim, not resolved): DCC page 180 seated conference vs DCB table Theatre 200. The full published figures are in capacity_public_stated; the room choice (Rotunda vs vaults) and the format for a 50-125 tech day are the room_assignment question.",
+  "capacity_public_stated": [
+    {
+      "space": "Rotunda main hall (DCC operator page, Maximum Capacity)",
+      "capacity": "180 seated conference style / 180 seated banquet style / 350 drinks reception/ cocktail party style",
+      "capture": "captures/venues/dublin-city-hall/cityhall-dcc-corporate.html",
+      "locator": "’Maximum Capacity’ block: ’180 seated conference style’, ’180 seated banquet style’, ’350 drinks reception/ cocktail party style’"
+    },
+    {
+      "space": "Rotunda main hall (DCC operator page, intro)",
+      "capacity": "hundreds of guests; 150-180 for a seated dinner / 180 seated conference style / 300 for cocktail receptions",
+      "capture": "captures/venues/dublin-city-hall/cityhall-dcc-corporate.html",
+      "locator": "’Our spacious main hall can accommodate hundreds of guests. 150-180 for a seated dinner / 180 seated conference style / 300 for cocktail receptions’"
+    },
+    {
+      "space": "Rotunda (DCB listing capacity table)",
+      "capacity": "Theatre 200 / Banquet 200 / Cocktail 400 / Classroom 50",
+      "capture": "captures/venues/dublin-city-hall/cityhall-dcb.html",
+      "locator": "DCB ’Capacity’ table for Rotunda: Layout/Capacity rows Theatre 200, Banquet 200, Cocktail 400, Classroom 50"
+    },
+    {
+      "space": "Vaults + Rotunda (DCB listing prose)",
+      "capacity": "intimate dinners for 50 in the vaults; drinks receptions for 400 in the Rotunda",
+      "capture": "captures/venues/dublin-city-hall/cityhall-dcb.html",
+      "locator": "’With capacity for intimate dinners for 50 in its atmospheric vaults to spectacular drinks receptions for 400 in the magnificent Rotunda, it is the ideal venue for an event.’"
+    }
+  ],
+  "screen_status": "unknown",
+  "wifi_status": "unknown",
+  "catering_policy": "outside_allowed",
+  "recording_suitability": "unknown",
+  "technical_facts": {
+    "screen": {
+      "status": "unknown",
+      "evidence": "The DCC page’s ’Services Included’ list carries ’PA system’ (audio) plus ’180 Chairs’, ’Security personnel’, ’Lectern’ and ’5 dressed trestle tables’, but no screen/projector is stated. The event checklist lists ’Contractors for AV or PA’ (an AV/PA contractor may be engaged). No screen/projector provision is published on the DCC page or the DCB listing. Question raised.",
+      "note": "PA system (audio) is included; no screen/projector published — confirm with DCC.",
+      "captures": [
+        "captures/venues/dublin-city-hall/cityhall-dcc-corporate.html"
+      ],
+      "question": "Is a screen/projector provided or available for the booked space? The DCC page includes a ’PA system’ (audio) and lists ’Contractors for AV or PA’, but publishes no screen/projection — confirm what is included vs an extra for a 50-125 day."
+    },
+    "wifi": {
+      "status": "unknown",
+      "evidence": "The only Wi-Fi evidence is the DCB listing’s Facilities tag ’WiFi’ (a terse third-party bureau-profile tag). The DCC operator hire page does not mention Wi-Fi at all. Recorded as unknown (conservative: a terse third-party facility tag with the operator page silent is not an explicit statement); confirm with DCC.",
+      "note": "DCB listing facility tag ’WiFi’ is the only evidence; DCC operator page silent. Confirm guest Wi-Fi with DCC.",
+      "captures": [
+        "captures/venues/dublin-city-hall/cityhall-dcb.html",
+        "captures/venues/dublin-city-hall/cityhall-dcc-corporate.html"
+      ],
+      "question": "Confirm guest-accessible Wi-Fi for 50-125 attendees (the DCB listing tags ’WiFi’, but the DCC operator hire page does not mention Wi-Fi) — is it available, complimentary, and what capacity?"
+    },
+    "recording": {
+      "status": "unknown",
+      "evidence": "The DCC page’s ’Do’ list says ’contact us prior to your event about photographers and filming’ — a permission route exists, but no event recording/streaming policy or capability is published. Recording suitability unknown; question raised.",
+      "note": "Filming/photography requires prior contact with DCC; no recording policy published.",
+      "captures": [
+        "captures/venues/dublin-city-hall/cityhall-dcc-corporate.html"
+      ],
+      "question": "Is recording/streaming of a Decentralized AI Day session permitted at City Hall, and what is the permission route (the DCC page says ’contact us prior to your event about photographers and filming’)?"
+    },
+    "catering": {
+      "status": "outside_allowed",
+      "evidence": "The DCC page’s Catering Guidelines state ’You are free to choose your own catering company but please ensure they are familiar with the requirements below.’ Conditions: ’Cooking is not permitted on site, but food can be re-heated. Gas cylinders are not permitted.’; ’Deliveries are accepted only by prior arrangement and City Hall accepts no responsibility for them.’; ’Pod tables must be provided by the caterer for drinks receptions.’; ’City Hall does not have the facility to store refrigerated items.’; caterers must provide tables/cloths/rubber-based mats. Outside catering is freely chosen (venue conditions apply).",
+      "captures": [
+        "captures/venues/dublin-city-hall/cityhall-dcc-corporate.html"
+      ],
+      "quotes": [
+        "You are free to choose your own catering company but please ensure they are familiar with the requirements below.",
+        "Cooking is not permitted on site, but food can be re-heated. Gas cylinders are not permitted.",
+        "Deliveries are accepted only by prior arrangement and City Hall accepts no responsibility for them."
+      ]
+    }
+  },
+  "estimated_cost_usd": 4320.4,
+  "cost_basis": "published_rate",
+  "cost_local_amount": 4000,
+  "cost_local_currency": "EUR",
+  "hourly_rate_usd": null,
+  "estimated_hours": null,
+  "rate_estimate_note": null,
+  "hourly_rate_local": null,
+  "rate_currency": null,
+  "cost_rate_unit": "day",
+  "cost_evidence": {
+    "published_rates": [
+      {
+        "rate": "€4,000 (inclusive of 23% VAT)",
+        "space": "Rotunda hire (DCC operator page ’Hire Cost’)",
+        "capture": "captures/venues/dublin-city-hall/cityhall-dcc-corporate.html",
+        "locator": "’Hire Cost’ heading: ’€4,000 (inclusive of 23% VAT)’",
+        "inclusions": "Services Included: ’Introductory site visit with our events team’, ’A dedicated member of staff during your event’, ’180 Chairs’, ’PA system’, ’Security personnel’, ’Lectern’, ’5 dressed trestle tables (for registration and display purposes only, not for catering)’",
+        "extras_noted": "’Out-of-hours access incurs an additional cost.’; event checklist lists ’Contractors for AV or PA’ and ’Pay €750 deposit’; catering is the organiser’s own choice (extra)."
+      }
+    ],
+    "note": "The DCC operator page prints ’Hire Cost €4,000 (inclusive of 23% VAT)’ for hiring the Rotunda. The page prints no explicit per-day/per-event unit; the ’Operational Hours’ block (8am earliest access / 10pm guests cleared / 11pm equipment cleared, ’These times are not flexible’) describes a single-day hire window, so the rate is recorded on a day basis (cost_rate_unit day). USD conversion: €4,000 x ECB daily reference rate 1.0801 (EUR 1 = USD 1.0801, dated 2026-12-04) = USD 4,320.40; the ECB rate capture is captures/venues/_fx/ecb-eur-usd-daily.xml (shared _fx capture, HTTP 200). The €4,000 includes the listed services (PA system, security, lectern, 180 chairs, 5 trestle tables, dedicated staff, site visit); catering, any AV/PA contractor, out-of-hours access and the €750 deposit are separate. final_quote question raised to confirm the unit, inclusions and extras."
+  },
+  "booking_url": null,
+  "booking_path": {
+    "official": {
+      "route": "Contact-based (no online booking engine): the DCC page’s event checklist is ’Pay €750 deposit / Book - Site Meeting with City Hall / Submit to City Hall: Booking form, Public Liability Insurance, Detailed Running Order, Risk Assessment, Guest List, ... Catering, Contractors for AV or PA, Appointed Health & Safety Rep on the event night ...’. Contact Details: ’City Hall / Telephone Number 01 222 2204’ + an email address (Cloudflare-protected on the page). ’City Hall is now open to event bookings for 2029.’",
+      "captures": [
+        "captures/venues/dublin-city-hall/cityhall-dcc-corporate.html"
+      ],
+      "quotes": [
+        "Pay €750 deposit",
+        "Book - Site Meeting with City Hall",
+        "01 222 2204",
+        "City Hall is now open to event bookings for 2029."
+      ]
+    },
+    "agency": {
+      "route": "The DCB listing offers a contact form for Dublin City Hall and names ’Alice Boardman / +353 1 222 2918 / www.dublincityhall.ie’. The operator site www.dublincityhall.ie is down/404 (see access_issues); the live operator hire route is the DCC page on dublincity.ie.",
+      "captures": [
+        "captures/venues/dublin-city-hall/cityhall-dcb.html"
+      ]
+    }
+  },
+  "opening_hours": null,
+  "closing_time": null,
+  "max_booking_hours": null,
+  "event_window_status": "allows_to_6",
+  "event_window_evidence": {
+    "url": "https://www.dublincity.ie/business-and-events/hosting-event-dublin/hire-indoor-event-space/corporate-events-city-hall",
+    "title": "Corporate Events at City Hall | Dublin City Council",
+    "accessed_on": "2026-12-05",
+    "claim": "Operational Hours — ’8am: Earliest possible building access. Actual access time will depend on prior bookings in place’ / ’10pm: Venue cleared of guests’ / ’11pm: Venue cleared of equipment/catering and ready for lock-up’ / ’These times are not flexible as we are a busy wedding venue and need to work around prior wedding commitments’. Guests are cleared by 22:00, so a 09:00-17:00 (and 09:00-18:00) day is supported."
+  },
+  "event_window": {
+    "supports_09_17_day": "yes — the DCC operator page publishes Operational Hours of 8am earliest access / 10pm guests cleared / 11pm equipment cleared, which bracket a 09:00-17:00 (and 09:00-18:00) day. Access time ’will depend on prior bookings in place’ and the times are ’not flexible’.",
+    "note": "The published Operational Hours (8am earliest access, 10pm guests cleared, 11pm equipment cleared, ’not flexible’) support a 09:00-17:00 day (allows_to_5) and a 09:00-18:00 day (allows_to_6), since guests are cleared by 22:00. Caveats: ’Actual access time will depend on prior bookings in place’; the times are ’not flexible as we are a busy wedding venue’; and the page states bookings are open ’for 2029’ (confirm a 2027 Saturday is bookable). closing_time/opening_hours left null — these are hire-access windows, not public opening hours.",
+    "capture": "captures/venues/dublin-city-hall/cityhall-dcc-corporate.html"
+  },
+  "latitude": 53.3438428,
+  "longitude": -6.2671709,
+  "geo": {
+    "source_url": "https://nominatim.openstreetmap.org/search?q=Dublin+City+Hall%2C+Dublin&format=jsonv2&limit=3&addressdetails=1",
+    "method": "OpenStreetMap Nominatim geocode of the venue name at its printed Dame Street address; the first attempt (’Dublin City Hall, Dame Street, Dublin’) returned an empty result and is recorded as a failed lookup; the second (’Dublin City Hall, Dublin’) returned the townhall point. Requests 2026-12-05; raw responses saved.",
+    "address_verified_from": "captures/venues/dublin-city-hall/cityhall-dcb.html (’Dame Street, Dublin City, Co Dublin, Republic of Ireland’)",
+    "nominatim_result": "OSM hit named ’Dublin City Hall, Cork Hill, Royal Exchange A ED, Dublin, County Dublin, Leinster, D02 W889’ (class building, type townhall, OSM way 25631284) at 53.3438428, -6.2671709 — City Hall at the Dame Street / Cork Hill junction. A third hit (’Dublin City Hall, 100 Civic Plaza, Dougherty, Dublin, Alameda County, California’) is a US city hall, ignored.",
+    "capture": "captures/venues/dublin-city-hall/geo-dublin-city-hall-2.json",
+    "geo_tier": "building (townhall) — the City Hall building at the verified Dame Street / Cork Hill location",
+    "failed_lookups": [
+      {
+        "query": "Dublin+City+Hall%2C+Dame+Street%2C+Dublin",
+        "result": "empty [] (HTTP 200, no hits)",
+        "capture": "captures/venues/dublin-city-hall/geo-dublin-city-hall.json",
+        "retry": "broadened to ’Dublin City Hall, Dublin’ — succeeded (geo-dublin-city-hall-2.json)"
+      }
+    ]
+  },
+  "photos": {
+    "operator_gallery": {
+      "source": "DCC corporate-events City Hall page on dublincity.ie (the operator/owner gallery): /sites/default/files/media/file-uploads/2019-09/ and /sites/default/files/2024-09/ originals referenced by the page gallery’s data-image attributes",
+      "count": 13,
+      "images": [
+        {
+          "url": "https://www.dublincity.ie/sites/default/files/media/file-uploads/2019-09/008_IMA_2016_1_.jpg",
+          "source_page": "captures/venues/dublin-city-hall/cityhall-dcc-corporate.html",
+          "alt": "A room with dining tables and chairs, there is a pink hue",
+          "alt_basis": "operator alt text",
+          "view_kind": "interior",
+          "view_kind_basis": "operator alt text names a dining room",
+          "hotlink_ok": true,
+          "verified": {
+            "status": 200,
+            "content_type": "image/jpeg",
+            "checked_on": "2026-12-05"
+          },
+          "rights": "Operator-published image on dublincity.ie (Dublin City Council, which owns/manages City Hall); hotlinked from the operator page, not copied into the repository and no further licence claimed",
+          "rights_basis": "operator_page",
+          "withheld": false
+        },
+        {
+          "url": "https://www.dublincity.ie/sites/default/files/media/file-uploads/2019-09/003_IMA_2016_1_.jpg",
+          "source_page": "captures/venues/dublin-city-hall/cityhall-dcc-corporate.html",
+          "alt": "a room with a Christmas Tree",
+          "alt_basis": "operator alt text",
+          "view_kind": "interior",
+          "view_kind_basis": "operator alt text names a room with a Christmas Tree",
+          "hotlink_ok": true,
+          "verified": {
+            "status": 200,
+            "content_type": "image/jpeg",
+            "checked_on": "2026-12-05"
+          },
+          "rights": "Operator-published image on dublincity.ie (Dublin City Council, which owns/manages City Hall); hotlinked from the operator page, not copied into the repository and no further licence claimed",
+          "rights_basis": "operator_page",
+          "withheld": false
+        },
+        {
+          "url": "https://www.dublincity.ie/sites/default/files/media/file-uploads/2019-09/20170517_205336_resized_1.jpg",
+          "source_page": "captures/venues/dublin-city-hall/cityhall-dcc-corporate.html",
+          "alt": "A room with a pillar in the centre",
+          "alt_basis": "operator alt text",
+          "view_kind": "interior",
+          "view_kind_basis": "operator alt text names a room with a pillar",
+          "hotlink_ok": true,
+          "verified": {
+            "status": 200,
+            "content_type": "image/jpeg",
+            "checked_on": "2026-12-05"
+          },
+          "rights": "Operator-published image on dublincity.ie (Dublin City Council, which owns/manages City Hall); hotlinked from the operator page, not copied into the repository and no further licence claimed",
+          "rights_basis": "operator_page",
+          "withheld": false
+        },
+        {
+          "url": "https://www.dublincity.ie/sites/default/files/media/file-uploads/2019-09/068_IMA_2016_1_.jpg",
+          "source_page": "captures/venues/dublin-city-hall/cityhall-dcc-corporate.html",
+          "alt": "A room with people seated",
+          "alt_basis": "operator alt text",
+          "view_kind": "interior",
+          "view_kind_basis": "operator alt text names a seated room",
+          "hotlink_ok": true,
+          "verified": {
+            "status": 200,
+            "content_type": "image/jpeg",
+            "checked_on": "2026-12-05"
+          },
+          "rights": "Operator-published image on dublincity.ie (Dublin City Council, which owns/manages City Hall); hotlinked from the operator page, not copied into the repository and no further licence claimed",
+          "rights_basis": "operator_page",
+          "withheld": false
+        },
+        {
+          "url": "https://www.dublincity.ie/sites/default/files/media/file-uploads/2019-09/20170517_205342_0__resized.jpg",
+          "source_page": "captures/venues/dublin-city-hall/cityhall-dcc-corporate.html",
+          "alt": "a room with drinks arranged ",
+          "alt_basis": "operator alt text",
+          "view_kind": "interior",
+          "view_kind_basis": "operator alt text names a drinks-reception room",
+          "hotlink_ok": true,
+          "verified": {
+            "status": 200,
+            "content_type": "image/jpeg",
+            "checked_on": "2026-12-05"
+          },
+          "rights": "Operator-published image on dublincity.ie (Dublin City Council, which owns/manages City Hall); hotlinked from the operator page, not copied into the repository and no further licence claimed",
+          "rights_basis": "operator_page",
+          "withheld": false
+        },
+        {
+          "url": "https://www.dublincity.ie/sites/default/files/media/file-uploads/2019-09/Brosnan2__2_.png",
+          "source_page": "captures/venues/dublin-city-hall/cityhall-dcc-corporate.html",
+          "alt": "A man and a woman getting married",
+          "alt_basis": "operator alt text",
+          "view_kind": "interior",
+          "view_kind_basis": "operator alt text names a wedding ceremony in a room",
+          "hotlink_ok": true,
+          "verified": {
+            "status": 200,
+            "content_type": "image/png",
+            "checked_on": "2026-12-05"
+          },
+          "rights": "Operator-published image on dublincity.ie (Dublin City Council, which owns/manages City Hall); hotlinked from the operator page, not copied into the repository and no further licence claimed",
+          "rights_basis": "operator_page",
+          "withheld": false
+        },
+        {
+          "url": "https://www.dublincity.ie/sites/default/files/media/file-uploads/2019-09/dinner_20set_20up_1_.jpg",
+          "source_page": "captures/venues/dublin-city-hall/cityhall-dcc-corporate.html",
+          "alt": "a room with dining tables set up for dinner",
+          "alt_basis": "operator alt text",
+          "view_kind": "interior",
+          "view_kind_basis": "operator alt text names a dinner setup",
+          "hotlink_ok": true,
+          "verified": {
+            "status": 200,
+            "content_type": "image/jpeg",
+            "checked_on": "2026-12-05"
+          },
+          "rights": "Operator-published image on dublincity.ie (Dublin City Council, which owns/manages City Hall); hotlinked from the operator page, not copied into the repository and no further licence claimed",
+          "rights_basis": "operator_page",
+          "withheld": false
+        },
+        {
+          "url": "https://www.dublincity.ie/sites/default/files/media/file-uploads/2019-09/IMG_8696.JPG",
+          "source_page": "captures/venues/dublin-city-hall/cityhall-dcc-corporate.html",
+          "alt": "a room arranged to host a dinner",
+          "alt_basis": "operator alt text",
+          "view_kind": "interior",
+          "view_kind_basis": "operator alt text names a dinner room",
+          "hotlink_ok": true,
+          "verified": {
+            "status": 200,
+            "content_type": "image/jpeg",
+            "checked_on": "2026-12-05"
+          },
+          "rights": "Operator-published image on dublincity.ie (Dublin City Council, which owns/manages City Hall); hotlinked from the operator page, not copied into the repository and no further licence claimed",
+          "rights_basis": "operator_page",
+          "withheld": false
+        },
+        {
+          "url": "https://www.dublincity.ie/sites/default/files/media/file-uploads/2019-09/wedding-photography-ireland-honey-and-the-moon-photography-6.jpg",
+          "source_page": "captures/venues/dublin-city-hall/cityhall-dcc-corporate.html",
+          "alt": "blue doors leading into city hall",
+          "alt_basis": "operator alt text",
+          "view_kind": "exterior",
+          "view_kind_basis": "operator alt text names the blue doors leading into City Hall (building entrance)",
+          "hotlink_ok": true,
+          "verified": {
+            "status": 200,
+            "content_type": "image/jpeg",
+            "checked_on": "2026-12-05"
+          },
+          "rights": "Operator-published image on dublincity.ie (Dublin City Council, which owns/manages City Hall); hotlinked from the operator page, not copied into the repository and no further licence claimed",
+          "rights_basis": "operator_page",
+          "withheld": false
+        },
+        {
+          "url": "https://www.dublincity.ie/sites/default/files/media/file-uploads/2019-09/LeftStaircase.jpg.JPEG",
+          "source_page": "captures/venues/dublin-city-hall/cityhall-dcc-corporate.html",
+          "alt": "spiral staircase in city hall",
+          "alt_basis": "operator alt text",
+          "view_kind": "interior",
+          "view_kind_basis": "operator alt text names the spiral staircase in City Hall",
+          "hotlink_ok": true,
+          "verified": {
+            "status": 200,
+            "content_type": "image/jpeg",
+            "checked_on": "2026-12-05"
+          },
+          "rights": "Operator-published image on dublincity.ie (Dublin City Council, which owns/manages City Hall); hotlinked from the operator page, not copied into the repository and no further licence claimed",
+          "rights_basis": "operator_page",
+          "withheld": false
+        },
+        {
+          "url": "https://www.dublincity.ie/sites/default/files/media/file-uploads/2019-09/KMF_5102.jpg",
+          "source_page": "captures/venues/dublin-city-hall/cityhall-dcc-corporate.html",
+          "alt": "the vaults of city hall",
+          "alt_basis": "operator alt text",
+          "view_kind": "interior",
+          "view_kind_basis": "operator alt text names the vaults of City Hall",
+          "hotlink_ok": true,
+          "verified": {
+            "status": 200,
+            "content_type": "image/jpeg",
+            "checked_on": "2026-12-05"
+          },
+          "rights": "Operator-published image on dublincity.ie (Dublin City Council, which owns/manages City Hall); hotlinked from the operator page, not copied into the repository and no further licence claimed",
+          "rights_basis": "operator_page",
+          "withheld": false
+        },
+        {
+          "url": "https://www.dublincity.ie/sites/default/files/media/file-uploads/2019-09/KMF_5098.jpg",
+          "source_page": "captures/venues/dublin-city-hall/cityhall-dcc-corporate.html",
+          "alt": "a white circular room",
+          "alt_basis": "operator alt text",
+          "view_kind": "interior",
+          "view_kind_basis": "operator alt text names a white circular room (the Rotunda)",
+          "hotlink_ok": true,
+          "verified": {
+            "status": 200,
+            "content_type": "image/jpeg",
+            "checked_on": "2026-12-05"
+          },
+          "rights": "Operator-published image on dublincity.ie (Dublin City Council, which owns/manages City Hall); hotlinked from the operator page, not copied into the repository and no further licence claimed",
+          "rights_basis": "operator_page",
+          "withheld": false
+        },
+        {
+          "url": "https://www.dublincity.ie/sites/default/files/2024-09/rsz_1corporate-events-cut_0.jpg",
+          "source_page": "captures/venues/dublin-city-hall/cityhall-dcc-corporate.html",
+          "alt": "seating under Rotunda",
+          "alt_basis": "operator alt text",
+          "view_kind": "interior",
+          "view_kind_basis": "operator alt text names seating under the Rotunda",
+          "hotlink_ok": true,
+          "verified": {
+            "status": 200,
+            "content_type": "image/jpeg",
+            "checked_on": "2026-12-05"
+          },
+          "rights": "Operator-published image on dublincity.ie (Dublin City Council, which owns/manages City Hall); hotlinked from the operator page, not copied into the repository and no further licence claimed",
+          "rights_basis": "operator_page",
+          "withheld": false
+        }
+      ],
+      "rights": "Operator-published images on dublincity.ie (Dublin City Council); hotlinked from the operator page, not copied into the repository and no further licence claimed",
+      "rights_basis": "operator_page",
+      "note": "Image content not visually verified (no vision tooling in this lane); URLs recorded as the page gallery’s data-image originals; every URL live-verified HTTP 200 (image/jpeg, or image/png for Brosnan2) on 2026-12-05. Paths were extracted programmatically from the capture and re-verified: an initial manual transcription used a mistyped upload directory (’2019-09’ instead of the capture’s exact ’2019-09’) and returned false 404s; corrected and re-checked per the hardened re-check rule, all 13 originals return 200. The rendered gallery_teaser src derivatives (with itok tokens) were also verified 200 at the same exact paths. view_kind is taken from the operator’s descriptive alt text (no placeholders). The DCB Convention Bureau listing images (7, assets-eu-01.kc-usercontent.com) were separately live-verified HTTP 200 image/jpeg on 2026-12-05 as a secondary platform source; the operator gallery is recorded first per the operator-first rule.",
+      "captures": [
+        "captures/venues/dublin-city-hall/cityhall-dcc-corporate.html"
+      ]
+    },
+    "wikimedia": "Not used — the operator gallery depicts the venue; the rule admits Wikimedia only where it depicts a room the operator gallery does not cover.",
+    "withheld": []
+  },
+  "food_drink_checks": {
+    "venue_catering": {
+      "status": "outside_allowed",
+      "evidence": "DCC Catering Guidelines: ’You are free to choose your own catering company but please ensure they are familiar with the requirements below.’ Conditions: ’Cooking is not permitted on site, but food can be re-heated. Gas cylinders are not permitted.’; caterers provide their own tables/cloths/rubber-based mats + pod tables for drinks receptions; ’City Hall does not have the facility to store refrigerated items.’",
+      "question": "Confirm the catering route for the booked space (any caterer, subject to the no-cooking/re-heat-only + mat + pod-table conditions) and what is bookable for a 50-125 person day.",
+      "captures": [
+        "captures/venues/dublin-city-hall/cityhall-dcc-corporate.html"
+      ],
+      "quotes": [
+        "You are free to choose your own catering company but please ensure they are familiar with the requirements below.",
+        "Cooking is not permitted on site, but food can be re-heated. Gas cylinders are not permitted."
+      ]
+    },
+    "delivery_allowed": {
+      "status": "delivery_allowed",
+      "evidence": "DCC Catering Guidelines: ’Deliveries are accepted only by prior arrangement and City Hall accepts no responsibility for them.’ General deliveries: ’All deliveries are via the Castle Street side entrance (when facing the building, the door round to the right-hand side) and must be stored in a safe and tidy manner.’",
+      "question": "Confirm the delivery arrangement (prior arrangement required; Castle Street side entrance) for a community-event caterer.",
+      "captures": [
+        "captures/venues/dublin-city-hall/cityhall-dcc-corporate.html"
+      ],
+      "quotes": [
+        "Deliveries are accepted only by prior arrangement and City Hall accepts no responsibility for them.",
+        "All deliveries are via the Castle Street side entrance"
+      ]
+    },
+    "alcohol_allowed": {
+      "status": "allowed",
+      "evidence": "The DCC operator hire-terms page states ’The serving of alcohol is permitted with the exception of draught beer.’ Conditions captured: ’Floating bar staff must be provided to collect glasses and bottles during the event.’; ’Mats must be placed in front of and behind the bar serving table to protect the delicate 18th-century floor from spillages.’ This is an explicit captured permission in the venue’s own hire terms (not an assumption). Whether any premises/event licence documentation is separately required is not stated.",
+      "question": "Alcohol service is permitted per the DCC hire terms ’with the exception of draught beer’ (floating bar staff + bar mats required); confirm whether any premises/event licence documentation is separately required for a community event, and the permitted hours.",
+      "captures": [
+        "captures/venues/dublin-city-hall/cityhall-dcc-corporate.html"
+      ],
+      "quotes": [
+        "The serving of alcohol is permitted with the exception of draught beer.",
+        "Floating bar staff must be provided to collect glasses and bottles during the event.",
+        "Mats must be placed in front of and behind the bar serving table to protect the delicate 18th-century floor from spillages."
+      ]
+    }
+  },
+  "transit": [
+    {
+      "station": "unknown",
+      "lines": null,
+      "note": "No station, Luas stop or bus route is printed on any captured City Hall page. The DCB listing gives the address ’Dame Street, Dublin City, Co Dublin, Republic of Ireland’ and a ’Coach Parking’ facility tag but no transit; the DCC corporate-events page gives on-site directions (’Directions from Dublin City Council staff, security & electricians must be followed’) but no public-transport route. (The adjacent Dublin Castle FAQ names Luas stops for the Castle, but that is a different venue’s capture and is not attributed here.)",
+      "question": "Which station/Luas stop is nearest City Hall (Dame Street) for 50-125 attendees, and what is the recommended arrival route? No transit is printed on the captured City Hall pages.",
+      "source": "explicit unknown",
+      "captures": []
+    }
+  ],
+  "source_url": "https://dublinconventionbureau.com/partner/dublin-city-hall",
+  "source_title": "Dublin City Hall - Dublin Convention Bureau",
+  "accessed_on": "2026-12-05",
+  "candidate_source": {
+    "name": "Dublin City Hall",
+    "source_url": "https://dublinconventionbureau.com/partner/dublin-city-hall",
+    "accessed_on": "2026-12-05",
+    "capture": "captures/discovery/city-hall-dcb.html; captures/discovery/dcc-hire-venue-or-park.html",
+    "capacity_published": "DCB listing: intimate dinners for 50 in the atmospheric vaults; drinks receptions for 400 in the Rotunda.",
+    "fit_reason": "Restored Georgian landmark offering an exclusive, discreet hire route with staff on duty; the vaults suit a ~50-person dinner format and the Rotunda the larger reception end, per the convention-bureau listing."
+  },
+  "sources": [
+    {
+      "url": "https://www.dublinconventionbureau.com/partner/dublin-city-hall/",
+      "title": "Dublin City Hall - Dublin Convention Bureau",
+      "http_code": 200,
+      "accessed_on": "2026-12-05",
+      "capture": "captures/venues/dublin-city-hall/cityhall-dcb.html",
+      "role": "candidate source + DCB listing: 18th-century Rotunda description, ’intimate dinners for 50 in its atmospheric vaults to spectacular drinks receptions for 400 in the magnificent Rotunda’, Rotunda capacity table (Theatre 200 / Banquet 200 / Cocktail 400 / Classroom 50), Facilities (WiFi, Coach Parking, ’A variety of services included in the hire charge.’), contact Alice Boardman +353 1 222 2918 / www.dublincityhall.ie, address ’Dame Street, Dublin City, Co Dublin, Republic of Ireland’"
+    },
+    {
+      "url": "https://www.dublincity.ie/business-and-events/hosting-event-dublin/hire-indoor-event-space/corporate-events-city-hall",
+      "title": "Corporate Events at City Hall | Dublin City Council",
+      "http_code": 200,
+      "accessed_on": "2026-12-05",
+      "capture": "captures/venues/dublin-city-hall/cityhall-dcc-corporate.html",
+      "role": "DCC operator hire page: ’City Hall is now open to event bookings for 2029.’; Rotunda ’150-180 for a seated dinner / 180 seated conference style / 300 for cocktail receptions’; Services Included (site visit, dedicated staff, 180 Chairs, PA system, Security personnel, Lectern, 5 dressed trestle tables); ’Hire Cost €4,000 (inclusive of 23% VAT)’; Maximum Capacity (180/180/350); Operational Hours (8am/10pm/11pm, not flexible); insurance (EL ≥13m, PL ≥6.5m, indemnify DCC, ’event cannot go ahead without’); catering (free choice of caterer, no cooking/re-heat only, deliveries prior arrangement, pod tables, no refrigeration); alcohol ’permitted with the exception of draught beer’ + floating bar staff + mats; checklist (€750 deposit, site meeting, booking form, running order, risk assessment, guest list, H&S rep); Protecting City Hall do’s/don’ts (no dancing, no balloons, no smoking/vaping, nothing stuck to walls/floor, clear by 11pm); deliveries via Castle Street side entrance; 13-image operator gallery"
+    },
+    {
+      "url": "https://www.dublincity.ie/business-and-events/hosting-event-dublin/hire-indoor-event-space",
+      "title": "Hire an Indoor Event Space | Dublin City Council",
+      "http_code": 200,
+      "accessed_on": "2026-12-05",
+      "capture": "captures/venues/dublin-city-hall/cityhall-dcc-indoor-hub.html",
+      "role": "DCC indoor-event-space hub: ’Dublin City Council has rooms and venues available for the likes of conferences, workshops and weddings.’; links to Corporate Events at City Hall, Wood Quay Venue, O’Brien Institute"
+    },
+    {
+      "url": "http://www.dublincityhall.ie/",
+      "title": "Dublin City Hall (operator site — DOWN/404)",
+      "http_code": 404,
+      "accessed_on": "2026-12-05",
+      "capture": "captures/venues/dublin-city-hall/cityhall-operator-home-http.html",
+      "role": "operator site named on the DCB listing (www.dublincityhall.ie): https://www.dublincityhall.ie/ and https://dublincityhall.ie/ both failed to connect (curl code 000, no body); http://www.dublincityhall.ie/ returned a DCC ’Page not found’ 404 shell (kept). Re-checked; the live operator hire route is the DCC page on dublincity.ie."
+    },
+    {
+      "url": "https://nominatim.openstreetmap.org/search?q=Dublin+City+Hall%2C+Dublin&format=jsonv2&limit=3&addressdetails=1",
+      "title": "Nominatim geocode response (JSON)",
+      "http_code": 200,
+      "accessed_on": "2026-12-05",
+      "capture": "captures/venues/dublin-city-hall/geo-dublin-city-hall-2.json",
+      "role": "coordinate lookup — ’Dublin City Hall, Cork Hill ... D02 W889’ townhall hit at 53.3438428, -6.2671709 (first attempt ’Dublin City Hall, Dame Street, Dublin’ returned empty; recorded as failed lookup)"
+    },
+    {
+      "url": "https://www.ecb.europa.eu/stats/eurofxref/eurofxref-daily.xml",
+      "title": "ECB euro foreign exchange reference rates (daily)",
+      "http_code": 200,
+      "accessed_on": "2026-12-05",
+      "capture": "captures/venues/_fx/ecb-eur-usd-daily.xml",
+      "role": "EUR→USD conversion backing estimated_cost_usd (rate 1.0801 dated 2026-12-04); shared _fx capture"
+    }
+  ],
+  "needs_human_verify": true,
+  "verification_questions": [
+    "Which space fits a 50-125 attendee day? The operator’s published Rotunda capacity is ’180 seated conference style / 180 seated banquet style / 350 drinks reception’ (above the 50-125 band); the DCB listing adds ’intimate dinners for 50 in its atmospheric vaults’ (a smaller in-band space) and a conflicting Rotunda table (Theatre 200 / Banquet 200 / Cocktail 400 / Classroom 50). Confirm the room (Rotunda vs vaults) + format for a 50-125 tech day. Also confirm the nearest station/Luas stop — no transit is printed on any captured City Hall page.",
+    "Obtain a written, binding quote: the DCC page prints ’Hire Cost €4,000 (inclusive of 23% VAT)’ with no explicit per-day/per-event unit. Confirm the unit, what the €4,000 includes (PA system, security, lectern, 180 chairs, 5 trestle tables, dedicated staff, site visit) and the extras (catering, any AV/PA contractor, ’Out-of-hours access incurs an additional cost’, the €750 deposit, insurance).",
+    "Confirm screen/projection: the DCC page includes a ’PA system’ (audio) and lists ’Contractors for AV or PA’, but publishes no screen/projector. Is a screen/projection provided or available for the booked space, included or extra?",
+    "Confirm guest Wi-Fi: the only Wi-Fi evidence is the DCB listing’s facility tag ’WiFi’; the DCC operator hire page does not mention Wi-Fi. Is complimentary guest Wi-Fi available for 50-125 attendees, and at what capacity?",
+    "Confirm Saturday 2027 availability: the DCC page states ’City Hall is now open to event bookings for 2029.’ Confirm a 2027 Saturday is bookable (the planning year is 2027) and the booking lead time; note ’Actual access time will depend on prior bookings in place’.",
+    "Confirm the booking terms: insurance is mandatory (’Company Employers Liability: Not less than 13 million’, ’Company Public/Product Liability: Not less than 6.5 million’, all must ’specifically indemnity Dublin City Council’, ’The event cannot go ahead without the required insurance in place’); a €750 deposit + site meeting + booking form + running order + risk assessment + guest list + appointed H&S rep are required; Protecting City Hall rules bar dancing (’the marble floor is priceless’), balloons/inflatables, smoking/vaping, and attaching anything to walls/floor; the venue must be cleared by 11pm; deliveries are via the Castle Street side entrance; out-of-hours access costs extra; no overnight storage. Confirm deposit, cancellation and insurance for a free community-run event.",
+    "Confirm the catering and alcohol terms: catering is the organiser’s free choice (’You are free to choose your own catering company’) but ’Cooking is not permitted on site, but food can be re-heated’, deliveries are ’accepted only by prior arrangement’, caterers provide tables/pod tables/mats, and there is no refrigerated storage. Alcohol is ’permitted with the exception of draught beer’ with floating bar staff + bar mats required — confirm whether any premises/event licence documentation is separately required for a community event.",
+    "Confirm the recording/filming permission: the DCC page says ’contact us prior to your event about photographers and filming’; no event recording/streaming policy is published. Is recording of a Decentralized AI Day session permitted, and what is the route?"
+  ],
+  "verification_question_kinds": [
+    "room_assignment",
+    "final_quote",
+    "screen",
+    "wifi",
+    "availability",
+    "booking_terms",
+    "booking_terms",
+    "booking_terms"
+  ],
+  "access_issues": [
+    "The operator site named on the DCB listing (www.dublincityhall.ie) is down: https://www.dublincityhall.ie/ and https://dublincityhall.ie/ both failed to connect (curl code 000, no body written); http://www.dublincityhall.ie/ returned a Dublin City Council ’Page not found’ 404 shell (kept as cityhall-operator-home-http.html, 2,399 bytes). Re-checked 2026-12-05. The live operator hire route is the DCC ’Corporate Events at City Hall’ page on dublincity.ie (cityhall-dcc-corporate.html, HTTP 200), which is recorded as the operator source.",
+    "Photo verification note: the DCC operator gallery’s 13 image originals were verified HTTP 200 at their exact capture paths (extracted programmatically). An initial manual-path test used a mistyped upload directory and returned false 404s; corrected and re-verified per the hardened re-check rule (see photos.note)."
+  ],
+  "notes": [
+    "The candidate record’s capacity_published (DCB ’intimate dinners for 50 in the atmospheric vaults; drinks receptions for 400 in the Rotunda’) is confirmed by the deep-dive captures (DCB listing prose + table). The deep-dive adds the DCC operator page’s own published figures (Rotunda ’180 seated conference style / 180 seated banquet style / 350 drinks reception’; intro ’150-180 for a seated dinner / 180 seated conference style / 300 for cocktail receptions’) and the published hire cost (’€4,000 (inclusive of 23% VAT)’) the candidate did not carry. The DCC 180-seated vs DCB Theatre-200 conflict is recorded verbatim, not resolved. Nothing is left null against a capture that states numbers.",
+    "Quote convention: quotes are recorded as they appear in the cited capture file; the dublincity.ie page splits label/value pairs across list elements and carries &nbsp; entities, so a quote may span tags or carry entities; the rendered page text reads as the quote suggests. Every quoted string was verified present in the cited file on 2026-12-05.",
+    "Alcohol is recorded as an explicit captured permission (’The serving of alcohol is permitted with the exception of draught beer’, DCC hire terms) with its conditions (floating bar staff, bar mats) — not assumed. A light question remains on any separate premises/event licence documentation.",
+    "The DCC operator gallery images are recorded first (operator-first rule); the DCB Convention Bureau listing images (7) were separately verified HTTP 200 as a secondary platform source. The earlier ’operator gallery broken’ reading was a path-transcription error, corrected on re-check (all 13 originals return 200).",
+    "No git commands run; candidates.json and all other read-only files untouched; no other batch’s capture directories or venue records touched; helper scripts live in worker scratch, not the research tree."
+  ]
+}

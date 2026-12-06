@@ -1,0 +1,13 @@
+UCD Conference & Events — "Location Map" link resolution
+Checked: 2026-12-05 (deep-dive batch 1, task t_e90c3022)
+Source of the link: the "Location Map" footer link printed on every page of
+https://www.ucd.ie/conferences/ (e.g. ucd-venues.html, ucd-contact.html):
+  href="https://goo.gl/maps/veqN8LUpQzWRLT5a6"
+Resolution (HTTP HEAD/GET follow, browser UA): HTTP 200, effective URL:
+  https://www.google.com/maps/place/O'Reilly+Hall,+Belfield,+Dublin/@53.3085092,-6.2241683,17z/data=!3m1!4b1!4m6!3m5!1s0x48670931741ddc07:0xd0384dcbfa333d71!8m2!3d53.3085092!4d-6.2215934!16s%2Fg%2F12hpmyyv7?shorturl=1
+Google Maps place name in the resolved URL: "O'Reilly Hall, Belfield, Dublin"
+Coordinate parameters in the resolved URL: !3d53.3085092 !4d-6.2215934
+  (viewport centre @53.3085092,-6.2241683)
+Recorded coordinates: latitude 53.3085092, longitude -6.2215934
+  (source-provided: the venue's own map link, tied to its printed address
+  "UCD O'Reilly Hall, University College Dublin, Belfield, Dublin 4, Ireland")
