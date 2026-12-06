@@ -1,0 +1,67 @@
+Calendar cross-check report (fact #212 — mandatory publish gate)
+Generated: 2026-12-06 16:58 UTC
+Target page: summary/paris-summary.html
+Target sha256: 35583e87c2ce64a949187480f0ce38bc5f4ebe4e5c47ba2cc9bf5bf1a94718d9
+Target year: 2027 | tabs: france(24 rows), us(17 rows), uk(19 rows), canada(12 rows), germany(21 rows), ireland(16 rows)
+
+Reference pages:
+  - kyoto (jp) summary/kyoto-summary.html | sha256 b4c90a9afbfeba4b7da59a6b15d96bcf9ce957d2987b2681eed21f1af73f4a7c | year 2027 | tabs: japan, us, uk, canada, germany, ireland
+  - athens (gr) summary/athens-summary.html | sha256 bdecf83812071124ad7a14eeb769308cb4191c4c991a4b4b4a2cef1447928982 | year 2027 | tabs: greece, us, uk, canada, germany, ireland
+  - oslo (no) summary/oslo-summary.html | sha256 c5a93e5fbc9692c5197df31e1ec7b0af3fa4df999831e75f0cb6b41a625e27c8 | year 2027 | tabs: norway, us, uk, canada, germany, ireland
+  - prague (cz) summary/prague-summary.html | sha256 5dd89bcdbcea433f2fe7441d71686235da42c9d8e80247c17d3a6e78432a34dc | year 2027 | tabs: czechia, us, uk, canada, germany, ireland
+  - singapore (sg) summary/singapore-summary.html | sha256 32d80656068894a8a91b9979da7233251368889e213ecc8fca8e80a0637891e7 | year 2027 | tabs: singapore, us, uk, canada, germany, ireland
+
+Reference agreement (comparison tabs):
+  - canada: REFERENCE DISAGREEMENT — athens, oslo, prague, singapore agree on 12 rows; outlier kyoto carries 12 rows (citation-only divergence)
+      kyoto vs baseline — citation-only divergence:
+        same break 'Summer Break' 2027-07-01..2027-09-05 [Vancouver School Board] cites source 'Vancouver District School Calendar 2026-2027 (compact, final)'; baseline cites 'VSB 2026-2027 and 2027-2028 Calendars (compact)'
+  - germany: REFERENCE DISAGREEMENT — athens, oslo, prague, singapore agree on 21 rows; outlier kyoto carries 28 rows (row-level disagreement)
+      kyoto vs baseline — row-level disagreement:
+        28 row(s) not in the baseline, e.g. public 2027-01-01..2027-01-01 'Neujahr' [Bavaria · Hesse]; public 2027-01-01..2027-01-01 'Neujahrstag' [Berlin]; public 2027-01-06..2027-01-06 'Heilige Drei Könige (Epiphanias)' [Bavaria]; …25 more
+        21 baseline row(s) absent, e.g. public 2027-01-01..2027-01-01 'Neujahr · New Year's Day' [Bavaria · Berlin · Hesse]; public 2027-01-06..2027-01-06 'Heilige Drei Könige (Epiphanias) · Epiphany' [Bavaria]; public 2027-03-08..2027-03-08 'Frauentag · International Women's Day' [Berlin]; …18 more
+  - ireland: 5/5 references identical (16 rows)
+  - uk: 5/5 references identical (19 rows)
+  - us: 5/5 references identical (17 rows)
+
+Reference disagreements are defects of the outlier pages, not of
+the target. They are named here for the manager to route; use
+--strict-refs to fail a run on them.
+
+Tab: france (host)
+  page rows: 24
+  no reference carries this country as a comparison tab;
+  the host tab is checked for internal labelling only.
+  verdict: PASS (no reference baseline; all additive
+  rows labelled)
+
+Tab: us (comparison)
+  page rows: 17
+  reference rows: 17 (baseline from 5 agreeing references)
+  differences: none
+  verdict: PASS
+
+Tab: uk (comparison)
+  page rows: 19
+  reference rows: 19 (baseline from 5 agreeing references)
+  differences: none
+  verdict: PASS
+
+Tab: canada (comparison)
+  page rows: 12
+  reference rows: 12 (baseline from 4 agreeing references)
+  differences: none
+  verdict: PASS
+
+Tab: germany (comparison)
+  page rows: 21
+  reference rows: 21 (baseline from 4 agreeing references)
+  differences: none
+  verdict: PASS
+
+Tab: ireland (comparison)
+  page rows: 16
+  reference rows: 16 (baseline from 5 agreeing references)
+  differences: none
+  verdict: PASS
+
+OVERALL (target page): PASS

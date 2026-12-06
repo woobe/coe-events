@@ -150,3 +150,120 @@ evidenced as closed.
 `/home/joe/data` 448 G used, 484 G free. No test suite was run and no large
 scratch was created; `cleanup-small-volume.sh` is a post-publish step and this
 card does not publish.
+
+## Photo verification + calendar check (card t_4d8b322a, 2026-12-06)
+
+**Job 1 — calendar check (existing France data, no new dates).** The store's
+FR:paris host lane already carried the correct France rows from the pinned
+registry edition (`school_holidays-eee7c8a6.json`, sha256 `eee7c8a6…`):
+Vacances de Noël 2026-12-19..2027-01-04, Vacances d'hiver 2027-02-06..2027-02-22,
+Vacances de printemps 2027-04-03..2027-04-19 (Académie de Paris 2026-2027
+edition, Zone C, accessed 2026-12-04), alongside 11 FR national public-holiday
+rows. Summer 2027 remains a declared gap: the store's `school_calendar` gap text
+(verified_at 2026-12-05) states precisely that the registry rows cover
+2027-01-01..2027-06-30 only, that summer starts 2027-07-03 with no printed end
+date, and that the 2027/2028 edition was unpublished at the access date. No
+wiring/scoping bug was found — no re-scoping was needed; no holiday row was
+added, edited or removed (`prune_holidays.py --check`: all 8 OK; the re-render
+shows all three breaks in the host lane with their exact dates and quotes the
+summer gap).
+
+**Job 2 — venue photos (visually verified, then wired in).** 226 photo
+candidates across 21 venues were collected from `research/paris/2027/photos.raw.json`.
+Fresh dated liveness re-check 2026-12-06 (browser UA, 25 s cap): 226/226 HTTP
+200, 0 truncations (all integrity `ok`; 115 JPEG, 77 WebP, 20 AVIF, 14 PNG).
+Every candidate was then individually visually verified (`vision_analyze`, one
+call per image, opened and described before any verdict). Per the manager note
+2026-12-06, verdicts from prior runs (`local/paris-t4d8` 208/226 and the halted
+`t_0bd0539e` scratch batches) were voided and NOT merged; images were re-fetched
+fresh into `local/paris-t4d8-r2/imgs`. Result: **149 allowed / 77 withheld**
+across 19 venues. Withhold grounds: platform/agency watermarks (abcsalles,
+Alamy, iStock, Loc'Hall starbursts, FOTOMAT), floor plans/seating charts, maps
+(Google Maps screenshot, location map), logos/brand graphics, posters and
+multi-panel composites, food-only and people-only close-ups, people-centric
+equipment shots, one 90°-rotated source file, one blank image. The Rivoli
+yard-listing pack withheld in full (0/19): the VIPARIS DAM page demonstrably
+mixes assets from multiple venues and no image was verifiable as the Carrousel
+du Louvre venue itself; same for galerie-art-concept (0/5). The 149 allowed
+records were emitted directly in the renderer's photo schema (`verified` = the
+dated liveness result, `checked_on` = 2026-12-06, `licence` = the venue record's
+rights text carried verbatim, `rights_basis`, `source` mapping
+operator_page→operator / platform_listing→agency per Dublin precedent,
+`view_kind`, `observed`/`reason` from the verdict) into `city.json`'s `photos`
+field (19 venues, 149 records). The full verdict artifact is
+`research/paris/2027/photo-verdicts.json` (allowlist / withheld / meta). A new
+run entry `run-20261206-paris-fr-b2` was prepended and `updated_at` bumped; the
+store diff is scoped to photos/runs/updated_at only (asserted against the
+pre-merge parse; holidays/venues/coverage/registry byte-identical).
+
+**Jobs 3–4 — test-only fixes (hermes-skills; zero page bytes).**
+`tests/test_city_calendar_spans.py` `TAB_LABELS_BY_HOST` now carries `paris-fr`
+and `dublin-ie` entries in the `london-gb` shape (routed from the Dublin review
+t_337463ad): `test_every_host_tab_is_the_approved_short_country_name` is GREEN.
+`tests/test_school_completeness.py` `test_new_shapes_all_require_a_summer_break`
+now accepts authority-backed OPEN-ENDED summer spans (start required, end may be
+null/open), with the manager ruling 2026-12-06 and the Académie de Paris
+authority ("Vacances d'été à partir du samedi 3 juillet 2027", no end date
+printed) recorded in the test docstring: GREEN. Full files: 138 passed; the 3
+tmpdir-fixture tests need an explicit `--basetemp` under this host's scratch
+TMPDIR (environment artifact, verified passing with it; unrelated to these
+edits).
+
+**Page.** `summary/paris-summary.html` re-rendered from the updated store: the
+calendar shows the three France breaks plus the summer-gap quote, and the photo
+tiles render (99 `<img>` tags, 55 unique srcs, all from the allowlist, 0
+withheld-URL leaks).
+
+**Gate results (2026-12-06), all pass:**
+
+- Deterministic double render — **byte-identical** (SHA-256 `35583e87…` both
+  passes).
+- html5lib — 99 errors, **all** `expected-named-entity`, **all** from the
+  renderer's `PHOTO_FAIL` onerror fallback attribute (raw `&&` inside the
+  attribute; `city_page.py` PHOTO_FAIL constant), one per photo tile. The
+  published, reviewer-approved Dublin page carries 109 of the same class and
+  London 49 under the same parser — a pre-existing renderer artifact class, not
+  a Paris regression. Zero errors of any other kind; zero structural/tree
+  errors. Tag-census deltas = photo-strip markup only (img +99, li +55,
+  span +65, ul +19); the `tr` open/close delta (+1) is the documented
+  pre-existing inline-JS artifact.
+- Label gate G1–G6 @1440/390 — **all GREEN** (spans=24, views=22, key parity
+  store=24 page=24, labels expected=34 painted=34 red=0; G4 asserted=no —
+  Paris carries no merged summer bar, consistent with the open-ended summer
+  gap).
+- `tab_label_lint.py` — **OK** (41 pages).
+- Flag-day proof — **40/40 non-Paris published cities unmoved**: every other
+  published store's digests match its manifest pins and re-renders
+  byte-identical to its pinned `page_sha256`; `paris-fr` moved as expected
+  (manifest repin is manager-owned).
+- `city_store.py --check` — **OK** (schema `city-store/1`, 24 venues).
+- `validate_store` (registry + store_dir) — **0 errors** (pinned edition and
+  supplement digests re-verified).
+- `prune_holidays.py --check` — **all 8 checks OK** (holiday layer untouched).
+- `holiday_gloss_lint.py` — **PASS** (0 non-Latin labels).
+- `school_completeness.py --store … --city paris-fr` — **PASS**: owned scope
+  FR:paris shape fr3, 3 expected / 3 present / 0 gaps. (The 2026-12-05 build's
+  missing-`fr`-shape FAIL is resolved — the fr3 shape now exists with its dated
+  authority reference documenting the open-ended summer.) The three
+  comparison-lane diagnostics (GB-ENG:camden, GB-NIR, US-NY:nycps summer) are
+  unchanged from the build baseline.
+- `calendar_cross_check.py` (fact #212, mandatory) — **OVERALL PASS**. Per tab:
+  france (host) 24 rows **PASS** (no comparison reference carries France; the
+  host tab is checked for internal labelling only; all additive rows labelled —
+  the card's anticipated R1 identity-strict FAIL did not materialise in this
+  run because France has no comparison baseline; R1 remains a routed defect for
+  hosts that carry comparison references, e.g. Dublin's ireland tab, and was
+  not chased per the card); us 17/17, uk 19/19, canada 12/12, germany 21/21,
+  ireland 16/16 — all **PASS** against consensus baselines (4–5 agreeing
+  references each). The known kyoto outliers (canada citation-only, germany
+  row-level) are named in the report for manager routing and were not chased.
+  Report: `research/paris/calendar-cross-check-2026-12-06.txt` (+ `.json`).
+
+**Digests (manifest repin is manager-owned; not done here):**
+
+- store `research/paris/city/city.json`:
+  `665d7ea5836a101be13d93dbbf06857a4077861dba801ce235ad3c741504bded`
+- page `summary/paris-summary.html`:
+  `35583e87c2ce64a949187480f0ce38bc5f4ebe4e5c47ba2cc9bf5bf1a94718d9`
+- verdicts `research/paris/2027/photo-verdicts.json`:
+  `57353e75e2e8c9d76f6a2ba7badab35ff124851b5c0a5163022bdb239500c0d7`
