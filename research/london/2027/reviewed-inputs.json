@@ -1,0 +1,550 @@
+{
+  "city_slug": "london-gb",
+  "coverage_findings": [
+    {
+      "accessed_on": "2026-12-05",
+      "end_date": "2027-12-31",
+      "finding": "no_applicable_days",
+      "finding_basis": "affirmative",
+      "jurisdiction_id": "GB:eng-wls",
+      "note": "GB:eng-wls is the England & Wales national public-holiday (bank holiday) scope; it carries 9 public_holiday rows from the pinned edition and no school rows, because England & Wales publishes no national school-holiday calendar. The authority's own GOV.UK school-term-dates page (accessed 2026-12-05) prints no England-wide 2027 calendar and directs families to each local council's website for term, half-term and holiday dates — an affirmative finding that this national scope has no applicable school-holiday days. London's borough/academy school authority is unresolved pending venue selection (declared gap quoting city_input.json's holiday_and_school_context_note); no borough school rows are asserted for this scope and none are inferred.",
+      "source_locator": "Page headline 'School term and holiday dates'; description 'Find your child's school term, half term and holiday dates on your local council's website'; lookup link 'Find your local council'. Capture research/london/2027/captures/calendar/govuk_school_term_dates.html; research record captures/calendar/school_holiday_research.json (card t_f73e62da, status research_evidence_only, registry_writes none).",
+      "source_title": "School term and holiday dates - GOV.UK",
+      "source_url": "https://www.gov.uk/school-term-holiday-dates",
+      "start_date": "2027-01-01"
+    }
+  ],
+  "declared_gaps": [
+    {
+      "kind": "school_calendar",
+      "text": "London’s borough/academy school authority is explicitly unresolved. city_input.json’s holiday_and_school_context_note records: \"London school-holiday research was explicitly evidence-only (accessed 2026-12-05; registry_writes: none); it did not install or modify registry layers. GOV.UK states families should consult their local council for term, half-term and holiday dates and publishes no England-wide 2027 school calendar on the captured page. The host authority remains unknown until a venue is selected: the relevant London local authority, or an academy/free-school operator, must be established for that venue. Camden is included only as a worked borough example, not as representative of London: an archived Camden Council 2026–27 page prints Christmas break 21 Dec 2026–1 Jan 2027, February half-term 15–19 Feb, Easter/spring holiday 26 Mar–9 Apr, and May half-term 31 May–4 Jun 2027. The live Camden page returned HTTP 403 at access; the records require human verification. Camden summer-holiday start and autumn-term 2027 start remain unknown; no closure is inferred from the printed 22 July term end. Academy/free-school dates, the host borough/authority, and an England-wide school calendar remain unresolved. These findings are not installed registry layers and no borough or date is chosen.\" The store carries the registry’s GB:eng-wls national scope (the England & Wales bank-holiday layer that covers London); no borough scope is chosen as London’s authority, no borough dates are inferred, and Camden appears only as a worked borough example.",
+      "verified_at": "2026-12-06"
+    },
+    {
+      "kind": "calendar",
+      "text": "18 dated 2027 calendar rows in calendar_conflicts.json (9 related-topic events and 9 major-other logistics events; 2 marked high severity). Dates, programmes, venues and logistics need confirmation nearer the edition.",
+      "verified_at": "2026-12-06"
+    },
+    {
+      "kind": "evidence",
+      "text": "No 2027 availability, hold or quote exists anywhere in this package; every venue record carries its availability and final-quote question and nothing is a booking. 24 of 30 records print no usable cost basis (6 print a non-unknown basis); 18 print a comfortable capacity within the 50-125 target band.",
+      "verified_at": "2026-12-06"
+    },
+    {
+      "kind": "language",
+      "text": "No event-specific language rule was confirmed in the limited official-source search; this is explicitly not proof that no requirement applies. English is the proposed working language by organiser choice. Venue, funding and accessibility-specific requirements are unverified.",
+      "verified_at": "2026-12-06"
+    },
+    {
+      "kind": "alcohol_licence",
+      "text": "No venue is selected. Existing licence coverage, service hours, sales/free service, responsible licensee and any TEN route must be confirmed for the selected premises and event.",
+      "verified_at": "2026-12-06"
+    },
+    {
+      "kind": "food_registration",
+      "text": "The caterer/operator is unknown. Whether this one-off event activity requires registration and whether the operator is registered remain local authority/caterer checks; no event-specific permit is asserted.",
+      "verified_at": "2026-12-06"
+    }
+  ],
+  "event_context": {
+    "attendance": 50,
+    "duration_hours": 8,
+    "preferred_duration_hours": 12,
+    "soft_budget_usd": 5000.0,
+    "start_local": "09:00"
+  },
+  "holiday_registry": {
+    "host_jurisdiction_id": "GB:eng-wls"
+  },
+  "local_requirements": {
+    "alcohol": {
+      "check_status": "checked",
+      "checked_on": "2026-12-06",
+      "claim_id": "cl-london-alcohol-licensing-ten",
+      "language": "en-GB",
+      "needs_human_verify": true,
+      "quote": "You need a Temporary Event Notice if you want to carry out a 'licensable activity' on unlicensed premises in England or Wales.",
+      "source_locator": "Main page body under heading 'Temporary Events Notice (England and Wales)'; fetched via curl 2026-12-06.",
+      "source_title": "Temporary Events Notice (England and Wales) — GOV.UK",
+      "source_url": "https://www.gov.uk/find-licences/temporary-events-notice",
+      "supplementary_quote": "You'll need a premises licence if you want to sell alcohol or offer entertainment from a particular venue",
+      "supplementary_source_locator": "Main page body; fetched via curl 2026-12-06.",
+      "supplementary_source_title": "Premises licence (England and Wales) — GOV.UK",
+      "supplementary_source_url": "https://www.gov.uk/find-licences/premises-licence",
+      "type": "alcohol",
+      "value": {
+        "licence_route": "Check the exact premises licence and its conditions for the hired rooms, activity, hours, and responsible operator. If the premises is unlicensed for the activity or the activity falls outside the existing licence, check whether a TEN is available and apply through the relevant local council. GOV.UK describes the TEN route as under 500 people, no more than 168 hours, and normally at least 10 clear working days before the event.",
+        "observed_rule": "For England and Wales, selling alcohol is a licensable activity. A premises licence is required for sale from a particular venue unless a relevant exception or notice route applies. GOV.UK says a Temporary Event Notice is needed for a licensable activity on unlicensed premises and also where an activity is outside an existing licence's terms. The cited guidance gives the TEN limits and lead time. Whether this hired venue's existing licence covers the planned service, or who should apply for a TEN, is venue/event specific.",
+        "scope_note": "The official guidance is for England and Wales. No London venue has been selected, so no venue-specific permission is asserted.",
+        "state": "venue_dependent",
+        "unknown": "Whether the specific London venue's licence covers alcohol sales/service for the event and its hours; whether service is sold or free; and whether the venue, caterer, or event user is responsible for any TEN. Confirm directly with the venue and licensing authority."
+      },
+      "verification_questions": [
+        "Does the venue's premises licence cover alcohol in the hired room, the event's hours and the chosen service arrangement?",
+        "If not, is a TEN appropriate, who is the premises user/applicant, and can the required notice deadline be met?"
+      ],
+      "verified_at": "2026-12-06"
+    },
+    "food": {
+      "check_status": "partial",
+      "checked_on": "2026-12-06",
+      "claim_id": "cl-london-food-registration-safety",
+      "language": "en-GB",
+      "needs_human_verify": true,
+      "quote": "You may need to register as a food business if you, or your operation, provide food to the community, even if it’s free, 28 days before you start providing food.",
+      "source_locator": "Main body, under heading 'Registering as a food bank or charity' (England/Wales registration guidance); fetched via curl 2026-12-06.",
+      "source_title": "Food business registration — GOV.UK",
+      "source_url": "https://www.gov.uk/guidance/food-business-registration",
+      "supplementary_quote": "When you start a new food business or take over an existing business, you must register with your local authority. You should do this at least 28 days before trading or before food operations start.",
+      "supplementary_source_locator": "Official Food Standards Agency registration service result, retrieved 2026-12-06.",
+      "supplementary_source_title": "Register a Food Business — Food Standards Agency",
+      "supplementary_source_url": "https://register.food.gov.uk/new/",
+      "type": "food",
+      "value": {
+        "observed_rule": "Food business registration may apply to an operation providing food to the community, including free provision; the official GOV.UK guidance says registration is required at least 28 days before trading. Food safety and hygiene obligations remain relevant. This does not establish that a one-off event organiser, rather than the caterer or venue kitchen operator, must register: the exact operator/activity must be checked with the local authority.",
+        "registration_route": "Identify the food business operator (venue kitchen, caterer, or other operator) and check its registration with the relevant London borough local authority. Ask that authority whether the specific one-off catering activity requires registration. GOV.UK notes that occasional community food provision may not require registration, but food should still be safe to eat.",
+        "scope_note": "Registration guidance is not an event permit and does not confirm compliance by any unselected caterer. The registration question is operator- and activity-specific.",
+        "state": "open_question",
+        "unknown": "Whether the event's chosen caterer/venue is registered and whether the event's frequency and operation meet the legal definition requiring registration; whether outside catering is permitted is a venue-contract question."
+      },
+      "verification_questions": [
+        "Who is the food business operator for the event, and has that operator confirmed its registration with the relevant borough?",
+        "Does the borough consider the particular one-off catering operation registration-required, and does the venue allow external catering/delivery?"
+      ],
+      "verified_at": "2026-12-06"
+    },
+    "language": {
+      "check_status": "partial",
+      "checked_on": "2026-12-06",
+      "claim_id": "cl-london-language-open",
+      "language": "en-GB",
+      "needs_human_verify": true,
+      "quote": "The Code of Practice (English Language Requirements for Public Sector Workers) Regulations 2016",
+      "source_locator": "Page title and Resources heading on the official legislation.gov.uk page; fetched via curl 2026-12-06. The title concerns public-sector workers, not private-event language.",
+      "source_title": "The Code of Practice (English Language Requirements for Public Sector Workers) — legislation.gov.uk",
+      "source_url": "https://www.legislation.gov.uk/uksi/2016/1157/resources",
+      "type": "language",
+      "value": {
+        "observed_rule": "The consulted English-language statutory source concerns public-authority employees in customer-facing roles, not the language of private events. No event-specific requirement was confirmed in the limited official-source search; this is not proof that no requirement applies in every context.",
+        "scope_note": "The quoted rule is limited to public-authority customer-facing workers and does not state that an event must be conducted in English.",
+        "state": "open_question",
+        "unknown": "Whether a specific event, venue, public-funding arrangement, or accessibility need triggers a language or interpretation requirement. Confirm with the venue and organiser; no general event-language rule was established by this research.",
+        "working_language": "English is the working language proposed for this brief (organiser choice, not a finding of legal compulsion)."
+      },
+      "verification_questions": [
+        "Is English the organiser's chosen event language, and are interpretation or translated materials needed?",
+        "Does the selected venue or any public funding/contract impose language or accessibility conditions?"
+      ],
+      "verified_at": "2026-12-06"
+    }
+  },
+  "notes": [
+    "Research-only package for the 2027 London venue decision (Run B brief authored over the Run A evidence package: venues.raw.json 30 records, venues.shortlist.json bands 15 shortlist_ready / 15 lead / 0 eligible, communities.raw.json 16 records, calendar_conflicts.json 18 dated rows). No date is selected or proposed; target_date is null and the whole 2027 calendar year is the window (city_input date_window 2027-01-01 to 2027-12-31). Costs are printed as GBP; the brief budget is USD 5,000 soft and no GBP/USD conversion is asserted (city_input currency_assumptions).",
+    "event_context carries the standing programme profile: attendance 50, duration_hours 8 (fallback window 09:00-17:00), preferred_duration_hours 12 (preferred window 09:00-21:00), start_local 09:00, soft_budget_usd 5000.0. London’s brief (candidates.json event_context; city_input.json) carries no preferred-window exclusion, so the converter’s global 12-hour preferred window stands — the same shape the Milan, Stockholm and Paris stores carry; Dublin’s brief explicitly excluded it and Dublin normalized it out.",
+    "holiday_registry.host_jurisdiction_id is GB:eng-wls — the England & Wales national scope carried by the pinned registry edition (school_holidays-eee7c8a6), the public-holiday layer that covers London. London’s own borough/academy school authority is explicitly unresolved (see declared_gaps): no borough scope is chosen as London’s authority and no borough date is inferred. Camden appears only as a worked borough example. Because England & Wales publishes no national school-holiday calendar, coverage_findings carries one evidenced no_applicable_days finding for GB:eng-wls (the authority’s own GOV.UK statement plus the school-holiday research record) so the store’s local-calendar gate passes on evidence, not on an invented school row.",
+    "local_requirements carries the reviewer-approved UK local-requirements claims (language, alcohol, food; checked 2026-12-06) copied unchanged from research/london/2027/local_requirements.json, with that file’s sources and declared gaps. All three claims remain open questions pending venue selection; no authority asserts a hired-room alcohol or event-language right.",
+    "photos carries the reviewer-approved allowlist only: 37 of 145 candidates across 10 venues (photo-verdicts.json, visually verified 2026-12-06; 108 candidates withheld, none supplied). London is the first of the four-city stores to carry a non-empty photo set through this path; the Milan and Stockholm stores already carry photos (10 and 17 venue keys), so the store schema represents them. Reviewer caveats (non-blocking, recorded for the page stage): the impact-hub-london allow entry is people-focused (venue identified by a branded prop cube; its observed field is honest); the Barbican AVIF hero’s screen wordmark read ambiguously in one pass but renders as an unambiguous interior function space and the jpg variant clearly reads ‘barbican’. The allowlist is carried as approved — not re-adjudicated.",
+    "venue_coordinates are deliberately not supplied in this approved file: the coordinate precision tier is a store-build decision, derived per venue from the record’s OWN recorded geocode evidence (each record carries its geo/geo_note/geo_provenance block); nothing is promoted beyond the recorded evidence.",
+    "Counts in these notes were read from the bundle files at access time (2026-12-05/06); a reviewer can recompute them. No git command was run and no existing input under research/london/2027/ was edited — this file is the only new file created there."
+  ],
+  "photos": {
+    "Barbican Centre (City of London)": [
+      {
+        "observed": "Empty staged conference/banquet hall: round tables with dark cloths, orange chairs, projection screen displaying 'barbican' wordmark; AVIF rendered fine in vision tool.",
+        "reason": "Visually confirmed: interior function space (cabaret conference setup) with 'barbican' wordmark on screen; operator Frobisher Rooms page hero.",
+        "rights_basis": "Operator-published images on the operator's own CDN (barbican.org.uk); hotlinked from the operator page, not copied into the repository and no further licence claimed. One image filename carries a photographer credit (the Conservatory image's href contains 'CREDIT%20Max%20Colson' — the credit in the capture's URL-encoded form); the three recorded images carry no visible credit in their alt text.",
+        "source": "operator",
+        "url": "https://www.barbican.org.uk/sites/default/files/styles/hero_constrained_small/public/images/2023-11/BARBICAN-MAY-2023-0997_LR%20copy.jpg.avif?itok=EoOZDnx-",
+        "venue_slug": "barbican-centre",
+        "view_kind": "interior"
+      },
+      {
+        "observed": "Interior reception/catering room: black-clothed buffet table, tiered stands, chafing dishes, lounge seating, pendant lights; vertical 'barbican' branding at right edge.",
+        "reason": "Visually confirmed: interior reception space with 'barbican' branding; consistent with operator alt text 'Frobisher reception'.",
+        "rights_basis": "Operator-published images on the operator's own CDN (barbican.org.uk); hotlinked from the operator page, not copied into the repository and no further licence claimed. One image filename carries a photographer credit (the Conservatory image's href contains 'CREDIT%20Max%20Colson' — the credit in the capture's URL-encoded form); the three recorded images carry no visible credit in their alt text.",
+        "source": "operator",
+        "url": "https://www.barbican.org.uk/sites/default/files/styles/promo_small_jpg/public/images/170105_barbican_194.jpg?itok=R54_2qpM",
+        "venue_slug": "barbican-centre",
+        "view_kind": "reception"
+      },
+      {
+        "observed": "Empty tiered auditorium, navy seats with desk panels, stage with three armchairs, large screen showing orange 'barbican' logo, red curtains, lighting rig.",
+        "reason": "Visually confirmed: auditorium interior with 'barbican' branding; consistent with operator alt text 'Frobisher Auditorium 1'.",
+        "rights_basis": "Operator-published images on the operator's own CDN (barbican.org.uk); hotlinked from the operator page, not copied into the repository and no further licence claimed. One image filename carries a photographer credit (the Conservatory image's href contains 'CREDIT%20Max%20Colson' — the credit in the capture's URL-encoded form); the three recorded images carry no visible credit in their alt text.",
+        "source": "operator",
+        "url": "https://www.barbican.org.uk/sites/default/files/styles/promo_small_jpg/public/images/170105_barbican_243.jpg?itok=RLOFpH25",
+        "venue_slug": "barbican-centre",
+        "view_kind": "auditorium"
+      }
+    ],
+    "British Library (King's Cross)": [
+      {
+        "observed": "Empty modern theatre/auditorium: raked blue-purple seats, curtained stage, curved ceiling cove lit in blue-to-orange gradient LED.",
+        "reason": "Visually confirmed interior theatre; operator venue-hire page image (Pigott Theatre); no legible signage but first-party attribution.",
+        "rights_basis": "Operator's own site; page photo credits as printed: 'Photo by Matt Chung', 'Photo by Sam Lane', 'Photo by Jonathon Vines'; footer: 'All text is © British Library Board and is available under a CC-BY Licence except where otherwise stated.'",
+        "source": "operator",
+        "url": "https://www.bl.uk/images/v5dwkion/production/824598909d5fc7b36d0459663858ef3a5139bbed-3872x2581.jpg/pigott-theatre.jpg?auto=format",
+        "venue_slug": "british-library",
+        "view_kind": "auditorium"
+      },
+      {
+        "observed": "Tall interior space: white cylindrical columns, back-lit floor-to-ceiling book wall, pendant lights, furnished lounge/event zone with banquette seating and candles.",
+        "reason": "Visually confirmed interior library-style function space; operator venue-hire page image (King's Library); first-party attribution.",
+        "rights_basis": "Operator's own site; page photo credits as printed: 'Photo by Matt Chung', 'Photo by Sam Lane', 'Photo by Jonathon Vines'; footer: 'All text is © British Library Board and is available under a CC-BY Licence except where otherwise stated.'",
+        "source": "operator",
+        "url": "https://www.bl.uk/images/v5dwkion/production/9f45323beec0c4717ff75ba2ff6db9eb02aee1cd-6592x4395.jpg/kings-library.jpg?auto=format",
+        "venue_slug": "british-library",
+        "view_kind": "interior"
+      },
+      {
+        "observed": "Long private dining/boardroom table set for a formal Christmas dinner: green walls, wood panelling, gilt-framed paintings, crackers and centre pieces.",
+        "reason": "Visually confirmed interior boardroom/private function room; operator venue-hire page image; first-party attribution.",
+        "rights_basis": "Operator's own site; page photo credits as printed: 'Photo by Matt Chung', 'Photo by Sam Lane', 'Photo by Jonathon Vines'; footer: 'All text is © British Library Board and is available under a CC-BY Licence except where otherwise stated.'",
+        "source": "operator",
+        "url": "https://www.bl.uk/images/v5dwkion/production/7e40eff4c852c67ff4996830caad3500d0827093-4128x2752.jpg/boardroom-christmas-dinner-table-set.jpg?auto=format",
+        "venue_slug": "british-library",
+        "view_kind": "interior"
+      },
+      {
+        "observed": "Interior bar dressed for Christmas: two staff in festive headbands raising wine glasses behind a brass bar with champagne ice bucket, garland and ornaments; fully stocked back bar with golden backlight.",
+        "reason": "Visually confirmed interior bar/function space (festive venue-hire shot) with the bar space fully visible; operator venue-hire page image; first-party attribution; no legible signage.",
+        "rights_basis": "Operator's own site; page photo credits as printed: 'Photo by Matt Chung', 'Photo by Sam Lane', 'Photo by Jonathon Vines'; footer: 'All text is © British Library Board and is available under a CC-BY Licence except where otherwise stated.'",
+        "source": "operator",
+        "url": "https://www.bl.uk/images/v5dwkion/production/15ae8e081425ec7bc61d95fc8fa84a6eb9c3c22f-3872x2581.jpg/knowledge-centre-bar-christmas.jpg?auto=format",
+        "venue_slug": "british-library",
+        "view_kind": "interior"
+      },
+      {
+        "observed": "Upscale interior lounge: towering grid-framed bookshelf wall, mustard banquettes, pedestal tables, tiered pendant lamps, uplit columns.",
+        "reason": "Visually confirmed interior function/lounge space; operator venue-hire banner image; first-party attribution.",
+        "rights_basis": "Operator's own site; page photo credits as printed: 'Photo by Matt Chung', 'Photo by Sam Lane', 'Photo by Jonathon Vines'; footer: 'All text is © British Library Board and is available under a CC-BY Licence except where otherwise stated.'",
+        "source": "operator",
+        "url": "https://www.bl.uk/images/v5dwkion/production/b4a9857276d067fd52620e4d38eb5c251ece4403-6420x4280.jpg/venue-hire-banner.jpg?rect=0,447,6420,3371&w=1200&h=630&auto=format",
+        "venue_slug": "british-library",
+        "view_kind": "interior"
+      }
+    ],
+    "Here East (Queen Elizabeth Olympic Park)": [
+      {
+        "observed": "Packed darkened conference hall in session: audience in rows, stage with illuminated 'TLA' sign, three yellow projection screens, exposed industrial truss ceiling.",
+        "reason": "Visually confirmed large industrial event hall in event use (past-event photo); agency listing image attributed to the venue; space type matches Here East.",
+        "rights_basis": "Operator images hosted on the operator's own S3 CDN (hereeast.com). Event Inc listing images are hosted on cdn.eventinc.co.uk; the Function Fixers listing credits 'All images supplied by Here East' for its own listing, indicating the operator supplies images to listing platforms.",
+        "source": "operator",
+        "url": "https://cdn.eventinc.co.uk/images/venues/95/920/original.jpg",
+        "venue_slug": "here-east",
+        "view_kind": "auditorium"
+      },
+      {
+        "observed": "Empty auditorium pre-event: raked rows of seats, stage with panel chairs and two magenta-logo screens, blue/magenta lighting, exposed truss rig.",
+        "reason": "Visually confirmed interior auditorium set up for an event; agency listing image attributed to the venue.",
+        "rights_basis": "Operator images hosted on the operator's own S3 CDN (hereeast.com). Event Inc listing images are hosted on cdn.eventinc.co.uk; the Function Fixers listing credits 'All images supplied by Here East' for its own listing, indicating the operator supplies images to listing platforms.",
+        "source": "operator",
+        "url": "https://cdn.eventinc.co.uk/images/venues/95/907/original.jpg",
+        "venue_slug": "here-east",
+        "view_kind": "auditorium"
+      },
+      {
+        "observed": "Industrial event hall set for a banquet: round white-clothed tables, Chiavari chairs, 'HAWTHORN' screens at front, coloured stage lighting, black drapes.",
+        "reason": "Visually confirmed interior function space staged for a conference dinner; agency listing image attributed to the venue.",
+        "rights_basis": "Operator images hosted on the operator's own S3 CDN (hereeast.com). Event Inc listing images are hosted on cdn.eventinc.co.uk; the Function Fixers listing credits 'All images supplied by Here East' for its own listing, indicating the operator supplies images to listing platforms.",
+        "source": "operator",
+        "url": "https://cdn.eventinc.co.uk/images/venues/95/912/original.jpg",
+        "venue_slug": "here-east",
+        "view_kind": "interior"
+      }
+    ],
+    "Impact Hub London (King's Cross + Euston)": [
+      {
+        "observed": "Contemporary co-working lounge/meeting area: curved velvet sofa, armchairs, coffee tables, wood-slat counter, pendant lights, plants, exposed industrial ceiling.",
+        "reason": "Visually confirmed interior meeting/lounge space; operator Euston event-space gallery (Triton Square); first-party attribution.",
+        "rights_basis": "Operator's own site; page footer '2026 © Impact Hub London'.",
+        "source": "operator",
+        "url": "https://london.impacthub.net/wp-content/uploads/2025/01/RACHELFERRIMAN-1-TRITON-SQUARE-037.jpg",
+        "venue_slug": "impact-hub-london",
+        "view_kind": "interior"
+      },
+      {
+        "observed": "Indoor workshop/event: attendee holding a red cube branded 'IMPACT HUB London', name badge, tables, wood-slat wall behind.",
+        "reason": "Visually confirmed interior event setting with venue branding visible on prop; operator gallery past-event photo.",
+        "rights_basis": "Operator's own site; page footer '2026 © Impact Hub London'.",
+        "source": "operator",
+        "url": "https://london.impacthub.net/wp-content/uploads/2025/02/Charity-Meet-Up-April-2024-4964-scaled.jpg",
+        "venue_slug": "impact-hub-london",
+        "view_kind": "interior"
+      },
+      {
+        "observed": "Panel discussion on raised platform; screen reads 'Welcome to Impact Hub London Euston's Grand Opening'; armchairs, plants, terrazzo floor, exposed ceiling.",
+        "reason": "Visually confirmed interior function space with explicit venue identification on screen ('Impact Hub London Euston').",
+        "rights_basis": "Operator's own site; page footer '2026 © Impact Hub London'.",
+        "source": "operator",
+        "url": "https://london.impacthub.net/wp-content/uploads/2025/03/Impact_Hub_Launch_23_05_24_0132-1-scaled.jpg",
+        "venue_slug": "impact-hub-london",
+        "view_kind": "interior"
+      },
+      {
+        "observed": "Speaker with microphone at light-wood lectern addressing seated audience; white screen/wall, grey curtains, wood cabinetry.",
+        "reason": "Visually confirmed interior meeting/event room in use; operator event gallery past-event photo; first-party attribution.",
+        "rights_basis": "Operator's own site; page footer '2026 © Impact Hub London'.",
+        "source": "operator",
+        "url": "https://london.impacthub.net/wp-content/uploads/2025/10/impact-hub-event-30sep25-106.jpg",
+        "venue_slug": "impact-hub-london",
+        "view_kind": "interior"
+      },
+      {
+        "observed": "Indoor presentation from audience view: large projection screen, light-wood lectern with laptop, speaker, seated audience.",
+        "reason": "Visually confirmed interior presentation/event space; operator event-space page gallery asset; first-party attribution.",
+        "rights_basis": "Operator's own site; page footer '2026 © Impact Hub London'.",
+        "source": "operator",
+        "url": "https://london.impacthub.net/wp-content/uploads/2025/12/IHKC_ASSETS2-38-1-1024x683.jpg",
+        "venue_slug": "impact-hub-london",
+        "view_kind": "interior"
+      }
+    ],
+    "London Hackspace (Park Royal)": [
+      {
+        "observed": "Large bright industrial loft interior: exposed roof trusses, tall windows, red/black perforated cylindrical sculptures, red banner.",
+        "reason": "Visually confirmed interior converted-warehouse workshop/gallery space; operator photo gallery; first-party attribution.",
+        "rights_basis": "Site copyright: 'Copyright © 2026 London Hackspace Ltd. Site kindly hosted by' / 'Bitfolk' (footer line quoted in two fragments — the raw prints the &copy; entity and wraps Bitfolk in a link; the short form 'Copyright © 2026 London Hackspace Ltd.' is contiguous after entity decoding). The photos are the members' Flickr pool imagery as rendered by the site; per-photo photographer credits live on the individual Flickr pages, which are not part of the captures — recorded as published by the site, no per-photo credit asserted.",
+        "source": "operator",
+        "url": "https://london.hackspace.org.uk/images/photos/photo_2.jpg",
+        "venue_slug": "london-hackspace",
+        "view_kind": "interior"
+      },
+      {
+        "observed": "Cluttered eclectic makerspace interior: blue TARDIS replica, poster-covered wall, clock, display cabinet/shelving.",
+        "reason": "Visually confirmed interior hackspace/makerspace room; operator photo gallery; first-party attribution.",
+        "rights_basis": "Site copyright: 'Copyright © 2026 London Hackspace Ltd. Site kindly hosted by' / 'Bitfolk' (footer line quoted in two fragments — the raw prints the &copy; entity and wraps Bitfolk in a link; the short form 'Copyright © 2026 London Hackspace Ltd.' is contiguous after entity decoding). The photos are the members' Flickr pool imagery as rendered by the site; per-photo photographer credits live on the individual Flickr pages, which are not part of the captures — recorded as published by the site, no per-photo credit asserted.",
+        "source": "operator",
+        "url": "https://london.hackspace.org.uk/images/photos/photo_6.jpg",
+        "venue_slug": "london-hackspace",
+        "view_kind": "interior"
+      }
+    ],
+    "Old Truman Brewery (Brick Lane)": [
+      {
+        "observed": "Large empty open-plan industrial interior: white steel columns, metal-deck ceiling with skylights, concrete floor, mezzanine reached by open stair.",
+        "reason": "Visually confirmed interior of the listed first-floor space (vacant letting photo); agency listing image attributed to the venue.",
+        "rights_basis": "Images hosted on the agency's CDN as part of its listing for the venue; the agency is a venue-finding agency listing the operator's spaces. The hero image carries alt/title 'Conference venues in London: The Old Truman Brewery'.",
+        "source": "agency",
+        "url": "https://www.venuesearchlondon.com/media/image/8762/l/the-old-truman-brewery-f-block-first-floor.jpg",
+        "venue_slug": "old-truman-brewery",
+        "view_kind": "interior"
+      },
+      {
+        "observed": "Converted-warehouse hall: white cast-iron columns, red steel trusses, crittal windows, wooden bar under mezzanine, black-and-gold 'BOILER HOUSE' sign.",
+        "reason": "Visually confirmed interior hall with 'BOILER HOUSE' signage matching the listed space; agency listing image attributed to the venue.",
+        "rights_basis": "Images hosted on the agency's CDN as part of its listing for the venue; the agency is a venue-finding agency listing the operator's spaces. The hero image carries alt/title 'Conference venues in London: The Old Truman Brewery'.",
+        "source": "agency",
+        "url": "https://www.venuesearchlondon.com/media/image/8766/l/the-old-truman-brewery-the-boiler-house.jpg",
+        "venue_slug": "old-truman-brewery",
+        "view_kind": "interior"
+      }
+    ],
+    "Plexal (Here East, Queen Elizabeth Olympic Park)": [
+      {
+        "observed": "Conference in a darkened auditorium-style space: seated audience, speaker on stage, 'THE FUTURE IS NOW' screen, green-lit ceiling panels, lighting truss.",
+        "reason": "Visually confirmed interior event-hire space in event use; operator event-hire page image; first-party attribution.",
+        "rights_basis": "Operator's own site: '© Plexal 2026. All Rights Reserved.' (event-hire page footer). The two QEOP images are hosted on the park site (queenelizabetholympicpark.co.uk) and depict Plexal spaces (entrance; table tennis at Plexal).",
+        "source": "operator",
+        "url": "https://www.plexal.com/wp-content/uploads/2026/09/Plexal_centre-stage-theatre.webp",
+        "venue_slug": "plexal",
+        "view_kind": "interior"
+      },
+      {
+        "observed": "Empty theatre-style hall: rows of white/wood chairs facing stage, black drapes, lectern, screen showing the 'plexal' logo on blue background.",
+        "reason": "Visually confirmed interior auditorium with explicit 'plexal' branding on screen; operator event-hire page image.",
+        "rights_basis": "Operator's own site: '© Plexal 2026. All Rights Reserved.' (event-hire page footer). The two QEOP images are hosted on the park site (queenelizabetholympicpark.co.uk) and depict Plexal spaces (entrance; table tennis at Plexal).",
+        "source": "operator",
+        "url": "https://www.plexal.com/wp-content/uploads/2026/09/Plexal_centre-stage-event.webp",
+        "venue_slug": "plexal",
+        "view_kind": "auditorium"
+      },
+      {
+        "observed": "Bright interior with tiered wooden bleacher seating and colourful cushions, audience listening to presenter at acrylic lectern, acoustic wood panelling, atrium volume.",
+        "reason": "Visually confirmed interior conference/talk space; operator event-hire page image; first-party attribution.",
+        "rights_basis": "Operator's own site: '© Plexal 2026. All Rights Reserved.' (event-hire page footer). The two QEOP images are hosted on the park site (queenelizabetholympicpark.co.uk) and depict Plexal spaces (entrance; table tennis at Plexal).",
+        "source": "operator",
+        "url": "https://www.plexal.com/wp-content/uploads/2026/09/Plexal_bleachers.webp",
+        "venue_slug": "plexal",
+        "view_kind": "interior"
+      },
+      {
+        "observed": "Large bright open-plan interior: exposed ceiling with colourful triangular acoustic baffles, green artificial turf, wood counter/bar, mezzanine with glass balustrades.",
+        "reason": "Visually confirmed interior collaborative event space; operator event-hire page image; first-party attribution.",
+        "rights_basis": "Operator's own site: '© Plexal 2026. All Rights Reserved.' (event-hire page footer). The two QEOP images are hosted on the park site (queenelizabetholympicpark.co.uk) and depict Plexal spaces (entrance; table tennis at Plexal).",
+        "source": "operator",
+        "url": "https://www.plexal.com/wp-content/uploads/2026/09/hire-img-2@2x.jpg",
+        "venue_slug": "plexal",
+        "view_kind": "interior"
+      }
+    ],
+    "Rich Mix (Bethnal Green / Shoreditch)": [
+      {
+        "observed": "Large industrial-style interior staged as event/exhibition space: display plinths with lamps, Chesterfield sofa, plants, blue uplighting, truss lighting rig, branded screen (no legible venue name).",
+        "reason": "Visually confirmed interior function space; operator's own 'The Mix' space gallery image (first-party attribution); no contradicting signage.",
+        "rights_basis": "Operator-published images on the operator's own CDN (rich-mix.transforms.svdcdn.com); hotlinked from the operator pages, not copied into the repository and no further licence claimed. Site credit line: 'Website by Supercool' / 'New website © Rich Mix Cultural Foundation 2026.'",
+        "source": "operator",
+        "url": "https://rich-mix.transforms.svdcdn.com/production/Private-Hires/Spaces/The-Mix/Untitled-design-22.jpg?w=600&h=371&q=100&auto=format&fit=crop&dm=1778593861&s=4802ebfa48a43a148a53af5d79e2d72a",
+        "venue_slug": "rich-mix",
+        "view_kind": "interior"
+      },
+      {
+        "observed": "Panel discussion in darkened function room: six panelists on stage before white screen, lighting truss, seated audience.",
+        "reason": "Visually confirmed interior function space in event use (past-event photo); operator 'Hold a conference or meeting' gallery; no venue signage but first-party attribution.",
+        "rights_basis": "Operator-published images on the operator's own CDN (rich-mix.transforms.svdcdn.com); hotlinked from the operator pages, not copied into the repository and no further licence claimed. Site credit line: 'Website by Supercool' / 'New website © Rich Mix Cultural Foundation 2026.'",
+        "source": "operator",
+        "url": "https://rich-mix.transforms.svdcdn.com/production/Private-Hires/Hold-a-conference-or-meeting/K7A2867-2.jpg?w=540&h=334&q=100&auto=format&fit=crop&dm=1778245142&s=2817167429964b839358665a1b4ad0a2",
+        "venue_slug": "rich-mix",
+        "view_kind": "interior"
+      },
+      {
+        "observed": "Talk/event in interior space: speaker on lit stage, projection screen with talk title, audience at round café tables, PA speakers.",
+        "reason": "Visually confirmed interior function space in event use (past-event photo); operator community-events gallery; no venue signage but first-party attribution.",
+        "rights_basis": "Operator-published images on the operator's own CDN (rich-mix.transforms.svdcdn.com); hotlinked from the operator pages, not copied into the repository and no further licence claimed. Site credit line: 'Website by Supercool' / 'New website © Rich Mix Cultural Foundation 2026.'",
+        "source": "operator",
+        "url": "https://rich-mix.transforms.svdcdn.com/production/Private-Hires/Celebrate-community-and-causes/Richmix-111221-QUICK-3.jpg?w=540&h=334&q=100&auto=format&fit=crop&dm=1778243489&s=51daac6c49142e6463a834024ed61179",
+        "venue_slug": "rich-mix",
+        "view_kind": "interior"
+      }
+    ],
+    "Royal Institution (Albemarle Street)": [
+      {
+        "observed": "Tiered Victorian theatre interior, red seats in curved rows, herringbone parquet, gilded balcony tiers; wall above stage projected with 'Ri | The Royal Institution - Science Lives Here'.",
+        "reason": "Visually confirmed auditorium with explicit Royal Institution branding projected on wall; operator venue-hire gallery (Matt Chung credit).",
+        "rights_basis": "Credits as printed by the operator: the rigb.org venue-hire page gallery items all carry title attributes of the form '<space name>, Image credit: Matt Chung' (e.g. 'The Theatre, Image credit: Matt Chung'; also 'Library, Image credit: Matt Chung', 'Conversation Room, Image credit: Matt Chung', 'Demo Room, Image credit: Matt Chung', 'Georgian Room, Image credit: Matt Chung', 'The Grand Entrance, Image credit: Matt Chung', 'Lecturer's Corridor, Image credit: Matt Chung', 'Sunley Room, Image credit: Matt Chung', 'Writing room, Image credit: Matt Chung') and the page prints 'Image credit: Matt Chung'; venue.rigb.org file names/captions carry the printed credits (Matt Chung, '©Alastair Brookes-Entirety Labs', '© Sarah Koury', 'Insight Media', 'Paul Clarke', 'Paul Wilkinson', 'credit to Saunders & Lund', 'RIGB', 'Exterior-credit Tim Mitchell'). No reuse-licence statement found on venue.rigb.org pages.",
+        "source": "operator",
+        "url": "https://www.rigb.org/sites/default/files/styles/original/public/galleries/828x552_vh%20theatre_Matt%20Chung.jpg.webp?itok=hMQMwnIR",
+        "venue_slug": "royal-institution",
+        "view_kind": "auditorium"
+      },
+      {
+        "observed": "Historic library dressed for a formal event: floor-to-ceiling white bookcases, ornate plaster ceiling with chandelier, round damask tables, acrylic chairs, violet uplighting.",
+        "reason": "Visually confirmed interior historic library function space; operator venue-hire gallery (Matt Chung credit); first-party attribution.",
+        "rights_basis": "Credits as printed by the operator: the rigb.org venue-hire page gallery items all carry title attributes of the form '<space name>, Image credit: Matt Chung' (e.g. 'The Theatre, Image credit: Matt Chung'; also 'Library, Image credit: Matt Chung', 'Conversation Room, Image credit: Matt Chung', 'Demo Room, Image credit: Matt Chung', 'Georgian Room, Image credit: Matt Chung', 'The Grand Entrance, Image credit: Matt Chung', 'Lecturer's Corridor, Image credit: Matt Chung', 'Sunley Room, Image credit: Matt Chung', 'Writing room, Image credit: Matt Chung') and the page prints 'Image credit: Matt Chung'; venue.rigb.org file names/captions carry the printed credits (Matt Chung, '©Alastair Brookes-Entirety Labs', '© Sarah Koury', 'Insight Media', 'Paul Clarke', 'Paul Wilkinson', 'credit to Saunders & Lund', 'RIGB', 'Exterior-credit Tim Mitchell'). No reuse-licence statement found on venue.rigb.org pages.",
+        "source": "operator",
+        "url": "https://www.rigb.org/sites/default/files/styles/original/public/galleries/828x552_VH%20library_Matt%20Chung.jpg.webp?itok=yc4srG6C",
+        "venue_slug": "royal-institution",
+        "view_kind": "interior"
+      },
+      {
+        "observed": "Long lecture/conference room: black chairs on red carpet facing screen over marble fireplace, book-lined walls, magenta pendant shades and curtains.",
+        "reason": "Visually confirmed interior lecture/conversation room in event configuration; operator venue-hire gallery (Matt Chung credit); screen carries institutional branding.",
+        "rights_basis": "Credits as printed by the operator: the rigb.org venue-hire page gallery items all carry title attributes of the form '<space name>, Image credit: Matt Chung' (e.g. 'The Theatre, Image credit: Matt Chung'; also 'Library, Image credit: Matt Chung', 'Conversation Room, Image credit: Matt Chung', 'Demo Room, Image credit: Matt Chung', 'Georgian Room, Image credit: Matt Chung', 'The Grand Entrance, Image credit: Matt Chung', 'Lecturer's Corridor, Image credit: Matt Chung', 'Sunley Room, Image credit: Matt Chung', 'Writing room, Image credit: Matt Chung') and the page prints 'Image credit: Matt Chung'; venue.rigb.org file names/captions carry the printed credits (Matt Chung, '©Alastair Brookes-Entirety Labs', '© Sarah Koury', 'Insight Media', 'Paul Clarke', 'Paul Wilkinson', 'credit to Saunders & Lund', 'RIGB', 'Exterior-credit Tim Mitchell'). No reuse-licence statement found on venue.rigb.org pages.",
+        "source": "operator",
+        "url": "https://www.rigb.org/sites/default/files/styles/original/public/galleries/828x552_conversation%20room_Matt%20Chung.jpg.webp?itok=JZccMsCc",
+        "venue_slug": "royal-institution",
+        "view_kind": "interior"
+      },
+      {
+        "observed": "Powder-blue walled library/drawing room with white bookcases, plaster medallion ceiling, chandelier; two round tables set for a formal dinner with ghost chairs.",
+        "reason": "Visually confirmed interior formal function room; operator venue-hire gallery (Matt Chung credit); first-party attribution.",
+        "rights_basis": "Credits as printed by the operator: the rigb.org venue-hire page gallery items all carry title attributes of the form '<space name>, Image credit: Matt Chung' (e.g. 'The Theatre, Image credit: Matt Chung'; also 'Library, Image credit: Matt Chung', 'Conversation Room, Image credit: Matt Chung', 'Demo Room, Image credit: Matt Chung', 'Georgian Room, Image credit: Matt Chung', 'The Grand Entrance, Image credit: Matt Chung', 'Lecturer's Corridor, Image credit: Matt Chung', 'Sunley Room, Image credit: Matt Chung', 'Writing room, Image credit: Matt Chung') and the page prints 'Image credit: Matt Chung'; venue.rigb.org file names/captions carry the printed credits (Matt Chung, '©Alastair Brookes-Entirety Labs', '© Sarah Koury', 'Insight Media', 'Paul Clarke', 'Paul Wilkinson', 'credit to Saunders & Lund', 'RIGB', 'Exterior-credit Tim Mitchell'). No reuse-licence statement found on venue.rigb.org pages.",
+        "source": "operator",
+        "url": "https://www.rigb.org/sites/default/files/styles/original/public/galleries/828x552_georgian%20room_Matt%20Chung.jpg.webp?itok=OjExokG0",
+        "venue_slug": "royal-institution",
+        "view_kind": "interior"
+      },
+      {
+        "observed": "Grand staircase hall: double-return staircase with teal-and-gold balustrade, flowers and candles, marble statue on plinth, chequered marble floor, function tables draped green.",
+        "reason": "Visually confirmed interior grand reception/staircase hall set up for an event; operator venue-hire gallery (Matt Chung credit).",
+        "rights_basis": "Credits as printed by the operator: the rigb.org venue-hire page gallery items all carry title attributes of the form '<space name>, Image credit: Matt Chung' (e.g. 'The Theatre, Image credit: Matt Chung'; also 'Library, Image credit: Matt Chung', 'Conversation Room, Image credit: Matt Chung', 'Demo Room, Image credit: Matt Chung', 'Georgian Room, Image credit: Matt Chung', 'The Grand Entrance, Image credit: Matt Chung', 'Lecturer's Corridor, Image credit: Matt Chung', 'Sunley Room, Image credit: Matt Chung', 'Writing room, Image credit: Matt Chung') and the page prints 'Image credit: Matt Chung'; venue.rigb.org file names/captions carry the printed credits (Matt Chung, '©Alastair Brookes-Entirety Labs', '© Sarah Koury', 'Insight Media', 'Paul Clarke', 'Paul Wilkinson', 'credit to Saunders & Lund', 'RIGB', 'Exterior-credit Tim Mitchell'). No reuse-licence statement found on venue.rigb.org pages.",
+        "source": "operator",
+        "url": "https://www.rigb.org/sites/default/files/styles/original/public/galleries/828x552_grand%20staircase_Matt%20Chung.jpg.webp?itok=fb8Tx3Ip",
+        "venue_slug": "royal-institution",
+        "view_kind": "interior"
+      },
+      {
+        "observed": "Library-style function room: white built-in bookshelves full of books, central wooden door with pediment, chandelier, long banquet table with white linen and ghost chairs.",
+        "reason": "Visually confirmed interior function room; operator venue-hire gallery (Writing Room, Matt Chung credit); first-party attribution.",
+        "rights_basis": "Credits as printed by the operator: the rigb.org venue-hire page gallery items all carry title attributes of the form '<space name>, Image credit: Matt Chung' (e.g. 'The Theatre, Image credit: Matt Chung'; also 'Library, Image credit: Matt Chung', 'Conversation Room, Image credit: Matt Chung', 'Demo Room, Image credit: Matt Chung', 'Georgian Room, Image credit: Matt Chung', 'The Grand Entrance, Image credit: Matt Chung', 'Lecturer's Corridor, Image credit: Matt Chung', 'Sunley Room, Image credit: Matt Chung', 'Writing room, Image credit: Matt Chung') and the page prints 'Image credit: Matt Chung'; venue.rigb.org file names/captions carry the printed credits (Matt Chung, '©Alastair Brookes-Entirety Labs', '© Sarah Koury', 'Insight Media', 'Paul Clarke', 'Paul Wilkinson', 'credit to Saunders & Lund', 'RIGB', 'Exterior-credit Tim Mitchell'). No reuse-licence statement found on venue.rigb.org pages.",
+        "source": "operator",
+        "url": "https://www.rigb.org/sites/default/files/styles/original/public/galleries/828x552_writing%20room_Matt%20Chung.jpg.webp?itok=_obWS0vf",
+        "venue_slug": "royal-institution",
+        "view_kind": "interior"
+      }
+    ],
+    "Wilton's Music Hall (Brick Lane)": [
+      {
+        "observed": "Historic music-hall auditorium: purple/grey seats fanning toward wooden stage, gold barley-sugar twisted columns, gilded balcony front, aged ochre plaster.",
+        "reason": "Visually confirmed interior historic auditorium; operator The Hall page gallery; first-party attribution.",
+        "rights_basis": "Credits as printed in the operator's file names/captions: 'Wiltons-Front-Door-Image-by-Paul-Marc-Mitchell-II', 'Cocktail-Bar-Canapes-(Lyndsay-Goddard-Photography---Aug-22)', 'First-Dance-Lyndsay-Goddard-Photography-Aug-22', 'ChampagneCharlie2024_ZenaSayers', 'Study2024_ZenaSayers', and two files marked 'no-credit-needed' (Wiltons-Mahogany-Bar, AALPS-3-SB); site footer prints '© Wilton’s Music Hall 2024'. The Hall gallery files (09gwyUSk.jpeg, Hall-V.jpeg, Hall-VI.jpeg) carry no printed credit.",
+        "source": "operator",
+        "url": "https://wiltons.org.uk/wp-content/uploads/2024/09/Hall-V.jpeg",
+        "venue_slug": "wiltons-music-hall",
+        "view_kind": "auditorium"
+      },
+      {
+        "observed": "View from stage over the hall: stalls seats, wrap-around gilded balcony with twisted columns, painted mural panels, warm festoon lighting, barrel-vaulted ceiling.",
+        "reason": "Visually confirmed interior historic auditorium from stage view; operator meetings page room card; first-party attribution.",
+        "rights_basis": "Credits as printed in the operator's file names/captions: 'Wiltons-Front-Door-Image-by-Paul-Marc-Mitchell-II', 'Cocktail-Bar-Canapes-(Lyndsay-Goddard-Photography---Aug-22)', 'First-Dance-Lyndsay-Goddard-Photography-Aug-22', 'ChampagneCharlie2024_ZenaSayers', 'Study2024_ZenaSayers', and two files marked 'no-credit-needed' (Wiltons-Mahogany-Bar, AALPS-3-SB); site footer prints '© Wilton’s Music Hall 2024'. The Hall gallery files (09gwyUSk.jpeg, Hall-V.jpeg, Hall-VI.jpeg) carry no printed credit.",
+        "source": "operator",
+        "url": "https://wiltons.org.uk/wp-content/uploads/2024/06/Hall-III.jpeg",
+        "venue_slug": "wiltons-music-hall",
+        "view_kind": "auditorium"
+      },
+      {
+        "observed": "Rustic heritage function room: distressed ochre plaster, plank ceiling with lantern pendants, wooden tables/chairs, illuminated neon sign reading 'WILTONS'.",
+        "reason": "Visually confirmed interior function room with explicit 'WILTONS' neon signage; operator meetings page room card.",
+        "rights_basis": "Credits as printed in the operator's file names/captions: 'Wiltons-Front-Door-Image-by-Paul-Marc-Mitchell-II', 'Cocktail-Bar-Canapes-(Lyndsay-Goddard-Photography---Aug-22)', 'First-Dance-Lyndsay-Goddard-Photography-Aug-22', 'ChampagneCharlie2024_ZenaSayers', 'Study2024_ZenaSayers', and two files marked 'no-credit-needed' (Wiltons-Mahogany-Bar, AALPS-3-SB); site footer prints '© Wilton’s Music Hall 2024'. The Hall gallery files (09gwyUSk.jpeg, Hall-V.jpeg, Hall-VI.jpeg) carry no printed credit.",
+        "source": "operator",
+        "url": "https://wiltons.org.uk/wp-content/uploads/2024/08/Wiltons-Mahogany-Bar-no-credit-needed.png",
+        "venue_slug": "wiltons-music-hall",
+        "view_kind": "interior"
+      },
+      {
+        "observed": "Rustic mezzanine room: exposed brick walls, dark beamed ceiling with amber pendant lights, sash windows, mixed tables/chairs/crate seating as flexible function space.",
+        "reason": "Visually confirmed interior mezzanine function room; operator meetings page room card; first-party attribution.",
+        "rights_basis": "Credits as printed in the operator's file names/captions: 'Wiltons-Front-Door-Image-by-Paul-Marc-Mitchell-II', 'Cocktail-Bar-Canapes-(Lyndsay-Goddard-Photography---Aug-22)', 'First-Dance-Lyndsay-Goddard-Photography-Aug-22', 'ChampagneCharlie2024_ZenaSayers', 'Study2024_ZenaSayers', and two files marked 'no-credit-needed' (Wiltons-Mahogany-Bar, AALPS-3-SB); site footer prints '© Wilton’s Music Hall 2024'. The Hall gallery files (09gwyUSk.jpeg, Hall-V.jpeg, Hall-VI.jpeg) carry no printed credit.",
+        "source": "operator",
+        "url": "https://wiltons.org.uk/wp-content/uploads/2024/09/Mezzanine-scaled.jpeg",
+        "venue_slug": "wiltons-music-hall",
+        "view_kind": "interior"
+      }
+    ]
+  },
+  "schema_version": "city-reviewed-inputs/1",
+  "sources": [
+    {
+      "check_status": "checked",
+      "checked_on": "2026-12-05",
+      "note": "School-holiday axis (authority finding). Fetched 2026-12-05 by the school-holiday research card t_f73e62da (capture research/london/2027/captures/calendar/govuk_school_term_dates.html): the page prints no England-wide 2027 school calendar and routes term, half-term and holiday dates to each local council. This brief re-read the research file (captures/calendar/school_holiday_research.json), not the live page; status research_evidence_only, registry_writes none.",
+      "title": "School term and holiday dates - GOV.UK",
+      "url": "https://www.gov.uk/school-term-holiday-dates"
+    },
+    {
+      "check_status": "partial",
+      "checked_on": "2026-12-06",
+      "note": "Official legislation.gov.uk page fetched via curl 2026-12-06; title indicates public-sector-worker scope and does not itself establish an event-language rule.",
+      "title": "The Code of Practice (English Language Requirements for Public Sector Workers)",
+      "url": "https://www.legislation.gov.uk/uksi/2016/1157/resources"
+    },
+    {
+      "check_status": "checked",
+      "checked_on": "2026-12-06",
+      "note": "Official GOV.UK page fetched via curl 2026-12-06; source text covers the TEN trigger. Venue and activity-specific applicability remain open.",
+      "title": "Temporary Events Notice (England and Wales) — GOV.UK",
+      "url": "https://www.gov.uk/find-licences/temporary-events-notice"
+    },
+    {
+      "check_status": "checked",
+      "checked_on": "2026-12-06",
+      "note": "Official GOV.UK page fetched via curl 2026-12-06; captured page confirms premises-licence guidance for alcohol sales/entertainment at a venue.",
+      "title": "Premises licence (England and Wales) — GOV.UK",
+      "url": "https://www.gov.uk/find-licences/premises-licence"
+    },
+    {
+      "check_status": "checked",
+      "checked_on": "2026-12-06",
+      "note": "Official GOV.UK guidance fetched via curl 2026-12-06; one-off organiser applicability is not established and remains an open question.",
+      "title": "Food business registration — GOV.UK",
+      "url": "https://www.gov.uk/guidance/food-business-registration"
+    },
+    {
+      "check_status": "checked",
+      "checked_on": "2026-12-06",
+      "note": "Not used as a claim source: no successful fetch was made for this registration-service URL; retained only as a follow-up link, not quoted evidence.",
+      "title": "Register a Food Business — Food Standards Agency",
+      "url": "https://register.food.gov.uk/new/"
+    }
+  ]
+}

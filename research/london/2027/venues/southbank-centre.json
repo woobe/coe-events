@@ -1,0 +1,195 @@
+{
+  "record": "run-a-venue-deep-dive/1",
+  "city": "london-gb",
+  "task": "t_24dc37e0",
+  "generated_at": "2026-12-05",
+  "generated_by": "jnr-research",
+  "slug_rule_note": "slug = venue name lowercased, non-alphanumerics to hyphens, parenthetical location qualifier '(Waterloo)' dropped per the approved batch-1/Paris precedent (card rule was ambiguous for parentheticals); this record uses 'southbank-centre', matching the capture directory. The venue name is recorded exactly as in candidates.json: 'Southbank Centre (Waterloo)'.",
+  "event_context": "Decentralized AI Day profile (from candidates.json): 50-125 attendees (50 preferred), Saturday preferred, 09:00-17:00/18:00, theatre setup plus workshop tables, soft USD 5,000 budget. No scoring in this lane.",
+  "slug": "southbank-centre",
+  "name": "Southbank Centre (Waterloo)",
+  "city_slug": "london-gb",
+  "category": "conference-venue",
+  "venue_status": "open",
+  "venue_status_note": "Open and bookable per the captured Hire Space listing (fetched 2026-12-05): active quote/enquiry routes ('Contact Southbank Centre', 'Get Instant Quote', 'Instant quotes and availability in seconds.'), three listed spaces with guide prices, and the listing badge 'Popular venue' / 'This venue is in high demand'. No closure or operator-change signal on any captured page. CAVEAT: the operator's own site (www.southbankcentre.co.uk) returned HTTP 403 to this host on every path tried (re-verified 2026-12-05 — see access_issues), so operator-side notices could not be checked; the status rests on the platform listing alone.",
+  "address": "Waterloo, London, SE1 8XX",
+  "address_verified_from": [
+    "captures/venues/southbank-centre/sbc-hirespace-listing.html (listing address line 'Waterloo, London, SE1 8XX'; location block 'Southbank Centre / Waterloo / Waterloo SE1 8XX / London / Waterloo'; JSON-LD PostalAddress streetAddress 'Waterloo', addressLocality 'Waterloo', postalCode 'SE1 8XX', addressRegion 'London')",
+    "captures/venues/southbank-centre/nominatim-southbank-centre-se1-8xx.json (cross-check: OSM relation 1698905 amenity=arts_centre 'Southbank Centre', display_name 'Southbank Centre, Belvedere Road, South Bank, Waterloo, London Borough of Lambeth, Greater London, England, SE1 8XX, United Kingdom' — the operator street address is Belvedere Road; the Hire Space listing prints only the Waterloo/SE1 8XX form)",
+    "Note: the operator's own address page could not be verified — southbankcentre.co.uk returned HTTP 403 to this host (see access_issues); the platform listing is the only captured address source."
+  ],
+  "capacity_comfortable": 100,
+  "capacity_basis": "seated",
+  "capacity_note": "Recorded room: St Paul's Roof Pavillion — the only published in-band seated figure across the three listed spaces ('Up to 100' seated; capacity table 'Theatre' 100 / 'Dining' 90 / 'Cabaret' 50 / 'Boardroom' 25; JSON-LD 'maximumAttendeeCapacity':150 is the standing figure). capacity_comfortable 100 / seated records that theatre figure. The other spaces: Weston Roof Pavilion 'Up to 220' standing / 'Up to 150' seated (theatre 150, just above the 125 band); Queen Elizabeth Hall Roof Garden publishes standing only ('Up to 300' standing; capacity table 'Standing' 300 — over band, no seated figure). Venue-level listing badge 'Up to 300' capacity and '3 spaces' available. The candidate's capacity_published ('spaces for 20 to 2,500 guests (Hire Space listing)') is confirmed by the listing's JSON-LD venue description 'A versatile arts venue in central London with spaces for 20 to 2,500 guests.' and its meta description 'Southbank Centre, Waterloo – Host your next corporate event or gala in this vibrant arts hub with stunning riverside views for up to 2,500 guests. Enquire via Hire Space today.' — but note the 2,500 figure is the venue-complex JSON-LD description while the bookable listing inventory on the captured pages is the three roof spaces (150-300); the candidate's fit_reason also names the Weston Roof Pavilion, which is listed. HARDENED-RULE NOTE: every capacity figure below is recorded cell-for-cell from the cited captures; none is inferred.",
+  "capacity_public_stated": [
+    {"space": "Venue level (Hire Space listing)", "capacity": "'Up to 300' capacity badge; '3 spaces' available; JSON-LD venue description 'A versatile arts venue in central London with spaces for 20 to 2,500 guests.'; meta description 'Southbank Centre, Waterloo – Host your next corporate event or gala in this vibrant arts hub with stunning riverside views for up to 2,500 guests. Enquire via Hire Space today.'", "capture": "captures/venues/southbank-centre/sbc-hirespace-listing.html", "locator": "badge block 'Up to 300 / capacity' + '3 spaces / available'; JSON-LD LocalBusiness description '\"description\":\"A versatile arts venue in central London with spaces for 20 to 2,500 guests.\"'; meta name=description content 'Southbank Centre, Waterloo – Host your next corporate event or gala in this vibrant arts hub with stunning riverside views for up to 2,500 guests. Enquire via Hire Space today.'"},
+    {"space": "Weston Roof Pavilion (space page)", "capacity": "'Up to 220' standing / 'Up to 150' seated; capacity table: Boardroom 25 / Cabaret 60 / Classroom 32 / Standing 220 / Theatre 150; space area '17m² (179ft²)'", "capture": "captures/venues/southbank-centre/sbc-space-weston-roof-pavilion.html", "locator": "header 'Up to 220 / standing' + 'Up to 150 / seated'; 'Capacities' block cells '25 Boardroom / 60 Cabaret / 32 Classroom / 220 Standing / 150 Theatre'; 'Space' block '17m² (179ft²)'"},
+    {"space": "St Paul's Roof Pavillion (space page; recorded room)", "capacity": "'Up to 150' standing / 'Up to 100' seated; capacity table: Boardroom 25 / Cabaret 50 / Dining 90 / Standing 150 / Theatre 100; space area '174m² (1,873ft²)'; JSON-LD 'maximumAttendeeCapacity':150", "capture": "captures/venues/southbank-centre/sbc-space-st-pauls-roof-pavillion.html", "locator": "header 'Up to 150 / standing' + 'Up to 100 / seated'; 'Capacities' block cells '25 Boardroom / 50 Cabaret / 90 Dining / 150 Standing / 100 Theatre'; 'Space' block '174m² (1,873ft²)'; JSON-LD EventVenue '\"maximumAttendeeCapacity\":150'"},
+    {"space": "Queen Elizabeth Hall Roof Garden (space page)", "capacity": "'Up to 300' standing (standing only — no seated figure published); capacity table: Standing 300", "capture": "captures/venues/southbank-centre/sbc-space-qeh-roof-garden.html", "locator": "header 'Up to 300 / standing'; 'Capacities' block cell '300 Standing'"},
+    {"space": "Listing space cards (venue page)", "capacity": "'Weston Roof Pavilion / Up to 220 / From £7,200 / Venue Fee'; 'St Paul's Roof Pavillion / Up to 150'; 'Queen Elizabeth Hall Roof Garden / Up to 300 / From £4,800 / Venue Fee'", "capture": "captures/venues/southbank-centre/sbc-hirespace-listing.html", "locator": "'Spaces at Southbank Centre' card block (space name / capacity / fee lines as printed)"}
+  ],
+  "screen_status": "unknown",
+  "wifi_status": "confirmed",
+  "catering_policy": "unknown",
+  "recording_suitability": "unknown",
+  "technical_facts": {
+    "screen": {
+      "status": "unknown",
+      "evidence": "No screen/projection statement on any captured page. The Weston and St Paul's space pages list 'PA system and cabled microphone' under Features; the QE Hall page lists no AV item at all. The spaces are marketed for filming ('The Weston Pavilion is a fantastic option for Filming and photography with incredible views of the London Eye, Westminster, and the River Thames.'; 'Please enquire via FilmApp for filming enquiries and prices.'), but filming hire is not an event screen/AV statement.",
+      "captures": ["captures/venues/southbank-centre/sbc-space-weston-roof-pavilion.html", "captures/venues/southbank-centre/sbc-space-st-pauls-roof-pavillion.html", "captures/venues/southbank-centre/sbc-space-qeh-roof-garden.html"],
+      "note": "Screen/AV for the event's specific space is folded into the room_assignment question."
+    },
+    "wifi": {
+      "status": "confirmed",
+      "evidence": "Features list on each space page: Weston 'Wifi'; St Paul's 'Wifi'; QE Hall 'Wifi' and 'Wi-Fi' (both spellings appear in its Features list).",
+      "captures": ["captures/venues/southbank-centre/sbc-space-weston-roof-pavilion.html", "captures/venues/southbank-centre/sbc-space-st-pauls-roof-pavillion.html", "captures/venues/southbank-centre/sbc-space-qeh-roof-garden.html"],
+      "note": "Platform-listing feature tag; no operator Wi-Fi specification available (operator site 403)."
+    },
+    "recording": {
+      "status": "unknown",
+      "evidence": null,
+      "note": "No recording statement on any captured page. Filming is a separate hire use-case routed via FilmApp ('Please enquire via FilmApp for filming enquiries and prices.' — Weston; 'Please submit any filming enquiries via FilmApp and a member of the team will come back to you.' — St Paul's); that is filming hire, not event recording. Folded into the room_assignment/booking_terms questions."
+    },
+    "catering": {
+      "status": "unknown_with_catering_tags",
+      "evidence": "Features (Weston + St Paul's): 'Range of catering options available'. Food & Drink tags (all three space pages): 'Professional Kitchen', 'Halal Catering', 'Kosher Catering', 'Recommended Caterering List Available' (spelling as printed). QE Hall features include 'Bar and cafe' and 'Cafe and hot drinks'. Whether event catering is in-house, via the recommended list (external caterers), or must be brought in is not stated.",
+      "captures": ["captures/venues/southbank-centre/sbc-space-weston-roof-pavilion.html", "captures/venues/southbank-centre/sbc-space-st-pauls-roof-pavillion.html", "captures/venues/southbank-centre/sbc-space-qeh-roof-garden.html"]
+    }
+  },
+  "estimated_cost_usd": 6992.36,
+  "cost_basis": "published_rate",
+  "cost_local_amount": 5400.0,
+  "cost_local_currency": "GBP",
+  "hourly_rate_usd": null,
+  "estimated_hours": null,
+  "rate_estimate_note": null,
+  "hourly_rate_local": null,
+  "rate_currency": null,
+  "cost_rate_unit": "day",
+  "cost_evidence": {
+    "published_rates": [
+      {"space": "St Paul's Roof Pavillion (recorded room)", "rate": "'Venue Hire Per Day / Tuesdays to Sundays, 08:00 - 17:00 / £5,400 / Venue Fee'; also 'Venue Hire Per Evening / Tuesdays to Sundays, 17:00 - 23:00 / £5,400 / Venue Fee' and 'Venue Hire Per Day / Tuesdays to Sundays, 08:00 - 23:00 / £10,200 / Venue Fee'; identical figures under the Business and Events profile tabs; JSON-LD Product offers price '5400' and '10200' with priceCurrency 'GBP'", "capture": "captures/venues/southbank-centre/sbc-space-st-pauls-roof-pavillion.html", "locator": "'Guide prices' block ('Indicative pricing based on standard rates. Request an instant quote for your exact brief.') + JSON-LD Product offers array"},
+      {"space": "Weston Roof Pavilion", "rate": "'Venue Hire Per Day / Tuesdays to Sundays, 08:00 - 23:00 / £7,200 / Venue Fee' AND 'Venue Hire Per Day / Tuesdays to Sundays, 08:00 - 23:00 / £13,200 / Venue Fee' (two different fees printed under the identical label, each profile tab); plus 'Venue Hire Per Day / Tuesdays to Sundays, 17:00 - 23:00 / £7,200 / Venue Fee'", "capture": "captures/venues/southbank-centre/sbc-space-weston-roof-pavilion.html", "locator": "'Guide prices' block, all three profile tabs (Business / Events / Film and Photo)"},
+      {"space": "Queen Elizabeth Hall Roof Garden", "rate": "'Venue Hire Hourly / Tuesdays to Thursdays, 08:00 - 11:00 / £4,800 / Venue Fee'; 'Venue Hire Hourly / Tuesdays to Thursdays, 12:00 - 17:00 / £6,000 / Venue Fee'; 'Venue Hire Hourly / Tuesdays to Thursdays, 17:00 - 23:00 / £12,000 / Venue Fee' (label says 'Hourly' but the amounts read as block fees — recorded as printed; mobile-line variant prints 'Tues to Thus' [sic])", "capture": "captures/venues/southbank-centre/sbc-space-qeh-roof-garden.html", "locator": "'Guide prices' block, Events + Film and Photo tabs"},
+      {"space": "Listing space cards", "rate": "'From £7,200 / Venue Fee' (Weston Roof Pavilion); 'From £4,800 / Venue Fee' (Queen Elizabeth Hall Roof Garden); St Paul's card carries no fee on the listing", "capture": "captures/venues/southbank-centre/sbc-hirespace-listing.html", "locator": "'Spaces at Southbank Centre' card block"}
+    ],
+    "note": "Recorded cost: the St Paul's Roof Pavillion full-day guide fee £5,400 ('Venue Hire Per Day / Tuesdays to Sundays, 08:00 - 17:00 / £5,400 / Venue Fee' — the only published full-day rate for an in-band space; the recorded room). GBP->USD conversion: ECB daily reference rates dated 2026-12-04 (EUR/USD 1.0801, EUR/GBP 0.83413 -> USD per GBP = 1.0801/0.83413 = 1.294882), capture captures/venues/_fx/ecb-gbp-usd-daily.xml. £5,400 x 1.294882 = USD 6,992.36 — OVER the USD 5,000 soft budget. CAVEATS: (1) these are Hire Space platform guide prices ('Indicative pricing based on standard rates. Request an instant quote for your exact brief.'), not operator-published rates — the operator site is 403-blocked (access_issues), so no operator rate card could be checked; (2) VAT treatment of the 'Venue Fee' is not stated; (3) the Weston page prints two different fees (£7,200 and £13,200) under the identical 'Venue Hire Per Day / 08:00 - 23:00' label, and the QE Hall fees are labelled 'Venue Hire Hourly' while reading as block fees — the rate structure is ambiguous on the captured pages, so a written 2027 quote is raised (final_quote question). cost_rate_unit 'day' (a 'Venue Hire Per Day' fee)."
+  },
+  "booking_url": "https://hirespace.com/Venues/London/2113/Southbank-Centre",
+  "booking_path": {
+    "official": {
+      "route": "NOT VERIFIABLE — the operator's own site www.southbankcentre.co.uk returned HTTP 403 to this host on every path tried on 2026-12-05 (see access_issues), including the /venue-hire page named as the candidate source in candidates.json dispositions. No operator booking route could be captured.",
+      "captures": []
+    },
+    "agency": {
+      "route": "Hire Space platform listing (the candidate source): 'Contact Southbank Centre' + 'Get Instant Quote' ('Instant quotes and availability in seconds.'); JSON-LD potentialAction on the space pages: QuoteAction 'Get an instant indicative price estimate for hiring this space, based on your brief.', AskAction 'Send an enquiry to this venue. Creates a lead, not a confirmed booking.', ReserveAction 'Reserve this space by submitting an enquiry. Creates a lead, not a confirmed booking.' — i.e. the captured booking path creates a lead via the platform, not a confirmed direct booking. Filming enquiries route separately via FilmApp ('Please enquire via FilmApp for filming enquiries and prices.' — Weston; 'Please submit any filming enquiries via FilmApp and a member of the team will come back to you.' — St Paul's).",
+      "captures": ["captures/venues/southbank-centre/sbc-hirespace-listing.html", "captures/venues/southbank-centre/sbc-space-weston-roof-pavilion.html", "captures/venues/southbank-centre/sbc-space-st-pauls-roof-pavillion.html"]
+    }
+  },
+  "opening_hours": "08:00",
+  "closing_time": "17:00",
+  "max_booking_hours": null,
+  "event_window_status": "allows_to_5",
+  "event_window_evidence": {
+    "url": "https://hirespace.com/Spaces/London/206948/Southbank-Centre/St-Pauls-Roof-Pavillion/Film-And-Photo",
+    "title": "St Paul's Roof Pavillion at Southbank Centre for Film and Photo | Hire Space",
+    "accessed_on": "2026-12-05",
+    "claim": "Venue Hire Per Day / Tuesdays to Sundays, 08:00 - 17:00"
+  },
+  "event_window": {
+    "supports_09_17_day": "yes for the recorded room — the St Paul's full-day hire window '08:00 - 17:00' (guide-price block, 'Venue Hire Per Day / Tuesdays to Sundays, 08:00 - 17:00') contains a 09:00-17:00 day (event_window_status allows_to_5). Hire days print as 'Tuesdays to Sundays' (no Mondays; a Saturday event is inside the printed days). A 09:00-18:00 9-hour day runs past the 17:00 full-day end — the evening fee 'Venue Hire Per Evening / Tuesdays to Sundays, 17:00 - 23:00 / £5,400 / Venue Fee' is a separate rate, and the Weston page prints an '08:00 - 23:00' all-day option. Spaces print 'Licensed Until 11pm' + 'Extensions Available' (Weston + St Paul's 'Licenses' blocks; the QE Hall page carries no Licenses block).",
+    "note": "opening_hours/closing_time record the recorded room's full-day hire window (08:00-17:00). Setup/load-in access hours are not published on any captured page — folded into the event_window question. The operator's own opening-hours page is inaccessible (403).",
+    "capture": "captures/venues/southbank-centre/sbc-space-st-pauls-roof-pavillion.html"
+  },
+  "latitude": 51.5060641,
+  "longitude": -0.1163058,
+  "geo": {
+    "method": "Source-provided: the Hire Space listing's own venue pin — JSON-LD GeoCoordinates '\"geo\":{\"@type\":\"GeoCoordinates\",\"latitude\":51.5060641,\"longitude\":-0.1163058}' (present on the listing and on each space page), and the listing's 'Show map' link targets 'google.com/maps/search/?api=1&query=51.5060641,-0.1163058' (the capture stores the ampersand as the entity '&#38;'). Cross-checked against a Nominatim geocode (below); the two points sit ~60 m apart inside the Southbank Centre complex.",
+    "address_verified_from": "captures/venues/southbank-centre/sbc-hirespace-listing.html (listing address line 'Waterloo, London, SE1 8XX' + JSON-LD PostalAddress + GeoCoordinates pin)",
+    "cross_checks": [
+      "OpenStreetMap Nominatim geocode of the query Southbank Centre, London SE1 8XX (one request, 2026-12-05): relation 1698905, amenity=arts_centre, name 'Southbank Centre', point 51.5057791,-0.1167870, display_name 'Southbank Centre, Belvedere Road, South Bank, Waterloo, London Borough of Lambeth, Greater London, England, SE1 8XX, United Kingdom' (raw response saved) — confirms the source pin sits on the venue complex and supplies the operator street address (Belvedere Road) the platform listing omits."
+    ],
+    "nominatim_capture": "captures/venues/southbank-centre/nominatim-southbank-centre-se1-8xx.json",
+    "address_note": "The captured listing prints the address only as 'Waterloo, London, SE1 8XX' / 'Waterloo SE1 8XX' (no street name); the operator's own address page is inaccessible (403). The Nominatim hit gives the full operator-style address 'Southbank Centre, Belvedere Road, South Bank, Waterloo, London Borough of Lambeth, Greater London, England, SE1 8XX, United Kingdom'. The recorded pin is the source-provided listing pin (51.5060641,-0.1163058), per the card rule (coordinates only if a source provides them).",
+    "failed_lookups": []
+  },
+  "photos": {
+    "operator_gallery": {
+      "source": "Hire Space listing/space-page gallery (platform CDN hirespace.com/images/spaces/...). The operator's own gallery could NOT be checked — www.southbankcentre.co.uk returned HTTP 403 to this host (access_issues) — so the platform listing gallery is the only captured gallery ('See all 15 photos' on the venue listing; 'See all 7 photos' Weston; 'See all 5 photos' St Paul's; 'See all 7 photos' QE Hall; full galleries are JS-driven and not enumerable in the capture).",
+      "count": 3,
+      "space_primary_images": [
+        "https://hirespace.com/images/spaces/206945/uph5aeeifrn.jpg",
+        "https://hirespace.com/images/spaces/206948/b0ii4ongsxh.jpg",
+        "https://hirespace.com/images/spaces/206967/bweezxfev1z.jpg"
+      ],
+      "http_verification": "All 3 URLs live-verified HTTP 200 image/jpeg on 2026-12-05 (curl, per-URL check; log kept in worker scratch london-b6-probe/imgverify_results.txt). No 404s recorded; no image withheld on assumption.",
+      "rights": "Platform listing images hosted on the Hire Space CDN (hirespace.com/images/spaces/<space-id>/<file>.jpg); hotlinked from the platform listing pages, not copied into the repository and no further licence claimed. The JSON-LD on each space page names the image as the space's own ('caption':'Weston Roof Pavilion at Southbank Centre' / 'St Paul's Roof Pavillion at Southbank Centre' / 'Queen Elizabeth Hall Roof Garden at Southbank Centre'), i.e. images supplied for the venue listing; no operator licence terms are published on the captured pages.",
+      "captures": ["captures/venues/southbank-centre/sbc-hirespace-listing.html", "captures/venues/southbank-centre/sbc-space-weston-roof-pavilion.html", "captures/venues/southbank-centre/sbc-space-st-pauls-roof-pavillion.html", "captures/venues/southbank-centre/sbc-space-qeh-roof-garden.html"],
+      "note": "Recorded verbatim from the captures: each URL is the JSON-LD 'image' of its space page (Weston 206945/uph5aeeifrn.jpg, St Paul's 206948/b0ii4ongsxh.jpg, QE Hall 206967/bweezxfev1z.jpg) and the first matches the listing's own og:image/JSON-LD image. Image content not visually verified (no vision tooling in this lane); what each depicts is asserted from the operator-supplied JSON-LD captions only. No Wikimedia image included (the platform gallery covers the listed spaces)."
+    },
+    "wikimedia": "Not used — the platform listing gallery covers the three listed spaces; no Wikimedia image depicting a bookable space was required (rule: Wikimedia only where it depicts the room).",
+    "withheld": []
+  },
+  "food_drink_checks": {
+    "venue_catering": {
+      "status": "unknown_with_catering_tags",
+      "evidence": "Features (Weston + St Paul's): 'Range of catering options available'. Food & Drink tags (all three space pages): 'Professional Kitchen', 'Halal Catering', 'Kosher Catering', 'Recommended Caterering List Available' (spelling as printed). QE Hall features: 'Bar and cafe', 'Cafe and hot drinks'. Whether event catering is provided in-house, via a recommended (external) caterer list, or must be brought in is not stated on any captured page.",
+      "captures": ["captures/venues/southbank-centre/sbc-space-weston-roof-pavilion.html", "captures/venues/southbank-centre/sbc-space-st-pauls-roof-pavillion.html", "captures/venues/southbank-centre/sbc-space-qeh-roof-garden.html"],
+      "question": "Is event catering provided at the hired space (in-house vs the 'Recommended Caterering List'), by whom, what does a 09:00-17:00 day for 50-125 attendees cost, and can a free community-run event book it?"
+    },
+    "delivery_allowed": {
+      "status": "unknown",
+      "question": "Are outside catering or food deliveries allowed into a hired space? (No statement on any captured page; the spaces carry 'Professional Kitchen' and a 'Recommended Caterering List Available' tag, which suggests but does not state an external-catering route.)",
+      "captures": []
+    },
+    "alcohol_allowed": {
+      "status": "licence_facts_recorded_policy_unstated",
+      "evidence": "Licences blocks (Weston + St Paul's space pages): 'Licensed Until 11pm' + 'Extensions Available' — the spaces hold a premises licence until 23:00. The QE Hall page carries no Licenses block. No captured page states the event-alcohol conditions for a private external 2027 event (service under the venue licence, client-supplied alcohol, corkage). Never recorded as yes without a captured statement — this is an event-licence question.",
+      "captures": ["captures/venues/southbank-centre/sbc-space-weston-roof-pavilion.html", "captures/venues/southbank-centre/sbc-space-st-pauls-roof-pavillion.html"],
+      "question": "What is the event alcohol policy for a private 2027 event at the hired space — can alcohol be served under the 'Licensed Until 11pm' licence, by whom (venue/licensed caterer vs client-supplied), and what do 'Extensions Available' cover?"
+    }
+  },
+  "transit": [
+    {"station": "Waterloo", "lines": "not stated on the captured pages", "walk": "not published on the captured pages (the listing badge says only 'Waterloo / nearest station'; no walking-time figure)", "source": "Hire Space venue listing + all three space pages ('Waterloo / nearest station'; St Paul's page also 'Waterloo / area')", "capture": "captures/venues/southbank-centre/sbc-hirespace-listing.html", "locator": "'Waterloo / nearest station' badge block on the listing and on each space page"}
+  ],
+  "transit_note": "Station is evidenced (Waterloo, per the listing and space pages); the walking time and line detail are NOT published on any captured page, and the operator's own getting-here information is inaccessible (www.southbankcentre.co.uk HTTP 403). Recorded as station + source with the walking time an explicit unknown — a transit question is folded into the availability/booking question set below rather than guessed.",
+  "source_url": "https://hirespace.com/Venues/London/2113/Southbank-Centre",
+  "source_title": "Southbank Centre, London (Waterloo) - Venue Hire | Hire Space",
+  "accessed_on": "2026-12-05",
+  "candidate_source": {
+    "name": "Southbank Centre (Waterloo)",
+    "source_url": "https://hirespace.com/Venues/London/2113/Southbank-Centre",
+    "accessed_on": "2026-12-05",
+    "capture": "captures/discovery/hirespace-southbank.html",
+    "capacity_public": "spaces for 20 to 2,500 guests (Hire Space listing)",
+    "fit_reason": "Riverside arts venue at Waterloo - spaces for 20 to 2,500 guests including the Weston Roof Pavilion, from conferences and product launches to private receptions; the official southbankcentre.co.uk venue-hire page returned HTTP 403 from this host (see dispositions), so the Hire Space listing is the captured source."
+  },
+  "sources": [
+    {"url": "https://hirespace.com/Venues/London/2113/Southbank-Centre", "title": "Southbank Centre, London (Waterloo) - Venue Hire | Hire Space", "http_code": 200, "accessed_on": "2026-12-05", "capture": "captures/venues/southbank-centre/sbc-hirespace-listing.html", "role": "candidate source page (deep-dive re-capture; extracted text identical to the discovery capture captures/discovery/hirespace-southbank.html — raw HTML differs only in dynamic-token bytes): 'Up to 300 / capacity' badge, '3 spaces / available', 'Waterloo / nearest station', 'Step into one of the UK's largest arts centre, where the surrounding music, art, and dance inspire every gathering.', 'Frame your event against London's stunning skyline - from conferences and product launches to private receptions, your dedicated events manager will bring your vision to life for up to 220 attendees.', space cards (Weston 'Up to 220' 'From £7,200 / Venue Fee'; St Paul's 'Up to 150'; QE Hall 'Up to 300' 'From £4,800 / Venue Fee'), 'See all 15 photos', 'Popular venue / This venue is in high demand', 'Contact Southbank Centre' / 'Get Instant Quote', address 'Waterloo, London, SE1 8XX', JSON-LD venue description 'A versatile arts venue in central London with spaces for 20 to 2,500 guests.' + GeoCoordinates 51.5060641,-0.1163058 + maps link"},
+    {"url": "https://hirespace.com/Spaces/London/206945/Southbank-Centre/Weston-Roof-Pavilion/Film-And-Photo", "title": "Weston Roof Pavilion at Southbank Centre for Film and Photo | Hire Space", "http_code": 200, "accessed_on": "2026-12-05", "capture": "captures/venues/southbank-centre/sbc-space-weston-roof-pavilion.html", "role": "Weston Roof Pavilion space page: 'Up to 220 / standing' + 'Up to 150 / seated'; capacity table (Boardroom 25 / Cabaret 60 / Classroom 32 / Standing 220 / Theatre 150); Features ('Wifi', 'PA system and cabled microphone', 'Range of catering options available', 'Dedicated Events Manager', ...); Food & Drink tags ('Professional Kitchen', 'Halal Catering', 'Kosher Catering', 'Recommended Caterering List Available'); 'Licensed Until 11pm' + 'Extensions Available'; '17m² (179ft²)'; guide prices ('Venue Hire Per Day / Tuesdays to Sundays, 08:00 - 23:00 / £7,200 / Venue Fee' and 'Venue Hire Per Day / Tuesdays to Sundays, 08:00 - 23:00 / £13,200 / Venue Fee' under the identical label; evening 'Venue Hire Per Day / Tuesdays to Sundays, 17:00 - 23:00 / £7,200'); 'Please enquire via FilmApp for filming enquiries and prices.'; JSON-LD image/caption 'Weston Roof Pavilion at Southbank Centre'"},
+    {"url": "https://hirespace.com/Spaces/London/206948/Southbank-Centre/St-Pauls-Roof-Pavillion/Film-And-Photo", "title": "St Paul's Roof Pavillion at Southbank Centre for Film and Photo | Hire Space (capture <title> stores the apostrophe as the entity '&#39;')", "http_code": 200, "accessed_on": "2026-12-05", "capture": "captures/venues/southbank-centre/sbc-space-st-pauls-roof-pavillion.html", "role": "St Paul's Roof Pavillion space page (RECORDED ROOM): 'Up to 150 / standing' + 'Up to 100 / seated'; capacity table (Boardroom 25 / Cabaret 50 / Dining 90 / Standing 150 / Theatre 100); Features ('Wifi', 'PA system and cabled microphone', 'Range of catering options available', ...); Food & Drink tags (as Weston); 'Licensed Until 11pm' + 'Extensions Available'; '174m² (1,873ft²)'; guide prices ('Venue Hire Per Day / Tuesdays to Sundays, 08:00 - 17:00 / £5,400 / Venue Fee' + 'Venue Hire Per Evening / Tuesdays to Sundays, 17:00 - 23:00 / £5,400 / Venue Fee' + 'Venue Hire Per Day / Tuesdays to Sundays, 08:00 - 23:00 / £10,200 / Venue Fee'); 'Please submit any filming enquiries via FilmApp and a member of the team will come back to you.'; JSON-LD maximumAttendeeCapacity 150 + Product offers (5400/10200 GBP) + QuoteAction/AskAction/ReserveAction ('Creates a lead, not a confirmed booking.')"},
+    {"url": "https://hirespace.com/Spaces/London/206967/Southbank-Centre/Queen-Elizabeth-Hall-Roof-Garden/Film-And-Photo", "title": "Queen Elizabeth Hall Roof Garden at Southbank Centre for Film and Photo | Hire Space", "http_code": 200, "accessed_on": "2026-12-05", "capture": "captures/venues/southbank-centre/sbc-space-qeh-roof-garden.html", "role": "QE Hall Roof Garden space page: 'Up to 300 / standing' (standing only); capacity table (Standing 300); Features ('Wifi', 'Bar and cafe', 'Cafe and hot drinks', 'Dedicated Event Manager', 'In-house furniture', 'Wi-Fi'); Food & Drink tags (as Weston); NO Licenses block on this page; guide prices ('Venue Hire Hourly / Tuesdays to Thursdays, 08:00 - 11:00 / £4,800 / Venue Fee', '12:00 - 17:00 / £6,000', '17:00 - 23:00 / £12,000'; mobile-line variant prints 'Tues to Thus' [sic]); 'With iconic panoramic views including the London Eye, St Paul's Cathedral and the River Thames, our Queen Elizabeth Hall Roof Garden is ideal for filming and photography.'"},
+    {"url": "https://nominatim.openstreetmap.org/search?q=Southbank%20Centre%2C%20London%20SE1%208XX&format=json&limit=3&addressdetails=1", "title": "Nominatim geocode (raw JSON)", "http_code": 200, "accessed_on": "2026-12-05", "capture": "captures/venues/southbank-centre/nominatim-southbank-centre-se1-8xx.json", "role": "coordinate cross-check for the listing pin: relation 1698905 amenity=arts_centre 'Southbank Centre' at 51.5057791,-0.1167870, display_name 'Southbank Centre, Belvedere Road, South Bank, Waterloo, London Borough of Lambeth, Greater London, England, SE1 8XX, United Kingdom' (~60 m from the source pin, same complex; supplies the Belvedere Road street address)"},
+    {"url": "https://www.ecb.int/", "title": "ECB daily reference rates 2026-12-04 (shared FX capture)", "http_code": 200, "accessed_on": "2026-12-05", "capture": "captures/venues/_fx/ecb-gbp-usd-daily.xml", "role": "GBP->USD conversion basis shared with the other London batch records: Cube time='2026-12-04', currency='USD' rate='1.0801', currency='GBP' rate='0.83413' -> USD per GBP 1.294882"},
+    {"url": "https://hirespace.com/Venues/London/2113/Southbank-Centre", "title": "Southbank Centre, London (Waterloo) - Venue Hire | Hire Space (discovery capture)", "http_code": 200, "accessed_on": "2026-12-05", "capture": "captures/discovery/hirespace-southbank.html", "role": "discovery-lane capture cited by candidates.json; extracted text identical to the deep-dive re-capture (raw HTML differs only in dynamic-token bytes)"}
+  ],
+  "needs_human_verify": true,
+  "verification_questions": [
+    "Which space and configuration fits 50-125 attendees in theatre setup plus workshop tables? The only published in-band seated figure is the recorded St Paul's Roof Pavillion ('Up to 100' seated; table 'Theatre' 100 / 'Dining' 90 / 'Cabaret' 50); Weston Roof Pavilion is 'Up to 150' seated (theatre 150, just above band); QE Hall Roof Garden publishes standing only ('Up to 300' standing). No captured page states a screen/projector for any space (Features list 'PA system and cabled microphone' on Weston + St Paul's only) — confirm the screen/AV kit, and whether the '17m² (179ft²)' area printed on the Weston page is a sub-area of that space (it is far smaller than its 220-standing figure implies).",
+    "The recorded cost is a Hire Space guide fee, not an operator rate: 'Indicative pricing based on standard rates. Request an instant quote for your exact brief.' The Weston page prints two different fees (£7,200 and £13,200) under the identical 'Venue Hire Per Day / Tuesdays to Sundays, 08:00 - 23:00' label, and the QE Hall fees are labelled 'Venue Hire Hourly' while reading as block fees (£4,800 / £6,000 / £12,000 for 3-hour/5-hour/6-hour blocks). Ask for a written 2027 quote: which rate applies to a 50-125 person day event at the chosen space, what the 'Venue Fee' includes (AV, staffing, cleaning), and the VAT treatment. The recorded £5,400 full-day fee converts to USD 6,992.36 — over the USD 5,000 soft budget.",
+    "Confirm 2027 Saturday availability. The listing states 'Popular venue' / 'This venue is in high demand'; hire days print as 'Tuesdays to Sundays' (no Mondays); the bookable inventory on the captured listing is the three roof spaces under a venue badge of 'Up to 300' capacity — confirm whether the wider Southbank Centre indoor spaces (the candidate's 'spaces for 20 to 2,500 guests' JSON-LD description implies more inventory) are hireable for a 2027 daytime conference and via which route.",
+    "The recorded full-day window '08:00 - 17:00' (St Paul's 'Venue Hire Per Day') supports a 09:00-17:00 day (allows_to_5); a 09:00-18:00 9-hour day runs past the 17:00 full-day end (the '17:00 - 23:00' evening fee is separate; Weston prints an '08:00 - 23:00' all-day option). Confirm the booked space's access hours for a 2027 Saturday event (setup/load-in from when, closing) and what 'Licensed Until 11pm' + 'Extensions Available' (Weston + St Paul's Licenses blocks) cover for an event end time.",
+    "The captured booking path is the Hire Space platform, which 'Creates a lead, not a confirmed booking.' (JSON-LD AskAction/ReserveAction); filming routes via FilmApp. The operator's own site www.southbankcentre.co.uk returned HTTP 403 to this host on every path tried (2026-12-05, re-verification of the discovery-time 403 — see access_issues), so the operator's own hire terms, cancellation policy, insurance and licence conditions could not be checked. Confirm the direct-hire route with Southbank Centre and obtain the current hire terms before any commitment.",
+    "Food and drink: is event catering provided at the hired space ('Range of catering options available'; 'Professional Kitchen'; 'Recommended Caterering List Available' — in-house vs external recommended caterers), are outside caterings/deliveries allowed (no statement on any captured page), and what is the event alcohol policy for a private 2027 event under the 'Licensed Until 11pm' licence (venue-served vs client-supplied, corkage)? Never assume a yes — an event-licence question. Also confirm transit detail: the captured pages give only 'Waterloo / nearest station' with no walking time or line detail (the operator getting-here page is inaccessible)."
+  ],
+  "verification_question_kinds": ["room_assignment", "final_quote", "availability", "event_window", "booking_terms", "booking_terms"],
+  "access_issues": [
+    "www.southbankcentre.co.uk — HTTP 403 on every path tried from this host on 2026-12-05 (research UA coe-events-venue-research/1.0 and a desktop Chrome UA, plus a full browser header set on /venue-hire): /venue-hire, /, /hire, /venues, /whats-on/venue-hire, /support-us/venue-hire, and the non-www form southbankcentre.co.uk/venue-hire. The discovery card (candidates.json dispositions) recorded the same 403 on 2026-12-05. Consequence: no operator-published capacity, rate, hours, terms or gallery could be captured for this venue; the Hire Space platform listing is the only captured source, and the operator's own booking route could not be verified (booking_path.official records this)."
+  ],
+  "notes": [
+    "Candidate-source alignment: candidates.json names the Hire Space listing as the captured source because the official venue-hire page 403s; this deep-dive re-confirms the 403 (2026-12-05, multiple UAs/headers) and works entirely from the platform listing + the three space pages it links. The candidate's capacity_published ('spaces for 20 to 2,500 guests') is confirmed verbatim from the listing's JSON-LD venue description; the bookable inventory on the captured pages is the three roof spaces (Weston 220 standing/150 seated; St Paul's 150 standing/100 seated; QE Hall 300 standing).",
+    "Spelling preserved as printed: 'St Paul's Roof Pavillion' and 'Recommended Caterering List Available' (both appear with these spellings on the platform pages) — quoted exactly, not corrected. The QE Hall guide-price mobile-line variant prints 'Tues to Thus' [sic].",
+    "The venue-complex JSON-LD description ('spaces for 20 to 2,500 guests') and the visible listing inventory ('Up to 300' capacity, 3 roof spaces) are recorded side by side, never merged: the 2,500 figure is the platform's venue-complex description; the captured bookable spaces are the three roof pavilions/gardens.",
+    "No git commands run; candidates.json and all other read-only files untouched; no memory_bank.md edit (card forbids it — noted in the handoff); helper scripts kept in worker scratch (london-b6-probe/), not the research tree."
+  ]
+}

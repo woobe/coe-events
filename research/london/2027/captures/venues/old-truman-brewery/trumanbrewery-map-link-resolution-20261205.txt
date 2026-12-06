@@ -1,0 +1,43 @@
+Old Truman Brewery — operator map-link resolution evidence
+Resolved: 2026-12-05 (UTC), worker jnr-data, London Run A batch 10 (task t_a51280c0)
+
+== What this is ==
+The operator's archived contact page (trumanbrewery-contact-archived-20251109.html, Wayback
+snapshot 20251109001201 of https://www.trumanbrewery.com/web/contact.pl) carries two
+'View Map' short links, one wrapping each address block:
+  - Link 1 (Estates block, '91 Brick Lane / London E1 6QL'): https://maps.app.goo.gl/GAcKUBz52qodwkYZ8
+  - Link 2 (Events & Markets block, '1 Ely's Yard / Off Hanbury Street / London E1 6QL'): https://maps.app.goo.gl/x55YQZoGaDcJkK6dA
+Both were resolved on 2026-12-05 (HTTP 302 each; raw output appended byte-exact below).
+The resolved Google Maps place URLs carry the venue's own map pin coordinates in their
+data= parameters (!3d<lat>!4d<lon>):
+  - Link 1 -> place 'The Truman Brewery', pin 51.5212729, -0.0719898 (view centre
+    @51.5214084,-0.0726872 in the same URL)
+  - Link 2 -> coordinate-labelled place "51°31'14.6"N 0°04'23.2"W", pin 51.5207119,
+    -0.0731084 (view centre @51.5207637,-0.0733173)
+These are operator-provided map references (the venue's own 'View Map' buttons), recorded
+as such in the venue record's geo section; they are Google Maps place data reached through
+the operator's links, not coordinates printed on the captured page itself.
+
+== Cross-checks ==
+- Nominatim geocode of the verified address '91 Brick Lane, London E1 6QL'
+  (nominatim-old-truman-brewery-91-brick-lane.json): street-frontage points at
+  51.5212670/-0.0719076 ('High Grade Coffee, 91, Brick Lane, ...') — consistent with the
+  operator's Estates pin (about 55 m apart).
+- Nominatim venue-name query 'Old Truman Brewery, London'
+  (nominatim-old-truman-brewery-venue-name.json): venue-tagged OSM point 'The Old Truman
+  Brewery' (commercial) at 51.5214231/-0.0726054 — about 45 m from the operator's Estates
+  pin and effectively identical to Link 1's view centre.
+- The Events & Markets pin (51.5207119/-0.0731084) sits south-west of the Estates pin,
+  consistent with Ely's Yard / Hanbury Street.
+
+== Raw resolution output (appended byte-exact, 2026-12-05 20:07 UTC) ==
+# Raw resolution output — 2026-12-05 20:07:23 UTC — operator 'View Map' links from trumanbrewery-contact-archived-20251109.html (capture of the operator contact page, Wayback snapshot 20251109001201)
+# Link 1 wraps the 'Estates' address block ('91 Brick Lane / London E1 6QL'); Link 2 wraps the 'Events & Markets' block ('1 Ely's Yard / Off Hanbury Street / London E1 6QL').
+
+$ curl -sS -I -A UA --max-time 30 https://maps.app.goo.gl/GAcKUBz52qodwkYZ8
+HTTP/2 302 
+location: https://www.google.com/maps/place/The+Truman+Brewery/@51.5214084,-0.0726872,18.71z/data=!3m1!5s0x48761cca7ad8f109:0x76afa4b352d0a421!4m6!3m5!1s0x48761cb681c09d1b:0xffb3966176941f91!8m2!3d51.5212729!4d-0.0719898!16zL20vMDd4cTEx?entry=tts&g_ep=EgoyMDI1MDEwMi4wIPu8ASoASAFQAw%3D%3D
+
+$ curl -sS -I -A UA --max-time 30 https://maps.app.goo.gl/x55YQZoGaDcJkK6dA
+HTTP/2 302 
+location: https://www.google.com/maps/place/51%C2%B031'14.6%22N+0%C2%B004'23.2%22W/@51.5207637,-0.0733173,18.83z/data=!4m4!3m3!8m2!3d51.5207119!4d-0.0731084?entry=tts&g_ep=EgoyMDI1MDEwMi4wIPu8ASoASAFQAw%3D%3D

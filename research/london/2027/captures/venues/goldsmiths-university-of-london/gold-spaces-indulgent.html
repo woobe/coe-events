@@ -1,0 +1,1007 @@
+<!doctype html>
+<!--[if lt IE 7]>      <html class="no-js lt-ie9 lt-ie8 lt-ie7"> <![endif]-->
+<!--[if IE 7]>         <html class="no-js lt-ie9 lt-ie8"> <![endif]-->
+<!--[if IE 8]>         <html class="no-js lt-ie9"> <![endif]-->
+<!--[if gt IE 8]><!--><html lang="en" class="no-js "><!--<![endif]-->
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="X-UA-Compatible" content="IE=edge,chrome=1">
+<script>
+    (function(H)
+    {
+      H.className = H.className.replace(/\bno-js\b/, 'js')
+    })(document.documentElement)
+</script>
+<script>
+  var hidecookiecontrol = false;
+</script>
+<script>
+    // Include the following lines to define the gtag() function
+    window.dataLayer = window.dataLayer || [];
+
+    function gtag() {
+        dataLayer.push(arguments);
+    }
+
+    // Call the default command before Tag Manager runs
+    gtag('consent', 'default', {
+        'analytics_storage': 'denied'
+    });
+</script>
+
+<!-- Form tracking function -->
+<script>console.log("Tracking allowed");</script>
+    <!-- Google Tag Manager -->
+    <script>
+        (function(w, d, s, l, i) {
+            w[l] = w[l] || [];
+            w[l].push({
+                'gtm.start': new Date().getTime(),
+                event: 'gtm.js'
+            });
+            var f = d.getElementsByTagName(s)[0],
+                j = d.createElement(s),
+                dl = l != 'dataLayer' ? '&l=' + l : '';
+            j.async = true;
+            j.src =
+                'https://www.googletagmanager.com/gtm.js?id=' + i + dl;
+            f.parentNode.insertBefore(j, f);
+        })(window, document, 'script', 'dataLayer', 'GTM-54HRKX');
+    </script>
+    <!-- End Google Tag Manager -->
+    
+    <script src="https://cc.cdn.civiccomputing.com/9/cookieControl-9.x.min.js"></script>
+    <script>
+        var config = {
+            apiKey: "6083b9c08a2f568ceccbbe0ad3fca860c19f0e60",
+            product: "PRO",
+            necessaryCookies: ["gold", "PHPSESSID", "info.gold.ac.uk", "appView", "resolution", "AWSALB", "UB_UUID", "redux:authState", "__cfduid", "pusherTransportTLS", "Firebase Device ID"],
+            initialState: "notify",
+            notifyDismissButton: !1,
+            acceptBehaviour: "recommended",
+            rejectButton: !1,
+            closeStyle: "button",
+            settingsStyle: "button",
+            layout: "slideout",
+            notifyOnce: !1,
+            position: "left",
+            theme: "dark",
+            text: {
+                notifyTitle: "Your choice regarding cookies on this site",
+                notifyDescription: "Cookies and similar technologies are used to provide functionality, understand how people use our website, and personalise content on and off gold.ac.uk. This includes matching visitors with their details held by other platforms.",
+                accept: "Accept and continue",
+                settings: "Review cookie settings",
+                acceptRecommended: "Accept all cookies",
+                closeLabel: "Close panel",
+                title: "This website uses cookies",
+                intro: "Cookies and similar technologies are used to provide functionality, understand how people use our website, and personalise content on and off gold.ac.uk. This includes matching visitors with their details held by other platforms. ",
+                necessaryTitle: "Necessary Cookies",
+                necessaryDescription: "These are technically essential to the provision of the gold.ac.uk website. For example, to enable secure sign-in to restricted areas."
+            },
+            statement: {
+                description: "We use cookies as the collective term for these technologies. For more detailed information on what we use, please see our",
+                name: "cookies page",
+                url: "https://www.gold.ac.uk/cookies-statement/",
+                updated: "01/12/2020"
+            },
+            optionalCookies: [{
+                name: "analytics",
+                label: "Analytics",
+                description: "These help us understand how people use our website and make improvements to what we do.",
+                cookies: ["_ga", "_gid", "_gat", "__utma", "__utmb", "__utmc", "__utmt", "__utmz"],
+                recommendedState: "on",
+                onAccept: function() {
+                    dataLayer.push({
+                        civic_cookies_analytics: "consent_given",
+                        event: "analytics_consent_given"
+                    });
+                    gtag("consent", "update", {
+                        analytics_storage: "granted"
+                    })
+                },
+                onRevoke: function() {
+                    dataLayer.push({
+                        event: "analytics_revoked"
+                    }), gtag("consent", "update", {
+                        analytics_storage: "denied"
+                    })
+                }
+            }, {
+                name: "embedded",
+                label: "Embedded content",
+                description: "Our videos, maps and some other content is embedded from other websites (eg Vimeo and Google Maps) that will use their own cookies.",
+                thirdPartyCookies: [{
+                    name: "Airtable",
+                    optOutLink: "https://airtable.com/privacy"
+                }, {
+                    name: "Google/YouTube",
+                    optOutLink: "https://policies.google.com/technologies/types?hl=en"
+                }, {
+                    name: "Issuu",
+                    optOutLink: "https://issuu.com/legal/cookies"
+                }, {
+                    name: "Soundcloud",
+                    optOutLink: "https://soundcloud.com/pages/cookies"
+                }, {
+                    name: "Vimeo",
+                    optOutLink: "https://vimeo.com/cookie_policy"
+                }],
+                recommendedState: "on",
+                onAccept: function() {
+                    dataLayer.push({
+                        civic_cookies_embedded: "consent_given",
+                        event: "embedded_consent_given"
+                    });
+                    var e = new Event("embeddedConsentGiven");
+                    document.dispatchEvent(e)
+                },
+                onRevoke: function() {
+                    dataLayer.push({
+                        civic_cookies_embedded: "consent_revoked"
+                    })
+                }
+            }, {
+                name: "advertising",
+                label: "Advertising/targeting cookies",
+                description: "These are used by companies we use to help us monitor the effectiveness of our advertising. \n\n Sometimes we use remarketing advertising services, which use cookies to show adverts from Goldsmiths on other websites that you visit. \n\n We have advanced matching enabled on forms used by visitors who are enquiring about coming to study at Goldsmiths (for example open day registration). This securely checks to see if the information provided matches users of other services.",
+                cookies: ["ad-id", "ad-privacy", "fr", "_fbp", "IDE", "DSID", "bscookie", "_uetvid", "_uetsid"],
+                recommendedState: "on",
+                onAccept: function() {
+                    dataLayer.push({
+                        civic_cookies_marketing: "consent_given",
+                        event: "marketing_consent_given"
+                    });
+                    gtag('consent', 'update', {
+                        'ad_storage': 'granted',
+                        'ad_user_data': 'granted',
+                        'ad_personalization': 'granted'
+                    });
+                },
+                onRevoke: function() {
+                    dataLayer.push({
+                        civic_cookies_marketing: "consent_revoked"
+                    });
+                    gtag('consent', 'update', {
+                        'ad_storage': 'denied',
+                        'ad_user_data': 'denied',
+                        'ad_personalization': 'denied'
+                    });
+                    CookieControl.delete("ad-id"), CookieControl.delete("ad-privacy"), CookieControl.delete("fr"), CookieControl.delete("_fbp"), CookieControl.delete("IDE"), CookieControl.delete("DSID"), CookieControl.delete("bscookie"), CookieControl.delete("_uetvid"), CookieControl.delete("_uetsid")
+                }
+            }],
+            branding: {
+                acceptBackground: "#ffcd6e",
+                acceptText: "#333",
+                fontColor: "#FFF",
+                fontSizeTitle: "1.2em",
+                fontSizeIntro: "1em",
+                fontSizeHeaders: "1.2em",
+                fontSize: "1em",
+                backgroundColor: "#37424a",
+                toggleText: "#fff",
+                toggleColor: "#f6f7f7",
+                toggleBackground: "#111125",
+                closeBackground: "#333",
+                closeText: "#FFF",
+                buttonIcon: null,
+                buttonIconWidth: "32px",
+                buttonIconHeight: "32px",
+                removeIcon: !1,
+                removeAbout: !1
+            },
+            accessibility: {
+                outline: !0
+            }
+        };
+        CookieControl.load(config);
+    </script>
+    <meta property="fb:pages" content="196821702848" />
+<!-- Metadata -->
+ 
+<link rel="canonical" href="https://www.gold.ac.uk/conference-services/spaces/indulgent/">
+<title>Indulgent spaces | Goldsmiths, University of London</title>
+<meta name="description"          content="Situated at the heart of Goldsmiths, between the Richard Hoggart Building and the Professor Stuart Hall Building, the College Green provides an oasis of green and tranquility for the campus. ">
+<meta name="name"                 content="Indulgent spaces">
+<meta name="summary"              content="Situated at the heart of Goldsmiths, between the Richard Hoggart Building and the Professor Stuart Hall Building, the College Green provides an oasis of green and tranquility for the campus. ">
+<meta name="image"                content="https://www.gold.ac.uk/media/images-by-section/about-us/contact/conference-services/Richard-Hoggart-Building_-autumn_8608.jpg">
+<meta property="og:url"           content="https://www.gold.ac.uk/conference-services/spaces/indulgent/">
+<meta property="og:type"          content="article">
+<meta property="og:title"         content="Indulgent spaces">
+<meta property="og:description"   content="Situated at the heart of Goldsmiths, between the Richard Hoggart Building and the Professor Stuart Hall Building, the College Green provides an oasis of green and tranquility for the campus. ">
+<meta property="og:site_name"     content="Goldsmiths, University of London">
+<meta name="twitter:card"         content="summary">
+<meta name="twitter:site"         content="@goldsmithsuol">
+<meta name="twitter:title"        content="Indulgent spaces">
+<meta name="twitter:description"  content="Situated at the heart of Goldsmiths, between the Richard Hoggart Building and the Professor Stuart Hall Building, the College Green provides an oasis of green and tranquility for the campus. ">
+<meta property="og:image"         content="https://www.gold.ac.uk/media/images-by-section/about-us/contact/conference-services/Richard-Hoggart-Building_-autumn_8608.jpg">
+<meta name="twitter:image"        content="https://www.gold.ac.uk/media/images-by-section/about-us/contact/conference-services/Richard-Hoggart-Building_-autumn_8608.jpg">
+
+<meta name='breadcrumb' content="&lt;a href=&quot;/about/&quot;&gt;About us&lt;/a&gt; &gt; &lt;a href=&quot;/contact/&quot;&gt;Contact&lt;/a&gt; &gt; &lt;a href=&quot;/conference-services/&quot;&gt;Conference Services&lt;/a&gt; &gt; &lt;a href=&quot;/conference-services/spaces/&quot;&gt;Spaces&lt;/a&gt; &gt; &lt;a href=&quot;/conference-services/spaces/indulgent/&quot;&gt;Indulgent&lt;/a&gt;">
+<!-- page layout name: Global standard page -->
+<meta name="viewport" content="initial-scale=1.0">
+<script>document.cookie='resolution='+Math.max(screen.width,screen.height)+("devicePixelRatio" in window ? ","+devicePixelRatio : ",1")+'; path=/';</script>
+<meta http-equiv="X-UA-Compatible" content="IE=8">
+<!--[if lt IE 9]>
+   <script>
+      document.createElement('header');
+      document.createElement('nav');
+      document.createElement('section');
+      document.createElement('article');
+      document.createElement('aside');
+      document.createElement('footer');
+   </script>
+<![endif]-->
+
+<!--[if !IE]><!-->
+<link rel="stylesheet" href="/_assets/css/style-min.3ddfd2468a91133315d745924e7f434f.css">
+<!--<![endif]-->
+<!--[if gt IE 9]>
+<link rel="stylesheet" href="/_assets/css/style-min.3ddfd2468a91133315d745924e7f434f.css">
+<![endif]-->
+<!--[if IE 9]>
+<link rel="stylesheet" href="/_assets/css/style_1-min.63a9fa491ad695865d4775b0ab638112.css">
+<link rel="stylesheet" href="/_assets/css/style_2-min.5868e93b21044013a8cc950b01368b15.css">
+<![endif]-->
+<!--[if lt IE 9]>
+<link rel="stylesheet" type="text/css" href="/_assets/css/style-old-ie.e9832d28b3bd315d2e722c02eccb6e7c.css" />
+<![endif]-->
+  <!-- navigation object : Favicons -->
+<link rel="apple-touch-icon" sizes="57x57" href="/apple-touch-icon-57x57.png">
+<link rel="apple-touch-icon" sizes="60x60" href="/apple-touch-icon-60x60.png">
+<link rel="apple-touch-icon" sizes="72x72" href="/apple-touch-icon-72x72.png">
+<link rel="apple-touch-icon" sizes="76x76" href="/apple-touch-icon-76x76.png">
+<link rel="apple-touch-icon" sizes="114x114" href="/apple-touch-icon-114x114.png">
+<link rel="apple-touch-icon" sizes="120x120" href="/apple-touch-icon-120x120.png">
+<link rel="apple-touch-icon" sizes="144x144" href="/apple-touch-icon-144x144.png">
+<link rel="apple-touch-icon" sizes="152x152" href="/apple-touch-icon-152x152.png">
+<link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon-180x180.png">
+<link rel="icon" type="image/png" href="/favicon-32x32.png" sizes="32x32">
+<link rel="icon" type="image/png" href="/favicon-194x194.png" sizes="194x194">
+<link rel="icon" type="image/png" href="/favicon-96x96.png" sizes="96x96">
+<link rel="icon" type="image/png" href="/android-chrome-192x192.png" sizes="192x192">
+<link rel="icon" type="image/png" href="/favicon-16x16.png" sizes="16x16">
+<link rel="manifest" href="/manifest.json">
+<meta name="msapplication-TileColor" content="#000000">
+<meta name="msapplication-TileImage" content="/mstile-144x144.png">
+<meta name="theme-color" content="#ffffff">
+<link rel="mask-icon" href="/safari-pinned-tab1.svg" color="#37424A">
+
+
+</head>
+
+<body class="menu-closed staff-students-closed search-closed">
+<!-- Google Tag Manager (noscript) -->
+<noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-54HRKX"
+height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+<!-- End Google Tag Manager (noscript) -->
+<div class="site-wrapper">
+  
+  <header id="top" class="header new-navigation" role="banner">
+    <div id="skiptocontent"><a href="#maincontent">skip to main content</a></div>
+    <div class="wide-wrapper header-container">
+      <a href="/"><span class="site-logo header__logo">Goldsmiths - University of London</span></a>
+      <div class="top-nav-right">
+        <ul class="top-upper-nav desktop">
+          <li>
+            <a class="header__charm header__charm--text" href="#" aria-label="Toggles staff and students menu">Students, Staff and Alumni</a>
+          </li>
+        </ul>
+        <ul class="top-upper-nav mobile">
+          <li>
+            <a class="header__charm charm-search" href="/search-results/" aria-label="Toggles search">Search</a>
+            <a class="header__charm header__charm--text" href="#" aria-label="Toggles staff and students menu">Students, Staff and Alumni</a>
+          </li>
+        </ul>
+        <ul class="header__charms desktop-header-menu">
+          <li><a class="" href="/study">Study</a></li>
+          <li><a class="" href="/course-finder">Course finder</a></li>
+          <li><a class="" href="/international">International</a></li>
+          <li class="more-menu"><a class="text-menu more" href="#" aria-label="Toggles staff and students menu">More</a></li>
+          <li class="search-parent"><a class="header__charm charm-search" href="/search-results/" aria-label="Toggles search">Search</a></li>
+        </ul>
+    </div>
+    </div>
+      <div class="mobile-top-nav">
+        <ul class="header__charms mobile-header-menu">
+          <li><a class="" href="/study">Study</a></li>
+          <li><a class="" href="/course-finder">Courses</a></li>
+          <li><a class="" href="/international">International</a></li>
+          <li class="more-menu"><a class="text-menu more" href="#" aria-label="Toggles staff and students menu">More</a></li>
+        </ul>
+      </div>
+  </header>
+  
+<nav class="section section--site-search" role="navigation" tabindex="-1">
+  <div class="wrapper clearfix">
+    <div class="full-width fluid-search">
+      <form role="search" id="main-search" action="/search-results" method="GET">
+              <div class="search-wrapper">
+                <div class="search-icon">&nbsp;</div>
+                <div class="search-form-wrapper">
+                  <div class="search-form">
+                    <div class="search-form-input">
+                      <label for="search-site" id="searchTitle">Search Goldsmiths</label>
+                      <input type="hidden" name="collection" value="goldsmiths~sp-meta">
+                      <input type="text" name="query" class="meta-query" id="search-site" aria-describedby="searchTitle">
+                    </div>
+                    <div class="search-cta-button">
+                      <input type="submit" class="button search-submit-button" value="Search">
+                      <!-- GO button only on mobile -->
+                      <input type="submit" class="button go-submit-button" value="Go">
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </form>
+    </div>
+  </div>
+</nav>
+
+<main id="content">
+<div class="pusher-wrapper">
+ <div class="charm-menu--no-js"><a class="header__charm charm-menu" href="#">Main menu</a></div>
+  <nav id="primary-nav" class="primary-nav pusher" aria-hidden="true">
+        <h2 id="primaryNavigationTitle" class="visuallyhidden">Primary</h2>
+        <ul role="menu" aria-describedby="primaryNavigationTitle">
+                    <li role="menuitem"><a href="/about/">About Goldsmiths</a></li>
+          <li role="menuitem"><a href="/study/">Study with us</a></li>
+          <li role="menuitem"><a href="/research/">Research</a></li>
+          <li role="menuitem"><a href="/business/">Business and partnerships</a></li>
+          <li role="menuitem"><a href="/community/">For the local community</a></li>
+          <li role="menuitem"><a href="/schools/">Faculties and Schools</a></li>
+          <li role="menuitem"><a href="/news/">News and features</a></li>
+          <li role="menuitem"><a href="/events/">Events</a></li>
+
+<a class="button donateBtn" href="/giving-to-goldsmiths/">Give to Goldsmiths</a>
+        </ul>
+      </nav>
+   <div class="charm-students--no-js"><a class="header__charm header__charm--text" href="#">Staff & students</a></div>
+<nav id="student-nav" class="staff-students-nav pusher" aria-hidden="true">
+        <h2 id="studentNavigationTitle" class="visuallyhidden">Staff + students</h2>
+        <ul role="menu" aria-describedby="studentNavigationTitle">
+                    <li role="menuitem"><a href="/new-students/">New students</a></li>
+          <li role="menuitem"><a href="/students/">Current students</a></li>
+          <li role="menuitem"><a href="/alumni/">Alumni</a></li>
+          <li role="menuitem"><a href="/library/">Library</a></li>
+          <li role="menuitem"><a href="/students/timetable/">Timetable</a></li>
+          <li role="menuitem"><a href="https://learn.gold.ac.uk/">Learn.gold - VLE</a></li>
+          <li role="menuitem"><a href="https://outlook.com/gold.ac.uk">Email - Outlook</a></li>
+          <li role="menuitem"><a href="/it/">IT support</a></li>
+          <li role="menuitem"><a href="/staff-directory/">Staff directory</a></li>
+          <li role="menuitem"><a href="https://goldsmithscollege.sharepoint.com/sites/goldmine">Staff intranet - Goldmine</a></li>
+          <li role="menuitem"><a href="/graduate-school/">Graduate School - PGR students</a></li>
+          <li role="menuitem"><a href="/talic/">Teaching and Learning Innovation Centre</a></li>
+          <li role="menuitem"><a href="/calendar/?action=admin">Events admin</a></li>
+        </ul>
+      </nav>
+
+
+  <div class="main-container push-this">
+<!-- Breadcrumbs -->
+<div class="breadcrumb">
+  <div class="wide-wrapper clearfix">
+    <div class="breadcrumb-wrapper"> <!-- new -->
+    <div class="dropdown-nav">In this section<div class="touchButton"><span class="touchButton--plus"></span><span class="touchButton--minus"></span></div></div>
+
+  <nav class="secondary-nav" role="navigation">
+      <h2 class="visuallyhidden">Breadcrumb navigation</h2>
+
+      <ul>
+        <!-- navigation object : Pull in current section's section/nav alt formatter -->
+        
+<li class="expanded">
+	<a href="/about/">About us</a>
+	<ul role="menu" aria-label="About us submenu"><li><a href="/contact/">Contact</a></li><li><a href="/find-us/">Find us</a></li><li><a href="/working/">Working at Goldsmiths</a></li><li><a href="/about/about-goldsmiths/">About Goldsmiths</a></li><li><a href="/governance/">Governance</a></li><li><a href="/about/history/">Our history</a></li><li><a href="/strategy/">Strategy 2033</a></li><li><a href="/our-people/">Student and graduate profiles</a></li><li><a href="/about/executive-board/">Executive Board </a></li><li><a href="/community/">Community</a></li><li><a href="/equality-diversity/">Equality and Diversity</a></li><li><a href="/academic-partnerships/">Academic partnerships</a></li><li><a href="/goldsmithscca/">Goldsmiths Centre for Contemporary Art</a></li><li><a href="/about/global/">Goldsmiths Global</a></li><li><a href="/goldsmiths-press/">Goldsmiths Press</a></li><li><a href="/term-dates/">Term dates</a></li><li><a href="/celebrating-120/">Celebrating 120 years</a></li>
+	</ul>
+</li>
+<li class="expanded">
+	<a href="/contact/">Contact</a>
+	<ul role="menu" aria-label="Contact submenu"><li><a href="/conference-services/">Conference Services</a></li><li><a href="/staff-directory/">Staff directory</a></li><li><a href="/contact/public-complaints/">Public complaints</a></li><li><a href="/press/">Goldsmiths press office</a></li><li><a href="/hate-crime-reporting/">Hate crime reporting</a></li>
+	</ul>
+</li>
+<li class="expanded">
+	<a href="/conference-services/">Conference Services</a>
+	<ul role="menu" aria-label="Conference Services submenu"><li><a href="/conference-services/spaces/">Spaces</a></li><li><a href="/conference-services/endorsements/">Endorsements</a></li><li><a href="/conference-services/packages/">Event packages</a></li><li><a href="/conference-services/catering/">Catering</a></li><li><a href="/conference-services/accommodation/">Accommodation</a></li><li><a href="/conference-services/location/">Location</a></li><li><a href="/conference-services/contact/">Contact us</a></li>
+	</ul>
+</li>
+<li class="expanded">
+	<a href="/conference-services/spaces/">Spaces</a>
+	<ul role="menu" aria-label="Spaces submenu"><li><a href="/conference-services/spaces/traditional/">Traditional spaces</a></li><li><a href="/conference-services/spaces/contemporary/">Contemporary spaces</a></li><li><a href="/conference-services/spaces/historic/">Historic spaces</a></li><li><a href="/conference-services/spaces/indulgent/">Indulgent</a></li>
+	</ul>
+</li>
+<li class="disabled"><a href="/conference-services/spaces/indulgent/">Indulgent</a></li>
+
+      </ul>
+    </nav>
+
+
+  
+</div>
+    </div>
+    </div><!-- new -->
+<div id="maincontent" class="standard">
+
+<article>
+    <header>
+        <div class="hero-container">
+    <div class="hero hero--simple">
+        <div class="hero__wrapper wrapper">
+            <div class="hero__content">
+                <h1 class="hero__heading">Indulgent spaces</h1>
+            </div>
+        </div>
+    </div> <!-- #hero -->
+</div> <!-- #hero-container -->
+    </header>  
+   
+<section class="section"><!-- START SECTION -->
+    <h2 class="section__heading visuallyhidden">Article</h2>
+    <div class="wrapper clearfix"><!-- START SECTION WRAPPER -->
+        <div class="grid-push grid-push--two"><!-- PINCH IN THE GRID-->
+            
+            <div class="rich-content rich-content-section full-wrap"><!-- START AN ARTICLE -->
+<p class="emphasis">Situated at the heart of Goldsmiths, between the Richard Hoggart Building and the Professor Stuart Hall Building, the College Green provides an oasis of green and tranquility for the campus. </p>
+
+<figure class="media-block media-block--overlapping-caption left">
+<div class="media-block__media">
+    <img alt="" src='/media/images-by-section/about-us/contact/conference-services/Richard-Hoggart-Building_-autumn_8608.jpg' />
+</div>
+
+</figure>        
+ 
+         
+<h3><strong>Overview</strong></h3>
+<ul>
+<li>Large green space in the heart of the campus</li>
+<li>Accessible from the RHB, PSH and Whitehead Building</li>
+</ul>
+<p><strong>Perfect for: </strong>picnics, BBQ's, marquee events, sports days, drinks receptions, filming</p>
+<p><strong>Take a look at our <a title="College Green" href="https://www.google.co.uk/maps/@51.4731951,-0.036705,3a,75y,65.51h,93.02t/data=!3m6!1e1!3m4!1sPRYRtkS5GNDrjW0sU_lJnQ!2e0!7i13312!8i6656">College Green</a></strong></p>     
+<!-- navigation object : Pull module lists into a general page -->
+
+<!-- navigation object : Pull slice/block elements into a page -->
+
+
+            </div><!-- END ARTICLE -->
+        </div><!-- END PINCH-->
+    </div><!-- END SECTION WRAPPER -->
+</section><!-- END SECTION  -->                  
+
+<!-- Pull slice/final elements into a page -->
+  
+  
+<!-- pull teasers in -->
+
+</article></div>
+<!-- navigation object : Tagging a department site -->
+
+<!-- added aside element -->
+<!-- <aside role="complementary">
+
+  <h2 class="visuallyhidden">What's happening at Goldsmiths</h2>
+  <section class="section-container section-container--light">
+    <div class="wrapper clearfix">
+      <div class="content-split-layout">
+        <div class="group-1">
+          <h2 class="section__heading">News</h2> -->
+          <!-- navigation object : Pull in latest news feed -->
+          <!-- t4 type="navigation" id="763"/ -->
+<!--        </div>
+
+        <div class="group-1">
+          <h2 class="section__heading">Events</h2> -->
+          <!-- navigation object : Pull in latest events feed -->
+          <!-- t4 type="navigation" id="543"/ -->
+<!--        </div>
+      </div>
+    </div>
+  </section>
+
+</aside> -->
+
+
+<!-- navigation object : Pull Twitter feed into footer 
+-->
+
+    <!-- for twitter intent pop ups --><script type="text/javascript" async src="//platform.twitter.com/widgets.js"></script>
+<script type="text/javascript">
+function fbs_click(width, height) {
+    var leftPosition, topPosition;
+    //Allow for borders.
+    leftPosition = (window.screen.width / 2) - ((width / 2) + 10);
+    //Allow for title and status bars.
+    topPosition = (window.screen.height / 2) - ((height / 2) + 50);
+    var windowFeatures = "status=no,height=" + height + ",width=" + width + ",resizable=yes,left=" + leftPosition + ",top=" + topPosition + ",screenX=" + leftPosition + ",screenY=" + topPosition + ",toolbar=no,menubar=no,scrollbars=no,location=no,directories=no";
+    u=location.href;
+    t=document.title;
+    window.open('https://www.facebook.com/sharer.php?u='+encodeURIComponent(u)+'&t='+encodeURIComponent(t),'sharer', windowFeatures);
+    return false;
+}
+</script>
+</div>
+</div>
+</main>
+</div>
+  <!-- navigation object : Page layout include: footer -->
+    	<footer class="footer-container" role="contentinfo">
+	    <div class="wrapper">
+    <ul class="site-map site-map--footer">
+                <li><a href="/about/">About us</a></li>
+                <li><a href="/accessibility/">Accessibility statement</a></li>
+                <li><a href="/contact/">Contact us</a></li>
+                <li><a href="/cookies-statement/">Cookie use</a></li>
+                <li><a href="/find-us/">Find us</a></li>
+                <li><a href="/disclaimer/">Copyright and disclaimer</a></li>
+                <li><a href="/working/">Jobs</a></li>
+                <li><a href="/governance/public-information/statements-reports/modern-slavery-statement/">Modern slavery statement</a></li>
+    </ul>
+
+
+
+
+<style> 
+  
+.header__charms li a {
+    color: #37424a;
+    margin: 1rem;
+    font-weight:700;
+    margin-top:.8rem;
+}
+
+.header__charms li a:hover {
+    color: #376ebe;
+    background: white;
+}
+
+ul.top-upper-nav {
+    list-style: none;
+    margin-top: 0;
+}
+
+.header__charm.header__charm--text {
+    height: 50px;
+    background: #eee;
+    float: right;
+    width: 260px;
+}
+
+.header-container {
+    margin: 0 50px;
+    margin-right: 0;
+}
+
+
+ul.header__charms {
+    padding-right: 45px;
+}
+
+.header__charms > li {
+    height: 55px;
+    line-height: 55px;
+    padding: 0;
+    float: left;
+}
+
+.mobile-header-menu {
+  display:none;
+}
+
+.header__charm.header__charm--text {
+    height: 50px;
+    float: right;
+    width: 400px;
+    background:none;
+}
+
+.header__charm--text:after {
+    display: inline-block;
+    content: '';
+    width: 380px;
+    height: 105px;
+    position: absolute;
+    left: 25%;
+    top: -34%;
+    background-image: url(https://www.gold.ac.uk/static/images/new-identity/Nav/shape-nav-bar-16px.svg);
+    background-size: 100% 100%;
+}
+
+.header__charm--text:hover::after {
+    background-image: url(https://www.gold.ac.uk/static/images/new-identity/Nav/shape-nav-bar-16px-hovered.svg);
+    display: inline-block;
+    content: '';
+    width: 380px;
+    height: 105px;
+    position: absolute;
+    left: 25%;
+    top: -34%;
+    background-size: 100% 100%;
+}
+
+.staff-students-open .header__charm--text:after {
+    background-image: url(https://www.gold.ac.uk/static/images/new-identity/Nav/shape-nav-bar-16px-hovered.svg);
+    display: inline-block;
+    content: '';
+    width: 380px;
+    height: 105px;
+    position: absolute;
+    left: 25%;
+    top: -34%;
+    background-size: 100% 100%;
+}
+
+.staff-students-open .header__charm--text, .menu-open .charm-menu, .menu-open .header__charms li:last-child {
+  background:none;
+}
+
+.search-open .search-parent {
+    background: #333;
+}
+
+.desktop-header-menu li:hover {
+    background: #333;
+}
+
+.desktop-header-menu li:hover a {
+    color: #fff;
+}
+
+.top-upper-nav.mobile {
+  display:none;
+}
+
+
+.charm-search:after {
+    background-image: url(https://www.gold.ac.uk/static/images/new-identity/Nav/search-mag-grey.svg);
+}
+
+  .chevron {
+    background-image: url(/assets/img/svg/sprite/icon-chevron-down-333.svg);
+    background-repeat: no-repeat;
+    background-size: contain;
+    display: inline-block;
+    width: 20px; /* Adjust the width and height as needed */
+    height: 20px;
+    vertical-align: middle;
+    margin-left: 5px; /* Adjust the margin to position the chevron */
+  }
+
+
+.text-menu.more::after {
+    content: "";
+    display: inline-block;
+    width: 15px;
+    height: 9px;
+    background-image: url(/assets/img/svg/sprite/icon-chevron-down-333.svg);
+    background-repeat: no-repeat;
+    background-size: contain;
+    margin-left: 5px;
+}
+
+.menu-open .more-menu {
+  background-color: #333; /* Set the background color to #333 */
+}
+
+
+.menu-open .more-menu a {
+    color: #FFF;
+}
+
+
+.menu-open .more-menu .text-menu.more::after  {
+    background-image: url(/assets/img/svg/sprite/icon-chevron-down-FFF.svg);
+}
+
+  .mobile-top-nav {
+    display: none;
+  }
+
+  .header__logo {
+      margin-top: 0;
+  }
+
+
+@media (min-width: 840px) {
+  
+
+
+  .header-container {
+      padding: 0 0 0 50px;
+  }  
+  
+  .charm-search:after {
+      top: 14%;
+  }
+
+  .header__charms li a:hover, .header__charms li:last-child:hover {
+      background: #333;
+  }
+
+.charm-search:hover::after {
+    background-image: url(https://www.gold.ac.uk/static/images/new-identity/Nav/search_mag_hovered.svg);
+}
+
+.search-open .charm-search:after {
+    background-image: url(https://www.gold.ac.uk/static/images/new-identity/Nav/search_mag_hovered.svg);
+}
+
+li:hover .text-menu.more::after {
+  background-image: url(/assets/img/svg/sprite/icon-chevron-down-FFF.svg);
+}
+
+}
+
+@media (max-width: 840px) {
+  
+  .header-container {
+		background:#f6f7f7 !important;
+  }  
+
+  .desktop-header-menu {
+    display:none;
+  }
+
+  .mobile-header-menu {
+    display:block;
+  }
+
+  .top-upper-nav.desktop {
+    display: none;
+  }
+
+.top-upper-nav.mobile {
+    display: block;
+    margin-top: 1rem;
+    margin-bottom: 0;
+    height:50px;
+}
+
+  .header-container {
+      margin-left: 1em !important;
+  }
+
+  .header__charms {
+    margin: 0;
+    float:unset;
+    margin-left:-108px;
+  }
+
+  .header__charms li a {
+    margin: 0;
+  }
+
+  .header__charms > li {
+    margin-left: 7px;
+  }
+
+  .header__charms > li:first-of-type {
+    margin-left: 0;
+  }
+
+  .top-upper-nav {
+    height:75px;
+  }
+
+.header-container .site-logo-link {
+    align-self: flex-start;
+    margin-top: 30px;
+}
+
+.top-upper-nav.mobile .header__charm--text:after {
+    left: 25px;
+    width: 30px;
+    background-image: url(https://www.gold.ac.uk/static/images/new-identity/Nav/Hat_Grey.svg);
+}
+
+.top-upper-nav.mobile .header__charm.header__charm--text {
+    height: 50px;
+    width: 50px;
+    background: none;
+    float: right;
+}
+
+.top-upper-nav.mobile .header__charm.charm-search {
+    height: 50px;
+    width: 50px;
+}
+
+.top-upper-nav.mobile li {
+    display: flex;
+    flex-direction: row-reverse;
+    padding-right: 15px;
+    height: 100%;
+    place-items: center;
+}
+
+
+.charm-search:after {
+    background-image: url(https://www.gold.ac.uk/static/images/new-identity/Nav/Mag_icon.svg);
+}
+
+.search-open .charm-search:after {
+    background-image: url(https://www.gold.ac.uk/static/images/new-identity/Nav/Mag_icon_hovered.svg);
+}
+
+.staff-students-open .top-upper-nav.mobile .header__charm--text:after {
+    background-image: url(https://www.gold.ac.uk/static/images/new-identity/Nav/Hat_White.svg);
+}
+
+.staff-students-open .top-upper-nav.mobile .header__charm--text {
+    background:#333;
+}
+
+.menu-open .text-menu.more {
+    background: #333;
+    color: white;
+    padding: 10px 10px 20px;
+}
+
+.header__charms li a:hover{
+    color:#333;
+}
+
+.header__charms li:last-child {
+    margin-right: -48px !important;
+}
+
+.header__charms li a:hover, .header__charms li:last-child:hover {
+  background: none;
+}
+
+.mobile-top-nav {
+display: block;
+}
+
+.mobile-top-nav .header__charms.mobile-header-menu {
+    display: flex;
+    margin-left: 0;
+    padding-right: 0;
+    justify-content: space-evenly;
+}
+
+}
+
+@media (max-width: 670px) {
+  .header__charms li a {
+    font-size: 0.9rem;
+  }
+
+}
+  
+  
+.header-container {
+    margin: 0;
+    display: -webkit-flex;
+    display: -ms-flexbox;
+    display: flex;
+    -webkit-align-items: center;
+    -ms-flex-align: center;
+    align-items: center;
+    -webkit-justify-content: space-between;
+    -ms-flex-pack: justify;
+    justify-content: space-between;
+}
+  
+  
+  .pusher a.button.donateBtn {
+    margin-left: 100px;
+    margin-top: 3rem;
+    color: black;
+    width: 200px;
+    padding: 1rem 0;
+    text-align: center;
+    border: 1px solid black;
+    border-bottom: 5px solid black;
+    background:#ffcd6d;
+}
+
+@media screen and (max-width:1155px) {
+    .pusher a.button.donateBtn {
+    margin-left: 2.5em;
+    }
+}
+
+
+</style>
+
+
+<a class="admin-login" href="https://cms.gold.ac.uk/terminalfour/page/section#edit/49116/contents">Admin login</a>
+    <!-- navigation object : Page layout include: footer social -->
+                <ul class="social-hubs social-hubs--footer">
+                <li><a href="https://twitter.com/goldsmithsuol">Twitter</a></li>
+                <li><a href="https://www.linkedin.com/edu/school?id=12593">Linkedin</a></li>
+	        <li><a href="https://www.tiktok.com/@goldsmithsuol/">TikTok</a> </li>
+                <li><a href="https://instagram.com/goldsmithsuol/">Instagram</a></li>
+                <li><a href="https://www.youtube.com/user/GoldsmithsLondon">YouTube</a></li>
+            </ul>
+            <div class="footer__meta full-width">
+                <small class="footer__copyright">© <script>document.write(new Date().getFullYear())</script> Goldsmiths, University of London</small>
+                <a class="footer__back-top" href="#top">Back to top</a>
+            </div>
+	    </div>
+	</footer>
+	<!-- Require JS Development
+	<script data-main="/framework/src/js/main" src="/framework/src/js/libs/require.js"></script> -->
+	<!-- Require JS Production -->
+	<script src="/_assets/js/all.48bd07a733b2fc732c347858f073ddac.js"></script>
+<script type="text/javascript" src="/_assets/js/search.d11c5f21dcc8dcf4ca9e728b3d43e797.js"></script>
+<script type="text/javascript">
+	// Scroll To Top
+	$('.footer__back-top').on('click', () => {
+		$('html,body').animate({
+			scrollTop: 0
+		},500);
+	});
+</script>
+<div class="preload">
+        <img src="/_assets/img/svg/sprite/charm-menu-active.svg" alt="" />
+        <img src="/_assets/img/svg/sprite/charm-menu-active-mobile.svg" alt="" />
+        <img src="/_assets/img/svg/sprite/charm-menu-search-active.svg" alt="" />
+        <img src="/_assets/img/svg/sprite/charm-menu-search-active-mobile.svg" alt="" />
+        <img src="/_assets/img/svg/sprite/charm-menu-staff-students-active.svg" alt="" />
+        <img src="/_assets/img/svg/sprite/charm-menu-staff-students-active-mobile.svg" alt="" />
+</div>
+    <!-- Only show the fallback hover anchors when no Javascript-->
+    <noscript>
+        <style media="screen">
+            .charm-menu--no-js,
+            .charm-students--no-js {
+                display: block;
+            }
+            .header__charms .charm-menu,
+            .header__charms .header__charm--text {
+                visibility: hidden;
+            }
+        </style>
+    </noscript>
+
+
+    <!-- text/code content -->
+    
+    
+
+    <script>
+    jQuery(document).ready(function(){
+
+    	jQuery('#wtph-feedback__form').on('submit', function(ev){
+    		ev.preventDefault();
+    		// submit the form
+    		jQuery.post(this.action, $(this).serialize())
+    			.done(function(response){
+    				// replace the feedback form section with the response
+    				var $feedbackResponse = jQuery(response).find('#wtph-feedback');
+    				if ($feedbackResponse.length) {
+    					jQuery('#wtph-feedback').replaceWith($feedbackResponse);
+    				}
+    			})
+    			.fail(function(){
+    				jQuery('#feedbacksubmit').replaceWith('<p>There was a problem sending your feedback, please try again later.</p>');
+    			});
+    	});
+
+    });
+    </script>
+  <script>
+if ((document.querySelector('.vimeoVideo')) || (document.querySelector('.vimeoPlaylist')) || (document.querySelector('.youtubeVideo')) || (document.querySelector('.bilibiliVideo')) || (document.querySelector('.youtube-stream'))) {
+    dataLayer.push({
+        'event': 'video_found'
+    });
+}
+if (document.querySelector('.soundcloud')) {
+    dataLayer.push({
+        'event': 'soundcloud_found'
+    });
+}
+  if (document.querySelector('.issuu')) {
+    dataLayer.push({
+        'event': 'issuu_found'
+    });
+}
+if (document.querySelector('.airtable')) {
+    dataLayer.push({
+        'event': 'airtable_found'
+    });
+}
+</script>
+</body>
+</html>

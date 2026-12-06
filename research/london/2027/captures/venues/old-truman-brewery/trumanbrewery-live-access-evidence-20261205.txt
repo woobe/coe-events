@@ -1,0 +1,53 @@
+Old Truman Brewery — live access evidence from this host
+Captured/probed: 2026-12-05 (UTC), worker jnr-data, London Run A batch 10 (task t_a51280c0)
+Domain: www.trumanbrewery.com
+
+== Discovery-lane precedent (candidates.json dispositions) ==
+The London discovery sweep recorded for this domain: "TLS handshake failure (exit 35):
+prestigevenuesandevents.sodexo.com (The Crystal) and www.trumanbrewery.com. Substitute
+captures were used in each case (..., venuesearch-truman.html)."
+(substitute capture: captures/discovery/venuesearch-truman.html — Venue Search London listing)
+
+== Deep-dive retries, 2026-12-05 ==
+HTTPS (root and image files) fails with a TLS handshake failure (curl exit 35) under every
+variant tried: default, --tlsv1.2, --tlsv1.3, --ciphers DEFAULT@SECLEVEL=1, --http1.1.
+HTTP (port 80) returns a 302 whose headers identify a LOCAL ISP content filter (BT)
+blocking the domain under the category "BT-alcohol_and_tobacco"; the redirect target
+blockpage.bt.com did not resolve from this host (curl exit 6 on the follow).
+Byte-exact probe output is appended below (raw section, unedited).
+
+== Interpretation (evidence-bound) ==
+The operator's site is UP: the 302 comes from the site's own openresty edge, and the Way
+back Machine holds 200-status snapshots of it as recently as 2026-10-12 (for assets).
+This host's network path to it is blocked by the local ISP filter. The block is a
+network-path fact about THIS host, not a statement about the venue. Operator-page content
+for this record is therefore taken from Wayback Machine snapshots of the operator's own
+pages (each capture file records its snapshot timestamp), with the live-domain block
+recorded here. No live trumanbrewery.com response (200 or 404) was obtainable from this
+host on 2026-12-05; nothing was recorded from assumption.
+
+== Raw probe output (appended byte-exact, 2026-12-05 20:07 UTC) ==
+# Raw probe output — 2026-12-05 20:07:00 UTC — host network path to www.trumanbrewery.com
+
+$ curl -sS -I -A UA --max-time 20 http://www.trumanbrewery.com/
+HTTP/1.1 302 Moved Temporarily
+Server: openresty
+Date: Sat, 05 Dec 2026 20:07:00 GMT
+Content-Type: application/octet-stream
+Connection: keep-alive
+x-filter-categories: BT-alcohol_and_tobacco
+x-filter-rulename: btc-user-categories
+x-filter-match: trumanbrewery.com
+x-blocked-by-rulename: btc-user-categories
+location: http://blockpage.bt.com/pcstaticpage/blocked.html?list=BT-Light&policy=Z2xvYmFsLWxpZ2h0LTAxOTRjNDBjLTNkNjMtNGU3Ny04YWIzLTQ3NjE5ZWMwNWY2Ng==;&view=MDE5NGM0MGMtM2Q2My00ZTc3LThhYjMtNDc2MTllYzA1ZjY2;&originalUrl=aHR0cDovL3d3dy50cnVtYW5icmV3ZXJ5LmNvbS8=
+X-Debug-Username: 0194c40c-3d63-4e77-8ab3-47619ec05f66
+
+curl exit: 0
+
+$ curl -sS -I -A UA --max-time 20 https://www.trumanbrewery.com/
+curl: (35) OpenSSL/3.0.13: error:0A000410:SSL routines::sslv3 alert handshake failure
+curl exit: 35
+
+$ curl -sS -o /dev/null -A UA --max-time 20 https://www.trumanbrewery.com/images/rooms/5661.jpg
+curl: (35) OpenSSL/3.0.13: error:0A000410:SSL routines::sslv3 alert handshake failure
+curl exit: 35
