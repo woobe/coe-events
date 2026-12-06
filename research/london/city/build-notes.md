@@ -293,3 +293,108 @@ explained, none is a defect:
 - The five mandatory calendar sources are recorded honestly as `not_checked` with
   no date rather than an invented one (the converter's conversion report carries
   this disposition).
+
+## School-holiday scope fix (task t_09d80e39, 2026-12-06)
+
+Joe checked the live London page: the calendar showed the bank holidays but no
+school breaks. The England school-holiday data already existed in the pinned
+registry edition under `GB-ENG:camden` (5 `school_holiday` rows, 2026-10 →
+2027-06), but `GB-ENG:camden` does not match the `GB:eng-wls` host, so the host
+school lane rendered empty. This card was a wiring/scoping fix only: no date was
+researched, scraped, added or edited.
+
+**The fix — data scoping, not renderer wiring.** The seven existing
+`GB-ENG:camden` rows (5 `school_holiday` + 2 `school_holiday_coverage`) were
+re-scoped to the host school subtree `GB:eng-wls:camden`, which the host lane
+matches by its existing `item.startswith(host_jurisdiction + ":")` rule (the
+same rule the Toronto board-host subtree uses). Row shape, evidence, sources and
+`accessed_on` dates are byte-identical; only the `jurisdiction_id` moved. The
+edition carries no `GB:eng-wls:camden` id, so the scope is backed by the
+supplement — the same backing rule `city_store.py` applies to registry ids.
+`GB-ENG:camden` stays in the 32-id base list and now carries zero rows in this
+store. The declared `school_calendar` gap was narrowed (not removed): the page
+now states that Camden's registry rows are drawn, and that the venue's own
+borough/academy authority, Camden's summer-holiday start and autumn-term 2027
+start, other London boroughs, and any England-wide calendar remain unresolved.
+The `GB:eng-wls` `no_applicable_days` finding note is untouched — it is
+scope-qualified to the national scope and remains true.
+
+**Shared-code changes (FLAGGED — strictly additive, live tree only).** Two new
+table keys were added so the re-scoped scope is named and gated:
+
+- `scripts/school_completeness.py` `SHAPE_BY_SCOPE["GB:eng-wls:camden"] =
+  "north4"` — required by `test_scope_shape_map_covers_every_live_store_scope`
+  (every live store's school scopes must have a shape); the same authority
+  prints the same break shapes as `GB-ENG:camden`, so the same shape gates it.
+- `scripts/city_calendar.py` `SPANS_AUTHORITIES["GB:eng-wls:camden"] =
+  "Camden Council"` — the host scope sentence and school bars name the
+  authority that publishes the break instead of a raw scope id.
+
+Both keys fire only on the jurisdiction id `GB:eng-wls:camden`, which exists in
+no other city's store; the flag-day proof below confirms 0/40 other published
+cities moved. Edits were made in the LIVE skill tree
+(`~/.hermes/skills/plan-event`); the repo tree (`~/repo_dev/hermes-skills/plan-event`)
+needs the same two entries synced at landing.
+
+**London-local files changed.** `city.json` (7 rows re-scoped, gap narrowed,
+registry bookkeeping: 33 jurisdiction ids, base 330 holiday / 85 coverage rows,
+host 14 holiday / 4 coverage rows), `holiday-supplement.json` (national layer
+verbatim + re-scoped Camden rows + new note), `prune_holidays.py` (HOST_IDS +
+`_expected_host_rows` model; `--check` asserts base ids against the edition and
+host-row content against the sidecar). Build mode is a proven fixed point:
+re-running it on the fixed store reproduces `city.json` and the sidecar
+byte-identically.
+
+**Gate results (2026-12-06).**
+
+- `city_store.py --check … --registry …` — **OK** (schema `city-store/1`, 30
+  venues).
+- `prune_holidays.py --check` — **all 10 checks OK** (the `host_rows` check now
+  also compares sidecar content against the expected edition-derived rows).
+- `holiday_gloss_lint.py` — **PASS** (0 non-Latin labels).
+- `school_completeness.py --store … --city london-gb` — **FAIL, narrowed to one
+  named gap**: owned scope `GB:eng-wls:camden` (north4) 4 expected / 3 present
+  (autumn half-term, Christmas break, February half-term + Easter all present) /
+  1 `silent_gap` = `summer`: "no multi-day school_holiday row overlaps the break
+  window and no coverage row declares it absent …; coverage intersecting this
+  window ends 2027-07-22". The pinned edition attests nothing after 2027-07-22
+  and carries no summer-break row; inventing one or asserting a false
+  `printed_none` is forbidden, so the gap stays open by design. Comparison
+  diagnostics remain the edition-wide `GB-NIR/summer` and `US-NY:nycps/summer`
+  (the old `GB-ENG:camden/summer` comparison gap moved to the owned lane).
+- Wave gates: deterministic double render **byte-identical**; html5lib parse
+  reports the **same 49 pre-existing `expected-named-entity` artifacts inside
+  the inline-JS table row (line 535) as the pre-fix published page — zero new
+  errors**, all tags balanced (`td` 562/562, `tr` 97/97, `table` 3/3, `div`
+  59/59, `span` 1891/1891); label gate G1–G6 **all GREEN** (spans=30, views=22,
+  labels expected=38 painted=38 red=0 @1440/390); `tab_label_lint` **OK**
+  (UK | US | Canada | Germany | Ireland); **flag-day proof: 0/40** non-London
+  published cities moved (all still render their pinned digests), London changed
+  as expected.
+- Narrowed test suite (`test_school_completeness.py`,
+  `test_city_calendar_spans.py`, `test_city_store.py`, `test_city_page.py`):
+  **337 passed, 2 failed — both failures pre-existing and unrelated** (verified
+  by re-running them against the unmodified repo tree): the live tree's
+  `fr3` shape (Paris, added after the repo sync) has no summer break, and
+  `TAB_LABELS_BY_HOST` lacks `paris-fr`. Follow-up cards may be wanted for
+  those two; neither is touched by this card.
+
+**What displays now.** The host UK tab draws **four school-break bars** —
+Christmas break (21 Dec 2026 – 1 Jan 2027), Half-term (15–19 Feb 2027),
+Easter/spring holiday (26 Mar – 9 Apr 2027), Half-term (31 May – 4 Jun 2027) —
+each named "Camden Council" with the Camden Council term-dates source. The
+fifth registry row (Autumn half-term, 26–30 Oct 2026) is recorded in the store
+and counted in the scope sentence ("Schools: 5 recorded rows from Camden
+Council") but falls **before the calendar's fixed 2027 year** (`FIRST/LAST =
+2027-01-01..2027-12-31`), so the existing renderer window does not draw it;
+widening the window would be a page-wide renderer change affecting every city
+and is out of this card's scope.
+
+**Digests (for the manager's repin/publish — NOT done here).**
+
+- store `city.json`: `b0c3921659e88ded22d232c3bf8bdca9db2e1ba8b913dd2b29471d817868b276`
+- sidecar `holiday-supplement.json`: `a9873cee25272beebf7ce0266c7375f844a60b2a87dff140273e13defd4a0f18`
+- page `summary/london-summary.html`: `5c9c17c47ac1fe59252503127aeddd78e4d7a9272db8b4d2403c8ea89dae3a32`
+
+**Tooling note.** `html5lib 1.1` was installed into `~/repo_dev/hermes-skills/.venv`
+(additive; the venv lacked it) to run the markup-validity check.

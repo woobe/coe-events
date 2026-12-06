@@ -603,7 +603,7 @@
       "evidence": {
         "observed_facts": "Checked the full 2026 to 2027 term and holiday listing; the multi-day closures in the span are the autumn half-term and the Christmas break, recorded as holiday rows. The live page answered a Cloudflare challenge on 2026-11-29 and the newest Internet Archive snapshot remains 22 August 2026."
       },
-      "jurisdiction_id": "GB-ENG:camden",
+      "jurisdiction_id": "GB:eng-wls:camden",
       "kind": "school_holiday_coverage",
       "needs_human_verify": false,
       "source_edition": "Term and holiday dates 2026 to 2027",
@@ -1224,7 +1224,7 @@
       "evidence": {
         "observed_facts": "Checked the 2026 to 2027 listing from 'Spring term 2027 Monday 4 January to Thursday 25 March 2027' through 'Summer term 2027 Monday 12 April to Thursday 22 July 2027'; the multi-day closures in the span are the February half-term, the Easter/spring holiday and the May-June half-term, recorded as holiday rows. Single days (May Day bank holiday 3 May 2027) do not qualify as breaks. The page publishes no 2027 to 2028 section; rechecked on 2026-11-29 the live page is behind a Cloudflare challenge and the 22 August 2026 snapshot still ends at the 2026 to 2027 edition, so nothing after 22 July 2027 is attested."
       },
-      "jurisdiction_id": "GB-ENG:camden",
+      "jurisdiction_id": "GB:eng-wls:camden",
       "kind": "school_holiday_coverage",
       "needs_human_verify": false,
       "source_edition": "Term and holiday dates 2026 to 2027",
@@ -2063,7 +2063,7 @@
   "declared_gaps": [
     {
       "kind": "school_calendar",
-      "text": "London’s borough/academy school authority is explicitly unresolved. city_input.json’s holiday_and_school_context_note records: \"London school-holiday research was explicitly evidence-only (accessed 2026-12-05; registry_writes: none); it did not install or modify registry layers. GOV.UK states families should consult their local council for term, half-term and holiday dates and publishes no England-wide 2027 school calendar on the captured page. The host authority remains unknown until a venue is selected: the relevant London local authority, or an academy/free-school operator, must be established for that venue. Camden is included only as a worked borough example, not as representative of London: an archived Camden Council 2026–27 page prints Christmas break 21 Dec 2026–1 Jan 2027, February half-term 15–19 Feb, Easter/spring holiday 26 Mar–9 Apr, and May half-term 31 May–4 Jun 2027. The live Camden page returned HTTP 403 at access; the records require human verification. Camden summer-holiday start and autumn-term 2027 start remain unknown; no closure is inferred from the printed 22 July term end. Academy/free-school dates, the host borough/authority, and an England-wide school calendar remain unresolved. These findings are not installed registry layers and no borough or date is chosen.\" The store carries the registry’s GB:eng-wls national scope (the England & Wales bank-holiday layer that covers London); no borough scope is chosen as London’s authority, no borough dates are inferred, and Camden appears only as a worked borough example.",
+      "text": "London's school layer now draws the England school-holiday data the pinned registry edition already carries for a London borough: the Camden Council rows (5 school_holiday + 2 school_holiday_coverage, edition 'Term and holiday dates 2026 to 2027', rows' own accessed_on 2026-11-19/20, Internet Archive snapshot 2026-08-22 of https://www.camden.gov.uk/term-dates; the live page returned HTTP 403 at access) re-scoped to the host school subtree GB:eng-wls:camden so the host lane matches them. No date was researched, added or edited - only the jurisdiction id of the existing registry rows changed. Camden is one London borough; its dates are not representative of every London borough, and academy/free-school dates are not recorded. Still unresolved: the borough/academy authority of the selected venue (pending venue selection), Camden's summer-holiday start and autumn-term 2027 start (the edition attests nothing after 2027-07-22, so no summer-break row exists and none was drawn), and any England-wide school calendar (England & Wales publishes none - the GB:eng-wls scope keeps its evidenced no_applicable_days finding).",
       "verified_at": "2026-12-06"
     },
     {
@@ -4003,8 +4003,8 @@
     }
   },
   "holiday_registry": {
-    "base_coverage_rows": 87,
-    "base_holiday_rows": 335,
+    "base_coverage_rows": 85,
+    "base_holiday_rows": 330,
     "base_jurisdiction_ids": [
       "CA",
       "CA-BC",
@@ -4074,19 +4074,21 @@
       "US-NY:nyc",
       "US-NY:nycps",
       "US-WA",
-      "US-WA:sps"
+      "US-WA:sps",
+      "GB:eng-wls:camden"
     ],
     "path": "references/editions/school_holidays-eee7c8a6.json",
     "sha256": "eee7c8a67f906002140b00a84878d7c5f31d9257727e3d9283b9105c17239753",
     "supplement": {
-      "coverage_rows": 2,
-      "holiday_rows": 9,
+      "coverage_rows": 4,
+      "holiday_rows": 14,
       "jurisdiction_ids": [
-        "GB:eng-wls"
+        "GB:eng-wls",
+        "GB:eng-wls:camden"
       ],
-      "note": "England & Wales national bank-holiday layer copied from the pinned registry edition, plus one evidenced no_applicable_days school-layer coverage finding for the host scope GB:eng-wls.",
+      "note": "England & Wales national bank-holiday layer copied from the pinned registry edition (9 rows, its coverage row and the evidenced no_applicable_days school finding), plus the edition's GB-ENG:camden school rows re-scoped to the host school subtree GB:eng-wls:camden (5 school rows + 2 school coverage rows, row shape and provenance unchanged).",
       "path": "holiday-supplement.json",
-      "sha256": "61b4b72233e71307ec6125e30a533d776d543b9372784faed8eff0fb0d9949f9"
+      "sha256": "a9873cee25272beebf7ce0266c7375f844a60b2a87dff140273e13defd4a0f18"
     }
   },
   "holidays": [
@@ -4151,7 +4153,7 @@
         "observed_facts": "The council page lists 'Half-term: Monday 26 October to Friday 30 October 2026' under 'Autumn term 2026'. The live page answered a bot challenge, so the archived copy of the same page was read."
       },
       "holiday_name": "Autumn half-term",
-      "jurisdiction_id": "GB-ENG:camden",
+      "jurisdiction_id": "GB:eng-wls:camden",
       "kind": "school_holiday",
       "needs_human_verify": false,
       "source_edition": "Term and holiday dates 2026 to 2027",
@@ -4428,7 +4430,7 @@
         "observed_facts": "The council page lists 'Christmas break: Monday 21 December 2026 to Friday 1 January 2027'. The live page answered a bot challenge, so the archived copy of the same page was read."
       },
       "holiday_name": "Christmas break",
-      "jurisdiction_id": "GB-ENG:camden",
+      "jurisdiction_id": "GB:eng-wls:camden",
       "kind": "school_holiday",
       "needs_human_verify": false,
       "source_edition": "Term and holiday dates 2026 to 2027",
@@ -5277,7 +5279,7 @@
         "observed_facts": "The council page gives 'Spring term 2027 Monday 4 January to Thursday 25 March 2027' and 'Half-term: Monday 15 February to Friday 19 February 2027'. The live page answered a bot challenge, so the Internet Archive snapshot of 22 August 2026 was read."
       },
       "holiday_name": "Half-term",
-      "jurisdiction_id": "GB-ENG:camden",
+      "jurisdiction_id": "GB:eng-wls:camden",
       "kind": "school_holiday",
       "needs_human_verify": false,
       "source_edition": "Term and holiday dates 2026 to 2027",
@@ -5942,7 +5944,7 @@
         "observed_facts": "The council page lists 'Easter/spring holiday: Friday 26 March to Friday 9 April 2027 (Easter weekend 26 to 29 March)' and reopens with 'Summer term 2027 Monday 12 April to Thursday 22 July 2027'. The live page answered a bot challenge, so the Internet Archive snapshot of 22 August 2026 was read."
       },
       "holiday_name": "Easter/spring holiday",
-      "jurisdiction_id": "GB-ENG:camden",
+      "jurisdiction_id": "GB:eng-wls:camden",
       "kind": "school_holiday",
       "needs_human_verify": false,
       "source_edition": "Term and holiday dates 2026 to 2027",
@@ -6803,7 +6805,7 @@
         "observed_facts": "The council page gives 'Summer term 2027 Monday 12 April to Thursday 22 July 2027' with 'Half-term: Monday 31 May to Friday 4 June 2027 (Spring Bank Holiday on 31 May)'. The live page answered a bot challenge, so the Internet Archive snapshot of 22 August 2026 was read."
       },
       "holiday_name": "Half-term",
-      "jurisdiction_id": "GB-ENG:camden",
+      "jurisdiction_id": "GB:eng-wls:camden",
       "kind": "school_holiday",
       "needs_human_verify": false,
       "source_edition": "Term and holiday dates 2026 to 2027",
