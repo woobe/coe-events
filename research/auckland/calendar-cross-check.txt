@@ -1,0 +1,190 @@
+Calendar cross-check report (fact #212 — mandatory publish gate)
+Generated: 2026-12-08 07:44 UTC
+Target page: summary/auckland-summary.html
+Target sha256: d439df35b649f36c1833ca5a5c390889e8a57630bd4f074bcb10c5e5de4b33e1
+Target year: 2027 | tabs: new-zealand(180 rows), us(17 rows), uk(19 rows), canada(12 rows), germany(21 rows), ireland(16 rows)
+
+Reference pages:
+  - kyoto (jp) summary/kyoto-summary.html | sha256 b4c90a9afbfeba4b7da59a6b15d96bcf9ce957d2987b2681eed21f1af73f4a7c | year 2027 | tabs: japan, us, uk, canada, germany, ireland
+  - athens (gr) summary/athens-summary.html | sha256 bdecf83812071124ad7a14eeb769308cb4191c4c991a4b4b4a2cef1447928982 | year 2027 | tabs: greece, us, uk, canada, germany, ireland
+  - oslo (no) summary/oslo-summary.html | sha256 c5a93e5fbc9692c5197df31e1ec7b0af3fa4df999831e75f0cb6b41a625e27c8 | year 2027 | tabs: norway, us, uk, canada, germany, ireland
+  - prague (cz) summary/prague-summary.html | sha256 5dd89bcdbcea433f2fe7441d71686235da42c9d8e80247c17d3a6e78432a34dc | year 2027 | tabs: czechia, us, uk, canada, germany, ireland
+  - singapore (sg) summary/singapore-summary.html | sha256 32d80656068894a8a91b9979da7233251368889e213ecc8fca8e80a0637891e7 | year 2027 | tabs: singapore, us, uk, canada, germany, ireland
+
+Reference agreement (comparison tabs):
+  - canada: REFERENCE DISAGREEMENT — athens, oslo, prague, singapore agree on 12 rows; outlier kyoto carries 12 rows (citation-only divergence)
+      kyoto vs baseline — citation-only divergence:
+        same break 'Summer Break' 2027-07-01..2027-09-05 [Vancouver School Board] cites source 'Vancouver District School Calendar 2026-2027 (compact, final)'; baseline cites 'VSB 2026-2027 and 2027-2028 Calendars (compact)'
+  - germany: REFERENCE DISAGREEMENT — athens, oslo, prague, singapore agree on 21 rows; outlier kyoto carries 28 rows (row-level disagreement)
+      kyoto vs baseline — row-level disagreement:
+        28 row(s) not in the baseline, e.g. public 2027-01-01..2027-01-01 'Neujahr' [Bavaria · Hesse]; public 2027-01-01..2027-01-01 'Neujahrstag' [Berlin]; public 2027-01-06..2027-01-06 'Heilige Drei Könige (Epiphanias)' [Bavaria]; …25 more
+        21 baseline row(s) absent, e.g. public 2027-01-01..2027-01-01 'Neujahr · New Year's Day' [Bavaria · Berlin · Hesse]; public 2027-01-06..2027-01-06 'Heilige Drei Könige (Epiphanias) · Epiphany' [Bavaria]; public 2027-03-08..2027-03-08 'Frauentag · International Women's Day' [Berlin]; …18 more
+  - ireland: 5/5 references identical (16 rows)
+  - uk: 5/5 references identical (19 rows)
+  - us: 5/5 references identical (17 rows)
+
+Reference disagreements are defects of the outlier pages, not of
+the target. They are named here for the manager to route; use
+--strict-refs to fail a run on them.
+
+Tab: new-zealand (host)
+  page rows: 180
+  no reference carries this country as a comparison tab;
+  the host tab is checked for internal labelling only.
+  verdict: PASS (no reference baseline; all additive
+  rows labelled)
+
+Tab: us (comparison)
+  page rows: 17
+  reference rows: 17 (baseline from 5 agreeing references)
+  differences: none
+  verdict: PASS
+
+Tab: uk (comparison)
+  page rows: 19
+  reference rows: 19 (baseline from 5 agreeing references)
+  differences: none
+  verdict: PASS
+
+Tab: canada (comparison)
+  page rows: 12
+  reference rows: 12 (baseline from 4 agreeing references)
+  differences: none
+  verdict: PASS
+
+Tab: germany (comparison)
+  page rows: 21
+  reference rows: 21 (baseline from 4 agreeing references)
+  differences: none
+  verdict: PASS
+
+Tab: ireland (comparison)
+  page rows: 16
+  reference rows: 16 (baseline from 5 agreeing references)
+  differences: none
+  verdict: PASS
+
+OVERALL (target page): PASS
+STRICT-REFS: reference disagreements present — run failed by request
+
+================================================================================
+T31 EXECUTION ADDENDUM (jnr-research, run 982, 2026-12-08 UTC)
+================================================================================
+
+Card t_297bd90b — T31 Auckland five-city calendar cross-check (T21 Dubai
+precedent t_7ec4c986 contract). Script run with the T21 command shape
+(--target-page summary/auckland-summary.html --refs
+kyoto,athens,oslo,prague,singapore --strict-refs); stdout/stderr saved to
+scratch t31/run-stdout.log + run-stderr.log (stderr 0 bytes => no reference
+substitution; the standing five were used as-is).
+
+## Exit code
+EXIT 1. JSON failed=["refs"] — the sole failure cause is the known kyoto
+canada/germany reference dissent (audit-queued; identical rows to T21 and
+Chicago). Target verdicts: ALL SIX TABS PASS — new-zealand PASS (host; no
+reference baseline; all additive rows labelled), us/uk/canada/germany/
+ireland PASS with zero differences against the reference baselines.
+
+## Pinned inputs (verified before the run)
+- target summary/auckland-summary.html sha256
+  d439df35b649f36c1833ca5a5c390889e8a57630bd4f074bcb10c5e5de4b33e1
+  (matches the card pin; T30 approved, verdict comment 885)
+- store research/auckland/city/city.json sha256
+  ed304ea7e27259d278274201204bd0cf6498ea76bf273e04c50d5b708bd1564f
+  (matches the card pin; T28, verdict 866)
+- registry references/school_holidays.json (plan-event tree) sha256
+  d3c86155dd1b300099f4977d518496396ced16fbbf491f4387c833554f353cbc —
+  identical in both trees and byte-identical to edition
+  references/editions/school_holidays-d3c86155.json; equals the store
+  holiday_registry.path + sha256 pin.
+- reference pages: kyoto b4c90a9a…, athens bdecf838…, oslo c5a93e5f…,
+  prague 5dd89bcd…, singapore 32d80656… (full hashes in the script output
+  above; the same set as T21 — no substitution).
+
+## Row reconciliation (registry ledger + store)
+- Store holidays 365/365 exact registry matches — (jurisdiction_id, kind,
+  start_date, end_date, holiday_name, name_en) plus source_title,
+  source_url, source_edition, source_locator, accessed_on, evidence:
+  0 mismatches. Composition: 344 base-scope rows + 21 NZ rows (T22 layer:
+  14 NZ public + 7 NZ:auckland school).
+- Store coverage 95/95 exact registry matches (88 base + 7 NZ).
+- 32 comparison scopes (the "32 comparison rows" of the T30/T31 cards):
+  store jurisdiction_ids (34) == base_jurisdiction_ids (32) + NZ +
+  NZ:auckland, exact both directions; all 32 base ids present in the
+  registry jurisdiction_ids.
+- NZ host rows present and FIRST (countries[0] = new-zealand): the 12
+  public + 7 school page rows equal the registry/store NZ + NZ:auckland
+  rows in the 2027 range. The only store rows not on the page are the
+  2028-01-03 + 2028-01-04 New Year observances (out of the 2027 page
+  range).
+- 85 comparison page rows (us 17 / uk 19 / canada 12 / germany 21 /
+  ireland 16): every row matches the five-reference baseline exactly
+  (script, "differences: none"); every row's dates/name match a registry
+  row; every source fragment in every row resolves to a registry
+  source_title (0 unresolved).
+- 161 host event rows: all 161 match store events on name + dates
+  (fields.date_range.value). Evidence complete on 164/164 store events
+  (every claim carries source_url + verified_at); all 143 distinct
+  capture files referenced by event evidence exist under
+  research/auckland/2027/captures/calendar/. The 3 store events not on
+  the page are out of the 2027 range: the two 2028 New Year observances
+  and the declared "NZ public holidays 2028 — PENDING gap" coverage
+  record (the official 2028 table is unpublished; never inferred).
+
+## Captures (dated; sha256 each)
+T22 holiday-source captures — plan-event references/nz-captures/
+(fetched 2026-12-07; the two cited registry source URLs — Employment NZ
+public-holidays-and-anniversary-dates and MoE school-terms-and-holidays-
+dates — both resolve to these captures; URL-slug + title content
+verified in the files):
+- employment-nz-public-holidays-2026-12-07.html 477696 B
+  da850310d5a4260a78e8197c6ebbc94d87a031b759d6415f3c292e317e44db31
+- employment-nz-previous-years-2026-12-07.html 506019 B
+  cc660842899e360cbc40c92f372e7b2b428c5a3f970f148921d6f90e4adca49a
+- govt-nz-public-holiday-dates-2026-12-07.html 44453 B
+  1ba374fbe87d1e84fafc5d28336cd273f7de10a97213b49d55cc8b1c4dd85c6d
+- moe-school-terms-and-holidays-dates-2026-12-07.html 309821 B
+  c3675078c8d4f207f77638011dbeea223848bdbd25a77986768f1c8b3a6a9ac0
+- auckland-council-summer-opening-hours-wayback-2026-02-03.html 73288 B
+  bf2a158440be907c2ae8302304837e61477b8f0db2ca5fbaa0fb8bf9c32aa4e0
+  (supporting; opening hours, not a holiday source)
+
+T26 conflict captures — research/auckland/2027/captures/calendar/
+(fetched 2026-12-08; card t_272e82f1; the card-blessed alternative
+capture set):
+- INDEX.md inventory verified 38/38 rows against disk (sha256 prefix +
+  byte size) — 0 problems.
+- calendar_conflicts.json
+  abb1ff4501aa2a46113fe64fc122d726d2de2dc0a03ae2a45c5ddb9c239b6a21
+  (matches the sha recorded in INDEX.md)
+- registry_spans_verbatim.json
+  f1620ec4fdd5fa024175a1bf79f1b4971595246fa833232116e41dd83c116944
+- holiday_crossref.json
+  3a7d803145ada96c7f01f08ea02fb392d966a57beaea544b4f67028faec24d8c
+- INDEX.md 823a473b681073f6626259eb0250d49bca7779555c44ad74a444633fcd8144b3
+- _fetchlog.jsonl c85e4c6909fa7e4a66cb91b980435f45cccc9480c4a40235837997143eee6063
+
+## Known dissent (FIRED — audit-queued, per the card)
+The sole strict-refs failure cause is the known kyoto outlier — the same
+rows as T21 and Chicago:
+- canada: citation-only, 1 row — break 'Summer Break'
+  2027-07-01..2027-09-05 [Vancouver School Board]: kyoto cites 'Vancouver
+  District School Calendar 2026-2027 (compact, final)'; the 4-ref
+  baseline cites 'VSB 2026-2027 and 2027-2028 Calendars (compact)'.
+- germany: row-level — kyoto carries 28 per-state German-only rows vs
+  the 21 merged bilingual baseline rows (full 28+21 lists in scratch
+  t31/kyoto-dissent-full.txt, sha256
+  ccadc7b9bf0b0f2eb815ac8832d187ce1dd552103a01c878e9b521b8b75dbb08).
+- us/uk/ireland: 5/5 references identical.
+The target matches the 4-ref baseline exactly on canada (12) and germany
+(21) — the dissent is entirely reference-side, as in T21. No reference
+substituted, no re-run with different refs, no in-place fix.
+
+## Verdict
+Target page: OVERALL PASS (all six tabs). failed=["refs"] solely on the
+known kyoto dissent. Per the card this is BLOCKED for the manager ruling
+(known outlier, audit-queued); the manager pause note of 2026-12-08
+07:47 UTC routes the resume to request-review, and the T21 precedent
+(manager ruling option 2, comment 847) accepted the identical artefact
+shape against the same known dissent. No publish claim. No bank update
+needed — manager-owned.
