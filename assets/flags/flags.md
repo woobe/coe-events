@@ -1,6 +1,6 @@
 # Flag assets
 
-Ten public-domain national flag SVGs used as the city chip on `index.html`.
+Thirty-nine public-domain national flag SVGs used as the city chip on `index.html`.
 Every file is stored locally under `assets/flags/<country-code>.svg`; nothing is
 hotlinked and no page loads an image from another origin.
 
@@ -50,6 +50,22 @@ hotlinked and no page loads an image from another origin.
 - `fr.svg` — France (Paris), retrieved 2026-12-05 from the same
   `flagcdn.com` source and kept unchanged
 - `de.svg`, `my.svg`, `no.svg` and `th.svg` follow the same source and licence.
+- `ar.svg` — Argentina (Buenos Aires), retrieved 2026-12-11 from the same
+  `flagcdn.com` source and kept unchanged
+- `br.svg` — Brazil (Rio de Janeiro, São Paulo), retrieved 2026-12-11 from the same
+  `flagcdn.com` source and kept unchanged
+- `cl.svg` — Chile (Santiago), retrieved 2026-12-11 from the same
+  `flagcdn.com` source and kept unchanged
+- `id.svg` — Indonesia (Jakarta), retrieved 2026-12-11 from the same
+  `flagcdn.com` source and kept unchanged
+- `ph.svg` — Philippines (Manila), retrieved 2026-12-11 from the same
+  `flagcdn.com` source and kept unchanged
+- `tr.svg` — Turkey (Istanbul), retrieved 2026-12-11 from the same
+  `flagcdn.com` source and kept unchanged
+- `qa.svg` — Qatar (Doha), retrieved 2026-12-11 from the same `flagcdn.com`
+  source and kept unchanged
+- `nl.svg` — Netherlands (Amsterdam), retrieved 2026-12-11 from the same
+  `flagcdn.com` source and kept unchanged
 
 `plan-event/scripts/city_index.py` fails loudly if a city in
 `research/published-cities.json` names a country code with no SVG here.
