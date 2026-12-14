@@ -66,6 +66,8 @@ hotlinked and no page loads an image from another origin.
   source and kept unchanged
 - `nl.svg` — Netherlands (Amsterdam), retrieved 2026-12-11 from the same
   `flagcdn.com` source and kept unchanged
+- `lt.svg` — Lithuania (Vilnius), retrieved 2026-12-14 from the same
+  `flagcdn.com` source and kept unchanged
 
 `plan-event/scripts/city_index.py` fails loudly if a city in
 `research/published-cities.json` names a country code with no SVG here.
