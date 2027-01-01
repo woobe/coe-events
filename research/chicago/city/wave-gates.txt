@@ -1,0 +1,228 @@
+T10 — CHICAGO WAVE GATES EVIDENCE
+card t_6d007d21 (jnr-dev) | run 2026-12-07 UTC | #215 one-job-one-deliverable
+Clean restart after attempt-1 gateway crash (contract: restart from approved
+inputs; never merge partial scratch). Attempt 1 had merged photos and rendered
+(its render sha 8fa84033...); this run restored the approved store and re-ran
+the reviewed merge, then the full battery.
+Post-ruling update: the manager ruled OPTION 2 on the school_completeness
+structural exit (comment 2026-12-07 06:09 UTC); §5 records the executed
+change and the re-run to rc=0. Store/page hashes re-verified unchanged.
+
+============================================================================
+PINNED HASHES (evidence-only; the manifest is manager-owned at publish)
+============================================================================
+Approved store (T08b, input):   753302d100a526127773c7febea4541221229d210ebd6fb6e15bc507e2f6103b  (1,185,262 B)
+  backup: hermes-scratch/jnr-dev/t10/chicago-city.approved-753302d1.json
+Photo allowlist (T09 assembly, input):
+  0418c4ed17afdd5c5390d8f7c801350dd10c501d35b6fb5a1e9e86995115e788  (108 allowed / 49 withheld / 157 verdicts, 23 venues)
+Merged store (render input):    72a902a8c11f1201528a7976fa9f839481badd1de2392a5da8a30a4a04b39094  (1,555,598 B)
+Page (deliverable):             627cb22ae4a0b5e75d0a6c43d49f7ddde614aaa751ce9243e8481e653055a4fa  (1,589,955 B)
+  summary/chicago-summary.html
+
+============================================================================
+1. CLEAN RESTART + STORE MERGE — PASS
+============================================================================
+- Approved store restored from the T08b backup; sha re-verified 753302d1 before merge.
+- Reviewed merge re-run (hermes-scratch/jnr-dev/t10/update_store.py, Munich
+  merge_photos.py precedent, Chicago-adjusted):
+  * photos: 108 allowlist records verbatim + verdict order preserved, keyed by
+    venue_id; 21 photo venues (23 researched - 2 all-withheld); 69 gallery tiles
+    predicted with the renderer's own selection logic (4-up cap).
+  * lifecycle fix: the 3 permanently-closed venues (Congress Theater, Double
+    Door, The Mid) lead -> closed in BOTH top-level lifecycle AND
+    fields.lifecycle.value, per the store's own venue_status declared gap and
+    the Austin/Miami/Prague/Melbourne precedent (were rendering as bookable leads).
+  * run prepended (run-20261207-chicago-il-us-b2); updated_at bumped; nothing else.
+- INDEPENDENT verify (t10_verify_merge.py) — PASS:
+  * holidays: 376 rows byte-equal approved vs merged. US comparison base rows
+    intact: US 12, US-CA 18 (+lausd 6, +sfusd 6), US-NY 15 (+nyc 14, +nycps 4),
+    US-WA 12 (+sps 7), US-IL 12 (+cps 20 school).
+  * venues: 26; only the 3 closed venues changed, only their two lifecycle fields.
+  * photos: verbatim + ordered match to the allowlist; no withheld URL leaked;
+    every record passes the renderer's _photo_cleared.
+  * declared_gaps: untouched, still the 10 typed gaps.
+- city_store --check (L tree): exit 0 — "OK: research/chicago/city/city.json
+  (schema city-store/1, 26 venues)".
+
+============================================================================
+2. DOUBLE RENDER — IDENTICAL
+============================================================================
+- Two runs of city_page.py --store research/chicago/city/city.json (Playwright
+  venv ~/repo_dev/hermes-skills/.venv/bin/python; L tree
+  ~/.hermes/skills/plan-event/scripts/city_page.py):
+  render-a sha256 == render-b sha256 == 627cb22ae4a0b5e75d0a6c43d49f7ddde614aaa751ce9243e8481e653055a4fa
+  (1,589,955 bytes). Installed to summary/chicago-summary.html; sha re-verified.
+- Cross-check vs attempt-1 render (8fa84033...): diff = 8 lines, timestamp-only
+  (masthead "Last updated" + store-summary merged line). Content identical:
+  26 venues, 14 communities, 0 events, 376 holiday rows, 92 coverage rows.
+
+============================================================================
+3. CALENDAR LABEL GATE — rc=0 (GREEN)
+============================================================================
+- Cmd: venv python tests/calendar_label_gate.py --input-page
+  summary/chicago-summary.html --city chicago-il-us --json t10/label-gate.json
+- CITY Chicago (us) spans=32 views=22 page-sha 627cb22a (matches deliverable).
+- key_parity: store=32 page=32 missing=0 extra=0.
+- G1 GREEN 2027-01 rows=10 named=10 red=0
+- G2 GREEN 2027-06,2027-07 rows=22 named=22 red=0
+- G3 GREEN 2027-07,2027-08 rows=20 named=20 red=0
+- G4 GREEN merged=us-24 (2 variants) problems=0  (>=75% same-stage merge gate,
+  all authorities' dates intact)
+- G5 GREEN all 12 months of 2027 rows=90 named=90 red=0
+- G6 GREEN pairs=0
+- labels: expected=45 painted=45 red=0 forms={'full': 45, 'marker': 9}
+- Viewports: built-in VIEWPORTS ((1440,900),(390,844)); JSON carries 238 audit
+  rows at EACH of width 1440 and width 390 — 0 red at both.
+- Gloss check: 0 "missing English gloss" findings (US-city convention: all
+  Chicago names English; #168 satisfied).
+- Non-red data gaps (hidden lanes): office-only closures (store records no
+  office rows); events (store records 0 events in 2027 — T06 APPROVED).
+- Evidence: t10/label-gate.json, t10/label-gate-stdout.txt
+
+============================================================================
+4. TAB LABEL LINT — rc=0 (GREEN)
+============================================================================
+- Cmd: venv python scripts/tab_label_lint.py --page summary/chicago-summary.html
+  --store research/chicago/city/city.json
+- Tabs: US | UK | Canada | Germany | Ireland — host tab (US) first, short
+  country labels. "OK: 1 page carry the approved short tab labels".
+- Evidence: t10/tab-lint.txt
+
+============================================================================
+5. SCHOOL COMPLETENESS — rc=0 (GREEN) after manager ruling OPTION 2
+============================================================================
+PRE-RULING (attempt-2 run): rc=1 — verdict FAIL driven solely by the OWNED
+scope US-IL:cps: expected=0 present=0 declared=0 gaps=1, error "no
+expected-break shape for authority 'US-IL:cps'". Cause: SHAPE_BY_SCOPE had
+no US-IL:cps entry (Chicago is the first Illinois store; the gate fail-closes
+on unknown shapes) and the gate contains ZERO references to the store's
+declared_gaps, so no store declaration could satisfy the exit. Ruling
+requested; manager ruled OPTION 2 (comment 2026-12-07 06:09 UTC): add the
+US-IL:cps shape to BOTH trees now, mirroring the tx-austinisd/co-dps
+precedent, L+M byte-identical, re-run and record the exact exit.
+CHANGE EXECUTED EXACTLY AS RULED (school_completeness.py, both trees):
+- SHAPE_BY_SCOPE: "US-IL:cps": "il-cps" added (Illinois comment block).
+- SHAPES: "il-cps": [THANKSGIVING, WINTER, SPRING, SUMMER] — the exact break
+  set the on-disk evidence supports, mirroring the tx-austinisd / co-dps /
+  ca-sdusd precedent entries (manager cited tx-austinisd/co-dps). CPS prints
+  no multi-day autumn recess (the Thanksgiving week is its only autumn
+  no-school block), so north4's AUTUMN was NOT used.
+- SHAPE_AUTHORITIES: "il-cps" dated reference added — required because the
+  test pins LEGACY_SHAPES to exactly the 10 legacy shapes. Authority:
+  Chicago Public Schools family calendars (English & Spanish edition).
+  Reference quotes, from the store's verbatim edition-81fa6611 rows: 2026-27
+  calendar VACATIONS 'Winter vacation - Schools are closed from December 21,
+  2026 to January 1, 2027' and 'Spring vacation - Schools are closed from
+  March 22, 2027 to March 26, 2027', SCHOOL CALENDAR ends 2027-06-11; 2027-28
+  calendar 'Students begin classes on Monday, August 23, 2027' (the summer
+  span between editions), HOLIDAYS 'November 25, 26........ Thanksgiving
+  Holiday', VACATIONS winter 2027-12-20..31; no autumn recess; single-day
+  holidays/PD days/conference days below the multi-day threshold. urls = the
+  two cdn.bfldr.com calendar PDFs verbatim from the store rows; accessed_on
+  2026-12-06 (the date the store rows record).
+- L+M byte-identical: cmp PASS; sha256 (both trees)
+  9a3472207b411867b2a503d937654aefbc45abae2eca611b6cf30451035c5125 (1591
+  lines; was 992701b4... 1548 lines). Uncommitted working-tree change in M —
+  manager owns the commit (same status as the chicago-il-us PAGE_PROFILES
+  entry, section 7).
+GATE RE-RUN — EXACT EXITS:
+- L tree script: rc=0 — "VERDICT: PASS — 0/1 cities failed".
+  OWNED US-IL:cps: shape il-cps expected=4 present=4 declared_absent=0
+  gaps=0 PASS. All four breaks PRESENT from the store's verbatim rows:
+  thanksgiving 2027-11-25..26, winter 2026-12-21..2027-01-01 (+ the 2027-28
+  edition's 2027-12-20..31), spring 2027-03-22..26, summer
+  2027-06-12..2027-08-22.
+- M tree script: rc=0 — stdout byte-identical to L (diff clean).
+- No GENUINELY missing breaks on the owned scope → no typed gaps to record
+  (the manager's London Camden fallback does not trigger; nothing papered
+  over). Comparison-lane diagnostics UNCHANGED from the pre-ruling run:
+  GB-ENG:camden/summer, GB-NIR/summer, US-NY:nycps/summer — the known
+  registry-wide summer-declaration pattern, non-gating (the verdict gates
+  owned scopes only; comparison_gaps are diagnostics).
+- Test suite: plan-event/tests/test_school_completeness.py 63/63 passed
+  (rc=0) with the new entry — includes the LEGACY_SHAPES pin (still exactly
+  the 10 legacy shapes) and the live-store scope-coverage test. (Three tests
+  first errored on a stale root-owned pytest tmpdir — environmental; re-run
+  with a fresh basetemp: all 63 pass.)
+- Store/page hashes re-verified AFTER the change: store 72a902a8... and page
+  627cb22a... unchanged — the gate edit touches no store/page bytes, so the
+  sections 1-4 and 6-8 evidence stands against the same deliverable.
+- Evidence: t10/completeness-after-il-cps.txt (+ .json), t10/completeness-after-il-cps-M.txt
+  (pre-ruling run kept as t10/completeness.txt + t10/completeness.json)
+
+============================================================================
+6. US COMPARISON BASE ROWS PROTECTED — PASS
+============================================================================
+- Store level: holidays byte-equal approved vs merged (376 rows; US-CA/US-NY/
+  US-WA/US-IL base rows all intact — see section 1).
+- Page level: key_parity store=32 page=32 missing=0 extra=0; G4 merge gate
+  merged=us-24 (2 variants) problems=0; label gate 0 red. Host US-IL bars are
+  additive; the comparison lanes were not corrupted by the merge or the render.
+
+============================================================================
+7. RENDERER PROFILE CHECK
+============================================================================
+- chicago-il-us IS covered: an explicit PAGE_PROFILES entry exists in
+  city_page.py in BOTH trees (L ~/.hermes/skills/plan-event and M
+  ~/repo_dev/hermes-skills/plan-event) — cmp byte-identical PASS; the full
+  scripts/ directories are identical apart from __pycache__.
+- Resolved profile (rev-2 store): calendar_country=us,
+  printed_access_window=True, title "Event Research - Chicago", map center
+  [41.8761, -87.6374] zoom 11.2, capacity/window/cost evidence on,
+  closed_sources + closed_note (Congress Theater, Double Door, The Mid),
+  extra_css = PAIRED_CSS + CHOICE_CSS + EVIDENCE_CSS + LISBON_CSS.
+  No gloss layer (US-city convention: English names).
+- The entry is an UNCOMMITTED working-tree change in the M repo (git diff
+  shows + "chicago-il-us": {); the manager owns the commit. No new profile
+  entry was needed or added by this card.
+
+============================================================================
+8. UI/DESIGN GATE (impeccable + #152 + #168)
+============================================================================
+- impeccable detect --json (v0.1.27): 1440x900 -> exit 0, [] (0 findings);
+  390x844 -> exit 0, [] (0 findings). Nothing to address or declare.
+  (London's page carried 1 marketing-buzzword finding; Chicago's page carries
+  none — factual venue data only.)
+- #152 responsive probe (Playwright, 2560x1440 first, then 1440/1280/1024/390/
+  320): horizontal document overflow 0px at ALL SIX widths; 69 gallery tiles
+  at every width; uniform fixed tile heights per viewport (172/142/94/61/48 px
+  at 2560/1440/1280/1024/390/320); largest gallery renders 4-up at every width
+  (four-up standard, fixed height). No column takes leftover width (renderer
+  CSS caps columns; the 42-city sheet is reused unchanged).
+- #168: 0 missing-gloss findings — every Chicago name is English (US-city
+  convention; the profile carries no gloss layer by design).
+- Evidence: t10/impeccable-1440.json, t10/impeccable-390.json,
+  t10/responsive-152.json
+
+============================================================================
+GAP DISPOSITION — the store's 10 declared typed gaps (all reviewed at T07/T08b,
+all untouched by this card; none is actionable inside T10)
+============================================================================
+[0] resource_guide_not_captured        — 2025 Special Events Resource Guide PDF 403/no Wayback; declared, accepted.
+[1] dcase_event_liquor_pdfs_not_captured — DCASE liquor PDFs Akamai-protected; declared, accepted.
+[2] venue_not_selected                 — no venue/event selected (brief-stage record); declared, accepted.
+[3] food_operator_unknown              — operator unverified; declared, accepted.
+[4] alcohol_event_specifics_unknown    — event-specific alcohol questions open; declared, accepted.
+[5] accessibility_venue_unsurveyed     — no venue accessibility survey; declared, accepted.
+[6] county_scope                       — Cook County (outside corporate limits) rules out of scope; declared, accepted.
+[7] language_not_researched_in_T07     — language claim added at T08b per manager ruling (cl-chicago-language-open, partial/open); gap stays declared; accepted.
+[8] photos                             — historical T08b declaration ("empty photos dict"); SUPERSEDED by this card's T09-allowlist merge (108 records/21 venues now in store). Store declared_gaps intentionally left byte-identical (approved input; the merge touches nothing but photos/runs/updated_at/3-lifecycle).
+[9] venue_status                       — 3 permanently-closed venues retained unranked; THIS card completed the lifecycle fix (lead -> closed) so they print in the never-ranked Closed venues table; accepted.
+
+============================================================================
+STATUS
+============================================================================
+Green: ALL sections 1-8. Section 5 (school_completeness) now exits 0
+(rc=0, verdict PASS — 0/1 cities failed) after the manager's OPTION 2
+ruling: the il-cps shape ([THANKSGIVING, WINTER, SPRING, SUMMER], mirroring
+the tx-austinisd/co-dps precedent) was added to SHAPE_BY_SCOPE + SHAPES +
+SHAPE_AUTHORITIES in both trees, byte-identical; all 4 owned-scope breaks
+present from the store's verbatim rows; no genuinely missing breaks, so no
+typed gaps to record; comparison-lane summer diagnostics unchanged.
+
+Deliverables on disk: summary/chicago-summary.html (627cb22a...) + this file.
+No bank update needed — manager-owned. No commits or pushes (the M-tree
+working-tree changes — the chicago-il-us PAGE_PROFILES entry and the new
+il-cps shape entry — are manager-owned for commit), no manifest edits, no
+cards created, no other city touched.
+Evidence root: ~/repo_dev/local/hermes-scratch/jnr-dev/t10/

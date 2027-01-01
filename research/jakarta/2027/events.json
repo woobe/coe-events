@@ -1,0 +1,85 @@
+{
+ "schema_note": "Custom research shape (validate_schema.py has no 'events' kind; the calendar_conflict kind validates calendar_conflicts.json in this folder). Every event carries source_url + accessed_on + quoted_spans (verbatim slices of the cited capture) + venue + relevance_class. Organiser-dated 2027 events only; excluded captures are declared with reasons. No date is recommended.",
+ "city_slug": "jakarta-id",
+ "generated_on": "2026-12-13",
+ "calendar_scope": "2027 only; organiser-dated events captured on 2026-12-13.",
+ "events": [
+  {
+   "event_id": "jakarta-ev-eoai-night02-2027-01",
+   "event_name": "EOA AI Night 02",
+   "start_date": "2027-01-15",
+   "end_date": "2027-01-15",
+   "venue": "unknown — no venue name printed in the capture ('Jakarta in person · online from any country'; AI Night 01's venue prints 'TBD' on the eoai.io/ai-night-01 page)",
+   "relevance_class": "ai",
+   "kind": "related",
+   "topic_relevance": "AI founder nights: 8 founders per group, live demos, feedback; open to EO Accelerator and EO members in every country",
+   "source_url": "https://eoai.io",
+   "source_title": "EOA AI Nights | Grow with AI",
+   "accessed_on": "2026-12-13",
+   "quoted_spans": [
+    {
+     "capture": "captures/communities/community-eoai.html",
+     "quote": "AI Night 02, Friday 15 January 2027, 19:00 WIB, 48 seats"
+    },
+    {
+     "capture": "captures/communities/community-eoai.html",
+     "quote": "48 seats, Friday 15 January 2027, 19:00 WIB."
+    }
+   ],
+   "notes": [
+    "Time printed 19:00 WIB — an evening window inside 09:00-21:00 preferred; the event is 48 seats (near the 50-person target).",
+    "Organiser: EOA (Entrepreneurs' Organization) AI Nights programme; contact route eoai.io/join.html?p=group ('Ask for a seat')."
+   ]
+  }
+ ],
+ "excluded_captures": [
+  {
+   "source": "miragather.com/ai",
+   "capture": "captures/discovery/miragather-ai.html",
+   "events": [
+    "DevFest Cloud Jakarta 2026",
+    "Gemini Series: Deep Into Agentic"
+   ],
+   "reason": "Both Jakarta rows print startDate 2026-12-12 (UTC) — 2026 dates, outside the 2027 calendar. DevFest Cloud Jakarta 2026 location prints 'fX Sudirman, Jalan Jenderal Sudirman'; Gemini Series location prints 'Esa Unggul University Jakarta Campus, 9 Jalan Arjuna Utara'. The 2027 slice of the same capture (187 events) contains no Jakarta row."
+  },
+  {
+   "source": "gdg.community.dev Build With AI 2026 Jakarta",
+   "capture": "captures/communities/community-buildwithai-2026.html",
+   "events": [
+    "Build With AI 2026 Jakarta: Industrializing Intelligence"
+   ],
+   "reason": "startDate prints 2026-06-06T09:00:00+07:00 — a 2026 date, outside the 2027 calendar. Venue prints 'Ganara Art FX Sudirman', address 'Jalan Jenderal Sudirman', city 'Kota Jakarta Pusat'; total_attendees 362."
+  },
+  {
+   "source": "aitinkerers.org/all_cities -> jakarta.aitinkerers.org",
+   "capture": "captures/discovery/aitinkerers-all-cities.html + captures/discovery/aitinkerers-jakarta.html",
+   "events": [],
+   "reason": "all_cities opened this run (NOT a challenge shell: 495,457 bytes, city directory with a Jakarta row linking to https://jakarta.aitinkerers.org). The Jakarta chapter page prints 'Seeking an organizer' and its public events JSON feed (captures/discovery/aitinkerers-jakarta-events-upcoming.json) returns count 0, events [] — no organiser-dated events."
+  },
+  {
+   "source": "luma.com/decentralized_ai_events?period=past (+ upcoming)",
+   "capture": "captures/discovery/luma-decentralized-ai-past.html + captures/discovery/luma-decentralized-ai-upcoming.html",
+   "events": [],
+   "reason": "Client-rendered shells: 8 past-event start timestamps print (2025-03-29 … 2026-10-10) but no event names or venues are tied to them in the capture; the owner's own past event names and venues are unknown from it. No Jakarta row in either capture."
+  },
+  {
+   "source": "eoai.io AI Cup",
+   "capture": "captures/communities/community-eoai.html",
+   "events": [
+    "AI Cup"
+   ],
+   "reason": "Month-level date only ('June 2027 · the final AI Cup'); no exact day printed — kept as an unknown-date note, not an organiser-dated event."
+  },
+  {
+   "source": "jakarta.impacthub.net/events/",
+   "capture": "captures/venues/impacthub-events.html",
+   "events": [],
+   "reason": "The events page capture shows no dated event entries (the calendar renders client-side); no organiser-dated 2027 events visible."
+  }
+ ],
+ "unknown_date_notes": [
+  "EOA AI Cup: June 2027 printed, exact date not published (eoai.io capture).",
+  "AI Tinkerers Jakarta: chapter seeks an organizer; no dated events published (feed count 0).",
+  "Impact Hub Jakarta: no dated events visible in the captured events page."
+ ]
+}

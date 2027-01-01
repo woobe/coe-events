@@ -1,0 +1,359 @@
+{
+  "schema_version": "city-reviewed-inputs/1",
+  "city_slug": "brussels-be",
+  "event_context": {
+    "attendance": 50,
+    "duration_hours": 8,
+    "preferred_duration_hours": 12,
+    "preferred_window": "09:00–21:00",
+    "start_local": "09:00",
+    "soft_budget_usd": 5000
+  },
+  "holiday_registry": {
+    "host_jurisdiction_id": "BE:brussels",
+    "public_jurisdiction_id": "BE",
+    "edition_note": "Registry edition school_holidays-646f2ac4.json, sha256 646f2ac487fb91cb6af93c904d2761f58d99651b2a6798713ab503e29cfd190a; BE 11 rows, BE:brussels 6 rows; ledger 152 scopes / 748 rows, ledger_revision 2.",
+    "be_public_holiday_rows": 11,
+    "be_brussels_school_rows": 6,
+    "declared_gaps": [
+      {
+        "kind": "event_sources_blocked",
+        "verified_at": "2026-12-29",
+        "text": "miragather.com, miragather.com/?tab=side and miragather.com/ai are Cloudflare 403 blocks (captures/miragather_*.html); aitinkerers.org/all_cities is a \"Just a moment...\" challenge shell (captures/aitinkerers_all_cities.html). Neither is counted as evidence."
+      },
+      {
+        "kind": "owner_calendar",
+        "verified_at": "2026-12-29",
+        "text": "luma.com/decentralized_ai_events?period=past (captures/luma_decentralized_past.html) prints two 2027 organiser-dated events in Lisbon (2027-02-27) and Boston (2027-03-13); both appear in events_2027.json with exclusion_reason excluded_non_brussels."
+      },
+      {
+        "kind": "opening_hours",
+        "verified_at": "2026-12-29",
+        "text": "Many rooms print duration/hourly packages but no clock opening hours; event_window_status is unknown and carries an event_window question rather than an assumed window."
+      }
+    ]
+  },
+  "local_requirements": {
+    "language": "French and Dutch (bilingual Brussels); English widely used in business venues",
+    "currency": "EUR",
+    "fx_basis": "ECB daily reference XML 2026-12-29: EUR 1 = USD 1.0662 (captures_src/fx_ecb_latest.xml)"
+  },
+  "brief": {
+    "attendance": 50,
+    "preferred_window": "09:00–21:00",
+    "acceptable_window": "09:00–17:00 if the venue is strong",
+    "soft_budget_usd": 5000,
+    "calendar": "2027 only; never recommend a date"
+  },
+  "access_date": "2026-12-29",
+  "declared_gaps": [
+    {
+      "kind": "photos",
+      "verified_at": "2026-12-29",
+      "text": "Declared photo gap: no operator image naming a specific room was downloaded; all 25 room records in photos.raw.json are withheld with empty_state_reason no_downloaded_room_photo and four view_kinds_needed (exterior, room_wide, screen_wall, access_route)."
+    },
+    {
+      "kind": "accessibility",
+      "verified_at": "2026-12-29",
+      "text": "Rooms that print no access value carry a material accessibility verification question and are lead-tier (see venues.raw.json verification_question_kinds)."
+    },
+    {
+      "kind": "transit",
+      "verified_at": "2026-12-29",
+      "text": "Transit stations are recorded only where printed; rooms with no named station are declared unknown with a location question, and the Malibran capture prints no street address or station."
+    },
+    {
+      "kind": "coordinate_provenance",
+      "verified_at": "2026-12-29",
+      "text": "24 of 25 rooms are backed by 18 distinct saved geocoder responses in captures/geo/ (17 street_address or street_level plus 1 park_POI for Guinguette Populeir); 1 room (Salle \"Bar\" – Maison de Quartier Malibran) is marked unsourced because its capture prints no address."
+    },
+    {
+      "kind": "event_sources_blocked",
+      "verified_at": "2026-12-29",
+      "text": "miragather.com, miragather.com/?tab=side and miragather.com/ai are Cloudflare 403 blocks (captures/miragather_*.html); aitinkerers.org/all_cities is a \"Just a moment...\" challenge shell (captures/aitinkerers_all_cities.html). Neither is counted as evidence."
+    },
+    {
+      "kind": "owner_calendar",
+      "verified_at": "2026-12-29",
+      "text": "luma.com/decentralized_ai_events?period=past (captures/luma_decentralized_past.html) prints two 2027 organiser-dated events in Lisbon (2027-02-27) and Boston (2027-03-13); both appear in events_2027.json with exclusion_reason excluded_non_brussels."
+    },
+    {
+      "kind": "opening_hours",
+      "verified_at": "2026-12-29",
+      "text": "Many rooms print duration/hourly packages but no clock opening hours; event_window_status is unknown and carries an event_window question rather than an assumed window."
+    },
+    {
+      "kind": "catering_alcohol",
+      "verified_at": "2026-12-29",
+      "text": "Catering, food delivery and alcohol are three separate checks; alcohol is unknown unless a bar or alcoholic drinks are printed, and \"Traiteur imposé\" is recorded separately from \"libre de traiteur\"."
+    },
+    {
+      "kind": "pricing",
+      "verified_at": "2026-12-29",
+      "text": "Two rooms print no rate (Grande salle – Artincelle; Wiener Kaffeehaus – AT60); cost_unknown questions are attached and no price is estimated."
+    }
+  ],
+  "venue_coordinates": {
+    "Doorzon (Silversquare Central)": {
+      "latitude": 50.8456566,
+      "longitude": 4.3581811,
+      "geo": "https://nominatim.openstreetmap.org/search?q=Cantersteen%2047%2C%201000%20Bruxelles%2C%20Belgium&format=json&addressdetails=1&limit=1",
+      "geo_capture": "captures/geo/geo_cantersteen47.json",
+      "address": "Cantersteen 47, 1000 Bruxelles",
+      "coordinate_precision": "street_address",
+      "sourced": true
+    },
+    "Duquesnoy B (Warwick Grand-Place Brussels)": {
+      "latitude": 50.8451542,
+      "longitude": 4.3544125,
+      "geo": "https://nominatim.openstreetmap.org/search?q=Rue%20Duquesnoy%205%2C%201000%20Bruxelles%2C%20Belgium&format=json&addressdetails=1&limit=1",
+      "geo_capture": "captures/geo/geo_duquesnoy5.json",
+      "address": "5 Rue Duquesnoy, 1000 Bruxelles",
+      "coordinate_precision": "street_address",
+      "sourced": true
+    },
+    "Studio 1 (Brussels Marriott Hotel Grand Place)": {
+      "latitude": 50.8485495,
+      "longitude": 4.3488345,
+      "geo": "https://nominatim.openstreetmap.org/search?q=Rue%20Auguste%20Orts%202-4%2C%201000%20Bruxelles%2C%20Belgium&format=json&addressdetails=1&limit=1",
+      "geo_capture": "captures/geo/geo_orts2_4.json",
+      "address": "Rue Auguste Orts 2-4, 1000 Bruxelles",
+      "coordinate_precision": "street_address",
+      "sourced": true
+    },
+    "Salle de Réunion – Centre Belge de la BD": {
+      "latitude": 50.8510096,
+      "longitude": 4.3600362,
+      "geo": "https://nominatim.openstreetmap.org/search?q=Rue%20des%20Sables%2020%2C%201000%20Bruxelles%2C%20Belgium&format=json&addressdetails=1&limit=1",
+      "geo_capture": "captures/geo/geo_sables20.json",
+      "address": "20 rue des Sables, 1000 Bruxelles",
+      "coordinate_precision": "street_address",
+      "sourced": true
+    },
+    "Café Littéraire – Galerie Bortier": {
+      "latitude": 50.8448805,
+      "longitude": 4.3552737,
+      "geo": "https://nominatim.openstreetmap.org/search?q=55%20Rue%20de%20la%20Madeleine%2C%201000%20Bruxelles%2C%20Belgium&format=json&addressdetails=1&limit=1",
+      "geo_capture": "captures/geo/geo_madeleine55.json",
+      "address": "55 rue de la Madeleine, 1000 Bruxelles",
+      "coordinate_precision": "street_address",
+      "sourced": true
+    },
+    "Ostrom Room – Commons Hub Brussels": {
+      "latitude": 50.8449817,
+      "longitude": 4.3552039,
+      "geo": "https://nominatim.openstreetmap.org/search?q=Rue%20de%20la%20Madeleine%2051%2C%201000%20Bruxelles%2C%20Belgium&format=json&addressdetails=1&limit=1",
+      "geo_capture": "captures/geo/geo_madeleine51.json",
+      "address": "Rue de la Madeleine 51, 1000 Bruxelles",
+      "coordinate_precision": "street_address",
+      "sourced": true
+    },
+    "Maelbeek – Residence Palace": {
+      "latitude": 50.8343345,
+      "longitude": 4.3920749,
+      "geo": "https://nominatim.openstreetmap.org/search?q=Rue%20de%20la%20Loi%20155%2C%201040%20Brussels%2C%20Belgium&format=json&addressdetails=1&limit=1",
+      "geo_capture": "captures/geo/geo_residence2.json",
+      "address": "rue de la Loi 155, 1040 Etterbeek",
+      "coordinate_precision": "street_level",
+      "sourced": true
+    },
+    "Passage – Residence Palace": {
+      "latitude": 50.8343345,
+      "longitude": 4.3920749,
+      "geo": "https://nominatim.openstreetmap.org/search?q=Rue%20de%20la%20Loi%20155%2C%201040%20Brussels%2C%20Belgium&format=json&addressdetails=1&limit=1",
+      "geo_capture": "captures/geo/geo_residence2.json",
+      "address": "rue de la Loi 155, 1040 Etterbeek",
+      "coordinate_precision": "street_level",
+      "sourced": true
+    },
+    "Conference Room – AT60": {
+      "latitude": 50.8439966,
+      "longitude": 4.3871848,
+      "geo": "https://nominatim.openstreetmap.org/search?q=Avenue%20de%20Cortenbergh%2060%2C%201000%20Bruxelles%2C%20Belgium&format=json&addressdetails=1&limit=1",
+      "geo_capture": "captures/geo/geo_cortenbergh60.json",
+      "address": "Avenue de Cortenbergh 60, 1000 Bruxelles",
+      "coordinate_precision": "street_address",
+      "sourced": true
+    },
+    "Wiener Kaffeehaus : Bar à privatiser – AT60": {
+      "latitude": 50.8439966,
+      "longitude": 4.3871848,
+      "geo": "https://nominatim.openstreetmap.org/search?q=Avenue%20de%20Cortenbergh%2060%2C%201000%20Bruxelles%2C%20Belgium&format=json&addressdetails=1&limit=1",
+      "geo_capture": "captures/geo/geo_cortenbergh60.json",
+      "address": "Avenue de Cortenbergh 60, 1000 Bruxelles",
+      "coordinate_precision": "street_address",
+      "sourced": true
+    },
+    "The 1040 – Rooftop Bar (The 1040 Etterbeek's Modern Brasserie)": {
+      "latitude": 50.8376886,
+      "longitude": 4.3812007,
+      "geo": "https://nominatim.openstreetmap.org/search?q=Place%20Jourdan%201%2C%201040%20Etterbeek%2C%20Bruxelles%2C%20Belgium&format=json&addressdetails=1&limit=1",
+      "geo_capture": "captures/geo/geo_jourdan1.json",
+      "address": "1 Place Jourdan, 1040 Etterbeek",
+      "coordinate_precision": "street_address",
+      "sourced": true
+    },
+    "The 1040 – The Roof": {
+      "latitude": 50.8376886,
+      "longitude": 4.3812007,
+      "geo": "https://nominatim.openstreetmap.org/search?q=Place%20Jourdan%201%2C%201040%20Etterbeek%2C%20Bruxelles%2C%20Belgium&format=json&addressdetails=1&limit=1",
+      "geo_capture": "captures/geo/geo_jourdan1.json",
+      "address": "1 Place Jourdan, 1040 Etterbeek",
+      "coordinate_precision": "street_address",
+      "sourced": true
+    },
+    "Salle Atelier – ma.": {
+      "latitude": 50.8298344,
+      "longitude": 4.349491,
+      "geo": "https://nominatim.openstreetmap.org/search?q=Rue%20de%20la%20Victoire%20102%2C%201060%20Saint-Gilles%2C%20Bruxelles%2C%20Belgium&format=json&addressdetails=1&limit=1",
+      "geo_capture": "captures/geo/geo_victoire102.json",
+      "address": "Rue De La Victoire 102, 1060 Saint-Gilles",
+      "coordinate_precision": "street_address",
+      "sourced": true
+    },
+    "Salle à l'Etage – L'Ermitage Saint Gilles": {
+      "latitude": 50.8310718,
+      "longitude": 4.3460294,
+      "geo": "https://nominatim.openstreetmap.org/search?q=Rue%20de%20Moscou%2034%2C%201060%20Saint-Gilles%2C%20Bruxelles%2C%20Belgium&format=json&addressdetails=1&limit=1",
+      "geo_capture": "captures/geo/geo_moscou34.json",
+      "address": "Rue de Moscou 34, 1060 Saint-Gilles",
+      "coordinate_precision": "street_address",
+      "sourced": true
+    },
+    "Grande salle – Artincelle": {
+      "latitude": 50.8279497,
+      "longitude": 4.3519137,
+      "geo": "https://nominatim.openstreetmap.org/search?q=158%20Rue%20de%20la%20Victoire%2C%201060%20Saint-Gilles%2C%20Belgium&format=json&addressdetails=1&limit=1",
+      "geo_capture": "captures/geo/geo_victoire158.json",
+      "address": "158, rue de la Victoire, 1060 Saint-Gilles",
+      "coordinate_precision": "street_address",
+      "sourced": true
+    },
+    "Studio 7 – Pentahotel Brussels City Centre": {
+      "latitude": 50.8310052,
+      "longitude": 4.356571,
+      "geo": "https://nominatim.openstreetmap.org/search?q=Chauss%C3%A9e%20de%20Charleroi%2038%2C%201060%20Saint-Gilles%2C%20Bruxelles%2C%20Belgium&format=json&addressdetails=1&limit=1",
+      "geo_capture": "captures/geo/geo_charleroi38.json",
+      "address": "38, Chaussée de Charleroi, 1060 Saint-Gilles",
+      "coordinate_precision": "street_address",
+      "sourced": true
+    },
+    "Studio 8 – Pentahotel Brussels City Centre": {
+      "latitude": 50.8310052,
+      "longitude": 4.356571,
+      "geo": "https://nominatim.openstreetmap.org/search?q=Chauss%C3%A9e%20de%20Charleroi%2038%2C%201060%20Saint-Gilles%2C%20Bruxelles%2C%20Belgium&format=json&addressdetails=1&limit=1",
+      "geo_capture": "captures/geo/geo_charleroi38.json",
+      "address": "38, Chaussée de Charleroi, 1060 Saint-Gilles",
+      "coordinate_precision": "street_address",
+      "sourced": true
+    },
+    "Member Area – BECI (Avenue Louise 500)": {
+      "latitude": 50.8165695,
+      "longitude": 4.3726135,
+      "geo": "https://photon.komoot.io/api/?q=Avenue%20Louise%20500%2C%201050%20Ixelles%2C%20Belgium&limit=2",
+      "geo_capture": "captures/geo/geo_photon_louise500.json",
+      "address": "Avenue Louise 500, 1050 Brussels",
+      "coordinate_precision": "street_address",
+      "sourced": true
+    },
+    "Salle \"Bar\" – Maison de Quartier Malibran": {
+      "latitude": null,
+      "longitude": null,
+      "geo": null,
+      "geo_capture": null,
+      "address": null,
+      "coordinate_precision": "unsourced",
+      "sourced": false
+    },
+    "Salle 1 – KOEZIO": {
+      "latitude": 50.867825,
+      "longitude": 4.3862624,
+      "geo": "https://nominatim.openstreetmap.org/search?q=Boulevard%20Lambermont%201%2C%201030%20Schaerbeek%2C%20Belgium&format=json&addressdetails=1&limit=1",
+      "geo_capture": "captures/geo/geo_lambermont1.json",
+      "address": "Boulevard Lambermont 1, 1030 Schaerbeek",
+      "coordinate_precision": "street_address",
+      "sourced": true
+    },
+    "Salle 1+2 – KOEZIO": {
+      "latitude": 50.867825,
+      "longitude": 4.3862624,
+      "geo": "https://nominatim.openstreetmap.org/search?q=Boulevard%20Lambermont%201%2C%201030%20Schaerbeek%2C%20Belgium&format=json&addressdetails=1&limit=1",
+      "geo_capture": "captures/geo/geo_lambermont1.json",
+      "address": "Boulevard Lambermont 1, 1030 Schaerbeek",
+      "coordinate_precision": "street_address",
+      "sourced": true
+    },
+    "Salle 2 – KOEZIO": {
+      "latitude": 50.867825,
+      "longitude": 4.3862624,
+      "geo": "https://nominatim.openstreetmap.org/search?q=Boulevard%20Lambermont%201%2C%201030%20Schaerbeek%2C%20Belgium&format=json&addressdetails=1&limit=1",
+      "geo_capture": "captures/geo/geo_lambermont1.json",
+      "address": "Boulevard Lambermont 1, 1030 Schaerbeek",
+      "coordinate_precision": "street_address",
+      "sourced": true
+    },
+    "Guinguette Populeir": {
+      "latitude": 50.8625758,
+      "longitude": 4.3825056,
+      "geo": "https://nominatim.openstreetmap.org/search?q=Parc%20Josaphat%2C%201030%20Schaerbeek%2C%20Belgium&format=json&addressdetails=1&limit=1",
+      "geo_capture": "captures/geo/geo_josaphat.json",
+      "address": "Parc Josaphat, 1030 Schaerbeek",
+      "coordinate_precision": "park_POI",
+      "sourced": true
+    },
+    "Hôtel de Maître de Vaughan": {
+      "latitude": 50.8518875,
+      "longitude": 4.3712507,
+      "geo": "https://nominatim.openstreetmap.org/search?q=Rue%20Potag%C3%A8re%2028%2C%201210%20Saint-Josse-ten-Noode%2C%20Bruxelles%2C%20Belgium&format=json&addressdetails=1&limit=1",
+      "geo_capture": "captures/geo/geo_potagere28.json",
+      "address": "Rue Potagère 28, 1210 Saint-Josse-ten-Noode",
+      "coordinate_precision": "street_address",
+      "sourced": true
+    },
+    "Salle 215 m² – Les Halles de Schaerbeek": {
+      "latitude": 50.8600609,
+      "longitude": 4.3703348,
+      "geo": "https://nominatim.openstreetmap.org/search?q=Rue%20de%20la%20Constitution%2020%2C%201030%20Schaerbeek%2C%20Bruxelles%2C%20Belgium&format=json&addressdetails=1&limit=1",
+      "geo_capture": "captures/geo/geo_constitution20.json",
+      "address": "rue de la Constitution 20, 1030 Schaerbeek",
+      "coordinate_precision": "street_address",
+      "sourced": true
+    }
+  },
+  "photos": {
+    "declared_photo_gap": "Declared photo gap: no operator image naming a specific room was downloaded; all 25 room records in photos.raw.json are withheld with empty_state_reason no_downloaded_room_photo and four view_kinds_needed (exterior, room_wide, screen_wall, access_route).",
+    "records": 25
+  },
+  "sources": [
+    {
+      "check_status": "checked_403_blocked",
+      "checked_on": "2026-12-29",
+      "title": "miragather.com (3 URLs; Cloudflare 403 block, not evidence)",
+      "url": "https://miragather.com/"
+    },
+    {
+      "check_status": "checked_challenge_shell",
+      "checked_on": "2026-12-29",
+      "title": "aitinkerers.org/all_cities (Cloudflare challenge shell, not evidence)",
+      "url": "https://aitinkerers.org/all_cities"
+    },
+    {
+      "check_status": "checked_ok",
+      "checked_on": "2026-12-29",
+      "title": "Decentralized AI Days Luma calendar (2 non-Brussels 2027 events)",
+      "url": "https://luma.com/decentralized_ai_events?period=past"
+    },
+    {
+      "check_status": "checked_ok",
+      "checked_on": "2026-12-29",
+      "title": "ECB daily reference XML 2026-12-29 EUR 1 = USD 1.0662",
+      "url": "https://www.ecb.europa.eu/stats/eurofxref/eurofxref-daily.xml"
+    },
+    {
+      "check_status": "checked_ok",
+      "checked_on": "2026-12-29",
+      "title": "Registry edition school_holidays-646f2ac4.json (BE 11 rows, BE:brussels 6 rows)",
+      "url": "https://www.enseignement.be/"
+    }
+  ]
+}

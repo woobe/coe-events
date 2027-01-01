@@ -1,0 +1,37 @@
+{
+ "city_slug": "amsterdam-nl",
+ "city_name": "Amsterdam",
+ "country": "Netherlands",
+ "target_date": null,
+ "date_window": "2027-01-01 to 2027-12-31",
+ "target_attendance": 50,
+ "currency": "EUR",
+ "currency_assumptions": [
+  "Venue prices are stored as printed in EUR where the source publishes euros. USD equivalents use the dated FX rate EUR->USD 1.07961 (open.er-api.com/v6/latest/EUR, time_last_update_utc 'Sun, 13 Dec 2026 00:02:32 +0000', capture captures/venues/fx-eur-usd.json).",
+  "The brief budget is USD 5,000 (soft). No figure is adjusted for VAT (the workin.space and meetingrooms pages state prices excl. btw/VAT), service charge, deposits or other charges. Published prices, price floors and unknown costs remain distinct.",
+  "Windows: 09:00-21:00 preferred, 09:00-17:00 acceptable if the venue is strong. Scoring uses an 8-hour event duration (09:00-17:00); the 12-hour preference is recorded and never scored.",
+  "No date is selected or proposed. Calendar rows are contextual evidence only."
+ ],
+ "workflow_phase": "venue",
+ "budget_usd": 5000.0,
+ "event_duration_hours": 8,
+ "preferred_duration_hours": 12,
+ "research_completed_on": "2026-12-13",
+ "holiday_and_school_context_note": "Registry layers read verbatim from /home/joe/.hermes/skills/plan-event/references/school_holidays.json (exact keys found in the registry: 'NL' and 'NL:amsterdam' — no separate NL regional public-holiday layer is printed in the registry; nothing was invented). NL public holidays 2027: coverage row NL-COV-01 ('eight named holidays covering ten days, all stored as rows NL-PUB-01..08'), rows NL-PUB-01..08 copied verbatim (quoted_span carries the printed weekday). School year: jurisdiction 'NL:amsterdam', Regio Noord column, rows NL-AMS-01..10; the 2027-window rows NL-AMS-02 (Kerstvakantie 2026-2027: 2026-12-19 t/m 2027-01-03, vastgesteld), NL-AMS-03 (Voorjaarsvakantie 2027: 2027-02-20 t/m 2027-02-28, adviesdata), NL-AMS-04 (Meivakantie 2027: 2027-04-24 t/m 2027-05-02, vastgesteld), NL-AMS-05 (Zomervakantie 2027: 2027-07-10 t/m 2027-08-22, vastgesteld), NL-AMS-06 (Herfstvakantie 2027: 2027-10-16 t/m 2027-10-24, adviesdata), NL-AMS-07 (Kerstvakantie 2027-2028: 2027-12-25 t/m 2028-01-09, vastgesteld) are copied verbatim from the approved registry rows, never from prose. Adviesdata rows carry the OCW note that schools may deviate with the participation council's agreement.",
+ "open_questions": [
+  "No date is selected or proposed; the venue set is date-independent and every venue retains its own availability question.",
+  "24 venue records were built from the 24-candidate discovery sweep: 20 open, 4 closed (Venu, Kanteen25, Nieuw Dakota, Club Atelier — kept as labelled closed rows, separated to the end of the arrays).",
+  "Clusters (from evidence.cluster, off-cluster marked in the record): Amsterdam-Noord 8, Centrum 7, De Pijp 3, Nieuw-West 1, Oost 1, Oostelijk Havengebied 1, Oud-West 1, Schinkelkwartier per capture / Hoofddorppleinbuurt per geocoder 1, Spaarndammerbuurt/West 1.",
+  "Published price evidence: 13 of 24 records carry a printed EUR figure converted at the dated FX rate; 11 have unknown cost (quote-only venues). Confirm a current written quote, taxes/fees and availability with each operator.",
+  "Capabilities remain venue-specific: screen {\"confirmed\": 11, \"unknown\": 13}; Wi-Fi {\"confirmed\": 5, \"unknown\": 19}; recording {\"likely_good\": 1, \"unknown\": 23}; catering {\"in_house_available\": 12, \"in_house_only\": 1, \"unknown\": 11}; alcohol {\"conditional\": 5, \"unknown\": 19} — every venue record carries its own verification questions; unknown is not permission.",
+  "Coordinates: 24 of 24 pins come from saved Nominatim responses (captures/geo/*-nominatim.json); Dokzicht has no printed street address and its pin is a locality-area match ('NDSM, Noord, Amsterdam'); the Buro De Pijp street address comes from the geocoder match, not the capture.",
+  "13 communities are recorded with contact routes (3 active, 10 intermittent by the validator's activity-window rule); 2027 calendars and promotion/co-host willingness need confirmation; several are aggregator-listed (foundercal) with the official route printed on the captured event pages.",
+  "20 dated 2027 events are captured (9 miragather, 4 createwith, 7 foundercal); 6 candidates are declared excluded with reasons (2026 dates, Eindhoven city, snippet-only 2026 DBW, owner's past luma events).",
+  "Photos are a separate research lane and have not run; operator-gallery inventory with filename/alt-derived view kinds is recorded per venue record (evidence.photos), never visually verified.",
+  "The aitinkerers.org/all_cities page is a 403 Cloudflare challenge shell on direct fetch (recorded); the jina reader fallback and the direct chapter fetch confirm the Amsterdam chapter."
+ ],
+ "recommendation": {
+  "selected_venue": null,
+  "rationale": "No venue or date is selected. The assessed set contains 24 date-independent venue records (20 open, 4 closed) with mixed documented capacity, price, operating-window and facility evidence; 13 carry a printed EUR price converted at the dated FX rate (count rule: cost_basis published_rate or estimated_from_rate in venues.raw.json). Use the records and their verification questions to choose after availability, written quotes and event requirements are confirmed. This brief makes no date recommendation."
+ }
+}

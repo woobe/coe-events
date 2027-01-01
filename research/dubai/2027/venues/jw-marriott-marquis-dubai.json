@@ -1,0 +1,285 @@
+{
+  "record": "run-a-venue-deep-dive/1",
+  "city": "dubai",
+  "task": "t_bc6a7bdf",
+  "generated_at": "2026-12-07",
+  "generated_by": "jnr-research",
+  "slug_rule_note": "slug = venue name lowercased, non-alphanumerics to hyphens (Munich precedent, t_f54d3d31).",
+  "schema_note": "Follows the Munich precedent structure (research/munich/2027/venues/impact-hub-munich.json) and the Chicago T04 set (research/chicago/2027/venues/). Deep-dive research record; the authoritative store-schema gate is the later deep-dive->store bridge.",
+  "event_context": {
+    "event": "Decentralized AI Day",
+    "attendance_target": "50 attendees (T13 card)",
+    "time_window": "preferred 09:00-21:00; acceptable 09:00-17:00 (T13 card common research rules)",
+    "soft_budget_usd": 5000,
+    "planning_year": 2027,
+    "date_rule": "never recommend a date (T13 card)",
+    "source": "T13 card body (global card contract + common research rules) and memory_bank.md per-city pipeline"
+  },
+  "slug": "jw-marriott-marquis-dubai",
+  "name": "JW Marriott Marquis Hotel Dubai",
+  "city_slug": "dubai",
+  "category": "hotel-conference",
+  "venue_status": "open",
+  "venue_status_note": "Open. The live marriott.com events page markets \"flexible conference and large event venues including the spectacular Dubai Ballroom\" with an RFP booking route; the venue FAQ states \"JW Marriott Marquis Hotel Dubai has 34 event rooms.\"",
+  "address": "Sheikh Zayed Road, Business Bay, Dubai 121000, United Arab Emirates",
+  "address_note": "District resolved: the hotel's own JSON-LD states streetAddress 'Sheikh Zayed Road, Business Bay', addressLocality 'Dubai', postalCode '121000', addressCountry 'AE'. Nominatim hit: 'JW Marriott Marquis Hotel', شارع الشيخ زايد (English: 'Sheikh Zayed Road'), الخليج التجاري (English: 'Business Bay'), دبي (English: 'Dubai') — name and district match.",
+  "address_verified_from": [
+    "captures/venues/jw-marriott-marquis-dubai/events.html (JSON-LD Hotel address)",
+    "captures/geo/jw-marriott-marquis-dubai-nominatim.json (display_name)"
+  ],
+  "capacity_comfortable": 50,
+  "capacity_basis": "venue_claim — Marquis Lounge maximumAttendeeCapacity '50' (JSON-LD; 3078.5 sq ft; setup table: 30 theater / 15 schoolroom / 27 conference / 27 U-Shape / 50 reception / 30 banquet). Majlis 1-3 each publish 70 theater / 50 reception / 60 banquet; Al Safa 1&2 publish 80. NOTE: for a 50-pax conference/U-Shape WORKING session the published per-room figures are lower (Al Safa 1&2: conference 36 / U-Shape 36; Majlis: conference 27 / U-Shape 30) — the 50-scale figures are reception/banquet/theatre. Confirm the working-session configuration with the hotel.",
+  "capacity_note": "The venue FAQ says 34 event rooms; the JSON-LD containsPlace lists 48 entries including room combinations, terraces and the Pool Deck (largest: Dubai Ballroom 1380 / 14,983.5 sq ft; Emirates Ballroom 900; Pool Deck 800 reception / 20,150.2 sq ft outdoor). Room names carry no English translation need (Arabic room names: 'Al Safa' = English: 'The Spring'; 'Majlis' = English: 'sitting room/council hall' — rule #168).",
+  "capacity_public_stated": [
+    {
+      "space": "Marquis Lounge",
+      "capacity": "JSON-LD maximumAttendeeCapacity 50 (3078.5 sq ft); setup table '30 15 27 27 50 30' (theater/schoolroom/conference/U-Shape/reception/banquet)",
+      "capture": "captures/venues/jw-marriott-marquis-dubai/events.html",
+      "locator": "'\"name\": \"Marquis Lounge\", \"maximumAttendeeCapacity\": \"50\"' + 'Marquis Lounge 72.2x42.7x9.8 3078.5 30 15 27 27 50 30'"
+    },
+    {
+      "space": "Majlis 1 / Majlis 2 / Majlis 3",
+      "capacity": "each: 70 theater / 30 schoolroom / 27 conference / 30 U-Shape / 50 reception / 60 banquet (1356.3 / 1291.7 / 1291.7 sq ft)",
+      "capture": "captures/venues/jw-marriott-marquis-dubai/events.html",
+      "locator": "'Majlis 1 29.5x45.9x11.2 1356.3 70 30 27 30 50 60'"
+    },
+    {
+      "space": "Al Safa 1 & 2",
+      "capacity": "80 theater / 48 schoolroom / 36 conference / 36 U-Shape / 80 reception / 80 banquet (3013.9 sq ft)",
+      "capture": "captures/venues/jw-marriott-marquis-dubai/events.html",
+      "locator": "'Al Safa 1 & 2 52.5x42.7x9.2 3013.9 80 48 36 36 80 80'"
+    },
+    {
+      "space": "Dubai Ballroom (largest)",
+      "capacity": "1380 (14,983.5 sq ft); FAQ: 'The largest capacity event room is the Dubai Ballroom. It has a capacity of 1380.'",
+      "capture": "captures/venues/jw-marriott-marquis-dubai/events.html",
+      "locator": "'\"name\": \"Dubai Ballroom\", \"maximumAttendeeCapacity\": \"1380\"' + FAQ answer"
+    },
+    {
+      "space": "Pool Deck (outdoor, Aqua Pooldeck)",
+      "capacity": "800 reception / 500 banquet (20,150.2 sq ft)",
+      "capture": "captures/venues/jw-marriott-marquis-dubai/events.html",
+      "locator": "'Pool Deck 255.9x78.7x0 20150.2 - - - - 800 500'"
+    },
+    {
+      "space": "Salon 8A - 8C Terrace (outdoor)",
+      "capacity": "100 reception / 100 banquet (6027.8 sq ft)",
+      "capture": "captures/venues/jw-marriott-marquis-dubai/events.html",
+      "locator": "'Salon 8A - 8C Terrace 131.2x45.9x0 6027.8 - - - - 100 100'"
+    }
+  ],
+  "screen_status": "partial — the venue's Equipment and Services AV list includes '35MM Projector', 'LCD Projector', 'Overhead Projector', 'TV', 'PA System', 'Microphone', 'Teleconferencing', 'Videoconferencing' and 'AV Technician'; marketing line: 'modern AV facilities for every event'. No per-room screen specification published.",
+  "wifi_status": "confirmed — 'Our luxury event venues offer high-speed internet access and modern AV facilities for every event'; 'Wireless Internet' is listed in the Equipment and Services AV list.",
+  "catering_policy": "in-house catering offered — 'Enhance your event with a customized menu prepared by our talented on-site culinary team.' The venue FAQ: 'JW Marriott Marquis Hotel Dubai provides wedding services' (Yes). No outside-caterer policy published.",
+  "recording_suitability": "partial — the Equipment and Services list includes 'TV Production Service Provider', 'Video Camera', 'Teleconferencing' and 'Videoconferencing'; no self-service recording/streaming statement published.",
+  "technical_facts": {
+    "screen": {
+      "status": "partial",
+      "evidence": "AV equipment list: '35MM Projector AV Technician LCD Projector Microphone Overhead Projector PA System TV TV Production Service Provider Teleconferencing Video Camera Videoconferencing Wireless Internet'; 'modern AV facilities for every event'.",
+      "captures": [
+        "captures/venues/jw-marriott-marquis-dubai/events.html"
+      ]
+    },
+    "wifi": {
+      "status": "confirmed",
+      "evidence": "'high-speed internet access and modern AV facilities for every event'; 'Wireless Internet' in the Equipment and Services list.",
+      "captures": [
+        "captures/venues/jw-marriott-marquis-dubai/events.html"
+      ]
+    },
+    "recording": {
+      "status": "partial",
+      "evidence": "'TV Production Service Provider', 'Video Camera', 'Teleconferencing', 'Videoconferencing' in the Equipment and Services list.",
+      "captures": [
+        "captures/venues/jw-marriott-marquis-dubai/events.html"
+      ]
+    },
+    "catering": {
+      "status": "in_house_catering_offered",
+      "evidence": "'customized menu prepared by our talented on-site culinary team'; wedding services FAQ = Yes.",
+      "captures": [
+        "captures/venues/jw-marriott-marquis-dubai/events.html"
+      ]
+    }
+  },
+  "estimated_cost_usd": null,
+  "cost_basis": "unknown — no rental rate published on the events page; the route is the Marriott RFP (event-profile) form.",
+  "cost_local_amount": null,
+  "cost_local_currency": null,
+  "hourly_rate_usd": null,
+  "estimated_hours": null,
+  "rate_estimate_note": null,
+  "hourly_rate_local": null,
+  "rate_currency": null,
+  "cost_rate_unit": "unknown",
+  "cost_evidence": {
+    "value": null,
+    "status": "No priced terms published on the captured events page.",
+    "capture": "captures/venues/jw-marriott-marquis-dubai/events.html",
+    "quotes": []
+  },
+  "booking_url": "https://www.marriott.com/meetings-events/rfp/event-profile.mi?marshaCode=dxbjw",
+  "booking_path": {
+    "official": {
+      "route": "Marriott RFP form (marriott.com/meetings-events/rfp/event-profile.mi?marshaCode=dxbjw), linked from the FAQ answer 'How do I book a meeting or event at JW Marriott Marquis Hotel Dubai?'; hotel telephone +971 4-414-0000 (JSON-LD).",
+      "capture": "captures/venues/jw-marriott-marquis-dubai/events.html",
+      "quotes": [
+        "https://www.marriott.com/meetings-events/rfp/event-profile.mi?marshaCode=dxbjw",
+        "+971 4-414-0000"
+      ]
+    },
+    "agency": {
+      "route": null,
+      "captures": []
+    }
+  },
+  "opening_hours": "Not published on the captured events page.",
+  "closing_time": null,
+  "max_booking_hours": null,
+  "event_window_status": "unknown",
+  "event_window_evidence": null,
+  "event_window": {
+    "supports_09_17_day": "unknown — no event access hours or booking windows published on the captured events page.",
+    "note": "Question for the venue: what are the access hours on a booked event day (09:00-21:00 preferred, 09:00-17:00 acceptable)?",
+    "capture": "captures/venues/jw-marriott-marquis-dubai/events.html"
+  },
+  "latitude": 25.1856856,
+  "longitude": 55.2580874,
+  "geo": {
+    "method": "Nominatim geocode AFTER address verification (hotel JSON-LD 'Sheikh Zayed Road, Business Bay'). Single query hit the hotel itself.",
+    "address_verified_from": "captures/venues/jw-marriott-marquis-dubai/events.html (JSON-LD Hotel address)",
+    "nominatim_result": "HIT 25.1856856,55.2580874 'JW Marriott Marquis Hotel, شارع الشيخ زايد, الخليج التجاري, دبي, الإمارات العربية المتحدة' (English: 'JW Marriott Marquis Hotel, Sheikh Zayed Road, Business Bay, Dubai')",
+    "capture": "captures/geo/jw-marriott-marquis-dubai-nominatim.json",
+    "source_capture": "captures/venues/jw-marriott-marquis-dubai/events.html",
+    "failed_lookups": []
+  },
+  "photos": {
+    "operator_gallery": {
+      "source": "marriott.com events page (Scene7 CDN marriott.scene7.com / s7d1.scene7.com + cache.marriott.com).",
+      "count": 3,
+      "files": [
+        {
+          "file": "dxbjw-exterior-0210.jpg",
+          "url": "https://cache.marriott.com/content/dam/marriott-digital/jw/emea/hws/d/dxbjw/en_us/photo/unlimited/assets/dxbjw-exterior-0210.jpg",
+          "alt": "JW Marriott Marquis Hotel Dubai exterior",
+          "view_kind": "venue-view (filename/alt-derived; not visually verified)"
+        },
+        {
+          "file": "jw-dxbjw-vault-city-view-22063",
+          "url": "https://s7d1.scene7.com/is/image/marriotts7prod/jw-dxbjw-vault-city-view-22063:Square?output-quality=70&interpolation=progressive-",
+          "alt": "Vault city view (hotel interior/lounge)",
+          "view_kind": "lounge (filename/alt-derived; not visually verified)"
+        },
+        {
+          "file": "mc-dxbpj-corporate-meeting-32079",
+          "url": "https://s7d1.scene7.com/is/image/marriotts7prod/mc-dxbpj-corporate-meeting-32079:Square?output-quality=70&interpolation=progressive-bilinear",
+          "alt": "Corporate meeting (note: 'dxbpj' code suggests possible Marriott-group stock imagery, not necessarily this hotel's rooms)",
+          "view_kind": "conference-room (filename/alt-derived; not visually verified)"
+        }
+      ],
+      "rights": "Marriott International (marriott.scene7.com / cache.marriott.com); no image-licence statement in the captured page.",
+      "captures": [
+        "captures/venues/jw-marriott-marquis-dubai/events.html"
+      ],
+      "note": "view kinds are filename/alt-derived, NOT visually verified (no vision tooling in this lane). Allowlist decisions belong to the photo card (#217). Room-specific event photos are not in the capture — flagged for #217."
+    },
+    "wikimedia": "Not used — the operator's own gallery depicts the spaces (rule: Wikimedia only where it depicts the room).",
+    "withheld": []
+  },
+  "food_drink_checks": {
+    "venue_catering": {
+      "status": "in_house_catering_offered",
+      "detail": "'Enhance your event with a customized menu prepared by our talented on-site culinary team.' Wedding services: Yes (venue FAQ).",
+      "capture": "captures/venues/jw-marriott-marquis-dubai/events.html",
+      "question": "What does in-house catering for a private 50-pax event include, and may we bring outside caterers?"
+    },
+    "delivery_allowed": {
+      "status": "unknown",
+      "detail": "Not stated on the captured events page.",
+      "question": "Are catering deliveries and self-arranged outside caterers allowed for a booked event, and until what time?",
+      "captures": [
+        "captures/venues/jw-marriott-marquis-dubai/events.html"
+      ]
+    },
+    "alcohol_allowed": {
+      "status": "unknown_event_licence_question",
+      "detail": "The hotel operates bars/restaurants, but no captured page states whether alcohol may be served at a private event — a hotel bar is never a yes; this is an event-licence question.",
+      "capture": "captures/venues/jw-marriott-marquis-dubai/events.html",
+      "question": "May alcohol be served at a privately-organised community event (which drinks, who may serve, what licence applies)?"
+    }
+  },
+  "transit": {
+    "status": "likely_not_stated_by_venue",
+    "detail": "The hotel's own events page names NO metro station. The hotel sits on Sheikh Zayed Road in Business Bay (its own JSON-LD + the Nominatim pin 'الخليج التجاري' = Business Bay); T13's Dubai Metro Wikipedia capture is the station reference, but no captured source states which station is nearest or the walking distance.",
+    "question": "Which Dubai Metro station do event attendees use for this Business Bay location, and what is the walking distance + last-train time on the event day?",
+    "captures": [
+      "captures/venues/jw-marriott-marquis-dubai/events.html",
+      "captures/geo/jw-marriott-marquis-dubai-nominatim.json",
+      "captures/discovery/dubai-metro-wikipedia.html"
+    ]
+  },
+  "source_url": "https://www.marriott.com/en-us/hotels/dxbjw-jw-marriott-marquis-hotel-dubai/events/",
+  "source_title": "JW Marriott Marquis Hotel Dubai meetings & events",
+  "source_title_note": null,
+  "accessed_on": "2026-12-07",
+  "candidate_source": {
+    "name": "JW Marriott Marquis Hotel Dubai",
+    "source_url": "https://www.marriott.com/en-us/hotels/dxbjw-jw-marriott-marquis-hotel-dubai/events/",
+    "accessed_on": "2026-12-07",
+    "capture": "captures/discovery/jw-marriott-marriott.html",
+    "capacity_public": "T13 lead capture of the same marriott.com events page; full room table (48 JSON-LD entries incl. combinations) resolved at deep-dive",
+    "fit_reason": "Business Bay hotel on Sheikh Zayed Road with 34 event rooms per its FAQ; the Marquis Lounge publishes maximumAttendeeCapacity 50 — an exact 50-pax figure."
+  },
+  "sources": [
+    {
+      "url": "https://www.marriott.com/en-us/hotels/dxbjw-jw-marriott-marquis-hotel-dubai/events/",
+      "title": "JW Marriott Marquis Hotel Dubai meetings & events",
+      "http_code": "200",
+      "accessed_on": "2026-12-07",
+      "capture": "captures/venues/jw-marriott-marquis-dubai/events.html",
+      "role": "primary: JSON-LD address + 48-entry room table (capacities/areas), setup tables, AV/Wi-Fi equipment list, catering statement, FAQ (34 rooms, largest room, wedding services, booking route)"
+    },
+    {
+      "url": "https://www.marriott.com/en-us/hotels/dxbjw-jw-marriott-marquis-hotel-dubai/events/",
+      "title": "(T13 discovery capture of the same page)",
+      "http_code": "200",
+      "accessed_on": "2026-12-07",
+      "capture": "captures/discovery/jw-marriott-marriott.html",
+      "role": "secondary: T13 lead capture"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Dubai_Metro",
+      "title": "Dubai Metro (T13 discovery capture)",
+      "http_code": "200",
+      "accessed_on": "2026-12-07",
+      "capture": "captures/discovery/dubai-metro-wikipedia.html",
+      "role": "transit reference (station list); nearest station not stated for this hotel"
+    }
+  ],
+  "needs_human_verify": true,
+  "verification_questions": [
+    "What are the 2027 RFP rates/packages for a 50-pax event, and which room supports a 50-pax conference/U-Shape working session (published conference/U-Shape figures top out at 36)?",
+    "What event access hours are available on a booked day (09:00-21:00 preferred, 09:00-17:00 acceptable)?",
+    "What does in-house catering include, and may outside caterers be brought in?",
+    "Are catering deliveries allowed, and until what time?",
+    "May alcohol be served at a private event (which drinks, who may serve, what licence)?",
+    "May we record/stream our session (the AV list offers a TV production service provider)?",
+    "Which Dubai Metro station do attendees use for the Business Bay location, and what is the walking distance/last train?"
+  ],
+  "verification_question_kinds": [
+    "cost_unknown",
+    "availability",
+    "capacity_confirm",
+    "catering_policy",
+    "delivery",
+    "alcohol_licence",
+    "recording",
+    "location"
+  ],
+  "access_issues": [],
+  "notes": [
+    "Room-name translations (rule #168): 'Al Safa' — English: 'The Spring'; 'Majlis' — English: 'sitting room / council hall'.",
+    "The Dubai Ballroom transforms (Sections 1-3: 360/576/360) and has a 500-capacity pre-function area; the Emirates Ballroom sections 1-6 (182/182/182/182/84/84) with a 350-capacity pre-function area.",
+    "The venue FAQ says 34 event rooms; the JSON-LD lists 48 entries including combinations, terraces and the Pool Deck — the discrepancy is combinations counted differently; both figures are recorded as published."
+  ]
+}

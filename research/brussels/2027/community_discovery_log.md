@@ -1,0 +1,9 @@
+# Community discovery log — Brussels 2027
+
+Access date: 2026-12-29. 9 groups in `communities.raw.json`, each with a real group/contact URL and its own capture. Generic Meetup or Luma roots and "Group not found" pages are not counted as contact routes.
+
+- Required source checks: `miragather.com`, `miragather.com/?tab=side`, `miragather.com/ai` returned Cloudflare 403 blocks (`captures/miragather_root.html`, `_side.html`, `_ai.html`); `aitinkerers.org/all_cities` is a "Just a moment..." challenge shell (`captures/aitinkerers_all_cities.html`); `luma.com/decentralized_ai_events?period=past` returned 200 (`captures/luma_decentralized_past.html`) and prints two 2027 non-Brussels organiser events (Lisbon 2027-02-27, Boston 2027-03-13), both recorded in `events_2027.json` with `excluded_non_brussels`.
+- AI/data: AI Community Belgium (4,185 members; formerly Data Science Belgium Community), Belgium AI Machine Learning and Computer Vision Meetup (634), OpenClaw User Group Belgium (87), AI Tinkerers - Belgium (no member count), Graph Database - Belgium (924).
+- Web3: Blockchain Brussels (1,115; prints Telegram channel http://bit.ly/2OQLDP0 and website https://www.blockchainbrussels.org which returned 403), DAO Brussels (960; monthly Crypto Wednesday at Commons Hub Brussels).
+- Start-up/builders: Startup Investor Accelerator Benelux (168; prints Luma registration links), Commons Hub Brussels (prints hello@commonshub.brussels and https://commonshub.brussels/contact).
+- Failed/empty fetches recorded, not counted: `community_bxl_ai`, `community_data_bxl`, `community_web3_belgium`, `community_founders_bxl` ("Group not found"); `community_commonshub.html` (503); `community_betagroup.html`, `community_startup_bxl.html` (http_code 0, no saved file in `fetchlog_all.json`); `community_aitinkerers_bxl.html`, `community_blockchain_org.html` (403).

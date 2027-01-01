@@ -1,0 +1,192 @@
+{
+  "record": "run-a-venue-deep-dive/1",
+  "city": "chicago",
+  "task": "t_923d4580",
+  "generated_at": "2026-12-06",
+  "generated_by": "jnr-research",
+  "slug_rule_note": "slug = venue name lowercased, non-alphanumerics to hyphens (Munich precedent, t_f54d3d31). The Munich batch used a country-suffixed city slug ('munich-de'); the Chicago tree uses the plain slug 'chicago' (per research/chicago/2027/candidates.json).",
+  "schema_note": "Follows the Munich precedent structure (research/munich/2027/venues/impact-hub-munich.json) with Chicago/T04 additions: (1) every photo file carries a 'view_kind' derived from filename/alt context — image content NOT visually verified (no vision tooling in this lane; allowlist decisions belong to T09/#217); (2) closed-venue rows are retained with venue_status 'closed'; (3) fused AV+Wi-Fi verification questions are split into separate screen and wifi kinds per ruling #200. All prices are USD — no FX conversion applies; rate evidence dated 2026-12-06.",
+  "event_context": "Decentralized AI Day profile (from T03 candidates.json): 50 attendees; preferred 09:00-21:00, acceptable 09:00-17:00; soft budget USD 5,000; planning year 2027; never recommend a date. No scoring in this lane.",
+  "slug": "1871",
+  "name": "1871",
+  "city_slug": "chicago",
+  "category": "coworking-tech-hub",
+  "venue_status": "open",
+  "venue_status_note": "Operating nonprofit 'Independent Innovation hub' (homepage title '1871 - Independent Innovation hub', live-captured 2026-12-06). The live event pages 1871.com/events-host and /host-your-event returned HTTP 404 from this host on 2026-12-06 (kept as fetch-failure evidence in captures/discovery/); room/capacity/contact content was captured from Wayback Machine snapshots instead (see access_issues).",
+  "address": "222 W. Merchandise Mart Plaza, Suite 1212, Chicago, IL 60654",
+  "address_note": "Two 1871 sources agree on the building: the host-your-event page contact block gives '222 W. Merchandise Mart Plaza Suite 1212 Chicago, IL 60654' with phone 312.239.0310 (email Cloudflare-obfuscated in the capture); the events-host page says 'Our Chicago office @ 222 W Merchandise Mart Plaza'. The recorded address is the host-your-event form.",
+  "address_verified_from": [
+    "captures/venues/1871/wayback-host-your-event.html ('222 W. Merchandise Mart Plaza Suite 1212 Chicago, IL 60654' + '312.239.0310' in the contact block)",
+    "captures/discovery/1871-events-host-wayback.html ('Our Chicago office @ 222 W Merchandise Mart Plaza')"
+  ],
+  "capacity_comfortable": 100,
+  "capacity_basis": "classroom (Auditorium) — the published configuration closest to a 50-person working session",
+  "capacity_note": "Flagship room = Auditorium: 'Capacities: 275 cocktail, 225 theater, 100 classroom, 40 u-shape, 80 pods' (events-host page). The host-your-event page gives a different headline figure — 'our main Auditorium (capacity 300)' — an internal inconsistency between the two 1871 pages, recorded not resolved. Smaller rooms: classroom '100 theater, 48 pods, 36 u-shape, 80 classroom'; classroom '60 theater, 34 u-shape, 42 pods, 44 classroom'; classroom '36 theater, 16 pods, 20 u-shape, 24 classroom'; conference rooms 'capacity 6-15'. All comfortably cover a 50-attendee event in multiple configurations.",
+  "capacity_public_stated": [
+    {"space": "Auditorium", "capacity": "275 cocktail, 225 theater, 100 classroom, 40 u-shape, 80 pods", "capture": "captures/discovery/1871-events-host-wayback.html", "locator": "'Capacities: 275 cocktail, 225 theater, 100 classroom, 40 u-shape, 80 pods'"},
+    {"space": "Auditorium (host-your-event page)", "capacity": "300", "capture": "captures/venues/1871/wayback-host-your-event.html", "locator": "'our main Auditorium (capacity 300), classrooms (capacity 20-80), and a range of conference rooms (capacity 6-15)' — conflicts with the events-host figure of 225 theater; both recorded"},
+    {"space": "Classroom (1.25)", "capacity": "100 theater, 48 pods, 36 u-shape, 80 classroom", "capture": "captures/discovery/1871-events-host-wayback.html", "locator": "'Capacities: 100 theater, 48 pods, 36 u-shape, 80 classroom'"},
+    {"space": "Classroom (3.12)", "capacity": "60 theater, 34 u-shape, 42 pods, 44 classroom", "capture": "captures/discovery/1871-events-host-wayback.html", "locator": "'Capacities: 60 theater, 34 u-shape, 42 pods, 44 classroom'"},
+    {"space": "Classroom (South)", "capacity": "36 theater, 16 pods, 20 u-shape, 24 classroom", "capture": "captures/discovery/1871-events-host-wayback.html", "locator": "'Capacities: 36 theater, 16 pods, 20 u-shape, 24 classroom'"},
+    {"space": "Conference rooms", "capacity": "6-15", "capture": "captures/venues/1871/wayback-host-your-event.html", "locator": "'a range of conference rooms (capacity 6-15)'"}
+  ],
+  "screen_status": "confirmed",
+  "wifi_status": "confirmed",
+  "catering_policy": "outside_caterers_welcome",
+  "recording_suitability": "unknown",
+  "technical_facts": {
+    "screen": {
+      "status": "confirmed",
+      "evidence": "Events capabilities listed on the host-your-event page: 'Capabilities include high-speed WiFi, projectors, microphones, an adjustable stage, podiums, tables, and chairs.' Projectors are listed as standard capability for hired spaces.",
+      "captures": ["captures/venues/1871/wayback-host-your-event.html"]
+    },
+    "wifi": {
+      "status": "confirmed",
+      "evidence": "Same capability line: 'Capabilities include high-speed WiFi, projectors, microphones, an adjustable stage, podiums, tables, and chairs.'",
+      "captures": ["captures/venues/1871/wayback-host-your-event.html"]
+    },
+    "recording": {
+      "status": "unknown",
+      "evidence": "1871 offers video production services ('From basic event coverage to a fully edited and polished sizzle reel, we&#8217;ve got you covered.' — raw capture encodes the apostrophe as &#8217;), which suggests recording is possible, but no captured page states a recording/streaming policy for privately-organised events. Recording policy is a verification question, not a confirmed fact.",
+      "captures": ["captures/venues/1871/wayback-host-your-event.html"]
+    },
+    "catering": {
+      "status": "outside_caterers_welcome",
+      "evidence": "'We welcome all caterers to 1871. As part of our diversity mission, we can also provide recommendations for local woman- and minority-owned food vendors through the 1871 ChiBuys program.' Food is not in-house; external caterers are explicitly welcome.",
+      "captures": ["captures/venues/1871/wayback-host-your-event.html"]
+    }
+  },
+  "estimated_cost_usd": null,
+  "cost_basis": "unknown",
+  "cost_local_amount": null,
+  "cost_local_currency": null,
+  "hourly_rate_usd": null,
+  "estimated_hours": null,
+  "rate_estimate_note": null,
+  "hourly_rate_local": null,
+  "rate_currency": null,
+  "cost_rate_unit": "unknown",
+  "cost_evidence": {
+    "value": null,
+    "status": "No rental rate published on any captured page (events-host Wayback, host-your-event Wayback, homepage — checked 2026-12-06). Booking is enquiry-based: a 'Contact us' button on the events page and a contact block with phone/email on the host-your-event page. cost_unknown question raised.",
+    "capture": "captures/discovery/1871-events-host-wayback.html",
+    "quotes": ["Contact us", "312.239.0310"]
+  },
+  "booking_url": "https://1871.com/events-host",
+  "booking_path": {
+    "official": {
+      "route": "Enquiry-based. The events-host page carries a 'Contact us' button (Elementor contact form section id='contact'); the host-your-event page contact block reads 'Questions? Email [email protected] 222 W. Merchandise Mart Plaza Suite 1212 Chicago, IL 60654 312.239.0310' — the email address is Cloudflare-obfuscated in both captures (raw '[email&#160;protected]' placeholders); no email address was invented. Live URLs returned HTTP 404 on 2026-12-06; working content is the Wayback snapshots cited.",
+      "capture": "captures/venues/1871/wayback-host-your-event.html",
+      "quotes": ["Contact us", "222 W. Merchandise Mart Plaza Suite 1212 Chicago, IL 60654", "312.239.0310"],
+      "phone_capture": "captures/venues/1871/wayback-host-your-event.html ('312.239.0310')"
+    },
+    "agency": {"route": "None — 1871 sells direct; no booking agency appears on any captured page.", "captures": []}
+  },
+  "opening_hours": "unknown — no opening/access hours published on any captured page",
+  "closing_time": null,
+  "max_booking_hours": null,
+  "event_window_status": "unknown",
+  "event_window_evidence": null,
+  "event_window": {
+    "supports_09_17_day": "unknown — no access hours or booking windows are published on any captured page (events-host, host-your-event, homepage).",
+    "note": "Question for the venue: what are the access hours on a booked event day, and are evenings (to 21:00) available? max_booking_hours not published.",
+    "capture": "captures/venues/1871/wayback-host-your-event.html"
+  },
+  "latitude": 41.8885435,
+  "longitude": -87.6353813,
+  "geo": {
+    "method": "Nominatim geocode of the verified address (222 W Merchandise Mart Plaza, Chicago, IL). Address verified from two 1871 captures BEFORE geocoding. Top hit is the Merchandise Mart mall node ('Merchandise Mart, 222, West Merchandise Mart Plaza, River North, Near North Side, Chicago') — building-level pin, the most precise node OSM carries for this address.",
+    "address_verified_from": "captures/venues/1871/wayback-host-your-event.html ('222 W. Merchandise Mart Plaza Suite 1212 Chicago, IL 60654') + captures/discovery/1871-events-host-wayback.html ('Our Chicago office @ 222 W Merchandise Mart Plaza')",
+    "nominatim_result": "Successful address query: mall node 'Merchandise Mart, 222, West Merchandise Mart Plaza, River North, Near North Side, Chicago' at 41.8885435, -87.6353813.",
+    "capture": "captures/geo/1871-nominatim.json",
+    "source_capture": "captures/venues/1871/wayback-host-your-event.html",
+    "failed_lookups": []
+  },
+  "photos": {
+    "operator_gallery": {
+      "source": "1871 events-host page room cards (Wayback snapshot): Auditorium, classrooms 1.25/3.12/South, conference rooms, plus AUD-16.",
+      "count": 6,
+      "files": [
+        {"file": "Section-2-Featured-Spaces_Aud-1024x682.jpg", "url": "https://web.archive.org/web/20250303135359im_/https://1871.com/wp-content/uploads/2020/02/Section-2-Featured-Spaces_Aud-1024x682.jpg", "http_status": 200, "verified_on": "2026-12-06", "capture": "captures/discovery/1871-events-host-wayback.html", "view_kind": "auditorium (filename-derived; not visually verified)"},
+        {"file": "1.25-Classroom-1024x683.jpg", "url": "https://web.archive.org/web/20250303135359im_/https://1871.com/wp-content/uploads/2022/12/1.25-Classroom-1024x683.jpg", "http_status": 200, "verified_on": "2026-12-06", "capture": "captures/discovery/1871-events-host-wayback.html", "view_kind": "classroom (filename-derived; not visually verified)"},
+        {"file": "3.12-classroom-1024x683.jpg", "url": "https://web.archive.org/web/20250303135359im_/https://1871.com/wp-content/uploads/2022/12/3.12-classroom-1024x683.jpg", "http_status": 200, "verified_on": "2026-12-06", "capture": "captures/discovery/1871-events-host-wayback.html", "view_kind": "classroom (filename-derived; not visually verified)"},
+        {"file": "South-classroom-1024x681.png", "url": "https://web.archive.org/web/20250303135359im_/https://1871.com/wp-content/uploads/2022/12/South-classroom-1024x681.png", "http_status": 200, "verified_on": "2026-12-06", "capture": "captures/discovery/1871-events-host-wayback.html", "view_kind": "classroom (filename-derived; not visually verified)"},
+        {"file": "conference-rooms-1024x683.jpg", "url": "https://web.archive.org/web/20250303135359im_/https://1871.com/wp-content/uploads/2022/12/conference-rooms-1024x683.jpg", "http_status": 200, "verified_on": "2026-12-06", "capture": "captures/discovery/1871-events-host-wayback.html", "view_kind": "conference-room (filename-derived; not visually verified)"},
+        {"file": "AUD-16.jpg", "url": "https://web.archive.org/web/20250303135359im_/https://1871.com/wp-content/uploads/2023/10/AUD-16.jpg", "http_status": 429, "verified_on": "2026-12-06", "capture": "captures/discovery/1871-events-host-wayback.html", "view_kind": "auditorium (filename-derived; not visually verified)", "note": "HEAD check returned HTTP 429 (Wayback rate limit) on 2026-12-06; retry also failed — URL recorded from the capture, liveness unconfirmed."}
+      ],
+      "rights": "1871's own site via Wayback Machine snapshot; no image-licence statement in the capture — research reference only, no redistribution rights recorded.",
+      "captures": ["captures/discovery/1871-events-host-wayback.html", "captures/venues/1871/wayback-host-your-event.html"],
+      "note": "Room-card photos depict the bookable rooms by filename (Aud, Classroom 1.25/3.12/South, conference rooms, AUD-16); image content not visually verified (no vision tooling in this lane). Logo/favicon crops excluded as non-room assets. Allowlist decisions belong to T09 (#217) — candidates recorded only."
+    },
+    "wikimedia": "Not used — the operator's own gallery depicts the bookable rooms (rule: Wikimedia only where it depicts the room).",
+    "withheld": []
+  },
+  "food_drink_checks": {
+    "venue_catering": {
+      "status": "outside_caterers_welcome",
+      "detail": "'We welcome all caterers to 1871. As part of our diversity mission, we can also provide recommendations for local woman- and minority-owned food vendors through the 1871 ChiBuys program. Together, we can make an impact on our local economy through the power of our wallets. All ChiBuys vendors are experienced in catering events at 1871 and are highly recommended by our team.' No in-house kitchen or in-house catering is stated; external caterers are explicitly welcome.",
+      "capture": "captures/venues/1871/wayback-host-your-event.html",
+      "quotes": ["We welcome all caterers to 1871.", "All ChiBuys vendors are experienced in catering events at 1871 and are highly recommended by our team."]
+    },
+    "delivery_allowed": {
+      "status": "unknown",
+      "detail": "Not stated on any captured page. The 'welcome all caterers' statement implies external caterers may operate in the space, but delivery logistics (dock access, timing, load-in) are not published.",
+      "question": "Are catering deliveries and self-arranged outside caterers allowed for a booked event, and what are the load-in/dock arrangements?",
+      "captures": []
+    },
+    "alcohol_allowed": {
+      "status": "unknown_event_licence_question",
+      "detail": "No captured page states whether alcohol may be served at private events (the word does not appear in the event-space content). Alcohol is an event-licence question — never assumed yes. Route: the 'Contact us' form on the events page / phone 312.239.0310.",
+      "capture": "captures/venues/1871/wayback-host-your-event.html",
+      "question": "May alcohol be served at a privately-organised community event (which drinks, who may serve, what licence applies)?"
+    }
+  },
+  "transit": {
+    "status": "confirmed_building_level",
+    "detail": "1871 is headquartered in THE MART building (222 W Merchandise Mart Plaza). 1871's own captures do not name a station. The building's amenities page (same building, captured 2026-12-06) states: 'THE MART has unbeatable public transit access with a dedicated CTA Brown Line stop in-building and Metra stations within a short walk.' Recorded as a building-level statement sourced from THE MART's amenities page, not from 1871's own pages.",
+    "question": "Confirm with 1871 that event attendees use the in-building Brown Line stop and which entrance.",
+    "captures": ["captures/discovery/mart-amenities.html"]
+  },
+  "source_url": "https://1871.com/events-host",
+  "source_title": "Host - Events - 1871 - Independent Innovation hub",
+  "source_title_note": "Recorded from the Wayback snapshot of 1871.com/events-host (live URL returned HTTP 404 on 2026-12-06). The host-your-event snapshot's title is 'Host Your Event - 1871 Chicago'.",
+  "accessed_on": "2026-12-06",
+  "candidate_source": {
+    "name": "1871",
+    "source_url": "https://1871.com/events-host",
+    "accessed_on": "2026-12-06",
+    "capture": "captures/discovery/1871-events-host-wayback.html",
+    "capacity_public": "Auditorium: 225 theater / 275 cocktail / 100 classroom / 40 u-shape / 80 pods; classrooms 24-100 theater; conference rooms 6-15",
+    "fit_reason": "Nonprofit 'Independent Innovation hub' headquartered in downtown Chicago's historic Merchandise Mart; 'hosts the best of tech gathers happening in Chicago' with flexible event spaces (Auditorium, classrooms, breakout rooms) and a 'Contact us' enquiry route. Live 1871.com/events-host and /host-your-event returned HTTP 404 from this host on 2026-12-06; content captured from a Wayback Machine snapshot (see dispositions)."
+  },
+  "sources": [
+    {"url": "https://1871.com/events-host", "title": "Host - Events - 1871 - Independent Innovation hub", "http_code": "404 live / 200 via Wayback", "accessed_on": "2026-12-06", "capture": "captures/discovery/1871-events-host-wayback.html", "role": "candidate source (discovery capture): Auditorium + classroom capacity table, room descriptions; fetched via https://web.archive.org/web/2026/https://1871.com/events-host"},
+    {"url": "https://web.archive.org/web/2026/https://1871.com/host-your-event", "title": "Host Your Event - 1871 Chicago", "http_code": 200, "accessed_on": "2026-12-06", "capture": "captures/venues/1871/wayback-host-your-event.html", "role": "venue-phase capture: 'main Auditorium (capacity 300), classrooms (capacity 20-80), conference rooms (capacity 6-15)'; capability line (WiFi, projectors, microphones, stage, podiums); catering recommendations (ChiBuys); contact block (address, 312.239.0310, Cloudflare-obfuscated email); video-coverage service line"},
+    {"url": "https://1871.com/", "title": "1871 - Independent Innovation hub", "http_code": 200, "accessed_on": "2026-12-06", "capture": "captures/discovery/1871-home.html", "role": "homepage: positioning ('Independent Innovation hub'); no hours, rates or transit"},
+    {"url": "https://www.themart.com/amenities/", "title": "THE MART amenities (building-level)", "http_code": 200, "accessed_on": "2026-12-06", "capture": "captures/discovery/mart-amenities.html", "role": "building transit statement: 'dedicated CTA Brown Line stop in-building'; '15 reservable rooms from 1 person to 300 people' (THE MART conference centre — separate bookable entity from 1871)"},
+    {"url": "https://nominatim.openstreetmap.org/search?format=jsonv2&limit=3&addressdetails=1&q=222+W+Merchandise+Mart+Plaza%2C+Chicago%2C+IL", "title": "Nominatim geocode response (JSON)", "http_code": 200, "accessed_on": "2026-12-06", "capture": "captures/geo/1871-nominatim.json", "role": "coordinate derivation: Merchandise Mart mall node at the verified address"}
+  ],
+  "needs_human_verify": true,
+  "verification_questions": [
+    "Cost: no published rental rate. Request a written quote for the Auditorium (225 theater / 100 classroom) for a 09:00-17:00 day including projectors and any AV support — does it stay within the USD 5,000 soft budget?",
+    "Capacity inconsistency: the events-host page says Auditorium '225 theater' while the host-your-event page says 'capacity 300' — which figure is current for 2027 bookings?",
+    "Alcohol: may alcohol be served at a privately-organised community event (event-licence question — never assumed)?",
+    "Recording: is self-run recording/streaming permitted in hired rooms? 1871 advertises video-coverage services but states no policy.",
+    "Access: what are the event access hours (preferred window 09:00-21:00; acceptable 09:00-17:00) and is evening access available?",
+    "Delivery: are catering deliveries/self-arranged caterers allowed and what are the load-in arrangements?",
+    "Live pages: 1871.com/events-host and /host-your-event returned HTTP 404 on 2026-12-06 — confirm the current booking route (the Wayback snapshots may be stale)."
+  ],
+  "verification_question_kinds": ["cost_unknown", "capacity_conflict", "alcohol_licence", "recording", "availability", "delivery", "access_route"],
+  "access_issues": [
+    "1871.com/events-host and 1871.com/host-your-event returned HTTP 404 from this host on 2026-12-06 — working content captured via Wayback Machine (captures/discovery/1871-events-host-wayback.html, captures/venues/1871/wayback-host-your-event.html); 404 pages kept as fetch-failure evidence (captures/discovery/1871-events-host.html, 1871-events-host-v2.html, 1871-host-your-event.html).",
+    "Email addresses in the 1871 captures are Cloudflare-obfuscated ('[email&#160;protected]' placeholders); no email address was invented.",
+    "One photo URL (AUD-16.jpg via Wayback) returned HTTP 429 on HEAD check — recorded, liveness unconfirmed."
+  ],
+  "notes": [
+    "1871 and THE MART/WorkLife Meetings share the Merchandise Mart building but are separate bookable venues; both are kept as separate records per T03.",
+    "Quotes are recorded as exact substrings of the cited captures; where the raw HTML encodes entities, the raw form is quoted (e.g. '&#8217;' for an apostrophe in the video-coverage line; '[email&#160;protected]' for obfuscated emails).",
+    "Capacity figures are recorded per room as printed; the events-host vs host-your-event Auditorium discrepancy (225 theater vs 300) is recorded, not resolved.",
+    "Transit is recorded building-level from THE MART's amenities page because 1871's own pages name no station.",
+    "No git commands run; memory_bank.md untouched (manager-owned); no cards created; other cities' trees untouched."
+  ]
+}

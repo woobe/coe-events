@@ -1,0 +1,897 @@
+{
+ "kind": "venue-discovery-candidates",
+ "schema": "coe-events-discovery/1",
+ "city": "bengaluru-in",
+ "city_name": "Bengaluru",
+ "period": "2027",
+ "phase": "blr2-discovery",
+ "task_id": "t_6775c4cc",
+ "generated_on": "2026-12-09",
+ "platform_note": "No Bengaluru coverage in the plan-event venue-platform registry: venue_platform_instructions.py --city bengaluru-in printed 'Bookable marketplace first-pass for bengaluru-in: No active platform coverage in registry; standard web discovery used.'; --city bengaluru / bangalore-in / bangalore each printed \"error: unknown city '<slug>'; the city must be an existing cities.json slug or alias\" (captures/discovery/platform-helper-output.txt, 2026-12-09). grep -c -i bengaluru|bangalore|india references/venue_platforms.json -> 0/0/0. bengaluru-in IS a cities.json slug (BLR1 onboarding t_27e4a982, approved 2026-12-08). Standard web discovery was used.",
+ "event_context": {
+  "event": "Decentralized AI Day",
+  "attendance_target": "50 attendees (BLR2 card contract)",
+  "time_window": "preferred 09:00-21:00; acceptable 09:00-17:00 if the venue is strong (BLR2 card)",
+  "soft_budget": "local INR venue costs scored against the USD 5,000 soft budget per the bengaluru-in cities.json date_window_note; may be exceeded when a venue meets many needs (BLR2 card)",
+  "planning_year": 2027,
+  "date_rule": "never recommend a date (BLR2 card); the 2027 window covers 2027-01-01 through 2027-12-31, Saturday events preferred (cities.json bengaluru-in date_window_note)",
+  "source": "BLR2 card body (scope + hard rules), cities.json bengaluru-in record, and memory_bank.md per-city pipeline rules"
+ },
+ "candidate_count": 30,
+ "candidates": [
+  {
+   "name": "ITC Gardenia, a Luxury Collection Hotel, Bengaluru",
+   "cluster": "central-hotels",
+   "category": "hotel-banquet-venue",
+   "status": "open",
+   "district": "No 1, Residency Road, Bengaluru, Karnataka, India, 560025 — itc-gardenia-marriott-events.html capture: 'no 1, residency road, bengaluru, karnataka, india, 560025' (recentlyviewedproperties JSON).",
+   "transit_note": "Unknown — no station named in the captures. Question: which Namma Metro station / BMTC bus stop serves the captured address? (confirm at deep-dive). (MG Road and Cubbon Park stations are plausible candidates for Residency Road — confirm at deep-dive).",
+   "source_url": "https://marriott.com/en-us/hotels/blrgl-itc-gardenia-a-luxury-collection-hotel-bengaluru/events",
+   "additional_sources": [
+    "https://itchotels.com/content/dam/itchotels/in/umbrella/itc/hotels/itcgardenia-bengaluru/documents/ITC-Gardenia-banquet-capacity-chart.pdf"
+   ],
+   "capture": "captures/discovery/itc-gardenia-marriott-events.html",
+   "additional_captures": [
+    "captures/discovery/itc-gardenia-capacity-pdf.pdf"
+   ],
+   "locator": "itc-gardenia-marriott-events.html — 'itc gardenia, a luxury collection hotel, bengaluru has 12 event rooms.', 'the largest capacity event room is the the mysore hall. it has a capacity of 650.', '12 event rooms 2434 sq mt total event space 650 capacity largest space 12 breakout rooms', 'the plumeria -x-x- 832.1 50 24 35 24 50 35', 'the plumeria dimensions (lxwxh) -x-x- area (sq.ft) 832.1 theater 50 schoolroom 24 conference 35 u-shape 24 reception 50 banquet 35', 'the magnolia -x-x- 1650.1 150 50 60 36 150 60', 'start planning your meetings or events here', 'start your plan here', 'no 1, residency road, bengaluru, karnataka, india, 560025'; itc-gardenia-capacity-pdf.pdf — capacity-chart PDF kept (4.4 MB; per-room text extraction deferred to deep-dive — no PDF text tool on this box; see dispositions).",
+   "fit_reason": "The Plumeria publishes theater 50 / reception 50 (banquet 35) — cells exactly at the 50-person target; the Magnolia (150/50/60) is a step up. Five-star luxury on Residency Road with 12 event rooms for breakouts. Rental rates and a catering price list are not published in the capture (JW Marriott's per-person block is absent here — see price_published).",
+   "capacity_published": "itc-gardenia-marriott-events.html capacity chart (header order 'theater schoolroom conference u-shape reception banquet' per the per-room legend): 'the plumeria -x-x- 832.1 50 24 35 24 50 35' and legend 'the plumeria dimensions (lxwxh) -x-x- area (sq.ft) 832.1 theater 50 schoolroom 24 conference 35 u-shape 24 reception 50 banquet 35'; 'the magnolia -x-x- 1650.1 150 50 60 36 150 60'; stats '12 event rooms 2434 sq mt total event space 650 capacity largest space 12 breakout rooms'; FAQ 'itc gardenia, a luxury collection hotel, bengaluru has 12 event rooms.' + 'the largest capacity event room is the the mysore hall. it has a capacity of 650.'; JSON-LD meetingroom entries: 'the plumeria' maximumattendeecapacity \"50\", 'the magnolia' \"150\", 'the mysore hall' \"650\".",
+   "price_published": "Unknown — no rental rate or catering price published in the marriott events capture (the per-person catering block that the JW Marriott capture carries is absent here). Question: request the banquet/AV quote at deep-dive.",
+   "food_drink_checks": {
+    "venue_catering": "Unknown from captures — no catering description in the marriott events capture. Question: does the hotel cater event F&B, and at what per-plate rate?",
+    "delivery_allowed": "Unknown — not stated in any capture. Question: may outside delivery be brought in?",
+    "alcohol_allowed": "Unknown — event-licence question; the venue's own bar/café is never a yes for event service. Route: venue events/catering office + the address's excise/tax office (Karnataka Excise / Commercial Taxes jurisdiction — the specific office for the address is not stated in any capture — verify, never a desk assignment). Address: No 1, Residency Road, Bengaluru 560025."
+   },
+   "contact_route": "itc-gardenia-marriott-events.html: 'start planning your meetings or events here' route + JSON-LD reserveaction target 'https://www.marriott.com/meetings-events/rfp/event-profile.mi?marshacode=blrgl'.",
+   "accessed_on": "2026-12-09"
+  },
+  {
+   "name": "JW Marriott Hotel Bengaluru",
+   "cluster": "central-hotels",
+   "category": "hotel-banquet-venue",
+   "status": "open",
+   "district": "24/1 Vittal Mallya Road, UB City, Bengaluru, India, 560001 — jw-marriott-blr-events.html capture: '24/1 vittal mallya road, bengaluru, india, 560001'; jw-marriott-blr-cvent.html JSON-LD: '24/1 vittal mallya road ub city', '560001'.",
+   "transit_note": "Unknown — no station named in the captures. Question: which Namma Metro station / BMTC bus stop serves the captured address? (confirm at deep-dive). (Cubbon Park and Indiranagar stations are plausible candidates for UB City/Vittal Mallya Road — confirm at deep-dive).",
+   "source_url": "https://marriott.com/en-us/hotels/blrjw-jw-marriott-hotel-bengaluru/events",
+   "additional_sources": [
+    "https://www.cvent.com/venues/bengaluru/hotel/jw-marriott-hotel-bengaluru/venue-9e768371-d0a2-4dcc-8b5f-fefbf09273fb"
+   ],
+   "capture": "captures/discovery/jw-marriott-blr-events.html",
+   "additional_captures": [
+    "captures/discovery/jw-marriott-blr-cvent.html"
+   ],
+   "locator": "jw-marriott-blr-events.html — 'jw marriott hotel bengaluru has 10 event rooms.', 'the largest capacity event room is the jw lawns. it has a capacity of 1500.', '10 event rooms 1120 sq mt total event space 1500 capacity largest space 10 breakout rooms', 'the living room 79.4x24x36.1 1902 90 60 80 50 100 100', 'the living room dimensions (lxwxh) 79.4x24x36.1 area (sq.ft) 1902 theater 90 schoolroom 60 conference 80 u-shape 50 reception 100 banquet 100', 'catering services afternoon break:₹1000.00 / person coffee break:₹1000.00 / person continental breakfast:₹1250.00 / person dinner:₹2500.00 / person full breakfast:₹1250.00 / person lunch:₹2000.00 / person reception:₹2000.00 / person', '24/1 vittal mallya road, bengaluru, india, 560001'; jw-marriott-blr-cvent.html — 'total meeting space 12,056 sq. ft. guest rooms 281', 'available meeting rooms 10', 'the grand ballroom 5,016.0 sq. ft. 85.3 x 59.1 sq. ft. 105.0 ft. 500 120 320 500 180 240'.",
+   "fit_reason": "The Living Room publishes u-shape 50 / reception 100 / banquet 100 — the 50-person target sits inside published cells; the capture carries the only complete INR per-person catering price list among the hotel leads (₹1,000-₹2,500). Five-star at UB City/Vittal Mallya Road; 10 event rooms for breakouts; Grand Ballroom 500 for scale.",
+   "capacity_published": "jw-marriott-blr-events.html chart: 'the living room 79.4x24x36.1 1902 90 60 80 50 100 100' (legend: 'the living room dimensions (lxwxh) 79.4x24x36.1 area (sq.ft) 1902 theater 90 schoolroom 60 conference 80 u-shape 50 reception 100 banquet 100'); 'jw lawns 334.7x255.9x- 7954.6 600 300 150 150 1500 800'; stats '10 event rooms 1120 sq mt total event space 1500 capacity largest space 10 breakout rooms'; FAQ 'jw marriott hotel bengaluru has 10 event rooms.' + 'the largest capacity event room is the jw lawns. it has a capacity of 1500.'; cvent: 'total meeting space 12,056 sq. ft.', 'available meeting rooms 10', Grand Ballroom row '500 120 320 500 180 240' under 'maximum capacity u-shape banquet rounds theater classroom boardroom'.",
+   "price_published": "jw-marriott-blr-events.html catering services, INR per person: 'afternoon break:₹1000.00 / person coffee break:₹1000.00 / person continental breakfast:₹1250.00 / person dinner:₹2500.00 / person full breakfast:₹1250.00 / person lunch:₹2000.00 / person reception:₹2000.00 / person'. Venue rental rates: unknown — not published in any capture (question at deep-dive).",
+   "food_drink_checks": {
+    "venue_catering": "jw-marriott-blr-events.html: published catering services price list (afternoon break/coffee break/continental breakfast/dinner/full breakfast/lunch/reception, INR per person) — in-house catering confirmed by the price list itself.",
+    "delivery_allowed": "Unknown — not stated in any capture. Question: may outside delivery be brought in?",
+    "alcohol_allowed": "Unknown — event-licence question; the venue's own bar/café is never a yes for event service. Route: venue events/catering office + the address's excise/tax office (Karnataka Excise / Commercial Taxes jurisdiction — the specific office for the address is not stated in any capture — verify, never a desk assignment). Address: 24/1 Vittal Mallya Road, UB City, Bengaluru 560001."
+   },
+   "contact_route": "jw-marriott-blr-events.html: 'start planning your meetings or events here' route + JSON-LD reserveaction target marshacode 'blrjw'; jw-marriott-blr-cvent.html: 'request quote' route (telephone field empty).",
+   "accessed_on": "2026-12-09"
+  },
+  {
+   "name": "Taj MG Road, Bengaluru",
+   "cluster": "central-hotels",
+   "category": "hotel-banquet-venue",
+   "status": "open",
+   "district": "41/3 MG Road, Bengaluru, Karnataka, 560001, India — taj-mgroad-events-wayback.html contact bullet: '41/3 mg road, bengaluru, karnataka, 560001, india'; the same capture's hotel-address JSON carries 'addressline1':'41/3 mg road' with pincode '560003' — PIN conflict 560001 vs 560003 recorded unresolved (see sweep notes).",
+   "transit_note": "Unknown — no station named in the captures. Question: which Namma Metro station / BMTC bus stop serves the captured address? (confirm at deep-dive). (MG Road station is a plausible candidate for 41/3 MG Road — confirm at deep-dive).",
+   "source_url": "https://www.tajhotels.com/en-in/hotels/taj-mg-road-bangalore/meetings-and-event-venues",
+   "additional_sources": [
+    "https://web.archive.org/web/2024/https://www.tajhotels.com/en-in/hotels/taj-mg-road-bangalore/meetings-and-event-venues (origin 403 Akamai — Wayback wrapper 200, snapshot 2025-01-23)"
+   ],
+   "capture": "captures/discovery/taj-mgroad-events-wayback.html",
+   "additional_captures": [
+    "captures/discovery/taj-mgroad-events.html"
+   ],
+   "locator": "taj-mgroad-events-wayback.html — 'title: kensington hall description: this banquet hall is a more diminutive version of its much larger cousin, trinity hall.', 'specifications: 1: 46 sq m 2: 8 m x 6 m x 2 m height 3: 35 seating 1: theatre: 35 2: circular: 25 3: u-shaped: 17 4: boardroom: 17 5: classroom: 25', 'specifications: 1: 390 sq m 2: 18 m x 21 m 3: 200 seating 1: theatre: 200 2: circular: 100', 'kensington lawn overlooks the energetic mg road in bengaluru city.', 'richmond hall a meeting room with a formal setting and a view of the swimming pool', '41/3 mg road, bengaluru, karnataka, 560001, india'; taj-mgroad-events.html — origin 403 'access denied' (Akamai, 471 bytes), kept as failure evidence.",
+   "fit_reason": "Kensington Hall publishes 35 seating (theatre 35) — below the 50 target; Trinity Hall 200 seating — above. The published room band brackets 50 but no cell equals it; the Wayback snapshot (2025-01-23) predates 2027. Central MG Road heritage hotel; Tamara Lawn and Kensington Lawn are outdoor options.",
+   "capacity_published": "taj-mgroad-events-wayback.html: Kensington Hall '3: 35 seating 1: theatre: 35 2: circular: 25 3: u-shaped: 17 4: boardroom: 17 5: classroom: 25'; Trinity Hall '3: 200 seating 1: theatre: 200 2: circular: 100'; a further hall '1: 661 sq m 2: 26 m x 26 m 3: 250 seating 1: theatre: 250 2: circular: 100 3: boardroom: 15' (room name not adjacent in the capture — question at deep-dive); Richmond Hall + Tamara Lawn/Kensington Lawn outdoor venues named.",
+   "price_published": "Unknown — no rental rate published in any capture. Question: request the venue quote at deep-dive. The Wayback snapshot's venue pages carry 'enquire now' routes, not prices.",
+   "food_drink_checks": {
+    "venue_catering": "Unknown — not stated in the capture. Question: does the hotel cater event F&B, and at what per-plate rate?",
+    "delivery_allowed": "Unknown — not stated in any capture. Question: may outside delivery be brought in?",
+    "alcohol_allowed": "Unknown — event-licence question; the venue's own bar/café is never a yes for event service. Route: venue events/catering office + the address's excise/tax office (Karnataka Excise / Commercial Taxes jurisdiction — the specific office for the address is not stated in any capture — verify, never a desk assignment). Address: 41/3 MG Road, Bengaluru 560001."
+   },
+   "contact_route": "taj-mgroad-events-wayback.html: 'enquire now' + 'venue enquiry' routes; contact bullet '41/3 mg road, bengaluru, karnataka, 560001, india'.",
+   "accessed_on": "2026-12-09"
+  },
+  {
+   "name": "Taj West End, Bengaluru (The Taj West End)",
+   "cluster": "central-hotels",
+   "category": "hotel-banquet-venue",
+   "status": "open",
+   "district": "25 Highgrounds, Race Course Road, Bengaluru, 560001 — taj-west-end-banquethub.html: 'address 25 high grounds, race course road, bangalore, 560001'; taj-west-end-events-wayback.html contact bullet: 'race course road, bengaluru, 560001, india'.",
+   "transit_note": "Unknown — no station named in the captures. Question: which Namma Metro station / BMTC bus stop serves the captured address? (confirm at deep-dive). (MG Road station is a plausible candidate for Race Course Road — confirm at deep-dive).",
+   "source_url": "https://www.tajhotels.com/en-in/hotels/taj-west-end-bengaluru/meetings-and-event-venues",
+   "additional_sources": [
+    "https://banquethub.in/venue/taj-west-end",
+    "https://weddingz.in/bangalore/the-taj-west-end-race-course-road/",
+    "https://web.archive.org/web/2024/https://www.tajhotels.com/en-in/hotels/taj-west-end-bengaluru/meetings-and-event-venues (origin 403 Akamai — Wayback wrapper 200, snapshot 2025-02-16)"
+   ],
+   "capture": "captures/discovery/taj-west-end-events-wayback.html",
+   "additional_captures": [
+    "captures/discovery/taj-west-end-banquethub.html",
+    "captures/discovery/taj-west-end-weddingz.html",
+    "captures/discovery/taj-west-end-events.html"
+   ],
+   "locator": "taj-west-end-events-wayback.html — 'title: ballroom description: exuding grandeur befitting its name, this ballroom an epitome of luxury.', 'ample space to accommodate up to 400 guests', 'gulmohar hall set amidst nature', 'title: cycad description: cycad exudes a refined ambiance of privacy and ease', 'race course road, bengaluru, 560001, india'; taj-west-end-banquethub.html — 'taj west end is a banquet hall based in race course road, bangalore, with a listed capacity of 600-1,200 guests. menus start at ₹3,500 veg per plate. outside catering allowed.', 'capacity 600–1200 guests veg menu (per plate) ₹3,500 address 25 high grounds, race course road, bangalore, 560001 music / dj dj + amplified music permitted decoration in-house decorator available average rating 4.4 / 5 (37 reviews) gps coordinates 12.96147, 77.61574 as listed', 'not confirmed yet for this venue: parking, alcohol, outside catering, dj / music, decoration. ask our concierge before you book.', 'for pricing & availability, send an enquiry and our team will check with the venue during business hours (mon–sat, 10am–8pm ist).'; taj-west-end-weddingz.html — 'party areas & capacity grand ballroom seating:350, max capacity:550 prince of wales lawns seating:500, max capacity:750 courtyward seating:800, max capacity:1200 poolside seating:80, max capacity:150 cycad seating:15, max capacity:50 gulmohar seating:15, max capacity:50 plumeria seating:40'.",
+   "fit_reason": "Cycad publishes max capacity 50 (seating 15) and Gulmohar 15/50 — cells exactly at the 50-person target; Poolside 80/150 and the 600-1,200 listed band are above. Heritage 5-star on Race Course Road; 'dj + amplified music permitted' per banquethub. Outside catering: the banquethub description says allowed while its own house-policies block lists it as not confirmed — conflict recorded (see food_drink_checks).",
+   "capacity_published": "taj-west-end-weddingz.html: 'cycad seating:15, max capacity:50', 'gulmohar seating:15, max capacity:50', 'poolside seating:80, max capacity:150', 'grand ballroom seating:350, max capacity:550', 'prince of wales lawns seating:500, max capacity:750', 'courtyward seating:800, max capacity:1200'; taj-west-end-banquethub.html: 'listed capacity of 600-1,200 guests' + JSON-LD 'maximumattendeecapacity\":1200'; taj-west-end-events-wayback.html: ballroom 'up to 400 guests', Gulmohar Hall 'up to 20 guests seating style 1: theatre: 20 2: circular: 18 3: u-shaped: 12 4: reception: 18', a hall 'specifications: 1: 460 sq m 2: 10.9 m x 3.9 m 3: up to 400 guests seating style 1: theatre: 350 2: circular: 180 3: u-shaped: 100 4: reception: 500'.",
+   "price_published": "taj-west-end-banquethub.html: 'menus start at ₹3,500 veg per plate' (catering per-plate, INR). Venue rental rates: unknown — not published in any capture (question at deep-dive).",
+   "food_drink_checks": {
+    "venue_catering": "taj-west-end-banquethub.html: 'menus start at ₹3,500 veg per plate' — in-house catering menus published; 'in-house decorator available'.",
+    "delivery_allowed": "CONFLICT — taj-west-end-banquethub.html description: 'outside catering allowed.' vs the same capture's house policies: 'not confirmed yet for this venue: parking, alcohol, outside catering, dj / music, decoration. ask our concierge before you book.' Record both; question at deep-dive.",
+    "alcohol_allowed": "taj-west-end-banquethub.html house policies list alcohol as 'not confirmed yet for this venue'. Unknown — event-licence question; the venue's own bar/café is never a yes for event service. Route: venue events/catering office + the address's excise/tax office (Karnataka Excise / Commercial Taxes jurisdiction — the specific office for the address is not stated in any capture — verify, never a desk assignment). Address: 25 Highgrounds, Race Course Road, Bengaluru 560001."
+   },
+   "contact_route": "taj-west-end-events-wayback.html: 'enquire now' + 'venue enquiry' routes; contact bullet 'race course road, bengaluru, 560001, india'; taj-west-end-banquethub.html: 'for pricing & availability, send an enquiry and our team will check with the venue during business hours (mon–sat, 10am–8pm ist).' + 'ask our concierge before you book'; weddingz masked contact-phone route (asterisk-masked in the capture).",
+   "accessed_on": "2026-12-09"
+  },
+  {
+   "name": "Conrad Bengaluru",
+   "cluster": "central-hotels",
+   "category": "hotel-banquet-venue",
+   "status": "open",
+   "district": "25/3 Kensington Road, Ulsoor, Bengaluru, 560008, India — conrad-blr-cvent.html JSON-LD: '25 3, kensington road, ulsoor', '560008' (cvent prints '25 3'); conrad-blr-hirespace.html: '25/3, kensington rd', '560008' — formatting variant recorded.",
+   "transit_note": "Unknown — no station named in the captures. Question: which Namma Metro station / BMTC bus stop serves the captured address? (confirm at deep-dive). (Ulsoor station is a plausible candidate for Kensington Road, Ulsoor — confirm at deep-dive).",
+   "source_url": "https://www.cvent.com/venues/bengaluru/hotel/conrad-bengaluru/venue-a3e5760e-602d-49d2-a590-5fb70d6299dd",
+   "additional_sources": [
+    "https://hirespace.com/Venues/Bangalore/97883/Conrad-Bengaluru",
+    "https://www.hilton.com/en/hotels/blrkrci-conrad-bengaluru/events/ (origin 403 Hilton challenge — uncapturable, see dispositions)"
+   ],
+   "capture": "captures/discovery/conrad-blr-cvent.html",
+   "additional_captures": [
+    "captures/discovery/conrad-blr-hirespace.html",
+    "captures/discovery/conrad-blr-events.html"
+   ],
+   "locator": "conrad-blr-cvent.html — 'soaring 24 stories above bengaluru', 'conrad bengaluru offers 285 guest rooms and suites with picturesque views of ulsoor lake.', 'the pillar-less grand ballroom is 7,555 sq. ft. and 24 feet in height.', 'total meeting space 17,000 sq. ft. guest rooms 285', 'built 2018 renovated 2024', 'the meeting facilities have a minimum total capacity of 384 people.', '25 3, kensington road, ulsoor'; conrad-blr-hirespace.html — 'capacity for up to 500 guests', 'from ₹25,000 / day' (offer 'price\":\"25000\",\"pricecurrency\":\"inr\"'), 'maximumattendeecapacity\":1200', 'latitude\":12.975274,\"longitude\":77.6205'; conrad-blr-events.html — origin 403 'Hilton Page Reference Code' challenge (120 KB, zero capacity matches), kept as failure evidence.",
+   "fit_reason": "Grand Ballroom 'capacity for up to 500 guests' with a venue-level maximumattendeecapacity 1200 and the only published hotel day-rental figure among the leads ('from ₹25,000 / day', Hire Space indicative). Minimum total capacity 384 means the smallest combinable configuration still exceeds 50 — question which single room seats 50 at deep-dive. 24-storey tower over Ulsoor Lake, CBD location; 'onsite catering' amenity on cvent.",
+   "capacity_published": "conrad-blr-cvent.html: 'the pillar-less grand ballroom is 7,555 sq. ft. and 24 feet in height.', 'total meeting space 17,000 sq. ft.', 'the meeting facilities have a minimum total capacity of 384 people.'; conrad-blr-hirespace.html: 'capacity for up to 500 guests' (grand ballroom) + venue JSON-LD 'maximumattendeecapacity\":1200'.",
+   "price_published": "conrad-blr-hirespace.html JSON-LD offer: 'from ₹25,000 / day' (price '25000' pricecurrency 'inr') — indicative venue-hire day rate. Catering per-person: unknown (cvent FAQ: 'what are the average f&b minimums? no information available').",
+   "food_drink_checks": {
+    "venue_catering": "conrad-blr-cvent.html amenity: 'onsite catering' — in-house catering confirmed; price list not published.",
+    "delivery_allowed": "Unknown — not stated in any capture. Question: may outside delivery be brought in?",
+    "alcohol_allowed": "Unknown — event-licence question; the venue's own bar/café is never a yes for event service. Route: venue events/catering office + the address's excise/tax office (Karnataka Excise / Commercial Taxes jurisdiction — the specific office for the address is not stated in any capture — verify, never a desk assignment). Address: 25/3 Kensington Road, Ulsoor, Bengaluru 560008."
+   },
+   "contact_route": "conrad-blr-cvent.html: 'request quote' route (telephone field empty: 'telephone\":\"\"'); conrad-blr-hirespace.html: 'get_instant_quote' route ('get an instant indicative price estimate for hiring this space, based on your brief.'); Hilton events origin 403 (uncapturable).",
+   "accessed_on": "2026-12-09"
+  },
+  {
+   "name": "Sheraton Grand Bangalore Hotel at Brigade Gateway",
+   "cluster": "central-hotels",
+   "category": "hotel-banquet-venue",
+   "status": "open",
+   "district": "26/1 Dr. Rajkumar Road, Malleswaram-Rajajinagar, Bengaluru, Karnataka, India, 560055 — sheraton-grand-blr-events.html: '26/1 dr. rajkumar road, malleswaram-rajajinagar, bengaluru, karnataka, india, 560055'; sheraton-grand-blr-cvent.html JSON-LD: '26/1 dr. rajkumar road, malleswaram-raja malleswaram west, rajajinagar,', '560055'.",
+   "transit_note": "Unknown — no station named in the captures. Question: which Namma Metro station / BMTC bus stop serves the captured address? (confirm at deep-dive). (Rajajinagar/Mahakali Palace stations are plausible candidates for Dr. Rajkumar Road — confirm at deep-dive).",
+   "source_url": "https://marriott.com/hotels/event-planning/wedding-planning/blrgs-sheraton-grand-bangalore-hotel-at-brigade-gateway",
+   "additional_sources": [
+    "https://cvent.com/venues/bengaluru/hotel/sheraton-grand-bangalore-hotel-at-brigade-gateway/venue-8fc77299-c722-4ef2-aa5c-7ac57f3faf3f"
+   ],
+   "capture": "captures/discovery/sheraton-grand-blr-events.html",
+   "additional_captures": [
+    "captures/discovery/sheraton-grand-blr-cvent.html"
+   ],
+   "locator": "sheraton-grand-blr-events.html — 'sheraton grand bangalore hotel at brigade gateway has 9 event rooms.', 'the largest capacity event rooms are prefunction area, grand ballroom. they have a capacity of 1000.', '9 event rooms 1917 sq mt total event space 1000 capacity largest space 10 breakout rooms', 'jupiter 2 26.2x26.2x9.8 821.3 60 35 20 35 50 30', 'neptune 34.8x34.8x9.8 1155 80 50 22 30 90 60', 'mars 16.4x26.2x9.8 414.4 30 15 14 10 - 20', 'pluto 26.2x16.4x9.8 389.7 30 15 14 10 - 20', 'board room 26.2x23x9.8 542.5 30 15 12 15 16 -', 'ceres 55.8x62.3x26.2 2400.4 120 54 30 50 150 80', 'prefunction area 134.5x62.3x16.4 6618.8 - - - - 1000 -', '26/1 dr. rajkumar road, malleswaram-rajajinagar, bengaluru, karnataka, india, 560055'; sheraton-grand-blr-cvent.html — 'total meeting space 20,634 sq. ft. guest rooms 230', 'meeting rooms 9', 'onsite catering', 'grand ballroom 6,878.1 sq. ft. 105.0 x 65.6 sq. ft. 14.8 ft. 800 120 300 800 400 800 -'.",
+   "fit_reason": "Jupiter 1 and Jupiter 2 publish reception 50 (theatre 70/60) and Neptune 80/50 — cells exactly at the 50-person target; Mars/Pluto 30 and Board Room 30 are below. 'onsite catering' amenity on cvent; 9 event rooms + pre-function 1000 for spill-over. Brigade Gateway five-star on Dr. Rajkumar Road; wedding-services FAQ confirms event hosting.",
+   "capacity_published": "sheraton-grand-blr-events.html chart (header 'meeting room dimensions (lxwxh) area (sq.ft) theater schoolroom conference u-shape reception banquet'): 'jupiter 2 26.2x26.2x9.8 821.3 60 35 20 35 50 30', 'jupiter 1 39.4x26.2x9.8 911.7 70 35 20 35 50 30', 'neptune 34.8x34.8x9.8 1155 80 50 22 30 90 60', 'mars 16.4x26.2x9.8 414.4 30 15 14 10 - 20', 'pluto 26.2x16.4x9.8 389.7 30 15 14 10 - 20', 'board room 26.2x23x9.8 542.5 30 15 12 15 16 -', 'venus 36.1x16.4x9.8 493 - - 9 - - -', 'ceres 55.8x62.3x26.2 2400.4 120 54 30 50 150 80', 'prefunction area 134.5x62.3x16.4 6618.8 - - - - 1000 -'; stats '9 event rooms 1917 sq mt total event space 1000 capacity largest space 10 breakout rooms'; FAQ 'has 9 event rooms.' + 'the largest capacity event rooms are prefunction area, grand ballroom. they have a capacity of 1000.'; cvent: 'total meeting space 20,634 sq. ft.', 'meeting rooms 9', Grand Ballroom row '800 120 300 800 400 800 -'.",
+   "price_published": "Unknown — no rental rate published in any capture. Question: request the venue quote at deep-dive. (cvent lists 'onsite catering' as an amenity without prices). Question: request the banquet/AV quote at deep-dive.",
+   "food_drink_checks": {
+    "venue_catering": "sheraton-grand-blr-cvent.html amenity: 'onsite catering' — in-house catering confirmed; price list not published.",
+    "delivery_allowed": "Unknown — not stated in any capture. Question: may outside delivery be brought in?",
+    "alcohol_allowed": "Unknown — event-licence question; the venue's own bar/café is never a yes for event service. Route: venue events/catering office + the address's excise/tax office (Karnataka Excise / Commercial Taxes jurisdiction — the specific office for the address is not stated in any capture — verify, never a desk assignment). Address: 26/1 Dr. Rajkumar Road, Rajajinagar, Bengaluru 560055."
+   },
+   "contact_route": "sheraton-grand-blr-events.html: 'start planning your meetings or events here' route + FAQ 'to book a meeting or event at sheraton grand bangalore hotel at brigade gateway click here'; JSON-LD reserveaction marshacode 'blrgs'; cvent 'request quote' route.",
+   "accessed_on": "2026-12-09"
+  },
+  {
+   "name": "Hotel Pai Viceroy, Jayanagar (Senate / Sammilan halls)",
+   "cluster": "corridor-hotels",
+   "category": "hotel-banquet-venue",
+   "status": "open",
+   "district": "#1504, 16th cross, 9th main, 3rd block, Jayanagar, Bangalore - 560011 — pai-viceroy-banquets.html JSON-LD: 'streetaddress\": \"#1504, 16th cross, 9th main,3rd block, jayanagar, bangalore - 560011\"'.",
+   "transit_note": "Unknown — no station named in the captures. Question: which Namma Metro station / BMTC bus stop serves the captured address? (confirm at deep-dive). (Jayanagar 3rd Block — confirm the serving Namma Metro station / BMTC stop at deep-dive).",
+   "source_url": "https://www.paihotels.com/hotel-pai-viceroy-jayanagar-bangalore/banquets-and-meetings/banquets-and-meetings.html",
+   "additional_sources": [],
+   "capture": "captures/discovery/pai-viceroy-banquets.html",
+   "additional_captures": [],
+   "locator": "pai-viceroy-banquets.html — 'senate, located at hotel pai viceroy in jayanagar, bangalore offers a versatile and well-furnished venue suitable for both corporate and social events.', 'the maximum capacities of senate hall as per the following seating arrangements are: classroom layout - 50 theatre layout - 75 floating crowd (standing) - 100 boardroom layout - 45 cluster layout - 45', 'the maximum capacities of sammilan as per the following seating arrangements are: classroom layout - 120 theatre layout - 200 floating crowd (standing) - 350 to 400 boardroom layout - 100 cluster layout - 90', 'the business centre at hotel pai viceroy in jayanagar, bangalore offers a conducive environment for corporate meetings. designed for efficiency and productivity, it can accommodate up to 8 people in a boardroom layout.', 'the boardroom, located within hotel pai viceroy in jayanagar, bangalore is an ideal venue for corporate events and meetings. with a capacity to accommodate up to 25 people', 'the maximum capacities of the boardroom as per the following seating arrangements are: classroom layout - 25 theatre layout - 25 floating crowd (standing) - 20 boardroom layout - 15 cluster layout - 20', 'valet parking adds convenience and the expert chefs can cater delightful meals for banquets hosted at senate.', 'streetaddress\": \"#1504, 16th cross, 9th main,3rd block, jayanagar, bangalore - 560011\"', 'gm@paihotels.com'.",
+   "fit_reason": "Senate Hall publishes classroom layout 50 — the exact 50-person target — with theatre 75 / standing 100 above it; Sammilan (120/200/350-400) is a step up; Business Centre 8 and Boardroom 25 are below. 'expert chefs can cater delightful meals' + valet parking. Jayanagar 3rd Block local venue, away from the ORR corridors.",
+   "capacity_published": "pai-viceroy-banquets.html: Senate 'classroom layout - 50 theatre layout - 75 floating crowd (standing) - 100 boardroom layout - 45 cluster layout - 45'; Sammilan 'classroom layout - 120 theatre layout - 200 floating crowd (standing) - 350 to 400 boardroom layout - 100 cluster layout - 90'; Business Centre 'can accommodate up to 8 people in a boardroom layout'; Boardroom 'classroom layout - 25 theatre layout - 25 floating crowd (standing) - 20 boardroom layout - 15 cluster layout - 20'.",
+   "price_published": "Unknown — no rental rate published in any capture. Question: request the venue quote at deep-dive. Question: request the banquet quote at deep-dive.",
+   "food_drink_checks": {
+    "venue_catering": "pai-viceroy-banquets.html: 'the expert chefs can cater delightful meals for banquets hosted at senate.' + 'expert chefs are on hand to create delectable catered meals for banquets held at sammilan.' — in-house catering confirmed; per-plate rate not published.",
+    "delivery_allowed": "Unknown — not stated in any capture. Question: may outside delivery be brought in?",
+    "alcohol_allowed": "Unknown — event-licence question; the venue's own bar/café is never a yes for event service. Route: venue events/catering office + the address's excise/tax office (Karnataka Excise / Commercial Taxes jurisdiction — the specific office for the address is not stated in any capture — verify, never a desk assignment). Address: #1504, 16th cross, 9th main, 3rd block, Jayanagar, Bangalore 560011."
+   },
+   "contact_route": "pai-viceroy-banquets.html: 'gm@paihotels.com', 'reservations@paihotels.com', '+91 80 2653 5400', '+91 98 8033 3009', '+91 87 2280 4022', '+91 99 8090 9054' + 'book your venue today! reach out to us' form.",
+   "accessed_on": "2026-12-09"
+  },
+  {
+   "name": "VRR Astoria Hotel & Convention Centre (Electronic City)",
+   "cluster": "corridor-hotels",
+   "category": "hotel-banquet-venue",
+   "status": "open",
+   "district": "Block-33, VRR Golden Enclave, Electronic City, Bommasandra, Banglore 560105 Karnataka, India — vrr-astoria-banquets.html JSON-LD: 'streetaddress\": \" block-33, vrr golden enclave, electronic city, bommasandra, banglore 560105 karnataka, india\"' [sic 'Banglore'].",
+   "transit_note": "Unknown — no station named in the captures. Question: which Namma Metro station / BMTC bus stop serves the captured address? (confirm at deep-dive). (Electronic City/Bommasandra — confirm the serving Namma Metro station / BMTC stop at deep-dive).",
+   "source_url": "https://www.vrrhotels.com/astoria-resort-in-electronic-city/banquets.html",
+   "additional_sources": [],
+   "capture": "captures/discovery/vrr-astoria-banquets.html",
+   "additional_captures": [],
+   "locator": "vrr-astoria-banquets.html — 'best banquet halls in electronic city for weddings & events planning a wedding, corporate event, or social celebration in south bangalore?', 'board room venue area: 1000 sq. ft. guest occupancy: 12 events: board meetings more info primrose venue area: 2,000 sq. ft. guest occupancy: 50 events: corporate meetings, social events more info roof top venue area: 1900 sq. ft. guest occupancy: 150 events: social events more info convention centre 1 venue area: 14000 sq. ft. guest occupancy: 2000 events: social & corporate events more info convention centre 2 venue area: 3800 sq. ft. guest occupancy: 650', 'from intimate boardrooms for 12 to a grand convention centre for 2,000 guests. our spaces are fully air-conditioned, equipped with high-end av systems, and supported by an in-house catering team that crafts custom menus for every occasion.', 'reservations@vrrhotels.com', 'block-33, vrr golden enclave, electronic city, bommasandra, banglore 560105 karnataka, india'.",
+   "fit_reason": "Primrose publishes guest occupancy 50 (2,000 sq ft, 'corporate meetings, social events') — the exact 50-person target; Board Room 12 below, Roof Top 150 / Convention Centres 650-2,000 above. In-house catering team crafts custom menus; fully air-conditioned with AV. South Bangalore (Electronic City/Bommasandra) venue.",
+   "capacity_published": "vrr-astoria-banquets.html: 'primrose venue area: 2,000 sq. ft. guest occupancy: 50 events: corporate meetings, social events'; 'board room venue area: 1000 sq. ft. guest occupancy: 12 events: board meetings'; 'roof top venue area: 1900 sq. ft. guest occupancy: 150 events: social events'; 'convention centre 1 venue area: 14000 sq. ft. guest occupancy: 2000'; 'convention centre 2 venue area: 3800 sq. ft. guest occupancy: 650'; 'from intimate boardrooms for 12 to a grand convention centre for 2,000 guests'.",
+   "price_published": "Unknown — no rental rate published in any capture. Question: request the venue quote at deep-dive. Question: request the banquet quote at deep-dive.",
+   "food_drink_checks": {
+    "venue_catering": "vrr-astoria-banquets.html: 'supported by an in-house catering team that crafts custom menus for every occasion' — in-house catering confirmed; per-plate rate not published.",
+    "delivery_allowed": "Unknown — not stated in any capture. Question: may outside delivery be brought in?",
+    "alcohol_allowed": "Unknown — event-licence question; the venue's own bar/café is never a yes for event service. Route: venue events/catering office + the address's excise/tax office (Karnataka Excise / Commercial Taxes jurisdiction — the specific office for the address is not stated in any capture — verify, never a desk assignment). Address: Block-33, VRR Golden Enclave, Electronic City, Bommasandra 560105."
+   },
+   "contact_route": "vrr-astoria-banquets.html: 'reservations@vrrhotels.com', 'azhar@vrrhotels.com', '+91 80 2990 4030 | hotel landline', '+91 99 0097 3030 | mobile', '+91 95 1329 0443 | mobile'.",
+   "accessed_on": "2026-12-09"
+  },
+  {
+   "name": "Novotel Bengaluru Tech Park (Accor)",
+   "cluster": "corridor-hotels",
+   "category": "hotel-banquet-venue",
+   "status": "open",
+   "district": "Opp. RMZ Ecospace Business Park, Marathahalli-Sarjapur Outer Ring Road, Bengaluru-Bangalore, Karnataka - 560103, India — novotel-techpark-venueevents.html JSON-LD: 'streetaddress\":\"opp. rmz ecospace business park, marathahalli-sarjapur outer ring road\",\"addresslocality\":\"bengaluru-bangalore\",\"addressregion\":\"karnataka\",\"postalcode\":\"560103\"'. Note: the hotel name says 'Tech Park' while the captured address is the ORR/Marathahalli-Sarjapur corridor — conflict recorded.",
+   "transit_note": "Unknown — no station named in the captures. Question: which Namma Metro station / BMTC bus stop serves the captured address? (confirm at deep-dive). (ORR Marathahalli-Sarjapur stretch — Hongasandra/Kudlu Gate are plausible candidates per the dexwork capture's ORR station list; confirm at deep-dive).",
+   "source_url": "https://www.venue.events/hotel/karnataka/bengaluru-bangalore/novotel-bengaluru-tech-park/339",
+   "additional_sources": [
+    "https://www.venue.events/public/upload/fact_and_certificates/factsheet/Novotel+Bengaluru+Tech+Park+-+Bengaluru+(Fact+Sheet).pdf (origin 404 — HTML body kept under the .pdf extension, Britomart precedent)"
+   ],
+   "capture": "captures/discovery/novotel-techpark-venueevents.html",
+   "additional_captures": [
+    "captures/discovery/novotel-techpark-factsheet-pdf.pdf"
+   ],
+   "locator": "novotel-techpark-venueevents.html — 'largest capacity up to 240 guests event spaces 8 spaces total rooms 215 rooms', 'event spaces at novotel bengaluru tech park (8) versatile spaces for meetings, weddings & social events ballroom (combination of alsace & bordeaux) up to 240 guests theatre: 240 cocktail: 200', 'alsace up to 90 guests reception: 90 cocktail: 90', 'bordeaux up to 126 guests theatre: 126 cocktail: 120', 'eureka up to 15 guests boardroom: 15', 'connect up to 12 guests boardroom: 12', 'click up to 12 guests boardroom: 12', 'business centre boardroom up to 10 guests boardroom: 10', 'poolside area up to 70 guests reception: 70 cocktail: 70', 'call now +91 9811154621 whatsapp chat on whatsapp', 'opp. rmz ecospace business park, marathahalli-sarjapur outer ring road'; novotel-techpark-factsheet-pdf.pdf — origin 404 (152 KB HTML body kept); the factsheet room list (Novotel offers 2 ballrooms- Alsace & Bordeaux, 3 Meeting Rooms- Click, Connect and Eureka, a Business Centre and a pre-function area) is search-snippet only.",
+   "fit_reason": "Eight published event spaces with a capacity band from 10 (business centre) to 240 (Alsace+Bordeaux ballroom); Alsace 90 reception and the 240 ballroom comfortably contain 50, while Eureka/Connect/Click (12-15 boardroom) are below. ORR Marathahalli-Sarjapur location near the tech corridor. The Accor factsheet (404) corroborates the room names but is snippet-only.",
+   "capacity_published": "novotel-techpark-venueevents.html: 'largest capacity up to 240 guests event spaces 8 spaces total rooms 215 rooms'; per-space: 'ballroom (combination of alsace & bordeaux) up to 240 guests theatre: 240 cocktail: 200', 'alsace up to 90 guests reception: 90 cocktail: 90', 'bordeaux up to 126 guests theatre: 126 cocktail: 120', 'eureka up to 15 guests boardroom: 15', 'connect up to 12 guests boardroom: 12', 'click up to 12 guests boardroom: 12', 'business centre boardroom up to 10 guests boardroom: 10', 'poolside area up to 70 guests reception: 70 cocktail: 70'.",
+   "price_published": "Unknown — no rental rate published in any capture. Question: request the venue quote at deep-dive. ('get best pricing' / 'request quote' routes only). Question: request the banquet quote at deep-dive.",
+   "food_drink_checks": {
+    "venue_catering": "Unknown from captures — no catering description in the venue.events capture. Question: does the hotel cater event F&B, and at what per-plate rate?",
+    "delivery_allowed": "Unknown — not stated in any capture. Question: may outside delivery be brought in?",
+    "alcohol_allowed": "Unknown — event-licence question; the venue's own bar/café is never a yes for event service. Route: venue events/catering office + the address's excise/tax office (Karnataka Excise / Commercial Taxes jurisdiction — the specific office for the address is not stated in any capture — verify, never a desk assignment). Address: Opp. RMZ Ecospace Business Park, Marathahalli-Sarjapur ORR, Bengaluru 560103."
+   },
+   "contact_route": "novotel-techpark-venueevents.html: 'call now +91 9811154621', 'whatsapp chat on whatsapp', 'request quote', 'direct hotel response no booking charges'.",
+   "accessed_on": "2026-12-09"
+  },
+  {
+   "name": "Taj Bangalore (near Kempegowda International Airport)",
+   "cluster": "corridor-hotels",
+   "category": "hotel-banquet-venue",
+   "status": "open",
+   "district": "Near/opposite Kempegowda International Airport, Devanahalli, Bengaluru, 560300, India — taj-bangalore-cvent.html JSON-LD: 'near kempegowda international airport devanhalli', '560300' [sic 'devanhalli']; taj-bangalore-events-wayback.html: 'addressline1\":\"opposite kempegowda international airport, devanahalli\"' + 'opposite kempegowda international airport, devanahalli, bengaluru, 560300, indiann' [sic 'indiann'].",
+   "transit_note": "taj-bangalore-cvent.html: 'easy access from terminal 1, being 300mts away from the hotel with dedicated pedestrian pathway that connects directly to the west wing of the hotel. we recommend availing airport transfer to access terminal 2. terminal 2 is approximately 4km away from the hotel.' — airport terminals named with distances; no metro station in any capture. Question: which Namma Metro station (if any) serves Devanahalli/airport — confirm at deep-dive.",
+   "source_url": "https://www.tajhotels.com/en-in/hotels/taj-bangalore/meetings-and-event-venues",
+   "additional_sources": [
+    "https://www.cvent.com/venues/bengaluru/luxury-hotel/taj-bangalore/venue-a16c934c-9468-49e5-bc18-e062865527ab",
+    "https://web.archive.org/web/2024/https://www.tajhotels.com/en-in/hotels/taj-bangalore/meetings-and-event-venues (origin 403 Akamai — Wayback wrapper 200, snapshot 2024-11-05)"
+   ],
+   "capture": "captures/discovery/taj-bangalore-cvent.html",
+   "additional_captures": [
+    "captures/discovery/taj-bangalore-events-wayback.html",
+    "captures/discovery/taj-bangalore-events.html"
+   ],
+   "locator": "taj-bangalore-cvent.html — 'we possess a total of 25,000sqft banquet facility at our hotel. our largest banquet hall being the biggest pillarless banquet hall in bangalore measure 9,400sqft in size and can accommodate up to 1000 people.', 'total meeting space 19,224 sq. ft. largest room 7,200 sq. ft.', 'meeting rooms 13', 'seating capacity 100', 'onsite catering', 'near kempegowda international airport devanhalli'; taj-bangalore-events-wayback.html — 'title: grand ballroom description: the splendour of the grand ballroom is due to its eight-metre-high ceilings and its pillarless layout', '1: 873 sq m 2: 36 m x 23 m with a 8 m ceiling 3: up to 1,400 guests seating style 1: round table: 400 2: reception: 1400 3: theatre: 950 4: classroom: 350 5: boardroom: 180 6: u-shaped: 220 7: square: 250', 'title: meeting room 7 description: one of the more popular banquet halls in bangalore with its large windows and views making it instantly appealing. perfect for a large gathering or conference, it has every facility a meeting could ever want. specifications: 1: 205 sq m 2: 30 m x 7 m with a 4 m ceiling 3: up to 125 guests seating style 1: theatre: 75 2: circular: 40 3: u-shaped: 40 4: classroom: 60 5: reception: 125 6: boardroom: 50 7: square: 50', 'addressline1\":\"opposite kempegowda international airport, devanahalli\"'; taj-bangalore-events.html — origin 403 'access denied' (Akamai, 455 bytes), kept.",
+   "fit_reason": "Meeting Room 7 publishes boardroom 50 / square 50 / classroom 60 — cells exactly at the 50-person target; the Grand Ballroom (125-1,400) and 13 rooms give breakouts. Airport-adjacent (Terminal 1 300mts with a dedicated pedestrian pathway) — convenient for fly-in speakers; the Wayback snapshot (2024-11-05) predates 2027. 'onsite catering' amenity on cvent.",
+   "capacity_published": "taj-bangalore-cvent.html: 'our largest banquet hall being the biggest pillarless banquet hall in bangalore measure 9,400sqft in size and can accommodate up to 1000 people.', 'total meeting space 19,224 sq. ft. meeting rooms 13 largest room 7,200 sq. ft. second largest room 6,200 sq. ft. seating capacity 100'; taj-bangalore-events-wayback.html: Grand Ballroom 'up to 1,400 guests seating style 1: round table: 400 2: reception: 1400 3: theatre: 950 4: classroom: 350 5: boardroom: 180 6: u-shaped: 220 7: square: 250'; Meeting Room 7 'up to 125 guests seating style 1: theatre: 75 2: circular: 40 3: u-shaped: 40 4: classroom: 60 5: reception: 125 6: boardroom: 50 7: square: 50'; smaller rooms 'up to 16 guests seating style 1: u-shaped: 16 2: boardroom: 16' + 'up to 16 guests seating style 1: theatre: 14 2: circular: 16 3: u-shaped: 12 4: boardroom: 12'.",
+   "price_published": "Unknown — no rental rate published in any capture. Question: request the venue quote at deep-dive. ('enquire now' / 'request quote' routes only). Question: request the banquet quote at deep-dive.",
+   "food_drink_checks": {
+    "venue_catering": "taj-bangalore-cvent.html amenity: 'onsite catering' — in-house catering confirmed; price list not published.",
+    "delivery_allowed": "Unknown — not stated in any capture. Question: may outside delivery be brought in?",
+    "alcohol_allowed": "Unknown — event-licence question; the venue's own bar/café is never a yes for event service. Route: venue events/catering office + the address's excise/tax office (Karnataka Excise / Commercial Taxes jurisdiction — the specific office for the address is not stated in any capture — verify, never a desk assignment). Address: opposite Kempegowda International Airport, Devanahalli, Bengaluru 560300."
+   },
+   "contact_route": "taj-bangalore-events-wayback.html: 'enquire now' + 'venue enquiry' routes; taj-bangalore-cvent.html: 'contact us' + 'request quote'; 'easy access from terminal 1, being 300mts away from the hotel'.",
+   "accessed_on": "2026-12-09"
+  },
+  {
+   "name": "91springboard MG Road (GoSpace 20087 — 50-Seater Event Space)",
+   "cluster": "coworking-conference",
+   "category": "coworking-conference-space",
+   "status": "open",
+   "district": "Gopala Krishna Complex 45/3, Residency Road, MG Road, Karnataka 560025 — gofloaters-91springboard-mgroad.html JSON-LD: 'gopala krishna complex 45/3, residency road', '560025'; wezoo-91springboard-mgroad.html: 'gopala krishna complex, 45/3, residency road, mahatma gandhi road', '560025'. Conflict: the gofloaters brand prose says '91springboard is a coworking space located in koramangala 7th block, bengaluru which sprawls across two floors in salarpuria towers' while the listing address is Residency Road/MG Road — recorded in sweep notes.",
+   "transit_note": "gofloaters-91springboard-mgroad.html amenity: 'metro nearby' (no station named). Question: which Namma Metro station serves Gopala Krishna Complex, 45/3 Residency Road (MG Road station is a plausible candidate — confirm at deep-dive).",
+   "source_url": "https://gofloaters.com/meeting-space/gospace-20087-50-seater-event-space-mg-road-bengaluru/",
+   "additional_sources": [
+    "https://book.wezoo.com/discover/host/91springboard-mg-road-in-bengaluru/private-office",
+    "https://www.91springboard.com/co-working-office-space-bangalore/mg-road/ (origin 403 nginx + Wayback 404 — uncapturable, see dispositions)",
+    "https://myhq.in/meeting-room/91springboard-koramangala (403 Cloudflare challenge — uncapturable, see dispositions)"
+   ],
+   "capture": "captures/discovery/gofloaters-91springboard-mgroad.html",
+   "additional_captures": [
+    "captures/discovery/wezoo-91springboard-mgroad.html",
+    "captures/discovery/springboard-mgroad-official.html",
+    "captures/discovery/springboard-mgroad-official-wayback.html",
+    "captures/discovery/myhq-91springboard-koramangala.html"
+   ],
+   "locator": "gofloaters-91springboard-mgroad.html — '91springboard mg road has 50 seats available.', '50 seater event space can be booked by the hour. it would cost you ₹5,000/hour + gst. if you have a bulk booking requirement we would be able to work out special discounts.', '50-seater event space at 91springboard mg road – ₹5,000/hr', 'pricerange\":\"₹4500/hr\",', 'opening hours 09:00 am to 08:00 pm ( mon-fri) 10:00 am to 08:00 pm ( sat-sun)', 'hi speed wifi power backup wifi backup projector whiteboard ac metro nearby free parking rest rooms coffee/tea outside food allowed', '91springboard mg road is in mg road. landmark for this space is: behind canara bank', 'gopala krishna complex 45/3, residency road'; wezoo-91springboard-mgroad.html — 'private office for up to 10 people at 91springboard mg road, planned from the 68 seats currently available on level 1 (68 seats). available as a ready-to-use office or a customised private suite, with high-speed wi-fi, unlimited tea and coffee, meeting and conference rooms, cafeteria, 24/7 access and valet parking. pricing on request.'.",
+   "fit_reason": "A 50-seat event space — the exact target — bookable by the hour at ₹5,000/hour + GST (pricerange field ₹4500/hr), Mon-Fri 09:00-20:00 which contains the acceptable 09:00-17:00 window (does not publish 09:00-21:00 — closes 20:00); 'outside food allowed' + projector + whiteboard + 'metro nearby'. Wezoo corroborates 68 seats on level 1, 24/7 access, valet. Central Residency Road/MG Road location; 'behind canara bank' landmark.",
+   "capacity_published": "gofloaters-91springboard-mgroad.html FAQ: '91springboard mg road has 50 seats available.' + '50 seater event space can be booked by the hour.'; wezoo-91springboard-mgroad.html: 'the 68 seats currently available on level 1 (68 seats)' (whole-floor seat count, not a room figure).",
+   "price_published": "gofloaters-91springboard-mgroad.html: 'it would cost you ₹5,000/hour + gst.' + page title '50-seater event space at 91springboard mg road – ₹5,000/hr' + JSON-LD 'pricerange\":\"₹4500/hr\"' + offer 'price\":\"4500\",\"pricecurrency\":\"inr\",\"availability\":\"https://schema.org/instock\"'. Wezoo: 'pricing on request'.",
+   "food_drink_checks": {
+    "venue_catering": "gofloaters-91springboard-mgroad.html amenity: 'coffee/tea' (the brand prose on the same capture says 'complementary tea and coffee'); wezoo-91springboard-mgroad.html: 'unlimited tea and coffee'. Full catering: unknown — question at deep-dive.",
+    "delivery_allowed": "gofloaters-91springboard-mgroad.html amenity: 'outside food allowed' — yes per the capture.",
+    "alcohol_allowed": "Unknown — event-licence question; the venue's own bar/café is never a yes for event service. Route: venue events/catering office + the address's excise/tax office (Karnataka Excise / Commercial Taxes jurisdiction — the specific office for the address is not stated in any capture — verify, never a desk assignment). Address: Gopala Krishna Complex, 45/3 Residency Road, Bengaluru 560025 (coworking café — no bar default)."
+   },
+   "contact_route": "gofloaters-91springboard-mgroad.html: 'telephone\":\"+91 84800 05305\"' + the GoFloaters booking route on the listing page; wezoo-91springboard-mgroad.html: 'inquire today' route; 91springboard official origin 403 (uncapturable).",
+   "accessed_on": "2026-12-09"
+  },
+  {
+   "name": "AWFIS Prestige Dotcom (GoSpace 20431 — 50-Seater Event Space)",
+   "cluster": "coworking-conference",
+   "category": "coworking-conference-space",
+   "status": "open",
+   "district": "16, 2, Residency Road, Srinivas Nagar, Shanthala Nagar, Ashok Nagar, Karnataka 560025 — gofloaters-awfis-dotcom.html JSON-LD: '16, 2, residency road, srinivas nagar, shanthala nagar', 'ashok nagar', '560025'. Note: the venue name says 'Prestige Dotcom' while the captured address is Residency Road/Ashok Nagar — conflict recorded.",
+   "transit_note": "gofloaters-awfis-dotcom.html: 'transit public facilities metro stations jaya prakash nagar 4.82 km nadaprabhu kempegowda metro station, majestic 5.56 km indiranagar 5.80 km benniganahalli metro station 9.46' — nearest named stations with drive distances (4.8-9.5 km, not walkable). Question: which of these is the practical metro access for the event — confirm at deep-dive.",
+   "source_url": "https://gofloaters.com/meeting-space/gospace-20431-50-seater-event-space-ashok-nagar-bengaluru/",
+   "additional_sources": [],
+   "capture": "captures/discovery/gofloaters-awfis-dotcom.html",
+   "additional_captures": [],
+   "locator": "gofloaters-awfis-dotcom.html — 'awfis prestige dotcom has 50 seats available.', '50 seater event space can be booked by the hour. it would cost you ₹7,500/hour + gst.', '50-seater event space at awfis prestige dotcom – ₹7,500/hr', 'pricerange\":\"₹6750/hr\"', 'operating hours are mon-sat: 08:00 am to 08:00 pm, sun: closed.', 'hi speed wifi power backup wifi backup projector ac rest rooms coffee/tea pantry outside food allowed', 'opening hours 08:00 am to 08:00 pm ( mon-sat) closed ( sun)', 'remarks parking:- paid packaged water bottles (mrp), cookies & food (on pre-order)', 'offers meeting-room inventory starting from ₹ 6750 /hour and is best suited for workshops & events, training. enquire to book on gofloaters.', 'transit public facilities metro stations jaya prakash nagar 4.82 km nadaprabhu kempegowda metro station, majestic 5.56 km indiranagar 5.80 km benniganahalli metro station 9.46', '16, 2, residency road, srinivas nagar, shanthala nagar'.",
+   "fit_reason": "A 50-seat event space — the exact target — bookable by the hour at ₹7,500/hour + GST (pricerange ₹6750/hr), Mon-Sat 08:00-20:00 which contains the acceptable 09:00-17:00 window (does not publish 09:00-21:00 — closes 20:00, Sunday closed); 'outside food allowed' + projector + pantry. Enquiry-based booking ('enquire to book on gofloaters'). Central Residency Road/Ashok Nagar location; metro stations 4.8-9.5 km away (not walkable).",
+   "capacity_published": "gofloaters-awfis-dotcom.html FAQ: 'awfis prestige dotcom has 50 seats available.' + '50 seater event space can be booked by the hour.'; the listing describes 'a fully-equipped training space, it offers easy accessibility via public transportation and nearby parking facilities'.",
+   "price_published": "gofloaters-awfis-dotcom.html: 'it would cost you ₹7,500/hour + gst.' + page title '50-seater event space at awfis prestige dotcom – ₹7,500/hr' + JSON-LD 'pricerange\":\"₹6750/hr\"' + 'starting from ₹ 6750 /hour'. Remarks: 'parking:- paid packaged water bottles (mrp), cookies & food (on pre-order)'.",
+   "food_drink_checks": {
+    "venue_catering": "gofloaters-awfis-dotcom.html amenity: 'coffee/tea pantry' + remarks 'packaged water bottles (mrp), cookies & food (on pre-order)' — light refreshments on pre-order; full catering unknown — question at deep-dive.",
+    "delivery_allowed": "gofloaters-awfis-dotcom.html amenity: 'outside food allowed' — yes per the capture.",
+    "alcohol_allowed": "Unknown — event-licence question; the venue's own bar/café is never a yes for event service. Route: venue events/catering office + the address's excise/tax office (Karnataka Excise / Commercial Taxes jurisdiction — the specific office for the address is not stated in any capture — verify, never a desk assignment). Address: 16, 2 Residency Road, Shanthala Nagar, Bengaluru 560025 (coworking café — no bar default)."
+   },
+   "contact_route": "gofloaters-awfis-dotcom.html: 'telephone\":\"+91 84800 05305\"' + 'enquire to book on gofloaters' route.",
+   "accessed_on": "2026-12-09"
+  },
+  {
+   "name": "Smartworks Global Technology Park, Bellandur (50-Seater Meeting Room)",
+   "cluster": "coworking-conference",
+   "category": "coworking-conference-space",
+   "status": "open",
+   "district": "Global Technology Park, Tower C & D, Outer Ring Rd, Adarsh Palm Retreat, Bellandur, Bengaluru, Karnataka 560103 — dexwork-smartworks-gtp.html JSON-LD: 'global technology park, tower c & d, outer ring rd, adarsh palm retreat, bellandur, bengaluru, karnataka 560103' + geo 'latitude\":12.925570074067382,\"longitude\":77.68326967672'.",
+   "transit_note": "dexwork-smartworks-gtp.html: 'transit public facilities metro stations hongasandra 6.2 km drive kudlu gate 6.2 km drive bus stations bellandur 1.1 km drive rameshnagara 4.1 km drive train stations belandur road 2.9 km drive karmelaram 3.2 km drive airports kempegowda international airport bengaluru 30.5 km drive' — named stations with drive distances (source: the venue's own listing page).",
+   "source_url": "https://dexwork.in/listings/meeting-room/smartworks-global-technology-park-50-seater-64c77f",
+   "additional_sources": [],
+   "capture": "captures/discovery/dexwork-smartworks-gtp.html",
+   "additional_captures": [],
+   "locator": "dexwork-smartworks-gtp.html — '50 seater meeting room bellandur, bangalore working hours mon–fri — 9:00 am – 7:00 pm sat–sun — closed plans & pricing 50 seater meeting room quoted price ₹9,600 * / hour get best price › amenities tea coffee water charging power backup', '50 seater meeting room: from ₹9,600/hour | dexwork', 'global technology park, tower c & d, outer ring rd, adarsh palm retreat, bellandur, bengaluru, karnataka 560103', 'transit public facilities metro stations hongasandra 6.2 km drive kudlu gate 6.2 km drive bus stations bellandur 1.1 km drive rameshnagara 4.1 km drive train stations belandur road 2.9 km drive karmelaram 3.2 km drive airports kempegowda international airport bengaluru 30.5 km drive', 'email\":\"info@dexwork.in\",\"telephone\":\"+91-92346-46265\"', 'to guarantee that a meeting room is available for you as well as your visi...'.",
+   "fit_reason": "A 50-seater meeting room — the exact target — at ₹9,600/hour quoted, Mon-Fri 9:00-19:00 which contains the acceptable 09:00-17:00 window (does not publish 09:00-21:00 — closes 19:00, weekend closed); amenities tea/coffee/water/charging/power backup. Bellandur ORR tech corridor; nearest metro 6.2 km drive (Hongasandra/Kudlu Gate), bus 1.1 km (Bellandur) — the best-captured transit evidence among the coworking leads.",
+   "capacity_published": "dexwork-smartworks-gtp.html: '50 seater meeting room' + 'quoted price ₹9,600 * / hour' + page title '50 seater meeting room: from ₹9,600/hour'.",
+   "price_published": "dexwork-smartworks-gtp.html: '50 seater meeting room quoted price ₹9,600 * / hour get best price' + '₹9,600 / hour *'. Amenities 'tea coffee water charging power backup' (no food-preorder remark captured).",
+   "food_drink_checks": {
+    "venue_catering": "dexwork-smartworks-gtp.html amenity: 'tea coffee water' — light refreshments; full catering unknown — question at deep-dive.",
+    "delivery_allowed": "Unknown — not stated in any capture. Question: may outside delivery be brought in?",
+    "alcohol_allowed": "Unknown — event-licence question; the venue's own bar/café is never a yes for event service. Route: venue events/catering office + the address's excise/tax office (Karnataka Excise / Commercial Taxes jurisdiction — the specific office for the address is not stated in any capture — verify, never a desk assignment). Address: Global Technology Park, Outer Ring Rd, Bellandur, Bengaluru 560103 (coworking café — no bar default)."
+   },
+   "contact_route": "dexwork-smartworks-gtp.html: 'email\":\"info@dexwork.in\",\"telephone\":\"+91-92346-46265\"' + 'get best price' enquiry route; FAQ 'is it required to reserve a meeting room in smartworks in advance?' ('to guarantee that a meeting room is available for you as well as your visi...').",
+   "accessed_on": "2026-12-09"
+  },
+  {
+   "name": "The Executive Centre — Convention Center (UB City)",
+   "cluster": "coworking-conference",
+   "category": "coworking-conference-space",
+   "status": "open",
+   "district": "Level 11, Canberra, UB City, 24, Vittal Mallya Rd, KG Halli, D'Souza Layout, Ashok Nagar, Bangalore, 560001 — hirespace-executive-centre.html JSON-LD: 'level 11, canberra, ub city, 24, vittal mallya rd, kg halli, d' souza layout, ashok nagar', '560001' + geo 'latitude\":12.9715895,\"longitude\":77.5960585'.",
+   "transit_note": "Unknown — no station named in the captures. Question: which Namma Metro station / BMTC bus stop serves the captured address? (confirm at deep-dive). (Cubbon Park and Indiranagar stations are plausible candidates for UB City/Vittal Mallya Road — confirm at deep-dive).",
+   "source_url": "https://hirespace.com/Spaces/Bangalore/215638/The-Executive-Centre-Event-Spaces-In-Bangalore/Convention-Center/Business",
+   "additional_sources": [],
+   "capture": "captures/discovery/hirespace-executive-centre.html",
+   "additional_captures": [],
+   "locator": "hirespace-executive-centre.html — 'up to 50 standing up to 100 seated corporate event best for', 'features wifi high-speed internet access space 76m² (818ft²) capacities 30 boardroom 50 reception 100 theatre', 'minimum spend every day, 09:00 - 17:00 every day, 09:00 - 17:00 ₹2,250 / minimum spend', 'breakout area up to 50 standing from ₹2,000 / day a flexible, casual space for workshops, seminars, and networking events in a wheelchair-accessible, high-end venue in bangalore.', 'the executive centre is operational during weekdays from 8:30 am to 6:00 pm, ensuring ample time for meetings and events.', 'level 11, canberra, ub city, 24, vittal mallya rd, kg halli, d' souza layout, ashok nagar', 'maximumattendeecapacity\":100'.",
+   "fit_reason": "Reception 50 / standing 50 cells sit exactly at the target; theatre 100 and boardroom 30 bracket it. Published minimum spend ₹2,250 (09:00-17:00) and a ₹2,000/day breakout option make it the cheapest captured 50-cap space; weekday 8:30-18:00 operations contain the acceptable 09:00-17:00 window but not 09:00-21:00. Premium UB City address; 'wheelchair-accessible'; wifi.",
+   "capacity_published": "hirespace-executive-centre.html: 'up to 50 standing up to 100 seated'; 'capacities 30 boardroom 50 reception 100 theatre'; 'space 76m² (818ft²)'; venue JSON-LD 'maximumattendeecapacity\":100'.",
+   "price_published": "hirespace-executive-centre.html: 'minimum spend every day, 09:00 - 17:00 every day, 09:00 - 17:00 ₹2,250 / minimum spend' + 'breakout area up to 50 standing from ₹2,000 / day' + JSON-LD offer 'price\":\"2250\",\"pricecurrency\":\"inr\",\"description\":\"every day, 09:00 - 17:00\"'. The 09:00-17:00 window is the published minimum-spend condition (T32 Cuajimalpa precedent: minimum-spend, not an operating-hours claim).",
+   "food_drink_checks": {
+    "venue_catering": "Unknown — not stated in the capture. Question: does the venue provide catering, and at what per-plate rate?",
+    "delivery_allowed": "Unknown — not stated in any capture. Question: may outside delivery be brought in?",
+    "alcohol_allowed": "Unknown — event-licence question; the venue's own bar/café is never a yes for event service. Route: venue events/catering office + the address's excise/tax office (Karnataka Excise / Commercial Taxes jurisdiction — the specific office for the address is not stated in any capture — verify, never a desk assignment). Address: Level 11, Canberra, UB City, 24 Vittal Mallya Rd, Bengaluru 560001 (executive-centre café — no bar default)."
+   },
+   "contact_route": "hirespace-executive-centre.html: 'get an instant quote' route + 'request an instant quote for your exact brief' + 'see business profile'.",
+   "accessed_on": "2026-12-09"
+  },
+  {
+   "name": "The Circle.Work — Koramangala (Mantri Avenue)",
+   "cluster": "coworking-conference",
+   "category": "coworking-conference-space",
+   "status": "open",
+   "district": "3rd Floor, Unit 302, Wing 2, Mantri Avenue, KHB Games Village, Koramangala, Bengaluru, Karnataka 560095 — circle-work-bangalore.html JSON-LD: '3rd floor, unit 302, wing 2, mantri avenue, khb games village, koramangala', '560095' + geo 'latitude\":12.9452985,\"longitude\":77.6198634'; page text: 'coworking at mantri avenue, koramangala.'",
+   "transit_note": "Unknown — no station named in the captures. Question: which Namma Metro station / BMTC bus stop serves the captured address? (confirm at deep-dive). (Mantri Avenue, KHB Games Village, Koramangala — confirm the serving Namma Metro station / BMTC stop at deep-dive).",
+   "source_url": "https://www.thecircle.work/bangalore",
+   "additional_sources": [],
+   "capture": "captures/discovery/circle-work-bangalore.html",
+   "additional_captures": [],
+   "locator": "circle-work-bangalore.html — 'coworking at mantri avenue, koramangala. day passes from ₹599, plus gst. open monday to saturday, 8 am to 8 pm.', 'coworking space at mantri avenue, khb games village, koramangala, bengaluru, offering day passes, hot desks, dedicated desks, private cabins, executive cabins, meeting and conference rooms and a 100-seat amphitheatre.', 'amphitheatre (up to 100 guests)' (locationfeaturespecification), 'openinghoursspecification\":[{\"@type\":\"openinghoursspecification\",\"dayofweek\":[\"monday\",\"tuesday\",\"wednesday\",\"thursday\",\"friday\",\"saturday\"],\"opens\":\"08:00\",\"closes\":\"20:00\"}], 'telephone\":\"+91-11-43099785\",\"email\":\"reach@thecircle.work\",\"pricerange\":\"inr 599 - 39,999\"', 'name\":\"day pass\",\"url\":\"https://www.thecircle.work/enquirenow\",\"pricespecification\":{\"@type\":\"unitpricespecification\",\"price\":599,\"pricecurrency\":\"inr\",\"unittext\":\"per day\", 'one-seater executive cabins start at ₹25,000 a month and two-seater executive cabins at ₹39,999 a month, plus gst.', 'send an enquiry, call 011-43099785 or email reach@thecircle.work.', '3rd floor, unit 302, wing 2, mantri avenue, khb games village, koramangala, bengaluru, karnataka 560095.'.",
+   "fit_reason": "A 100-seat amphitheatre ('amphitheatre (up to 100 guests)') contains the 50-person target with room to spare, plus meeting and conference rooms; day passes from ₹599 + GST and Mon-Sat 08:00-20:00 hours contain the acceptable 09:00-17:00 window (do not publish 09:00-21:00 — closes 20:00). Koramangala startup neighbourhood; 'f&b' amenity listed.",
+   "capacity_published": "circle-work-bangalore.html: 'a 100-seat amphitheatre' + locationfeaturespecification 'amphitheatre (up to 100 guests)' + 'meeting and conference rooms'.",
+   "price_published": "circle-work-bangalore.html: 'day passes from ₹599, plus gst.' + JSON-LD offer 'price\":599,\"pricecurrency\":\"inr\",\"unittext\":\"per day\"' + pricerange 'inr 599 - 39,999' + 'one-seater executive cabins start at ₹25,000 a month and two-seater executive cabins at ₹39,999 a month, plus gst.' — day-pass and cabin rates; amphitheatre hire rate unknown (question at deep-dive).",
+   "food_drink_checks": {
+    "venue_catering": "circle-work-bangalore.html locationfeaturespecification: 'f&b' (value true) — F&B amenity listed; catering detail unknown — question at deep-dive.",
+    "delivery_allowed": "Unknown — not stated in any capture. Question: may outside delivery be brought in?",
+    "alcohol_allowed": "Unknown — event-licence question; the venue's own bar/café is never a yes for event service. Route: venue events/catering office + the address's excise/tax office (Karnataka Excise / Commercial Taxes jurisdiction — the specific office for the address is not stated in any capture — verify, never a desk assignment). Address: 3rd Floor, Unit 302, Wing 2, Mantri Avenue, KHB Games Village, Koramangala, Bengaluru 560095 (coworking café — no bar default)."
+   },
+   "contact_route": "circle-work-bangalore.html: 'telephone\":\"+91-11-43099785\",\"email\":\"reach@thecircle.work\"' + 'send an enquiry, call 011-43099785 or email reach@thecircle.work.' + page header '011-43099785'.",
+   "accessed_on": "2026-12-09"
+  },
+  {
+   "name": "BHIVE Workspace (chain — HSR / Indiranagar / Bellandur / Hebbal / Whitefield campuses)",
+   "cluster": "coworking-conference",
+   "category": "coworking-conference-space",
+   "status": "open",
+   "district": "Multiple Bengaluru campuses per bhive-workspace.html: 'locations all locations hsr layout bhive platinum hsr sector 6 bhive premium hsr campus bhive premium hsr sector 6 bhive workspace hsr silk board' (the page lists further campuses: indiranagar 100ft road / old airport road / cmh road / maker campus / honeykomb, whitefield brigade metropolis / concorde, bellandur, hebbal phoenix asia towers, mumbai bkc).",
+   "transit_note": "Unknown — no station named in the captures. Question: which Namma Metro station / BMTC bus stop serves the captured address? (confirm at deep-dive). (which BHIVE centre — confirm its serving Namma Metro station / BMTC stop at deep-dive).",
+   "source_url": "https://bhiveworkspace.com/",
+   "additional_sources": [],
+   "capture": "captures/discovery/bhive-workspace.html",
+   "additional_captures": [],
+   "locator": "bhive-workspace.html — 'our footprint 30+ centers 10 campuses 2 cities 42,500 seats 2+ million sq. ft. 1000+ clients', 'meeting and conference rooms', '+91-9538677774', 'locations all locations hsr layout bhive platinum hsr sector 6 bhive premium hsr campus bhive premium hsr sector 6'.",
+   "fit_reason": "Largest Bengaluru coworking chain with 'meeting and conference rooms' across HSR/Indiranagar/Bellandur/Hebbal/Whitefield campuses — plausible for a 50-person room, but no per-room capacity figure is published on the homepage (footprint stats only: '42,500 seats' across the network). Question at deep-dive: which campus has a 50-cap room.",
+   "capacity_published": "Unknown from captures — the homepage carries footprint stats ('30+ centers 10 campuses 2 cities 42,500 seats 2+ million sq. ft.') and 'meeting and conference rooms', but no per-room capacity figure. Question: which BHIVE centre has a room at the 50-person target?",
+   "price_published": "Unknown — no rental rate published in any capture. Question: request the venue quote at deep-dive. ('buy a pass' route only). Question: request the room-hire quote at deep-dive.",
+   "food_drink_checks": {
+    "venue_catering": "Unknown — not stated in the capture. Question: does the venue provide catering, and at what per-plate rate?",
+    "delivery_allowed": "Unknown — not stated in any capture. Question: may outside delivery be brought in?",
+    "alcohol_allowed": "Unknown — event-licence question; the venue's own bar/café is never a yes for event service. Route: venue events/catering office + the address's excise/tax office (Karnataka Excise / Commercial Taxes jurisdiction — the specific office for the address is not stated in any capture — verify, never a desk assignment). Address: the chosen BHIVE campus (per-venue address not stated in the capture — verify, never a desk assignment)."
+   },
+   "contact_route": "bhive-workspace.html: '+91-9538677774' + 'buy a pass' / 'explore' routes per campus.",
+   "accessed_on": "2026-12-09"
+  },
+  {
+   "name": "GoodWorks Indiranagar",
+   "cluster": "coworking-conference",
+   "category": "coworking-conference-space",
+   "status": "open",
+   "district": "#968, 12th Main Road, Indiranagar, Bengaluru - 560008, India — goodworks-indiranagar.html JSON-LD: 'streetaddress\":\"#968, 12th main road, indiranagar, bengaluru - 560008\",\"addresslocality\":\"bengaluru\",\"addressregion\":\"karnataka\",\"postalcode\":\"560008\",\"addresscountry\":\"india\"'.",
+   "transit_note": "Unknown — no station named in the captures. Question: which Namma Metro station / BMTC bus stop serves the captured address? (confirm at deep-dive). (#968, 12th Main Road, Indiranagar — confirm the serving Namma Metro station / BMTC stop at deep-dive).",
+   "source_url": "https://www.goodworks.in/coworking-space-bangalore/indiranagar-12th-main",
+   "additional_sources": [],
+   "capture": "captures/discovery/goodworks-indiranagar.html",
+   "additional_captures": [],
+   "locator": "goodworks-indiranagar.html — 'with the best-in-class amenities such as event space, valet parking, conference rooms, virtual office facilities, 24/7 operations and a host of activities and events, this is the right place for your company to grow.', 'event spaces in whitefield', 'streetaddress\":\"#968, 12th main road, indiranagar, bengaluru - 560008\"', 'telephone\":\"+91-8088707700\",\"openinghours\":[\"mon- sat: 8 am - 8 pmrnsun- closed\"]' [sic 'rns' = line break].",
+   "fit_reason": "An 'event space' amenity plus conference rooms and 24/7 operations at Indiranagar 12th Main — but no event-room capacity figure is published (the 'ideal for 1-20 seats' / 'ideal for 30 to 1000 seats' lines describe desk and managed-office offerings, not a hireable room). Question at deep-dive: what is the Indiranagar event-space capacity?",
+   "capacity_published": "Unknown from captures — no event-room capacity figure published; the offerings lines describe desks ('ideal for 1-20 seats') and managed offices ('ideal for 30 to 1000 seats'), not a bookable room. Question: what is the capacity of the Indiranagar event space?",
+   "price_published": "Unknown — 'pricerange\":\"\"' (empty) in the JSON-LD; no rate published. Question: request the room-hire quote at deep-dive.",
+   "food_drink_checks": {
+    "venue_catering": "Unknown — not stated in the capture. Question: does the venue provide catering, and at what per-plate rate?",
+    "delivery_allowed": "Unknown — not stated in any capture. Question: may outside delivery be brought in?",
+    "alcohol_allowed": "Unknown — event-licence question; the venue's own bar/café is never a yes for event service. Route: venue events/catering office + the address's excise/tax office (Karnataka Excise / Commercial Taxes jurisdiction — the specific office for the address is not stated in any capture — verify, never a desk assignment). Address: #968, 12th Main Road, Indiranagar, Bengaluru 560008 (coworking café — no bar default)."
+   },
+   "contact_route": "goodworks-indiranagar.html: 'telephone\":\"+91-8088707700\"' + 'contact us' route; opening hours 'mon- sat: 8 am - 8 pm' (sun closed); second location 'whitefield, bangalore - 560066'.",
+   "accessed_on": "2026-12-09"
+  },
+  {
+   "name": "WeWork Marathahalli (Roshni Tech Hub + Prestige Tech Park centres)",
+   "cluster": "coworking-conference",
+   "category": "coworking-conference-space",
+   "status": "open",
+   "district": "Two centres per wework-marathahalli.html: 'roshni tech hub bbmp khatha no. 1395, sy.no. 26 (p), marathahalli main road, epip zone, chinnapanna halli, bangalore' and 'wework prestige tech park jupiter block, prestige tech park, kadubeesanahalli, bangalore'; WeWork India address '6th floor, prestige central, 36 infantry road, shivaji nagar'.",
+   "transit_note": "Unknown — no station named in the captures. Question: which Namma Metro station / BMTC bus stop serves the captured address? (confirm at deep-dive). (Marathahalli Main Road / Kadubeesanahalli — confirm the serving Namma Metro station / BMTC stop at deep-dive).",
+   "source_url": "https://wework.co.in/bangalore/marathahalli",
+   "additional_sources": [],
+   "capture": "captures/discovery/wework-marathahalli.html",
+   "additional_captures": [],
+   "locator": "wework-marathahalli.html — 'events host events and pop-ups in our beautiful spaces', 'showing 2 centres in bangalore', 'roshni tech hub bbmp khatha no. 1395, sy.no. 26 (p), marathahalli main road, epip zone, chinnapanna halli, bangalore 4.5 video facilities coffee bar gym', 'wework prestige tech park jupiter block, prestige tech park, kadubeesanahalli, bangalore 4.4', 'meeting rooms across india' (JSON-LD description), guests are allowed only if you've booked a conference room, with capacity limited to the room's designated seating (FAQ prose, unquoted), 'step into wework with 35% off on your first day pass use code pass35 and save up to ₹250 book now'.",
+   "fit_reason": "WeWork explicitly hosts 'events and pop-ups' and books 'meeting rooms' — but no room capacity figure is published on the city page (the guest policy caps attendance 'to the room's designated seating'). Two ORR-east centres (Roshni Tech Hub, Prestige Tech Park). Question at deep-dive: which centre and room seats 50.",
+   "capacity_published": "Unknown from captures — no per-room capacity figure on the city page; the FAQ states guests are allowed only if you've booked a conference room, with capacity limited to the room's designated seating (prose, unquoted) Question: which WeWork centre room seats 50?",
+   "price_published": "Unknown — no rental rate published in any capture. Question: request the venue quote at deep-dive. (membership/day-pass promotions only: '35% off on your first day pass use code pass35 and save up to ₹250'). Question: request the room-hire quote at deep-dive.",
+   "food_drink_checks": {
+    "venue_catering": "Unknown — not stated in the capture ('coffee bar' amenity listed for both centres). Question: does the venue provide catering, and at what per-plate rate?",
+    "delivery_allowed": "Unknown — not stated in any capture. Question: may outside delivery be brought in?",
+    "alcohol_allowed": "Unknown — event-licence question; the venue's own bar/café is never a yes for event service. Route: venue events/catering office + the address's excise/tax office (Karnataka Excise / Commercial Taxes jurisdiction — the specific office for the address is not stated in any capture — verify, never a desk assignment). Address: Roshni Tech Hub, Marathahalli Main Road, EPIP Zone / Prestige Tech Park, Kadubeesanahalli, Bengaluru (coworking café — no bar default)."
+   },
+   "contact_route": "wework-marathahalli.html: 'explore' per-centre routes + 'schedule tour' + the WeWork India address '6th floor, prestige central, 36 infantry road, shivaji nagar'.",
+   "accessed_on": "2026-12-09"
+  },
+  {
+   "name": "Bangalore International Centre (BIC)",
+   "cluster": "cultural-institutions",
+   "category": "cultural-institution-venue",
+   "status": "open",
+   "district": "7, 4th Main Road, Domlur II Stage, Bengaluru 560 071 — bic-facilities.html + bic-home.html: '7, 4th main road, domlur ii stage, bengaluru 560 071' + '+91 98865 99675 (11 am to 7 pm)'.",
+   "transit_note": "Unknown — no station named in the captures. Question: which Namma Metro station / BMTC bus stop serves the captured address? (confirm at deep-dive). (7, 4th Main Road, Domlur II Stage — confirm the serving Namma Metro station / BMTC stop at deep-dive).",
+   "source_url": "https://bangaloreinternationalcentre.org/facilities/",
+   "additional_sources": [
+    "https://bangaloreinternationalcentre.org/"
+   ],
+   "capture": "captures/discovery/bic-facilities.html",
+   "additional_captures": [
+    "captures/discovery/bic-home.html"
+   ],
+   "locator": "bic-facilities.html — 'this mixed-use public facility houses a 180 seat auditorium, seminar rooms, a library, an art gallery, meeting rooms, and a cafe.', 'amphitheatre 60 seats sun cover roof top outdoor function area for up to 200 people solar cover', 'these facilities are available for hire by organisations provided the use is consistent with bic', 'for more details, please get in touch with us at bic@bangaloreinternationalcentre.org', '7, 4th main road, domlur ii stage, bengaluru 560 071'; bic-home.html — '48,000 square feet premises houses an all-day cafe, auditorium, 2 seminar rooms, board room, gallery, library, amphitheatre, rooftop terrace and spaces for indoor and outdoor activities. there is provision for basement parking.', 'bic cafe offers a diverse food menu and exciting beverage choices. dine-in: tuesday through sunday | 12pm – 3:30pm & 5:30pm – 10pm for reservations whatsapp/ call 9611652064.'.",
+   "fit_reason": "The 60-seat amphitheatre sits just above the 50-person target and the 180-seat auditorium / seminar rooms / board room give headroom; 'available for hire by organisations provided the use is consistent with bic' objectives — a mission-aligned cultural venue for a Decentralized AI Day, with an in-house cafe ('diverse food menu and exciting beverage choices'). Domlur II Stage; phone hours '11 am to 7 pm' are office hours, not venue availability.",
+   "capacity_published": "bic-facilities.html: '180 seat auditorium' + 'amphitheatre 60 seats sun cover' + 'outdoor function area for up to 200 people'; bic-home.html: '48,000 square feet premises houses an all-day cafe, auditorium, 2 seminar rooms, board room, gallery, library, amphitheatre, rooftop terrace'.",
+   "price_published": "Unknown — no rental rate published in any capture. Question: request the venue quote at deep-dive. ('get in touch with us at bic@bangaloreinternationalcentre.org' route only). Question: request the hire quote at deep-dive.",
+   "food_drink_checks": {
+    "venue_catering": "bic-home.html: 'bic cafe offers a diverse food menu and exciting beverage choices' — in-house cafe confirmed; event catering rate unknown — question at deep-dive.",
+    "delivery_allowed": "Unknown — not stated in any capture. Question: may outside delivery be brought in?",
+    "alcohol_allowed": "Unknown — event-licence question; the venue's own bar/café is never a yes for event service. Route: venue events/catering office + the address's excise/tax office (Karnataka Excise / Commercial Taxes jurisdiction — the specific office for the address is not stated in any capture — verify, never a desk assignment). Address: 7, 4th Main Road, Domlur II Stage, Bengaluru 560 071 (café beverage choices — no event licence default)."
+   },
+   "contact_route": "bic-facilities.html: 'get in touch with us at bic@bangaloreinternationalcentre.org' + '+91 98865 99675 (11 am to 7 pm)'; bic-home.html cafe reservations 'whatsapp/ call 9611652064'.",
+   "accessed_on": "2026-12-09"
+  },
+  {
+   "name": "Alliance Française de Bangalore (AFB)",
+   "cluster": "cultural-institutions",
+   "category": "cultural-institution-venue",
+   "status": "open",
+   "district": "Thimmaiah Rd, Kaverappa Layout, Vasanth Nagar, Bengaluru, Karnataka 560001 — alliance-francaise-about.html: 'visit us alliance française de bangalore thimmaiah rd, kaverappa layout, vasanth nagar, bengaluru, karnataka 560001'. Booking-form notification address says 'VASANTHNAGAR BANGALORE 560052' — PIN conflict 560001 vs 560052 recorded in sweep_notes[5].",
+   "transit_note": "Unknown — no station named in the captures. Question: which Namma Metro station / BMTC bus stop serves the captured address? (confirm at deep-dive). (Thimmaiah Road, Vasanth Nagar — confirm the serving Namma Metro station / BMTC stop at deep-dive).",
+   "source_url": "https://bangalore.afindia.org/rent-our-spaces/",
+   "additional_sources": [
+    "https://bangalore.afindia.org/about-us_/",
+    "https://bangalore.afindia.org/wp-content/uploads/2026/03/Auditorium-tariff-2026-27.pdf",
+    "https://bangalore.afindia.org/wp-content/uploads/2026/07/JulyAFB_Spaces_Rental_Form_2026-2027_VFF.pdf"
+   ],
+   "capture": "captures/discovery/alliance-francaise-rent.html",
+   "additional_captures": [
+    "captures/discovery/alliance-francaise-about.html",
+    "captures/discovery/alliance-francaise-tariff-pdf.pdf",
+    "captures/discovery/alliance-francaise-bookingform-pdf.pdf"
+   ],
+   "locator": "alliance-francaise-rent.html — 'alliance française de bangalore offers a variety of professional cultural spaces for hire – from our 250-seater auditorium to our charming open-air atrium and more. located in the heart of bangalore, afb is a vibrant venue that is ideal for musical and theatre performances, exhibitions, rehearsals and conferences.', 'host your next event with us! explore our rental prices below: alliance française de bangalore cultural spaces tariffs 2026-2027 please click below to access the official rental form: cultural spaces booking form 2026–2027', href 'https://bangalore.afindia.org/wp-content/uploads/2026/03/Auditorium-tariff-2026-27.pdf' ('CULTURAL SPACES TARIFFS 2026-2027') + 'https://bangalore.afindia.org/wp-content/uploads/2026/07/JulyAFB_Spaces_Rental_Form_2026-2027_VFF.pdf' ('CULTURAL SPACES BOOKING FORM 2026–2027'); alliance-francaise-about.html — 'the exceptional premises includes a 250 -seater auditorium, a cinema room, an art gallery, a media centre, a cafeteria and outdoor spaces.', 'contact us +91 78995 62404 +91 73380 26885', 'opening hours mon – sat: 9:30am – 5:30pm (lunch break: 1:30pm – 2:30pm)'.; alliance-francaise-tariff-pdf.pdf — 'CULTURAL SPACES TARIFFS 2026-2027', 'Morning Session 9:00 AM - 1:30 PM', 'Evening Session 3:00 PM - 9:00 PM', 'Fullday 9:00 AM - 9:00 PM', 'All the rates mentioned above are inclusive of GST.', 'AS APPROVED IN THE EXECUTIVE COMMITTEE MEETING DATED 06th MARCH 2026'; alliance-francaise-bookingform-pdf.pdf — 'CULTURAL SPACES BOOKING FORM 2026', 'INDO-FRENCH CULTURAL CENTER', 'Auditorium • 250-person capacity (minus 10 passes for the management)', 'Cinema Lounge • Our brand new 60-person screening room and cultural events space', 'Joseph Square • Available on all days from 10:00am to 6:00pm', 'AFB does not provide with any internet connection.', 'No booking is confirmed unless full payment has been made.'",
+   "fit_reason": "A 250-seater auditorium plus open-air atrium, cinema lounge and outdoor spaces for hire — well above the 50-person target with a cultural mission fit. The tariff publishes 'Fullday 9:00 AM - 9:00 PM' full-day sessions — exactly the preferred 09:00-21:00 window — with GST-inclusive rates; the booking form confirms 'Auditorium • 250-person capacity (minus 10 passes for the management)' and a Rs. 10,000 security deposit. Caveats for a tech event: 'AFB does not provide with any internet connection.' (organizer must arrange connectivity), 'personal, political & religious events are not permitted' (corporate/commercial is a separate tariff section — 'CORPORATE/COMMERCIAL EVENTS (WEEK DAYS and WEEKENDS)'), and 'No booking is confirmed unless full payment has been made.' The 2026-2027 tariff/booking-form cycle covers the 2027 planning year. Office hours 'mon – sat: 9:30am – 5:30pm' are not venue availability.",
+   "capacity_published": "alliance-francaise-rent.html: '250-seater auditorium'; alliance-francaise-about.html: 'the exceptional premises includes a 250 -seater auditorium, a cinema room, an art gallery, a media centre, a cafeteria and outdoor spaces.'; alliance-francaise-bookingform-pdf.pdf: 'Auditorium • 250-person capacity (minus 10 passes for the management)', 'Cinema Lounge • Our brand new 60-person screening room and cultural events space', 'Atrium • with clear skylight above • 100-person capacity available only on evenings and AFB holidays full day', 'Joseph Square • Available on all days from 10:00am to 6:00pm'.",
+   "price_published": "alliance-francaise-tariff-pdf.pdf (official 2026-27 tariff, 'AS APPROVED IN THE EXECUTIVE COMMITTEE MEETING DATED 06th MARCH 2026'; text extracted with pypdf): each space block publishes three session windows — 'Morning Session 9:00 AM - 1:30 PM', 'Evening Session 3:00 PM - 9:00 PM', 'Fullday 9:00 AM - 9:00 PM' — and rate blocks 'Rs. 22,900/- Rs. 29,900/- Rs. 44,900/-', 'Rs. 14,900/- Rs. 22,900/- Rs. 29,900/-', 'Rs. 14,900/- Rs. 20,900/- Rs. 27,900/-', 'Rs. 8,900/- Rs. 12,900/- Rs. 16,900/-', 'Rs. 13,900/- Rs. 19,900/- Rs. 25,900/-', 'Rs. 9,900/- Rs. 12,900/- Rs. 19,900/-', 'Rs. 6,900/- Rs. 9,900/- Rs. 14,900/-'; activity rooms/class rooms 'Max 3 hours only Rs. 500/- Per hour'; cinema corner 'Rs. 7,500/- Per day' + 'SAT/SUN EVENINGS ONLY FOR 3 HOURS Rs. 1,500 /- Per hour /'. Terms: 'All the rates mentioned above are inclusive of GST.', 'The above spaces are available on all 365 days of the year subject to the availability', 'For bookings 100% amount to be paid in advance.' Booking form (alliance-francaise-bookingform-pdf.pdf): 'A security deposit of Rs. 10,000 shall be paid as security deposit for the auditorium.', 'payment has to be made within 7 days or else the booking will be canceled.', 'AFB has a strict no-refund policy.' The rate-block-to-space mapping is jumbled by table extraction — question: confirm which block covers corporate full-day hire at deep-dive. The rent page links 'ALLIANCE FRANÇAISE DE BANGALORE CULTURAL SPACES TARIFFS 2026-2027' + 'CULTURAL SPACES BOOKING FORM 2026–2027' and publishes no figures itself.",
+   "food_drink_checks": {
+    "venue_catering": "alliance-francaise-about.html: 'a cafeteria' listed among the premises — in-house cafeteria confirmed; event catering rate unknown — question at deep-dive.",
+    "delivery_allowed": "Unknown — not stated in any capture. Question: may outside delivery be brought in?",
+    "alcohol_allowed": "Unknown — event-licence question; the venue's own bar/café is never a yes for event service. Route: venue events/catering office + the address's excise/tax office (Karnataka Excise / Commercial Taxes jurisdiction — the specific office for the address is not stated in any capture — verify, never a desk assignment). Address: Thimmaiah Rd, Kaverappa Layout, Vasanth Nagar, Bengaluru 560001 (cafeteria — no event licence default)."
+   },
+   "contact_route": "alliance-francaise-about.html: 'contact us +91 78995 62404 +91 73380 26885' + 'rent our spaces' menu route; rent page 'cultural spaces booking form 2026–2027' PDF link.; alliance-francaise-bookingform-pdf.pdf — booking form with 'LINK TO FORM: https://forms.gle/bK9CodTXwJnvzK2p6' (AFB Rental Promotion Form) and notification address 'ALLIANCE FRANCAISE DE BANGALORE INDO-FRENCH CULTURAL CENTER VASANTHNAGAR BANGALORE 560052'.",
+   "accessed_on": "2026-12-09"
+  },
+  {
+   "name": "Bengaluru Town Hall (Sir K. P. Puttanna Chetty Town Hall)",
+   "cluster": "cultural-institutions",
+   "category": "heritage-civic-venue",
+   "status": "open",
+   "district": "112 J C Road, Bangalore, Karnataka — town-hall-wikipedia.html infobox: '112 j c road, bangalore karnataka' + coordinates JSON numbers 'lat\":12.96361111111111,\"lon\":77.58583333333333' (wgcoordinates) + owner 'bruhat bengaluru mahanagara palike'.",
+   "transit_note": "Unknown — no station named in the captures. Question: which Namma Metro station / BMTC bus stop serves the captured address? (confirm at deep-dive). (112 J C Road — confirm the serving Namma Metro station / BMTC stop at deep-dive).",
+   "source_url": "https://en.wikipedia.org/wiki/Bengaluru_Town_Hall",
+   "additional_sources": [
+    "https://www.thehindu.com/news/cities/bangalore/rent-of-town-hall-raised-to-rs-1-lakh/article8204588.ece"
+   ],
+   "capture": "captures/discovery/town-hall-wikipedia.html",
+   "additional_captures": [
+    "captures/discovery/town-hall-rent-hindu.html"
+   ],
+   "locator": "town-hall-wikipedia.html — 'sir k. p. puttanna chetty town hall, locally commonly referred to as bangalore town hall, is a neoclassical municipal building in bangalore, india', 'the auditorium has two floors with a previous total capacity of 1,038 seats. the seating capacity has been reduced to 810 following the renovations.', '112 j c road, bangalore karnataka', owner 'bruhat bengaluru mahanagara palike'; town-hall-rent-hindu.html — 'the renovated auditorium, housed in a heritage building, will cost a whopping rs. 1.22 lakh per day, excluding service tax. the bbmp has issued a notification to this effect recently. before renovation, the rent was rs. 5,000.', datepublished '2016-02-07'.",
+   "fit_reason": "An 810-seat heritage municipal auditorium (BBMP-owned) at 112 J C Road — far above the 50-person target, so the fit is a civic-heritage venue where a 50-person event would use a fraction of the hall; the 2016 rent of Rs 1.22 lakh/day is dated evidence (current 2027 rates unknown). Booking runs through BBMP ('the bbmp is set to start taking regular bookings').",
+   "capacity_published": "town-hall-wikipedia.html: 'the auditorium has two floors with a previous total capacity of 1,038 seats. the seating capacity has been reduced to 810 following the renovations.'; town-hall-rent-hindu.html: 'the renovated auditorium, housed in a heritage building' (no seat figure in the article).",
+   "price_published": "town-hall-rent-hindu.html (2016): 'will cost a whopping rs. 1.22 lakh per day, excluding service tax' + 'before renovation, the rent was rs. 5,000.' — dated INR evidence; the current (2027) rate is unknown (question at deep-dive).",
+   "food_drink_checks": {
+    "venue_catering": "Unknown — not stated in any capture. Question: does BBMP/the venue provide catering, and at what per-plate rate?",
+    "delivery_allowed": "Unknown — not stated in any capture. Question: may outside delivery be brought in?",
+    "alcohol_allowed": "Unknown — event-licence question; the venue's own bar/café is never a yes for event service. Route: venue events/catering office + the address's excise/tax office (Karnataka Excise / Commercial Taxes jurisdiction — the specific office for the address is not stated in any capture — verify, never a desk assignment). Address: 112 J C Road, Bengaluru (municipal hall — no bar default)."
+   },
+   "contact_route": "town-hall-rent-hindu.html: 'the bbmp has issued a notification to this effect recently.', 'the bbmp is set to start taking regular bookings after a fortnight once the full-fledged power supply is in place.' — BBMP booking route; town-hall-wikipedia.html owner 'bruhat bengaluru mahanagara palike'.",
+   "accessed_on": "2026-12-09"
+  },
+  {
+   "name": "Ravindra Kalakshetra (English gloss: a cultural centre for musical and theatrical performances — 'Kalakshetra' is a Sanskrit/Kannada term for a place of arts; the centre honours Rabindranath Tagore's birth centenary per the captured description)",
+   "cluster": "cultural-institutions",
+   "category": "cultural-institution-venue",
+   "status": "open",
+   "district": "J C Road, near Puttanna Chetty Town Hall, Bangalore, India — ravindra-kalakshetra-wikipedia.html infobox: 'address j c road, near puttanna chetty town hall bangalore india'; ravindra-kalakshetra-nic.html: 'located in heart of bangalore city'.",
+   "transit_note": "Unknown — no station named in the captures. Question: which Namma Metro station / BMTC bus stop serves the captured address? (confirm at deep-dive). (J C Road, near Puttanna Chetty Town Hall — confirm the serving Namma Metro station / BMTC stop at deep-dive).",
+   "source_url": "https://bengaluruurban.nic.in/en/kannadaculture/ravindra-kala-kshetra/",
+   "additional_sources": [
+    "https://en.wikipedia.org/wiki/Ravindra_Kalakshetra"
+   ],
+   "capture": "captures/discovery/ravindra-kalakshetra-nic.html",
+   "additional_captures": [
+    "captures/discovery/ravindra-kalakshetra-wikipedia.html"
+   ],
+   "locator": "ravindra-kalakshetra-nic.html — 'ravindra kalakshetra is a cultural centre in bangalore which provides a home for musical and theatrical performances. located in heart of bangalore city, it was built to commemorate the birth centenary of nobel laureate rabindranath tagore.', 'the kalakshetra has a modern and technically developed auditorium with 900-seat capacity, including 400 in balcony, lighting systems, an acoustics and many other facilities.'; ravindra-kalakshetra-wikipedia.html — 'address j c road, near puttanna chetty town hall bangalore india capacity 900', 'opened 9 march 1963'.",
+   "fit_reason": "A 900-seat government auditorium ('including 400 in balcony') — far above the 50-person target; the fit is a state cultural venue for a Decentralized AI Day where a 50-person event would use a fraction of the hall. Rental terms are not published on the captured pages (question at deep-dive). Opened 9 March 1963; active '1963 onwards'.",
+   "capacity_published": "ravindra-kalakshetra-nic.html: 'a modern and technically developed auditorium with 900-seat capacity, including 400 in balcony'; ravindra-kalakshetra-wikipedia.html infobox: 'capacity 900'.",
+   "price_published": "Unknown — no rental rate published in any capture. Question: request the venue quote at deep-dive. (rent/hire patterns returned no match on the nic page). Question: request the hire terms from the Karnataka culture department at deep-dive.",
+   "food_drink_checks": {
+    "venue_catering": "Unknown — not stated in any capture. Question: does the venue provide catering, and at what per-plate rate?",
+    "delivery_allowed": "Unknown — not stated in any capture. Question: may outside delivery be brought in?",
+    "alcohol_allowed": "Unknown — event-licence question; the venue's own bar/café is never a yes for event service. Route: venue events/catering office + the address's excise/tax office (Karnataka Excise / Commercial Taxes jurisdiction — the specific office for the address is not stated in any capture — verify, never a desk assignment). Address: J C Road, near Puttanna Chetty Town Hall, Bangalore (government auditorium — no bar default)."
+   },
+   "contact_route": "ravindra-kalakshetra-nic.html: the Bengaluru Urban district contact form route — no direct phone/email captured; question at deep-dive.",
+   "accessed_on": "2026-12-09"
+  },
+  {
+   "name": "Samagata Space (Samagata Foundation)",
+   "cluster": "cultural-institutions",
+   "category": "community-nonprofit-venue",
+   "status": "open",
+   "district": "4th Floor, Cobalt Building (above Church Street Social), Church Street, Bengaluru - 560001, India — samagata-space.html: 'address 4th floor, cobalt building, church street, bengaluru - 560001, india' + 'location address: 4th floor, cobalt building (above church street social), church street, bengaluru.'",
+   "transit_note": "samagata-space.html: 'the space is located on church street in the heart of bengaluru city, one minute away from the mg road / church street metro station. it is accessible by road from multiple directions and is surrounded by bus stops that connect numerous parts of bengaluru.' — station named: MG Road / Church Street Metro (source: the venue's own page).",
+   "source_url": "https://samagata.org/space/",
+   "additional_sources": [],
+   "capture": "captures/discovery/samagata-space.html",
+   "additional_captures": [],
+   "locator": "samagata-space.html — 'samagata space is a non-profit community venue run by samagata foundation, situated on church street in the heart of bengaluru. it is a place open to communities and organizations to host events, meetups, workshops, and small gatherings for up to 50 people.', 'one minute away from the mg road / church street metro station.', 'amenities projector and screen. audio equipment with mic sets and speakers. high speed internet. 50+ arrangeable/stackable chairs. small movable tables and coffee tables. pantry area with 50+ steel utensils (plates, glasses), drinking water, and provision to serve light food.', 'request a booking for more information or inquiries, write to [email protected]' (Cloudflare-obfuscated in the capture; the search result for the same URL gives space@samagata.org — snippet only, not in the capture), 'samagata foundation is a registered section 8 non-profit organisation', 'paid parking is available in public parking lanes and at sobha mall'.",
+   "fit_reason": "A community venue purpose-built for 'small gatherings for up to 50 people' — the exact target — one minute from MG Road/Church Street metro, with projector/screen, audio with mics, high-speed internet, 50+ chairs, pantry and light-food provision; a Section 8 non-profit whose cross-disciplinary mission fits a Decentralized AI Day. Rental terms not published (booking-request route).",
+   "capacity_published": "samagata-space.html: 'host events, meetups, workshops, and small gatherings for up to 50 people.' + '50+ arrangeable/stackable chairs.'",
+   "price_published": "Unknown — no rental rate published in any capture. Question: request the venue quote at deep-dive. ('request a booking' route only). Question: request the hire terms from Samagata Foundation at deep-dive.",
+   "food_drink_checks": {
+    "venue_catering": "samagata-space.html: 'pantry area with 50+ steel utensils (plates, glasses), drinking water, and provision to serve light food.' — light-food provision confirmed; full catering unknown — question at deep-dive.",
+    "delivery_allowed": "Unknown — not stated in the capture. Question: may outside delivery be brought in? (the pantry/light-food provision suggests on-site service rather than delivery).",
+    "alcohol_allowed": "Unknown — event-licence question; the venue's own bar/café is never a yes for event service. Route: venue events/catering office + the address's excise/tax office (Karnataka Excise / Commercial Taxes jurisdiction — the specific office for the address is not stated in any capture — verify, never a desk assignment). Address: Church Street, Bengaluru 560001 (community venue — no bar default)."
+   },
+   "contact_route": "samagata-space.html: 'request a booking for more information or inquiries, write to [email protected]' (email Cloudflare-obfuscated in the capture; space@samagata.org per the search result for the same URL — snippet only, not in the capture).",
+   "accessed_on": "2026-12-09"
+  },
+  {
+   "name": "Indian Institute of Science (IISc) — National Science Seminar Complex (JN Tata Auditorium + halls)",
+   "cluster": "cultural-institutions",
+   "category": "university-institution-venue",
+   "status": "open",
+   "district": "J N Tata Auditorium, National Science Seminar Complex, CV Raman Rd, Kodandarampura, Malleshwaram, Bengaluru, Karnataka 560012 — iisc-jn-tata-auditorium.html: 'address j n tata auditorium, national science seminar complex, cv raman rd, kodandarampura, malleshwaram, bengaluru, karnataka 560012'.",
+   "transit_note": "Unknown — no station named in the captures. Question: which Namma Metro station / BMTC bus stop serves the captured address? (confirm at deep-dive). (CV Raman Road, Malleshwaram — confirm the serving Namma Metro station / BMTC stop at deep-dive).",
+   "source_url": "https://iisc.ac.in/auditoria-and-seminar-halls/",
+   "additional_sources": [
+    "https://iisc.ac.in/locations/jn-tata-auditorium/",
+    "https://iisc.ac.in/auditoria-and-seminar-halls/ (origin curl 000 — no file written; the retry capture iisc-auditoria-halls-retry.html is used)"
+   ],
+   "capture": "captures/discovery/iisc-auditoria-halls-retry.html",
+   "additional_captures": [
+    "captures/discovery/iisc-jn-tata-auditorium.html"
+   ],
+   "locator": "iisc-auditoria-halls-retry.html — 'the national science seminar complex has jn tata auditorium which can accommodate 750 members. further, there are 3 halls, a,b&c respectively which are meant for parallel discussions. hall -a can accommodate 120 members, hall-b can accommodate 90 members and hall c- 60 members. presently jn tata auditorium is charged a rental of rs. 1.00 lakh plus 18% gst. hall-a, rs.30,000/-, hall-b, rs. 25,000/- and hall-c, rs. 20,000/- are charged. however, there is a concession of rs. 10,000/- if all the rooms along with jn tata auditorium, i.e. whole complex is used, thus charging rs. 1,65,000/- plus 18% gst', 'sscu auditorium name of the department: solid state and structural chemistry unit name of the auditorium or seminar hall: sscu auditorium location of the auditorium or seminar hall: 1st floor, sscu building capacity (approximate number of seats): 120 (approx)', 'charges for usage: for iisc community rs.10,000/- per.day for out siders rs. 20,000/- per day' [sic 'out siders'], 'people desirous of booking these amenities have to address the request to assistant registrar, public relations.', 'cds seminar hall – 102', 'capacity: 93', 'charges for usage: no charges', '(not available for rental for outsiders)', 'please contact sreedevi / subramani 080-22932046 /3430 /23600644'; iisc-jn-tata-auditorium.html — 'address j n tata auditorium, national science seminar complex, cv raman rd, kodandarampura, malleshwaram, bengaluru, karnataka 560012'.",
+   "fit_reason": "Hall C seats 60 and SSCU Auditorium 120 bracket the 50-person target with published outsider rates (Hall C Rs 20,000/day; SSCU Rs 20,000/day for outsiders) — the cheapest captured institutional 50+ option; the JN Tata complex (750 + halls 120/90/60) suits multi-track sessions. Booking runs through the Assistant Registrar, Public Relations. IISc is an academic campus — community-event approval is a deep-dive question.",
+   "capacity_published": "iisc-auditoria-halls-retry.html: 'the national science seminar complex has jn tata auditorium which can accommodate 750 members. further, there are 3 halls, a,b&c respectively which are meant for parallel discussions. hall -a can accommodate 120 members, hall-b can accommodate 90 members and hall c- 60 members.'; 'capacity (approximate number of seats): 120 (approx)'; 'cds seminar hall – 102', 'capacity: 93'.",
+   "price_published": "iisc-auditoria-halls-retry.html: 'jn tata auditorium is charged a rental of rs. 1.00 lakh plus 18% gst. hall-a, rs.30,000/-, hall-b, rs. 25,000/- and hall-c, rs. 20,000/- are charged. however, there is a concession of rs. 10,000/- if all the rooms along with jn tata auditorium, i.e. whole complex is used, thus charging rs. 1,65,000/- plus 18% gst'; 'for iisc community rs.10,000/- per.day for out siders rs. 20,000/- per day' (SSCU); CDS hall 'charges for usage: no charges', '(not available for rental for outsiders)'.",
+   "food_drink_checks": {
+    "venue_catering": "Unknown — not stated in any capture. Question: does IISc provide catering, and at what per-plate rate?",
+    "delivery_allowed": "Unknown — not stated in any capture. Question: may outside delivery be brought in?",
+    "alcohol_allowed": "Unknown — event-licence question; the venue's own bar/café is never a yes for event service. Route: venue events/catering office + the address's excise/tax office (Karnataka Excise / Commercial Taxes jurisdiction — the specific office for the address is not stated in any capture — verify, never a desk assignment). Address: CV Raman Road, Malleshwaram, Bengaluru 560012 (campus auditorium — no bar default)."
+   },
+   "contact_route": "iisc-auditoria-halls-retry.html: 'people desirous of booking these amenities have to address the request to assistant registrar, public relations.'; SSCU contact 'sreedevi / subramani 080-22932046 /3430 /23600644'.",
+   "accessed_on": "2026-12-09"
+  },
+  {
+   "name": "Bangalore International Exhibition Centre (BIEC)",
+   "cluster": "convention-exhibition",
+   "category": "convention-exhibition-centre",
+   "status": "open",
+   "district": "10th Mile, Tumkur Road, Madanayakanahalli, Bengaluru, Karnataka 562162 — biee-in.html JSON-LD: '10th mile, tumkur road, madanayakanahalli', '562162'; biee-hirespace.html: 'bangalore international exhibition centre 10th mile, tumkur road, bengaluru', '562 123' — PIN conflict 562162 vs 562 123 recorded unresolved (see sweep notes).",
+   "transit_note": "biee-in.html nav: 'visitors getting here public transportation parking food court hotels along green metro line accomodation' [sic 'accomodation'] — a Green-Metro-line reference without a station name. Unknown: which Namma Metro station serves 10th Mile, Tumkur Road. Question: confirm the nearest metro station at deep-dive.",
+   "source_url": "https://www.biec.in/",
+   "additional_sources": [
+    "https://hirespace.com/Venues/Bangalore/97954/Bangalore-International-Exhibition-Centre"
+   ],
+   "capture": "captures/discovery/biee-in.html",
+   "additional_captures": [
+    "captures/discovery/biee-hirespace.html"
+   ],
+   "locator": "biee-in.html — '57 acres of lush green campus large exhibition facility of 77200 sqm', 'large conference facility of 5600 sqm', 'columnless exhibition halls spanning up to 75 metres', '10th mile, tumkur road, madanayakanahalli', '562162', 'telephone\": \"+91-80-6624-6600\"', 'biec rate card' (link, not captured); biee-hirespace.html — 'bangalore international exhibition center (biec) is a premier venue for exhibitions, events, and conferences', 'maximumattendeecapacity\":1000', 'from ₹125 / per person / day' (offer 'price\":\"125\",\"pricecurrency\":\"inr\"', 'latitude\":13.0620394,\"longitude\":77.4738452'.",
+   "fit_reason": "A 77,200 sqm exhibition campus with a 5,600 sqm conference facility and columnless halls — orders of magnitude above the 50-person target, so the fit is a convention-centre option where a 50-person event would hire a single conference hall or breakout; the Hire Space indicative 'from ₹125 / per person / day' offer is the only published price. The 'biec rate card' link is not captured (question at deep-dive).",
+   "capacity_published": "biee-in.html: 'large exhibition facility of 77200 sqm', 'large conference facility of 5600 sqm', 'columnless exhibition halls spanning up to 75 metres'; biee-hirespace.html venue JSON-LD 'maximumattendeecapacity\":1000'.",
+   "price_published": "biee-hirespace.html JSON-LD offer: 'from ₹125 / per person / day' (price '125' pricecurrency 'inr') — indicative per-person day rate. Hall-level rental: unknown ('biec rate card' link not captured — question at deep-dive).",
+   "food_drink_checks": {
+    "venue_catering": "biee-in.html nav: 'food court' listed under visitors — food-court amenity; event catering unknown — question at deep-dive.",
+    "delivery_allowed": "Unknown — not stated in any capture. Question: may outside delivery be brought in?",
+    "alcohol_allowed": "Unknown — event-licence question; the venue's own bar/café is never a yes for event service. Route: venue events/catering office + the address's excise/tax office (Karnataka Excise / Commercial Taxes jurisdiction — the specific office for the address is not stated in any capture — verify, never a desk assignment). Address: 10th Mile, Tumkur Road, Madanayakanahalli, Bengaluru 562162 (convention centre — no bar default)."
+   },
+   "contact_route": "biee-in.html: 'telephone\": \"+91-80-6624-6600\"' + 'enquiry form' route + 'biec rate card' link; biee-hirespace.html: 'get_instant_quote' route ('get an instant indicative price estimate for hiring this space, based on your brief').",
+   "accessed_on": "2026-12-09"
+  },
+  {
+   "name": "Airtel Arena (formerly Terraform) — open-air venue",
+   "cluster": "convention-exhibition",
+   "category": "open-air-concert-venue",
+   "status": "open",
+   "district": "Bengaluru (street address not stated in the captures — question: confirm at deep-dive). musically-retry-ua2.html: Bengaluru's 17,000-capacity outdoor venue Terraform (prose); airtel-arena-news9live.html: 'the 16-acre open-air concert venue'.",
+   "transit_note": "Unknown — no station named in the captures. Question: which Namma Metro station / BMTC bus stop serves the captured address? (confirm at deep-dive). (the Airtel Arena/Terraform site — confirm the serving Namma Metro station / BMTC stop at deep-dive).",
+   "source_url": "https://musically.com/2026/11/03/districts-bengaluru-venue-is-now-the-airtel-arena/",
+   "additional_sources": [
+    "https://www.news9live.com/city/bengaluru/airtel-arena-bengaluru-launch-district-5g-concert-venue-capacity-3021449"
+   ],
+   "capture": "captures/discovery/musically-retry-ua2.html",
+   "additional_captures": [
+    "captures/discovery/airtel-arena-news9live.html",
+    "captures/discovery/terraform-airtel-arena-musically.html",
+    "captures/discovery/terraform-airtel-arena-musically-wayback.html"
+   ],
+   "locator": "musically-retry-ua2.html — 'platform district by zomato announced that it had taken over the operations of bengaluru', '17,000-capacity outdoor venue terraform in september 2025', 'bengaluru venue is now the airtel arena'; airtel-arena-news9live.html — 'the 16-acre open-air concert venue can accommodate more than 17,000 people and will receive dedicated 5g infrastructure to improve mobile connectivity during large concerts and festivals.', 'the partnership was announced on november 3, 2026, with the existing venue being renamed airtel arena.'; terraform-airtel-arena-musically.html — origin 403 nginx (535 bytes), kept; terraform-airtel-arena-musically-wayback.html — Wayback 404 stub, kept.",
+   "fit_reason": "A 17,000-capacity 16-acre open-air venue — orders of magnitude above the 50-person target; the fit is an outdoor-concert option where a 50-person event would be a fraction of the site. Operations transferred to District by Zomato (September 2025) and renamed Airtel Arena (November 2026) — the operator change is recent; the 2027 booking route runs through District/Airtel (question at deep-dive). No street address or rate published in the captures.",
+   "capacity_published": "musically-retry-ua2.html: '17,000-capacity outdoor venue terraform'; airtel-arena-news9live.html: 'the 16-acre open-air concert venue can accommodate more than 17,000 people'.",
+   "price_published": "Unknown — no rental rate published in any capture. Question: request the venue quote at deep-dive. Question: request the hire terms from District/Airtel Arena at deep-dive.",
+   "food_drink_checks": {
+    "venue_catering": "Unknown — not stated in any capture. Question: does the venue provide catering/F&B service, and at what per-plate rate?",
+    "delivery_allowed": "Unknown — not stated in any capture. Question: may outside delivery be brought in?",
+    "alcohol_allowed": "Unknown — event-licence question; the venue's own bar/café is never a yes for event service. Route: venue events/catering office + the address's excise/tax office (Karnataka Excise / Commercial Taxes jurisdiction — the specific office for the address is not stated in any capture — verify, never a desk assignment). The venue's address is not stated in any capture, so the excise/tax office is unknown — verify, never a desk assignment (open-air concert venue — bar service at concerts is never a yes for a separate event licence)."
+   },
+   "contact_route": "musically-retry-ua2.html + airtel-arena-news9live.html: District by Zomato operations route + Airtel partnership (no direct phone/email captured); question at deep-dive.",
+   "accessed_on": "2026-12-09"
+  },
+  {
+   "name": "The Studio by Copper + Cloves (Indiranagar)",
+   "cluster": "studio-experience",
+   "category": "studio-experience-venue",
+   "status": "open",
+   "district": "1226, 12th Main Road, HAL 2nd Stage, Indiranagar, Bengaluru 560038 — studio-copper-cloves-rental.html: '1226, 12th main road, hal 2nd stage, indiranagar, bengaluru 560038 +91 90084 26703 thestudio@copperandcloves.com'.",
+   "transit_note": "Unknown — no station named in the captures. Question: which Namma Metro station / BMTC bus stop serves the captured address? (confirm at deep-dive). (1226, 12th Main Road, HAL 2nd Stage, Indiranagar — confirm the serving Namma Metro station / BMTC stop at deep-dive).",
+   "source_url": "https://www.thestudiobycopperandcloves.in/rental",
+   "additional_sources": [],
+   "capture": "captures/discovery/studio-copper-cloves-rental.html",
+   "additional_captures": [],
+   "locator": "studio-copper-cloves-rental.html — 'host your event in our sanctuary. workshops, celebrations, supper clubs, and offsites, in a plant-filled, light-filled room built for connection. you bring the people. we hold the space.', 'capacity up to 50 guests up to 50 guests 1,000 sq ft+ open space natural lighting 4 or 8 hrs bookings', 'up to 50 guests flexible seating, from a lounge circle to theatre rows. we reset the room to whatever your gathering needs.', 'half or full day four-hour or eight-hour blocks, morning light or evening glow. tell us the window and we hold it.', 'plant-based catering smoothie bowls, grazing boards, and coffee from our café, plated for your guests or laid out as a spread.', 'sound & amenities pa system, mics, projector, yoga mats, and a room full of tropical plants and daylight. we handle the setup.', 'our team will come back within 24 hours with availability and a quote shaped to your day. where the studio by copper + cloves, bangalore reply time within 24 hours, every enquiry', '1226, 12th main road, hal 2nd stage, indiranagar, bengaluru 560038 +91 90084 26703 thestudio@copperandcloves.com'.",
+   "fit_reason": "Capacity 'up to 50 guests' — the exact target — in a 1,000 sq ft+ open studio with natural lighting, bookable in 4 or 8 hour blocks ('morning light or evening glow'), with plant-based café catering, PA/mics/projector and a 24-hour reply promise. A boutique experience venue in Indiranagar HAL 2nd Stage; the 4/8-hour blocks mean a full 09:00-21:00 day is not a single published window (two blocks would be needed — question at deep-dive).",
+   "capacity_published": "studio-copper-cloves-rental.html: 'capacity up to 50 guests up to 50 guests 1,000 sq ft+ open space natural lighting 4 or 8 hrs bookings' + 'up to 50 guests flexible seating, from a lounge circle to theatre rows.'",
+   "price_published": "Unknown — no rental rate published in any capture. Question: request the venue quote at deep-dive. ('availability and a quote shaped to your day' within 24 hours). Question: request the hire quote at deep-dive.",
+   "food_drink_checks": {
+    "venue_catering": "studio-copper-cloves-rental.html: 'plant-based catering smoothie bowls, grazing boards, and coffee from our café, plated for your guests or laid out as a spread.' — in-house café catering confirmed (plant-based); rate unknown.",
+    "delivery_allowed": "Unknown — not stated in the capture. Question: may outside delivery be brought in? (the café caters in-house, suggesting on-site service).",
+    "alcohol_allowed": "Unknown — event-licence question; the venue's own bar/café is never a yes for event service. Route: venue events/catering office + the address's excise/tax office (Karnataka Excise / Commercial Taxes jurisdiction — the specific office for the address is not stated in any capture — verify, never a desk assignment). Address: 1226, 12th Main Road, HAL 2nd Stage, Indiranagar, Bengaluru 560038 (studio café — no bar default)."
+   },
+   "contact_route": "studio-copper-cloves-rental.html: '+91 90084 26703' + 'thestudio@copperandcloves.com' + 'enquire about a date' form ('reply time within 24 hours, every enquiry'); 'the boutique studio rental' menu route.",
+   "accessed_on": "2026-12-09"
+  },
+  {
+   "name": "Urvashi Theatre (closed — demolition 2026)",
+   "cluster": "single-screen-heritage",
+   "category": "heritage-single-screen-theatre",
+   "status": "closed",
+   "district": "Lalbagh Main Road / Lalbagh Road, near Lalbagh, Bengaluru — urvashi-newindianexpress.html: 'the famous structure on lalbagh main road'; urvashi-deccanherald.html: 'among the landmarks on lalbagh road'.",
+   "transit_note": "Unknown — venue closed; no station claim in captures. Question: n/a (historical venue).",
+   "source_url": "https://www.newindianexpress.com/cities/bengaluru/2026/Aug/25/its-curtains-on-bengalurus-iconic-urvashi-after-enthralling-cinephiles-for-55-years",
+   "additional_sources": [
+    "https://www.deccanherald.com/india/karnataka/bengaluru/from-rajkumar-to-ddlj-bengalurus-urvashi-theatre-demolition-marks-the-end-of-an-era-4122624",
+    "https://bengaluru.com/single-screen-theatres-of-bengaluru/"
+   ],
+   "capture": "captures/discovery/urvashi-newindianexpress.html",
+   "additional_captures": [
+    "captures/discovery/urvashi-deccanherald.html",
+    "captures/discovery/single-screen-theatres-bengaluru-com.html"
+   ],
+   "locator": "urvashi-newindianexpress.html — 'is being demolished following a long-running property dispute.', 'the famous structure on lalbagh main road has enthralled movie-goers for 55 years', 'the theatre, with more than 1,150 seats, witnessed packed shows', 'opened in 1970 by kannada matinee idol dr rajkumar', 'the premises had been leased from the landowners, including basatti shetty, with the lease expiring in 2018.', 'after years of legal proceedings, the supreme court ruled in favour of the landowners, paving the way for the property to be taken back.', 'the demolition began on monday, with mechanical excavators deployed on the premises'; urvashi-deccanherald.html — 'the landowners refused to renew it', 'after eight years of legal proceedings, the supreme court ruled in their favour, directing the tenants to vacate and demolish the building.', 'built by kannada producer k c n gowda and inaugurated by veteran actor rajkumar', '1,150, a huge screen and high-tech audio upgrades making it popular across generations', 'meyer sound system was an integral part of its identity.'; single-screen-theatres-bengaluru-com.html — 'the 1,200 seat urvashi theatre, also owned by k c n gowda opened in 1976.', 'urvashi, which was under litigation, closed down temporarily at the end of 2025, reopened for a short time and then shut down for good on august 23, 2026.' — opening-year conflict 1970 (NIE) vs 1976 (bengaluru.com) and seats 1,150+ vs 1,200 recorded in sweep notes.",
+   "fit_reason": "CLOSED — kept per the card rule. A 55-year-old single-screen theatre (1,150-1,200 seats) on Lalbagh Main Road, inaugurated by Dr Rajkumar, shut down for good on August 23, 2026 after the Supreme Court ruled for the landowners (lease expired 2018); demolition began August 2026. Historical venue — no 2027 hire possible; recorded for the community-memory layer.",
+   "capacity_published": "urvashi-newindianexpress.html: 'the theatre, with more than 1,150 seats'; single-screen-theatres-bengaluru-com.html: 'the 1,200 seat urvashi theatre' — conflict recorded (1,150+ vs 1,200); urvashi-deccanherald.html: '1,150, a huge screen and high-tech audio upgrades'.",
+   "price_published": "Unknown — venue closed; no rental price in the captured closure articles.",
+   "food_drink_checks": {
+    "venue_catering": "n/a (closed); historical single-screen cinema — no catering claim in the captured closure articles.",
+    "delivery_allowed": "n/a (closed).",
+    "alcohol_allowed": "n/a (closed); event licence moot."
+   },
+   "contact_route": "n/a (closed); newindianexpress/deccanherald/bengaluru.com article routes.",
+   "accessed_on": "2026-12-09"
+  },
+  {
+   "name": "Elgin Theatre (Elgin Hall) (closed 2011)",
+   "cluster": "single-screen-heritage",
+   "category": "heritage-single-screen-theatre",
+   "status": "closed",
+   "district": "Bengaluru city (street address not stated in the capture; question: confirm at deep-dive). single-screen-theatres-bengaluru-com.html: 'the auditorium named after lord elgin – the second british viceroy to india – was initially used as a warehouse and later for plays and other entertainment shows.'",
+   "transit_note": "Unknown — venue closed; no station claim in captures. Question: n/a (historical venue).",
+   "source_url": "https://bengaluru.com/single-screen-theatres-of-bengaluru/",
+   "additional_sources": [],
+   "capture": "captures/discovery/single-screen-theatres-bengaluru-com.html",
+   "additional_captures": [],
+   "locator": "single-screen-theatres-bengaluru-com.html — 'the construction of elgin hall? all of these occurred in 1896 in the history of bengaluru. historically speaking, elgin hall can be called as the birthplace of single-screen cinema theatres in bengaluru.', 'the auditorium named after lord elgin – the second british viceroy to india – was initially used as a warehouse and later for plays and other entertainment shows.', 'elgin, the longest running theatre in the city continued to sell tickets for ₹20 until 2008, but finally closed down in 2011.'",
+   "fit_reason": "CLOSED — kept per the card rule. The 1896 Elgin Hall, 'the birthplace of single-screen cinema theatres in bengaluru', sold tickets for ₹20 until 2008 and 'finally closed down in 2011' — the city's longest-running theatre. Historical venue; no 2027 hire possible.",
+   "capacity_published": "Unknown — venue closed; no seat figure in the captured article for Elgin (the '1,473-seat kapali' figure is the neighbouring hall's).",
+   "price_published": "Unknown — venue closed; no rental price in the captured article.",
+   "food_drink_checks": {
+    "venue_catering": "n/a (closed); historical theatre — no catering claim in the captured article.",
+    "delivery_allowed": "n/a (closed).",
+    "alcohol_allowed": "n/a (closed); event licence moot."
+   },
+   "contact_route": "n/a (closed); bengaluru.com article route.",
+   "accessed_on": "2026-12-09"
+  },
+  {
+   "name": "Kapali Theatre (closed 2017, demolished)",
+   "cluster": "single-screen-heritage",
+   "category": "heritage-single-screen-theatre",
+   "status": "closed",
+   "district": "Bengaluru city (street address not stated in the capture; the article's keyword list associates it with the 'kempegowda road'/'brigade road' area — area context only; question: confirm at deep-dive).",
+   "transit_note": "Unknown — venue closed; no station claim in captures. Question: n/a (historical venue).",
+   "source_url": "https://bengaluru.com/single-screen-theatres-of-bengaluru/",
+   "additional_sources": [],
+   "capture": "captures/discovery/single-screen-theatres-bengaluru-com.html",
+   "additional_captures": [],
+   "locator": "single-screen-theatres-bengaluru-com.html — 'the 1,473-seat kapali (probably the largest theatre ever built in the city), opened to the public on february 16, 1968. it also had the fame of being the first and only 3-projector cinerama theatre in india.', 'kapali closed on october 12, 2017 and it was demolished for a commercial building.'",
+   "fit_reason": "CLOSED — kept per the card rule. The 1,473-seat Kapali, 'probably the largest theatre ever built in the city', opened February 16, 1968 with a 3-projector Cinerama system, closed October 12, 2017 and was demolished for a commercial building. Historical venue; no 2027 hire possible.",
+   "capacity_published": "single-screen-theatres-bengaluru-com.html: 'the 1,473-seat kapali (probably the largest theatre ever built in the city)' + 'the first and only 3-projector cinerama theatre in india'.",
+   "price_published": "Unknown — venue closed; no rental price in the captured article.",
+   "food_drink_checks": {
+    "venue_catering": "n/a (closed); historical theatre — no catering claim in the captured article.",
+    "delivery_allowed": "n/a (closed).",
+    "alcohol_allowed": "n/a (closed); event licence moot."
+   },
+   "contact_route": "n/a (closed); bengaluru.com article route.",
+   "accessed_on": "2026-12-09"
+  }
+ ],
+ "dispositions": [
+  {
+   "subject": "Venue platform registry (plan-event references/venue_platforms.json + cities.json for bengaluru-in)",
+   "disposition": "no Bengaluru registry coverage — standard web discovery used",
+   "evidence": "captures/discovery/platform-helper-output.txt — venue_platform_instructions.py --city bengaluru-in printed 'Bookable marketplace first-pass for bengaluru-in: No active platform coverage in registry; standard web discovery used.' (exit 0); --city bengaluru / bangalore-in / bangalore each printed \"error: unknown city '<slug>'; the city must be an existing cities.json slug or alias\" (exit 2); grep -c -i bengaluru|bangalore|india references/venue_platforms.json -> 0/0/0; references/cities.json carries 8 bengaluru mentions (bengaluru-in onboarding done by BLR1 t_27e4a982, approved 2026-12-08)."
+  },
+  {
+   "subject": "Impact Hub (Marathahalli) — identified but uncapturable",
+   "disposition": "not kept as a lead row — three fetch attempts failed; identity vs the global Impact Hub network unconfirmed",
+   "evidence": "Google Maps place data (search result for place_id ChIJW7uQkU8TrjsRi2u1kE1q9dc): 'Impact Hub Category: Coworking space Address: 111, 12th Cross Rd, CKB Layout, Marathahalli, Bengaluru, Karnataka 560037, India ... Coordinates: 12.9511564, 77.7041729 Data as of: 2026-11-04 Monday: 7 am–9 pm ... Sunday: Closed' (snippet only — the Maps page is a JS shell). justdial.com listing: curl 000 on two attempts (plain + --http1.1); digitalnomadindex.com listing: HTTP 522, 16-byte body 'error code: 522' (captures/discovery/impact-hub-justdial.html + impact-hub-justdial-retry.html no-file rows; impact-hub-digitalnomadindex.html 522). Question at deep-dive: is this the Impact Hub network venue or an independent coworking space of the same name?"
+  },
+  {
+   "subject": "Terraform / Airtel Arena origin page (musically.com) 403",
+   "disposition": "origin 403 recovered via retry with an alternate user agent — lead kept on the retry capture",
+   "evidence": "captures/discovery/terraform-airtel-arena-musically.html — origin 403 nginx (535 bytes '403 Forbidden'); terraform-airtel-arena-musically-wayback.html — Wayback 404 stub (4,764 bytes, no snapshot); musically-retry-ua2.html — retry with a second UA returned 200 (432,804 bytes) and carries the full article. The lead cites musically-retry-ua2.html as its capture."
+  },
+  {
+   "subject": "Taj official event pages (taj-bangalore / taj-mg-road / taj-west-end) 403 Akamai",
+   "disposition": "origin 403 — Wayback wrappers recovered all three; snapshots predate 2027 (recorded)",
+   "evidence": "captures/discovery/taj-bangalore-events.html + taj-mgroad-events.html + taj-west-end-events.html — origin 403 'Access Denied ... errors.edgesuite.net' (455/471/472 bytes, kept as failure evidence); taj-bangalore-events-wayback.html (200, snapshot 2024-11-05), taj-mgroad-events-wayback.html (200, snapshot 2025-01-23), taj-west-end-events-wayback.html (200, snapshot 2025-02-16). The leads cite the Wayback captures; the Taj Bangalore lead's primary source is the cvent capture (200, live)."
+  },
+  {
+   "subject": "Conrad Bengaluru Hilton events page 403",
+   "disposition": "origin 403 challenge — cvent + Hire Space captured instead",
+   "evidence": "captures/discovery/conrad-blr-events.html — 403, 120,221-byte 'Hilton Page Reference Code' challenge page; zero matches for '17000', 'ballroom', 'meeting room', 'capacity' (probe output). The lead cites conrad-blr-cvent.html (200) + conrad-blr-hirespace.html (200)."
+  },
+  {
+   "subject": "Novotel Bengaluru Tech Park factsheet PDF 404",
+   "disposition": "origin 404 with an HTML body kept under the .pdf extension (Britomart precedent) — venue.events hotel page captured instead",
+   "evidence": "captures/discovery/novotel-techpark-factsheet-pdf.pdf — HTTP 404, 152,395-byte HTML body (venue.events generic page, not a PDF); the factsheet room list ('Novotel offers 2 ballrooms- Alsace & Bordeaux, 3 Meeting Rooms- Click, Connect and Eureka, a Business Centre and a pre-function area') is search-snippet only. The lead cites novotel-techpark-venueevents.html (200) which publishes the per-space capacities."
+  },
+  {
+   "subject": "91springboard official MG Road page 403 + myHQ Koramangala 403",
+   "disposition": "both uncapturable — gofloaters + wezoo captures carry the lead's evidence",
+   "evidence": "captures/discovery/springboard-mgroad-official.html — origin 403 nginx (535 bytes); springboard-mgroad-official-wayback.html — Wayback 404 stub (4,731 bytes); myhq-91springboard-koramangala.html — 403 Cloudflare 'just a moment...' challenge (5,315 bytes, zero content matches). The lead cites gofloaters-91springboard-mgroad.html (200) + wezoo-91springboard-mgroad.html (200)."
+  },
+  {
+   "subject": "Venuelook aggregator (conference venues in Bangalore)",
+   "disposition": "platform context only — not a lead",
+   "evidence": "captures/discovery/venuelook-conference-halls.html (200, redirect to /conference-venues-in-bangalore) — 'compare 1,440+ conference venues in bangalore. most charge rs 800 to rs 1,600 per plate.' Used for the price-range sweep note (sweep_notes[3])."
+  },
+  {
+   "subject": "GoFloaters Koramangala office-spaces blog/listing",
+   "disposition": "coworking price-band context only — not a lead",
+   "evidence": "captures/discovery/gofloaters-blog-koramangala-coworking.html (200, redirect to /office-spaces/bengaluru/koramangala/) — 'wework prestige atlanta, koramangala · from ₹21,899 /seat', '91springboard kora 8th block, koramangala · from ₹10,300 /seat', bhive Koramangala 5th block cabin listings. Corroborates the coworking cluster's price bands (sweep_notes[3])."
+  },
+  {
+   "subject": "Sankaradeva Kalakshetra — wrong city",
+   "disposition": "excluded — Guwahati, Assam, not Bengaluru (search-result identification only, no capture)",
+   "evidence": "kalakshetra.assam.gov.in booking form: 'SRIMANTA SANKARADEVA INTERNATIONAL AUDITORIUM Srimanta Sankaradeva Kalakshetra Path PANJABARI, GUWAHATI- 781 037' (search result). The Bengaluru cultural-venue sweep instead produced Ravindra Kalakshetra (J C Road) + BIC + Town Hall + AFB + Samagata + IISc."
+  },
+  {
+   "subject": "Renuka Theatre + the ~60 single-screen closures",
+   "disposition": "noted in sweep_notes, not kept as separate closed leads (Urvashi/Elgin/Kapali kept)",
+   "evidence": "captures/discovery/single-screen-theatres-bengaluru-com.html — 'old theatres like renuka, which opened as palace in 1937, raised ticket prices marginally, cut down on maintenance and managed to survive as long as possible (it was demolished in 2013).' + 'about 60 single-screen theatres have closed down during the last 20 years in bengaluru city alone.' + 'in 2016, the city was left with 61 theatres.'"
+  },
+  {
+   "subject": "ITC Gardenia capacity-chart PDF (4.4 MB)",
+   "disposition": "kept as an additional capture; per-room text extraction deferred to deep-dive",
+   "evidence": "captures/discovery/itc-gardenia-capacity-pdf.pdf — HTTP 200, 4,388,012 bytes; no PDF text tool on this box (pdftotext absent). The lead's capacity claims come from itc-gardenia-marriott-events.html (200), which carries the full chart + FAQ + JSON-LD."
+  },
+  {
+   "subject": "AFB tariff PDF (407 KB) + booking-form PDF",
+   "disposition": "both captured and pypdf-extracted: the tariff publishes session windows + GST-inclusive rates; the booking form gives per-space capacities, the Rs. 10,000 auditorium security deposit, the no-internet caveat and the payment terms",
+   "evidence": "captures/discovery/alliance-francaise-tariff-pdf.pdf — HTTP 200, 407,527 bytes ('CULTURAL SPACES TARIFFS 2026-2027', approved 06th March 2026; 'Fullday 9:00 AM - 9:00 PM' sessions; rates 'Rs. 22,900/- Rs. 29,900/- Rs. 44,900/-' etc., inclusive of GST); captures/discovery/alliance-francaise-bookingform-pdf.pdf — HTTP 200, 341,249 bytes ('CULTURAL SPACES BOOKING FORM 2026'; auditorium 250-person capacity, cinema lounge 60-person, atrium 100-person, Joseph Square 10:00am-6:00pm; 'AFB does not provide with any internet connection.'; Rs. 10,000 security deposit; 100% advance, 7-day payment, strict no-refund). Rate-block-to-space mapping jumbled by extraction — confirm at deep-dive."
+  },
+  {
+   "subject": "BIEC rate card link",
+   "disposition": "not captured (link only) — question at deep-dive",
+   "evidence": "captures/discovery/biec-in.html nav: 'organizers exhibition complex conference centre entry plaza vendors biec rate card event services' — the 'biec rate card' link target was not fetched; hall-level rental unknown."
+  },
+  {
+   "subject": "Coordinates — deferred to deep-dive per the T23/T32 discovery schema",
+   "disposition": "the coe-events-discovery/1 schema carries no coordinate field; captured lat/long values are recorded here, not derived or verified",
+   "evidence": "Captured coordinate evidence: circle-work-bangalore.html JSON numbers latitude 12.9452985 / longitude 77.6198634; conrad-blr-hirespace.html geo 12.975274 / 77.6205; sheraton-grand-blr-events.html strings '13.0125340' / '77.5550440'; jw-marriott-blr-events.html strings '12.9725810' / '77.5951990'; taj-mgroad-events-wayback.html strings '12.973360474892932' / '77.61963661349245'; taj-bangalore-events-wayback.html strings '13.197109511375574' / '77.7105194299303'; biee-hirespace.html geo 13.0620394 / 77.4738452; dexwork-smartworks-gtp.html geo 12.925570074067382 / 77.68326967672; hirespace-executive-centre.html geo 12.9715895 / 77.5960585; taj-west-end-banquethub.html 'gps coordinates 12.96147, 77.61574 as listed'; town-hall-wikipedia.html wgcoordinates JSON numbers lat 12.96361111111111 / lon 77.58583333333333. Deep-dive derives coordinates after address verification per the card rule."
+  },
+  {
+   "subject": "Street-address / PIN conflicts recorded unresolved",
+   "disposition": "recorded in the leads' district fields + sweep_notes[5]; not resolved at discovery",
+   "evidence": "Taj MG Road: contact bullet '41/3 mg road, bengaluru, karnataka, 560001' vs hotel-address JSON pincode '560003' (same capture). BIEC: biee-in '562162' vs biee-hirespace '562 123'. Conrad: cvent '25 3, kensington road' vs hirespace '25/3, kensington rd'. 91springboard MG Road: listing address 'gopala krishna complex 45/3, residency road' vs brand prose 'koramangala 7th block ... salarpuria towers'. AWFIS: name 'Prestige Dotcom' vs address 'residency road, ashok nagar'. Novotel: name 'Tech Park' vs address 'marathahalli-sarjapur outer ring road'. Urvashi: opening 1970 (NIE) vs 1976 (bengaluru.com); seats 1,150+ vs 1,200."
+  }
+ ],
+ "sweep_notes": [
+  "All captures fetched 2026-12-09 (UTC) with curl into research/bengaluru/2027/captures/discovery/ (HTML + PDF files + platform-helper-output.txt); capture_manifest.tsv records slug, URL, HTTP code, bytes, sha256, effective URL and timestamp per attempt. Failure evidence kept per the Chicago T03 / Dubai T13 / Auckland T23 / Mexico City T32 precedent: 403/404/429/522 pages kept as files; the no-response rows have manifest rows with no file. Manifest tally: 63 attempts — 4 HTTP 000, 48 HTTP 200, 7 HTTP 403, 3 HTTP 404, 1 HTTP 522.",
+  "Clusters derived from the evidence (not a preset): central-hotels 6 (ITC Gardenia, JW Marriott, Taj MG Road, Taj West End, Conrad, Sheraton Grand), corridor-hotels 4 (Pai Viceroy, VRR Astoria, Novotel Tech Park, Taj Bangalore), coworking-conference 8 (91springboard MG Road, AWFIS Prestige Dotcom, Smartworks GTP, Executive Centre UB City, Circle.Work, BHIVE, GoodWorks, WeWork Marathahalli), cultural-institutions 6 (BIC, Alliance Française, Town Hall, Ravindra Kalakshetra, Samagata, IISc), convention-exhibition 2 (BIEC, Airtel Arena/Terraform), studio-experience 1 (The Studio by Copper + Cloves), single-screen-heritage 3 (Urvashi, Elgin, Kapali — all closed, kept labelled per the card rule).",
+  "12-hour window rule: the AFB tariff PDF (alliance-francaise-tariff-pdf.pdf, pypdf-extracted) publishes 'Fullday 9:00 AM - 9:00 PM' full-day sessions — exactly the preferred 09:00-21:00 window — under the 2026-27 tariff, with corporate/commercial sections ('CORPORATE/COMMERCIAL EVENTS (WEEK DAYS and WEEKENDS)'); per-space corporate full-day availability needs confirmation at deep-dive (the rate-block-to-space mapping is jumbled in extraction). No other capture publishes a 09:00-21:00 interval. Published intervals that CONTAIN the acceptable 09:00-17:00 window: 91springboard MG Road 'opening hours 09:00 am to 08:00 pm ( mon-fri) 10:00 am to 08:00 pm ( sat-sun)'; AWFIS 'mon-sat: 08:00 am to 08:00 pm, sun: closed'; Smartworks 'working hours mon–fri — 9:00 am – 7:00 pm sat–sun — closed'; Circle.Work 'open monday to saturday, 8 am to 8 pm'; GoodWorks 'mon- sat: 8 am - 8 pm' (sun closed); Executive Centre minimum-spend window 'every day, 09:00 - 17:00' + 'operational during weekdays from 8:30 am to 6:00 pm'. None of these contains 09:00-21:00 (they close 18:00-20:00). BIC '+91 98865 99675 (11 am to 7 pm)' and AFB 'opening hours mon – sat: 9:30am – 5:30pm' are office hours, not venue availability. Hotels/cultural venues: opening hours not published in captures.",
+  "Price inventory (INR, published): coworking hourly — 91springboard '₹5,000/hour + gst' (pricerange ₹4500/hr), AWFIS '₹7,500/hour + gst' (pricerange ₹6750/hr), Smartworks '₹9,600 * / hour' quoted. Day/minimum — Executive Centre '₹2,250 / minimum spend' (09:00-17:00) + 'breakout area up to 50 standing from ₹2,000 / day'; Circle.Work 'day passes from ₹599, plus gst' + cabins '₹25,000'/ '₹39,999 a month, plus gst'; Conrad 'from ₹25,000 / day' (Hire Space indicative); BIEC 'from ₹125 / per person / day'. Catering per plate/person — Taj West End '₹3,500 veg per plate' (banquethub); JW Marriott 'afternoon break:₹1000.00 / person ... reception:₹2000.00 / person'. Institutional — IISc 'rs. 1.00 lakh plus 18% gst' (JN Tata) / 'rs.30,000/-, rs. 25,000/- and rs. 20,000/-' (halls A/B/C) / 'for out siders rs. 20,000/- per day' (SSCU); Town Hall 'rs. 1.22 lakh per day, excluding service tax' (2016) / 'before renovation, the rent was rs. 5,000'. Aggregator context — VenueLook 'most charge rs 800 to rs 1,600 per plate'. Unknown: all hotel rental rates, BIC, AFB (tariff PDF deferred), Samagata, Studio, BHIVE, GoodWorks, WeWork, Airtel Arena.",
+  "Coordinates deferred to deep-dive per the T23/T32 discovery schema (the coe-events-discovery/1 carries no coordinate field); captured lat/long values are inventoried in dispositions[15] as capture content, not derived or verified.",
+  "Conflicts recorded unresolved: Urvashi opening year 1970 (newindianexpress) vs 1976 (bengaluru.com) and seats 'more than 1,150' vs '1,200 seat'; Taj West End outside catering 'allowed' (banquethub description) vs 'not confirmed yet for this venue: parking, alcohol, outside catering, dj / music, decoration' (banquethub house policies); 91springboard MG Road address (Residency Road) vs brand prose (Koramangala 7th Block, Salarpuria Towers); AWFIS 'Prestige Dotcom' name vs Residency Road/Ashok Nagar address; Novotel 'Tech Park' name vs Marathahalli-Sarjapur ORR address; Conrad '25 3' vs '25/3' Kensington Road; BIEC PIN 562162 vs 562 123; Taj MG Road PIN 560001 vs 560003; AFB PIN 560001 (about page) vs 560052 (booking-form notification address); [sic] forms kept verbatim: 'banglore' (VRR), 'out siders' (IISc), 'indiann'/'devanhalli' (Taj Bangalore), 'accomodation' (BIEC), 'rns' (GoodWorks line break), 'twilinght gifts and crafts' (AWFIS landmark).",
+  "INR budget per the cities.json bengaluru-in date_window_note: 'Bengaluru is an India/INR campaign city with local INR venue costs scored against the USD 5,000 soft budget; this record does not select an event date.' The 2027 planning window covers 2027-01-01 through 2027-12-31, Saturday events preferred. Never recommend a date (card rule).",
+  "Platform helper: venue_platform_instructions.py --city bengaluru-in printed 'No active platform coverage in registry; standard web discovery used.'; bengaluru/bangalore-in/bangalore are unknown-city slugs; venue_platforms.json carries 0 Bengaluru/Bangalore/India matches; cities.json carries the bengaluru-in record (BLR1 onboarding t_27e4a982, approved). See platform-helper-output.txt + dispositions[0].",
+  "Closed-venue rule: Urvashi Theatre, Elgin Theatre and Kapali Theatre are kept labelled 'closed' per the card rule; Renuka Theatre (demolished 2013) and 'about 60 single-screen theatres have closed down during the last 20 years in bengaluru city alone' are noted in dispositions[10], not kept as separate leads.",
+  "Transit per record: station + source captured for Samagata ('one minute away from the mg road / church street metro station' — venue page), Smartworks ('metro stations hongasandra 6.2 km drive kudlu gate 6.2 km drive bus stations bellandur 1.1 km drive ...' — listing page), AWFIS ('metro stations jaya prakash nagar 4.82 km nadaprabhu kempegowda metro station, majestic 5.56 km indiranagar 5.80 km ...' — listing page), Taj Bangalore (airport terminals '300mts'/ '4km' — cvent), 91springboard ('metro nearby' amenity, no station — gofloaters), BIEC ('along green metro line' nav reference, no station — biee.in). Explicit unknown + question for all other open leads; closed venues n/a."
+ ]
+}

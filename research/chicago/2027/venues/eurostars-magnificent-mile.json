@@ -1,0 +1,284 @@
+{
+  "record": "run-a-venue-deep-dive/1",
+  "city": "chicago",
+  "task": "t_923d4580",
+  "generated_at": "2026-12-06",
+  "generated_by": "jnr-research",
+  "slug_rule_note": "slug = venue name lowercased, non-alphanumerics to hyphens (Munich precedent, t_f54d3d31). The Munich batch used a country-suffixed city slug ('munich-de'); the Chicago tree uses the plain slug 'chicago' (per research/chicago/2027/candidates.json).",
+  "schema_note": "Follows the Munich precedent structure (research/munich/2027/venues/impact-hub-munich.json) with Chicago/T04 additions: (1) every photo file carries a 'view_kind' derived from filename/alt context — image content NOT visually verified (no vision tooling in this lane; allowlist decisions belong to T09/#217); (2) closed-venue rows are retained with venue_status 'closed'; (3) fused AV+Wi-Fi verification questions are split into separate screen and wifi kinds per ruling #200. All prices are USD — no FX conversion applies; rate evidence dated 2026-12-06.",
+  "event_context": "Decentralized AI Day profile (from T03 candidates.json): 50 attendees; preferred 09:00-21:00, acceptable 09:00-17:00; soft budget USD 5,000; planning year 2027; never recommend a date. No scoring in this lane.",
+  "slug": "eurostars-magnificent-mile",
+  "name": "Eurostars Magnificent Mile",
+  "city_slug": "chicago",
+  "category": "hotel-conference",
+  "venue_status": "open",
+  "venue_status_note": "Operating hotel conference venue: live Tagvenue listing captured 2026-12-06 with five room cards (Aspire A/AB/B, Create, Invent), published from-fees and a catering FAQ ('In-house catering service is available'); venue-phase captures of the hotel's own meetings pages (eurostarsmagnificentmile.bookresorts.com) also taken. No closure signal on any captured page.",
+  "address": "660 North State Street, Chicago, 60654",
+  "address_note": "Tagvenue JSON-LD: streetAddress '660 North State Street', postalCode '60654'. Nominatim resolves to the hotel node 'Eurostars Magnificent Mile, 660, North State Street, River North'.",
+  "address_verified_from": [
+    "captures/discovery/eurostars-tagvenue.html ('streetAddress\":\"660 North State Street', 'postalCode\":\"60654')"
+  ],
+  "capacity_comfortable": 120,
+  "capacity_basis": "seated (Aspire AB) — the combined room's seated figure; all published rooms except Invent (12) cover 50 attendees",
+  "capacity_note": "Tagvenue room cards (name / maxCapacity / seated-standing / from-fee): Aspire AB maxCapacity 150 ('120 seats' + '150 standing', 'from $900 hire fee'); Aspire A maxCapacity 60 ('60 seats', 'from $600 hire fee'); Aspire B maxCapacity 50 ('50 seats' + '50 standing', 'from $500 hire fee'); Create maxCapacity 40 ('40 seats', 'from $500 hire fee'); Invent maxCapacity 12 ('12 seats', 'from $400 hire fee'). For a 50-attendee event: Aspire AB (120 seats / 150 standing) is the comfortable fit; Aspire A (60 seats) also fits; Aspire B (50 seats / 50 standing) fits exactly.",
+  "capacity_public_stated": [
+    {"space": "Aspire AB", "capacity": "maxCapacity 150; 120 seats / 150 standing", "capture": "captures/discovery/eurostars-tagvenue.html", "locator": "room card '\"name\":\"Aspire AB\",\"maxCapacity\":150' + '120 seats' + '150 standing'"},
+    {"space": "Aspire A", "capacity": "maxCapacity 60; 60 seats", "capture": "captures/discovery/eurostars-tagvenue.html", "locator": "room card '\"name\":\"Aspire A\",\"maxCapacity\":60' + '60 seats'"},
+    {"space": "Aspire B", "capacity": "maxCapacity 50; 50 seats / 50 standing", "capture": "captures/discovery/eurostars-tagvenue.html", "locator": "room card '\"name\":\"Aspire B\",\"maxCapacity\":50' + '50 seats' + '50 standing'"},
+    {"space": "Create", "capacity": "maxCapacity 40; 40 seats", "capture": "captures/discovery/eurostars-tagvenue.html", "locator": "room card '\"name\":\"Create\",\"maxCapacity\":40' + '40 seats'"},
+    {"space": "Invent", "capacity": "maxCapacity 12; 12 seats", "capture": "captures/discovery/eurostars-tagvenue.html", "locator": "room card '\"name\":\"Invent\",\"maxCapacity\":12' + '12 seats'"}
+  ],
+  "screen_status": "unknown",
+  "wifi_status": "unknown",
+  "catering_policy": "in_house_catering_available",
+  "recording_suitability": "unknown",
+  "technical_facts": {
+    "screen": {
+      "status": "unknown",
+      "evidence": "No captured page states screens/projectors per room. Verification question raised — split from the Wi-Fi question per ruling #200.",
+      "captures": ["captures/discovery/eurostars-tagvenue.html"]
+    },
+    "wifi": {
+      "status": "unknown",
+      "evidence": "No captured page states event Wi-Fi. Verification question raised — split from the screen question per ruling #200.",
+      "captures": ["captures/discovery/eurostars-tagvenue.html"]
+    },
+    "recording": {
+      "status": "unknown",
+      "evidence": "No captured page states recording or streaming permission.",
+      "captures": ["captures/discovery/eurostars-tagvenue.html"]
+    },
+    "catering": {
+      "status": "in_house_catering_available",
+      "evidence": "Tagvenue catering FAQ: '...Magnificent Mile, the following catering options are available: In-house catering service is available' and the listing carries an 'in-house catering' track value. Whether outside caterers may also be used is not stated.",
+      "captures": ["captures/discovery/eurostars-tagvenue.html"]
+    }
+  },
+  "estimated_cost_usd": 400,
+  "cost_basis": "Tagvenue published from-fees (captures/discovery/eurostars-tagvenue.html, accessed 2026-12-06): Invent 'from $400 hire fee' (12 seats — too small), Create/Aspire B 'from $500 hire fee', Aspire A 'from $600 hire fee', Aspire AB 'from $900 hire fee' (120 seats / 150 standing — the 50-attendee fit). These are FROM hire fees, not confirmed all-in day prices; the Aspire AB day cost for 09:00-17:00 is unconfirmed and a quote is required. Even at the from-fees all figures are far inside the USD 5,000 soft budget; no date recommended.",
+  "cost_local_amount": 900,
+  "cost_local_currency": "USD",
+  "hourly_rate_usd": null,
+  "estimated_hours": null,
+  "rate_estimate_note": "Published from-fees per room: Aspire AB 'from $900 hire fee'; Aspire A 'from $600 hire fee'; Aspire B 'from $500 hire fee'; Create 'from $500 hire fee'; Invent 'from $400 hire fee'. The T03 fit_reason summarises 'hourly and daily hire from $400'. No full-day rate table published.",
+  "hourly_rate_local": null,
+  "rate_currency": "USD",
+  "cost_rate_unit": "hire_fee_from",
+  "cost_evidence": {
+    "value": "Tagvenue room-card price labels (exact strings): 'from $900 hire fee' (Aspire AB), 'from $600 hire fee' (Aspire A), 'from $500 hire fee' (Aspire B, Create), 'from $400 hire fee' (Invent).",
+    "capture": "captures/discovery/eurostars-tagvenue.html",
+    "quotes": ["from $900 hire fee", "from $400 hire fee"]
+  },
+  "booking_url": "https://www.tagvenue.com/us/venues/chicago/28614/eurostars-magnificent-mile",
+  "booking_path": {
+    "official": {
+      "route": "Hotel direct via the Tagvenue listing's partner-manager route — the listing names 'Shelby Genovese' as contact; the hotel's own meetings pages (eurostarsmagnificentmile.bookresorts.com) were captured in the venue phase.",
+      "capture": "captures/discovery/eurostars-tagvenue.html",
+      "quotes": ["Shelby Genovese"],
+      "own_site_capture": "captures/venues/eurostars-magnificent-mile/eurostars-meetings-bookresorts.html ('Meetings & Events | Eurostars Magnificent Mile')"
+    },
+    "agency": {"route": "Tagvenue partner-manager route (Shelby Genovese named on the listing); the hotel also rents via its own meetings pages.", "captures": ["captures/discovery/eurostars-tagvenue.html", "captures/venues/eurostars-magnificent-mile/eurostars-meetings-bookresorts.html"]}
+  },
+  "opening_hours": "unknown — no opening/access hours published on captured pages",
+  "closing_time": null,
+  "max_booking_hours": null,
+  "event_window_status": "unknown",
+  "event_window_evidence": null,
+  "event_window": {
+    "supports_09_17_day": "unknown — no access hours or booking windows published on captured pages.",
+    "note": "Question for the venue: what are the room access hours on a booked event day (preferred 09:00-21:00; acceptable 09:00-17:00)?",
+    "capture": "captures/discovery/eurostars-tagvenue.html"
+  },
+  "latitude": 41.8943132,
+  "longitude": -87.6284307,
+  "geo": {
+    "method": "Nominatim geocode of the verified address (660 North State Street, Chicago, 60654). Address verified from the Tagvenue JSON-LD BEFORE geocoding. Top hit is the hotel node 'Eurostars Magnificent Mile, 660, North State Street, River North, Near North Side' — building-level pin.",
+    "address_verified_from": "captures/discovery/eurostars-tagvenue.html ('streetAddress\":\"660 North State Street', 'postalCode\":\"60654')",
+    "nominatim_result": "Successful address query: hotel node 'Eurostars Magnificent Mile, 660, North State Street, River North, Near North Side, Chicago' at 41.8943132, -87.6284307.",
+    "capture": "captures/geo/eurostars-magnificent-mile-nominatim.json",
+    "source_capture": "captures/discovery/eurostars-tagvenue.html",
+    "failed_lookups": []
+  },
+  "photos": {
+    "operator_gallery": {
+      "source": "Tagvenue listing photos.",
+      "count": 12,
+      "files": [
+      {
+            "file": "boardroom-meeting-space-views-eurostars-magnificent-mile-w960.webp",
+            "url": "https://cdn.bookresortsmedia.com/sites/eurostars-magnificent-mile/weddings-events/boardroom-meeting-space-views-eurostars-magnificent-mile-w960.webp",
+            "http_status": 200,
+            "verified_on": "2026-12-06",
+            "capture": "captures/venues/eurostars-magnificent-mile/eurostars-meetings-bookresorts.html",
+            "view_kind": "room (filename/alt-derived; not visually verified)",
+            "alt": "Boardroom with large table and city views at Eurostars Magnificent Mile"
+      },
+      {
+            "file": "fit-900-600;86033-creator-space-events-room.jpg",
+            "url": "https://www.tagvenue.com/resize/f7/a9/fit-900-600;86033-creator-space-events-room.jpg",
+            "http_status": 200,
+            "verified_on": "2026-12-06",
+            "capture": "captures/discovery/eurostars-tagvenue.html",
+            "view_kind": "room (filename/alt-derived; not visually verified)",
+            "alt": ""
+      },
+      {
+            "file": "fit-900-600;114053-ll-meetingevent-space-room-wsieL0B3.jpg",
+            "url": "https://www.tagvenue.com/resize/202605/07/3a/fit-900-600;114053-ll-meetingevent-space-room-wsieL0B3.jpg",
+            "http_status": 200,
+            "verified_on": "2026-12-06",
+            "capture": "captures/discovery/eurostars-tagvenue.html",
+            "view_kind": "room (filename/alt-derived; not visually verified)",
+            "alt": ""
+      },
+      {
+            "file": "banquet-room-city-views-eurostars-magnificent-mile-w1440.webp",
+            "url": "https://cdn.bookresortsmedia.com/sites/eurostars-magnificent-mile/weddings-events/banquet-room-city-views-eurostars-magnificent-mile-w1440.webp",
+            "http_status": 200,
+            "verified_on": "2026-12-06",
+            "capture": "captures/venues/eurostars-magnificent-mile/eurostars-meetings-bookresorts.html",
+            "view_kind": "room (filename/alt-derived; not visually verified)",
+            "alt": ""
+      },
+      {
+            "file": "banquet-room-city-views-eurostars-magnificent-mile-w960.webp",
+            "url": "https://cdn.bookresortsmedia.com/sites/eurostars-magnificent-mile/weddings-events/banquet-room-city-views-eurostars-magnificent-mile-w960.webp",
+            "http_status": 200,
+            "verified_on": "2026-12-06",
+            "capture": "captures/venues/eurostars-magnificent-mile/eurostars-meetings-bookresorts.html",
+            "view_kind": "room (filename/alt-derived; not visually verified)",
+            "alt": "Round banquet tables set for dining with city views at Eurostars Magnificent Mil"
+      },
+      {
+            "file": "fit-900-600;65780-south-ballroom-room.jpg",
+            "url": "https://www.tagvenue.com/resize/98/3b/fit-900-600;65780-south-ballroom-room.jpg",
+            "http_status": 200,
+            "verified_on": "2026-12-06",
+            "capture": "captures/discovery/eurostars-tagvenue.html",
+            "view_kind": "room (filename/alt-derived; not visually verified)",
+            "alt": ""
+      },
+      {
+            "file": "fit-900-600;81544-recording-studio-room.jpg",
+            "url": "https://www.tagvenue.com/resize/5c/03/fit-900-600;81544-recording-studio-room.jpg",
+            "http_status": 200,
+            "verified_on": "2026-12-06",
+            "capture": "captures/discovery/eurostars-tagvenue.html",
+            "view_kind": "room (filename/alt-derived; not visually verified)",
+            "alt": ""
+      },
+      {
+            "file": "fit-900-600;105549-studio-1-room-FDKg4FH4-enhanced-v1-5038567.jpg",
+            "url": "https://www.tagvenue.com/resize/202512/77/a9/fit-900-600;105549-studio-1-room-FDKg4FH4-enhanced-v1-5038567.jpg",
+            "http_status": 200,
+            "verified_on": "2026-12-06",
+            "capture": "captures/discovery/eurostars-tagvenue.html",
+            "view_kind": "room (filename/alt-derived; not visually verified)",
+            "alt": ""
+      },
+      {
+            "file": "fit-900-600;73736-new-space-room-enhanced-v1-3282604.jpg",
+            "url": "https://www.tagvenue.com/resize/9c/d7/fit-900-600;73736-new-space-room-enhanced-v1-3282604.jpg",
+            "http_status": 200,
+            "verified_on": "2026-12-06",
+            "capture": "captures/discovery/eurostars-tagvenue.html",
+            "view_kind": "room (filename/alt-derived; not visually verified)",
+            "alt": ""
+      },
+      {
+            "file": "fit-900-600;79522-event-area-room.jpg",
+            "url": "https://www.tagvenue.com/resize/c6/53/fit-900-600;79522-event-area-room.jpg",
+            "http_status": 200,
+            "verified_on": "2026-12-06",
+            "capture": "captures/discovery/eurostars-tagvenue.html",
+            "view_kind": "room (filename/alt-derived; not visually verified)",
+            "alt": ""
+      },
+      {
+            "file": "fit-900-600;51032-entire-studio-room.jpg",
+            "url": "https://www.tagvenue.com/resize/26/4e/fit-900-600;51032-entire-studio-room.jpg",
+            "http_status": 200,
+            "verified_on": "2026-12-06",
+            "capture": "captures/discovery/eurostars-tagvenue.html",
+            "view_kind": "room (filename/alt-derived; not visually verified)",
+            "alt": ""
+      },
+      {
+            "file": "eurostars-magnificent-mile-weddings-events-aspire-aspire-ab-venue-w960.webp",
+            "url": "https://cdn.bookresortsmedia.com/sites/eurostars-magnificent-mile/weddings-events/eurostars-magnificent-mile-weddings-events-aspire-aspire-ab-venue-w960.webp",
+            "http_status": 200,
+            "verified_on": "2026-12-06",
+            "capture": "captures/venues/eurostars-magnificent-mile/eurostars-meetings-bookresorts.html",
+            "view_kind": "event (filename/alt-derived; not visually verified)",
+            "alt": ""
+      }
+],
+      "rights": "Tagvenue listing photos (third-party marketplace); no image-licence statement recorded — research reference only.",
+      "captures": ["captures/discovery/eurostars-tagvenue.html"],
+      "note": "All candidates returned HTTP 200 on HEAD check (photos-checked/all.tsv, 2026-12-06). Image content not visually verified (no vision tooling in this lane). Allowlist decisions belong to T09 (#217) — candidates recorded only."
+    },
+    "wikimedia": "Not used — listing photos recorded as candidates; Wikimedia only where it depicts the room (none selected).",
+    "withheld": []
+  },
+  "food_drink_checks": {
+    "venue_catering": {
+      "status": "in_house_catering_available",
+      "detail": "Tagvenue catering FAQ: '...Magnificent Mile, the following catering options are available: In-house catering service is available'. In-house catering is available per the listing; outside-caterer policy not stated.",
+      "capture": "captures/discovery/eurostars-tagvenue.html",
+      "quotes": ["In-house catering service is available"]
+    },
+    "delivery_allowed": {
+      "status": "unknown",
+      "detail": "Not stated on any captured page.",
+      "question": "Are catering deliveries or self-arranged outside caterers allowed for a booked event?",
+      "captures": []
+    },
+    "alcohol_allowed": {
+      "status": "unknown_event_licence_question",
+      "detail": "No captured page states whether alcohol may be served at private events. Alcohol is an event-licence question — never assumed yes; a hotel bar is never a yes by default. Route: Tagvenue partner-manager (Shelby Genovese) or the hotel's meetings pages.",
+      "capture": "captures/discovery/eurostars-tagvenue.html",
+      "question": "May alcohol be served at a privately-organised community event (which drinks, who may serve, what licence applies)?"
+    }
+  },
+  "transit": {
+    "status": "unknown",
+    "detail": "No CTA/Metra station or walking time is published on any captured page. The address is 660 North State Street, Chicago, 60654 (Nominatim: River North, Near North Side).",
+    "question": "Which CTA station(s) serve 660 North State Street, and what are the walking times from each?",
+    "captures": []
+  },
+  "source_url": "https://www.tagvenue.com/us/venues/chicago/28614/eurostars-magnificent-mile",
+  "source_title": "Eurostars Magnificent Mile Venue Rental in Chicago, IL | Reviews, Photos & Prices",
+  "source_title_note": "Recorded from the live capture (2026-12-06); the raw HTML encodes '&' as '&amp;'.",
+  "accessed_on": "2026-12-06",
+  "candidate_source": {
+    "name": "Eurostars Magnificent Mile",
+    "source_url": "https://www.tagvenue.com/us/venues/chicago/28614/eurostars-magnificent-mile",
+    "accessed_on": "2026-12-06",
+    "capture": "captures/discovery/eurostars-tagvenue.html",
+    "capacity_public": "Aspire AB: 120 seats / 150 standing; Aspire A: 60 seats; Aspire B: 50 seats / 50 standing; Create: 40 seats; Invent: 12 seats; venue 'Up to 120 seats / Up to 150 standing' (Tagvenue)",
+    "fit_reason": "River North hotel with Tagvenue-listed conference rooms: Aspire A (60 seats), Aspire B (50 seats / 50 standing), Create (40 seats), Invent (12 seats) and combined Aspire AB (120 seats / 150 standing); in-house catering; hourly and daily hire from $400."
+  },
+  "sources": [
+    {"url": "https://www.tagvenue.com/us/venues/chicago/28614/eurostars-magnificent-mile", "title": "Eurostars Magnificent Mile Venue Rental in Chicago, IL | Reviews, Photos & Prices", "http_code": 200, "accessed_on": "2026-12-06", "capture": "captures/discovery/eurostars-tagvenue.html", "role": "candidate source (discovery capture): address JSON-LD, five room cards with maxCapacity + seat/standing figures + from-fees, catering FAQ ('In-house catering service is available'), venue description ('Eurostars Magnificent Mile is a boutique hotel that focuses on the little pleasures in life.'), partner-manager name 'Shelby Genovese', photos"},
+    {"url": "https://eurostarsmagnificentmile.bookresorts.com/meetings-and-events/", "title": "Meetings & Events | Eurostars Magnificent Mile", "http_code": 200, "accessed_on": "2026-12-06", "capture": "captures/venues/eurostars-magnificent-mile/eurostars-meetings-bookresorts.html", "role": "venue-phase capture: hotel's own meetings page"},
+    {"url": "https://eurostarsmagnificentmile.bookresorts.com/", "title": "Eurostars Magnificent Mile lounges page", "http_code": 200, "accessed_on": "2026-12-06", "capture": "captures/venues/eurostars-magnificent-mile/eurostars-lounges.html", "role": "venue-phase capture: hotel lounge content"},
+    {"url": "https://nominatim.openstreetmap.org/search?format=jsonv2&limit=3&addressdetails=1&q=660+N+State+St%2C+Chicago%2C+IL+60654", "title": "Nominatim geocode response (JSON)", "http_code": 200, "accessed_on": "2026-12-06", "capture": "captures/geo/eurostars-magnificent-mile-nominatim.json", "role": "coordinate derivation: hotel node at the verified address"}
+  ],
+  "needs_human_verify": true,
+  "verification_questions": [
+    "Cost: the 'from $X hire fee' figures are starting prices — request a written quote for Aspire AB (120 seats / 150 standing) or Aspire A (60 seats) for a 09:00-17:00 day — confirm against the USD 5,000 soft budget.",
+    "Alcohol: may alcohol be served at a privately-organised community event (event-licence question — never assumed; a hotel bar is never a yes by default)?",
+    "Catering: is 'In-house catering service' mandatory, and are outside caterers/deliveries allowed?",
+    "Screen/Wi-Fi/recording: what AV (screen/projector), Wi-Fi and recording provisions exist per room? (Fused question split per ruling #200.)",
+    "Access: what are the room access hours on a booked event day (preferred 09:00-21:00; acceptable 09:00-17:00)?",
+    "Transit: which CTA station(s) serve 660 North State Street?"
+  ],
+  "verification_question_kinds": ["cost", "alcohol_licence", "catering_policy", "screen", "wifi", "recording", "availability", "location"],
+  "access_issues": [],
+  "notes": [
+    "Room-to-figure attributions follow the Tagvenue room cards as printed (name + maxCapacity + seat/standing strings + priceLabel); the T03 capacity_published summary ('Up to 120 seats / Up to 150 standing') matches the Aspire AB card.",
+    "The 12-seat Invent room is recorded but is too small for a 50-attendee event.",
+    "Quotes are recorded as exact substrings of the cited captures.",
+    "No git commands run; memory_bank.md untouched (manager-owned); no cards created; other cities' trees untouched."
+  ]
+}

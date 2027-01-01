@@ -1,0 +1,318 @@
+{
+  "record": "run-a-venue-deep-dive/1",
+  "city": "atlanta",
+  "task": "t_12516f07",
+  "generated_at": "2026-12-09",
+  "generated_by": "jnr-research",
+  "slug_rule_note": "slug = venue name lowercased, non-alphanumerics to hyphens (Munich precedent, t_f54d3d31; Chicago T04 convention). The Atlanta tree uses the plain city slug 'atlanta' (per research/atlanta/2027/candidates.json). Parenthetical qualifiers and em-dashes inside candidate names are hyphenated into the slug per the same rule.",
+  "schema_note": "Follows the Munich precedent structure with the Chicago T04 / Dubai T14 / Auckland T24 / Mexico T33 additions: (1) every photo file carries a 'view_kind' derived from filename/alt context — image content NOT visually verified (no vision tooling in this lane; allowlist decisions belong to the photo card, per the T14 ruling); (2) closed-venue rows are RETAINED and labelled with venue_status 'closed' per the card's closed-venue rule — never dropped; (3) fused AV+Wi-Fi verification questions are split into separate screen and wifi kinds per ruling #200. All prices are USD — no FX conversion applies (cities.json: Atlanta currency USD); rate evidence dated 2026-12-09. Discovery captures cited from research/atlanta/2027/captures/discovery/ (AL2 read-only input); deep-dive captures from research/atlanta/2027/captures/venues/ and captures/geo/.",
+  "event_context": "Decentralized AI Day profile (from AL2 candidates.json event_context): 50 attendees; preferred 09:00-21:00, acceptable 09:00-17:00 if the venue is strong; soft budget USD 5,000; planning year 2027; never recommend a date. No scoring in this lane.",
+  "slug": "hyatt-regency-atlanta",
+  "name": "Hyatt Regency Atlanta",
+  "city_slug": "atlanta",
+  "category": "hotel-conference-venue",
+  "venue_status": "open",
+  "venue_status_note": "Operating downtown meetings hotel: cvent + eventective captures 2026-12-08; the hyatt.com meetings page returned HTTP 403 live (kept as evidence) and was RESOLVED at deep-dive via a Wayback snapshot (2026-01-12, HTTP 200) carrying the 9-room event-space list.",
+  "address": "265 Peachtree Street NE, Atlanta, GA",
+  "address_note": "eventective capture: '265 Peachtree Street NE, Atlanta, GA' (address block); cvent capture FAQ: 'It is located at 265 Peachtree St, Northeast, Atlanta, Georgia, United States of America.' Both agree.",
+  "address_verified_from": [
+    "captures/discovery/hyatt-regency-eventective.html ('265 Peachtree Street NE, Atlanta, GA' address block)",
+    "captures/discovery/hyatt-regency-cvent.html (FAQ 'It is located at 265 Peachtree St, Northeast, Atlanta, Georgia, United States of America.')"
+  ],
+  "capacity_comfortable": 88,
+  "capacity_basis": "Learning Center 'Capacity 88 Guests' (hyatt.com wayback: 'Our 3,000-sq.-ft. Learning Center auditorium seats 88 attendees and is perfect for group presentations, training sessions and seminars') and cvent roomDescription 'hosts up to 88 guests' — the smallest published room covering 50. 'Planner Office and Meeting Room Capacity 42 Guests' (wayback) is below the target.",
+  "capacity_note": "Wayback (hyatt.com) '9 Results' event spaces: Centennial Ballroom 2,787 sq m Capacity 2200 Guests; Regency Ballroom 1,579 sq m Capacity 1320 Guests ('divide it into 3,366- to 13,143-square-foot sections. Host as many as 1,150 guests for a banquet or reception, or seat 1,320 in a theater setup'); International Ballroom 850 sq m Capacity 1050 Guests ('divide it into two flexible spaces. Host 480 at a meeting or training session, or seat 1,050 in a theater configuration'); Learning Center 278 sq m Capacity 88 Guests; Planner Office and Meeting Room Capacity 42 Guests ('each of these flexible rooms can host 30 guests for a reception or banquet, 22 in a conference setup, 20 in a classroom, or 42 in a theater configuration'); Hanover Meeting Rooms 938 sq m ('10,104 square feet ... smaller sections'); Embassy Meeting Rooms 671 sq m ('Embassy Hall's eight rooms total 7,225 square feet'). cvent chart cells: 'Centennial Ballroom 30,000 sq. ft. 275 x 105 sq. ft. 26.7 ft. 3200 - 2420 3000 3200 1998 - -' + 'Regency Ballroom 17,000 sq. ft. 133 x 136.5 sq. ft. 18 ft. 1621 - 1420 1150 1621 1050 - -' (header Maximum capacity first) + 'The Learning Center 3,180 sq. ft. 60 x 53 sq. ft. - 90 - - - 90 - - -' (chart cell 90 vs prose 88 — conflict recorded) + 'Regency V 3,366 sq. ft. ... 250 - 200 200 250 200 - -' + Centennial I-IV 740/770/760/720 max. Venue-wide: 'The meeting facilities have a minimum total capacity of 2,260 people.' (cvent FAQ). Space figure conflicts recorded: '180,000 square feet' (eventective + wayback) vs '181,173 sq ft / 16,831.5 sq m' (cvent); Learning Center '3,000-sq.-ft.' (wayback) vs '3,180 sq. ft.' (cvent). The full 95-room chart sits behind 'View all rooms (95)' (cvent) — question at deep-dive.",
+  "capacity_public_stated": [
+    {
+      "space": "Learning Center (auditorium)",
+      "capacity": "88 guests (prose, both sources); cvent chart cell 90 — conflict recorded",
+      "capture": "captures/venues/hyatt-regency-atlanta/hyatt-regency-meetings-wayback.html",
+      "locator": "'Learning Center 278 sq m Capacity 88 Guests Our 3,000-sq.-ft. Learning Center auditorium seats 88 attendees'"
+    },
+    {
+      "space": "Planner Office and Meeting Room",
+      "capacity": "42 guests (30 reception/banquet, 22 conference, 20 classroom, 42 theater)",
+      "capture": "captures/venues/hyatt-regency-atlanta/hyatt-regency-meetings-wayback.html",
+      "locator": "'Planner Office and Meeting Room Capacity 42 Guests ... 30 guests for a reception or banquet, 22 in a conference setup, 20 in a classroom, or 42 in a theater configuration'"
+    },
+    {
+      "space": "Centennial Ballroom",
+      "capacity": "2200 guests (wayback) / 3200 max cell (cvent chart)",
+      "capture": "captures/discovery/hyatt-regency-cvent.html",
+      "locator": "'Centennial Ballroom 30,000 sq. ft. 275 x 105 sq. ft. 26.7 ft. 3200 - 2420 3000 3200 1998 - -'"
+    },
+    {
+      "space": "Venue-wide",
+      "capacity": "minimum total capacity 2,260 people",
+      "capture": "captures/discovery/hyatt-regency-cvent.html",
+      "locator": "'The meeting facilities have a minimum total capacity of 2,260 people.'"
+    }
+  ],
+  "screen_status": "partial",
+  "wifi_status": "confirmed",
+  "catering_policy": "in_house_catering",
+  "recording_suitability": "unknown",
+  "technical_facts": {
+    "screen": {
+      "status": "partial",
+      "evidence": "cvent facilities list 'AV capabilities' + 'Business services AV capabilities Video conference' (platform amenity list, not room-level); no screen/projector statement in any capture. Question at deep-dive.",
+      "captures": [
+        "captures/discovery/hyatt-regency-cvent.html"
+      ]
+    },
+    "wifi": {
+      "status": "confirmed",
+      "evidence": "eventective amenities 'Wireless Internet/Wi-Fi' (value true). cvent FAQ 'Does Venue Hyatt Regency Atlanta have free Wi-Fi? No Information Available' — amenity-list vs FAQ conflict recorded.",
+      "captures": [
+        "captures/discovery/hyatt-regency-eventective.html",
+        "captures/discovery/hyatt-regency-cvent.html"
+      ]
+    },
+    "recording": {
+      "status": "unknown",
+      "evidence": "No captured page states recording or streaming permission.",
+      "captures": [
+        "captures/discovery/hyatt-regency-cvent.html"
+      ]
+    },
+    "catering": {
+      "status": "in_house_catering",
+      "evidence": "eventective amenity 'On-Site Catering Service'; cvent 'Our acclaimed chefs partner with 70 local farms to bring fresh, seasonal ingredients to our banquets and restaurants including Polaris, Atlanta's iconic rotating rooftop lounge.'; wayback 'Our chefs are proud to serve dishes with local, fresh ingredients from our 70 partner farms and purveyors.'",
+      "captures": [
+        "captures/discovery/hyatt-regency-eventective.html",
+        "captures/discovery/hyatt-regency-cvent.html",
+        "captures/venues/hyatt-regency-atlanta/hyatt-regency-meetings-wayback.html"
+      ]
+    }
+  },
+  "estimated_cost_usd": null,
+  "cost_basis": "Venue rental rates: unknown — not published in any capture. eventective publishes '$3,400 to $6,000 for 50 Guests' (wedding band) + '3,200 people max $68 - $120 per person' (menus). Question at deep-dive: per-room hire rates for a 2027 community day.",
+  "cost_local_amount": null,
+  "cost_local_currency": "USD",
+  "hourly_rate_usd": null,
+  "estimated_hours": null,
+  "rate_estimate_note": "Published bands: '$3,400 to $6,000 for 50 Guests' (eventective, wedding); '$68 - $120 per person' menus ('3,200 people max'). No room-hire rate.",
+  "hourly_rate_local": null,
+  "rate_currency": "USD",
+  "cost_rate_unit": "unknown",
+  "cost_evidence": {
+    "value": null,
+    "status": "No published venue rental rate — wedding band + menu figures only.",
+    "capture": "captures/discovery/hyatt-regency-eventective.html",
+    "quotes": [
+      "$3,400 to $6,000 for 50 Guests"
+    ]
+  },
+  "booking_url": "https://www.cvent.com/venues/atlanta/hotel/hyatt-regency-atlanta/venue-7ded7811-54eb-4259-9627-95065bd88ccc",
+  "booking_path": {
+    "official": {
+      "route": "cvent capture 'jessica.schultz@hyatt.com' + 'Contact us today to start planning.'; eventective 'Phone 404-460-6500'.",
+      "capture": "captures/discovery/hyatt-regency-cvent.html",
+      "quotes": [
+        "Contact us today to start planning."
+      ],
+      "phone": "404-460-6500",
+      "email": "jessica.schultz@hyatt.com"
+    },
+    "agency": {
+      "route": "Cvent venue page ('Request quote' route) — booking platform.",
+      "captures": [
+        "captures/discovery/hyatt-regency-cvent.html"
+      ]
+    }
+  },
+  "opening_hours": "unknown — no published event-access interval. Wayback JSON-LD openingHoursSpecification 'opens\":\"00:00\",\"closes\":\"23:59\" is the hotel front-desk window, not an event-access interval.",
+  "closing_time": null,
+  "max_booking_hours": null,
+  "event_window_status": "unknown",
+  "event_window_evidence": null,
+  "event_window": {
+    "supports_09_17_day": "unknown — no published interval",
+    "supports_preferred_09_21": "unknown — no published interval",
+    "note": "The hotel 24-hour front-desk window (wayback JSON-LD) is not an event-access interval.",
+    "capture": "captures/venues/hyatt-regency-atlanta/hyatt-regency-meetings-wayback.html"
+  },
+  "latitude": 33.7616304,
+  "longitude": -84.3866362,
+  "geo": {
+    "method": "Nominatim geocode of the verified address (265 Peachtree St NE, Atlanta, GA 30303). Address verified from the eventective address block + cvent FAQ BEFORE geocoding. Top hit is the venue-level feature 'Hyatt Regency Atlanta, 265, Peachtree Street Northeast' — venue-level pin.",
+    "address_verified_from": "captures/discovery/hyatt-regency-eventective.html ('265 Peachtree Street NE, Atlanta, GA') + hyatt-regency-cvent.html (FAQ)",
+    "nominatim_result": "Successful query: top hit 'Hyatt Regency Atlanta, 265, Peachtree Street Northeast, Hotel District, Atlanta' at 33.7616304, -84.3866362 (venue-level pin).",
+    "capture": "captures/geo/hyatt-regency-atlanta-nominatim.json",
+    "source_capture": "captures/discovery/hyatt-regency-cvent.html",
+    "failed_lookups": []
+  },
+  "photos": {
+    "operator_gallery": {
+      "source": "Hyatt Regency Atlanta own-site/listing photo candidates (primary discovery capture img tags; HEAD-checked 2026-12-09).",
+      "count": 4,
+      "files": [
+        {
+          "file": "3de3cad637c54ba6afb646d081277d05_large!_!acc62acf1ba21aea274f2d0349bdff58.jpg",
+          "url": "https://images.cvent.com/csn/7ded7811-54eb-4259-9627-95065bd88ccc/images/3de3cad637c54ba6afb646d081277d05_large!_!acc62acf1ba21aea274f2d0349bdff58.jpg?d=1920&amp;f=webp&amp;lossless=false",
+          "http_status": 200,
+          "verified_on": "2026-12-09",
+          "capture": "captures/discovery/hyatt-regency-cvent.html",
+          "view_kind": "room/space (alt-derived; not visually verified)",
+          "alt": "Venue image"
+        },
+        {
+          "file": "72a4f0c621984c30838ef4a808eb72f8_large!_!694ad93fbda5bd442d307b6939f3fa84.jpg",
+          "url": "https://images.cvent.com/csn/7ded7811-54eb-4259-9627-95065bd88ccc/images/72a4f0c621984c30838ef4a808eb72f8_large!_!694ad93fbda5bd442d307b6939f3fa84.jpg?d=1920&amp;f=webp&amp;lossless=false",
+          "http_status": 200,
+          "verified_on": "2026-12-09",
+          "capture": "captures/discovery/hyatt-regency-cvent.html",
+          "view_kind": "room/space (alt-derived; not visually verified)",
+          "alt": "Venue image"
+        },
+        {
+          "file": "image",
+          "url": "https://www.cvent.com/venues/_next/image?url=https%3A%2F%2Fimg.youtube.com%2Fvi%2FDOyZh7X2-zE%2Fhqdefault.jpg&amp;w=1920&amp;q=80",
+          "http_status": 400,
+          "verified_on": "2026-12-09",
+          "capture": "captures/discovery/hyatt-regency-cvent.html",
+          "view_kind": "room/space (alt-derived; not visually verified)",
+          "alt": "Venue image"
+        },
+        {
+          "file": "3a31c8b1fcc047bc8f85eae4c387d6af_large!_!54018a52fa0ed78c4b49b216d22e8f40.jpg",
+          "url": "https://images.cvent.com/csn/7ded7811-54eb-4259-9627-95065bd88ccc/images/3a31c8b1fcc047bc8f85eae4c387d6af_large!_!54018a52fa0ed78c4b49b216d22e8f40.jpg?d=1920&amp;f=webp&amp;lossless=false",
+          "http_status": 200,
+          "verified_on": "2026-12-09",
+          "capture": "captures/discovery/hyatt-regency-cvent.html",
+          "view_kind": "room/space (alt-derived; not visually verified)",
+          "alt": "Venue image"
+        }
+      ],
+      "rights": "Operator/listing photography; no image-licence statement in the capture — research reference only.",
+      "captures": [
+        "captures/discovery/hyatt-regency-cvent.html"
+      ],
+      "note": "Candidates + view kinds only (filename/alt-derived, NOT visually verified; no vision tooling in this lane). Allowlist + visual verification belong to the photo card, per the T14 ruling."
+    },
+    "wikimedia": "Not used — operator/listing candidates recorded; Wikimedia only where it depicts the room (none selected).",
+    "withheld": []
+  },
+  "food_drink_checks": {
+    "venue_catering": {
+      "status": "in_house_catering",
+      "detail": "eventective amenity 'On-Site Catering Service'; cvent 'Our acclaimed chefs partner with 70 local farms...'; wayback 'our 70 partner farms and purveyors'. Confirm scope and pricing.",
+      "capture": "captures/discovery/hyatt-regency-eventective.html",
+      "quotes": [
+        "On-Site Catering Service"
+      ]
+    },
+    "delivery_allowed": {
+      "status": "unknown",
+      "detail": "Not stated in any capture.",
+      "question": "May outside catering/delivery be brought in?",
+      "captures": []
+    },
+    "alcohol_allowed": {
+      "status": "unknown",
+      "detail": "Unknown — event-licence question; never a desk assignment. Route: venue events office + City of Atlanta event permits for the captured address (265 Peachtree St NE, Atlanta, GA 30303); the tax office at the address is not stated in any capture — verify, never a desk assignment. Hotel bars (e.g. Polaris per the cvent capture) are never a yes.",
+      "captures": [],
+      "question": "Event-licence terms for a community event?"
+    }
+  },
+  "transit": {
+    "status": "confirmed",
+    "detail": "Peachtree Center Station (MARTA): cvent 'Hyatt Regency Atlanta is a direct train ride to and from the airport on Atlanta's MARTA rapid transit line. Take trains North from the airport and exit at Peachtree Center Station.' + FAQ '...exit at Peachtree Center Station, which is directly accessible from the lobby via an indoor skybridge'; eventective 'We're connected to the MARTA train system's Peachtree Center station via Peachtree Center Mall'. Station: Peachtree Center Station (MARTA).",
+    "question": null,
+    "captures": [
+      "captures/discovery/hyatt-regency-cvent.html",
+      "captures/discovery/hyatt-regency-eventective.html"
+    ]
+  },
+  "source_url": "https://www.cvent.com/venues/atlanta/hotel/hyatt-regency-atlanta/venue-7ded7811-54eb-4259-9627-95065bd88ccc",
+  "source_title": "Hyatt Regency Atlanta | Cvent",
+  "source_title_note": "Recorded from the live capture (2026-12-08).",
+  "accessed_on": "2026-12-09",
+  "candidate_source": {
+    "name": "Hyatt Regency Atlanta",
+    "source_url": "https://www.cvent.com/venues/atlanta/hotel/hyatt-regency-atlanta/venue-7ded7811-54eb-4259-9627-95065bd88ccc",
+    "additional_sources": [
+      "https://www.eventective.com/atlanta-ga/hyatt-regency-atlanta-2687.html",
+      "https://www.hyatt.com/hyatt-regency/en-US/atlra-hyatt-regency-atlanta/meetings (403 live; Wayback 2026-01-12 resolved at deep-dive)",
+      "https://assets.hyatt.com/content/dam/hyatt/hyattdam/documents/2019-10-28/1412/Hyatt-Regency-Atlanta-Capacity-Chart-English.pdf (404 — kept as evidence)"
+    ],
+    "accessed_on": "2026-12-08",
+    "capture": "captures/discovery/hyatt-regency-cvent.html",
+    "capacity_public": "cvent chart: Centennial Ballroom max 3200, Regency Ballroom max 1621, Learning Center cell 90 / prose 88; venue-wide minimum total capacity 2,260; wayback: 9 event spaces incl. Learning Center 88 + Planner Office 42.",
+    "fit_reason": "Downtown meetings hotel with a published capacity chart spanning the 50-person target; eventective publishes '$3,400 to $6,000 for 50 Guests'. Deep-dive resolved the hyatt.com 403 via Wayback: Learning Center 88 guests is the smallest published room covering 50."
+  },
+  "sources": [
+    {
+      "url": "https://www.cvent.com/venues/atlanta/hotel/hyatt-regency-atlanta/venue-7ded7811-54eb-4259-9627-95065bd88ccc",
+      "title": "Hyatt Regency Atlanta | Cvent",
+      "http_code": 200,
+      "accessed_on": "2026-12-08",
+      "capture": "captures/discovery/hyatt-regency-cvent.html",
+      "role": "candidate source: room chart cells (Centennial/Regency/Learning Center/Regency V/Centennial I-IV), 'minimum total capacity of 2,260 people', MARTA Peachtree Center Station FAQ, '181,173 sq ft', Polaris/catering, jessica.schultz@hyatt.com, Wi-Fi FAQ 'No Information Available'"
+    },
+    {
+      "url": "https://www.eventective.com/atlanta-ga/hyatt-regency-atlanta-2687.html",
+      "title": "Hyatt Regency Atlanta - Atlanta, GA - Wedding Venue",
+      "http_code": 200,
+      "accessed_on": "2026-12-08",
+      "capture": "captures/discovery/hyatt-regency-eventective.html",
+      "role": "additional source: '3,200 Capacity $3,400 to $6,000 for 50 Guests', '180,000 square feet', Peachtree Center station connectivity, amenities (On-Site Catering Service, Wireless Internet/Wi-Fi), phone 404-460-6500"
+    },
+    {
+      "url": "https://www.hyatt.com/hyatt-regency/en-US/atlra-hyatt-regency-atlanta/meetings",
+      "title": "Hyatt Regency Atlanta meetings (403 live; Wayback 2026-01-12)",
+      "http_code": 403,
+      "accessed_on": "2026-12-08",
+      "capture": "captures/discovery/hyatt-regency-meetings.html",
+      "role": "soft-failure evidence (403, kept per precedent)"
+    },
+    {
+      "url": "http://web.archive.org/web/20260112014337/https://www.hyatt.com/hyatt-regency/en-US/atlra-hyatt-regency-atlanta/meetings",
+      "title": "Hyatt Regency Atlanta meetings (Wayback 2026-01-12)",
+      "http_code": 200,
+      "accessed_on": "2026-12-09",
+      "capture": "captures/venues/hyatt-regency-atlanta/hyatt-regency-meetings-wayback.html",
+      "role": "deep-dive RESOLUTION of the 403: '9 Results' event spaces — Centennial 2200, Regency 1320 (divide into 3,366-13,143 sq ft sections), International 1050 (divide into two; 480 meeting/1050 theater), Learning Center 88 ('seats 88 attendees'), Planner Office and Meeting Room 42 (30/22/20/42), Hanover 10,104 sq ft, Embassy 8 rooms 7,225 sq ft; '180,000 square feet of flexible event space'; catering '70 partner farms'"
+    },
+    {
+      "url": "https://assets.hyatt.com/content/dam/hyatt/hyattdam/documents/2019-10-28/1412/Hyatt-Regency-Atlanta-Capacity-Chart-English.pdf",
+      "title": "Hyatt Regency Atlanta capacity chart (404)",
+      "http_code": 404,
+      "accessed_on": "2026-12-08",
+      "capture": "captures/discovery/hyatt-regency-capacity-pdf.html",
+      "role": "soft-failure evidence (404, 196 bytes, kept per precedent)"
+    },
+    {
+      "url": "https://nominatim.openstreetmap.org/search?format=jsonv2&limit=3&addressdetails=1&q=265+Peachtree+St+NE%2C+Atlanta%2C+GA+30303",
+      "title": "Nominatim geocode response (JSON)",
+      "http_code": 200,
+      "accessed_on": "2026-12-09",
+      "capture": "captures/geo/hyatt-regency-atlanta-nominatim.json",
+      "role": "coordinate derivation: venue-level pin at the verified address"
+    }
+  ],
+  "needs_human_verify": true,
+  "verification_questions": [
+    "Cost: venue rental rates not published — confirm 2027 per-room rates (wedding band '$3,400 to $6,000 for 50 Guests' is not a meeting-day rate).",
+    "Capacity: Learning Center prose 88 vs cvent chart cell 90 — conflict recorded; the full 95-room chart sits behind 'View all rooms (95)' — confirm smaller-room options for a 50-person track.",
+    "Source conflict: '180,000 square feet' (eventective/wayback) vs '181,173 sq ft' (cvent); Learning Center '3,000-sq.-ft.' (wayback) vs '3,180 sq. ft.' (cvent).",
+    "Transit: Peachtree Center Station confirmed (cvent + eventective) — no question.",
+    "Alcohol: event-licence terms (route stated). Wi-Fi: amenity list vs cvent FAQ 'No Information Available' — confirm. Recording: permission not stated."
+  ],
+  "verification_question_kinds": [
+    "cost",
+    "capacity_confirm",
+    "source_conflict",
+    "alcohol_licence_confirm",
+    "wifi",
+    "recording"
+  ],
+  "access_issues": [
+    "hyatt.com meetings page HTTP 403 live (2026-12-08) — RESOLVED at deep-dive via Wayback 2026-01-12 snapshot (HTTP 200); capacity-chart PDF HTTP 404 (kept as evidence)."
+  ],
+  "notes": [
+    "Deep-dive win: the hyatt.com 403 wall is RESOLVED via Wayback — the 9-room event-space list with per-room capacities (incl. Learning Center 88 and Planner Office 42) is now captured.",
+    "The AL2 capacity-chart PDF (assets.hyatt.com) remains a 404 — the cvent chart cells + wayback room list carry the capacity evidence instead.",
+    "No git commands run; memory_bank.md untouched (manager-owned); no cards created; other cities' trees untouched."
+  ]
+}

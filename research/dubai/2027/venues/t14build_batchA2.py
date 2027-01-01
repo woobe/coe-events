@@ -1,0 +1,238 @@
+#!/usr/bin/env python3
+"""T14 build: the-executive-centre-dubai, unbox-community-bay-square."""
+import sys
+sys.path.insert(0, '/home/joe/repo_dev/coe-events/research/dubai/2027/venues')
+import t14rec
+
+FX = "1 AED = 0.272294 USD (captures/venues/fx-aed-usd-2026-12-07.json, dated 2026-12-07)"
+ALC_Q = "May alcohol be served at a privately-organised community event (which drinks, who may serve, what licence applies)?"
+
+# ================= 18. The Executive Centre (Dubai) =================
+ES = 'captures/discovery/tec-event-space-dubai.html'
+LO = 'captures/discovery/tec-locations-dubai.html'
+f = {
+    'slug': 'the-executive-centre-dubai',
+    'name': 'The Executive Centre (Dubai) — One Central + One Offices event spaces',
+    'category': 'coworking',
+    'venue_status': 'open',
+    'venue_status_note': "Open. The venue's own event-space page is captured and lists four Dubai venues with capacities; the locations page announces half-day/full-day rates (figures not in the capture).",
+    'address': "One Central location: Level 3 & 5, One Central, The Offices 3, Dubai World Trade Center, Sheikh Zayed Road, PO Box 9573, Dubai. One Offices location: Level 5 & 6, One Offices, One Za'abeel, Al Majlis Street Za'abeel 1, Dubai.",
+    'address_note': "Two Dubai locations, both from the venue's own event-space page. Districts: One Central sits inside the DWTC complex (Trade Centre 2); One Za'abeel is at Al Majlis Street, Za'abeel 1. Neither location's page states a metro station.",
+    'address_verified_from': [ES + " (venue's own event-space page address lines)"],
+    'capacity_comfortable': 50,
+    'capacity_basis': "venue_claim — the venue's own event-space page publishes: One Central L5 Event Space \"3,200 Sq Ft ... Max capacity: 50 seated, 70 standing\" (exact match for the target); One Central L3 Event Space \"2,300 Sq Ft ... Max capacity: 56 seated, 100 standing\"; One Offices L6 Event Space \"1,272 Sq Ft ... Max capacity: 40 seated, 60 standing\"; One Offices L5 Event Space \"1,271 Sq Ft ... Max capacity: 25 seated, 50 standing\". 50 seated fits the One Central L5 space exactly.",
+    'capacity_note': "DISCREPANCY recorded: T13's locator quoted \"80 seated, 100 standing\" and \"100 seated, 100 standing\" — those strings do not appear in the saved capture; the verified figures are the four above. \"4 venues available in Dubai\" per the same page.",
+    'capacity_public_stated': [
+        {"space": "One Central Dubai — L5 Event Space", "capacity": "\"3,200 Sq Ft ... Max capacity: 50 seated, 70 standing\"", "capture": ES, "locator": "event-space page, One Central Dubai section"},
+        {"space": "One Central Dubai — L3 Event Space", "capacity": "\"2,300 Sq Ft ... Max capacity: 56 seated, 100 standing\"", "capture": ES, "locator": "event-space page, One Central Dubai section"},
+        {"space": "One Offices Dubai — L6 Event Space", "capacity": "\"1,272 Sq Ft ... Max capacity: 40 seated, 60 standing\"", "capture": ES, "locator": "event-space page, One Offices Dubai section"},
+        {"space": "One Offices Dubai — L5 Event Space", "capacity": "\"1,271 Sq Ft ... Max capacity: 25 seated, 50 standing\"", "capture": ES, "locator": "event-space page, One Offices Dubai section"},
+    ],
+    'screen_status': "unknown — no AV inventory in captures; \"IT support\" is offered as an additional charge (locations page)",
+    'wifi_status': "unknown — not stated in captures",
+    'catering_policy': "partial — spaces include \"Built-in pantry area for refreshments and catered events\" and One Central advertises \"an in-house barista bar\"; the locations page lists \"Additional charges will be applied for catering, IT support & tailor-made services\" — no catering menu/contract terms in captures",
+    'recording_suitability': "unknown — no recording/streaming statement in captures",
+    'technical_facts': {
+        "screen": {"status": "unknown", "evidence": "Event-space pages describe pantry/barista/views only; IT support is an additional charge per the locations page.", "captures": [ES, LO]},
+        "wifi": {"status": "unknown", "evidence": "No Wi-Fi statement in captures.", "captures": [ES]},
+        "recording": {"status": "unknown", "evidence": "No recording/streaming statement in captures.", "captures": []},
+        "catering": {"status": "partial", "evidence": "\"Built-in pantry area for refreshments and catered events\" + \"in-house barista bar\" (event-space page); \"Additional charges will be applied for catering, IT support & tailor-made services\" (locations page).", "captures": [ES, LO]},
+    },
+    'estimated_cost_usd': None,
+    'cost_basis': "gap — the locations page states \"half-day and full-day rates for our Event Spaces\" but no numeric AED/USD figure is in the saved captures; catering + IT + tailor-made services are additional charges per the same line. Quote via +971 4 526 4777 (One Central) / +971 4 526 4995 (One Offices). " + FX + " for any quote.",
+    'cost_evidence': {"value": None, "status": "Rates announced (half-day/full-day) but figures not captured.", "capture": LO, "quotes": ["half-day and full-day rates for our Event Spaces. Additional charges will be applied for catering, IT support & tailor-made services."]},
+    'booking_url': None,
+    'booking_path': {
+        "official": {"route": "Venue phones: \"ONE CENTRAL DUBAI +971 4 526 4777\"; \"ONE OFFICES DUBAI +971 4 526 4995\" (event-space page).", "capture": ES, "quotes": ["+971 4 526 4777", "+971 4 526 4995"]},
+        "agency": {"route": None, "captures": []},
+    },
+    'opening_hours': "Not published in the captures.",
+    'closing_time': None,
+    'max_booking_hours': None,
+    'event_window_status': "unknown",
+    'event_window_evidence': None,
+    'event_window': {"supports_09_17_day": "unknown — half-day/full-day rate model implies business hours but no access window is published.",
+                     "note": "Question for the venue: what are the access hours on a booked event day (09:00-21:00 preferred, 09:00-17:00 acceptable)?",
+                     "capture": ES},
+    'latitude': None,
+    'longitude': None,
+    'geo': {
+        "method": "Nominatim geocode after address verification — FAILED for a TEC-specific pin. q1 'The Executive Centre Dubai, Sheikh Zayed Road' and q2 'One Central Tower Dubai' returned NO_HITS / a mismatched building (\"Business Central Tower B\" in الصفوح — a different building). The DWTC complex pin exists (25.2238026,55.2877222, recorded under dwtc-meeting-rooms) and One Central sits inside it, but the DWTC pin was NOT borrowed; the pin stays unknown.",
+        "address_verified_from": ES + " (venue address lines)",
+        "nominatim_result": "NO_HITS (q1/q2) — q2 alt hit 'Business Central Tower B' (25.1006366,55.1696685) rejected as a different building",
+        "capture": "captures/geo/the-executive-centre-dubai-nominatim.json",
+        "source_capture": ES,
+        "failed_lookups": ["q1 NO_HITS (-attempt1.json)", "q2 'One Central Tower Dubai' -> Business Central Tower B mismatch (-q2.json)"],
+    },
+    'photos': {
+        "operator_gallery": {"source": None, "count": 0, "files": [], "rights": None, "captures": [],
+                             "note": "Saved text carries no image URLs; a gallery capture is needed (photo card #217 decides allowlist)."},
+        "wikimedia": None,
+        "withheld": [],
+    },
+    'food_drink_checks': {
+        "venue_catering": {"status": "partial", "detail": "\"Built-in pantry area for refreshments and catered events\" + \"in-house barista bar\"; catering carries additional charges (locations page). No menu/contract terms captured.", "capture": ES, "question": "What are the 2027 half-day/full-day rates and what does the catering charge include for a 50-pax event?"},
+        "delivery_allowed": {"status": "unknown", "detail": "Not stated.", "question": "Are catering deliveries and self-arranged outside caterers allowed for a booked event, and until what time?", "captures": [ES, LO]},
+        "alcohol_allowed": {"status": "unknown_event_licence_question", "detail": "Not stated (coworking/event-space setting).", "capture": ES, "question": ALC_Q},
+    },
+    'transit': {"status": "likely_not_stated_by_venue",
+                "detail": "No station named in the venue captures. T13's Dubai Metro Wikipedia capture lists Business Bay + Financial Centre stations but no distances from One Central / One Za'abeel.",
+                "question": "Which Dubai Metro station serves each TEC location for a booked event, what is the walking connection, and what is the last-train time on the event day?",
+                "captures": [ES, LO, 'captures/discovery/dubai-metro-wikipedia.html']},
+    'source_url': "https://www.executivecentre.com/dubai/event-spaces/",
+    'source_title': "The Executive Centre — Dubai event spaces (T13 discovery capture)",
+    'source_title_note': None,
+    'accessed_on': "2026-12-07",
+    'candidate_source': {
+        "name": "The Executive Centre (Dubai)",
+        "source_url": "https://www.executivecentre.com/dubai/event-spaces/",
+        "accessed_on": "2026-12-07",
+        "capture": ES,
+        "capacity_public": "T13: \"Max capacity: 50 seated, 70 standing\" / \"56 seated, 100 standing\" / \"80 seated, 100 standing\" / \"100 seated, 100 standing\" — the last two NOT confirmed in the saved capture; verified figures are 50/70, 56/100, 40/60, 25/50.",
+        "fit_reason": "T13 lead 17 (coworking, Downtown/DIFC-adjacent); deep-dived per the card.",
+    },
+    'sources': [
+        {"url": "https://www.executivecentre.com/dubai/event-spaces/", "title": "The Executive Centre — Dubai event spaces (T13 capture)", "http_code": "200", "accessed_on": "2026-12-07", "capture": ES,
+         "role": "primary: 4 venues + capacities + pantry/barista + address lines + phones"},
+        {"url": "https://www.executivecentre.com/dubai/locations/", "title": "The Executive Centre — Dubai locations (T13 capture)", "http_code": "200", "accessed_on": "2026-12-07", "capture": LO,
+         "role": "rate line: 'half-day and full-day rates for our Event Spaces. Additional charges will be applied for catering, IT support & tailor-made services.'"},
+        {"url": "https://nominatim.openstreetmap.org", "title": "Nominatim geo (T14)", "http_code": "200", "accessed_on": "2026-12-07", "capture": "captures/geo/the-executive-centre-dubai-nominatim.json",
+         "role": "failed TEC-specific lookup — recorded"},
+    ],
+    'needs_human_verify': True,
+    'verification_questions': [
+        "What are the 2027 half-day/full-day rates for the One Central L5 space (50 seated) and what do catering + IT charges add?",
+        "Which space fits a 50-pax working session exactly (L5 One Central publishes 50 seated)?",
+        "What catering options exist, and are outside caterers/deliveries allowed?",
+        "May alcohol be served at a privately-organised event (which drinks, who may serve, what licence)?",
+        "Is Wi-Fi available in the event spaces, and what screen/projector spec is included?",
+        "May we record/stream our session?",
+        "What event access hours are available on a booked day (09:00-21:00 preferred, 09:00-17:00 acceptable)?",
+        "Which Dubai Metro station serves each location, and what is the walking distance/last train?",
+        "Capacity discrepancy: T13 quoted 80/100 and 100/100 — not in the saved capture; confirm current capacities.",
+    ],
+    'verification_question_kinds': ["cost_unknown", "capacity_confirm", "catering_policy", "delivery", "alcohol_licence", "screen", "wifi", "recording", "availability", "location"],
+    'access_issues': [
+        "No numeric rate figures in the saved captures (rate line only).",
+        "Nominatim returned no TEC-specific pin; the DWTC complex pin exists but was not borrowed.",
+    ],
+    'notes': [
+        "Rule #168 glosses: الصفوح = Al Barsha (the rejected q2 hit's district); مركز التجاري 2 = Trade Centre 2.",
+        "'One Central' and 'One Offices' are the venue's own location labels; 'One Za'abeel' is a development name (Za'abeel = the district; no translation needed beyond noting it is a proper name).",
+    ],
+}
+rec = t14rec.build(f)
+print("WROTE", t14rec.write_rec(rec, 'the-executive-centre-dubai'), "keys:", len(rec))
+
+# ================= 19. UNBOX Community (Bay Square) =================
+UH = 'captures/discovery/unbox-home.html'
+UM = 'captures/discovery/unbox-meeting-spaces.html'
+f = {
+    'slug': 'unbox-community-bay-square',
+    'name': 'UNBOX Community — Bay Square, Business Bay',
+    'category': 'coworking',
+    'venue_status': 'open',
+    'venue_status_note': "Open. The venue's own pages are captured: \"Book meeting rooms for 6, boardrooms for 15 and lecture rooms for 50 in Dubai, by the hour or day, no membership needed. Book online today.\" (meta description).",
+    'address': "Bay Square, Building 4, 2nd floor, Business Bay, Dubai (also listed: API World Tower, Trade Center 1; API Trio Tower, Al Barsha 1)",
+    'address_note': "District verified from the venue's own listing: 'Dubai: Bay Square, Building 4, 2nd floor, Business Bay' (home capture) and 'DUBAI Bay Square, Business Bay; API World Tower, Trade Center 1; API Trio Tower, Al Barsha 1' (meeting-spaces capture).",
+    'address_verified_from': [UH + " (home capture address line)", UM + " (locations list)"],
+    'capacity_comfortable': 50,
+    'capacity_basis': "venue_claim — the venue's own meta description publishes the capacity band: \"Book meeting rooms for 6, boardrooms for 15 and lecture rooms for 50 in Dubai, by the hour or day, no membership needed. Book online today.\" 50 attendees fit the lecture-room format exactly; per-room names/sizes are not published on captured pages.",
+    'capacity_note': "T13's candidates.json already carried this meta-description quote; verified in the saved capture.",
+    'capacity_public_stated': [
+        {"space": "Lecture rooms", "capacity": "\"lecture rooms for 50 in Dubai, by the hour or day\"", "capture": UM, "locator": "page meta description"},
+        {"space": "Meeting rooms / boardrooms", "capacity": "\"meeting rooms for 6, boardrooms for 15\"", "capture": UM, "locator": "page meta description"},
+    ],
+    'screen_status': "unknown — lecture-room format implies projection but no AV inventory is published",
+    'wifi_status': "unknown — not stated on captured pages",
+    'catering_policy': "unknown — no catering statement on captured pages (coworking setting)",
+    'recording_suitability': "unknown — not stated",
+    'technical_facts': {
+        "screen": {"status": "unknown", "evidence": "No AV inventory in captures.", "captures": [UM, UH]},
+        "wifi": {"status": "unknown", "evidence": "No Wi-Fi statement in captures.", "captures": [UM, UH]},
+        "recording": {"status": "unknown", "evidence": "No recording/streaming statement in captures.", "captures": []},
+        "catering": {"status": "unknown", "evidence": "No catering statement in captures.", "captures": [UM, UH]},
+    },
+    'estimated_cost_usd': None,
+    'cost_basis': "gap — hourly/daily booking model stated (\"by the hour or day, no membership needed\") but no figures captured. Quote via phone \"+971 4 871 6700\", \"WhatsApp +971 56 401 4260\" or wa.me/97148716700 (home capture). " + FX + " for any quote.",
+    'cost_evidence': {"value": None, "status": "Booking model published; no rate figures.", "capture": UM, "quotes": ["by the hour or day, no membership needed"]},
+    'booking_url': None,
+    'booking_path': {
+        "official": {"route": "Phone \"+971 4 871 6700\"; \"WhatsApp +971 56 401 4260\"; wa.me/97148716700 (home capture). The venue \"recommend[s] booking at least 24 hours\" ahead (home capture).", "capture": UH, "quotes": ["+971 4 871 6700", "WhatsApp +971 56 401 4260", "We recommend booking at least 24 hours"]},
+        "agency": {"route": None, "captures": []},
+    },
+    'opening_hours': "Not published in the captures (hourly/daily booking model, hours unstated).",
+    'closing_time': None,
+    'max_booking_hours': None,
+    'event_window_status': "unknown",
+    'event_window_evidence': None,
+    'event_window': {"supports_09_17_day": "unknown — hourly/daily booking is stated but specific hours are not.",
+                     "note": "Question for the venue: what are the access hours on a booked event day (09:00-21:00 preferred, 09:00-17:00 acceptable)?",
+                     "capture": UH},
+    'latitude': 25.1855170,
+    'longitude': 55.2805444,
+    'geo': {
+        "method": "Nominatim geocode after address verification. q1 'Bay Square, Business Bay, Dubai' hit OSM \"بي اسكوير\" (English: \"BSquare\" = Bay Square), type=commercial, display_name \"بي اسكوير (English: BSquare), الخليج التجاري (English: Business Bay), دبي\" — the building block. Building-level precision not available from Nominatim.",
+        "address_verified_from": UH + " + UM (venue's own address lines)",
+        "nominatim_result": "HIT 25.1855170,55.2805444 'بي اسكوير (English: BSquare), الخليج التجاري (English: Business Bay), دبي' type=commercial",
+        "capture": "captures/geo/unbox-community-bay-square-nominatim.json",
+        "source_capture": UH,
+        "failed_lookups": [],
+    },
+    'photos': {
+        "operator_gallery": {"source": None, "count": 0, "files": [], "rights": None, "captures": [],
+                             "note": "Saved text carries no image URLs; a gallery capture is needed (photo card #217 decides allowlist)."},
+        "wikimedia": None,
+        "withheld": [],
+    },
+    'food_drink_checks': {
+        "venue_catering": {"status": "unknown", "detail": "No catering statement on captured pages (coworking setting; refreshments may be part of a day-booking — question).", "capture": UM, "question": "What catering/refreshment options exist for a lecture-room booking of 50?"},
+        "delivery_allowed": {"status": "unknown", "detail": "Not stated.", "question": "Are catering deliveries and self-arranged outside caterers allowed for a booked event, and until what time?", "captures": [UM, UH]},
+        "alcohol_allowed": {"status": "unknown_event_licence_question", "detail": "Not stated.", "capture": UM, "question": ALC_Q},
+    },
+    'transit': {"status": "likely_not_stated_by_venue",
+                "detail": "No station named in the venue captures. T13's Dubai Metro Wikipedia capture lists Business Bay station but no distance from Bay Square Building 4.",
+                "question": "Which Dubai Metro station serves Bay Square Building 4 for a booked event, what is the walking connection, and what is the last-train time on the event day?",
+                "captures": [UM, UH, 'captures/discovery/dubai-metro-wikipedia.html']},
+    'source_url': "https://unbox.community/dubai/",
+    'source_title': "UNBOX Community — Dubai (T13 discovery captures)",
+    'source_title_note': None,
+    'accessed_on': "2026-12-07",
+    'candidate_source': {
+        "name": "UNBOX Community (Bay Square)",
+        "source_url": "https://unbox.community/dubai/",
+        "accessed_on": "2026-12-07",
+        "capture": UM,
+        "capacity_public": "T13: 'meeting rooms for 6, boardrooms for 15 and lecture rooms for 50 in Dubai, by the hour or day' — verified in the saved capture.",
+        "fit_reason": "T13 lead 20 (coworking, Downtown/DIFC-adjacent — Bay Square, Building 4, 2nd floor, Business Bay); deep-dived per the card.",
+    },
+    'sources': [
+        {"url": "https://unbox.community/meeting-spaces/", "title": "UNBOX Community — meeting spaces (T13 capture)", "http_code": "200", "accessed_on": "2026-12-07", "capture": UM,
+         "role": "primary: capacity band (meta description), Dubai/Sharjah locations list"},
+        {"url": "https://unbox.community/", "title": "UNBOX Community — home (T13 capture)", "http_code": "200", "accessed_on": "2026-12-07", "capture": UH,
+         "role": "address ('Bay Square, Building 4, 2nd floor, Business Bay'), phone/WhatsApp, 24h booking note"},
+        {"url": "https://nominatim.openstreetmap.org", "title": "Nominatim geo (T14)", "http_code": "200", "accessed_on": "2026-12-07", "capture": "captures/geo/unbox-community-bay-square-nominatim.json",
+         "role": "geo pin (building block) + Business Bay district label"},
+    ],
+    'needs_human_verify': True,
+    'verification_questions': [
+        "Which lecture room fits exactly 50 and what is the 2027 hourly/daily rate?",
+        "What catering/refreshment options exist, and are outside caterers/deliveries allowed?",
+        "May alcohol be served at a privately-organised event (which drinks, who may serve, what licence)?",
+        "Is Wi-Fi available in the lecture room, and what screen/projector spec is included?",
+        "May we record/stream our session?",
+        "What event access hours are available on a booked day (09:00-21:00 preferred, 09:00-17:00 acceptable)?",
+        "Which Dubai Metro station do attendees use and what is the walking distance/last train?",
+    ],
+    'verification_question_kinds': ["cost_unknown", "capacity_confirm", "catering_policy", "delivery", "alcohol_licence", "screen", "wifi", "recording", "availability", "location"],
+    'access_issues': [
+        "No rate figures on captured pages (hourly/daily model only).",
+        "No per-room inventory beyond the capacity band.",
+    ],
+    'notes': [
+        "Rule #168 glosses: بي اسكوير = BSquare (Bay Square); الخليج التجاري = Business Bay.",
+        "UNBOX also lists Sharjah spaces (meeting-spaces capture) — out of scope for this Dubai event.",
+    ],
+}
+rec = t14rec.build(f)
+print("WROTE", t14rec.write_rec(rec, 'unbox-community-bay-square'), "keys:", len(rec))

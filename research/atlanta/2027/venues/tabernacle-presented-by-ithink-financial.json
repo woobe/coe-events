@@ -1,0 +1,338 @@
+{
+  "record": "run-a-venue-deep-dive/1",
+  "city": "atlanta",
+  "task": "t_12516f07",
+  "generated_at": "2026-12-09",
+  "generated_by": "jnr-research",
+  "slug_rule_note": "slug = venue name lowercased, non-alphanumerics to hyphens (Munich precedent, t_f54d3d31; Chicago T04 convention). The Atlanta tree uses the plain city slug 'atlanta' (per research/atlanta/2027/candidates.json). Parenthetical qualifiers and em-dashes inside candidate names are hyphenated into the slug per the same rule.",
+  "schema_note": "Follows the Munich precedent structure with the Chicago T04 / Dubai T14 / Auckland T24 / Mexico T33 additions: (1) every photo file carries a 'view_kind' derived from filename/alt context — image content NOT visually verified (no vision tooling in this lane; allowlist decisions belong to the photo card, per the T14 ruling); (2) closed-venue rows are RETAINED and labelled with venue_status 'closed' per the card's closed-venue rule — never dropped; (3) fused AV+Wi-Fi verification questions are split into separate screen and wifi kinds per ruling #200. All prices are USD — no FX conversion applies (cities.json: Atlanta currency USD); rate evidence dated 2026-12-09. Discovery captures cited from research/atlanta/2027/captures/discovery/ (AL2 read-only input); deep-dive captures from research/atlanta/2027/captures/venues/ and captures/geo/.",
+  "event_context": "Decentralized AI Day profile (from AL2 candidates.json event_context): 50 attendees; preferred 09:00-21:00, acceptable 09:00-17:00 if the venue is strong; soft budget USD 5,000; planning year 2027; never recommend a date. No scoring in this lane.",
+  "slug": "tabernacle-presented-by-ithink-financial",
+  "name": "Tabernacle Presented by iTHINK Financial",
+  "city_slug": "atlanta",
+  "category": "historic-music-venue",
+  "venue_status": "open",
+  "venue_status_note": "Operating historic music venue: livenation.com special-events capture 2026-12-08 (HTTP 200); the tabernacleatl.com private-events page returned HTTP 429 live (Vercel checkpoint, kept as evidence) and was RESOLVED at deep-dive via a Wayback snapshot (2026-10-19, HTTP 200); the venue's own One-Sheet + Floorplans PDFs were fetched at deep-dive (HTTP 200).",
+  "address": "152 Luckie St NW, Atlanta, GA 30303",
+  "address_note": "livenation capture: 'Contact Tabernacle Presented by iTHINK Financial 152 Luckie St NW Atlanta, GA 30303 tabernacleatl.com work 404.577.4855' + JSON-LD 'streetAddress\": \"152 Luckie St NW\"'; one-sheet PDF: '152 LUCKIE ST NW, ATLANTA, GA 30303'; own-site Wayback: 'Address : 152 Luckie Street, Atlanta, GA 30303'. All agree.",
+  "address_verified_from": [
+    "captures/discovery/tabernacle-livenation.html ('152 Luckie St NW Atlanta, GA 30303' + JSON-LD streetAddress)",
+    "captures/venues/tabernacle-presented-by-ithink-financial/tabernacle-one-sheet.pdf ('152 LUCKIE ST NW, ATLANTA, GA 30303')"
+  ],
+  "capacity_comfortable": 120,
+  "capacity_basis": "The Room 'reception_capacity: 120' (own-site Wayback JSON) / 'The Room 120 - -' (livenation capacity table, header 'location reception banquet theater') / 'The Room 120 - -' (one-sheet) — the smallest published room covering 50; Artist Lounge 120 reception (livenation + one-sheet + venuescanner 'up to 120 standing') as an alternative. Boardroom theater 15 / SM VIP reception 28 are below the target.",
+  "capacity_note": "Own-site Wayback JSON capacities: 'Concert Hall reception capacity\":1500 banquet_capacity\":350; First Balcony theater_capacity\":475; Second Balcony theater_capacity\":525; Cotton Club reception_capacity\":400 banquet_capacity\":120; Boardroom theater_capacity\":15; SM VIP reception_capacity\":28; The Room reception_capacity\":120'. Livenation table (header 'location reception banquet theater'): 'Tabernacle Building 2200 - 1700 The Room 120 - - Artist Lounge 120 - - SM VIP 1 28 - - SM VIP 2 28 - - Boardroom - - 15 Cotton Club 400 120 - First Balcony - - 475 Second Balcony - - 525'. One-sheet table (header 'LOCATION RECEPTION BANQUET THEATER'): 'Tabernacle Building 2,200 350 1,700 The Room 120 - - Artist Lounge 120 - - SM VIP 1 28 - - SM VIP 2 28 - - Boardroom - 15 - Cotton Club 400 120 300 First Balcony - 475 - Second Balcony - 525 - Concert Hall 1,500 350 -'. COLUMN-MAPPING CONFLICTS recorded, not resolved: livenation places Boardroom 15 under THEATER while the one-sheet places it under BANQUET; livenation 'Tabernacle Building 2200 - 1700' vs one-sheet '2,200 350 1,700' (banquet column); Cotton Club theater '300' (one-sheet) vs '-' (livenation). Venuescanner: 'Main Hall $ POA up to 2200 standing Artist Lounge $ POA up to 120 standing SM VIP 1 $ POA up to 28 standing SM VIP 2 $ POA up to 28 standing Concert Hall $ POA up to 1500 standing Cotton Club $ POA up to 400 standing' + '7 spaces for up to 2200 guests'. 'can accommodate 25 to 2,200 guests' (livenation + own site). '40,000 square-foot historic venue' + 'former church, which was transformed into a stylish music venue for the '96 Atlanta Olympic Games' + 'Located 2 blocks from the Georgia World Congress Center and 12 major hotel brands' + 'large customizable digital marquee'. Floorplans PDF space names: Cotton Club, Main Hall, Craft Beer Room, Artist Lounge, First Balcony (200s), The Room, Small VIP, Second Balcony (300s & 400s). Own-site Wayback 'Event Spaces Tabernacle Main Floor Tabernacle Mezz Tabernacle Floor 2'.",
+  "capacity_public_stated": [
+    {
+      "space": "The Room",
+      "capacity": "reception 120 (own-site JSON + livenation + one-sheet)",
+      "capture": "captures/venues/tabernacle-presented-by-ithink-financial/tabernacle-private-events-wayback.html",
+      "locator": "'{\"name\":\"The Room\",\"reception_capacity\":120}'"
+    },
+    {
+      "space": "Artist Lounge",
+      "capacity": "reception 120 (livenation + one-sheet); 'up to 120 standing' (venuescanner)",
+      "capture": "captures/discovery/tabernacle-livenation.html",
+      "locator": "'Artist Lounge 120 - -' (header 'location reception banquet theater')"
+    },
+    {
+      "space": "Boardroom",
+      "capacity": "theater 15 (livenation + own-site JSON) / banquet 15 (one-sheet) — column conflict recorded",
+      "capture": "captures/discovery/tabernacle-livenation.html",
+      "locator": "'Boardroom - - 15'"
+    },
+    {
+      "space": "Venue-wide",
+      "capacity": "'can accommodate 25 to 2,200 guests'; '40,000 square-foot historic venue'; venuescanner '7 spaces for up to 2200 guests'",
+      "capture": "captures/discovery/tabernacle-livenation.html",
+      "locator": "'can accommodate 25 to 2,200 guests'"
+    }
+  ],
+  "screen_status": "partial",
+  "wifi_status": "unknown",
+  "catering_policy": "in_house_team",
+  "recording_suitability": "unknown",
+  "technical_facts": {
+    "screen": {
+      "status": "partial",
+      "evidence": "livenation capture: 'This exclusive VIP space features two TV screens, a deluxe sound system and an ornate bar' (SM VIP) + 'the Music Hall's first-level balcony features two cocktail areas, including the Artist Lounge ... two TV screens and one large bar' + 'and six TV screens, the Music Hall's first-level balcony' — TV screens named; no projector/presentation-AV statement. Question at deep-dive.",
+      "captures": [
+        "captures/discovery/tabernacle-livenation.html"
+      ]
+    },
+    "wifi": {
+      "status": "unknown",
+      "evidence": "No Wi-Fi statement in any capture. Question at deep-dive.",
+      "captures": [
+        "captures/discovery/tabernacle-livenation.html"
+      ]
+    },
+    "recording": {
+      "status": "unknown",
+      "evidence": "No captured page states recording or streaming permission.",
+      "captures": [
+        "captures/discovery/tabernacle-livenation.html"
+      ]
+    },
+    "catering": {
+      "status": "in_house_team",
+      "evidence": "livenation capture: 'We offer exceptional full-service event planning services with an experienced in-house team and established partnerships with premier vendors.' + 'Let our culinary experts create an unparalleled dining experience with custom catering menus and bar packages.' Confirm the vendor list.",
+      "captures": [
+        "captures/discovery/tabernacle-livenation.html"
+      ]
+    }
+  },
+  "estimated_cost_usd": null,
+  "cost_basis": "No published rate: venuescanner lists all spaces '$ POA' (price on application). livenation capture: 'Host your event and receive up to $500 in credit for event enhancements.' Question at deep-dive: per-space hire rates.",
+  "cost_local_amount": null,
+  "cost_local_currency": "USD",
+  "hourly_rate_usd": null,
+  "estimated_hours": null,
+  "rate_estimate_note": "Venuescanner: 'Main Hall $ POA up to 2200 standing Artist Lounge $ POA up to 120 standing SM VIP 1 $ POA up to 28 standing SM VIP 2 $ POA up to 28 standing Concert Hall $ POA up to 1500 standing Cotton Club $ POA up to 400 standing' — all POA. livenation: 'up to $500 in credit for event enhancements' (credit, not a rate).",
+  "hourly_rate_local": null,
+  "rate_currency": "USD",
+  "cost_rate_unit": "unknown",
+  "cost_evidence": {
+    "value": null,
+    "status": "No published rate — venuescanner 'POA' (price on application) for all spaces.",
+    "capture": "captures/discovery/tabernacle-venuescanner.html",
+    "quotes": [
+      "Main Hall $ POA up to 2200 standing"
+    ]
+  },
+  "booking_url": "https://specialevents.livenation.com/venues/tabernacle",
+  "booking_path": {
+    "official": {
+      "route": "livenation capture 'work 404.577.4855' + 'SpecialEvents@livenation.com' + 'These RFP emails go to Barbara.' + 'Contact us today to learn more about our services and how we can make your event a one-of-a-kind experience.'; one-sheet + own-site Wayback: 'TABERNACLEEVENTS@LIVENATION.COM 404.577.4855' / 'tabernacleevents@livenation.com' — two email spellings recorded (SpecialEvents@ vs tabernacleevents@).",
+      "capture": "captures/discovery/tabernacle-livenation.html",
+      "quotes": [
+        "These RFP emails go to Barbara."
+      ],
+      "phone": "404.577.4855",
+      "email": "SpecialEvents@livenation.com"
+    },
+    "agency": {
+      "route": "VenueScanner listing ('Enquire and book with VenueScanner', all spaces POA).",
+      "captures": [
+        "captures/discovery/tabernacle-venuescanner.html"
+      ]
+    }
+  },
+  "opening_hours": "unknown — no published event-access interval in any capture. Venuescanner's booking-time picker ('12:00 AM 12:30 AM 1:00 AM ...') is a booking UI, not an access-hours statement.",
+  "closing_time": null,
+  "max_booking_hours": null,
+  "event_window_status": "unknown",
+  "event_window_evidence": null,
+  "event_window": {
+    "supports_09_17_day": "unknown — no published interval",
+    "supports_preferred_09_21": "unknown — no published interval",
+    "note": "No access hours in the captures.",
+    "capture": "captures/discovery/tabernacle-livenation.html"
+  },
+  "latitude": 33.7587133,
+  "longitude": -84.3914223,
+  "geo": {
+    "method": "Nominatim geocode of the verified address (152 Luckie St NW, Atlanta, GA 30303). Address verified from the livenation capture + one-sheet BEFORE geocoding. Top hit is the venue-level feature 'The Tabernacle, 152, Luckie Street Northwest, Five Points' — venue-level pin.",
+    "address_verified_from": "captures/discovery/tabernacle-livenation.html + tabernacle-one-sheet.pdf ('152 Luckie St NW, Atlanta, GA 30303')",
+    "nominatim_result": "Successful query: top hit 'The Tabernacle, 152, Luckie Street Northwest, Five Points, Atlanta' at 33.7587133, -84.3914223 (venue-level pin).",
+    "capture": "captures/geo/tabernacle-presented-by-ithink-financial-nominatim.json",
+    "source_capture": "captures/discovery/tabernacle-livenation.html",
+    "failed_lookups": []
+  },
+  "photos": {
+    "operator_gallery": {
+      "source": "Tabernacle Presented by iTHINK Financial own-site/listing photo candidates (primary discovery capture img tags; HEAD-checked 2026-12-09).",
+      "count": 4,
+      "files": [
+        {
+          "file": "img12.jpg",
+          "url": "https://mavenprodcontent.blob.core.windows.net/media/LNSpecialEvents/Images/img12.jpg",
+          "http_status": 200,
+          "verified_on": "2026-12-09",
+          "capture": "captures/discovery/tabernacle-livenation.html",
+          "view_kind": "venue photo (filename-derived; not visually verified)",
+          "alt": "corporate events"
+        },
+        {
+          "file": "company-picnics-3.jpg",
+          "url": "https://mavenprodcontent.blob.core.windows.net/media/LNSpecialEvents/EventPages/company-picnics-3.jpg",
+          "http_status": 200,
+          "verified_on": "2026-12-09",
+          "capture": "captures/discovery/tabernacle-livenation.html",
+          "view_kind": "venue photo (filename-derived; not visually verified)",
+          "alt": "Company Picnics"
+        },
+        {
+          "file": "film-and-photoshoots.jpg",
+          "url": "https://mavenprodcontent.blob.core.windows.net/media/LNSpecialEvents/EventPages/film-and-photoshoots.jpg",
+          "http_status": 200,
+          "verified_on": "2026-12-09",
+          "capture": "captures/discovery/tabernacle-livenation.html",
+          "view_kind": "venue photo (filename-derived; not visually verified)",
+          "alt": "FILMING & PHOTOSHOOTS"
+        },
+        {
+          "file": "private-concerts.jpg",
+          "url": "https://mavenprodcontent.blob.core.windows.net/media/LNSpecialEvents/EventPages/private-concerts.jpg",
+          "http_status": 200,
+          "verified_on": "2026-12-09",
+          "capture": "captures/discovery/tabernacle-livenation.html",
+          "view_kind": "venue photo (filename-derived; not visually verified)",
+          "alt": "private concerts"
+        }
+      ],
+      "rights": "Operator/listing photography; no image-licence statement in the capture — research reference only.",
+      "captures": [
+        "captures/discovery/tabernacle-livenation.html"
+      ],
+      "note": "Candidates + view kinds only (filename/alt-derived, NOT visually verified; no vision tooling in this lane). Allowlist + visual verification belong to the photo card, per the T14 ruling."
+    },
+    "wikimedia": "Not used — operator/listing candidates recorded; Wikimedia only where it depicts the room (none selected).",
+    "withheld": []
+  },
+  "food_drink_checks": {
+    "venue_catering": {
+      "status": "in_house_team",
+      "detail": "livenation capture: 'We offer exceptional full-service event planning services with an experienced in-house team and established partnerships with premier vendors.' + 'Let our culinary experts create an unparalleled dining experience with custom catering menus and bar packages.' Confirm the vendor list.",
+      "capture": "captures/discovery/tabernacle-livenation.html",
+      "quotes": [
+        "Let our culinary experts create an unparalleled dining experience with custom catering menus and bar packages."
+      ]
+    },
+    "delivery_allowed": {
+      "status": "unknown",
+      "detail": "Not stated in any capture.",
+      "question": "May outside catering/delivery be brought in?",
+      "captures": []
+    },
+    "alcohol_allowed": {
+      "status": "unknown",
+      "detail": "Unknown — event-licence question; never a desk assignment. Route: venue events office + City of Atlanta event permits for the captured address (152 Luckie St NW, Atlanta, GA 30303); the tax office at the address is not stated in any capture — verify, never a desk assignment. 'Craft Beer Bars & Mixology' amenity + 'custom catering menus and bar packages' + the floorplans PDF names a 'CRAFT BEER ROOM' — venue bars are never a yes for event service.",
+      "captures": [
+        "captures/discovery/tabernacle-livenation.html",
+        "captures/venues/tabernacle-presented-by-ithink-financial/tabernacle-floorplans.pdf"
+      ],
+      "question": "Event-licence terms for a community event?"
+    }
+  },
+  "transit": {
+    "status": "unknown",
+    "detail": "No station named in any capture. livenation capture: 'Located 2 blocks from the Georgia World Congress Center and 12 major hotel brands' + 'Tabernacle Presented by iTHINK Financial's event team can provide parking and valet options for your meeting or private event when applicable. We recommend contacting us directly for ...'",
+    "question": "Confirm the nearest MARTA station for 152 Luckie St NW.",
+    "captures": [
+      "captures/discovery/tabernacle-livenation.html"
+    ]
+  },
+  "source_url": "https://specialevents.livenation.com/venues/tabernacle",
+  "source_title": "Rent The Tabernacle in Atlanta | Live Nation Special Events",
+  "source_title_note": "Recorded from the live capture (2026-12-08).",
+  "accessed_on": "2026-12-09",
+  "candidate_source": {
+    "name": "Tabernacle Presented by iTHINK Financial",
+    "source_url": "https://specialevents.livenation.com/venues/tabernacle",
+    "additional_sources": [
+      "https://www.tabernacleatl.com/private-events (429 Vercel checkpoint live; Wayback 2026-10-19 resolved at deep-dive)",
+      "https://www.venuescanner.com/us/venues/atlanta/book/tabernacle",
+      "https://www.uniquevenues.com/venue/tabernacle/ (403 Cloudflare — kept as evidence)",
+      "https://cdn.brandfolder.io/IW4GVCQ6/at/w6s5pn4kpqqkpt7vjrjpj3w4/Tabernacle_One-Sheet.pdf (fetched at deep-dive, HTTP 200)",
+      "https://cdn.brandfolder.io/IW4GVCQ6/at/hqntsns5g3fhr3thtnwv93/Tabernacle_Floorplans.pdf (fetched at deep-dive, HTTP 200)"
+    ],
+    "accessed_on": "2026-12-08",
+    "capture": "captures/discovery/tabernacle-livenation.html",
+    "capacity_public": "livenation capacity table (header 'location reception banquet theater') + venuescanner '7 spaces for up to 2200 guests' + own-site Wayback capacities JSON + one-sheet table; column-mapping conflicts recorded.",
+    "fit_reason": "Historic 40,000 sq ft music venue in the Centennial Olympic Park District, 2 blocks from GWCC, with published spaces spanning 15-2,200 — the Room (reception 120) and Artist Lounge (120) bracket the 50-person target. Venuescanner prices are all 'POA' — no published rate."
+  },
+  "sources": [
+    {
+      "url": "https://specialevents.livenation.com/venues/tabernacle",
+      "title": "Rent The Tabernacle in Atlanta | Live Nation Special Events",
+      "http_code": 200,
+      "accessed_on": "2026-12-08",
+      "capture": "captures/discovery/tabernacle-livenation.html",
+      "role": "candidate source: capacity table (Tabernacle Building/The Room/Artist Lounge/SM VIP/Boardroom/Cotton Club/balconies), '25 to 2,200 guests', '40,000 square-foot historic venue', '2 blocks from the Georgia World Congress Center', TV-screen lines, in-house culinary team, parking/valet, $500 credit, contact routes"
+    },
+    {
+      "url": "http://web.archive.org/web/20261019184055/https://www.tabernacleatl.com/private-events",
+      "title": "Tabernacle private events (Wayback 2026-10-19)",
+      "http_code": 200,
+      "accessed_on": "2026-12-09",
+      "capture": "captures/venues/tabernacle-presented-by-ithink-financial/tabernacle-private-events-wayback.html",
+      "role": "deep-dive RESOLUTION of the 429 Vercel wall: own-site capacities JSON (Concert Hall 1500/350; First Balcony 475; Second Balcony 525; Cotton Club 400/120; Boardroom theater 15; SM VIP 28; The Room reception 120) + 'Six ornate red doors ... former church ... '96 Atlanta Olympic Games' + phone/email/address + 'Event Spaces Tabernacle Main Floor Tabernacle Mezz Tabernacle Floor 2'"
+    },
+    {
+      "url": "https://cdn.brandfolder.io/IW4GVCQ6/at/w6s5pn4kpqqkpt7vjrjpj3w4/Tabernacle_One-Sheet.pdf",
+      "title": "Tabernacle One-Sheet (PDF)",
+      "http_code": 200,
+      "accessed_on": "2026-12-09",
+      "capture": "captures/venues/tabernacle-presented-by-ithink-financial/tabernacle-one-sheet.pdf",
+      "role": "deep-dive capture: clean capacity table (header LOCATION RECEPTION BANQUET THEATER: Tabernacle Building 2,200/350/1,700; The Room 120; Artist Lounge 120; SM VIP 28; Boardroom 15; Cotton Club 400/120/300; balconies 475/525; Concert Hall 1,500/350) + address/contact + 'customizable digital marquee'"
+    },
+    {
+      "url": "https://cdn.brandfolder.io/IW4GVCQ6/at/hqntsns5g3fhr3thtnwv93/Tabernacle_Floorplans.pdf",
+      "title": "Tabernacle Floorplans (PDF)",
+      "http_code": 200,
+      "accessed_on": "2026-12-09",
+      "capture": "captures/venues/tabernacle-presented-by-ithink-financial/tabernacle-floorplans.pdf",
+      "role": "deep-dive capture: space names (Cotton Club, Main Hall, Craft Beer Room, Artist Lounge, First Balcony (200s), The Room, Small VIP, Second Balcony (300s & 400s)) + address/contact"
+    },
+    {
+      "url": "https://www.venuescanner.com/us/venues/atlanta/book/tabernacle",
+      "title": "Tabernacle — Venue Hire in Atlanta | VenueScanner",
+      "http_code": 200,
+      "accessed_on": "2026-12-08",
+      "capture": "captures/discovery/tabernacle-venuescanner.html",
+      "role": "additional source: '7 spaces for up to 2200 guests' + per-space '$ POA up to N standing' list"
+    },
+    {
+      "url": "https://www.tabernacleatl.com/private-events",
+      "title": "Tabernacle private events (429 live)",
+      "http_code": 429,
+      "accessed_on": "2026-12-08",
+      "capture": "captures/discovery/tabernacle-private-events.html",
+      "role": "soft-failure evidence (429 Vercel checkpoint, kept per precedent) — RESOLVED via Wayback at deep-dive"
+    },
+    {
+      "url": "https://www.uniquevenues.com/venue/tabernacle/",
+      "title": "Unique Venues Tabernacle (403)",
+      "http_code": 403,
+      "accessed_on": "2026-12-08",
+      "capture": "captures/discovery/tabernacle-uniquevenues.html",
+      "role": "soft-failure evidence (403 Cloudflare, kept per precedent)"
+    },
+    {
+      "url": "https://nominatim.openstreetmap.org/search?format=jsonv2&limit=3&addressdetails=1&q=152+Luckie+St+NW%2C+Atlanta%2C+GA+30303",
+      "title": "Nominatim geocode response (JSON)",
+      "http_code": 200,
+      "accessed_on": "2026-12-09",
+      "capture": "captures/geo/tabernacle-presented-by-ithink-financial-nominatim.json",
+      "role": "coordinate derivation: venue-level pin at the verified address"
+    }
+  ],
+  "needs_human_verify": true,
+  "verification_questions": [
+    "Cost: all venuescanner spaces are 'POA' — confirm 2027 per-space hire rates.",
+    "Capacity: column-mapping conflicts (Boardroom theater 15 livenation/own-site vs banquet 15 one-sheet; Tabernacle Building banquet '-' livenation vs 350 one-sheet; Cotton Club theater '-' vs 300) — confirm the current table; the '25 to 2,200 guests' band vs the per-room rows.",
+    "Transit: nearest MARTA station not named — confirm (2 blocks from GWCC; parking/valet via the event team).",
+    "Alcohol: event-licence terms (route stated; Craft Beer Room per the floorplans PDF). Wi-Fi: no statement — confirm. Recording: permission not stated. Screen: TV screens named (SM VIP/Artist Lounge) — confirm presentation AV.",
+    "Contact: two email spellings (SpecialEvents@livenation.com livenation vs tabernacleevents@livenation.com one-sheet/own site) — confirm the current RFP address."
+  ],
+  "verification_question_kinds": [
+    "cost",
+    "capacity_confirm",
+    "source_conflict",
+    "transit",
+    "alcohol_licence_confirm",
+    "wifi",
+    "recording",
+    "screen",
+    "contact"
+  ],
+  "access_issues": [
+    "tabernacleatl.com/private-events 429 Vercel checkpoint (2026-12-08) — RESOLVED via Wayback 2026-10-19 at deep-dive; uniquevenues.com 403 Cloudflare (kept as evidence, no Wayback snapshot found)."
+  ],
+  "notes": [
+    "Deep-dive wins: the venue's own capacities JSON (Wayback) + One-Sheet + Floorplans PDFs are captured — The Room reception 120 (exact-fit candidate) is corroborated across three sources; the 429 wall is RESOLVED.",
+    "The 'Craft Beer Room' space appears in the floorplans PDF (new vs the AL2 row) — recorded.",
+    "No git commands run; memory_bank.md untouched (manager-owned); no cards created; other cities' trees untouched."
+  ]
+}

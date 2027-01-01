@@ -1,0 +1,282 @@
+{
+  "record": "run-a-venue-deep-dive/1",
+  "city": "brisbane",
+  "task": "t_ab6c36dd",
+  "generated_at": "2026-12-08",
+  "generated_by": "jnr-research",
+  "slug_rule_note": "slug = venue name lowercased, non-alphanumerics to hyphens (Munich precedent, t_f54d3d31; Chicago T04 / Dubai T14 / Auckland T24 same rule; BRB2 discovery slugs followed where a discovery slug exists).",
+  "schema_note": "Follows the Munich precedent structure (research/munich/2027/venues/), the Chicago T04 set (research/chicago/2027/venues/), the Dubai T14 set (research/dubai/2027/venues/) and the Auckland T24 set (research/auckland/2027/venues/) — 62 keys, key-set identical. Deep-dive research record; the authoritative store-schema gate is the later deep-dive->store bridge.",
+  "event_context": {
+    "event": "Decentralized AI Day",
+    "attendance_target": "50 attendees (BRB2 card global contract)",
+    "time_window": "preferred 09:00-21:00; acceptable 09:00-17:00 if the venue is strong (BRB2 card)",
+    "soft_budget_usd": 5000,
+    "planning_year": 2027,
+    "date_rule": "never recommend a date (BRB2 card)",
+    "source": "BRB2 card body (scope + hard rules) and memory_bank.md per-city pipeline rules"
+  },
+  "slug": "w-space",
+  "name": "W Space (Exclusive Hire, Rochedale South)",
+  "city_slug": "brisbane",
+  "category": "warehouse-venue",
+  "venue_status": "open",
+  "venue_status_note": "Open. VenueNow dedicated room page + the VenueNow industrial listing + the VenueNow FMH listing (Recommended Venues block) (all HTTP 200, captured 2026-12-08). Round-2 merge (F1): the 'Exclusive Hire' lead (round-1 index 26) is the SAME venue — its listing JSON '\"WorkspaceLink\":\"/au/brisbane/venue/w-space-in-rochedale1-7903/-in-rochedale-22453\"' equals this row's source_url and the dedicated page titles it 'Exclusive Hire at W Space' with venue '\"Name\":\"W Space\"'.",
+  "address": "24 Prebble Street, Rochedale QLD 4123, Australia (CONFLICT: the industrial listing labels the suburb 'Rochedale South')",
+  "address_note": "wspace-dedicated capture: '24 Prebble St, Rochedale QLD 4123, Australia' + venue JSON '\"Name\":\"W Space\",\"Address\":\"24 Prebble St, Rochedale QLD 4123, Australia\",\"Capacity\":50,\"CapacityMax\":75'. venuenow-industrial-brisbane capture JSON-LD: '\"name\":\"Exclusive Hire at W Space\"' '\"addressCountry\":\"Rochedale South\"'. CONFLICT recorded unresolved: 'Rochedale South' (industrial listing) vs 'Rochedale QLD 4123, Australia' (dedicated page + FMH listing).",
+  "address_verified_from": [
+    "captures/discovery/wspace-dedicated.html ('24 Prebble St, Rochedale QLD 4123, Australia' + venue JSON '\"Name\":\"W Space\"'); the 'Rochedale South' vs 'Rochedale QLD 4123' conflict is recorded in address_note"
+  ],
+  "capacity_comfortable": 50,
+  "capacity_basis": "Exact-target room: three captures corroborate the same pair — venuenow-industrial-brisbane + Osprey-Jabiru-Brolga (FMH listing, Recommended Venues block) JSON '\"CapacityMaxSeated\":50,\"CapacityMaxStanding\":75' with the VenueNow card cells '50' and '75' (Seated/Standing format) — 50 seated / 75 standing; wspace-dedicated venue JSON '\"Capacity\":50,\"CapacityMax\":75' + meta description '75 person Exclusive Hire (Entire Venue) at 24 Prebble St, Rochedale QLD 4123, Australia'. The 50-person seated figure is the exact target.",
+  "capacity_note": "wspace-dedicated capture: venue JSON '\"Name\":\"W Space\",\"Address\":\"24 Prebble St, Rochedale QLD 4123, Australia\",\"Capacity\":50,\"CapacityMax\":75' + 'W Space is a modern industrial warehouse venue featuring an open-plan layout, high ceilings, and a clean minimalist aesthetic. The versatile blank canvas design allows flexible setups for private parties, corporate events, workshops, and micro-weddings.' venuenow-industrial-brisbane capture: 'Exclusive Hire at W Space' 'Warehouse' 'Rochedale South' 'Request Quote' '50' '75' + JSON-LD '\"priceRange\":\"$\"'. Osprey-Jabiru-Brolga capture (FMH listing, Recommended Venues block): '\"CapacityMaxSeated\":50,\"CapacityMaxStanding\":75' '\"WorkspaceLink\":\"/au/brisbane/venue/w-space-in-rochedale1-7903/-in-rochedale-22453\"'.",
+  "capacity_public_stated": [
+    {
+      "space": "W Space (entire venue)",
+      "capacity": "'\"CapacityMaxSeated\":50,\"CapacityMaxStanding\":75' (50 seated / 75 standing) — the 50-person seated figure is the exact target",
+      "capture": "captures/discovery/venuenow-industrial-brisbane.html",
+      "locator": "'\"CapacityMaxSeated\":50,\"CapacityMaxStanding\":75'"
+    },
+    {
+      "space": "W Space (dedicated venue JSON)",
+      "capacity": "'\"Capacity\":50,\"CapacityMax\":75' + '\"VenueName\":\"W Space\"' + meta '75 person Exclusive Hire (Entire Venue) at 24 Prebble St, Rochedale QLD 4123, Australia'",
+      "capture": "captures/discovery/wspace-dedicated.html",
+      "locator": "'\"Capacity\":50,\"CapacityMax\":75'"
+    },
+    {
+      "space": "W Space (FMH listing card)",
+      "capacity": "'50' '75' (Seated/Standing)",
+      "capture": "captures/discovery/Osprey-Jabiru-Brolga.html",
+      "locator": "'\"CapacityMaxSeated\":50,\"CapacityMaxStanding\":75'"
+    }
+  ],
+  "screen_status": "unknown — no room-level screen specification on the captured pages.",
+  "wifi_status": "unknown — no Wi-Fi statement on the captured pages.",
+  "catering_policy": "unknown — not stated in the capture. Question: is catering available?",
+  "recording_suitability": "unknown — no recording/streaming statement on the captured pages.",
+  "technical_facts": {
+    "screen": {
+      "status": "unknown",
+      "evidence": "No room-level screen specification captured.",
+      "captures": []
+    },
+    "wifi": {
+      "status": "unknown",
+      "evidence": "No Wi-Fi statement captured.",
+      "captures": []
+    },
+    "recording": {
+      "status": "unknown",
+      "evidence": "No recording statement captured.",
+      "captures": []
+    },
+    "catering": {
+      "status": "unknown",
+      "evidence": "Not stated in the capture.",
+      "captures": []
+    }
+  },
+  "estimated_cost_usd": null,
+  "cost_basis": "unknown — the from-$300-MIN-SPEND tag's attribution is ambiguous (round-2 F5: the footer renders inside the card whose rating line reads '3.9 (1459)' — Parklands Social's venue rating per the same capture's JSON-LD — and immediately precedes the 'Exclusive Hire at W Space' card, which carries '\"StartingPrice\":0' '\"DisplayPrice\":false' (no price footer); the tag is most consistent with the Parklands Social card, not W Space). The capture's average-cost note: 'on average, Brisbane industrial venues cost between 75 and 100 dollars per person.' What is missing: confirmed hire rates (question at deep-dive).",
+  "cost_local_amount": null,
+  "cost_local_currency": null,
+  "hourly_rate_usd": null,
+  "estimated_hours": null,
+  "rate_estimate_note": null,
+  "hourly_rate_local": null,
+  "rate_currency": null,
+  "cost_rate_unit": "unknown",
+  "cost_evidence": {
+    "value": null,
+    "status": "No confirmed W Space rate; the '$300 MIN SPEND' footer is attributed to the Parklands Social card (round-2 F5), and the W Space card renders 'Request Quote' with '\"StartingPrice\":0' '\"DisplayPrice\":false'. Average context: 'on average, Brisbane industrial venues cost between 75 and 100 dollars per person.'",
+    "capture": "captures/discovery/venuenow-industrial-brisbane.html",
+    "quotes": [
+      "on average, Brisbane industrial venues cost between 75 and 100 dollars per person."
+    ]
+  },
+  "booking_url": "https://venuenow.com/au/brisbane/venue/w-space-in-rochedale1-7903/-in-rochedale-22453",
+  "booking_path": {
+    "official": {
+      "route": "VenueNow 'Request Quote' route (industrial listing card); the merged 'Exclusive Hire' card carries the 'Enquire Now' enquiry button (Osprey-Jabiru-Brolga capture).",
+      "capture": "captures/discovery/venuenow-industrial-brisbane.html",
+      "quotes": [
+        "Request Quote"
+      ]
+    },
+    "agency": {
+      "route": "VenueNow listing (venuenow.com).",
+      "captures": [
+        "captures/discovery/venuenow-industrial-brisbane.html",
+        "captures/discovery/Osprey-Jabiru-Brolga.html"
+      ]
+    }
+  },
+  "opening_hours": "unknown — no opening/access hours published on the captured pages.",
+  "closing_time": null,
+  "max_booking_hours": null,
+  "event_window_status": "unknown",
+  "event_window_evidence": null,
+  "event_window": {
+    "supports_09_17_day": "unknown — no access hours or booking windows published on the captured pages.",
+    "note": "Question for the venue: what are the access hours on a booked event day (09:00-21:00 preferred, 09:00-17:00 acceptable)?",
+    "capture": "captures/discovery/wspace-dedicated.html"
+  },
+  "latitude": -27.5621412,
+  "longitude": 153.11333,
+  "geo": {
+    "method": "Nominatim (OSM) geocode attempted AFTER address verification; street (Prebble Street segment; 24 Prebble St verified, no house-number OSM feature). Best hit 'Prebble Street, Rochedale, Brisbane, Queensland, 4123'. CONFLICT recorded: 'Rochedale South' (industrial listing JSON-LD) vs 'Rochedale QLD 4123, Australia' (dedicated page + FMH listing). OSM returns only the Prebble Street segment (no house-number feature for 24); precision tier = street. Aliases: 'Exclusive Hire' (VenueNow card name) / 'Exclusive Hire at W Space' (dedicated page title + H1); trading name 'W Space'.",
+    "address_verified_from": "captures/discovery/wspace-dedicated.html ('24 Prebble St, Rochedale QLD 4123, Australia' + venue JSON '\"Name\":\"W Space\"')",
+    "nominatim_result": "best hit: 'Prebble Street, Rochedale, Brisbane, Queensland, 4123'",
+    "capture": "captures/geo/w-space-nominatim.json",
+    "source_capture": "captures/discovery/wspace-dedicated.html",
+    "failed_lookups": [],
+    "lat": -27.5621412,
+    "lon": 153.11333
+  },
+  "photos": {
+    "operator_gallery": {
+      "source": "Primary capture image set (BRB3 deep-dive scan of the operator/venue page: captures/discovery/wspace-dedicated.html).",
+      "count": 4,
+      "files": [
+        {
+          "file": "image",
+          "url": "/_next/image?url=https%3A%2F%2Fd326yn2yk9qb38.cloudfront.net%2Fvenue%2F22453%2Ff8db03b6-2f65-4a6d-b44a-147c355d4d2b_1200x629.jpg&w=3840&q=75",
+          "alt": "",
+          "http_status": "000",
+          "verified_on": "2026-12-08",
+          "capture": "captures/discovery/wspace-dedicated.html",
+          "view_kind": "unclassified"
+        },
+        {
+          "file": "image",
+          "url": "/_next/image?url=https%3A%2F%2Fd326yn2yk9qb38.cloudfront.net%2Fvenue%2F22453%2F8d688115-da1d-4f17-8d2b-ec1c30493bab_630x330.jpg&w=1920&q=75",
+          "alt": "",
+          "http_status": "000",
+          "verified_on": "2026-12-08",
+          "capture": "captures/discovery/wspace-dedicated.html",
+          "view_kind": "unclassified"
+        },
+        {
+          "file": "image",
+          "url": "/_next/image?url=https%3A%2F%2Fd326yn2yk9qb38.cloudfront.net%2Fvenue%2F22453%2F5d63b5d4-5788-4371-b3e2-7b480e9e7b30_630x330.jpg&w=1920&q=75",
+          "alt": "",
+          "http_status": "000",
+          "verified_on": "2026-12-08",
+          "capture": "captures/discovery/wspace-dedicated.html",
+          "view_kind": "unclassified"
+        },
+        {
+          "file": "image",
+          "url": "/_next/image?url=https%3A%2F%2Fd326yn2yk9qb38.cloudfront.net%2Fvenue%2F22453%2F24a4bc07-83ea-49bf-a86f-d90c382dfbb6_630x330.jpg&w=1920&q=75",
+          "alt": "",
+          "http_status": "000",
+          "verified_on": "2026-12-08",
+          "capture": "captures/discovery/wspace-dedicated.html",
+          "view_kind": "unclassified"
+        }
+      ],
+      "rights": "Operator's own page; no image-licence statement in the capture — rights recorded as operator-owned, reuse terms unknown.",
+      "captures": [
+        "captures/discovery/wspace-dedicated.html"
+      ],
+      "note": "view kinds are filename/alt-derived, NOT visually verified (no vision tooling in this lane). Allowlist + visual verification belong to the photo card (#217), per the T14 ruling."
+    },
+    "wikimedia": "Not used — the operator's own page depicts the venue (rule: Wikimedia only where it depicts the room).",
+    "withheld": []
+  },
+  "food_drink_checks": {
+    "venue_catering": {
+      "status": "unknown",
+      "detail": "Not stated in the capture.",
+      "capture": "captures/discovery/wspace-dedicated.html",
+      "question": "Is catering available, and is external catering allowed?"
+    },
+    "delivery_allowed": {
+      "status": "unknown",
+      "detail": "Not stated in any capture.",
+      "question": "May outside catering be brought in?",
+      "captures": []
+    },
+    "alcohol_allowed": {
+      "status": "unknown_event_licence_question",
+      "detail": "No captured page states whether alcohol may be served at private events. The venue's own bar is never a yes.",
+      "capture": "captures/discovery/wspace-dedicated.html",
+      "question": "May alcohol be served at a privately-organised community event (which drinks, who may serve, what Queensland liquor licence applies to 24 Prebble Street, Rochedale)?"
+    }
+  },
+  "transit": {
+    "status": "unknown — no station named in the captures",
+    "detail": "No station named in the captures.",
+    "question": "Which station/bus serves 24 Prebble Street, Rochedale QLD 4123 (the industrial listing labels the suburb 'Rochedale South' — conflict recorded), and what is the last-service time on the event day?",
+    "captures": []
+  },
+  "source_url": "https://venuenow.com/au/brisbane/venue/w-space-in-rochedale1-7903/-in-rochedale-22453",
+  "source_title": "Exclusive Hire at W Space | Venue Hire at VenueNow",
+  "source_title_note": null,
+  "accessed_on": "2026-12-08",
+  "candidate_source": {
+    "name": "W Space (Exclusive Hire, Rochedale South)",
+    "source_url": "https://venuenow.com/au/brisbane/venue/w-space-in-rochedale1-7903/-in-rochedale-22453",
+    "accessed_on": "2026-12-08",
+    "capture": "captures/discovery/wspace-dedicated.html",
+    "capacity_public": "CapacityMaxSeated 50 / CapacityMaxStanding 75 (three captures corroborate); the 50-person seated figure is the exact target.",
+    "fit_reason": "Rochedale warehouse venue — 'W Space is a modern industrial warehouse venue featuring an open-plan layout, high ceilings, and a clean minimalist aesthetic. The versatile blank canvas design allows flexible setups for private parties, corporate events, workshops, and micro-weddings.' CapacityMaxSeated 50 / CapacityMaxStanding 75 per the industrial listing — the seated figure is the exact target."
+  },
+  "sources": [
+    {
+      "url": "https://venuenow.com/au/brisbane/venue/w-space-in-rochedale1-7903/-in-rochedale-22453",
+      "title": "Exclusive Hire at W Space | VenueNow",
+      "http_code": "200",
+      "accessed_on": "2026-12-08",
+      "capture": "captures/discovery/wspace-dedicated.html",
+      "role": "primary dedicated page: 'W Space is a modern industrial warehouse venue ...', '24 Prebble St, Rochedale QLD 4123, Australia', venue JSON '\"Capacity\":50,\"CapacityMax\":75', meta '75 person Exclusive Hire (Entire Venue)'"
+    },
+    {
+      "url": "https://venuenow.com/au/brisbane/venues/industrial-venues-brisbane",
+      "title": "Industrial venues Brisbane | VenueNow",
+      "http_code": "200",
+      "accessed_on": "2026-12-08",
+      "capture": "captures/discovery/venuenow-industrial-brisbane.html",
+      "role": "industrial listing: 'Exclusive Hire at W Space' 'Warehouse' 'Rochedale South' 'Request Quote' '50' '75' + JSON-LD '\"priceRange\":\"$\"' + 'on average, Brisbane industrial venues cost between 75 and 100 dollars per person.'"
+    },
+    {
+      "url": "https://venuenow.com/au/brisbane/venue/fortitude-music-hall-5583",
+      "title": "Fortitude Music Hall | VenueNow (Recommended Venues block)",
+      "http_code": "200",
+      "accessed_on": "2026-12-08",
+      "capture": "captures/discovery/Osprey-Jabiru-Brolga.html",
+      "role": "agent listing (same-venue evidence, round-2 merge F1): '\"CapacityMaxSeated\":50,\"CapacityMaxStanding\":75' '\"WorkspaceLink\":\"/au/brisbane/venue/w-space-in-rochedale1-7903/-in-rochedale-22453\"'"
+    }
+  ],
+  "needs_human_verify": true,
+  "verification_questions": [
+    "Cost: request a written proposal for a 50-person 09:00-17:00 day in 2027; confirm the hire rates (the '$300 MIN SPEND' footer is attributed to the Parklands Social card, not W Space — round-2 F5) against the USD 5,000 soft budget.",
+    "Capacity: confirm the entire-venue hire (CapacityMaxSeated 50 / CapacityMaxStanding 75) for a 50-person seated event.",
+    "Availability: what are the access hours on a booked event day (09:00-21:00 preferred, 09:00-17:00 acceptable)?",
+    "Catering: is catering available, and is external catering allowed?",
+    "Alcohol: may alcohol be served at a privately-organised community event (which drinks, who may serve, what licence applies)?",
+    "Recording: is recording/streaming of a community event permitted?",
+    "Screen/AV + Wi-Fi: confirm room-level AV and Wi-Fi provision.",
+    "Transit: which station/bus serves 24 Prebble Street, Rochedale, and what is the last-service time?",
+    "Address: reconcile 'Rochedale South' (industrial listing) vs 'Rochedale QLD 4123' (dedicated page + FMH listing)."
+  ],
+  "verification_question_kinds": [
+    "cost_unknown",
+    "availability",
+    "catering_policy",
+    "alcohol_licence",
+    "recording",
+    "screen_av",
+    "location",
+    "address_conflict"
+  ],
+  "access_issues": [
+    "No opening-hours, Wi-Fi, recording or catering specification published.",
+    "No confirmed W Space rate — the '$300 MIN SPEND' footer is attributed to the Parklands Social card (round-2 F5); the W Space card renders 'Request Quote'.",
+    "Address conflict recorded: 'Rochedale South' vs 'Rochedale QLD 4123'.",
+    "OSM returns only the Prebble Street segment — the pin is street-level."
+  ],
+  "notes": [
+    "Round-2 merge (F1): the 'Exclusive Hire' lead (round-1 index 26) is the SAME venue as W Space — aliases noted ('Exclusive Hire' / 'Exclusive Hire at W Space'; trading name 'W Space'). T23 dedupe criterion: same venue under different names/URLs = one lead.",
+    "A modern industrial warehouse venue with 'an open-plan layout, high ceilings, and a clean minimalist aesthetic' — 'The versatile blank canvas design allows flexible setups for private parties, corporate events, workshops, and micro-weddings.'"
+  ]
+}

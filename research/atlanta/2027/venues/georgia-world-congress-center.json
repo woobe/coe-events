@@ -1,0 +1,327 @@
+{
+  "record": "run-a-venue-deep-dive/1",
+  "city": "atlanta",
+  "task": "t_12516f07",
+  "generated_at": "2026-12-09",
+  "generated_by": "jnr-research",
+  "slug_rule_note": "slug = venue name lowercased, non-alphanumerics to hyphens (Munich precedent, t_f54d3d31; Chicago T04 convention). The Atlanta tree uses the plain city slug 'atlanta' (per research/atlanta/2027/candidates.json). Parenthetical qualifiers and em-dashes inside candidate names are hyphenated into the slug per the same rule.",
+  "schema_note": "Follows the Munich precedent structure with the Chicago T04 / Dubai T14 / Auckland T24 / Mexico T33 additions: (1) every photo file carries a 'view_kind' derived from filename/alt context — image content NOT visually verified (no vision tooling in this lane; allowlist decisions belong to the photo card, per the T14 ruling); (2) closed-venue rows are RETAINED and labelled with venue_status 'closed' per the card's closed-venue rule — never dropped; (3) fused AV+Wi-Fi verification questions are split into separate screen and wifi kinds per ruling #200. All prices are USD — no FX conversion applies (cities.json: Atlanta currency USD); rate evidence dated 2026-12-09. Discovery captures cited from research/atlanta/2027/captures/discovery/ (AL2 read-only input); deep-dive captures from research/atlanta/2027/captures/venues/ and captures/geo/.",
+  "event_context": "Decentralized AI Day profile (from AL2 candidates.json event_context): 50 attendees; preferred 09:00-21:00, acceptable 09:00-17:00 if the venue is strong; soft budget USD 5,000; planning year 2027; never recommend a date. No scoring in this lane.",
+  "slug": "georgia-world-congress-center",
+  "name": "Georgia World Congress Center",
+  "city_slug": "atlanta",
+  "category": "convention-center",
+  "venue_status": "open",
+  "venue_status_note": "Operating landmark convention campus: gwcc.com plan-an-event capture 2026-12-08; the GWCCA Planning Guide PDF was fetched at deep-dive (2026-12-09, HTTP 200, 53 pages); gwcca.org/our-venues + discoveratlanta.com 403 Cloudflare walls were RESOLVED via Wayback snapshots at deep-dive.",
+  "address": "285 Andrew Young International Boulevard NorthWest, Atlanta, GA, USA, 30313-1591",
+  "address_note": "cvent capture: 'Georgia World Congress Center 285 Andrew Young International Boulevard NorthWest, Atlanta, GA, USA, 30313-1591' + FAQ 'It is located at 285 Andrew Young International Boulevard Northwest in Atlanta, Georgia, United States of America.'; gwcc capture: '285 Andrew Young International Blvd NW Atlanta, GA 30313' and 'J. Pargen Robertson, Jr., Legal Counsel, 285 Andrew Young International Blvd., NW, Atlanta, GA 30313-1591.'",
+  "address_verified_from": [
+    "captures/discovery/gwcc-plan-event.html ('285 Andrew Young International Blvd NW Atlanta, GA 30313')",
+    "captures/discovery/gwcc-cvent.html (FAQ address)"
+  ],
+  "capacity_comfortable": null,
+  "capacity_basis": "Venue-wide figures only — cvent 'Meeting rooms 98 Standing capacity 7,000 Largest room 1,366,000 sq.'; 'Meeting rooms Total meeting space 350,000 sq.'; planning guide '98 meeting rooms, 3 auditoriums, 2 grand ballrooms'; the cvent room table ('View all rooms (124)') renders exhibit halls ('Exhibit Hall B3 121,500 sq. ft. 365.7 x 334.7 sq. ft. 30 ft. 13254 7980 13254 -'), not small meeting rooms. No per-small-room capacity in any capture — a 50-person day would use smaller meeting rooms/breakouts; question at deep-dive.",
+  "capacity_note": "'Georgia World Congress Center features 3.9 million square feet with 1.4 million square feet of prime exhibit space, 12 exhibit halls, over 100 meeting rooms and 2 grand ballrooms.' (cvent) vs gwcc capture 'approximately 3.9 million square feet of total space, including more than 1.5 million square feet of flexible exhibit halls' — 1.4 vs 1.5 million conflict recorded. Exhibit-hall count conflicts: gwcca Wayback '13 exhibit halls, 98 meeting rooms, two grand ballrooms, three fixed-seat auditoriums' vs discoveratlanta-gwcc Wayback '12 exhibit halls, 98 meeting rooms, two ballrooms, three fixed-seat auditoriums' vs cvent '12 exhibit halls' — 12 vs 13 recorded, not resolved. Meeting-room count: 'Meeting rooms 98' (cvent stats + planning guide + gwcca Wayback) vs 'View all rooms (124)' (cvent room table) — conflict recorded, not resolved. Ballroom/auditorium names (planning guide): 'Thomas Murphy Ballroom, the Georgia Ballroom, and the Sidney Marcus Auditorium' (catwalk access). 'It is a convention center on a 200-acre campus designed for conventions, trade shows, sporting events, and special events of all sizes.' (cvent FAQ) + 'the world's largest LEED-certified convention center and the fourth-largest convention venue' (gwcc capture) + 'IAVM 2017 Venue Excellence Award' + 'Built - Renovated 2017' (cvent).",
+  "capacity_public_stated": [
+    {
+      "space": "Venue-wide",
+      "capacity": "Meeting rooms 98; Standing capacity 7,000; Largest room 1,366,000 sq.; Total meeting space 350,000 sq.",
+      "capture": "captures/discovery/gwcc-cvent.html",
+      "locator": "'Meeting rooms 98 Standing capacity 7,000 Largest room 1,366,000 sq.' + 'Meeting rooms Total meeting space 350,000 sq.'"
+    },
+    {
+      "space": "Campus (planning guide)",
+      "capacity": "98 meeting rooms, 3 auditoriums, 2 grand ballrooms; 1.5 million+ sq ft exhibit space",
+      "capture": "captures/venues/georgia-world-congress-center/gwcc-planning-guide.pdf",
+      "locator": "'over 1.5 million square feet of exhibit space, 98 meeting rooms, 3 auditoriums, 2 grand ballrooms, various outdoor spaces and plazas'"
+    },
+    {
+      "space": "Exhibit Hall B3 (chart row)",
+      "capacity": "13254 / 7980 / 13254 per the cvent chart header",
+      "capture": "captures/discovery/gwcc-cvent.html",
+      "locator": "'Exhibit Hall B3 121,500 sq. ft. 365.7 x 334.7 sq. ft. 30 ft. 13254 7980 13254 -'"
+    }
+  ],
+  "screen_status": "partial",
+  "wifi_status": "unknown",
+  "catering_policy": "onsite_catering_indicated",
+  "recording_suitability": "unknown",
+  "technical_facts": {
+    "screen": {
+      "status": "partial",
+      "evidence": "cvent facilities list 'AV capabilities Onsite AV staff' + planning guide contact 'ON SITE AUDIO VISUAL 404-223-4350' — venue-level AV indicated; no room-level screen statement in any capture.",
+      "captures": [
+        "captures/discovery/gwcc-cvent.html",
+        "captures/venues/georgia-world-congress-center/gwcc-planning-guide.pdf"
+      ]
+    },
+    "wifi": {
+      "status": "unknown",
+      "evidence": "cvent FAQ 'Does Venue Georgia World Congress Center have free Wi-Fi? No Information Available' — explicit unknown.",
+      "captures": [
+        "captures/discovery/gwcc-cvent.html"
+      ]
+    },
+    "recording": {
+      "status": "unknown",
+      "evidence": "No captured page states recording or streaming permission.",
+      "captures": [
+        "captures/discovery/gwcc-cvent.html"
+      ]
+    },
+    "catering": {
+      "status": "onsite_catering_indicated",
+      "evidence": "cvent facilities 'Onsite catering Onsite gift shop Onsite restaurant Onsite security' + 'A Southern inspired coffee café in the heart of Atlanta's Georgia World Congress Center.' (Southern Roots Cafe) + planning guide 'Food Services / Bar Service / Catering Contracts' sections (pages 36-37; content not text-extracted at deep-dive) + 'GWCCA FOOD SERVICES 404-223-4500'. Confirm the catering-contract model (exclusive provider vs open).",
+      "captures": [
+        "captures/discovery/gwcc-cvent.html",
+        "captures/venues/georgia-world-congress-center/gwcc-planning-guide.pdf"
+      ]
+    }
+  },
+  "estimated_cost_usd": null,
+  "cost_basis": "No rental rate in the captures; the cvent capture's only published figure is 'Paid parking ( $15.00 / day )'. Planning guide: insurance 'not less than $1,000,000 per person, $3,000,000 per occurrence' (COI requirement, not a hire rate). Question at deep-dive: meeting-room hire rates.",
+  "cost_local_amount": null,
+  "cost_local_currency": "USD",
+  "hourly_rate_usd": null,
+  "estimated_hours": null,
+  "rate_estimate_note": "'Paid parking ( $15.00 / day )' (cvent) — the only published figure; no hire rates.",
+  "hourly_rate_local": null,
+  "rate_currency": "USD",
+  "cost_rate_unit": "unknown",
+  "cost_evidence": {
+    "value": null,
+    "status": "No published hire rate.",
+    "capture": "captures/discovery/gwcc-cvent.html",
+    "quotes": [
+      "Paid parking ( $15.00 / day )"
+    ]
+  },
+  "booking_url": "https://www.gwcc.com/plan-an-event/",
+  "booking_path": {
+    "official": {
+      "route": "gwcc capture '(404) 223-4000' + 'Submit a Request for proposal'; planning guide contacts 'GWCCA SALES 404-223-4200' + 'GWCCA EVENT SERVICES 404-223-4300'.",
+      "capture": "captures/discovery/gwcc-plan-event.html",
+      "quotes": [
+        "Submit a Request for proposal"
+      ],
+      "phone": "404-223-4000",
+      "email": null
+    },
+    "agency": {
+      "route": "Cvent venue page ('Request quote' route).",
+      "captures": [
+        "captures/discovery/gwcc-cvent.html"
+      ]
+    }
+  },
+  "opening_hours": "unknown — no published event-access interval. Planning guide TOC names 'COP Hours of Operation 46' (Centennial Olympic Park hours section).",
+  "closing_time": null,
+  "max_booking_hours": null,
+  "event_window_status": "unknown",
+  "event_window_evidence": null,
+  "event_window": {
+    "supports_09_17_day": "unknown — no published interval",
+    "supports_preferred_09_21": "unknown — no published interval",
+    "note": "No event-access interval in the captures.",
+    "capture": "captures/discovery/gwcc-plan-event.html"
+  },
+  "latitude": 33.7607678,
+  "longitude": -84.4012549,
+  "geo": {
+    "method": "Nominatim geocode of the verified address (285 Andrew Young International Blvd NW, Atlanta, GA 30313) — the exact-address query returned no result (recorded in failed_lookups); the venue-name query 'Georgia World Congress Center, Atlanta, GA' resolved at retry to the venue-level OSM feature 'Georgia World Congress Center, 285, Luckie Street' at 33.7607678, -84.4012549. OSM's street label (285 Luckie Street) differs from the official address (285 Andrew Young International Blvd NW) — recorded, not resolved. Venue-level pin.",
+    "address_verified_from": "captures/discovery/gwcc-plan-event.html ('285 Andrew Young International Blvd NW Atlanta, GA 30313') + gwcc-cvent.html FAQ",
+    "nominatim_result": "Successful query (retry variant 'Georgia World Congress Center, Atlanta, GA'): top hit 'Georgia World Congress Center, 285, Luckie Street Northwest, Atlanta' at 33.7607678, -84.4012549 (venue-level pin; OSM street label differs from the official address — recorded).",
+    "capture": "captures/geo/georgia-world-congress-center-nominatim.json",
+    "source_capture": "captures/discovery/gwcc-plan-event.html",
+    "failed_lookups": [
+      "285 Andrew Young International Blvd NW, Atlanta, GA 30313 -> no result",
+      "285 Andrew Young International Boulevard Northwest, Atlanta, GA 30313 -> no result"
+    ]
+  },
+  "photos": {
+    "operator_gallery": {
+      "source": "Georgia World Congress Center own-site/listing photo candidates (primary discovery capture img tags; HEAD-checked 2026-12-09).",
+      "count": 4,
+      "files": [
+        {
+          "file": "GWCC-Building-B-web-p-1600.jpg",
+          "url": "https://www.gwcc.com/wp-content/uploads/2026/03/GWCC-Building-B-web-p-1600.jpg",
+          "http_status": 200,
+          "verified_on": "2026-12-09",
+          "capture": "captures/discovery/gwcc-plan-event.html",
+          "view_kind": "venue photo (filename-derived; not visually verified)",
+          "alt": "GWCC Building B Web P 1600"
+        },
+        {
+          "file": "floorplan-w.png",
+          "url": "https://www.gwcc.com/wp-content/uploads/2026/06/floorplan-w.png",
+          "http_status": 200,
+          "verified_on": "2026-12-09",
+          "capture": "captures/discovery/gwcc-plan-event.html",
+          "view_kind": "venue photo (filename-derived; not visually verified)",
+          "alt": "floorplans icon"
+        },
+        {
+          "file": "virtual-tour-w.png",
+          "url": "https://www.gwcc.com/wp-content/uploads/2026/06/virtual-tour-w.png",
+          "http_status": 200,
+          "verified_on": "2026-12-09",
+          "capture": "captures/discovery/gwcc-plan-event.html",
+          "view_kind": "venue photo (filename-derived; not visually verified)",
+          "alt": "virtual tour icon"
+        },
+        {
+          "file": "cursor-w.png",
+          "url": "https://www.gwcc.com/wp-content/uploads/2026/06/cursor-w.png",
+          "http_status": 200,
+          "verified_on": "2026-12-09",
+          "capture": "captures/discovery/gwcc-plan-event.html",
+          "view_kind": "venue photo (filename-derived; not visually verified)",
+          "alt": "cursor icon"
+        }
+      ],
+      "rights": "Operator/listing photography; no image-licence statement in the capture — research reference only.",
+      "captures": [
+        "captures/discovery/gwcc-plan-event.html"
+      ],
+      "note": "Candidates + view kinds only (filename/alt-derived, NOT visually verified; no vision tooling in this lane). Allowlist + visual verification belong to the photo card, per the T14 ruling."
+    },
+    "wikimedia": "Not used — operator/listing candidates recorded; Wikimedia only where it depicts the room (none selected).",
+    "withheld": []
+  },
+  "food_drink_checks": {
+    "venue_catering": {
+      "status": "onsite_catering_indicated",
+      "detail": "cvent facilities 'Onsite catering Onsite gift shop Onsite restaurant' + Southern Roots Cafe ('A Southern inspired coffee café in the heart of Atlanta's Georgia World Congress Center.') + planning guide Food Services/Bar Service/Catering Contracts sections — confirm the contract model.",
+      "capture": "captures/discovery/gwcc-cvent.html",
+      "quotes": [
+        "Onsite catering Onsite gift shop Onsite restaurant"
+      ]
+    },
+    "delivery_allowed": {
+      "status": "unknown",
+      "detail": "Not stated in any capture.",
+      "question": "May outside catering/delivery be brought in?",
+      "captures": []
+    },
+    "alcohol_allowed": {
+      "status": "unknown",
+      "detail": "Unknown — event-licence question; never a desk assignment. Route: venue events office + City of Atlanta event permits for the captured address (285 Andrew Young International Blvd NW, Atlanta, GA 30313); the tax office at the address is not stated in any capture — verify, never a desk assignment. Campus restaurants/bars are never a yes; the planning guide has a 'Coca-Cola Pouring Rights and Competitor Product' section (pouring-rights regime — confirm event terms).",
+      "captures": [
+        "captures/venues/georgia-world-congress-center/gwcc-planning-guide.pdf"
+      ],
+      "question": "Event-licence + pouring-rights terms?"
+    }
+  },
+  "transit": {
+    "status": "unknown",
+    "detail": "No station named in any capture. Planning guide: International Plaza 'is used as an access point from Marta to MBS (Mercedes Benz Stadium)' (system named, no station); cvent 'Getting Here Distance from airport 10.4 mi' + 'Paid parking ( $15.00 / day )'; gwcca.org/parking-directions 403 Cloudflare (kept as evidence). AL2: 'Unknown from captures — neither the gwcc.com nor the cvent capture names a station.'",
+    "question": "Confirm the nearest MARTA station for 285 Andrew Young International Blvd NW (GWCC/CNN Center?).",
+    "captures": [
+      "captures/discovery/gwcc-cvent.html",
+      "captures/venues/georgia-world-congress-center/gwcc-planning-guide.pdf"
+    ]
+  },
+  "source_url": "https://www.gwcc.com/plan-an-event/",
+  "source_title": "Plan an Event – Georgia World Congress Center",
+  "source_title_note": "Recorded from the live capture (2026-12-08).",
+  "accessed_on": "2026-12-09",
+  "candidate_source": {
+    "name": "Georgia World Congress Center",
+    "source_url": "https://www.gwcc.com/plan-an-event/",
+    "additional_sources": [
+      "https://www.cvent.com/venues/atlanta/convention-center/georgia-world-congress-center/venue-5bf71d20-a07d-4381-985e-d35dc5879a95",
+      "https://www.gwcca.org/our-venues/ (403 Cloudflare live; Wayback resolved at deep-dive)",
+      "https://discoveratlanta.com/meetings/facilities-and-venues/georgia-world-congress-center/ (403 Cloudflare live; Wayback resolved at deep-dive)",
+      "https://www.gwcc.com/wp-content/uploads/2026/10/GWCCA-Planning-Guide-10-26.pdf (fetched at deep-dive, HTTP 200)"
+    ],
+    "accessed_on": "2026-12-08",
+    "capture": "captures/discovery/gwcc-plan-event.html",
+    "capacity_public": "cvent: '3.9 million square feet with 1.4 million square feet of prime exhibit space, 12 exhibit halls, over 100 meeting rooms and 2 grand ballrooms'; 'Meeting rooms 98 Standing capacity 7,000'; 'View all rooms (124)'; venue-wide only — no per-small-room figure.",
+    "fit_reason": "Landmark downtown convention campus on a 200-acre site with over 100 meeting rooms; venue-wide published figures — a 50-person day would use smaller meeting rooms/breakouts (question at deep-dive)."
+  },
+  "sources": [
+    {
+      "url": "https://www.gwcc.com/plan-an-event/",
+      "title": "Plan an Event – Georgia World Congress Center",
+      "http_code": 200,
+      "accessed_on": "2026-12-08",
+      "capture": "captures/discovery/gwcc-plan-event.html",
+      "role": "candidate source: '3.9 million square feet ... 1.5 million square feet of flexible exhibit halls', address, '(404) 223-4000', legal-counsel address line"
+    },
+    {
+      "url": "https://www.cvent.com/venues/atlanta/convention-center/georgia-world-congress-center/venue-5bf71d20-a07d-4381-985e-d35dc5879a95",
+      "title": "Georgia World Congress Center | Cvent",
+      "http_code": 200,
+      "accessed_on": "2026-12-08",
+      "capture": "captures/discovery/gwcc-cvent.html",
+      "role": "additional source: room chart ('View all rooms (124)', Exhibit Hall B3 row), 'Meeting rooms 98 Standing capacity 7,000', '350,000 sq.', '12 exhibit halls, over 100 meeting rooms', 200-acre campus FAQ, 'Paid parking ( $15.00 / day )', 'Distance from airport 10.4 mi', Southern Roots Cafe, Wi-Fi FAQ 'No Information Available'"
+    },
+    {
+      "url": "https://www.gwcc.com/wp-content/uploads/2026/10/GWCCA-Planning-Guide-10-26.pdf",
+      "title": "GWCCA Planning Guide (PDF, 53 pages)",
+      "http_code": 200,
+      "accessed_on": "2026-12-09",
+      "capture": "captures/venues/georgia-world-congress-center/gwcc-planning-guide.pdf",
+      "role": "deep-dive capture: '98 meeting rooms, 3 auditoriums, 2 grand ballrooms' + ballroom/auditorium names (Thomas Murphy Ballroom, Georgia Ballroom, Sidney Marcus Auditorium), contact numbers (SALES 404-223-4200, EVENT SERVICES 404-223-4300, FOOD SERVICES 404-223-4500, ON SITE AUDIO VISUAL 404-223-4350), insurance $1M/$3M, International Plaza 'access point from Marta to MBS', Food Services/Bar Service/Catering Contracts sections"
+    },
+    {
+      "url": "http://web.archive.org/web/20260730082150/https://www.gwcca.org/our-venues/",
+      "title": "GWCCA Our Venues (Wayback)",
+      "http_code": 200,
+      "accessed_on": "2026-12-09",
+      "capture": "captures/venues/georgia-world-congress-center/gwcc-our-venues-wayback.html",
+      "role": "deep-dive RESOLUTION of the 403 Cloudflare wall: '13 exhibit halls, 98 meeting rooms, two grand ballrooms, three fixed-seat auditoriums' + Centennial Olympic Park 'privately operated greenspace open year-round' + Signia by Hilton Atlanta"
+    },
+    {
+      "url": "http://web.archive.org/web/20250528134821/https://discoveratlanta.com/meetings/facilities-and-venues/georgia-world-congress-center/",
+      "title": "Discover Atlanta GWCC (Wayback)",
+      "http_code": 200,
+      "accessed_on": "2026-12-09",
+      "capture": "captures/venues/georgia-world-congress-center/discoveratlanta-gwcc-wayback.html",
+      "role": "deep-dive RESOLUTION of the 403 wall: '12 exhibit halls, 98 meeting rooms, two ballrooms, three fixed-seat auditoriums' (12-vs-13 exhibit-hall conflict with the gwcca Wayback recorded) + 'Two new parking facilities increasing capacity to 7,500+ connected spaces'"
+    },
+    {
+      "url": "https://www.gwcca.org/parking-directions/",
+      "title": "GWCCA parking directions (403)",
+      "http_code": 403,
+      "accessed_on": "2026-12-09",
+      "capture": "captures/venues/georgia-world-congress-center/gwcc-parking-directions.html",
+      "role": "soft-failure evidence (403 Cloudflare, kept per precedent); no station named"
+    },
+    {
+      "url": "https://nominatim.openstreetmap.org/search?format=jsonv2&limit=3&addressdetails=1&q=Georgia+World+Congress+Center%2C+Atlanta%2C+GA",
+      "title": "Nominatim geocode response (JSON)",
+      "http_code": 200,
+      "accessed_on": "2026-12-09",
+      "capture": "captures/geo/georgia-world-congress-center-nominatim.json",
+      "role": "coordinate derivation: venue-level pin (retry variant; exact-address query recorded as failed)"
+    }
+  ],
+  "needs_human_verify": true,
+  "verification_questions": [
+    "Cost: no hire rates published — confirm 2027 meeting-room rates for a 50-person day.",
+    "Capacity: no per-small-room figure in any capture ('View all rooms (124)' renders exhibit halls) — confirm which meeting rooms/breakouts suit 50 attendees; 98-vs-124 room-count conflict recorded.",
+    "Source conflicts: exhibit halls 12 (cvent + discoveratlanta Wayback) vs 13 (gwcca Wayback); '1.4 million' (cvent) vs 'more than 1.5 million' (gwcc) sq ft exhibit space — recorded, not resolved.",
+    "Transit: no station named — confirm the nearest MARTA station.",
+    "Alcohol: event-licence + Coca-Cola pouring-rights terms (route stated). Catering: confirm the contract model (planning-guide sections not text-extracted). Wi-Fi: cvent FAQ 'No Information Available'. Recording: permission not stated."
+  ],
+  "verification_question_kinds": [
+    "cost",
+    "capacity_confirm",
+    "source_conflict",
+    "transit",
+    "alcohol_licence_confirm",
+    "catering_model",
+    "wifi",
+    "recording"
+  ],
+  "access_issues": [
+    "gwcca.org/our-venues 403 Cloudflare (2026-12-08) — RESOLVED via Wayback at deep-dive; discoveratlanta.com GWCC 403 — RESOLVED via Wayback; gwcca.org/parking-directions 403 Cloudflare (2026-12-09) — kept as evidence, no Wayback snapshot found."
+  ],
+  "notes": [
+    "Deep-dive wins: the GWCCA Planning Guide (53 pages) is captured — contact numbers, insurance terms, ballroom/auditorium names, Marta access-point mention; the two 403 Cloudflare walls (gwcca.org + discoveratlanta.com) are RESOLVED via Wayback.",
+    "The AL2 round-1 CCHR fix does not apply to this row (it concerns lead[4]); the gwcc-cvent local-attractions listing is cited by the CCHR row instead.",
+    "No git commands run; memory_bank.md untouched (manager-owned); no cards created; other cities' trees untouched."
+  ]
+}

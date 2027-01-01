@@ -1,0 +1,284 @@
+{
+  "record": "run-a-venue-deep-dive/1",
+  "city": "atlanta",
+  "task": "t_12516f07",
+  "generated_at": "2026-12-09",
+  "generated_by": "jnr-research",
+  "slug_rule_note": "slug = venue name lowercased, non-alphanumerics to hyphens (Munich precedent, t_f54d3d31; Chicago T04 convention). The Atlanta tree uses the plain city slug 'atlanta' (per research/atlanta/2027/candidates.json). Parenthetical qualifiers and em-dashes inside candidate names are hyphenated into the slug per the same rule.",
+  "schema_note": "Follows the Munich precedent structure with the Chicago T04 / Dubai T14 / Auckland T24 / Mexico T33 additions: (1) every photo file carries a 'view_kind' derived from filename/alt context — image content NOT visually verified (no vision tooling in this lane; allowlist decisions belong to the photo card, per the T14 ruling); (2) closed-venue rows are RETAINED and labelled with venue_status 'closed' per the card's closed-venue rule — never dropped; (3) fused AV+Wi-Fi verification questions are split into separate screen and wifi kinds per ruling #200. All prices are USD — no FX conversion applies (cities.json: Atlanta currency USD); rate evidence dated 2026-12-09. Discovery captures cited from research/atlanta/2027/captures/discovery/ (AL2 read-only input); deep-dive captures from research/atlanta/2027/captures/venues/ and captures/geo/.",
+  "event_context": "Decentralized AI Day profile (from AL2 candidates.json event_context): 50 attendees; preferred 09:00-21:00, acceptable 09:00-17:00 if the venue is strong; soft budget USD 5,000; planning year 2027; never recommend a date. No scoring in this lane.",
+  "slug": "the-westin-atlanta-perimeter-north",
+  "name": "The Westin Atlanta Perimeter North",
+  "city_slug": "atlanta",
+  "category": "hotel-conference-venue",
+  "venue_status": "open",
+  "venue_status_note": "Operating North-Perimeter hotel: marriott.com events capture 2026-12-08 (AL2, HTTP 200) renders the full capacity chart + FAQs.",
+  "address": "7 Concourse Parkway NE, Atlanta, Georgia, USA, 30328",
+  "address_note": "marriott capture address block: '7 Concourse Parkway NE, Atlanta, Georgia, USA, 30328' + JSON-LD streetAddress '7 Concourse Parkway NE', addressLocality 'Atlanta', addressRegion 'Georgia', postalCode '30328'.",
+  "address_verified_from": [
+    "captures/discovery/westin-perimeter-events.html ('7 Concourse Parkway NE, Atlanta, Georgia, USA, 30328' + JSON-LD)"
+  ],
+  "capacity_comfortable": 50,
+  "capacity_basis": "Concourse North chart row '35x20x12 700 50 30 20 15 50 40' (header 'Meeting Room Dimensions (LxWxH) Area (sq.ft) Theater Schoolroom Conference U-Shape Reception Banquet') — Theater 50 + Reception 50 exact match; the smallest published room covering 50 (700 sq ft). Other exact-50 cells: Concourse Ballroom '35x50x12 1750 140 110 50 45 160 120' (Conference 50); Mercer '31x38x14.5 1178 110 80 50 40 120 90' (Conference 50); Savor Private Dining Room '30x23.3x12 699 50 - 16 14 - 40' (Theater 50); Berlin/Copeland '72.2x36.5x16 1757.3 150 90 50 45 160 120' (Conference 50); Bernstein Ballroom '65x44x12 2860 250 150 - 50 275 200' (U-Shape 50). Below target: Queen Boardroom '11x24x14.5 264 - - 10 - - -' (Conference 10); King Boardroom '14x28x12 392 - - 12 - - -' (Conference 12).",
+  "capacity_note": "'10 Event Rooms 25332 SQ FT Total Event Space 900 Capacity Largest Space 10 Breakout Rooms' + 'Our Atlanta, GA, banquet hall, the Grand Ballroom, welcomes events of up to 550 guests' + FAQ 'The largest capacity event room is the Grand Ballroom. It has a capacity of 900.' + 'The largest of our Atlanta, GA, banquet halls seats up to 500 people in a theater-style setup' + Grand Ballroom chart '117x72x16 8064 850 540 - - 900 550' + JSON-LD 'Grand Ballroom\",\"maximumAttendeeCapacity\":\"900\",\"floorSize\":{\"@type\":\"QuantitativeValue\",\"value\":\"8064\"' + 'Bernstein Ballroom ... maximumAttendeeCapacity\":\"275\",\"floorSize ... value\":\"2860\"' + 'Host your rehearsal dinner in our elegant ballroom in Sandy Springs, GA' + 'celebrate your special day at our wedding venue in North Atlanta' + 'Your colleagues will love our convenient location near Hartsfield-Jackson Atlanta Airport' + 'Room Set-up Examples ... A six foot round table seats 10 people comfortably.' + 'Outdoor Private Events Are Welcomed' + 'Savor Patio overlooking our private lake' + 'Infuse your event with fresh air when you book our outdoor event space in Atlanta, GA'.",
+  "capacity_public_stated": [
+    {
+      "space": "Concourse North",
+      "capacity": "Theater 50 + Reception 50 (exact match); 700 sq ft",
+      "capture": "captures/discovery/westin-perimeter-events.html",
+      "locator": "'Concourse North 35x20x12 700 50 30 20 15 50 40'"
+    },
+    {
+      "space": "Concourse Ballroom",
+      "capacity": "Conference 50; 1,750 sq ft",
+      "capture": "captures/discovery/westin-perimeter-events.html",
+      "locator": "'Concourse Ballroom 35x50x12 1750 140 110 50 45 160 120'"
+    },
+    {
+      "space": "Mercer Room",
+      "capacity": "Conference 50; 1,178 sq ft",
+      "capture": "captures/discovery/westin-perimeter-events.html",
+      "locator": "'Mercer 31x38x14.5 1178 110 80 50 40 120 90'"
+    },
+    {
+      "space": "Savor Private Dining Room",
+      "capacity": "Theater 50; 699 sq ft",
+      "capture": "captures/discovery/westin-perimeter-events.html",
+      "locator": "'Savor Private Dining Room 30x23.3x12 699 50 - 16 14 - 40'"
+    },
+    {
+      "space": "Grand Ballroom",
+      "capacity": "max 900 (JSON-LD); 'welcomes events of up to 550 guests' (prose); theater-style 500 (prose); 8,064 sq ft",
+      "capture": "captures/discovery/westin-perimeter-events.html",
+      "locator": "'Grand Ballroom 117x72x16 8064 850 540 - - 900 550' + FAQ 'It has a capacity of 900.'"
+    },
+    {
+      "space": "Venue-wide",
+      "capacity": "'10 Event Rooms 25332 SQ FT Total Event Space 900 Capacity Largest Space 10 Breakout Rooms'",
+      "capture": "captures/discovery/westin-perimeter-events.html",
+      "locator": "'10 Event Rooms 25332 SQ FT Total Event Space 900 Capacity Largest Space 10 Breakout Rooms'"
+    }
+  ],
+  "screen_status": "confirmed",
+  "wifi_status": "unknown",
+  "catering_policy": "in_house_catering",
+  "recording_suitability": "unknown",
+  "technical_facts": {
+    "screen": {
+      "status": "confirmed",
+      "evidence": "'Host impactful presentations in our meeting rooms with AV equipment in North Atlanta' + 'Equipment and Services Audio-Visual Equipment TV'. (Split from the fused AV/Wi-Fi question per ruling #200.)",
+      "captures": [
+        "captures/discovery/westin-perimeter-events.html"
+      ]
+    },
+    "wifi": {
+      "status": "unknown",
+      "evidence": "No Wi-Fi statement in the capture — the FAQ 'Does The Westin Atlanta Perimeter North provide w...' is 'provide wedding services?', not Wi-Fi. Question at deep-dive.",
+      "captures": [
+        "captures/discovery/westin-perimeter-events.html"
+      ]
+    },
+    "recording": {
+      "status": "unknown",
+      "evidence": "No captured page states recording or streaming permission.",
+      "captures": [
+        "captures/discovery/westin-perimeter-events.html"
+      ]
+    },
+    "catering": {
+      "status": "in_house_catering",
+      "evidence": "'Experienced culinary team catering Indian and kosher dinners' + 'Download catering menus' route absent; the culinary-team prose is the catering statement.",
+      "captures": [
+        "captures/discovery/westin-perimeter-events.html"
+      ]
+    }
+  },
+  "estimated_cost_usd": null,
+  "cost_basis": "No rental rate in the capture. Question at deep-dive: per-room rates for the exact-50 rooms (Concourse North Theater 50 / Reception 50).",
+  "cost_local_amount": null,
+  "cost_local_currency": "USD",
+  "hourly_rate_usd": null,
+  "estimated_hours": null,
+  "rate_estimate_note": "No published rate — the capture carries no rate figures.",
+  "hourly_rate_local": null,
+  "rate_currency": "USD",
+  "cost_rate_unit": "unknown",
+  "cost_evidence": {
+    "value": null,
+    "status": "No published hire rate.",
+    "capture": "captures/discovery/westin-perimeter-events.html",
+    "quotes": []
+  },
+  "booking_url": "https://www.marriott.com/en-us/hotels/atlpn-the-westin-atlanta-perimeter-north/events/",
+  "booking_path": {
+    "official": {
+      "route": "'+1 770-395-3900' + 'Start Planning Your Meetings or Events Here ... Tell us about your event, then we'll contact you and plan it together Start Your Plan Here' + FAQ 'How do I book a meeting or event at The Westin Atlanta Perimeter North?' (truncated in the capture) + rfp link 'https://www.marriott.com/meetings-events/rfp/event-profile.mi?marshaCode=atlpn'.",
+      "capture": "captures/discovery/westin-perimeter-events.html",
+      "quotes": [
+        "Start Planning Your Meetings or Events Here"
+      ],
+      "phone": "+1 770-395-3900",
+      "email": null
+    },
+    "agency": {
+      "route": "None — Marriott books direct; the rfp/event-profile link is the venue's own request form.",
+      "captures": [
+        "captures/discovery/westin-perimeter-events.html"
+      ]
+    }
+  },
+  "opening_hours": "unknown — no published event-access interval in the capture.",
+  "closing_time": null,
+  "max_booking_hours": null,
+  "event_window_status": "unknown",
+  "event_window_evidence": null,
+  "event_window": {
+    "supports_09_17_day": "unknown — no published interval",
+    "supports_preferred_09_21": "unknown — no published interval",
+    "note": "No access hours in the capture.",
+    "capture": "captures/discovery/westin-perimeter-events.html"
+  },
+  "latitude": 33.9154236,
+  "longitude": -84.3545845,
+  "geo": {
+    "method": "Nominatim geocode of the verified address (7 Concourse Pkwy NE, Atlanta, GA 30328). Address verified from the marriott capture BEFORE geocoding. Top hit is the venue-level feature 'The Westin Atlanta Perimeter North, 7, Concourse Parkway Northeast' — venue-level pin.",
+    "address_verified_from": "captures/discovery/westin-perimeter-events.html (address block + JSON-LD)",
+    "nominatim_result": "Successful query: top hit 'The Westin Atlanta Perimeter North, 7, Concourse Parkway Northeast, Atlanta' at 33.9154236, -84.3545845 (venue-level pin).",
+    "capture": "captures/geo/the-westin-atlanta-perimeter-north-nominatim.json",
+    "source_capture": "captures/discovery/westin-perimeter-events.html",
+    "failed_lookups": []
+  },
+  "photos": {
+    "operator_gallery": {
+      "source": "The Westin Atlanta Perimeter North own-site/listing photo candidates (primary discovery capture img tags; HEAD-checked 2026-12-09).",
+      "count": 4,
+      "files": [
+        {
+          "file": "wi-atlpn-mercer-event-space-54395:Wide-Hor",
+          "url": "https://marriott.scene7.com/is/image/marriotts7prod/wi-atlpn-mercer-event-space-54395:Wide-Hor?wid=2880&amp;fit=constrain",
+          "http_status": 200,
+          "verified_on": "2026-12-09",
+          "capture": "captures/discovery/westin-perimeter-events.html",
+          "view_kind": "meeting/reception (alt-derived; not visually verified)",
+          "alt": "Mercer Event Space"
+        },
+        {
+          "file": "wi-atlpn-ballroom--07248:Classic-Hor",
+          "url": "https://marriott.scene7.com/is/image/marriotts7prod/wi-atlpn-ballroom--07248:Classic-Hor?wid=430&fit=constrain",
+          "http_status": 200,
+          "verified_on": "2026-12-09",
+          "capture": "captures/discovery/westin-perimeter-events.html",
+          "view_kind": "meeting/reception (alt-derived; not visually verified)",
+          "alt": "Ballroom "
+        },
+        {
+          "file": "wi-atlpn-bernstein-ballroom-07301:Classic-Hor",
+          "url": "https://marriott.scene7.com/is/image/marriotts7prod/wi-atlpn-bernstein-ballroom-07301:Classic-Hor?wid=430&fit=constrain",
+          "http_status": 200,
+          "verified_on": "2026-12-09",
+          "capture": "captures/discovery/westin-perimeter-events.html",
+          "view_kind": "meeting/reception (alt-derived; not visually verified)",
+          "alt": "Bernstein Ballroom"
+        },
+        {
+          "file": "wi-atlpn-bernstein-classroom-93123:Classic-Hor",
+          "url": "https://marriott.scene7.com/is/image/marriotts7prod/wi-atlpn-bernstein-classroom-93123:Classic-Hor?wid=430&fit=constrain",
+          "http_status": 200,
+          "verified_on": "2026-12-09",
+          "capture": "captures/discovery/westin-perimeter-events.html",
+          "view_kind": "meeting/reception (alt-derived; not visually verified)",
+          "alt": "Concourse Ballroom - Classroom"
+        }
+      ],
+      "rights": "Operator/listing photography; no image-licence statement in the capture — research reference only.",
+      "captures": [
+        "captures/discovery/westin-perimeter-events.html"
+      ],
+      "note": "Candidates + view kinds only (filename/alt-derived, NOT visually verified; no vision tooling in this lane). Allowlist + visual verification belong to the photo card, per the T14 ruling."
+    },
+    "wikimedia": "Not used — operator/listing candidates recorded; Wikimedia only where it depicts the room (none selected).",
+    "withheld": []
+  },
+  "food_drink_checks": {
+    "venue_catering": {
+      "status": "in_house_catering",
+      "detail": "'Experienced culinary team catering Indian and kosher dinners' — in-house culinary team. Confirm scope and pricing.",
+      "capture": "captures/discovery/westin-perimeter-events.html",
+      "quotes": [
+        "Experienced culinary team catering Indian and kosher dinners"
+      ]
+    },
+    "delivery_allowed": {
+      "status": "unknown",
+      "detail": "Not stated in any capture.",
+      "question": "May outside catering/delivery be brought in?",
+      "captures": []
+    },
+    "alcohol_allowed": {
+      "status": "unknown",
+      "detail": "Unknown — event-licence question; never a desk assignment. Route: venue events office + City of Atlanta event permits for the captured address (7 Concourse Pkwy NE, Atlanta, GA 30328); the tax office at the address is not stated in any capture — verify, never a desk assignment. Hotel bars are never a yes for event service.",
+      "captures": [],
+      "question": "Event-licence terms for a community event?"
+    }
+  },
+  "transit": {
+    "status": "unknown",
+    "detail": "No station named in the capture ('convenient location near Hartsfield-Jackson Atlanta Airport' — airport, not MARTA).",
+    "question": "Confirm the nearest MARTA station for 7 Concourse Pkwy NE.",
+    "captures": [
+      "captures/discovery/westin-perimeter-events.html"
+    ]
+  },
+  "source_url": "https://www.marriott.com/en-us/hotels/atlpn-the-westin-atlanta-perimeter-north/events/",
+  "source_title": "Events & Weddings | The Westin Atlanta Perimeter North",
+  "source_title_note": "Recorded from the live capture (2026-12-08).",
+  "accessed_on": "2026-12-09",
+  "candidate_source": {
+    "name": "The Westin Atlanta Perimeter North",
+    "source_url": "https://www.marriott.com/en-us/hotels/atlpn-the-westin-atlanta-perimeter-north/events/",
+    "additional_sources": [],
+    "accessed_on": "2026-12-08",
+    "capture": "captures/discovery/westin-perimeter-events.html",
+    "capacity_public": "marriott chart: Concourse North Theater 50 + Reception 50 (exact match) + Concourse Ballroom Conference 50 + Mercer Conference 50 + Savor Private Dining Theater 50 + Grand Ballroom 900 max / 550 prose / 500 theater-style prose + '10 Event Rooms 25332 SQ FT'.",
+    "fit_reason": "North-Perimeter hotel with 10 event rooms over 25,332 sq ft; the published chart includes exact-50 cells (Concourse North Theater 50 + Reception 50; Concourse Ballroom/Mercer Conference 50; Savor Private Dining Theater 50) — right-sized rooms for the 50-person target. No published hours interval."
+  },
+  "sources": [
+    {
+      "url": "https://www.marriott.com/en-us/hotels/atlpn-the-westin-atlanta-perimeter-north/events/",
+      "title": "Events & Weddings | The Westin Atlanta Perimeter North",
+      "http_code": 200,
+      "accessed_on": "2026-12-08",
+      "capture": "captures/discovery/westin-perimeter-events.html",
+      "role": "candidate source: capacity chart (Concourse North/South, Mercer, Savor Private Dining, Bernstein, Grand Ballroom rows), '10 Event Rooms 25332 SQ FT', Grand Ballroom 900 max FAQ + 550/500 prose, AV equipment prose + 'Equipment and Services Audio-Visual Equipment TV', wedding-services FAQ, 'Experienced culinary team catering Indian and kosher dinners', address + JSON-LD, +1 770-395-3900"
+    },
+    {
+      "url": "https://nominatim.openstreetmap.org/search?format=jsonv2&limit=3&addressdetails=1&q=7+Concourse+Pkwy+NE%2C+Atlanta%2C+GA+30328",
+      "title": "Nominatim geocode response (JSON)",
+      "http_code": 200,
+      "accessed_on": "2026-12-09",
+      "capture": "captures/geo/the-westin-atlanta-perimeter-north-nominatim.json",
+      "role": "coordinate derivation: venue-level pin at the verified address"
+    }
+  ],
+  "needs_human_verify": true,
+  "verification_questions": [
+    "Cost: no published rate — confirm 2027 per-room rates for the exact-50 rooms (Concourse North Theater 50 / Reception 50).",
+    "Capacity: the chart rows are published — confirm the Concourse North 50-cell for a 50-person conference day (theater 50 / reception 50).",
+    "Transit: nearest MARTA station not named — confirm for 7 Concourse Pkwy NE.",
+    "Wi-Fi: no statement (the 'provide w...' FAQ is wedding services) — confirm. Recording: permission not stated. Alcohol: route stated."
+  ],
+  "verification_question_kinds": [
+    "cost",
+    "capacity_confirm",
+    "transit",
+    "wifi",
+    "recording",
+    "alcohol_licence_confirm"
+  ],
+  "access_issues": [],
+  "notes": [
+    "Deep-dive win: the full chart is captured in the AL2 marriott capture — exact-50 cells resolved (Concourse North Theater 50 + Reception 50; Concourse Ballroom/Mercer Conference 50; Savor Private Dining Theater 50).",
+    "The FAQ 'Does The Westin Atlanta Perimeter North provide w...' is 'provide wedding services?', not Wi-Fi — recorded (no Wi-Fi statement in the capture).",
+    "No git commands run; memory_bank.md untouched (manager-owned); no cards created; other cities' trees untouched."
+  ]
+}

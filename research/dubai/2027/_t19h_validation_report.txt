@@ -1,0 +1,57 @@
+T19h validation report — Dubai photo-verdicts assembly (#215)
+Round 2 (reviewer round-1 changes-requested applied): assembly normalization
+url := url_effective in the MERGE OUTPUT only (wh6 idx=0, declared fidelity exception);
+full validation suite re-run; part files / venue records / store / HTML untouched.
+Inputs: photo-verdicts.part1.json, photo-verdicts.part2.json, photo-verdicts.part3.json, photo-verdicts.part4.json, photo-verdicts.part5.json, photo-verdicts.part6.json
+Input sha256 (read-only evidence):
+  photo-verdicts.part1.json: 042643bf640cf8869d2b08c5f97b337ba0383fedc5f74cb45011470dffdc2ac0
+  photo-verdicts.part2.json: dd1d23c35daf1b7ef37ca8c4f09c5663d1d43a7720de566b2acdf47206df81a6
+  photo-verdicts.part3.json: a2ca0e0b87c353dbf7ad035f8dd3f888ba78e97770c952eb983d139fc2c5c92f
+  photo-verdicts.part4.json: 7b86dcb7b89aaf612416e8686a18ae75c22d90165a9100c969dfb0963e7042df
+  photo-verdicts.part5.json: 601e30b42f0c5eb1dc20ede20a003110704841f36e8c2e44694cc5e33c50482a
+  photo-verdicts.part6.json: 7380486ac028e34b5dcc4a7c32e9509089f9d0ce84773e6b1faf57e123bafa05
+  venues/*.json: 24 records (skipped non-record json: [])
+
+Gate A part integrity: totals allow=128 withheld=55 (expected 128/55); verified_on={'2026-12-07'} verifier_profile={'jnr-design'}
+Venue records: 24 total; zero-candidate 7: ['delano-dubai', 'difc-venues-portal', 'dwtc-meeting-rooms', 'park-regis-business-bay', 'renaissance-business-bay', 'the-executive-centre-dubai', 'unbox-community-bay-square']
+Venues present in parts: 17
+Gate B: per-venue candidate counts == venue-record files lengths; idx coverage complete; (venue,idx) unique (183 records)
+Gate C url cross-check: 183/183 records match venue-record files[idx].url (protocol-relative + root-relative resolved; 0 mismatches)
+Gate D #211 set: 128 allowed records checked (verified, verified_status, http_status_at_verdict 2xx, rechecked_at, checked_on, rights==licence non-empty + not RIGHTS_REFUSED, http(s) url, observed identity evidence, view_kind, local_path, sha256 64-hex, source, url_effective, content_type, bytes)
+  INFO part4/wh6 idx=0: PART-RECORD url root/relative '/scenes/gala.jpg' (venue record's scan-time form); merge OUTPUT sets url := url_effective 'https://www.wh6.ae/scenes/gala.jpg' (reviewer ruling round 1)
+Gate E withheld: 55 records; reason classes: {'duplicate_within_batch': 21, 'http_404': 3, 'identity_unconfirmed': 2, 'not_a_venue_image': 19, 'other': 6, 'url_unreachable_at_verdict': 3, 'wrong_subject': 1}
+  NOTE: 'duplicate_within_batch' (21, all slate-goshi-city) is not in the task card's enumerated
+  reason-class list but is documented in part2's meta note (keep-first dedup of Wix re-listings)
+  and was also used by part1 (8 records, first occurrences kept/allowed); both batches reviewer-approved.
+Gate F re-hash: 128 ok / 0 bad (sha256 + byte size vs recorded values, files under research/dubai/2027/)
+Gate G: batch per_venue claims (parts 4/5/6) cross-checked against records: 72 field comparisons, mismatches reported above
+Assembly normalization (reviewer ruling round 1): 1 record(s) url := url_effective in the MERGE OUTPUT (part files untouched):
+  part4/wh6 idx=0: url '/scenes/gala.jpg' -> 'https://www.wh6.ae/scenes/gala.jpg'
+Gate D2: merged allowlist http(s)-url 128/128 (#211 primary url field; 0 gaps expected)
+
+VALIDATION: PASS — 0 errors, 0 warnings
+
+Per-venue breakdown (candidates / allowed / withheld):
+  address-downtown: 3 / 3 / 0
+  address-sky-view: 6 / 5 / 1
+  alserkal-avenue: 5 / 5 / 0
+  anantara-downtown-dubai: 1 / 0 / 1
+  conrad-dubai: 4 / 0 / 4
+  dubai-opera: 9 / 6 / 3
+  etihad-museum: 2 / 0 / 2
+  eventspace-warehouse: 20 / 20 / 0
+  jw-marriott-marquis-dubai: 3 / 2 / 1
+  palace-downtown: 7 / 7 / 0
+  slate-goshi-city: 69 / 44 / 25
+  sofitel-dubai-downtown: 3 / 0 / 3
+  soulful-industrial-warehouse: 10 / 8 / 2
+  the-fridge-warehouse: 14 / 14 / 0
+  the-junction-dubai: 2 / 1 / 1
+  warehouse-four: 17 / 12 / 5
+  wh6: 8 / 1 / 7
+Venues with candidates but zero allowed (4): ['anantara-downtown-dubai', 'conrad-dubai', 'etihad-museum', 'sofitel-dubai-downtown']
+Zero-candidate venue records (7): ['delano-dubai', 'difc-venues-portal', 'dwtc-meeting-rooms', 'park-regis-business-bay', 'renaissance-business-bay', 'the-executive-centre-dubai', 'unbox-community-bay-square']
+
+WROTE /home/joe/repo_dev/coe-events/research/dubai/2027/photo-verdicts.json
+  sha256=3a01d20473a6b790aa958fa7c1106c4333c9f417cae0426604391a7d08ef1d47
+  bytes=400536

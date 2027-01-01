@@ -1,0 +1,186 @@
+{
+  "record": "run-a-venue-deep-dive/1",
+  "city": "chicago",
+  "task": "t_923d4580",
+  "generated_at": "2026-12-06",
+  "generated_by": "jnr-research",
+  "slug_rule_note": "slug = venue name lowercased, non-alphanumerics to hyphens (Munich precedent, t_f54d3d31). The Munich batch used a country-suffixed city slug ('munich-de'); the Chicago tree uses the plain slug 'chicago' (per research/chicago/2027/candidates.json).",
+  "schema_note": "Follows the Munich precedent structure (research/munich/2027/venues/impact-hub-munich.json) with Chicago/T04 additions: (1) every photo file carries a 'view_kind' derived from filename/alt context — image content NOT visually verified (no vision tooling in this lane; allowlist decisions belong to T09/#217); (2) closed-venue rows are retained with venue_status 'closed'; (3) fused AV+Wi-Fi verification questions are split into separate screen and wifi kinds per ruling #200. All prices are USD — no FX conversion applies; rate evidence dated 2026-12-06.",
+  "event_context": "Decentralized AI Day profile (from T03 candidates.json): 50 attendees; preferred 09:00-21:00, acceptable 09:00-17:00; soft budget USD 5,000; planning year 2027; never recommend a date. No scoring in this lane.",
+  "slug": "association-forum",
+  "name": "Association Forum",
+  "city_slug": "chicago",
+  "category": "conference-venue",
+  "venue_status": "open",
+  "venue_status_note": "Operating hireable conference center: live Tagvenue listing (captured 2026-12-06) with 8 room cards, published hire fees and FAQs; the Association Forum's own contact page (associationforum.org/aboutaf/contact-us, captured) confirms the address, phone and general email. No closure signal on any captured page.",
+  "address": "10 S. Riverside Plaza, Ste. 800, Chicago, Illinois 60606",
+  "address_note": "Venue contact page: '10 S. Riverside Plaza, Ste. 800 Chicago Illinois 60606 United States Phone: (312) 924-7000'. District-label conflict recorded per T03 dispositions: the Tagvenue listing tags the venue 'West Loop' (60606); Nominatim places 10 South Riverside Plaza in 'West Loop Gate, Near West Side'. The address itself is not in conflict — only the district label.",
+  "address_verified_from": [
+    "captures/discovery/association-forum-contact.html ('10 S. Riverside Plaza, Ste. 800 Chicago Illinois 60606 United States Phone: (312) 924-7000')",
+    "captures/discovery/association-forum-tagvenue.html (postalCode '60606', streetAddress 'Chicago' — Tagvenue's address block is coarse)"
+  ],
+  "capacity_comfortable": 100,
+  "capacity_basis": "North/South Branch combined (maxCapacity 100; '60 seats / 100 standing') — the published space that comfortably covers 50 attendees",
+  "capacity_note": "Tagvenue room cards: North Branch maxCapacity 55 ('45 seats / 55 standing'); South Branch maxCapacity 30 ('20 seats / 30 standing'); North/South Branch combined maxCapacity 100 ('60 seats / 100 standing'); Turnkey/Training Space 30; Office Room 5; Creativity Room 4; Phone Room 1; Focus Room 1. For a 50-attendee event the combined space (60 seats / 100 standing) is the fit; North Branch (45 seats / 55 standing) is tight for 50 seated. Venue description: 'We have 8 different spaces, which you can use for your meetings. There differ in capacity, and facilities, so you can find something perfectly meeting your needs.' (raw capture contains the typo 'There differ' — quoted as printed).",
+  "capacity_public_stated": [
+    {"space": "North/South Branch combined", "capacity": "maxCapacity 100; 60 seats / 100 standing", "capture": "captures/discovery/association-forum-tagvenue.html", "locator": "room card '\"name\":\"North\\/South Branch combined\",\"maxCapacity\":100' + '60 seats' + '100 standing'"},
+    {"space": "North Branch", "capacity": "maxCapacity 55; 45 seats / 55 standing", "capture": "captures/discovery/association-forum-tagvenue.html", "locator": "room card '\"name\":\"North Branch\",\"maxCapacity\":55' + '45 seats' + '55 standing'"},
+    {"space": "South Branch", "capacity": "maxCapacity 30; 20 seats / 30 standing", "capture": "captures/discovery/association-forum-tagvenue.html", "locator": "room card '\"name\":\"South Branch\",\"maxCapacity\":30' + '20 seats' + '30 standing'"},
+    {"space": "Turnkey/Training Space", "capacity": "maxCapacity 30", "capture": "captures/discovery/association-forum-tagvenue.html", "locator": "room card '\"name\":\"Turnkey\\/Training Space\",\"maxCapacity\":30'"}
+  ],
+  "screen_status": "unknown",
+  "wifi_status": "unknown",
+  "catering_policy": "outside_caterers_allowed",
+  "recording_suitability": "unknown",
+  "technical_facts": {
+    "screen": {
+      "status": "unknown",
+      "evidence": "No captured page states screens/projectors per room. Verification question raised — split from the Wi-Fi question per ruling #200.",
+      "captures": ["captures/discovery/association-forum-tagvenue.html"]
+    },
+    "wifi": {
+      "status": "unknown",
+      "evidence": "No captured page states event Wi-Fi. Verification question raised — split from the screen question per ruling #200.",
+      "captures": ["captures/discovery/association-forum-tagvenue.html"]
+    },
+    "recording": {
+      "status": "unknown",
+      "evidence": "No captured page states recording or streaming permission.",
+      "captures": ["captures/discovery/association-forum-tagvenue.html"]
+    },
+    "catering": {
+      "status": "outside_caterers_allowed",
+      "evidence": "Tagvenue FAQ (JSON-LD): 'Bringing your own catering/food is allowed' and 'Refreshments for guests are offered'. Outside catering is explicitly allowed per the listing; the refreshments line is recorded as printed (provider not specified).",
+      "captures": ["captures/discovery/association-forum-tagvenue.html"]
+    }
+  },
+  "estimated_cost_usd": 220,
+  "cost_basis": "Tagvenue published hire fee (captures/discovery/association-forum-tagvenue.html, accessed 2026-12-06): North/South Branch combined space 'from $220 hire fee' (maxCapacity 100). This is a FROM fee, not a confirmed all-in day price — the listing says 'Available for hourly and daily rental' without a full-day figure, so the actual 09:00-17:00 cost is unconfirmed and a quote is required. Even at the from-fee it is far inside the USD 5,000 soft budget; no date recommended.",
+  "cost_local_amount": 220,
+  "cost_local_currency": "USD",
+  "hourly_rate_usd": null,
+  "estimated_hours": null,
+  "rate_estimate_note": "Published from-fees per room: North/South Branch combined 'from $220 hire fee'; North Branch 'from $175 hire fee'; South Branch 'from $100 hire fee'; Turnkey/Training Space 'from $80 hire fee'; Office Room 'from $60 hire fee'; Creativity Room 'from $66 hire fee'; Phone Room 'from $44 hire fee'; Focus Room 'from $44 hire fee'. No hourly or daily rate table published.",
+  "hourly_rate_local": null,
+  "rate_currency": "USD",
+  "cost_rate_unit": "hire_fee_from",
+  "cost_evidence": {
+    "value": "Tagvenue room-card price labels (exact strings): '\"priceLabel\":\"from $175 hire fee\"' (North Branch), '\"priceLabel\":\"from $100 hire fee\"' (South Branch), '\"priceLabel\":\"from $220 hire fee\"' (North/South Branch combined), '\"priceLabel\":\"from $80 hire fee\"' (Turnkey/Training Space), '\"priceLabel\":\"from $60 hire fee\"' (Office Room), '\"priceLabel\":\"from $66 hire fee\"' (Creativity Room), '\"priceLabel\":\"from $44 hire fee\"' (Phone Room), '\"priceLabel\":\"from $44 hire fee\"' (Focus Room).",
+    "capture": "captures/discovery/association-forum-tagvenue.html",
+    "quotes": ["from $220 hire fee", "Available for hourly and daily rental"]
+  },
+  "booking_url": "https://www.tagvenue.com/us/venues/chicago/24758/association-forum",
+  "booking_path": {
+    "official": {
+      "route": "Venue direct: (312) 924-7000, general email info@associationforum.org, 10 S. Riverside Plaza Suite 800 (contact page). Tagvenue also offers a partner-manager route — the listing names 'Phyllis Scott' as contact.",
+      "capture": "captures/discovery/association-forum-contact.html",
+      "quotes": ["(312) 924-7000", "info@associationforum.org", "10 S. Riverside Plaza, Suite 800"],
+      "agency_capture": "captures/discovery/association-forum-tagvenue.html ('Phyllis Scott' named on the listing)"
+    },
+    "agency": {"route": "Tagvenue partner-manager route (Phyllis Scott named on the listing); the venue itself rents direct.", "captures": ["captures/discovery/association-forum-tagvenue.html"]}
+  },
+  "opening_hours": "unknown — no opening/access hours published on captured pages ('Available for hourly and daily rental' is the only scheduling statement)",
+  "closing_time": null,
+  "max_booking_hours": null,
+  "event_window_status": "unknown",
+  "event_window_evidence": null,
+  "event_window": {
+    "supports_09_17_day": "unknown — no access hours or booking windows published on captured pages.",
+    "note": "Question for the venue: what are the access hours on a booked event day (preferred 09:00-21:00; acceptable 09:00-17:00)?",
+    "capture": "captures/discovery/association-forum-tagvenue.html"
+  },
+  "latitude": 41.881257943817,
+  "longitude": -87.639154013063,
+  "geo": {
+    "method": "Source-provided GeoCoordinates pin preferred (one of 4 discovery pages carrying a pin): the Tagvenue listing's JSON-LD carries '\"GeoCoordinates\":{\"latitude\":\"41.881257943817\",\"longitude\":\"-87.639154013063\"'. Address independently verified from the venue's own contact page BEFORE using the pin. Nominatim cross-check of the verified address (10 S Riverside Plaza) returned the office node '10 South Riverside Plaza, ... West Loop Gate, Near West Side' at 41.8810905, -87.6390910 — ~20 m from the source pin.",
+    "address_verified_from": "captures/discovery/association-forum-contact.html ('10 S. Riverside Plaza, Ste. 800 Chicago Illinois 60606')",
+    "nominatim_result": "Successful address query: office node '10 South Riverside Plaza, 10, South Riverside Plaza, West Loop Gate, Near West Side, Chicago' at 41.8810905, -87.6390910 (cross-check).",
+    "capture": "captures/discovery/association-forum-tagvenue.html (GeoCoordinates pin); captures/geo/association-forum-nominatim.json (cross-check)",
+    "source_capture": "captures/discovery/association-forum-tagvenue.html",
+    "failed_lookups": []
+  },
+  "photos": {
+    "operator_gallery": {
+      "source": "Tagvenue listing photos (9 unique room photos; 3 files are resize variants of the same room photo and were deduped). No alt text in the capture; filenames carry generic room-type tokens.",
+      "count": 9,
+      "files": [
+        {"file": "51099-main-conference-room-room.jpg", "url": "https://www.tagvenue.com/resize/8a/31/fit-900-600;51099-main-conference-room-room.jpg", "http_status": 200, "verified_on": "2026-12-06", "capture": "captures/discovery/association-forum-tagvenue.html", "view_kind": "main-conference-room (filename-derived; not visually verified)"},
+        {"file": "51172-meeting-room-room.jpg", "url": "https://www.tagvenue.com/resize/202605/07/3a/fit-900-600;114053-ll-meetingevent-space-room-wsieL0B3.jpg", "http_status": 200, "verified_on": "2026-12-06", "capture": "captures/discovery/association-forum-tagvenue.html", "view_kind": "meeting/event space (filename-derived; not visually verified)", "note": "URL is the listing's 'll-meetingevent-space' photo (id 114053); recorded under this file label to match the photos-checked ledger."},
+        {"file": "114053-ll-meetingevent-space-room-wsieL0B3.jpg", "url": "https://www.tagvenue.com/resize/202605/07/3a/fit-900-600;114053-ll-meetingevent-space-room-wsieL0B3.jpg", "http_status": 200, "verified_on": "2026-12-06", "capture": "captures/discovery/association-forum-tagvenue.html", "view_kind": "meeting/event space (filename-derived; not visually verified)"},
+        {"file": "86033-creator-space-events-room.jpg", "url": "https://www.tagvenue.com/resize/f7/a9/fit-900-600;86033-creator-space-events-room.jpg", "http_status": 200, "verified_on": "2026-12-06", "capture": "captures/discovery/association-forum-tagvenue.html", "view_kind": "creator/event space (filename-derived; not visually verified)"},
+        {"file": "51032-entire-studio-room.jpg", "url": "https://www.tagvenue.com/resize/26/4e/fit-900-600;51032-entire-studio-room.jpg", "http_status": 200, "verified_on": "2026-12-06", "capture": "captures/discovery/association-forum-tagvenue.html", "view_kind": "studio/entire-space (filename-derived; not visually verified)"},
+        {"file": "65780-south-ballroom-room.jpg", "url": "https://www.tagvenue.com/resize/98/3b/fit-900-600;65780-south-ballroom-room.jpg", "http_status": 200, "verified_on": "2026-12-06", "capture": "captures/discovery/association-forum-tagvenue.html", "view_kind": "ballroom-style room (filename-derived; not visually verified)"},
+        {"file": "73736-new-space-room-enhanced-v1-3282604.jpg", "url": "https://www.tagvenue.com/resize/9c/d7/fit-900-600;73736-new-space-room-enhanced-v1-3282604.jpg", "http_status": 200, "verified_on": "2026-12-06", "capture": "captures/discovery/association-forum-tagvenue.html", "view_kind": "event space (filename-derived; not visually verified)"},
+        {"file": "81544-recording-studio-room.jpg", "url": "https://www.tagvenue.com/resize/5c/03/fit-900-600;81544-recording-studio-room.jpg", "http_status": 200, "verified_on": "2026-12-06", "capture": "captures/discovery/association-forum-tagvenue.html", "view_kind": "recording-studio-style room (filename-derived; not visually verified)"},
+        {"file": "51178-workshop-room-room.jpg", "url": "https://www.tagvenue.com/resize/17/85/fit-900-600;51178-workshop-room-room.jpg", "http_status": 200, "verified_on": "2026-12-06", "capture": "captures/discovery/association-forum-tagvenue.html", "view_kind": "workshop room (filename-derived; not visually verified)"}
+      ],
+      "rights": "Tagvenue listing photos (third-party marketplace); no image-licence statement recorded — research reference only.",
+      "captures": ["captures/discovery/association-forum-tagvenue.html"],
+      "note": "All 12 ledger rows (9 unique + 3 resize variants) returned HTTP 200 (photos-checked/all.tsv, 2026-12-06). Filenames carry generic room-type tokens and no alt text exists, so these may be marketplace stock rather than the venue's actual rooms — treated as unverified candidates; image content not visually verified (no vision tooling in this lane). Allowlist decisions belong to T09 (#217) — candidates recorded only."
+    },
+    "wikimedia": "Not used — listing photos recorded as candidates; Wikimedia only where it depicts the room (none selected).",
+    "withheld": []
+  },
+  "food_drink_checks": {
+    "venue_catering": {
+      "status": "outside_caterers_allowed",
+      "detail": "Tagvenue FAQ: 'Bringing your own catering/food is allowed' and 'Refreshments for guests are offered'. Outside catering is explicitly allowed per the listing.",
+      "capture": "captures/discovery/association-forum-tagvenue.html",
+      "quotes": ["Bringing your own catering/food is allowed", "Refreshments for guests are offered"]
+    },
+    "delivery_allowed": {
+      "status": "likely_allowed_not_stated",
+      "detail": "The FAQ allows 'Bringing your own catering/food' but delivery logistics (dock, timing, load-in) are not published.",
+      "question": "Are catering deliveries allowed, and what are the load-in arrangements?",
+      "captures": []
+    },
+    "alcohol_allowed": {
+      "status": "allowed_per_source_faq",
+      "detail": "Tagvenue FAQ explicitly states: 'Bringing your own alcohol is allowed'. Recorded as allowed per the venue's own listing FAQ. Still an event-licence question in practice — confirm any licence/insurance requirements with the venue before relying on it; a listing FAQ is not a licence.",
+      "capture": "captures/discovery/association-forum-tagvenue.html",
+      "quotes": ["Bringing your own alcohol is allowed"],
+      "question": "Confirm any alcohol licence/insurance requirements for BYO alcohol at a community event."
+    }
+  },
+  "transit": {
+    "status": "confirmed_listing",
+    "detail": "Tagvenue nearby-facility listing: public-transportation facility 'Franklin & Randolph' (data-category 'publicTransportation'); parking facility 'One Parking - 10 S Wacker Dr, Chicago'. Recorded as a listing statement, not the venue's own words. Nominatim places the address in 'West Loop Gate, Near West Side'.",
+    "captures": ["captures/discovery/association-forum-tagvenue.html"]
+  },
+  "source_url": "https://www.tagvenue.com/us/venues/chicago/24758/association-forum",
+  "source_title": "Association Forum Venue Rental in Chicago, IL | Reviews, Photos & Prices",
+  "source_title_note": "Recorded from the live capture (2026-12-06); the raw HTML encodes '&' as '&amp;'. Canonical URL in the capture: https://www.tagvenue.com/us/venues/chicago/24758/association-forum.",
+  "accessed_on": "2026-12-06",
+  "candidate_source": {
+    "name": "Association Forum",
+    "source_url": "https://www.tagvenue.com/us/venues/chicago/24758/association-forum",
+    "additional_sources": ["http://associationforum.org/aboutaf/contact-us"],
+    "accessed_on": "2026-12-06",
+    "capture": "captures/discovery/association-forum-tagvenue.html",
+    "capacity_public": "North/South Branch combined: 60 seats / 100 standing; North Branch: 45 seats / 55 standing; South Branch: 20 seats / 30 standing",
+    "fit_reason": "'Professional and Convenient meeting space on the iconic Chicago River' with 8 hireable spaces (from a small focus room to a 60-seat/100-standing combined auditorium), hourly and daily rental, external catering allowed and BYO alcohol per the Tagvenue listing."
+  },
+  "sources": [
+    {"url": "https://www.tagvenue.com/us/venues/chicago/24758/association-forum", "title": "Association Forum Venue Rental in Chicago, IL | Reviews, Photos & Prices", "http_code": 200, "accessed_on": "2026-12-06", "capture": "captures/discovery/association-forum-tagvenue.html", "role": "candidate source (discovery capture): venue description, 8 room cards with maxCapacity + from-fees + seat/standing figures, FAQs (BYO catering/food, BYO alcohol, parking), GeoCoordinates pin, nearby-facility listings (Franklin & Randolph; One Parking), 12 photo rows"},
+    {"url": "http://associationforum.org/aboutaf/contact-us", "title": "Association Forum — contact page", "http_code": 200, "accessed_on": "2026-12-06", "capture": "captures/discovery/association-forum-contact.html", "role": "venue's own contact details: '10 S. Riverside Plaza, Ste. 800 Chicago Illinois 60606 United States Phone: (312) 924-7000'; 'General email: info@associationforum.org'; staff contacts (e.g. 'Carrie Dellamano Director, Marketing & Engagement Phone: 312.924.7030')"},
+    {"url": "https://nominatim.openstreetmap.org/search?format=jsonv2&limit=3&addressdetails=1&q=10+S+Riverside+Plaza%2C+Chicago%2C+IL+60606", "title": "Nominatim geocode response (JSON)", "http_code": 200, "accessed_on": "2026-12-06", "capture": "captures/geo/association-forum-nominatim.json", "role": "coordinate cross-check: office node at the verified address (41.8810905, -87.6390910)"}
+  ],
+  "needs_human_verify": true,
+  "verification_questions": [
+    "Cost: the 'from $220 hire fee' is a starting fee — request a written quote for the North/South Branch combined space (60 seats / 100 standing) for a 09:00-17:00 day (hourly or daily rental) — confirm the all-in cost against the USD 5,000 soft budget.",
+    "Alcohol: the Tagvenue FAQ says 'Bringing your own alcohol is allowed' — confirm any licence/insurance requirements for a community event before relying on it.",
+    "Screen/Wi-Fi/recording: what AV (screen/projector), Wi-Fi and recording provisions exist per room? (Fused question split per ruling #200.)",
+    "Catering: 'Refreshments for guests are offered' — by whom, and are outside caterers/deliveries unrestricted?",
+    "Access: what are the access hours on a booked event day (preferred 09:00-21:00; acceptable 09:00-17:00)?",
+    "District label: Tagvenue tags the venue 'West Loop'; Nominatim places 10 S Riverside Plaza in 'West Loop Gate, Near West Side' — cosmetic, but noted per T03 dispositions."
+  ],
+  "verification_question_kinds": ["cost", "alcohol_licence_confirm", "screen", "wifi", "recording", "catering_policy", "availability"],
+  "access_issues": [],
+  "notes": [
+    "GeoCoordinates: the source-provided Tagvenue pin (41.881257943817, -87.639154013063) is used as the primary pin per the 'source pin preferred' rule; the Nominatim cross-check (41.8810905, -87.6390910) is ~20 m away.",
+    "Capacity figures are recorded per room as printed (maxCapacity JSON values + seat/standing strings); the venue-description typo 'There differ in capacity' is quoted as-is.",
+    "The 12 photo rows dedupe to 9 unique room photos; filenames carry generic room-type tokens and no alt text, so they may be marketplace stock — treated as unverified candidates.",
+    "Quotes are recorded as exact substrings of the cited captures.",
+    "No git commands run; memory_bank.md untouched (manager-owned); no cards created; other cities' trees untouched."
+  ]
+}

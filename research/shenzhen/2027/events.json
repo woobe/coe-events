@@ -1,0 +1,116 @@
+{
+ "schema_note": "Custom research shape (no validate_schema.py kind exists for 'events'; the schema-2.4 calendar_conflict kind validates calendar_conflicts.json in this same folder). Every event carries source_url + accessed_on + quoted_spans (verbatim, with capture path) + venue + relevance_class. Relevance scope is strict: AI, ML, data science, crypto, Web3, blockchain, and major travel-impact events only; classification never from a title alone — the quoted source span must support the class.",
+ "city_slug": "shenzhen-cn",
+ "generated_on": "2026-12-13",
+ "calendar_scope": "2027 only; organiser-dated events captured on 2026-12-13. No date is recommended in this lane.",
+ "events": [
+  {
+   "event_id": "sz-ev-cite-2027",
+   "event_name": "CITE 2027 — China Information Technology Expo",
+   "start_date": "2027-04-09",
+   "end_date": "2027-04-11",
+   "venue": "Shenzhen Convention & Exhibition Center (Futian)",
+   "relevance_class": "other (major travel-impact event: three-day IT trade show concentrating Futian hotels and metro capacity)",
+   "kind": "related",
+   "source_url": "https://cite2027.com/en",
+   "source_title": "CITE 2027 — China Information Technology Expo | Exhibitor Prospectus",
+   "accessed_on": "2026-12-13",
+   "needs_human_verify": false,
+   "quoted_spans": [
+    {
+     "capture": "captures/cite2027-en.html.txt",
+     "quote": "Apr 9—11, 2027"
+    },
+    {
+     "capture": "captures/cite2027-en.html.txt",
+     "quote": "Shenzhen Convention & Exhibition Center (Futian)"
+    },
+    {
+     "capture": "captures/cite2027-en.html.txt",
+     "quote": "Six halls, nearly 70,000 sqm and 25 professional theme zones, bringing together 1,200+ exhibitors and 70,000+ trade buyers. Meet the global electronics industry in Shenzhen, April 2027."
+    },
+    {
+     "capture": "captures/cite2027-en.html.txt",
+     "quote": "Organiser China Electronics Appliance Corporation"
+    },
+    {
+     "capture": "captures/cite2027-en.html.txt",
+     "quote": "Tel / WeChat +86 187 1913 1024"
+    },
+    {
+     "capture": "captures/cite2027-en.html.txt",
+     "quote": "Dates April 9—11, 2027"
+    },
+    {
+     "capture": "captures/cite2027-en.html.txt",
+     "quote": "Venue Shenzhen Convention & Exhibition Center (Futian)"
+    }
+   ],
+   "class_support": "Organiser page prints the date range and venue verbatim in the headline block (capture lines 3-4) and repeats them in the contact block (lines 133-134); organiser 'China Electronics Appliance Corporation' (line 47) and contact 'Tel / WeChat +86 187 1913 1024' (line 129). Classification mirrors the untouched calendar_conflicts record (kind related, relevance other, conflict_severity medium): a broad consumer-electronics/IT trade show — travel-impact, not a topic event; its printed theme zones include '03 Artificial Intelligence AI'.",
+   "verification_questions": [
+    "Confirm the organiser's 2027 hall plan and whether any satellite venue is used; the captured page prints one venue and one date block."
+   ]
+  }
+ ],
+ "excluded_candidates": [
+  {
+   "name": "muShenzhen (The Mu)",
+   "listed_dates": "2026-11-29 to 2026-12-18 (Shenzhen)",
+   "reason": "2026 edition printed in the miragather home allEvents record rec8cMJVk9kg0zrlF (the same record appears in the /ai aiMainEvents list); organiser 'The Mu', link https://mushenzhen.xyz/. Outside the 2027 window. Capture: captures/miragather-com.html (__NEXT_DATA__ allEvents)."
+  },
+  {
+   "name": "Greater Bay Developers, Building What's Next (Shenzhen DevFest 2026)",
+   "listed_dates": "2026-12-13 (Shenzhen, Nanshan)",
+   "reason": "2026 edition printed in the miragather /ai aiSideEvents record recOnh2uhBEm9by6h; organiser 'Google AI'; website gdg.community.dev. Outside the 2027 window. Capture: captures/miragather-com-ai.html (__NEXT_DATA__ aiSideEvents)."
+  },
+  {
+   "name": "SG Conference (Startup Grind flagship)",
+   "listed_dates": "2027-04-27 to 2027-04-28 (Silicon Valley)",
+   "reason": "Organiser-dated 2027 but printed in the Startup Grind Shenzhen chapter capture as the Silicon Valley flagship conference — different city, out of scope. Capture: captures/startupgrind-shenzhen.html.txt."
+  },
+  {
+   "name": "Startup Grind Shenzhen past events (4 captured)",
+   "listed_dates": "2026-08-29, 2026-09-19, 2026-10-17 (DHH Omarchy installation party — the title prints 'This Saturday'), 2026-11-28",
+   "reason": "2026 editions in the chapter __NEXT_DATA__ pastEvents (count=150 total; page 1 captured); no 2027 date printed. Capture: captures/startupgrind-shenzhen.html."
+  },
+  {
+   "name": "Non-Shenzhen rows in the miragather bundles",
+   "listed_dates": "various",
+   "reason": "309 non-Shenzhen rows in the home allEvents list and 531 non-Shenzhen rows across the /ai aiSideEvents (432) and aiMainEvents (99) lists — other cities, including two other-China DevFest 2026 rows (Nanning and Wenzhou, both 2026-12-12). Out of scope for the Shenzhen calendar; not enumerated individually (Rio catch-all precedent). Captures: captures/miragather-com.html, captures/miragather-com-ai.html."
+  },
+  {
+   "name": "AI Tinkerers global city-list rows on the Shenzhen chapter page",
+   "listed_dates": "San Jose 'Next: Jan 11' (the only calendar-style date, no year printed); London 'Last: 3w ago', Dubai 'Next: Sun', Columbus 'Next: Mon', New York City 'Next: Mon', Izmir 'Last: 1d ago', Gothenburg 'Last: 1w ago', Seattle 'Next: Thu', Leicester 'Last: 2w ago' (relative hints)",
+   "reason": "Navigation-widget rows for other cities in the global city list, not Shenzhen event candidates; no year is printed on any row. The Shenzhen block itself prints no dated event. Capture: captures/shenzhen-aitinkerers.html.txt."
+  }
+ ],
+ "excluded_sources": [
+  {
+   "source": "aitinkerers.org/all_cities",
+   "reason": "Cloudflare challenge shell — the 5,484-byte capture prints 'Just a moment...' (17-byte text extract); zero city rows; no 'shenzhen'/'深圳' appears in the raw HTML. The Shenzhen chapter page (shenzhen.aitinkerers.org) is carried in communities.raw.json instead.",
+   "capture": "captures/aitinkerers-org-all_cities.html",
+   "accessed_on": "2026-12-13"
+  },
+  {
+   "source": "luma.com/decentralized_ai_events?period=past",
+   "reason": "Past-events grid prints 8 past start timestamps (event_start_ats, 2025-03-29 through 2026-10-10) with no event names or venues; upcoming_event_count 0 and has_upcoming_events false; no 'shenzhen'/'深圳' appears in the raw HTML — no Shenzhen rows.",
+   "capture": "captures/luma-com-decentralized_ai_events.html",
+   "accessed_on": "2026-12-13"
+  },
+  {
+   "source": "miragather.com/?tab=side",
+   "reason": "Identical 310-event allEvents dataset to the home capture (record ids identical; capture md5 differs); the only Shenzhen row is the 2026 muShenzhen edition — no additional Shenzhen events beyond home and /ai.",
+   "capture": "captures/miragather-com-tab-side.html",
+   "accessed_on": "2026-12-13"
+  }
+ ],
+ "gap_disclosure": {
+  "searched_on": "2026-12-13",
+  "mining_note": "Continuation of run A: the 125 on-disk capture files were mined without re-fetching. Event-bearing captures and what they print: cite2027-en.html.txt (CITE 2027, Apr 9-11 2027, Futian — carried in events[]); miragather-com.html + miragather-com-tab-side.html (identical 310-event allEvents dataset; the only Shenzhen row is muShenzhen 2026-11-29 to 2026-12-18); miragather-com-ai.html (aiSideEvents 433 + aiMainEvents 100; Shenzhen rows: DevFest 2026 on 2026-12-13 Nanshan, and the same muShenzhen record); startupgrind-shenzhen.html (chapter JSON: upcomingEvents count 0; pastEvents count 150 with 4 page-1 rows, all 2026; the SG Conference line prints April 27-28 2027 but is Silicon Valley); shenzhen-aitinkerers.html.txt (chapter page prints no dated Shenzhen event; 'Next: Jan 11' belongs to the San Jose row); luma-com-decentralized_ai_events.html (past grid: 8 event_start_ats timestamps 2025-03-29 to 2026-10-10, no names/venues, upcoming_event_count 0, no Shenzhen text); aitinkerers-org-all_cities.html (Cloudflare challenge 'Just a moment...', zero city rows). Every organiser-dated event captured appears in events[] or in excluded_candidates[]/excluded_sources[].",
+  "gaps": [
+   "GAP-6 (run A, reviewed-inputs.json): the three mandated sources were declared client-side shells or challenges printing zero dated events. The continuation mined their embedded __NEXT_DATA__ (the .txt text extracts miss it): miragather home/side print the 2026 muShenzhen edition and /ai prints the 2026 DevFest edition; no 2027 Shenzhen-dated event is printed by any mandated source. The all_cities challenge and the empty luma past grid stand as declared.",
+   "CITE 2027 rests on a single captured organiser page; the hall plan and any satellite venue are unconfirmed (verification question carried).",
+   "No 2027 school-break span for Shenzhen (GAP-1, holiday layer)."
+  ]
+ }
+}

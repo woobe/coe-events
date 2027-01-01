@@ -1,0 +1,307 @@
+{
+  "record": "run-a-venue-deep-dive/1",
+  "city": "atlanta",
+  "task": "t_12516f07",
+  "generated_at": "2026-12-09",
+  "generated_by": "jnr-research",
+  "slug_rule_note": "slug = venue name lowercased, non-alphanumerics to hyphens (Munich precedent, t_f54d3d31; Chicago T04 convention). The Atlanta tree uses the plain city slug 'atlanta' (per research/atlanta/2027/candidates.json). Parenthetical qualifiers and em-dashes inside candidate names are hyphenated into the slug per the same rule.",
+  "schema_note": "Follows the Munich precedent structure with the Chicago T04 / Dubai T14 / Auckland T24 / Mexico T33 additions: (1) every photo file carries a 'view_kind' derived from filename/alt context — image content NOT visually verified (no vision tooling in this lane; allowlist decisions belong to the photo card, per the T14 ruling); (2) closed-venue rows are RETAINED and labelled with venue_status 'closed' per the card's closed-venue rule — never dropped; (3) fused AV+Wi-Fi verification questions are split into separate screen and wifi kinds per ruling #200. All prices are USD — no FX conversion applies (cities.json: Atlanta currency USD); rate evidence dated 2026-12-09. Discovery captures cited from research/atlanta/2027/captures/discovery/ (AL2 read-only input); deep-dive captures from research/atlanta/2027/captures/venues/ and captures/geo/.",
+  "event_context": "Decentralized AI Day profile (from AL2 candidates.json event_context): 50 attendees; preferred 09:00-21:00, acceptable 09:00-17:00 if the venue is strong; soft budget USD 5,000; planning year 2027; never recommend a date. No scoring in this lane.",
+  "slug": "grand-hyatt-atlanta-in-buckhead",
+  "name": "Grand Hyatt Atlanta in Buckhead",
+  "city_slug": "atlanta",
+  "category": "hotel-conference-venue",
+  "venue_status": "open",
+  "venue_status_note": "Operating Buckhead hotel (LEED Silver Certified; 'Built 1990 Renovated 2025'): cvent + eventective captures 2026-12-08; the hyatt.com meetings page returned HTTP 403 live (kept as evidence) and NO Wayback snapshot was found at deep-dive (availability API latest + 2025 both empty) — fetch wall recorded.",
+  "address": "3300 Peachtree Rd Ne, Atlanta, GA 30305",
+  "address_note": "eventective capture: 'Grand Hyatt Atlanta in Buckhead 3300 Peachtree Rd Ne, Atlanta, GA' + JSON-LD streetAddress '3300 Peachtree Rd Ne', postalCode '30305' + geo 'latitude\":33.84505,\"longitude\":-84.36935'; cvent capture: 'Located on Peachtree Road in the heart of Buckhead'.",
+  "address_verified_from": [
+    "captures/discovery/grandhyatt-buckhead-eventective.html ('3300 Peachtree Rd Ne, Atlanta, GA' + JSON-LD streetAddress/postalCode)"
+  ],
+  "capacity_comfortable": 100,
+  "capacity_basis": "Peachtree Meeting Room '1,300 sq. ft. Peachtree Meeting Room holds up to 70 guests for a reception or 100 guests in a theater setting.' (cvent) — the smallest published room covering 50 (theater 100 is the conference-day fit). Larger: cvent chart 'Buckhead Ballroom I 1,512 sq. ft. ... 140 ...' + 'Buckhead Ballroom 3,066 sq. ft. ... 250 ...'; eventective 'Ivy Meeting Room General Event Space 100 Capacity' + 'Cascade General Event Space 100 Capacity' + 'Highland Ballroom Ballroom 300 Capacity' + Grand Ballroom 1,250. Below target: 'Fixed Board Room 10 Capacity' (boardrooms 'each 275 square feet, feature a private balcony, and overlook our Japanese Zen garden').",
+  "capacity_note": "cvent: 'The largest event space can accommodate up to 1,250 guests for a reception or 750 guests for a banquet.' + '42,000 sq ft / 3,901.9 sq m of flexible event space' + 'Total meeting space 42,000 sq. ft.' + 'View all rooms (40)' + 'Guest Rooms 439' + 'Tax rate 8.9%' + '16.9% room tax, an 8.9%...' + '9,700 sq. ft. Grand Ballroom' + chart rows 'Buckhead Ballroom 3,066 sq. ft. 73 x 42 sq. ft. 11 ft. 250 48 240 250 250 180 55 - 60' + 'Buckhead Ballroom I 1,512 sq. ft. 26 x 42 sq. ft. 11 ft. 140 30 90 120 140 90 30 - 36' + 'Buckhead Ballroom II 1,512 sq. ft. ... 140 ...' + 'Grand Ballroom II and III 6,424 sq. ft. ... - - - - - - - - -' (no capacity) + Peachtree roomDescription 'Our Peachtree meeting room is surrounded by natural light, and designed for receptions of up to 100 guests or a seated banquet for up to...'. eventective: '1,000 Capacity' + 'Grand Hyatt Atlanta in Buckhead offers 42,000 total square feet of event space comprising ballrooms, smaller meeting rooms, and outdoor venues.' + 'Event Menus 1,000 people max $67 - $115 per person' + spaces 'Grand Ballroom Ballroom 1,250 Capacity ... Fixed Board Room 10 Capacity ... Highland Ballroom Ballroom 300 Capacity ... Ivy Meeting Room General Event Space 100 Capacity ... Cascade General Event Space 100 Capacity' + Highland '3,650 flexible square feet that can be divided into as many as five sections' + Ivy 'peaceful, intimate 510 square foot meeting space' + Cascade 'Enliven your event at the foot of our 30-foot waterfall. This 1,100 square foot space opens onto a terrace'. NOTE: the 'Chicago | Mexico City' text adjacent to 'Fixed Board Room 10 Capacity' in the eventective capture is a cross-city listing artifact — the JSON-LD containsPlace sequence confirms the Fixed Board Room (maximumAttendeeCapacity 10 + the boardroom description) belongs to this venue's space list. 'LEED Silver Certified' per the cvent title + '2025 CVENT Top Meeting Hotel in North America' per the awards block.",
+  "capacity_public_stated": [
+    {
+      "space": "Peachtree Meeting Room",
+      "capacity": "reception 70 / theater 100; '1,300 sq. ft.'",
+      "capture": "captures/discovery/grandhyatt-buckhead-cvent.html",
+      "locator": "'1,300 sq. ft. Peachtree Meeting Room holds up to 70 guests for a reception or 100 guests in a theater setting.'"
+    },
+    {
+      "space": "Ivy Meeting Room",
+      "capacity": "100 ('General Event Space 100 Capacity'; 'intimate 510 square foot meeting space')",
+      "capture": "captures/discovery/grandhyatt-buckhead-eventective.html",
+      "locator": "'Ivy Meeting Room General Event Space 100 Capacity'"
+    },
+    {
+      "space": "Cascade",
+      "capacity": "100 ('General Event Space 100 Capacity'; '1,100 square foot space opens onto a terrace')",
+      "capture": "captures/discovery/grandhyatt-buckhead-eventective.html",
+      "locator": "'Cascade General Event Space 100 Capacity'"
+    },
+    {
+      "space": "Fixed Board Room",
+      "capacity": "10 (boardrooms 'each 275 square feet ... private balcony ... Japanese Zen garden') — below target",
+      "capture": "captures/discovery/grandhyatt-buckhead-eventective.html",
+      "locator": "'Fixed Board Room 10 Capacity' + JSON-LD 'maximumAttendeeCapacity\":10'"
+    },
+    {
+      "space": "Venue-wide",
+      "capacity": "'up to 1,250 guests for a reception or 750 guests for a banquet'; '42,000 sq ft'; 'View all rooms (40)'; 'Grand Ballroom Ballroom 1,250 Capacity'",
+      "capture": "captures/discovery/grandhyatt-buckhead-cvent.html",
+      "locator": "'The largest event space can accommodate up to 1,250 guests for a reception or 750 guests for a banquet.'"
+    }
+  ],
+  "screen_status": "confirmed",
+  "wifi_status": "confirmed",
+  "catering_policy": "in_house_catering",
+  "recording_suitability": "unknown",
+  "technical_facts": {
+    "screen": {
+      "status": "confirmed",
+      "evidence": "cvent amenity list 'AV capabilities AV equipment High speed internet (500 Mbps) Onsite AV staff' (venue-level facility list; not room-specific). (Split from the fused AV/Wi-Fi question per ruling #200.)",
+      "captures": [
+        "captures/discovery/grandhyatt-buckhead-cvent.html"
+      ]
+    },
+    "wifi": {
+      "status": "confirmed",
+      "evidence": "cvent: 'the strongest meeting room internet in Buckhead, and free WiFi throughout guestrooms, restaurants, and public spaces' + FAQ 'Does Venue Grand Hyatt Atlanta in Buckhead LEED Silver Certified have free Wi-Fi? Yes, complimentary Wi-Fi is available throughout the guestrooms, restaurants, and public spaces.'",
+      "captures": [
+        "captures/discovery/grandhyatt-buckhead-cvent.html"
+      ]
+    },
+    "recording": {
+      "status": "unknown",
+      "evidence": "cvent platform room-amenity IDs name 'Audio Recording' + 'Video Recording' (locale list, not room-specific) — no recording-permission statement. Question at deep-dive.",
+      "captures": [
+        "captures/discovery/grandhyatt-buckhead-cvent.html"
+      ]
+    },
+    "catering": {
+      "status": "in_house_catering",
+      "evidence": "cvent 'Facilities Onsite catering' + eventective amenities 'On-Site Catering Service' + 'Fully Equipped Kitchen'.",
+      "captures": [
+        "captures/discovery/grandhyatt-buckhead-cvent.html",
+        "captures/discovery/grandhyatt-buckhead-eventective.html"
+      ]
+    }
+  },
+  "estimated_cost_usd": null,
+  "cost_basis": "eventective publishes 'Event Menus 1,000 people max $67 - $115 per person' (menu band); venue rental rates unknown — cvent 'Get availability, pricing and more today!' + 'Contact us' + 'Please contact your Hyatt corporate account manager to discuss opportunities at the corporate level.' Question at deep-dive: per-room hire rates.",
+  "cost_local_amount": null,
+  "cost_local_currency": "USD",
+  "hourly_rate_usd": null,
+  "estimated_hours": null,
+  "rate_estimate_note": "'Event Menus 1,000 people max $67 - $115 per person' (eventective) + 'Tax rate 8.9%' (cvent — a tax figure, not a hire rate).",
+  "hourly_rate_local": null,
+  "rate_currency": "USD",
+  "cost_rate_unit": "unknown",
+  "cost_evidence": {
+    "value": null,
+    "status": "No published venue rental rate — menu band + tax figure only.",
+    "capture": "captures/discovery/grandhyatt-buckhead-eventective.html",
+    "quotes": [
+      "1,000 people max $67 - $115 per person"
+    ]
+  },
+  "booking_url": "https://www.cvent.com/venues/atlanta/hotel/grand-hyatt-atlanta-in-buckhead-leed-silver-certified/venue-6b5c5493-38d4-4408-96bd-05186c3c3fc3",
+  "booking_path": {
+    "official": {
+      "route": "eventective 'Phone 404-237-1234'; cvent 'Contact us' + 'Please contact your Hyatt corporate account manager to discuss opportunities at the corporate level.' + 'Request quote' route.",
+      "capture": "captures/discovery/grandhyatt-buckhead-eventective.html",
+      "quotes": [
+        "Phone 404-237-1234"
+      ],
+      "phone": "404-237-1234",
+      "email": null
+    },
+    "agency": {
+      "route": "Cvent venue page ('Request quote' route).",
+      "captures": [
+        "captures/discovery/grandhyatt-buckhead-cvent.html"
+      ]
+    }
+  },
+  "opening_hours": "unknown — no published event-access interval. cvent 'Cancellation Policy Cancel 72 hours prior to arrival' (cancellation, not access).",
+  "closing_time": null,
+  "max_booking_hours": null,
+  "event_window_status": "unknown",
+  "event_window_evidence": null,
+  "event_window": {
+    "supports_09_17_day": "unknown — no published interval",
+    "supports_preferred_09_21": "unknown — no published interval",
+    "note": "No access hours in the captures.",
+    "capture": "captures/discovery/grandhyatt-buckhead-cvent.html"
+  },
+  "latitude": 33.8452063,
+  "longitude": -84.3704580,
+  "geo": {
+    "method": "Nominatim geocode of the verified address (3300 Peachtree Rd NE, Atlanta, GA 30305). Address verified from the eventective capture BEFORE geocoding. Top hit is the venue-level feature 'Grand Hyatt, 3300, Peachtree Road Northeast, Buckhead' — venue-level pin. The capture's own JSON geocode (33.84505/-84.36935) is within ~100 m of the Nominatim pin — agreement recorded.",
+    "address_verified_from": "captures/discovery/grandhyatt-buckhead-eventective.html (address block + JSON-LD)",
+    "nominatim_result": "Successful query: top hit 'Grand Hyatt, 3300, Peachtree Road Northeast, Buckhead, Atlanta' at 33.8452063, -84.3704580 (venue-level pin; the capture's own JSON geocode 33.84505/-84.36935 is within ~100 m — agreement recorded).",
+    "capture": "captures/geo/grand-hyatt-atlanta-in-buckhead-nominatim.json",
+    "source_capture": "captures/discovery/grandhyatt-buckhead-cvent.html",
+    "failed_lookups": []
+  },
+  "photos": {
+    "operator_gallery": {
+      "source": "Grand Hyatt Atlanta in Buckhead own-site/listing photo candidates (primary discovery capture img tags; HEAD-checked 2026-12-09).",
+      "count": 4,
+      "files": [
+        {
+          "file": "7b9703c4c7b14de4b9506360076d3ed7_large!_!ae3f3bb48f71bd6e9670a311b796488d.jpg",
+          "url": "https://images.cvent.com/csn/6b5c5493-38d4-4408-96bd-05186c3c3fc3/images/7b9703c4c7b14de4b9506360076d3ed7_large!_!ae3f3bb48f71bd6e9670a311b796488d.jpg?d=1920&amp;f=webp&amp;lossless=false",
+          "http_status": 200,
+          "verified_on": "2026-12-09",
+          "capture": "captures/discovery/grandhyatt-buckhead-cvent.html",
+          "view_kind": "room/space (alt-derived; not visually verified)",
+          "alt": "Venue image"
+        },
+        {
+          "file": "72cbe3644e914d85a759bb8eaae5c1cc_medium!_!5c6d0bb7b400ff3740f3ef36bb7d6944.jpg",
+          "url": "https://images.cvent.com/csn/6b5c5493-38d4-4408-96bd-05186c3c3fc3/images/72cbe3644e914d85a759bb8eaae5c1cc_medium!_!5c6d0bb7b400ff3740f3ef36bb7d6944.jpg?d=1920&amp;f=webp&amp;lossless=false",
+          "http_status": 200,
+          "verified_on": "2026-12-09",
+          "capture": "captures/discovery/grandhyatt-buckhead-cvent.html",
+          "view_kind": "room/space (alt-derived; not visually verified)",
+          "alt": "Venue image"
+        },
+        {
+          "file": "9e92b9e26a664b56ace3d31fcbd7d96c_small.jpg",
+          "url": "https://images.cvent.com/csn/6b5c5493-38d4-4408-96bd-05186c3c3fc3/images/9e92b9e26a664b56ace3d31fcbd7d96c_small.jpg?d=1920&amp;f=webp&amp;lossless=false",
+          "http_status": 404,
+          "verified_on": "2026-12-09",
+          "capture": "captures/discovery/grandhyatt-buckhead-cvent.html",
+          "view_kind": "room/space (alt-derived; not visually verified)",
+          "alt": "Venue image"
+        },
+        {
+          "file": "93dcef53cffc484d8e5211d32d21c1ac_small!_!e50abbfff0ead52be9e1009ffa18fcd1.jpg",
+          "url": "https://images.cvent.com/csn/6b5c5493-38d4-4408-96bd-05186c3c3fc3/images/93dcef53cffc484d8e5211d32d21c1ac_small!_!e50abbfff0ead52be9e1009ffa18fcd1.jpg?d=1920&amp;f=webp&amp;lossless=false",
+          "http_status": 200,
+          "verified_on": "2026-12-09",
+          "capture": "captures/discovery/grandhyatt-buckhead-cvent.html",
+          "view_kind": "room/space (alt-derived; not visually verified)",
+          "alt": "Venue image"
+        }
+      ],
+      "rights": "Operator/listing photography; no image-licence statement in the capture — research reference only.",
+      "captures": [
+        "captures/discovery/grandhyatt-buckhead-cvent.html"
+      ],
+      "note": "Candidates + view kinds only (filename/alt-derived, NOT visually verified; no vision tooling in this lane). Allowlist + visual verification belong to the photo card, per the T14 ruling."
+    },
+    "wikimedia": "Not used — operator/listing candidates recorded; Wikimedia only where it depicts the room (none selected).",
+    "withheld": []
+  },
+  "food_drink_checks": {
+    "venue_catering": {
+      "status": "in_house_catering",
+      "detail": "cvent 'Facilities Onsite catering' + eventective 'On-Site Catering Service' + 'Fully Equipped Kitchen'. Confirm scope and pricing.",
+      "capture": "captures/discovery/grandhyatt-buckhead-cvent.html",
+      "quotes": [
+        "Onsite catering"
+      ]
+    },
+    "delivery_allowed": {
+      "status": "unknown",
+      "detail": "cvent FAQ 'Do these venues allow outside catering? No Information Available' — explicit unknown.",
+      "question": "May outside catering/delivery be brought in?",
+      "captures": [
+        "captures/discovery/grandhyatt-buckhead-cvent.html"
+      ]
+    },
+    "alcohol_allowed": {
+      "status": "unknown",
+      "detail": "Unknown — event-licence question; never a desk assignment. Route: venue events office + City of Atlanta event permits for the captured address (3300 Peachtree Rd Ne, Atlanta, GA 30305); the tax office at the address is not stated in any capture — verify, never a desk assignment. cvent FAQ 'What is the venue's policy on alcohol service? No Information Available' — explicit unknown; eventective amenity 'Full Bar/Lounge' is never a yes.",
+      "captures": [
+        "captures/discovery/grandhyatt-buckhead-cvent.html"
+      ],
+      "question": "Event-licence terms for a community event?"
+    }
+  },
+  "transit": {
+    "status": "unknown",
+    "detail": "cvent: 'Conveniently located within walking distance of the MARTA public train system, Grand Hyatt Atlanta provides easy access to the airport, convention center, sports venues, parks, and more.' + FAQ 'It can be reached by walking to the nearby MARTA public train system.' — system named, no station.",
+    "question": "Confirm the nearest MARTA station for 3300 Peachtree Rd NE.",
+    "captures": [
+      "captures/discovery/grandhyatt-buckhead-cvent.html"
+    ]
+  },
+  "source_url": "https://www.cvent.com/venues/atlanta/hotel/grand-hyatt-atlanta-in-buckhead-leed-silver-certified/venue-6b5c5493-38d4-4408-96bd-05186c3c3fc3",
+  "source_title": "Grand Hyatt Atlanta in Buckhead LEED Silver Certified | Cvent",
+  "source_title_note": "Recorded from the live capture (2026-12-08).",
+  "accessed_on": "2026-12-09",
+  "candidate_source": {
+    "name": "Grand Hyatt Atlanta in Buckhead",
+    "source_url": "https://www.cvent.com/venues/atlanta/hotel/grand-hyatt-atlanta-in-buckhead-leed-silver-certified/venue-6b5c5493-38d4-4408-96bd-05186c3c3fc3",
+    "additional_sources": [
+      "https://eventective.com/atlanta-ga/grand-hyatt-atlanta-in-buckhead-9394.html",
+      "https://www.hyatt.com/grand-hyatt/en-US/atlgh-grand-hyatt-atlanta-in-buckhead/meetings (403 — kept as evidence; no Wayback snapshot at deep-dive)"
+    ],
+    "accessed_on": "2026-12-08",
+    "capture": "captures/discovery/grandhyatt-buckhead-cvent.html",
+    "capacity_public": "cvent chart (Buckhead Ballroom 250 / Buckhead Ballroom I 140 / II 140; Grand Ballroom II+III no capacity) + 'up to 1,250 reception / 750 banquet' + 'View all rooms (40)'; eventective spaces (Grand Ballroom 1,250 / Fixed Board Room 10 / Highland 300 / Ivy 100 / Cascade 100) + '1,000 Capacity'; Peachtree room '70 reception / 100 theater' (cvent).",
+    "fit_reason": "Buckhead hotel with 42,000 sq ft of event space and 40 listed rooms, with per-room figures including 'Peachtree Meeting Room holds up to 70 guests for a reception or 100 guests in a theater setting' — a right-sized room for the 50-person target."
+  },
+  "sources": [
+    {
+      "url": "https://www.cvent.com/venues/atlanta/hotel/grand-hyatt-atlanta-in-buckhead-leed-silver-certified/venue-6b5c5493-38d4-4408-96bd-05186c3c3fc3",
+      "title": "Grand Hyatt Atlanta in Buckhead LEED Silver Certified | Cvent",
+      "http_code": 200,
+      "accessed_on": "2026-12-08",
+      "capture": "captures/discovery/grandhyatt-buckhead-cvent.html",
+      "role": "candidate source: '42,000 sq ft / 3,901.9 sq m', 'up to 1,250 reception / 750 banquet', chart rows (Buckhead Ballroom/I/II + Grand Ballroom II+III), 'View all rooms (40)', Peachtree roomDescription + '70 reception / 100 theater', MARTA system prose + FAQ, Wi-Fi prose + FAQ, AV amenity list, alcohol/delivery FAQs 'No Information Available', '9,700 sq. ft. Grand Ballroom', tax figures"
+    },
+    {
+      "url": "https://eventective.com/atlanta-ga/grand-hyatt-atlanta-in-buckhead-9394.html",
+      "title": "Grand Hyatt Atlanta in Buckhead - Atlanta, GA - Wedding Venue",
+      "http_code": 200,
+      "accessed_on": "2026-12-08",
+      "capture": "captures/discovery/grandhyatt-buckhead-eventective.html",
+      "role": "additional source: '1,000 Capacity', spaces list (Grand Ballroom 1,250 / Fixed Board Room 10 / Highland 300 / Ivy 100 / Cascade 100) + descriptions, 'Event Menus 1,000 people max $67 - $115 per person', amenities (On-Site Catering, Fully Equipped Kitchen, Full Bar/Lounge, Valet Parking, Wireless Internet/Wi-Fi), address + JSON-LD geo, phone 404-237-1234"
+    },
+    {
+      "url": "https://www.hyatt.com/grand-hyatt/en-US/atlgh-grand-hyatt-atlanta-in-buckhead/meetings",
+      "title": "Grand Hyatt Atlanta in Buckhead meetings (403 live)",
+      "http_code": 403,
+      "accessed_on": "2026-12-08",
+      "capture": "captures/discovery/grand-hyatt-buckhead-meetings.html",
+      "role": "soft-failure evidence (403, kept per precedent); NO Wayback snapshot found at deep-dive (availability API latest + 2025 both empty) — fetch wall"
+    },
+    {
+      "url": "https://nominatim.openstreetmap.org/search?format=jsonv2&limit=3&addressdetails=1&q=3300+Peachtree+Rd+NE%2C+Atlanta%2C+GA+30305",
+      "title": "Nominatim geocode response (JSON)",
+      "http_code": 200,
+      "accessed_on": "2026-12-09",
+      "capture": "captures/geo/grand-hyatt-atlanta-in-buckhead-nominatim.json",
+      "role": "coordinate derivation: venue-level pin at the verified address"
+    }
+  ],
+  "needs_human_verify": true,
+  "verification_questions": [
+    "Cost: venue rental rates not published — confirm 2027 per-room rates (menu band '$67 - $115 per person' is not a hire rate).",
+    "Capacity: 40 rooms sit behind 'View all rooms (40)' — confirm smaller-room options; the Fixed Board Room (10) is below target; the 'Chicago | Mexico City' cross-link artifact is recorded.",
+    "Transit: MARTA system named, no station — confirm the nearest station for 3300 Peachtree Rd NE.",
+    "Alcohol + delivery: cvent FAQs 'No Information Available' (explicit unknowns) — confirm with the venue events office. Recording: platform amenity IDs only — confirm permission.",
+    "Fetch wall: hyatt.com meetings 403 live + no Wayback snapshot — the cvent + eventective captures carry the evidence."
+  ],
+  "verification_question_kinds": [
+    "cost",
+    "capacity_confirm",
+    "transit",
+    "alcohol_licence_confirm",
+    "catering_delivery",
+    "recording",
+    "fetch_wall"
+  ],
+  "access_issues": [
+    "hyatt.com grand-hyatt atlgh meetings 403 live (2026-12-08) — no Wayback snapshot found at deep-dive (availability API latest + 2025 both empty); kept as evidence."
+  ],
+  "notes": [
+    "Deep-dive: the cvent amenity list confirms Wi-Fi ('Yes, complimentary Wi-Fi') + AV equipment + Onsite AV staff; the eventective spaces list (Ivy 100 / Cascade 100 / Fixed Board Room 10 / Highland 300) is captured.",
+    "No git commands run; memory_bank.md untouched (manager-owned); no cards created; other cities' trees untouched."
+  ]
+}

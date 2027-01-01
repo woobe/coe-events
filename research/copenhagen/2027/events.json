@@ -1,0 +1,57 @@
+{
+ "schema_note": "Custom research shape (validate_schema.py has no 'events' kind). Every event carries source_url + accessed_on + quoted_spans (verbatim slices of the cited capture) + venue + relevance_class. Organiser-dated 2027 events only; no date recommended.",
+ "city_slug": "copenhagen-dk",
+ "generated_on": "2026-12-14",
+ "calendar_scope": "2027 only; organiser-dated events captured on 2026-12-14. No date is recommended in this lane.",
+ "events": [
+  {
+   "event_id": "cph-ev-claude-code-2027-01",
+   "event_name": "Copenhagen | Claude Code for Developers",
+   "start_date": "2027-01-21",
+   "end_date": "2027-01-21",
+   "start_time_utc": "2027-01-21T17:00:00.000Z",
+   "end_time_utc": "2027-01-21T20:00:00.000Z",
+   "timezone_note": "Printed startDate/endDate are UTC (17:00-20:00Z); Copenhagen is UTC+1 in January, so local time 18:00-21:00.",
+   "venue": "CONFLICT: printed venue field 'Somewhere in Gentofte, Denmark. RSVP to see exact location.' vs description 'We're back at Saxo Bank for the first Copenhagen meetup of 2027.' Both recorded, never combined.",
+   "relevance_class": "ai",
+   "kind": "related",
+   "source_url": "https://miragather.com/ai",
+   "source_title": "Miragather AI events page (recUeF138Nq40AGHK)",
+   "accessed_on": "2026-12-14",
+   "quoted_spans": [
+    {
+     "capture": "captures/discovery/miragather-ai.html",
+     "quote": "We're back at Saxo Bank for the first Copenhagen meetup of 2027. Developers and engineering leads who use Claude Code in their daily work give practitioner talks."
+    },
+    {
+     "capture": "captures/discovery/miragather-ai.html",
+     "quote": "Somewhere in Gentofte, Denmark. RSVP to see exact location."
+    }
+   ],
+   "verification_questions": [
+    "Which venue is printed for the 2027-01-21 meetup — Saxo Bank or Gentofte? Confirm with the organiser."
+   ]
+  }
+ ],
+ "excluded_sources": [
+  {
+   "source": "aitinkerers.org/all_cities",
+   "capture": "captures/discovery/aitinkerers-all-cities.html",
+   "reason": "HTTP 403 Cloudflare challenge shell on 2026-12-14; no Copenhagen rows visible. Recorded as a challenge shell."
+  },
+  {
+   "source": "luma.com/decentralized_ai_events?period=past",
+   "capture": "captures/discovery/luma-decentralized-ai-past.html",
+   "reason": "Past-events list is client-rendered; the capture prints 8 past-event start timestamps (2025-03-29 … 2026-10-10) but no event names, venues or Copenhagen rows, so the owner's own past events are unknown from it."
+  },
+  {
+   "source": "miragather.com (home) + miragather.com/?tab=side",
+   "capture": "captures/discovery/miragather-home.html",
+   "reason": "The 2027-dated events on the home/side captures are global (CES Las Vegas 2027-01-06..09, PEER Summit Sundance 2027-01-08..10, FIC Davos 2027-01-18, Singapore Fintech Festival 2027-11-10..12, FinTech R:Evolution Paris 2027-03-31, Fintech Week CEE Prague 2027-05-24..28 provisional). 'Copenhagen FinTech' appears as an organiser/series name (rec4lFei0qYgc7jwQ) with no dated 2027 Copenhagen event in the capture — excluded as not organiser-dated Copenhagen 2027."
+  }
+ ],
+ "counts": {
+  "dated_2027_copenhagen_events": 1,
+  "excluded_sources": 3
+ }
+}

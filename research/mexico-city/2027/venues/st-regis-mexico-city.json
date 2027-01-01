@@ -1,0 +1,350 @@
+{
+ "access_issues": [
+  "The official sales PDF (60 MB) was captured at T32 (captures/discovery/st-regis-sales-pdf.pdf); its text layer was extracted at deep-dive via pypdf (scratch stregis_pdf_text.txt) — the per-room chart + contact lines are capture content.",
+  "The contact snippet 'ventas.mexicocity@stregis.com' + '+52 (55) 5228 1818' is RESOLVED in the sales PDF contact block ('Paseo de la Reforma 439, Mexico City, Mexico t. +52 (55) 5228 1818 m. ventas.mexicocity@stregis.com Sindy Rivas Bruno Ávila Raúl Quiroga') — the T32 'snippet only, verify at deep-dive' label is corrected."
+ ],
+ "accessed_on": "2026-12-08",
+ "address": "Paseo de la Reforma 439, Colonia Cuauhtemoc, Mexico City, Mexico, 06500",
+ "address_note": "Marriott events capture JSON-LD 'address: \"Paseo de la Reforma 439, Colonia Cuauhtemoc, Mexico City, Mexico, 06500\"' + address block 'Paseo de la Reforma 439, Colonia Cuauhtemoc,'. The official sales PDF contact line carries 'Paseo de la Reforma 439, Mexico City, Mexico'.",
+ "address_verified_from": [
+  "captures/discovery/st-regis-events.html (JSON-LD 'Paseo de la Reforma 439, Colonia Cuauhtemoc, Mexico City, Mexico, 06500')",
+  "captures/discovery/st-regis-sales-pdf.pdf (contact line 'Paseo de la Reforma 439, Mexico City, Mexico')"
+ ],
+ "booking_path": {
+  "official": {
+   "route": "marriott events page planning form; marriott events capture: telephone '+52 55-52281818' (JSON-LD); the sales PDF's search result lists ventas.mexicocity@stregis.com and t. +52 (55) 5228 1818 — snippet only, verify at deep-dive; cvent 'Contact us' route. Booking route: https://www.marriott.com/en-us/hotels/mexxr-the-st-regis-mexico-city/events/.",
+   "capture": "captures/discovery/st-regis-events.html",
+   "quotes": []
+  },
+  "agency": {
+   "route": null,
+   "captures": []
+  }
+ },
+ "booking_url": "https://www.marriott.com/en-us/hotels/mexxr-the-st-regis-mexico-city/events/",
+ "candidate_source": {
+  "name": "The St. Regis Mexico City",
+  "source_url": "https://www.marriott.com/en-us/hotels/mexxr-the-st-regis-mexico-city/events/",
+  "accessed_on": "2026-12-08",
+  "capture": "captures/discovery/st-regis-events.html",
+  "capacity_public": "12 Event Rooms / 1828 SQ MT / 450 Capacity Largest Space / 8 Breakout Rooms; Astor A U-Shape 50; John Jacob 12-30; Astor Ballroom 450.",
+  "fit_reason": "Marriott hotel on Paseo de la Reforma (439) with a 12-room inventory and a per-room chart in the official sales PDF; Astor A U-Shape 50 at the target; in-house Astor Catering indicated."
+ },
+ "capacity_basis": "Astor A U-Shape 50 (sales PDF chart) sits exactly at the 50-person working-session target; John Jacob rooms 12-30 for small groups; Astor Ballroom 450-500 for large formats.",
+ "capacity_comfortable": 50,
+ "capacity_note": "The St. Regis publishes a 12-room inventory (1828 SQ MT, 450 largest space, 8 breakout rooms) on the events capture, and the official sales PDF carries the full per-room chart: Astor (Theater 500/Schoolroom 380/Reception 500/Banquet 450), Astor A (180/120/U-Shape 50/200/190), Astor B (140/80/40/170/130), Astor C (140/80/38/160/130), Diamond/Potentia/John Jacob/Caroline/Bloom banquet+theatre figures. A 50-person working session fits Astor A (U-Shape 50) exactly.",
+ "capacity_public_stated": [
+  {
+   "space": "Venue stats",
+   "capacity": "12 Event Rooms / 1828 SQ MT Total Event Space / 450 Capacity Largest Space / 8 Breakout Rooms",
+   "capture": "captures/discovery/st-regis-events.html",
+   "locator": "stats block '12 Event Rooms 1828 SQ MT Total Event Space 450 Capacity Largest Space 8 Breakout Rooms' (the capture label is 'Breakout Rooms')"
+  },
+  {
+   "space": "Astor Ballroom",
+   "capacity": "maximumAttendeeCapacity 450 (JSON-LD; 8718.8 sq ft); sales PDF 'Astor Ballroom · 8337 sq ft · Banquet – up to 450 people'; cvent totalSpace imperialValue 8858.7",
+   "capture": "captures/discovery/st-regis-events.html + captures/discovery/st-regis-sales-pdf.pdf + captures/discovery/st-regis-cvent.html",
+   "locator": "JSON-LD 'astor ballroom','maximumattendeecapacity':'450'; PDF 'Astor Ballroom · 8337 sq ft · Banquet – up to 450 people'; cvent 'Astor Ballroom\",\"totalSpace\":{\"imperialValue\":8858.702087123129'"
+  },
+  {
+   "space": "Meeting Room chart (sales PDF)",
+   "capacity": "Astor: Theater 500 / Schoolroom 380 / U-Shape -- / Reception 500 / Banquet 450 (8,864 sq ft); Astor A: 180/120/50/200/190 (3,948); Astor B: 140/80/40/170/130 (2,591); Astor C: 140/80/38/160/130 (2,277)",
+   "capture": "captures/discovery/st-regis-sales-pdf.pdf",
+   "locator": "'Meeting Room Dimensions Area (sq.ft) Theater Schoolroom U-Shape Reception Banquet Astor 120.1X73.8x18.4 8,864 500 380 -- 500 450 Astor A 53.5x73.8x18.4 3,948 180 120 50 200 190 Astor B 35.1X73.8x18.4 2,591 140 80 40 170 130 Astor C 30.8x73.8x18.4 2,277 140 80 38 160 130' (pypdf-extracted text layer)"
+  },
+  {
+   "space": "Banquet list (sales PDF)",
+   "capacity": "Astor Ballroom 450 / Astor A 216 / Astor B 144 / Astor C 144 / Diamond A 72 / Diamond B 72 / Potentia A Theater 40 / Potentia B Theater 18 / John Jacob I 12 / II 30 / III 15 / IV 15",
+   "capture": "captures/discovery/st-regis-sales-pdf.pdf",
+   "locator": "'Astor Ballroom · 8337 sq ft · Banquet – up to 450 people Astor A · 3713 sq ft · Banquet – up to 216 people ...' + 'John Jacob I · Theater – up to 12 people John Jacob II · Theater – up to 30 people John Jacob III · Theater – up to 15 people John Jacob IV · Theater – up to 15 people'"
+  },
+  {
+   "space": "John Jacob Astor I",
+   "capacity": "maximumAttendeeCapacity 12 (JSON-LD)",
+   "capture": "captures/discovery/st-regis-events.html",
+   "locator": "'john jacob astor i','maximumattendeecapacity':'12'"
+  }
+ ],
+ "category": "hotel-conference-venue",
+ "catering_policy": "in-house catering indicated ('Astor Catering services including bento'); confirm scope and pricing.",
+ "city": "mexico-city",
+ "city_slug": "mexico-city",
+ "closing_time": null,
+ "cost_basis": "unknown — no venue rental rate in any capture; the cvent capture carries 'Groups Promotion 2026-2027 $350.00 11/01/2026 - 12/31/2026' (a room-night group promotion, not an event-rental rate).",
+ "cost_evidence": {
+  "value": null,
+  "status": "No venue rental rate published on any captured page (events, cvent, sales PDF — checked 2026-12-08). The cvent 'Groups Promotion 2026-2027 $350.00 11/01/2026 - 12/31/2026' is a room-night promotion, not a rental rate. cost_unknown question raised.",
+  "capture": "captures/discovery/st-regis-cvent.html",
+  "quotes": [
+   "Groups Promotion 2026-2027 $350.00 11/01/2026 - 12/31/2026"
+  ]
+ },
+ "cost_local_amount": null,
+ "cost_local_currency": null,
+ "cost_rate_unit": "unknown",
+ "estimated_cost_usd": null,
+ "estimated_hours": null,
+ "event_context": {
+  "event": "Decentralized AI Day",
+  "attendance_target": "50 attendees (T32 card global contract; T33 card)",
+  "time_window": "preferred 09:00-21:00; acceptable 09:00-17:00 if the venue is strong (T32 card)",
+  "soft_budget_usd": 5000,
+  "planning_year": 2027,
+  "date_rule": "never recommend a date (T32 card)",
+  "source": "T32 card body (scope + hard rules) and research/mexico-city/2027/candidates.json event_context"
+ },
+ "event_window": {
+  "supports_09_17_day": "unknown — no event access hours or booking windows are published on any captured page.",
+  "note": "Question for the venue: what are the access hours on a booked event day (09:00-21:00 preferred, 09:00-17:00 acceptable)?",
+  "capture": "captures/discovery/st-regis-events.html"
+ },
+ "event_window_evidence": null,
+ "event_window_status": "unknown",
+ "food_drink_checks": {
+  "venue_catering": {
+   "status": "in_house_catering_indicated",
+   "detail": "events capture: 'Astor Catering services including bento'; cvent amenity: 'Onsite catering'. In-house catering indicated; confirm scope.",
+   "capture": "captures/discovery/st-regis-events.html",
+   "quotes": [
+    "Astor Catering services including bento",
+    "Onsite catering"
+   ],
+   "question": "Confirm catering scope and pricing for a 50-pax corporate event."
+  },
+  "delivery_allowed": {
+   "status": "unknown",
+   "detail": "Not stated in any capture.",
+   "question": "May outside delivery be brought in, and what are the load-in arrangements?",
+   "captures": []
+  },
+  "alcohol_allowed": {
+   "status": "unknown_event_licence_question",
+   "detail": "Hotel bars are never a yes for event service.",
+   "question": "May alcohol be served at a privately-organised event (event-licence question — never assumed)? Route: hotel events office + permits of the Cuauhtémoc alcaldía for the captured address (Paseo de la Reforma 439, Colonia Cuauhtémoc); the address's tax office (SAT delegación) is not stated in any capture — verify, never a desk assignment."
+  }
+ },
+ "generated_at": "2026-12-08",
+ "generated_by": "jnr-research",
+ "geo": {
+  "method": "Nominatim geocode AFTER address verification (Marriott events JSON-LD + the official sales PDF contact line agree on Paseo de la Reforma 439, Colonia Cuauhtémoc 06500). Hit: hotel node 'Torre Libertad, 439, Avenida Paseo de la Reforma, Cuauhtémoc, Condesa' at 19.4257923, -99.1723835 - venue-level (St. Regis occupies Torre Libertad).",
+  "address_verified_from": "captures/discovery/st-regis-events.html (JSON-LD 'address: \"Paseo de la Reforma 439, Colonia Cuauhtemoc, Mexico City, Mexico, 06500\"' + address block) + captures/discovery/st-regis-sales-pdf.pdf (contact line 'Paseo de la Reforma 439, Mexico City, Mexico')",
+  "nominatim_result": "HIT 19.4257923, -99.1723835 'Torre Libertad, 439, Avenida Paseo de la Reforma, Cuauhtémoc, Condesa, Ciudad de México, Cuauhtémoc, Ciudad de México, 06500, México' (type=hotel; venue-level (hotel node 'Torre Libertad, 439, Avenida Paseo de la Reforma')).",
+  "precision": "venue-level (hotel node 'Torre Libertad, 439, Avenida Paseo de la Reforma')",
+  "capture": "captures/geo/st-regis-mexico-city-nominatim.json",
+  "source_capture": "captures/discovery/st-regis-events.html",
+  "failed_lookups": []
+ },
+ "hourly_rate_local": null,
+ "hourly_rate_usd": null,
+ "latitude": 19.4257923,
+ "longitude": -99.1723835,
+ "max_booking_hours": null,
+ "name": "The St. Regis Mexico City",
+ "needs_human_verify": true,
+ "notes": [
+  "The T32 residual 'St. Regis PDF per-room charts snippet-only pending deep-dive re-extraction' is RESOLVED: the pypdf-extracted text layer carries the full per-room chart (Astor 500/380/--/500/450; Astor A 180/120/50/200/190; Astor B 140/80/40/170/130; Astor C 140/80/38/160/130) + the banquet list (Astor Ballroom 450, Astor A 216, B 144, C 144, Diamond A 72, Diamond B 72, Potentia A 40, B 18, John Jacob I 12/II 30/III 15/IV 15). The T32 snippet-only figures (Astor C theatre 140, Diamond A 72, John Jacob II 30) are all confirmed in the extracted text.",
+  "The cvent 'Groups Promotion 2026-2027 $350.00 11/01/2026 - 12/31/2026' is a room-night promotion, not a venue-rental rate (recorded per T32).",
+  "Sales-PDF contact block: 't. +52 (55) 5228 1818 m. ventas.mexicocity@stregis.com' + named contacts (Sindy Rivas, Bruno Ávila, Raúl Quiroga)."
+ ],
+ "opening_hours": "unknown — no access/opening hours published on any captured page.",
+ "photos": {
+  "operator_gallery": {
+   "source": "Venue/agent page images extracted from the cited captures (T32 discovery + T33 deep-dive); view kinds derived from filename/alt, NOT visually verified.",
+   "count": 10,
+   "files": [
+    {
+     "file": "xr-xr-logo-l-w-15006.png",
+     "url": "https://cache.marriott.com/content/dam/marriott-digital/xr/global-property-shared/en_us/logo/assets/xr-xr-logo-l-w-15006.png",
+     "http_status": null,
+     "verified_on": "2026-12-08",
+     "capture": "captures/discovery/st-regis-events.html",
+     "view_kind": "logo/icon (not a room view)"
+    },
+    {
+     "file": "xr-xr-logo-l-33456.png",
+     "url": "https://cache.marriott.com/content/dam/marriott-digital/xr/global-property-shared/en_us/logo/assets/xr-xr-logo-l-33456.png",
+     "http_status": null,
+     "verified_on": "2026-12-08",
+     "capture": "captures/discovery/st-regis-events.html",
+     "view_kind": "logo/icon (not a room view)"
+    },
+    {
+     "file": "pdt-0513-DCA-125892172130576.png",
+     "url": "/content/dam/marriott-digital/digital-merchandising/us-canada/en_us/cobrand-cards/assets/pdt-0513-DCA-125892172130576.png",
+     "http_status": null,
+     "verified_on": "2026-12-08",
+     "capture": "captures/discovery/st-regis-events.html",
+     "view_kind": "Credit Card (alt-derived; not visually verified)"
+    },
+    {
+     "file": "xr-mexxr-diamond-terrace-20224:Wide-Hor",
+     "url": "https://marriott.scene7.com/is/image/marriotts7prod/xr-mexxr-diamond-terrace-20224:Wide-Hor?wid=2880&amp;fit=constrain",
+     "http_status": null,
+     "verified_on": "2026-12-08",
+     "capture": "captures/discovery/st-regis-events.html",
+     "view_kind": "Meeting Room, terrace outdoor with seating (alt-derived; not visually verified)"
+    },
+    {
+     "file": "mexxr-exterior-2960:Wide-Hor",
+     "url": "https://marriott.scene7.com/is/image/marriotts7prod/mexxr-exterior-2960:Wide-Hor?wid=1336&amp;fit=constrain",
+     "http_status": null,
+     "verified_on": "2026-12-08",
+     "capture": "captures/discovery/st-regis-events.html",
+     "view_kind": "og:image (social preview; not a room view)"
+    },
+    {
+     "file": "82c498cf267a4e3fbf90911997b1c945_large!_!8eb6640901a8c524c10fdb0b41",
+     "url": "https://images.cvent.com/csn/7c1567fa-e42d-4806-bca1-3ee2a5df9d62/images/82c498cf267a4e3fbf90911997b1c945_large!_!8eb6640901a8c524c10fdb0b41",
+     "http_status": null,
+     "verified_on": "2026-12-08",
+     "capture": "captures/discovery/st-regis-cvent.html",
+     "view_kind": "Venue image (alt-derived; not visually verified)"
+    },
+    {
+     "file": "image",
+     "url": "/venues/_next/image?url=https%3A%2F%2Fwww.cfmedia.vfmleonardo.com%2FimageRepo%2F2%2F0%2F213%2F414%2F860%2Fi4Q9LQRnc0K1plvm6HKF1w_Junior_Suit",
+     "http_status": null,
+     "verified_on": "2026-12-08",
+     "capture": "captures/discovery/st-regis-cvent.html",
+     "view_kind": "Venue image (alt-derived; not visually verified)"
+    },
+    {
+     "file": "image",
+     "url": "/venues/_next/image?url=https%3A%2F%2Fimg.youtube.com%2Fvi%2FWVB9EAosNh4%2Fhqdefault.jpg&amp;w=1920&amp;q=80",
+     "http_status": null,
+     "verified_on": "2026-12-08",
+     "capture": "captures/discovery/st-regis-cvent.html",
+     "view_kind": "Venue image (alt-derived; not visually verified)"
+    },
+    {
+     "file": "ebcea47a13714784bc9c2d599441dc78_large!_!897e6d8859ebdd1c9bb7cb8142",
+     "url": "https://images.cvent.com/csn/7c1567fa-e42d-4806-bca1-3ee2a5df9d62/images/ebcea47a13714784bc9c2d599441dc78_large!_!897e6d8859ebdd1c9bb7cb8142",
+     "http_status": null,
+     "verified_on": "2026-12-08",
+     "capture": "captures/discovery/st-regis-cvent.html",
+     "view_kind": "Venue image (alt-derived; not visually verified)"
+    },
+    {
+     "file": "82c498cf267a4e3fbf90911997b1c945_large!_!8eb6640901a8c524c10fdb0b41",
+     "url": "https://images.cvent.com/csn/7c1567fa-e42d-4806-bca1-3ee2a5df9d62/images/82c498cf267a4e3fbf90911997b1c945_large!_!8eb6640901a8c524c10fdb0b41",
+     "http_status": null,
+     "verified_on": "2026-12-08",
+     "capture": "captures/discovery/st-regis-cvent.html",
+     "view_kind": "og:image (social preview; not a room view)"
+    }
+   ],
+   "rights": "Operator/agent site via T32 discovery captures; no image-licence statement in the captures — research reference only, no redistribution rights recorded.",
+   "captures": [
+    "captures/discovery/st-regis-cvent.html",
+    "captures/discovery/st-regis-events.html"
+   ],
+   "note": "Marriott events + cvent venue images by filename/alt; image content not visually verified (allowlist decisions belong to the photo card). The 60 MB sales PDF carries the per-room chart (text layer extracted via pypdf)."
+  },
+  "wikimedia": "Not used — the operator's own gallery depicts the venue (rule: Wikimedia only where it depicts the room).",
+  "withheld": []
+ },
+ "rate_currency": null,
+ "rate_estimate_note": null,
+ "record": "run-a-venue-deep-dive/1",
+ "recording_suitability": "partial — live-streaming support + TV Production service offered; no self-run recording policy stated.",
+ "schema_note": "Follows the Munich precedent structure (research/munich/2027/venues/), the Chicago T04 set, the Dubai T14 set and the Auckland T24 set - 62 keys, key-set identical. Deep-dive research record; the authoritative store-schema gate is the later deep-dive->store bridge. Mexico City additions: (1) every photo file carries a 'view_kind' derived from filename/alt context - image content NOT visually verified (no vision tooling in this lane; allowlist decisions belong to the photo card, per the T14/T24 ruling); (2) closed-venue rows are retained with venue_status 'closed' (Chicago congress-theater labelling convention); (3) fused AV+Wi-Fi verification questions are split into separate screen and wifi kinds per ruling #200; (4) prices: MXN local amounts where published, USD conversion via the FX capture (MXN->USD 0.050452, 2026-12-08); W Mexico City catering is published in USD (no conversion applies); (5) coordinates are JSON numbers from Nominatim captures AFTER address verification; failed lookups preserved; coordinate strings carried by venue sites (Citibanamex venue_lat/lng, Paragon og, Cuajimalpa JSON-LD geo, Ritz Brinda geo) are recorded as captured alternatives in geo.method, not adopted as the record lat/lon.",
+ "screen_status": "confirmed",
+ "slug": "st-regis-mexico-city",
+ "slug_rule_note": "slug = venue name lowercased, non-alphanumerics to hyphens (Munich precedent, t_f54d3d31; Dubai T14 + Auckland T24 same rule; T32 discovery slugs followed).",
+ "source_title": "Events & Weddings | The St. Regis Mexico City",
+ "source_title_note": null,
+ "source_url": "https://www.marriott.com/en-us/hotels/mexxr-the-st-regis-mexico-city/events/",
+ "sources": [
+  {
+   "url": "https://www.marriott.com/en-us/hotels/mexxr-the-st-regis-mexico-city/events/",
+   "title": "Events & Weddings | The St. Regis Mexico City",
+   "http_code": "200",
+   "accessed_on": "2026-12-08",
+   "capture": "captures/discovery/st-regis-events.html",
+   "role": "candidate source (T32 discovery capture): stats '12 Event Rooms / 1828 SQ MT / 450 Capacity Largest Space / 8 Breakout Rooms', 'Astor Catering services including bento', John Jacob rooms copy, address 'Paseo de la Reforma 439, Colonia Cuauhtemoc' + telephone '+52 55-52281818'"
+  },
+  {
+   "url": "https://www.cvent.com/venues/mexico-city/luxury-hotel/the-st-regis-mexico-city/venue-7c1567fa-e42d-4806-bca1-3ee2a5df9d62",
+   "title": null,
+   "http_code": "200",
+   "accessed_on": "2026-12-08",
+   "capture": "captures/discovery/st-regis-cvent.html",
+   "role": "'Astor Ballroom' totalSpace imperialValue 8858.7 + 'Onsite catering' + 'Groups Promotion 2026-2027 $350.00 11/01/2026 - 12/31/2026' (room-night promotion, not rental)"
+  },
+  {
+   "url": "https://srmexicocityinfo.com/pdf/StRegisCDMX-Sales.pdf",
+   "title": "St. Regis Mexico City sales PDF (60 MB)",
+   "http_code": "200",
+   "accessed_on": "2026-12-08",
+   "capture": "captures/discovery/st-regis-sales-pdf.pdf",
+   "role": "official sales PDF (captured at T32): per-room chart (Astor/Astor A/B/C Theater-Schoolroom-U-Shape-Reception-Banquet) + banquet list (Astor 450 ... John Jacob I-IV) + contact block 't. +52 (55) 5228 1818 m. ventas.mexicocity@stregis.com' (pypdf-extracted text layer at deep-dive)"
+  },
+  {
+   "url": "https://nominatim.openstreetmap.org/search?format=jsonv2&limit=3&addressdetails=1&q=Paseo%20de%20la%20Reforma%20439%2C%20Cuauht%C3%A9moc%2C%20Ciudad%20de%20M%C3%A9xico",
+   "title": "Nominatim geocode response (JSON)",
+   "http_code": "200",
+   "accessed_on": "2026-12-08",
+   "capture": "captures/geo/st-regis-mexico-city-nominatim.json",
+   "role": "coordinate derivation: hotel node 'Torre Libertad, 439, Avenida Paseo de la Reforma' at the verified address"
+  }
+ ],
+ "task": "t_a5ad38a5",
+ "technical_facts": {
+  "screen": {
+   "status": "confirmed",
+   "evidence": "events capture Equipment and Services list: 'Audio-Visual Equipment AV Technician LCD Projector Microphone TV TV Production Service Provider Teleconferencing Wired Internet Wireless Internet' — LCD Projector + TV published as standard AV equipment.",
+   "captures": [
+    "captures/discovery/st-regis-events.html"
+   ]
+  },
+  "wifi": {
+   "status": "confirmed",
+   "evidence": "events capture Equipment and Services list: 'Wired Internet Wireless Internet' + 'Teleconferencing'.",
+   "captures": [
+    "captures/discovery/st-regis-events.html"
+   ]
+  },
+  "recording": {
+   "status": "partial",
+   "evidence": "events capture: 'live-streaming support to facilitate hybrid meetings with virtual attendees' + 'Hybrid Meetings We work with you to redefine and reimagine how your meeting spaces in Mexico City will drive sucess. We understand that some events may require remote solutions.' + 'TV Production Service Provider' — streaming/production services offered; no self-run recording policy stated.",
+   "captures": [
+    "captures/discovery/st-regis-events.html"
+   ]
+  },
+  "catering": {
+   "status": "in_house_catering_indicated",
+   "evidence": "'Astor Catering services including bento' (events) + 'Onsite catering' (cvent).",
+   "captures": [
+    "captures/discovery/st-regis-events.html",
+    "captures/discovery/st-regis-cvent.html"
+   ]
+  }
+ },
+ "transit": {
+  "status": "unknown",
+  "detail": "No station named in the marriott events capture.",
+  "question": "Confirm the nearest Metro station for Paseo de la Reforma 439.",
+  "captures": []
+ },
+ "venue_status": "open",
+ "venue_status_note": "Operating Marriott hotel on Paseo de la Reforma; the events page is live (200); the official 60 MB sales PDF was captured at T32 and its text layer extracted at deep-dive (per-room chart + contacts resolved).",
+ "verification_question_kinds": [
+  "cost_unknown",
+  "alcohol_licence",
+  "recording",
+  "availability",
+  "delivery",
+  "transit_unknown",
+  "wifi_unknown"
+ ],
+ "verification_questions": [
+  "Cost: no published venue rental rate (the cvent $350 promotion is a room-night deal). Request a written quote for Astor A (U-Shape 50) for a 09:00-17:00 day — does it stay within the USD 5,000 soft budget?",
+  "Hours: what are the event access hours (09:00-21:00 preferred, 09:00-17:00 acceptable)?",
+  "Alcohol: may alcohol be served at a privately-organised event (event-licence question — never assumed)?",
+  "Recording: is self-run recording/streaming permitted in hired rooms? No policy stated.",
+  "Delivery: are catering deliveries/self-arranged caterers allowed and what are the load-in arrangements?",
+  "Transit: confirm the nearest Metro station for Paseo de la Reforma 439.",
+  "Wi-Fi: confirm Wi-Fi availability in the hired spaces (no statement resolved in the captures)."
+ ],
+ "wifi_status": "confirmed"
+}

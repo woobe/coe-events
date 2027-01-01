@@ -1,0 +1,375 @@
+{
+  "schema_version": "city-reviewed-inputs/1",
+  "city_slug": "riga-lv",
+  "event_context": {
+    "attendance": 50,
+    "duration_hours": 8,
+    "preferred_duration_hours": 12,
+    "preferred_window": "09:00–21:00",
+    "start_local": "09:00",
+    "soft_budget_usd": 5000
+  },
+  "holiday_registry": {
+    "host_jurisdiction_id": "LV:riga",
+    "public_jurisdiction_id": "LV",
+    "edition_note": "Registry edition school_holidays-00fa3b37.json, sha256 00fa3b376a4588ce617e5688c55a0a30611cec834578c4633dccf4630658bf71; LV 16 public_holiday rows + 27 coverage rows, LV:riga 5 school_holiday rows + 10 coverage rows (37 coverage rows); ledger 155 scopes / 796 rows, ledger_revision 2.",
+    "lv_public_holiday_rows": 16,
+    "lv_riga_school_rows": 5,
+    "declared_gaps": [
+      {
+        "kind": "event_sources_blocked",
+        "verified_at": "2026-12-30",
+        "text": "miragather.com, miragather.com/?tab=side and miragather.com/ai are Cloudflare 403 blocks (captures/miragather_*.html); aitinkerers.org/all_cities loaded (HTTP 200, 489 KB; captures/aitinkerers_all_cities.html) and lists \"Cities (287)\" with no Riga or Latvia entry (\"Riga\" 0, \"Latvia\" 0 in the saved page); it is not a challenge shell and is not counted as evidence of a Riga event."
+      },
+      {
+        "kind": "owner_calendar",
+        "verified_at": "2026-12-30",
+        "text": "luma.com/decentralized_ai_events?period=past (captures/luma_decentralized_past.html) prints two 2027 organiser-dated events outside Riga (2027-02-27 Lisboa, 2027-03-13 Boston); both appear in events_2027.json as excluded_other_city. Zero dated 2027 Riga events are attested."
+      },
+      {
+        "kind": "opening_hours",
+        "verified_at": "2026-12-30",
+        "text": "Most captures print no opening or closing clock hour; event_window_status unknown is declared for 20 rooms with an event_window question. HireSpace room captures and the Avalon operator page print explicit 08:00–22:00, 09:00–17:00 or 09:00–23:00 windows."
+      }
+    ],
+    "calendar_conflict_rows": 20
+  },
+  "local_requirements": {
+    "language": "Latvian; English widely used in business venues",
+    "currency": "EUR",
+    "fx_basis": "ECB daily reference XML 2026-12-29: EUR 1 = USD 1.0662 (captures_src/fx_ecb_latest.xml)"
+  },
+  "brief": {
+    "attendance": 50,
+    "preferred_window": "09:00–21:00",
+    "acceptable_window": "09:00–17:00 if the venue is strong",
+    "soft_budget_usd": 5000,
+    "calendar": "2027 only; never recommend a date"
+  },
+  "access_date": "2026-12-30",
+  "declared_gaps": [
+    {
+      "kind": "photos",
+      "verified_at": "2026-12-30",
+      "text": "Declared photo gap: no operator image naming a specific room was downloaded; all 30 room records in photos.raw.json are withheld with empty_state_reason no_downloaded_room_photo and four view_kinds_needed (exterior, room_wide, screen_wall, access_route)."
+    },
+    {
+      "kind": "accessibility",
+      "verified_at": "2026-12-30",
+      "text": "12 rooms print an access value (\"Disabled Access\", \"Wheelchair accessible\", \"Accessible for Guests with Disabilities\" etc.), including hotel-level phrases recorded with their scope; the other 18 rooms print no room-specific access value and carry a material accessibility verification question (18 questions)."
+    },
+    {
+      "kind": "transit",
+      "verified_at": "2026-12-30",
+      "text": "Three rooms print a nearby named station (Riga Central Railway Station in two Avalon captures; \"Riga Train Station, 167 m (3 min walk)\" and \"Station Rīga Pasažieru, 186 m (3 min walk)\" in captures/venue_spaces_novira.html for MR-01); the other 27 rooms have unknown named transit stations, with an explicit transit_quote and a location question."
+    },
+    {
+      "kind": "coordinate_provenance",
+      "verified_at": "2026-12-30",
+      "text": "All 30 rooms are backed by 19 distinct saved geocoder responses in captures/geo/; 0 rooms unsourced. Every address and coordinate comes from those saved responses, not listing text."
+    },
+    {
+      "kind": "event_sources_blocked",
+      "verified_at": "2026-12-30",
+      "text": "miragather.com, miragather.com/?tab=side and miragather.com/ai are Cloudflare 403 blocks (captures/miragather_*.html); aitinkerers.org/all_cities loaded (HTTP 200, 489 KB; captures/aitinkerers_all_cities.html) and lists \"Cities (287)\" with no Riga or Latvia entry (\"Riga\" 0, \"Latvia\" 0 in the saved page); it is not a challenge shell and is not counted as evidence of a Riga event."
+    },
+    {
+      "kind": "owner_calendar",
+      "verified_at": "2026-12-30",
+      "text": "luma.com/decentralized_ai_events?period=past (captures/luma_decentralized_past.html) prints two 2027 organiser-dated events outside Riga (2027-02-27 Lisboa, 2027-03-13 Boston); both appear in events_2027.json as excluded_other_city. Zero dated 2027 Riga events are attested."
+    },
+    {
+      "kind": "opening_hours",
+      "verified_at": "2026-12-30",
+      "text": "Most captures print no opening or closing clock hour; event_window_status unknown is declared for 20 rooms with an event_window question. HireSpace room captures and the Avalon operator page print explicit 08:00–22:00, 09:00–17:00 or 09:00–23:00 windows."
+    },
+    {
+      "kind": "pricing",
+      "verified_at": "2026-12-30",
+      "text": "Three rooms print no price (Bolero, Islande A+B+C, Elefant 1); cost_basis unknown and no USD figure is estimated. Of 27 printed prices, 11 are hourly, 13 are day/8-hour (including Stabu Sēta \"8h - €120\"), 2 are per-person packages and 1 is an event minimum spend (Workland Verde \"€500 / Minimum spend\"). Hartmaņa muiža EUR 30/hour is the combined rooms + territory rate (EUR 20/hour for rooms or territory alone), disclosed in the record."
+    },
+    {
+      "kind": "closed_venues",
+      "verified_at": "2026-12-30",
+      "text": "Three historical/held-out records are separated in venues.closed.json: Albert Hotel prints \"Permanently Closed\" (Wanderlog), Great Guild prints \"Temporarily closed\" and \"Closed for reconstruction until 2026.\" (MeetRiga), and Radisson Blu Ridzene has only a 60-byte JS/ad-blocker capture (\"Please enable JS and disable any ad blocker\") with no usable evidence; all three are held out of active scoring."
+    }
+  ],
+  "venue_coordinates": {
+    "Amaryllis Hall (NEIBURGS Hotel)": {
+      "latitude": 56.9483928,
+      "longitude": 24.1055222,
+      "geo": "https://nominatim.openstreetmap.org/search?q=Jauniela+25%2F27%2C+R%C4%ABga&format=json&addressdetails=1&limit=1",
+      "geo_capture": "captures/geo/geo_jauniela25_27.json",
+      "coordinate_precision": "street_address",
+      "sourced": true
+    },
+    "Lily Hall (NEIBURGS Hotel)": {
+      "latitude": 56.9483928,
+      "longitude": 24.1055222,
+      "geo": "https://nominatim.openstreetmap.org/search?q=Jauniela+25%2F27%2C+R%C4%ABga&format=json&addressdetails=1&limit=1",
+      "geo_capture": "captures/geo/geo_jauniela25_27.json",
+      "coordinate_precision": "street_address",
+      "sourced": true
+    },
+    "Library (NEIBURGS Hotel)": {
+      "latitude": 56.9483928,
+      "longitude": 24.1055222,
+      "geo": "https://nominatim.openstreetmap.org/search?q=Jauniela+25%2F27%2C+R%C4%ABga&format=json&addressdetails=1&limit=1",
+      "geo_capture": "captures/geo/geo_jauniela25_27.json",
+      "coordinate_precision": "street_address",
+      "sourced": true
+    },
+    "Georgs Hall (Konventa Sēta Hotel)": {
+      "latitude": 56.9480302,
+      "longitude": 24.1101906,
+      "geo": "https://nominatim.openstreetmap.org/search?q=Kal%C4%93ju+iela+9%2F11%2C+R%C4%ABga%2C+LV-1050%2C+Latvia&format=json&addressdetails=1&limit=1",
+      "geo_capture": "captures/geo/geo_kaleju9_11.json",
+      "coordinate_precision": "street_address",
+      "sourced": true
+    },
+    "Kampenhauzens Hall (Konventa Sēta Hotel)": {
+      "latitude": 56.9480302,
+      "longitude": 24.1101906,
+      "geo": "https://nominatim.openstreetmap.org/search?q=Kal%C4%93ju+iela+9%2F11%2C+R%C4%ABga%2C+LV-1050%2C+Latvia&format=json&addressdetails=1&limit=1",
+      "geo_capture": "captures/geo/geo_kaleju9_11.json",
+      "coordinate_precision": "street_address",
+      "sourced": true
+    },
+    "Avalon Room (AVALON HOTEL & Conferences)": {
+      "latitude": 56.9454917,
+      "longitude": 24.1120178,
+      "geo": "https://nominatim.openstreetmap.org/search?q=13.+janv%C4%81ra+iela+19%2C+R%C4%ABga%2C+LV-1050%2C+Latvia&format=json&addressdetails=1&limit=1",
+      "geo_capture": "captures/geo/geo_13janvara19.json",
+      "coordinate_precision": "street_address",
+      "sourced": true
+    },
+    "Roof Conference Room (AVALON HOTEL & Conferences)": {
+      "latitude": 56.9454917,
+      "longitude": 24.1120178,
+      "geo": "https://nominatim.openstreetmap.org/search?q=13.+janv%C4%81ra+iela+19%2C+R%C4%ABga%2C+LV-1050%2C+Latvia&format=json&addressdetails=1&limit=1",
+      "geo_capture": "captures/geo/geo_13janvara19.json",
+      "coordinate_precision": "street_address",
+      "sourced": true
+    },
+    "Gravity Conference Hall (Monika Centrum Hotels)": {
+      "latitude": 56.9588943,
+      "longitude": 24.1050303,
+      "geo": "https://nominatim.openstreetmap.org/search?q=Elizabetes+iela+21%2C+R%C4%ABga%2C+LV-1010%2C+Latvia&format=json&addressdetails=1&limit=1",
+      "geo_capture": "captures/geo/geo_elizabetes21.json",
+      "coordinate_precision": "street_address",
+      "sourced": true
+    },
+    "Aurora Conference Hall (Monika Centrum Hotels)": {
+      "latitude": 56.9588943,
+      "longitude": 24.1050303,
+      "geo": "https://nominatim.openstreetmap.org/search?q=Elizabetes+iela+21%2C+R%C4%ABga%2C+LV-1010%2C+Latvia&format=json&addressdetails=1&limit=1",
+      "geo_capture": "captures/geo/geo_elizabetes21.json",
+      "coordinate_precision": "street_address",
+      "sourced": true
+    },
+    "Glory Conference Hall (Monika Centrum Hotels)": {
+      "latitude": 56.9588943,
+      "longitude": 24.1050303,
+      "geo": "https://nominatim.openstreetmap.org/search?q=Elizabetes+iela+21%2C+R%C4%ABga%2C+LV-1010%2C+Latvia&format=json&addressdetails=1&limit=1",
+      "geo_capture": "captures/geo/geo_elizabetes21.json",
+      "coordinate_precision": "street_address",
+      "sourced": true
+    },
+    "Living Room (Zuzeum Art Museum)": {
+      "latitude": 56.9479827,
+      "longitude": 24.134618,
+      "geo": "https://nominatim.openstreetmap.org/search?q=L%C4%81%C4%8Dpl%C4%93%C5%A1a+iela+101%2C+1011+R%C4%ABga%2C+Latvia&format=json&addressdetails=1&limit=1",
+      "geo_capture": "captures/geo/geo_lacplesa101.json",
+      "coordinate_precision": "street_address",
+      "sourced": true
+    },
+    "Main Conference Room (Balcia Residence)": {
+      "latitude": 56.9606731,
+      "longitude": 24.1207226,
+      "geo": "https://nominatim.openstreetmap.org/search?q=Kri%C5%A1j%C4%81%C5%86a+Valdem%C4%81ra+iela+63%2C+R%C4%ABga%2C+LV-1010%2C+Latvia&format=json&addressdetails=1&limit=1",
+      "geo_capture": "captures/geo/geo_valdemara63.json",
+      "coordinate_precision": "street_address",
+      "sourced": true
+    },
+    "MR-01 (Spaces RIGA, Novira Plaza)": {
+      "latitude": 56.9482553,
+      "longitude": 24.1217237,
+      "geo": "https://nominatim.openstreetmap.org/search?q=Marijas+iela+2a%2C+1050+R%C4%ABga%2C+Latvia&format=json&addressdetails=1&limit=1",
+      "geo_capture": "captures/geo/geo_marijas2a.json",
+      "coordinate_precision": "street_address",
+      "sourced": true
+    },
+    "Meeting & Conference Room (Stabu Sēta Residence)": {
+      "latitude": 56.9590006,
+      "longitude": 24.1225009,
+      "geo": "https://nominatim.openstreetmap.org/search?q=Stabu+iela+8%2C+R%C4%ABga%2C+LV-1011%2C+Latvia&format=json&addressdetails=1&limit=1",
+      "geo_capture": "captures/geo/geo_stabu8.json",
+      "coordinate_precision": "street_address",
+      "sourced": true
+    },
+    "Large Hall (Joker klubs)": {
+      "latitude": 56.9664526,
+      "longitude": 24.1004772,
+      "geo": "https://nominatim.openstreetmap.org/search?q=Katr%C4%ABnas+iela+12%2C+R%C4%ABga%2C+LV-1045%2C+Latvia&format=json&addressdetails=1&limit=1",
+      "geo_capture": "captures/geo/geo_katrinas12.json",
+      "coordinate_precision": "street_address",
+      "sourced": true
+    },
+    "Small Hall (Joker klubs)": {
+      "latitude": 56.9664526,
+      "longitude": 24.1004772,
+      "geo": "https://nominatim.openstreetmap.org/search?q=Katr%C4%ABnas+iela+12%2C+R%C4%ABga%2C+LV-1045%2C+Latvia&format=json&addressdetails=1&limit=1",
+      "geo_capture": "captures/geo/geo_katrinas12.json",
+      "coordinate_precision": "street_address",
+      "sourced": true
+    },
+    "Conference Hall (Bella Riga Hotel)": {
+      "latitude": 56.9695008,
+      "longitude": 24.1049372,
+      "geo": "https://nominatim.openstreetmap.org/search?q=Piena+iela+13%2C+Riga%2C+LV-1045%2C+Latvia&format=json&addressdetails=1&limit=1",
+      "geo_capture": "captures/geo/geo_piena13.json",
+      "coordinate_precision": "street_address",
+      "sourced": true
+    },
+    "A – Large Conference Hall (Skanstes City Conference Centre)": {
+      "latitude": 56.9764613,
+      "longitude": 24.1303066,
+      "geo": "https://nominatim.openstreetmap.org/search?q=Skanstes+iela+50%2C+R%C4%ABga%2C+LV-1013%2C+Latvia&format=json&addressdetails=1&limit=1",
+      "geo_capture": "captures/geo/geo_skanstes50.json",
+      "coordinate_precision": "street_address",
+      "sourced": true
+    },
+    "B – Small Conference Hall (Skanstes City Conference Centre)": {
+      "latitude": 56.9764613,
+      "longitude": 24.1303066,
+      "geo": "https://nominatim.openstreetmap.org/search?q=Skanstes+iela+50%2C+R%C4%ABga%2C+LV-1013%2C+Latvia&format=json&addressdetails=1&limit=1",
+      "geo_capture": "captures/geo/geo_skanstes50.json",
+      "coordinate_precision": "street_address",
+      "sourced": true
+    },
+    "A+B – Combined Conference Hall (Skanstes City Conference Centre)": {
+      "latitude": 56.9764613,
+      "longitude": 24.1303066,
+      "geo": "https://nominatim.openstreetmap.org/search?q=Skanstes+iela+50%2C+R%C4%ABga%2C+LV-1013%2C+Latvia&format=json&addressdetails=1&limit=1",
+      "geo_capture": "captures/geo/geo_skanstes50.json",
+      "coordinate_precision": "street_address",
+      "sourced": true
+    },
+    "D – Meeting Room (Skanstes City Conference Centre)": {
+      "latitude": 56.9764613,
+      "longitude": 24.1303066,
+      "geo": "https://nominatim.openstreetmap.org/search?q=Skanstes+iela+50%2C+R%C4%ABga%2C+LV-1013%2C+Latvia&format=json&addressdetails=1&limit=1",
+      "geo_capture": "captures/geo/geo_skanstes50.json",
+      "coordinate_precision": "street_address",
+      "sourced": true
+    },
+    "Conference Hall RASA (Elemental Conference Centre)": {
+      "latitude": 56.9706809,
+      "longitude": 24.1213466,
+      "geo": "https://nominatim.openstreetmap.org/search?q=Skanstes+iela+25%2C+R%C4%ABga%2C+LV-1013%2C+Latvia&format=json&addressdetails=1&limit=1",
+      "geo_capture": "captures/geo/geo_skanstes25.json",
+      "coordinate_precision": "street_address",
+      "sourced": true
+    },
+    "Conference Hall SARMA (Elemental Conference Centre)": {
+      "latitude": 56.9706809,
+      "longitude": 24.1213466,
+      "geo": "https://nominatim.openstreetmap.org/search?q=Skanstes+iela+25%2C+R%C4%ABga%2C+LV-1013%2C+Latvia&format=json&addressdetails=1&limit=1",
+      "geo_capture": "captures/geo/geo_skanstes25.json",
+      "coordinate_precision": "street_address",
+      "sourced": true
+    },
+    "Meeting Room (Workland Verde)": {
+      "latitude": 56.9633549,
+      "longitude": 24.1133543,
+      "geo": "https://nominatim.openstreetmap.org/search?q=Roberta+Hir%C5%A1a+iela+1%2C+R%C4%ABga%2C+LV-1045%2C+Latvia&format=json&addressdetails=1&limit=1",
+      "geo_capture": "captures/geo/geo_roberta_hirsa1.json",
+      "coordinate_precision": "street_address",
+      "sourced": true
+    },
+    "Ballroom ABC (Park Inn by Radisson Riga Valdemara)": {
+      "latitude": 56.9466208,
+      "longitude": 24.0772128,
+      "geo": "https://nominatim.openstreetmap.org/search?q=Krogus+iela+1%2C+R%C4%ABga%2C+LV-1048%2C+Latvia&format=json&addressdetails=1&limit=1",
+      "geo_capture": "captures/geo/geo_krogus1.json",
+      "coordinate_precision": "street_address",
+      "sourced": true
+    },
+    "Hartmaņa muiža Hall Complex (Sarkanā + Zaļā zāle)": {
+      "latitude": 56.9439896,
+      "longitude": 24.0704759,
+      "geo": "https://nominatim.openstreetmap.org/search?q=Kalnciema+iela+28%2C+R%C4%ABga%2C+Latvia&format=json&addressdetails=1&limit=1",
+      "geo_capture": "captures/geo/geo_kalnciema28.json",
+      "coordinate_precision": "street_address",
+      "sourced": true
+    },
+    "Conference Room (Bolero Shopping)": {
+      "latitude": 56.9312762,
+      "longitude": 24.037569,
+      "geo": "https://nominatim.openstreetmap.org/search?q=Lielirbes+iela+27%2C+R%C4%ABga%2C+LV-1045%2C+Latvia&format=json&addressdetails=1&limit=1",
+      "geo_capture": "captures/geo/geo_lielirbes27.json",
+      "coordinate_precision": "street_address",
+      "sourced": true
+    },
+    "A+B+C Conference Hall (Riga Islande Hotel)": {
+      "latitude": 56.9512011,
+      "longitude": 24.0839526,
+      "geo": "https://nominatim.openstreetmap.org/search?q=%C4%B6%C4%ABpsalas+iela+2%2C+R%C4%ABga%2C+LV-1048%2C+Latvia&format=json&addressdetails=1&limit=1",
+      "geo_capture": "captures/geo/geo_kipsalas2.json",
+      "coordinate_precision": "street_address",
+      "sourced": true
+    },
+    "Daugava Ballroom (Radisson Blu Daugava Hotel)": {
+      "latitude": 56.9438271,
+      "longitude": 24.0933045,
+      "geo": "https://nominatim.openstreetmap.org/search?q=Ku%C4%A3u+iela+24%2C+R%C4%ABga%2C+LV-1007%2C+Latvia&format=json&addressdetails=1&limit=1",
+      "geo_capture": "captures/geo/geo_kugu24.json",
+      "coordinate_precision": "street_address",
+      "sourced": true
+    },
+    "Elefant 1 Conference Room (Rixwell Elefant Hotel)": {
+      "latitude": 56.9371755,
+      "longitude": 24.0471852,
+      "geo": "https://nominatim.openstreetmap.org/search?q=Kalnciema+iela+90%2C+R%C4%ABga%2C+Latvia&format=json&addressdetails=1&limit=1",
+      "geo_capture": "captures/geo/geo_kalnciema90.json",
+      "coordinate_precision": "street_address",
+      "sourced": true
+    }
+  },
+  "photos": {
+    "declared_photo_gap": "Declared photo gap: no operator image naming a specific room was downloaded; all 30 room records in photos.raw.json are withheld with empty_state_reason no_downloaded_room_photo and four view_kinds_needed (exterior, room_wide, screen_wall, access_route).",
+    "records": 30
+  },
+  "sources": [
+    {
+      "check_status": "checked_403_blocked",
+      "checked_on": "2026-12-30",
+      "title": "miragather.com (3 URLs; Cloudflare 403 block, not evidence)",
+      "url": "https://miragather.com/"
+    },
+    {
+      "check_status": "checked_ok_no_riga_listing",
+      "checked_on": "2026-12-30",
+      "title": "aitinkerers.org/all_cities (HTTP 200, 489 KB; 287 cities listed, no Riga/Latvia entry)",
+      "url": "https://aitinkerers.org/all_cities"
+    },
+    {
+      "check_status": "checked_ok",
+      "checked_on": "2026-12-30",
+      "title": "Decentralized AI Days Luma calendar (2 non-Riga 2027 events; no dated Riga event)",
+      "url": "https://luma.com/decentralized_ai_events?period=past"
+    },
+    {
+      "check_status": "checked_ok",
+      "checked_on": "2026-12-30",
+      "title": "ECB daily reference XML 2026-12-29 EUR 1 = USD 1.0662",
+      "url": "https://www.ecb.europa.eu/stats/eurofxref/eurofxref-daily.xml"
+    },
+    {
+      "check_status": "checked_ok",
+      "checked_on": "2026-12-30",
+      "title": "Registry edition school_holidays-00fa3b37.json (LV 16 rows, LV:riga 5 rows; 37 coverage rows); LV source likumi.lv id 72608",
+      "url": "https://likumi.lv/ta/id/72608-par-svetku-atceres-un-atzimejamam-dienam"
+    }
+  ]
+}

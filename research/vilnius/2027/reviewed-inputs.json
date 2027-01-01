@@ -1,0 +1,206 @@
+{
+ "schema_version": "city-reviewed-inputs/1",
+ "city_slug": "vilnius-lt",
+ "event_context": {
+  "attendance": 50,
+  "duration_hours": 8,
+  "preferred_duration_hours": 12,
+  "soft_budget_usd": 5000.0,
+  "start_local": "09:00"
+ },
+ "local_requirements": {
+  "language": {
+   "claim_id": "vilnius-language-1",
+   "type": "language",
+   "check_status": "unknown_no_capture",
+   "checked_on": "2026-12-13",
+   "verified_at": "2026-12-13",
+   "language": "lt/en",
+   "needs_human_verify": true,
+   "value": {
+    "working_language": "unknown (no capture this run)",
+    "observed_rule": "unknown",
+    "state": "unknown",
+    "unknown": "The working language of Vilnius community events is not evidenced by any capture in this bundle.",
+    "scope_note": "City-level claim; venue pages are Lithuanian and English as captured."
+   },
+   "source_title": null,
+   "source_url": null,
+   "source_locator": null,
+   "quote": null,
+   "supplementary_source_title": null,
+   "supplementary_source_url": null,
+   "supplementary_source_locator": null,
+   "supplementary_quote": null,
+   "translation_review": {
+    "decision_bearing_terms": {},
+    "gloss": "n/a",
+    "review": "no quote to review",
+    "reviewed_on": "2026-12-13"
+   },
+   "verification_questions": [
+    "What is the working language convention for a Decentralized AI Day in Vilnius (Lithuanian, English, both)?"
+   ]
+  },
+  "alcohol": {
+   "claim_id": "vilnius-alcohol-1",
+   "type": "alcohol",
+   "check_status": "partial_venue_level",
+   "checked_on": "2026-12-13",
+   "verified_at": "2026-12-13",
+   "language": "lt/en",
+   "needs_human_verify": true,
+   "value": {
+    "observed_rule": "City-level licence rule: unknown (no capture this run). Venue-level evidence: Regus Vilnius Old Town prints 'Alcohol (Bring your own)' (cvent capture); Vilnius Town Hall prints that catering can be organised in advance with the administration (hire page); hotel venues print restaurant/bar/in-house-catering facility lines.",
+    "licence_route": "unknown — the Lithuanian event alcohol-licence route is not evidenced by a capture in this run.",
+    "state": "venue-level facts captured; city-level rule unknown.",
+    "unknown": "The Lithuanian municipal alcohol-service licence position is not stated in any capture.",
+    "scope_note": "Per-venue alcohol checks are in food_drink_checks.alcohol_allowed on each venue record."
+   },
+   "source_title": "Cvent venue page + Vilnius Town Hall hire page",
+   "source_url": "https://www.cvent.com/venues/en-US/vilnius/corporate-office-space/regus-vilnius-old-town/venue-115de9d1-d8f6-4e7b-9cf2-6537ae9b545b",
+   "source_locator": "captures/discovery/cvent-regus-oldtown.html; captures/discovery/vilnius-town-hall-hire.html",
+   "quote": "Alcohol (Bring your own)",
+   "supplementary_source_title": null,
+   "supplementary_source_url": null,
+   "supplementary_source_locator": null,
+   "supplementary_quote": null,
+   "translation_review": {
+    "decision_bearing_terms": {
+     "Alcohol (Bring your own)": "guests may bring their own alcohol"
+    },
+    "gloss": "Venue-level drink line translated; the city-level licence rule is untranslated because no capture carries it.",
+    "review": "venue-level quotes verified verbatim in the cited captures on 2026-12-13.",
+    "reviewed_on": "2026-12-13"
+   },
+   "verification_questions": [
+    "Which Lithuanian authority grants a temporary alcohol-service permit for a community event, and what is the lead time?"
+   ]
+  },
+  "food": {
+   "claim_id": "vilnius-food-1",
+   "type": "food",
+   "check_status": "partial_venue_level",
+   "checked_on": "2026-12-13",
+   "verified_at": "2026-12-13",
+   "language": "lt/en",
+   "needs_human_verify": true,
+   "value": {
+    "observed_rule": "City-level food-business rule: unknown (no capture this run). Venue-level evidence: Vilnius Town Hall 'Catering can be organised once the decision and service have been agreed in advance with the Town Hall administration. If needed, we can recommend service providers.'; hotel venues print restaurant/in-house-catering facility lines (AC Hotel, Radisson Blu Lietuva, Narutis, Best Western, Hotel Vilnia, Art City Inn).",
+    "registration_rule": "unknown — the Lithuanian food-business registration rule (VMVT) is not evidenced by a capture in this run.",
+    "state": "venue-level facts captured; city-level rule unknown.",
+    "unknown": "The Lithuanian food-service registration position is not stated in any capture.",
+    "scope_note": "Per-venue catering checks are in food_drink_checks.venue_catering on each venue record."
+   },
+   "source_title": "Vilnius Town Hall hire page",
+   "source_url": "https://www.vilniausrotuse.lt/en/hire-event-space/",
+   "source_locator": "captures/discovery/vilnius-town-hall-hire.html",
+   "quote": "Catering can be organised once the decision and service have been agreed in advance with the Town Hall administration. If needed, we can recommend service providers.",
+   "supplementary_source_title": null,
+   "supplementary_source_url": null,
+   "supplementary_source_locator": null,
+   "supplementary_quote": null,
+   "translation_review": {
+    "decision_bearing_terms": {},
+    "gloss": "n/a",
+    "review": "venue-level quotes verified verbatim in the cited captures on 2026-12-13.",
+    "reviewed_on": "2026-12-13"
+   },
+   "verification_questions": [
+    "Does a Lithuanian food business (or an event caterer) need VMVT registration for a one-off community event?"
+   ]
+  }
+ },
+ "holiday_registry": {
+  "host_jurisdiction_id": "LT:vilnius"
+ },
+ "declared_gaps": [
+  {
+   "kind": "calendar",
+   "text": "19 dated calendar rows in calendar_conflicts.json (12 US public_holiday_on_candidate_weekday + 7 LT:vilnius school_break); the file does not conform to the validate_schema calendar_conflict kind (that kind allows only major_other/related), exit 1 expected — shape divergence declared per the venue-deep-dive skill.",
+   "verified_at": "2026-12-13"
+  },
+  {
+   "kind": "communities",
+   "text": "7 community records in communities.raw.json; the records do not conform to the validate_schema local_community type schema (Berlin precedent), exit 1 expected — shape divergence declared.",
+   "verified_at": "2026-12-13"
+  },
+  {
+   "kind": "lt_public",
+   "text": "The registry carries no LT national public holiday layer (no bare 'LT' id); LT:vilnius is school-only. The national public layer is left to a separate registry card before any build.",
+   "verified_at": "2026-12-13"
+  },
+  {
+   "kind": "fragment_vs_registry",
+   "text": "Fragment coverage row LT-VIL-COV-02 (unknown/pending, 2027-09-01..2028-01-07) is not present in the registry coverage array (registry carries LT-VIL-COV-01 only). The fragment remains the named school authority per the card body.",
+   "verified_at": "2026-12-13"
+  },
+  {
+   "kind": "cities_registry",
+   "text": "references/cities.json has no vilnius-lt stub this run (onboarding card pending); venue_platform_instructions.py exits 2 for 'vilnius-lt' (error: unknown city 'vilnius-lt'). Standard web discovery was used (venue_platforms.json carries 0 LT entries); the 'No active platform coverage in registry; standard web discovery used.' string is the script's no-coverage note for known cities (berlin-de control output), not the vilnius-lt rejection output.",
+   "verified_at": "2026-12-13"
+  },
+  {
+   "kind": "working_language",
+   "text": "City-level working-language convention unknown (local_requirements.json, check_status unknown_no_capture). Needs human verify.",
+   "verified_at": "2026-12-13"
+  },
+  {
+   "kind": "city_alcohol_licence",
+   "text": "City-level alcohol-licence route unknown; venue-level lines captured (Regus 'Alcohol (Bring your own)'). Needs human verify.",
+   "verified_at": "2026-12-13"
+  },
+  {
+   "kind": "city_food_registration",
+   "text": "City-level food-registration rule unknown; venue-level catering lines captured. Needs human verify.",
+   "verified_at": "2026-12-13"
+  },
+  {
+   "kind": "photo_verification",
+   "text": "Photo view kinds are filename/alt-derived, NOT visually verified (no vision tooling in this lane); HTTP statuses best-effort live-checked (0 = check failed). The photo card follows.",
+   "verified_at": "2026-12-13"
+  },
+  {
+   "kind": "capacity_columns",
+   "text": "The govilnius Meeting Spaces table columns are unlabeled in the captures; the column order [reception, theatre, banquet, classroom, U-shape, boardroom] is inferred from About-text corroboration (Hotel Vilnia 'up to 50 people', Amberton 'Max capacity: 25 delegates', Best Western 'Max capacity: 400 delegates'). Needs human verify on every govilnius-sourced capacity.",
+   "verified_at": "2026-12-13"
+  },
+  {
+   "kind": "event_dates",
+   "text": "PyCon Lithuania 2027: organiser page prints 'Autumn 2027' (no exact date) while the upnext aggregator prints 28 Apr 2027 — conflict recorded, excluded from events.json.",
+   "verified_at": "2026-12-13"
+  }
+ ],
+ "notes": [
+  "Research-only package for the 2027 Vilnius venue decision (R1 brief, card t_3056e18e, run 2026-12-13): venues.raw.json 20 records (validate_schema venue exit code recorded in the handoff), venues.shortlist.json bands from score_venues.py, 7 communities (every record carries a contact route), 19 dated calendar rows, 4 organiser-dated 2027 events + 4 excluded sources, and local_requirements from this card (3 claims — language, alcohol, food — city-level unknown without capture).",
+  "No date is recommended; calendar 2027 only.",
+  "Host school authority: the approved fragment references/holiday-fragments/lt-vilnius.json (card t_b4beea8c APPROVED round 1); the registry merge has been applied (same 7 rows + LT-VIL-COV-01).",
+  "US public-holiday layer recorded per the card body (US public holidays on candidate weekdays); the LT national public layer is missing and left to a separate registry card.",
+  "Event sources checked every time: miragather.com (+side, +ai), aitinkerers.org/all_cities, luma.com/decentralized_ai_events?period=past — all captured under captures/discovery/.",
+  "Coordinates: 19 of 20 venues carry a saved Nominatim response; the rest are marked unsourced with the failed lookup recorded."
+ ],
+ "sources": [
+  {
+   "url": "https://www.vilniausrotuse.lt/en/hire-event-space/",
+   "title": "Hire Event Space at Vilnius Town Hall",
+   "checked_on": "2026-12-13",
+   "check_status": "captured",
+   "note": "catering + equipment quotes"
+  },
+  {
+   "url": "https://www.cvent.com/venues/en-US/vilnius/corporate-office-space/regus-vilnius-old-town/venue-115de9d1-d8f6-4e7b-9cf2-6537ae9b545b",
+   "title": "Regus - Vilnius Old Town | Cvent Venues",
+   "checked_on": "2026-12-13",
+   "check_status": "captured",
+   "note": "alcohol bring-your-own + outside caterers + wheelchair lines"
+  },
+  {
+   "url": "https://www.govilnius.lt/meet-in-vilnius/venue-finder/narutis-hotel",
+   "title": "Narutis Hotel | Go Vilnius",
+   "checked_on": "2026-12-13",
+   "check_status": "captured",
+   "note": "restaurant/bar facility lines"
+  }
+ ],
+ "reviewed_on": "2026-12-13"
+}

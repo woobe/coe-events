@@ -1,0 +1,40 @@
+{
+ "schema_note": "Holiday-interaction record for the Zurich 2027 R1 bundle. validate_schema.py's calendar_conflict kind allows kind in {major_other, related}; this bundle uses a holiday_interaction shape (shape divergence reported in the handoff). Every row names its registry source; weekdays are recomputed with the date command.",
+ "city_slug": "zurich-ch",
+ "generated_on": "2026-12-14",
+ "kind": "holiday_interaction",
+ "registry_layers": [
+  "CH (national public holidays)",
+  "CH:zurich (school holidays)"
+ ],
+ "candidate_weekday_policy": "No preferred weekday is fixed by the brief; every 2027 weekday is a candidate.",
+ "conflicts": [
+  {
+   "id": "zurich-hol-ch-federal",
+   "kind": "related",
+   "jurisdiction_id": "CH",
+   "holiday_name": "Bundesfeiertag",
+   "date": "2027-08-01",
+   "weekday": "Sunday",
+   "observed_facts": "SR 101 Art. 110 Abs. 3 fixes 1 August as the only federal public holiday.",
+   "interaction": "Falls on a Sunday in 2027, so it collides with no Monday-Friday candidate weekday; the national layer stores no other date.",
+   "source": "registry CH row (school_holidays.json line 15640); edition references/editions/school_holidays-a7ca434d.json"
+  },
+  {
+   "id": "zurich-hol-ch-zurich-school",
+   "kind": "related",
+   "jurisdiction_id": "CH:zurich",
+   "observed_facts": "Ten Stadt Zürich Volksschule break rows ZUR-SCH-01..10 (verbatim spans in holiday_2027.json).",
+   "interaction": "School breaks constrain candidate weekdays only where a community event would compete with the Volksschule calendar; spans are copied verbatim from the registry, never from prose.",
+   "source": "registry CH:zurich rows (school_holidays.json lines 37765-38053); edition references/editions/school_holidays-a7ca434d.json"
+  },
+  {
+   "id": "zurich-hol-zurich-cantonal-gap",
+   "kind": "major_other",
+   "jurisdiction_id": "CH:zurich",
+   "observed_facts": "Zurich cantonal public holidays (Berchtoldstag 2 January, Stephanstag 26 December, etc.) are printed in the Stadt Zürich ICS/PDF but are NOT registry rows — the approved CH:zurich layer is school-only.",
+   "interaction": "Declared gap: the cantonal feiertage are not copied as holiday rows here; a future card could open a CH:zurich public layer.",
+   "source": "fragment card t_1a848324 store_authority_decisions_needed; city ICS/PDF captures under references/ch-zurich-captures/"
+  }
+ ]
+}

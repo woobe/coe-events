@@ -1,0 +1,67 @@
+{
+ "schema_note": "Custom research shape (validate_schema.py has no 'events' kind; the calendar_conflict kind validates calendar_conflicts.json in this folder). Every event carries source_url + accessed_on + quoted_spans (verbatim slices of the cited capture) + venue + relevance_class. Relevance scope: AI, ML, data science, crypto, Web3, blockchain, fintech/payments and major travel-impact events; classification never from a title alone.",
+ "city_slug": "portland-or-us",
+ "generated_on": "2026-12-13",
+ "calendar_scope": "2027 only; organiser-dated events captured on 2026-12-13. No date is recommended in this lane.",
+ "events": [
+  {
+   "event_id": "portland-ev-ai-portland-organizer-fair-2027-01",
+   "event_name": "Portland Needs More: Community Organizer Fair",
+   "start_date": "2027-01-21",
+   "end_date": "2027-01-21",
+   "venue": "Upstart Collective (printed on aipdx.info); the Meetup listing prints 'Location not specified yet' — both versions recorded, the venue is unconfirmed.",
+   "relevance_class": "ai",
+   "kind": "related",
+   "source_url": "https://www.aipdx.info/",
+   "source_title": "AI Portland (aipdx.info) + AI Portland Meetup (fetched 2026-12-13)",
+   "accessed_on": "2026-12-13",
+   "quoted_spans": [
+    {
+     "capture": "captures/communities/aipdx_info",
+     "quote": "THU, JAN 21 @ 6pm - 8pm"
+    },
+    {
+     "capture": "captures/communities/aipdx_info",
+     "quote": "Portland Needs More: Community Organizer Fair"
+    },
+    {
+     "capture": "captures/communities/aipdx_info",
+     "quote": "Upstart Collective"
+    },
+    {
+     "capture": "captures/communities/meetup_ai_portland",
+     "quote": "Thu, Jan 21, 2027 · 6:00 PM PST"
+    },
+    {
+     "capture": "captures/communities/meetup_ai_portland",
+     "quote": "Location not specified yet"
+    },
+    {
+     "capture": "captures/communities/meetup_ai_portland",
+     "quote": "This January, AI Portland is bringing a bunch of these community groups together under one roof for Portland Needs More: Community Organizer Fair."
+    }
+   ],
+   "class_support": "Organiser-dated 2027 event captured on two pages. aipdx.info prints 'Next Upcoming Event Join us live in Portland', 'THU, JAN 21 @ 6pm - 8pm', 'Portland Needs More: Community Organizer Fair', 'Upstart Collective' and 'Register for Event'. The AI Portland Meetup page prints 'Portland Needs More: Community Organizer Fair', 'Thu, Jan 21, 2027 · 6:00 PM PST', 'Location not specified yet', '🚨 Register on Luma 🚨' and 'This January, AI Portland is bringing a bunch of these community groups together under one roof for Portland Needs More: Community Organizer Fair.' The organiser is AI Portland (aipdx.info, 'AI Portland exists to help people show up for one of the most important technological and cultural shifts of our lifetime, together'); contact route aipdx.info@gmail.com ('If you are interested in presenting at a meetup, please contact aipdx.info@gmail.com to reach the organizers'). The venue conflicts: aipdx.info names 'Upstart Collective' while the Meetup listing prints 'Location not specified yet' — both recorded, never combined. 2027-01-21 is a Thursday, not a US federal holiday. Relevance 'ai': hosted by the AI Portland community, an open-house fair across Portland tech/design/startup/creative groups rather than an AI technical talk."
+  }
+ ],
+ "excluded_sources": [
+  {
+   "source": "miragather.com (home, ?tab=side, /ai)",
+   "reason": "The __NEXT_DATA__ of all three pages was parsed: miragather.com and miragather.com/?tab=side carry pageProps with allEvents (310), seriesMenuItems (89 conference series), allFeaturedEvents (2); miragather.com/ai carries aiSideEvents (405) and aiMainEvents (99). No record in any of the three arrays mentions Portland (deep scan of every dict under pageProps returned zero Portland hits). The home/side pages print only the global conference-series menu (CES, Davos, BlockDown, Web Summit Qatar, etc.), none Portland. Zero organiser-dated Portland 2027 events captured.",
+   "capture": "captures/discovery/miragather_home, captures/discovery/miragather_side, captures/discovery/miragather_ai",
+   "accessed_on": "2026-12-13"
+  },
+  {
+   "source": "aitinkerers.org/all_cities (filtered to Portland)",
+   "reason": "Not a challenge shell: HTTP 200, 495,457 bytes. The city grid is client-rendered; the extracted text lists 'Portland' once as a chapter link with no event dates behind it. No per-city EVENT href was found in the raw HTML; the chapter link href=\"https://portland.aitinkerers.org\" is present there (on the data-city-name=\"portland\" tile) and leads to the Portland chapter site, which prints past events and no 2027 date. The Portland chapter site portland.aitinkerers.org was captured separately (HTTP 200, 445,853 bytes): it prints past events (DeepSeek Divers Edition Feb 25 at Nedspace, AI Tinkerers Portland @Nedspace October 29th 2024, women-in-AI gatherings, 'Last updated: December 2026') and 'See upcoming meetups above, or subscribe to our Portland chapter', but no 2027 event date is printed. Zero organiser-dated Portland 2027 events captured; the chapter is recorded in communities.raw.json instead.",
+   "capture": "captures/discovery/aitinkerers_all_cities, captures/communities/aitinkerers_pdx",
+   "accessed_on": "2026-12-13"
+  },
+  {
+   "source": "luma.com/decentralized_ai_events?period=past",
+   "reason": "Past-events list is client-rendered: the 121,903-byte capture prints no event names or venues; the only 'name' strings are the calendar title 'Decentralized AI Days', tags Crypto/DeAI/Meetup and city links New York/San Francisco/Tokyo/Vienna/Warsaw/Workshop. The string 'Portland' does not appear anywhere in the capture (case-insensitive). The owner's own past events carry no Portland edition. Zero organiser-dated Portland 2027 events captured.",
+   "capture": "captures/discovery/luma_decentralized_past",
+   "accessed_on": "2026-12-13"
+  }
+ ]
+}

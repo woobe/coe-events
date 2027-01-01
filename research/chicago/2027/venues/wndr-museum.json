@@ -1,0 +1,273 @@
+{
+  "record": "run-a-venue-deep-dive/1",
+  "city": "chicago",
+  "task": "t_923d4580",
+  "generated_at": "2026-12-06",
+  "generated_by": "jnr-research",
+  "slug_rule_note": "slug = venue name lowercased, non-alphanumerics to hyphens (Munich precedent, t_f54d3d31). The Munich batch used a country-suffixed city slug ('munich-de'); the Chicago tree uses the plain slug 'chicago' (per research/chicago/2027/candidates.json).",
+  "schema_note": "Follows the Munich precedent structure (research/munich/2027/venues/impact-hub-munich.json) with Chicago/T04 additions: (1) every photo file carries a 'view_kind' derived from filename/alt context — image content NOT visually verified (no vision tooling in this lane; allowlist decisions belong to T09/#217); (2) closed-venue rows are retained with venue_status 'closed'; (3) fused AV+Wi-Fi verification questions are split into separate screen and wifi kinds per ruling #200. All prices are USD — no FX conversion applies; rate evidence dated 2026-12-06.",
+  "event_context": "Decentralized AI Day profile (from T03 candidates.json): 50 attendees; preferred 09:00-21:00, acceptable 09:00-17:00; soft budget USD 5,000; planning year 2027; never recommend a date. No scoring in this lane.",
+  "slug": "wndr-museum",
+  "name": "WNDR Museum",
+  "city_slug": "chicago",
+  "category": "museum-gallery",
+  "venue_status": "open",
+  "venue_status_note": "Operating museum/event venue: VenueConnect listing and Choose Chicago listing captured 2026-12-06 with published spaces, capacities and 'exclusive museum floor access outside public hours staffed by WNDR Ambassadors'. The museum's own site (wndrmuseum.com) serves a JavaScript shell to this host — home and events pages captured as-is with no capacity/rental text (gap recorded; see access_issues). No closure signal on any captured page.",
+  "address": "1130 West Monroe Street, Chicago, IL 60607",
+  "address_note": "VenueConnect listing: '1130 West Monroe Street'; Choose Chicago listing: '1130 W. Monroe St., Chicago IL 60607'. Both sources agree.",
+  "address_verified_from": [
+    "captures/discovery/wndr-venueconnect.html ('1130 West Monroe Street')",
+    "captures/discovery/wndr-choosechicago.html ('1130 W. Monroe St., Chicago IL 60607')"
+  ],
+  "capacity_comfortable": 75,
+  "capacity_basis": "Event Space lower bound ('75–500 guests') — the published space whose minimum comfortably covers 50 attendees; The Loft/Lofted Lounge ('up to 50'/'up to 65 guests') sits at or below the 50-attendee line and is tight",
+  "capacity_note": "CAPACITY CONFLICT RECORDED (per T03 dispositions, not resolved). VenueConnect amenities list: 'The Loft (1,050 sq ft; up to 50 guests)', 'Event Space (8,250 sq ft; 75–500 guests)', 'Full museum buyout (11,000 sq ft; up to 450 guests)'; VenueConnect description: 'capacities ranging from 50 to 500'. Choose Chicago listing: buyout 'up to 800 guests', Private Event Space '8,250 sq ft venue, perfect for larger events, accommodating up to 500 guests', Lofted Lounge 'up to 65 guests'. Conflicts: full-museum buyout 450 (VenueConnect) vs 800 (Choose Chicago); Loft 50 (VenueConnect) vs Lofted Lounge 65 (Choose Chicago). All figures recorded as printed by their sources.",
+  "capacity_public_stated": [
+    {"space": "The Loft (VenueConnect)", "capacity": "1,050 sq ft; up to 50 guests", "capture": "captures/discovery/wndr-venueconnect.html", "locator": "'The Loft (1,050 sq ft; up to 50 guests)' + room description 'A 1,050 sq ft private event space with a 50 guest capacit[y]'"},
+    {"space": "Event Space / Private Event Space (VenueConnect + Choose Chicago)", "capacity": "8,250 sq ft; 75–500 guests", "capture": "captures/discovery/wndr-venueconnect.html", "locator": "'Event Space (8,250 sq ft; 75–500 guests)'; Choose Chicago: 'The Private Event Space ... 8,250 sq ft venue, perfect for larger events, accommodating up to 500 guests'"},
+    {"space": "Full museum buyout (VenueConnect)", "capacity": "11,000 sq ft; up to 450 guests", "capture": "captures/discovery/wndr-venueconnect.html", "locator": "'Full museum buyout (11,000 sq ft; up to 450 guests)' + 'An 11,000 sq ft full buyout of the museum with a 450 guest [capacity]'"},
+    {"space": "Full museum buyout (Choose Chicago) — CONFLICTING", "capacity": "up to 800 guests", "capture": "captures/discovery/wndr-choosechicago.html", "locator": "'Take over the entire WNDR Chicago for a fully immersive, all-access event for up to 800 guests.'"},
+    {"space": "Lofted Lounge (Choose Chicago) — CONFLICTING with The Loft (50)", "capacity": "1,050 sq ft; up to 65 guests", "capture": "captures/discovery/wndr-choosechicago.html", "locator": "'space with an airy, elevated vibe, ideal for receptions and gatherings of up to 65 guests'"},
+    {"space": "Venue-wide range", "capacity": "50 to 500", "capture": "captures/discovery/wndr-venueconnect.html", "locator": "'capacities ranging from 50 to 500 and exclusive museum floor access outs[ide public hours]'"}
+  ],
+  "screen_status": "unknown",
+  "wifi_status": "unknown",
+  "catering_policy": "unknown",
+  "recording_suitability": "unknown",
+  "technical_facts": {
+    "screen": {
+      "status": "unknown",
+      "evidence": "No captured listing states screens/projectors for the hireable spaces. Verification question raised — split from the Wi-Fi question per ruling #200.",
+      "captures": ["captures/discovery/wndr-venueconnect.html"]
+    },
+    "wifi": {
+      "status": "unknown",
+      "evidence": "No captured listing states event Wi-Fi. Verification question raised — split from the screen question per ruling #200.",
+      "captures": ["captures/discovery/wndr-venueconnect.html"]
+    },
+    "recording": {
+      "status": "unknown",
+      "evidence": "No captured listing states recording or streaming permission.",
+      "captures": ["captures/discovery/wndr-venueconnect.html"]
+    },
+    "catering": {
+      "status": "unknown",
+      "evidence": "No captured listing states a catering policy (in-house, approved list, or outside caterers). The museum's own site serves a JS shell to this host. Verification question raised.",
+      "captures": []
+    }
+  },
+  "estimated_cost_usd": null,
+  "cost_basis": "unknown",
+  "cost_local_amount": null,
+  "cost_local_currency": null,
+  "hourly_rate_usd": null,
+  "estimated_hours": null,
+  "rate_estimate_note": null,
+  "hourly_rate_local": null,
+  "rate_currency": null,
+  "cost_rate_unit": "unknown",
+  "cost_evidence": {
+    "value": null,
+    "status": "No rental rate published in the captures: the VenueConnect listing carries '\"totalFee\":null' and no per-space pricing; no rate appears on the Choose Chicago listing either. cost_unknown question raised.",
+    "capture": "captures/discovery/wndr-venueconnect.html",
+    "quotes": ["totalFee\":null"]
+  },
+  "booking_url": "https://venues.expopass.com/venues/wndr-museum-chicago-wYPYw7aLKZ",
+  "booking_path": {
+    "official": {
+      "route": "VenueConnect venue page (venues.expopass.com/venues/wndr-museum-chicago-wYPYw7aLKZ) enquiry route; Choose Chicago listing enquiry route; the VenueConnect JSON-LD lists websiteUrls 'https://wndrmuseum.com/location/' (the museum's own site serves a JS shell to this host). contactPhone is null in the captured JSON-LD.",
+      "capture": "captures/discovery/wndr-venueconnect.html",
+      "quotes": ["https://wndrmuseum.com/location/"]
+    },
+    "agency": {"route": "None — no third-party booking agency appears on captured pages (VenueConnect is a listing/enquiry platform, not a reseller).", "captures": []}
+  },
+  "opening_hours": "unknown — no public/access hours published in the captures; private rentals include 'exclusive museum floor access outside public hours staffed by WNDR Ambassadors' (the public hours themselves are not stated)",
+  "closing_time": null,
+  "max_booking_hours": null,
+  "event_window_status": "unknown",
+  "event_window_evidence": null,
+  "event_window": {
+    "supports_09_17_day": "unknown — no access hours published. Rentals advertise 'exclusive museum floor access before or after [public hours]', which implies out-of-hours access is possible, but no booked-day window is stated.",
+    "note": "Question for the venue: what are the access hours for a booked event (preferred 09:00-21:00; acceptable 09:00-17:00)? Is out-of-hours ('before or after public hours') access included for community events?",
+    "capture": "captures/discovery/wndr-venueconnect.html"
+  },
+  "latitude": 41.8806022,
+  "longitude": -87.6559738,
+  "geo": {
+    "method": "Nominatim geocode of the verified address (1130 West Monroe Street, Chicago, IL 60607). Address verified from two independent listings BEFORE geocoding. Top hit is the street/venue node '1130, West Monroe Street, Greektown, West Loop' — address-level pin.",
+    "address_verified_from": "captures/discovery/wndr-venueconnect.html ('1130 West Monroe Street') + captures/discovery/wndr-choosechicago.html ('1130 W. Monroe St., Chicago IL 60607')",
+    "nominatim_result": "Successful address query: node '1130, West Monroe Street, Greektown, West Loop, Near West Side, Chicago' at 41.8806022, -87.6559738.",
+    "capture": "captures/geo/wndr-museum-nominatim.json",
+    "source_capture": "captures/discovery/wndr-venueconnect.html",
+    "failed_lookups": []
+  },
+  "photos": {
+    "operator_gallery": {
+      "source": "Choose Chicago listing (simpleview CDN images; alt hints 'Private Event 3', 'WNDR Events' on two shots).",
+      "count": 10,
+      "files": [
+      {
+            "file": "IMG_1855-2-_2DAEC87E-487B-4AAE-90E45B5586EF6A8D_3780188d-02a1-4876-b067279d91f3fb46.jpg",
+            "url": "https://assets.simpleviewinc.com/simpleview/image/upload/c_fill,w_1800,h_800/crm/chicago/IMG_1855-2-_2DAEC87E-487B-4AAE-90E45B5586EF6A8D_3780188d-02a1-4876-b067279d91f3fb46.jpg",
+            "http_status": 200,
+            "verified_on": "2026-12-06",
+            "capture": "captures/discovery/wndr-choosechicago.html",
+            "view_kind": "venue photo (filename-derived; not visually verified)",
+            "alt": ""
+      },
+      {
+            "file": "IMG_1168-1-_B3AF632D-354B-4D01-91525204263BFF95_ad4bf2f8-b15a-49a1-9f01d4e74aba2c08.jpg",
+            "url": "https://assets.simpleviewinc.com/simpleview/image/upload/c_fit,w_1800,h_800/crm/chicago/IMG_1168-1-_B3AF632D-354B-4D01-91525204263BFF95_ad4bf2f8-b15a-49a1-9f01d4e74aba2c08.jpg",
+            "http_status": 200,
+            "verified_on": "2026-12-06",
+            "capture": "captures/discovery/wndr-choosechicago.html",
+            "view_kind": "venue photo (filename-derived; not visually verified)",
+            "alt": "Private Event 3"
+      },
+      {
+            "file": "IMG_1555_CBE3085A-006E-4119-A904787BD18D807F_1aa9fcc9-3c6d-4c69-ba439838298f3eda.jpg",
+            "url": "https://assets.simpleviewinc.com/simpleview/image/upload/c_fit,w_1800,h_800/crm/chicago/IMG_1555_CBE3085A-006E-4119-A904787BD18D807F_1aa9fcc9-3c6d-4c69-ba439838298f3eda.jpg",
+            "http_status": 200,
+            "verified_on": "2026-12-06",
+            "capture": "captures/discovery/wndr-choosechicago.html",
+            "view_kind": "venue photo (filename-derived; not visually verified)",
+            "alt": "WNDR Events"
+      },
+      {
+            "file": "IMG_1864_B0CDFB3C-677C-4693-886C12880442BB07_a40c5c93-8850-4765-ba470700e6c5e1df.jpg",
+            "url": "https://assets.simpleviewinc.com/simpleview/image/upload/c_fit,w_1800,h_800/crm/chicago/IMG_1864_B0CDFB3C-677C-4693-886C12880442BB07_a40c5c93-8850-4765-ba470700e6c5e1df.jpg",
+            "http_status": 200,
+            "verified_on": "2026-12-06",
+            "capture": "captures/discovery/wndr-choosechicago.html",
+            "view_kind": "venue photo (filename-derived; not visually verified)",
+            "alt": "Private Event 2"
+      },
+      {
+            "file": "bean-night.webp",
+            "url": "https://cdn.choosechicago.com/uploads/2026/10/bean-night.webp",
+            "http_status": 200,
+            "verified_on": "2026-12-06",
+            "capture": "captures/discovery/wndr-choosechicago.html",
+            "view_kind": "venue photo (filename-derived; not visually verified)",
+            "alt": ""
+      },
+      {
+            "file": "cta-newsletter.png",
+            "url": "https://cdn.choosechicago.com/uploads/2019/10/cta-newsletter.png",
+            "http_status": 200,
+            "verified_on": "2026-12-06",
+            "capture": "captures/discovery/wndr-choosechicago.html",
+            "view_kind": "venue photo (filename-derived; not visually verified)",
+            "alt": ""
+      },
+      {
+            "file": "chvg26-enews-cropped.png",
+            "url": "https://cdn.choosechicago.com/uploads/2026/02/chvg26-enews-cropped.png",
+            "http_status": 200,
+            "verified_on": "2026-12-06",
+            "capture": "captures/discovery/wndr-choosechicago.html",
+            "view_kind": "venue photo (filename-derived; not visually verified)",
+            "alt": ""
+      },
+      {
+            "file": "american-airlines.png",
+            "url": "https://cdn.choosechicago.com/uploads/2019/07/american-airlines.png",
+            "http_status": 200,
+            "verified_on": "2026-12-06",
+            "capture": "captures/discovery/wndr-choosechicago.html",
+            "view_kind": "venue photo (filename-derived; not visually verified)",
+            "alt": ""
+      },
+      {
+            "file": "united-airlines-750x159.png",
+            "url": "https://cdn.choosechicago.com/uploads/2019/06/united-airlines-750x159.png",
+            "http_status": 200,
+            "verified_on": "2026-12-06",
+            "capture": "captures/discovery/wndr-choosechicago.html",
+            "view_kind": "venue photo (filename-derived; not visually verified)",
+            "alt": ""
+      },
+      {
+            "file": "FOR-DIGITAL-Southwest_rgb-900x149.png",
+            "url": "https://cdn.choosechicago.com/uploads/2026/04/FOR-DIGITAL-Southwest_rgb-900x149.png",
+            "http_status": 200,
+            "verified_on": "2026-12-06",
+            "capture": "captures/discovery/wndr-choosechicago.html",
+            "view_kind": "venue photo (filename-derived; not visually verified)",
+            "alt": ""
+      }
+],
+      "rights": "Choose Chicago / WNDR listing photography (third-party DMO listing); no image-licence statement recorded — research reference only.",
+      "captures": ["captures/discovery/wndr-choosechicago.html"],
+      "note": "Candidates deduped by base filename (the same IMG_1855 asset appears at c_fill and c_fit crops). Image content not visually verified (no vision tooling in this lane). Allowlist decisions belong to T09 (#217) — candidates recorded only."
+    },
+    "wikimedia": "Not used — listing images depict the venue (rule: Wikimedia only where it depicts the room).",
+    "withheld": []
+  },
+  "food_drink_checks": {
+    "venue_catering": {
+      "status": "unknown",
+      "detail": "No captured listing states a catering policy. The museum's own site serves a JS shell to this host (no rental text retrievable).",
+      "question": "Is catering provided/approved through WNDR, and may outside caterers be used?",
+      "captures": []
+    },
+    "delivery_allowed": {
+      "status": "unknown",
+      "detail": "Not stated on any captured page.",
+      "question": "Are catering deliveries or self-arranged outside caterers allowed for a booked event?",
+      "captures": []
+    },
+    "alcohol_allowed": {
+      "status": "unknown_event_licence_question",
+      "detail": "No captured listing states whether alcohol may be served at private events. Alcohol is an event-licence question — never assumed yes. Route: VenueConnect/Choose Chicago enquiry, or wndrmuseum.com/location/ (JS shell to this host).",
+      "capture": "captures/discovery/wndr-venueconnect.html",
+      "question": "May alcohol be served at a privately-organised community event (which drinks, who may serve, what licence applies)?"
+    }
+  },
+  "transit": {
+    "status": "confirmed_listing",
+    "detail": "VenueConnect amenities include 'transit access (near Blue, Green/Pink lines and bus lines)' — recorded as a listing statement. The address is 1130 West Monroe Street, Chicago, IL 60607 (Nominatim: Greektown, West Loop).",
+    "captures": ["captures/discovery/wndr-venueconnect.html"]
+  },
+  "source_url": "https://venues.expopass.com/venues/wndr-museum-chicago-wYPYw7aLKZ",
+  "source_title": "WNDR Museum - Chicago, Illinois | Event Venue | VenueConnect",
+  "source_title_note": "Recorded from the live capture (2026-12-06). The Choose Chicago listing's title is 'WNDR Museum in Chicago | Choose Chicago'.",
+  "accessed_on": "2026-12-06",
+  "candidate_source": {
+    "name": "WNDR Museum",
+    "source_url": "https://venues.expopass.com/venues/wndr-museum-chicago-wYPYw7aLKZ",
+    "additional_sources": ["https://www.choosechicago.com/listing/wndr-museum-3/"],
+    "accessed_on": "2026-12-06",
+    "capture": "captures/discovery/wndr-venueconnect.html",
+    "capacity_public": "Event Space: 8,250 sq ft, '75–500 guests'; Lofted Lounge: 1,050 sq ft, 'up to 65 guests'; full museum buyout: 11,000 sq ft, 'up to 450 guests' (VenueConnect). Choose Chicago listing states buyout 'up to 800 guests' — conflict recorded (dispositions)",
+    "fit_reason": "Immersive interactive art museum in the West Loop — 'an immersive, interactive art experience ... featuring 15 installations' (VenueConnect) — offering private rentals: the Lofted Lounge, a dedicated Event Space and full museum buyouts, 'with exclusive museum floor access outside public hours' staffed by WNDR Ambassadors."
+  },
+  "sources": [
+    {"url": "https://venues.expopass.com/venues/wndr-museum-chicago-wYPYw7aLKZ", "title": "WNDR Museum - Chicago, Illinois | Event Venue | VenueConnect", "http_code": 200, "accessed_on": "2026-12-06", "capture": "captures/discovery/wndr-venueconnect.html", "role": "candidate source (discovery capture): address, space list with sq ft + capacities (Loft 50 / Event Space 75-500 / buyout 450), 'capacities ranging from 50 to 500', 'exclusive museum floor access outside public hours staffed by WNDR Ambassadors', transit amenity, totalFee null, websiteUrls (wndrmuseum.com/location/), '15 installations'"},
+    {"url": "https://www.choosechicago.com/listing/wndr-museum-3/", "title": "WNDR Museum in Chicago | Choose Chicago", "http_code": 200, "accessed_on": "2026-12-06", "capture": "captures/discovery/wndr-choosechicago.html", "role": "additional source: buyout 'up to 800 guests' (conflicting), Private Event Space '8,250 sq ft ... up to 500 guests', Lofted Lounge 'up to 65 guests', address '1130 W. Monroe St., Chicago IL 60607', venue photos"},
+    {"url": "https://wndrmuseum.com/", "title": "WNDR Museum: Interactive Art Museum & Immersive Art Experience", "http_code": 200, "accessed_on": "2026-12-06", "capture": "captures/venues/wndr-museum/wndr-home.html", "role": "venue-phase capture: JS shell — title only, no rental/capacity text retrievable (gap recorded)"},
+    {"url": "https://wndrmuseum.com/events", "title": "WNDR Museum: Interactive Art Museum & Immersive Art Experience", "http_code": 200, "accessed_on": "2026-12-06", "capture": "captures/venues/wndr-museum/wndr-events.html", "role": "venue-phase capture: JS shell — no capacity/rental text found (gap recorded)"},
+    {"url": "https://nominatim.openstreetmap.org/search?format=jsonv2&limit=3&addressdetails=1&q=1130+W+Monroe+St%2C+Chicago%2C+IL+60607", "title": "Nominatim geocode response (JSON)", "http_code": 200, "accessed_on": "2026-12-06", "capture": "captures/geo/wndr-museum-nominatim.json", "role": "coordinate derivation: address-level node"}
+  ],
+  "needs_human_verify": true,
+  "verification_questions": [
+    "Capacity conflict: full-museum buyout 'up to 450 guests' (VenueConnect) vs 'up to 800 guests' (Choose Chicago); Loft 'up to 50' vs Lofted Lounge 'up to 65' — which figures are current for 2027? Does any configuration comfortably cover 50 attendees (Event Space minimum is 75)?",
+    "Cost: no rate published (VenueConnect 'totalFee': null) — request a written quote for the Event Space (8,250 sq ft, 75-500) for a 09:00-17:00 day — within the USD 5,000 soft budget?",
+    "Alcohol: may alcohol be served at a privately-organised community event (event-licence question — never assumed)?",
+    "Catering: is there a catering policy/approved-caterer list, and are deliveries allowed?",
+    "Screen/Wi-Fi/recording: what AV (screen/projector), Wi-Fi and recording provisions exist for private rentals? (Fused question split per ruling #200.)",
+    "Access: confirm the 'exclusive museum floor access outside public hours' arrangement for a community event and the booked-day window (preferred 09:00-21:00; acceptable 09:00-17:00).",
+    "Own-site gap: wndrmuseum.com serves a JS shell to this host — fetch the events/rental pages with JS rendering or ask the venue directly for the current rate card."
+  ],
+  "verification_question_kinds": ["capacity_conflict", "cost_unknown", "alcohol_licence", "catering_policy", "screen", "wifi", "recording", "availability", "access_route"],
+  "access_issues": [
+    "wndrmuseum.com (home + /events) serves a JavaScript shell to this host — captured as-is (titles recorded; no capacity/rental text retrievable). Capacity/price data therefore rests on the VenueConnect and Choose Chicago listings.",
+    "Capacity conflict recorded, not resolved: buyout 450 (VenueConnect) vs 800 (Choose Chicago); Loft 50 (VenueConnect) vs Lofted Lounge 65 (Choose Chicago)."
+  ],
+  "notes": [
+    "Capacity figures are recorded per source exactly as printed; the two listings disagree on buyout (450 vs 800) and lounge (50 vs 65) — both recorded.",
+    "WNDR Ambassadors staff 'exclusive museum floor access outside public hours' per VenueConnect — out-of-hours access is advertised but no booked-day window is published.",
+    "Quotes are recorded as exact substrings of the cited captures.",
+    "No git commands run; memory_bank.md untouched (manager-owned); no cards created; other cities' trees untouched."
+  ]
+}

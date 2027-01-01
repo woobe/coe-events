@@ -1,0 +1,282 @@
+{
+  "record": "run-a-venue-deep-dive/1",
+  "city": "chicago",
+  "task": "t_923d4580",
+  "generated_at": "2026-12-06",
+  "generated_by": "jnr-research",
+  "slug_rule_note": "slug = venue name lowercased, non-alphanumerics to hyphens (Munich precedent, t_f54d3d31). The Munich batch used a country-suffixed city slug ('munich-de'); the Chicago tree uses the plain slug 'chicago' (per research/chicago/2027/candidates.json).",
+  "schema_note": "Follows the Munich precedent structure (research/munich/2027/venues/impact-hub-munich.json) with Chicago/T04 additions: (1) every photo file carries a 'view_kind' derived from filename/alt context — image content NOT visually verified (no vision tooling in this lane; allowlist decisions belong to T09/#217); (2) closed-venue rows are retained with venue_status 'closed'; (3) fused AV+Wi-Fi verification questions are split into separate screen and wifi kinds per ruling #200. All prices are USD — no FX conversion applies; rate evidence dated 2026-12-06.",
+  "event_context": "Decentralized AI Day profile (from T03 candidates.json): 50 attendees; preferred 09:00-21:00, acceptable 09:00-17:00; soft budget USD 5,000; planning year 2027; never recommend a date. No scoring in this lane.",
+  "slug": "chicago-history-museum",
+  "name": "Chicago History Museum",
+  "city_slug": "chicago",
+  "category": "museum-gallery",
+  "venue_status": "open",
+  "venue_status_note": "Operating venue: live host-an-event and meetings pages (chicagohistory.org) captured 2026-12-06 with published capacities, A/V statements, a caterers FAQ and a parking FAQ. No closure signal on any captured page.",
+  "address": "1601 N. Clark Street, Chicago",
+  "address_note": "Host-an-event page address block: '1601 N. Clark Street'. Parking FAQ adds the entrance detail: 'Public parking is conveniently located one block north of the Museum at Clark and LaSalle Streets. Enter on Stockton Drive.'",
+  "address_verified_from": [
+    "captures/discovery/chicago-history-museum-host.html ('1601 N. Clark Street')"
+  ],
+  "capacity_comfortable": 300,
+  "capacity_basis": "theater seating (Chicago Room) — the signature room; the Guild room (50) also covers 50 exactly",
+  "capacity_note": "Venue range: 'offers several event spaces to allow for gatherings of all sizes from 10 to 1,500 people.' (host page meta description). Chicago Room: 'Our fully renovated theater retains its original charm while offering state-of-the-art movie theater sound and projection. It can seat 300 and the adjacent Guild Gallery can be used for additional set up' (meetings page; T03 attributes the 300-seat theater to the Chicago Room). Guild room: 'The Guild room offers a convenient setting for meetings of up to 50 guests with complete A/V capabilities and views of Lincoln Park.' (meetings page). For a 50-attendee event: Guild room (50) fits exactly; Chicago Room (300) with the Guild Gallery for additional set-up is the spacious option.",
+  "capacity_public_stated": [
+    {"space": "Venue range", "capacity": "from 10 to 1,500 people", "capture": "captures/discovery/chicago-history-museum-host.html", "locator": "'offers several event spaces to allow for gatherings of all sizes from 10 to 1,500 people.'"},
+    {"space": "Chicago Room (theater)", "capacity": "seat 300 (+ adjacent Guild Gallery for additional set-up)", "capture": "captures/discovery/chicago-history-museum-meetings.html", "locator": "'Our fully renovated theater retains its original charm while offering state-of-the-art movie theater sound and projection. It can seat 300 and the adjacent Guild Gallery can be used for additional set up'"},
+    {"space": "Guild room", "capacity": "up to 50 guests", "capture": "captures/discovery/chicago-history-museum-meetings.html", "locator": "'The Guild room offers a convenient setting for meetings of up to 50 guests with complete A/V capabilities and views of Lincoln Park.'"}
+  ],
+  "screen_status": "confirmed",
+  "wifi_status": "unknown",
+  "catering_policy": "exclusive_catering_vendor_list",
+  "recording_suitability": "unknown",
+  "technical_facts": {
+    "screen": {
+      "status": "confirmed",
+      "evidence": "Meetings page: 'The Chicago History Museum's signature event space, the Morse Genius Chicago Room, is fully equipped with A/V capabilities including; sound system, projectors, and screens on both ends of the room.' and 'state-of-the-art movie theater sound and projection' for the 300-seat theater. (Split from the fused AV/Wi-Fi question per ruling #200 — no Wi-Fi statement appears in the captures.)",
+      "captures": ["captures/discovery/chicago-history-museum-meetings.html"]
+    },
+    "wifi": {
+      "status": "unknown",
+      "evidence": "No captured page states event Wi-Fi. Verification question raised — split from the screen question per ruling #200.",
+      "captures": ["captures/discovery/chicago-history-museum-meetings.html"]
+    },
+    "recording": {
+      "status": "unknown",
+      "evidence": "No captured page states recording or streaming permission.",
+      "captures": ["captures/discovery/chicago-history-museum-meetings.html"]
+    },
+    "catering": {
+      "status": "exclusive_catering_vendor_list",
+      "evidence": "Host page caterers FAQ ('Can I bring my own caterers?'): 'We have a list of exclusive catering vendors including Blue Plate, Entertaining Company, Food For Thought, Paramount Events, and Zelda's Catering.' (raw capture uses a curly apostrophe in 'Zelda's'). Catering runs through an exclusive vendor list; whether outside (non-listed) caterers may be used is not stated.",
+      "captures": ["captures/discovery/chicago-history-museum-host.html"]
+    }
+  },
+  "estimated_cost_usd": null,
+  "cost_basis": "unknown",
+  "cost_local_amount": null,
+  "cost_local_currency": null,
+  "hourly_rate_usd": null,
+  "estimated_hours": null,
+  "rate_estimate_note": null,
+  "hourly_rate_local": null,
+  "rate_currency": null,
+  "cost_rate_unit": "unknown",
+  "cost_evidence": {
+    "value": null,
+    "status": "No rental rate published on the captured pages (host-an-event and meetings — checked 2026-12-06). Booking is enquiry-based. cost_unknown question raised.",
+    "capture": "captures/discovery/chicago-history-museum-host.html",
+    "quotes": []
+  },
+  "booking_url": "https://www.chicagohistory.org/host-an-event/",
+  "booking_path": {
+    "official": {
+      "route": "chicagohistory.org host-an-event enquiry route (captured page carries the enquiry form); meetings page for event-team contact.",
+      "capture": "captures/discovery/chicago-history-museum-host.html",
+      "quotes": []
+    },
+    "agency": {"route": "None — the museum rents direct; no booking agency appears on captured pages.", "captures": []}
+  },
+  "opening_hours": "unknown — no public/access hours for event hires published on captured pages",
+  "closing_time": null,
+  "max_booking_hours": null,
+  "event_window_status": "unknown",
+  "event_window_evidence": null,
+  "event_window": {
+    "supports_09_17_day": "unknown — no event access hours published on captured pages.",
+    "note": "Question for the venue: what are the event access hours on a booked day (preferred 09:00-21:00; acceptable 09:00-17:00)?",
+    "capture": "captures/discovery/chicago-history-museum-host.html"
+  },
+  "latitude": 41.9119903,
+  "longitude": -87.631514,
+  "geo": {
+    "method": "Nominatim geocode of the verified address (1601 N. Clark Street, Chicago). Address verified from the host-an-event page BEFORE geocoding. Top hit is the museum node 'Chicago History Museum, 1601, North Clark Street, Old Town Triangle, Lincoln Park' — building-level pin.",
+    "address_verified_from": "captures/discovery/chicago-history-museum-host.html ('1601 N. Clark Street')",
+    "nominatim_result": "Successful address query: museum node 'Chicago History Museum, 1601, North Clark Street, Old Town Triangle, Lincoln Park, Chicago' at 41.9119903, -87.6315140.",
+    "capture": "captures/geo/chicago-history-museum-nominatim.json",
+    "source_capture": "captures/discovery/chicago-history-museum-host.html",
+    "failed_lookups": []
+  },
+  "photos": {
+    "operator_gallery": {
+      "source": "chicagohistory.org host-an-event / meetings pages.",
+      "count": 12,
+      "files": [
+      {
+            "file": "chicagoroom-Special-Events-Corporate-1280x936.webp",
+            "url": "https://www.chicagohistory.org/app/uploads/2023/10/chicagoroom-Special-Events-Corporate-1280x936.webp",
+            "http_status": 200,
+            "verified_on": "2026-12-06",
+            "capture": "captures/discovery/chicago-history-museum-host.html",
+            "view_kind": "room (filename/alt-derived; not visually verified)",
+            "alt": ""
+      },
+      {
+            "file": "chicagoroom-Special-Events-Corporate-1280x936.jpg",
+            "url": "https://www.chicagohistory.org/app/uploads/2023/10/chicagoroom-Special-Events-Corporate-1280x936.jpg",
+            "http_status": 200,
+            "verified_on": "2026-12-06",
+            "capture": "captures/discovery/chicago-history-museum-host.html",
+            "view_kind": "room (filename/alt-derived; not visually verified)",
+            "alt": ""
+      },
+      {
+            "file": "Chicago-Room-Open-house-Special-Events-Corporate-1280x853.webp",
+            "url": "https://www.chicagohistory.org/app/uploads/2023/10/Chicago-Room-Open-house-Special-Events-Corporate-1280x853.webp",
+            "http_status": 200,
+            "verified_on": "2026-12-06",
+            "capture": "captures/discovery/chicago-history-museum-host.html",
+            "view_kind": "room (filename/alt-derived; not visually verified)",
+            "alt": ""
+      },
+      {
+            "file": "Chicago-Room-Open-house-Special-Events-Corporate-1280x853.jpg",
+            "url": "https://www.chicagohistory.org/app/uploads/2023/10/Chicago-Room-Open-house-Special-Events-Corporate-1280x853.jpg",
+            "http_status": 200,
+            "verified_on": "2026-12-06",
+            "capture": "captures/discovery/chicago-history-museum-host.html",
+            "view_kind": "room (filename/alt-derived; not visually verified)",
+            "alt": ""
+      },
+      {
+            "file": "JPP-Studios-Special-Events-Wedding.webp",
+            "url": "https://www.chicagohistory.org/app/uploads/2023/10/JPP-Studios-Special-Events-Wedding.webp",
+            "http_status": 200,
+            "verified_on": "2026-12-06",
+            "capture": "captures/discovery/chicago-history-museum-host.html",
+            "view_kind": "studio (filename/alt-derived; not visually verified)",
+            "alt": ""
+      },
+      {
+            "file": "JPP-Studios-Special-Events-Wedding.jpg",
+            "url": "https://www.chicagohistory.org/app/uploads/2023/10/JPP-Studios-Special-Events-Wedding.jpg",
+            "http_status": 200,
+            "verified_on": "2026-12-06",
+            "capture": "captures/discovery/chicago-history-museum-host.html",
+            "view_kind": "studio (filename/alt-derived; not visually verified)",
+            "alt": ""
+      },
+      {
+            "file": "AnnKam_Adriana-and-Thom_Robinson-Gallery-1-Special-Events-Wedding.webp",
+            "url": "https://www.chicagohistory.org/app/uploads/2023/10/AnnKam_Adriana-and-Thom_Robinson-Gallery-1-Special-Events-Wedding.webp",
+            "http_status": 200,
+            "verified_on": "2026-12-06",
+            "capture": "captures/discovery/chicago-history-museum-host.html",
+            "view_kind": "gallery (filename/alt-derived; not visually verified)",
+            "alt": ""
+      },
+      {
+            "file": "AnnKam_Adriana-and-Thom_Robinson-Gallery-1-Special-Events-Wedding.jpg",
+            "url": "https://www.chicagohistory.org/app/uploads/2023/10/AnnKam_Adriana-and-Thom_Robinson-Gallery-1-Special-Events-Wedding.jpg",
+            "http_status": 200,
+            "verified_on": "2026-12-06",
+            "capture": "captures/discovery/chicago-history-museum-host.html",
+            "view_kind": "gallery (filename/alt-derived; not visually verified)",
+            "alt": ""
+      },
+      {
+            "file": "Sanger-P-Robinson-Gallery-1024x7670-Special-Events-Engagement.webp",
+            "url": "https://www.chicagohistory.org/app/uploads/2023/10/Sanger-P-Robinson-Gallery-1024x7670-Special-Events-Engagement.webp",
+            "http_status": 200,
+            "verified_on": "2026-12-06",
+            "capture": "captures/discovery/chicago-history-museum-host.html",
+            "view_kind": "gallery (filename/alt-derived; not visually verified)",
+            "alt": ""
+      },
+      {
+            "file": "Sanger-P-Robinson-Gallery-1024x7670-Special-Events-Engagement.jpg",
+            "url": "https://www.chicagohistory.org/app/uploads/2023/10/Sanger-P-Robinson-Gallery-1024x7670-Special-Events-Engagement.jpg",
+            "http_status": 200,
+            "verified_on": "2026-12-06",
+            "capture": "captures/discovery/chicago-history-museum-host.html",
+            "view_kind": "gallery (filename/alt-derived; not visually verified)",
+            "alt": ""
+      },
+      {
+            "file": "Robinson-Gallery-1024x768-Special-Events-Engagement.webp",
+            "url": "https://www.chicagohistory.org/app/uploads/2023/10/Robinson-Gallery-1024x768-Special-Events-Engagement.webp",
+            "http_status": 200,
+            "verified_on": "2026-12-06",
+            "capture": "captures/discovery/chicago-history-museum-host.html",
+            "view_kind": "gallery (filename/alt-derived; not visually verified)",
+            "alt": ""
+      },
+      {
+            "file": "Robinson-Gallery-1024x768-Special-Events-Engagement.jpg",
+            "url": "https://www.chicagohistory.org/app/uploads/2023/10/Robinson-Gallery-1024x768-Special-Events-Engagement.jpg",
+            "http_status": 200,
+            "verified_on": "2026-12-06",
+            "capture": "captures/discovery/chicago-history-museum-host.html",
+            "view_kind": "gallery (filename/alt-derived; not visually verified)",
+            "alt": ""
+      }
+],
+      "rights": "Chicago History Museum's own site photography; no image-licence statement in the capture — research reference only.",
+      "captures": ["captures/discovery/chicago-history-museum-host.html", "captures/discovery/chicago-history-museum-meetings.html"],
+      "note": "All candidates returned HTTP 200 on HEAD check (photos-checked/all.tsv, 2026-12-06). Image content not visually verified (no vision tooling in this lane). Allowlist decisions belong to T09 (#217) — candidates recorded only."
+    },
+    "wikimedia": "Not used — the operator's own gallery depicts the rooms (rule: Wikimedia only where it depicts the room).",
+    "withheld": []
+  },
+  "food_drink_checks": {
+    "venue_catering": {
+      "status": "exclusive_catering_vendor_list",
+      "detail": "Caterers FAQ: 'We have a list of exclusive catering vendors including Blue Plate, Entertaining Company, Food For Thought, Paramount Events, and Zelda's Catering.' Catering runs through an exclusive vendor list; outside (non-listed) caterer policy not stated. The meetings page also names the 'Clark Café' as an on-site food-and-beverage space.",
+      "capture": "captures/discovery/chicago-history-museum-host.html",
+      "quotes": ["We have a list of exclusive catering vendors including Blue Plate, Entertaining Company, Food For Thought, Paramount Events, and Zelda's Catering."]
+    },
+    "delivery_allowed": {
+      "status": "unknown",
+      "detail": "Not stated on any captured page; the exclusive-vendor list suggests caterings are vetted, but delivery logistics are not published.",
+      "question": "Are catering deliveries or self-arranged outside caterers (outside the exclusive list) allowed?",
+      "captures": []
+    },
+    "alcohol_allowed": {
+      "status": "unknown_event_licence_question",
+      "detail": "No captured page states whether alcohol may be served at private events. Alcohol is an event-licence question — never assumed yes. Route: chicagohistory.org host-an-event enquiry.",
+      "capture": "captures/discovery/chicago-history-museum-host.html",
+      "question": "May alcohol be served at a privately-organised community event (which drinks, who may serve, what licence applies)?"
+    }
+  },
+  "transit": {
+    "status": "unknown",
+    "detail": "No CTA/Metra station or walking time is published on captured pages. The address is 1601 N. Clark Street, Chicago (Nominatim: Old Town Triangle, Lincoln Park). Parking is published: 'Public parking is conveniently located one block north of the Museum at Clark and LaSalle Streets. Enter on Stockton Drive. The secure, well-lit parking facility is open 24 hours a day, 365 days a year. The lot can accommodate up to 460 cars.'",
+    "question": "Which CTA station(s) serve 1601 N. Clark Street, and what are the walking times from each?",
+    "captures": []
+  },
+  "source_url": "https://www.chicagohistory.org/host-an-event/",
+  "source_title": "Host an Event - Chicago History Museum",
+  "source_title_note": "Recorded from the live capture (2026-12-06). The meetings page title is 'Chicago History Museum Special Events- Meetings'.",
+  "accessed_on": "2026-12-06",
+  "candidate_source": {
+    "name": "Chicago History Museum",
+    "source_url": "https://www.chicagohistory.org/host-an-event/",
+    "additional_sources": ["https://www.chicagohistory.org/meetings"],
+    "accessed_on": "2026-12-06",
+    "capture": "captures/discovery/chicago-history-museum-host.html",
+    "capacity_public": "Chicago Room: seats 300 (+ adjacent Guild Gallery); Guild room: 'meetings of up to 50 guests'; overall range 'from 10 to 1,500 people'",
+    "fit_reason": "History museum at 1601 N. Clark offering 'several event spaces to allow for gatherings of all sizes from 10 to 1,500 people'; the Chicago Room seats 300 with the adjacent Guild Gallery available for additional set-up; Clark Café and galleries usable for evening rentals."
+  },
+  "sources": [
+    {"url": "https://www.chicagohistory.org/host-an-event/", "title": "Host an Event - Chicago History Museum", "http_code": 200, "accessed_on": "2026-12-06", "capture": "captures/discovery/chicago-history-museum-host.html", "role": "candidate source (discovery capture): address ('1601 N. Clark Street'), venue range ('from 10 to 1,500 people'), Chicago Room wedding copy, caterers FAQ (exclusive vendor list), parking FAQ (Stockton Drive lot, 460 cars, 24/365)"},
+    {"url": "https://www.chicagohistory.org/meetings", "title": "Chicago History Museum Special Events- Meetings", "http_code": 200, "accessed_on": "2026-12-06", "capture": "captures/discovery/chicago-history-museum-meetings.html", "role": "additional source: Morse Genius Chicago Room A/V ('sound system, projectors, and screens on both ends of the room'), 300-seat theater + Guild Gallery, Guild room ('up to 50 guests with complete A/V capabilities and views of Lincoln Park'), Clark Café"},
+    {"url": "https://nominatim.openstreetmap.org/search?format=jsonv2&limit=3&addressdetails=1&q=1601+N+Clark+St%2C+Chicago%2C+IL", "title": "Nominatim geocode response (JSON)", "http_code": 200, "accessed_on": "2026-12-06", "capture": "captures/geo/chicago-history-museum-nominatim.json", "role": "coordinate derivation: museum node at the verified address"}
+  ],
+  "needs_human_verify": true,
+  "verification_questions": [
+    "Cost: no published rate — request a written quote for the Chicago Room (300 theater) or Guild room (50) for a 09:00-17:00 day — within the USD 5,000 soft budget?",
+    "Alcohol: may alcohol be served at a privately-organised community event (event-licence question — never assumed)?",
+    "Catering: must catering use the exclusive vendor list, and are deliveries allowed?",
+    "Wi-Fi/recording: is event Wi-Fi available, and is self-run recording/streaming permitted? (Screen/A-V is confirmed from the Morse Genius Chicago Room statement; Wi-Fi and recording split per ruling #200.)",
+    "Access: what are the event access hours (preferred 09:00-21:00; acceptable 09:00-17:00)? The T03 fit_reason mentions 'galleries usable for evening rentals' — confirm.",
+    "Transit: which CTA station(s) serve 1601 N. Clark Street?"
+  ],
+  "verification_question_kinds": ["cost_unknown", "alcohol_licence", "catering_policy", "wifi", "recording", "availability", "location"],
+  "access_issues": [],
+  "notes": [
+    "The 300-seat 'fully renovated theater' sentence is quoted from the meetings page; T03 attributes it to the Chicago Room (the page's signature space) — attribution noted, sentence quoted verbatim.",
+    "Caterers FAQ answer uses a curly apostrophe in 'Zelda's Catering' (raw capture: U+2019).",
+    "Quotes are recorded as exact substrings of the cited captures.",
+    "No git commands run; memory_bank.md untouched (manager-owned); no cards created; other cities' trees untouched."
+  ]
+}

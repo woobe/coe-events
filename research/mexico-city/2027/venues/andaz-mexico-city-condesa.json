@@ -1,0 +1,338 @@
+{
+ "access_issues": [
+  "hyatt.com meetings page returned HTTP 403 (bot block) at T32 and at the T33 deep-dive retry (12,074 bytes kept as evidence); the room-card capacities are carried by the Wayback snapshot 2023-09-24 (captures/discovery/andaz-hyatt-wayback.html, 200).",
+  "The '105 person max capacity' figure is RESOLVED as capture content in the Wayback snapshot ('1561 sq ft / 105 person max capacity') — the T32 'snippet only' label referred to the 403 live capture, where it is absent (T32 negative probe); corrected at deep-dive.",
+  "The address spelling 'Aquascalientes 158 ... Cuahtemoc' is the cvent capture's [sic] form; the street is Aguascalientes (corrected for the Nominatim retry after four zero-hit queries — recorded in geo.failed_lookups)."
+ ],
+ "accessed_on": "2026-12-08",
+ "address": "Aquascalientes 158, COL. Hipodromo Condesa, Cuahtemoc [sic], Mexico City, Mexico, 06100",
+ "address_note": "cvent capture JSON-LD 'streetAddress\":\"Aquascalientes 158, COL. Hipodromo Condesa, Cuahtemoc\",\"addressLocality\":\"Mexico City\"' + rendered 'Aquascalientes 158, COL. Hipodromo Condesa, Cuahtemoc, Mexico City, Mexico, 06100'. The [sic] 'Cuahtemoc' spelling is recorded as-is (T32 partial). The street is 'Aguascalientes' (the deep-dive Nominatim retry used the corrected spelling after four zero-hit queries on the capture's spelling — recorded in geo.failed_lookups). The live Hyatt meetings page returned 403 at T32 and at the T33 retry (12,074 bytes kept as evidence); the Wayback snapshot 2023-09-24 carries the room cards.",
+ "address_verified_from": [
+  "captures/discovery/andaz-condesa-cvent.html (JSON-LD streetAddress 'Aquascalientes 158, COL. Hipodromo Condesa, Cuahtemoc' + rendered address block)"
+ ],
+ "booking_path": {
+  "official": {
+   "route": "cvent 'Contact us' / quote route; Hyatt meetings page (live 403 at capture time). Booking route: https://www.cvent.com/venues/mexico-city/luxury-hotel/andaz-mexico-city-condesa-a-hyatt-brand/venue-5d0a10f3-0f4a-40ed-9932-01992772ec94.",
+   "capture": "captures/discovery/andaz-condesa-cvent.html",
+   "quotes": []
+  },
+  "agency": {
+   "route": null,
+   "captures": []
+  }
+ },
+ "booking_url": "https://www.cvent.com/venues/mexico-city/luxury-hotel/andaz-mexico-city-condesa-a-hyatt-brand/venue-5d0a10f3-0f4a-40ed-9932-01992772ec94",
+ "candidate_source": {
+  "name": "Andaz Mexico City Condesa (a Hyatt Brand)",
+  "source_url": "https://www.cvent.com/venues/mexico-city/luxury-hotel/andaz-mexico-city-condesa-a-hyatt-brand/venue-5d0a10f3-0f4a-40ed-9932-01992772ec94",
+  "accessed_on": "2026-12-08",
+  "capture": "captures/discovery/andaz-condesa-cvent.html",
+  "capacity_public": "45 guests (room card); 105 person max (1561 sq ft, Wayback); 8 meeting rooms; total 21,000.4 sq ft; largest 6,157 sq ft (500 guests FAQ); Mondrian overflow 200 attendees.",
+  "fit_reason": "Hyatt hotel in Condesa (Aquascalientes 158) with published per-room capacities (105 person max room; ballroom 6,157 sq ft up to 500 guests; 8 meeting rooms); in-house catering + outside caterers allowed per the cvent amenity."
+ },
+ "capacity_basis": "the 105-person room (1561 sq ft, Hyatt Wayback) covers the 50-person target with headroom; the ballroom (6,157 sq ft, up to 500 guests) is the large-format option; the 45-guest rooms sit slightly under the target.",
+ "capacity_comfortable": 105,
+ "capacity_note": "Andaz publishes per-room capacities across the cvent + Hyatt Wayback captures: a 45-guest room ('ideal for hosting groups of up to 45 guests'), a 105-person-max room (1561 sq ft), 8 meeting rooms / 21,000.4 sq. ft. total / largest room 6,157.0 sq. ft. (cvent), and the FAQ 'The largest event space can accommodate up to 500 guests'. The Mondrian overflow is 9,000 sqft / 4 break-out rooms up to 200 attendees. A 50-person working session fits the 105-person room.",
+ "capacity_public_stated": [
+  {
+   "space": "Room card (Hyatt Wayback)",
+   "capacity": "45 guests (ideal for hosting groups)",
+   "capture": "captures/discovery/andaz-hyatt-wayback.html",
+   "locator": "'featuring the latest audiovisual technology, is ideal for hosting groups of up to 45 guests.'"
+  },
+  {
+   "space": "Room card (Hyatt Wayback)",
+   "capacity": "105 person max capacity (1561 sq ft)",
+   "capture": "captures/discovery/andaz-hyatt-wayback.html",
+   "locator": "'1561 sq ft / 105 person max capacity' — the 105 figure is CAPTURE content in the Wayback snapshot (the T32 'snippet only' label referred to the 403 live capture, where it is absent per the T32 negative probe; corrected at deep-dive)"
+  },
+  {
+   "space": "Venue-wide (cvent)",
+   "capacity": "8 meeting rooms; total meeting space 21,000.4 sq. ft.; largest room 6,157.0 sq. ft.; second largest 4,736.1 sq. ft.",
+   "capture": "captures/discovery/andaz-condesa-cvent.html",
+   "locator": "'The venue has 8 meeting rooms.' + 'Total meeting space 21,000.4 sq. ft. Largest room 6,157.0 sq. ft. ... Second largest room 4,736.1 sq. ft.'"
+  },
+  {
+   "space": "Largest event space (cvent FAQ)",
+   "capacity": "up to 500 guests",
+   "capture": "captures/discovery/andaz-condesa-cvent.html",
+   "locator": "'The largest event space can accommodate up to 500 guests.' + 'Reserve the 6,157-square-foot ballroom—with access to an outdoor terrace and a glass ceiling with customizable LED technology—for events with up to 500 guests.'"
+  },
+  {
+   "space": "Mondrian overflow (cvent)",
+   "capacity": "9,000 sqft (4 break out rooms for up to 200 attendees) at Mondrian Mexico City",
+   "capture": "captures/discovery/andaz-condesa-cvent.html",
+   "locator": "'we can offer 9,000 sqft. (4 break out rooms for up to 200 attendees) of additional function space at Mondrian Mexico City'"
+  }
+ ],
+ "category": "hotel-conference-venue",
+ "catering_policy": "in-house catering indicated; outside caterers allowed per the cvent amenity list ('Outside Caterers Allowed').",
+ "city": "mexico-city",
+ "city_slug": "mexico-city",
+ "closing_time": null,
+ "cost_basis": "unknown — no rental price in any capture; the cvent page carries a 'Request quote' route.",
+ "cost_evidence": {
+  "value": null,
+  "status": "No rental rate published on any captured page (cvent, Hyatt Wayback — checked 2026-12-08). Booking is quote-request via the cvent page. cost_unknown question raised.",
+  "capture": "captures/discovery/andaz-condesa-cvent.html",
+  "quotes": [
+   "Request quote"
+  ]
+ },
+ "cost_local_amount": null,
+ "cost_local_currency": null,
+ "cost_rate_unit": "unknown",
+ "estimated_cost_usd": null,
+ "estimated_hours": null,
+ "event_context": {
+  "event": "Decentralized AI Day",
+  "attendance_target": "50 attendees (T32 card global contract; T33 card)",
+  "time_window": "preferred 09:00-21:00; acceptable 09:00-17:00 if the venue is strong (T32 card)",
+  "soft_budget_usd": 5000,
+  "planning_year": 2027,
+  "date_rule": "never recommend a date (T32 card)",
+  "source": "T32 card body (scope + hard rules) and research/mexico-city/2027/candidates.json event_context"
+ },
+ "event_window": {
+  "supports_09_17_day": "unknown — no event access hours or booking windows are published on any captured page.",
+  "note": "Question for the venue: what are the access hours on a booked event day (09:00-21:00 preferred, 09:00-17:00 acceptable)?",
+  "capture": "captures/discovery/andaz-condesa-cvent.html"
+ },
+ "event_window_evidence": null,
+ "event_window_status": "unknown",
+ "food_drink_checks": {
+  "venue_catering": {
+   "status": "in_house_catering_indicated",
+   "detail": "cvent capture: 'Paired with our in-house catering, personalized service, and entertainment coordination' + amenity 'Onsite Catering'. In-house catering indicated; confirm scope.",
+   "capture": "captures/discovery/andaz-condesa-cvent.html",
+   "quotes": [
+    "in-house catering",
+    "Onsite Catering"
+   ],
+   "question": "Confirm catering scope and pricing for a 50-pax corporate event."
+  },
+  "delivery_allowed": {
+   "status": "allowed",
+   "detail": "cvent amenity list carries 'Outside Caterers Allowed'.",
+   "capture": "captures/discovery/andaz-condesa-cvent.html",
+   "quotes": [
+    "Outside Caterers Allowed"
+   ],
+   "question": "Confirm load-in/dock arrangements for outside caterers."
+  },
+  "alcohol_allowed": {
+   "status": "unknown_event_licence_question",
+   "detail": "Hotel bar service is never a yes for event service.",
+   "question": "May alcohol be served at a privately-organised event (event-licence question — never assumed)? Route: hotel events office + permits of the Cuauhtémoc alcaldía for the captured address (Aquascalientes 158, Col. Hipódromo Condesa 06100); the address's tax office (SAT delegación) is not stated in any capture — verify, never a desk assignment."
+  }
+ },
+ "generated_at": "2026-12-08",
+ "generated_by": "jnr-research",
+ "geo": {
+  "method": "Nominatim geocode AFTER address verification (cvent JSON-LD carries the address, with the [sic] 'Cuahtemoc' spelling). The street is 'Aguascalientes' (the cvent capture misspells it 'Aquascalientes'); four earlier queries using the capture's spelling returned zero hits (recorded in failed_lookups), the corrected-spelling query 'Aguascalientes 158, Hipódromo Condesa, Cuauhtémoc, Ciudad de México' hit the road node 'Calle Aguascalientes, Hipódromo, Condesa, Cuauhtémoc' at 19.4076286, -99.1706515 - street-level; the hotel itself is not an OSM node.",
+  "address_verified_from": "captures/discovery/andaz-condesa-cvent.html (JSON-LD 'streetAddress\":\"Aquascalientes 158, COL. Hipodromo Condesa, Cuahtemoc\",\"addressLocality\":\"Mexico City\"' + rendered 'Aquascalientes 158, COL. Hipodromo Condesa, Cuahtemoc, Mexico City, Mexico, 06100')",
+  "nominatim_result": "HIT 19.4076286, -99.1706515 'Calle Aguascalientes, Hipódromo, Condesa, Ciudad de México, Cuauhtémoc, Ciudad de México, 06100, México' (type=residential; street-level (road node 'Calle Aguascalientes, Hipódromo, Condesa'; the published address is 'Aquascalientes 158, COL. Hipodromo Condesa, Cuahtemoc [sic]' 06100)).",
+  "precision": "street-level (road node 'Calle Aguascalientes, Hipódromo, Condesa'; the published address is 'Aquascalientes 158, COL. Hipodromo Condesa, Cuahtemoc [sic]' 06100)",
+  "capture": "captures/geo/andaz-mexico-city-condesa-nominatim4.json",
+  "source_capture": "captures/discovery/andaz-condesa-cvent.html",
+  "failed_lookups": [
+   "'Aquascalientes 158, Hipódromo Condesa, Cuauhtémoc, Ciudad de México' (capture spelling) - 0 hits",
+   "'Aquiles Serdán 158, Hipódromo Condesa, Cuauhtémoc, Ciudad de México' - 0 hits",
+   "'Calle Aquiles Serdán, Hipódromo Condesa, Ciudad de México' - 0 hits",
+   "'Andaz Mexico City Condesa' (venue name) - 0 hits"
+  ]
+ },
+ "hourly_rate_local": null,
+ "hourly_rate_usd": null,
+ "latitude": 19.4076286,
+ "longitude": -99.1706515,
+ "max_booking_hours": null,
+ "name": "Andaz Mexico City Condesa (a Hyatt Brand)",
+ "needs_human_verify": true,
+ "notes": [
+  "cvent amenity list carries 'Outside Caterers Allowed' + 'Wheelchair Accessible' — delivery_allowed recorded as allowed per the amenity.",
+  "The Andaz/Mondrian complex relationship: the cvent capture names Mondrian as the overflow venue ('9,000 sqft ... at Mondrian Mexico City').",
+  "The 105-person-max room card is captured in the Hyatt Wayback snapshot; the T32 capacity_published 'snippet only' label for the 105 figure is corrected at deep-dive."
+ ],
+ "opening_hours": "unknown — the cvent copy states 'Seasonal Availability ... Low seasons tend to have better availability'; no access hours published.",
+ "photos": {
+  "operator_gallery": {
+   "source": "Venue/agent page images extracted from the cited captures (T32 discovery + T33 deep-dive); view kinds derived from filename/alt, NOT visually verified.",
+   "count": 8,
+   "files": [
+    {
+     "file": "eab9699a04374829adac9a045046ba21_large!_!782d94bfc5f565f579ba2189ab",
+     "url": "https://images.cvent.com/csn/5d0a10f3-0f4a-40ed-9932-01992772ec94/images/eab9699a04374829adac9a045046ba21_large!_!782d94bfc5f565f579ba2189ab",
+     "http_status": null,
+     "verified_on": "2026-12-08",
+     "capture": "captures/discovery/andaz-condesa-cvent.html",
+     "view_kind": "Venue image (alt-derived; not visually verified)"
+    },
+    {
+     "file": "b06364c00bcf44d18ed033be2480c5f0_large!_!c5c709eb89a632e50cb52388ca",
+     "url": "https://images.cvent.com/csn/5d0a10f3-0f4a-40ed-9932-01992772ec94/images/b06364c00bcf44d18ed033be2480c5f0_large!_!c5c709eb89a632e50cb52388ca",
+     "http_status": null,
+     "verified_on": "2026-12-08",
+     "capture": "captures/discovery/andaz-condesa-cvent.html",
+     "view_kind": "Venue image (alt-derived; not visually verified)"
+    },
+    {
+     "file": "image",
+     "url": "/venues/_next/image?url=https%3A%2F%2Fimg.youtube.com%2Fvi%2FMqvcA3HYU3M%2Fhqdefault.jpg&amp;w=1920&amp;q=80",
+     "http_status": null,
+     "verified_on": "2026-12-08",
+     "capture": "captures/discovery/andaz-condesa-cvent.html",
+     "view_kind": "Venue image (alt-derived; not visually verified)"
+    },
+    {
+     "file": "0aa100d6c524457186ea1e311610e62d_large!_!ed3a27990e6e28042fc8379277",
+     "url": "https://images.cvent.com/csn/5d0a10f3-0f4a-40ed-9932-01992772ec94/images/0aa100d6c524457186ea1e311610e62d_large!_!ed3a27990e6e28042fc8379277",
+     "http_status": null,
+     "verified_on": "2026-12-08",
+     "capture": "captures/discovery/andaz-condesa-cvent.html",
+     "view_kind": "Venue image (alt-derived; not visually verified)"
+    },
+    {
+     "file": "horizontal_ol.svg",
+     "url": "https://web.archive.org/web/20230924072720im_/https://www.hyatt.com/hds/images/3.3.0/brands/world/logos/horizontal_ol.svg",
+     "http_status": null,
+     "verified_on": "2026-12-08",
+     "capture": "captures/discovery/andaz-hyatt-wayback.html",
+     "view_kind": "World of Hyatt (alt-derived; not visually verified)"
+    },
+    {
+     "file": "meetings",
+     "url": "/web/20230924072720im_/https://www.hyatt.com/andaz/en-US/mexaz-andaz-mexico-city-condesa/meetings",
+     "http_status": null,
+     "verified_on": "2026-12-08",
+     "capture": "captures/discovery/andaz-hyatt-wayback.html",
+     "view_kind": "logo/icon (not a room view)"
+    },
+    {
+     "file": "MEXAZ-P0303-Ballroo",
+     "url": "https://web.archive.org/web/20230924072720im_/https://assets.hyatt.com/content/dam/hyatt/hyattdam/images/2023/04/08/0001/MEXAZ-P0303-Ballroo",
+     "http_status": null,
+     "verified_on": "2026-12-08",
+     "capture": "captures/discovery/andaz-hyatt-wayback.html",
+     "view_kind": "Andaz Mexico City Condesa Ballroom Social Setting View (alt-derived; not visually verified)"
+    },
+    {
+     "file": "MEXAZ-P0283-Table-E",
+     "url": "https://web.archive.org/web/20230924072720im_/https://assets.hyatt.com/content/dam/hyatt/hyattdam/images/2023/04/08/0001/MEXAZ-P0283-Table-E",
+     "http_status": null,
+     "verified_on": "2026-12-08",
+     "capture": "captures/discovery/andaz-hyatt-wayback.html",
+     "view_kind": "Andaz Mexico City Condesa Table Event Setting (alt-derived; not visually verified)"
+    }
+   ],
+   "rights": "Operator/agent site via T32 discovery captures; no image-licence statement in the captures — research reference only, no redistribution rights recorded.",
+   "captures": [
+    "captures/discovery/andaz-condesa-cvent.html",
+    "captures/discovery/andaz-hyatt-wayback.html"
+   ],
+   "note": "cvent + Hyatt Wayback venue images by filename/alt; image content not visually verified (allowlist decisions belong to the photo card)."
+  },
+  "wikimedia": "Not used — the operator's own gallery depicts the venue (rule: Wikimedia only where it depicts the room).",
+  "withheld": []
+ },
+ "rate_currency": null,
+ "rate_estimate_note": null,
+ "record": "run-a-venue-deep-dive/1",
+ "recording_suitability": "unknown",
+ "schema_note": "Follows the Munich precedent structure (research/munich/2027/venues/), the Chicago T04 set, the Dubai T14 set and the Auckland T24 set - 62 keys, key-set identical. Deep-dive research record; the authoritative store-schema gate is the later deep-dive->store bridge. Mexico City additions: (1) every photo file carries a 'view_kind' derived from filename/alt context - image content NOT visually verified (no vision tooling in this lane; allowlist decisions belong to the photo card, per the T14/T24 ruling); (2) closed-venue rows are retained with venue_status 'closed' (Chicago congress-theater labelling convention); (3) fused AV+Wi-Fi verification questions are split into separate screen and wifi kinds per ruling #200; (4) prices: MXN local amounts where published, USD conversion via the FX capture (MXN->USD 0.050452, 2026-12-08); W Mexico City catering is published in USD (no conversion applies); (5) coordinates are JSON numbers from Nominatim captures AFTER address verification; failed lookups preserved; coordinate strings carried by venue sites (Citibanamex venue_lat/lng, Paragon og, Cuajimalpa JSON-LD geo, Ritz Brinda geo) are recorded as captured alternatives in geo.method, not adopted as the record lat/lon.",
+ "screen_status": "partial",
+ "slug": "andaz-mexico-city-condesa",
+ "slug_rule_note": "slug = venue name lowercased, non-alphanumerics to hyphens (Munich precedent, t_f54d3d31; Dubai T14 + Auckland T24 same rule; T32 discovery slugs followed).",
+ "source_title": "Andaz Mexico City Condesa a Hyatt Brand | Cvent",
+ "source_title_note": null,
+ "source_url": "https://www.cvent.com/venues/mexico-city/luxury-hotel/andaz-mexico-city-condesa-a-hyatt-brand/venue-5d0a10f3-0f4a-40ed-9932-01992772ec94",
+ "sources": [
+  {
+   "url": "https://www.cvent.com/venues/mexico-city/luxury-hotel/andaz-mexico-city-condesa-a-hyatt-brand/venue-5d0a10f3-0f4a-40ed-9932-01992772ec94",
+   "title": "Andaz Mexico City Condesa a Hyatt Brand | Cvent",
+   "http_code": "200",
+   "accessed_on": "2026-12-08",
+   "capture": "captures/discovery/andaz-condesa-cvent.html",
+   "role": "candidate source (T32 discovery capture, live 200): '8 meeting rooms' + 'Total meeting space 21,000.4 sq. ft.' + 'Largest room 6,157.0 sq. ft.' + FAQ 'The largest event space can accommodate up to 500 guests' + Mondrian overflow '9,000 sqft. (4 break out rooms for up to 200 attendees)' + 'in-house catering' + 'Outside Caterers Allowed' + address 'Aquascalientes 158, COL. Hipodromo Condesa, Cuahtemoc' + 'High-speed Wi-Fi throughout the venue'"
+  },
+  {
+   "url": "https://web.archive.org/web/20230924072720/https://www.hyatt.com/andaz/en-US/mexaz-andaz-mexico-city-condesa/meetings",
+   "title": null,
+   "http_code": "200 via Wayback (snapshot 20230924072720)",
+   "accessed_on": "2026-12-08",
+   "capture": "captures/discovery/andaz-hyatt-wayback.html",
+   "role": "room cards 'ideal for hosting groups of up to 45 guests' + '1561 sq ft / 105 person max capacity' (the 105 figure resolved as capture content)"
+  },
+  {
+   "url": "https://www.hyatt.com/andaz/en-US/mexaz-andaz-mexico-city-condesa/meetings",
+   "title": null,
+   "http_code": "403 live (T32 + T33)",
+   "accessed_on": "2026-12-08",
+   "capture": "captures/venues/andaz-mexico-city-condesa/hyatt-live-retry.html",
+   "role": "live retry (403 bot-block page kept as evidence, 12,074 bytes)"
+  },
+  {
+   "url": "https://nominatim.openstreetmap.org/search?format=jsonv2&limit=3&addressdetails=1&q=Aguascalientes%20158%2C%20Hip%C3%B3dromo%20Condesa%2C%20Cuauht%C3%A9moc%2C%20Ciudad%20de%20M%C3%A9xico",
+   "title": "Nominatim geocode response (JSON)",
+   "http_code": "200",
+   "accessed_on": "2026-12-08",
+   "capture": "captures/geo/andaz-mexico-city-condesa-nominatim4.json",
+   "role": "coordinate derivation: road node 'Calle Aguascalientes, Hipódromo, Condesa' (corrected spelling; four earlier zero-hit queries recorded in geo.failed_lookups)"
+  }
+ ],
+ "task": "t_a5ad38a5",
+ "technical_facts": {
+  "screen": {
+   "status": "partial",
+   "evidence": "cvent capture: 'event technology includes audio/video capabilities, AV equipment, staging, and customizable LED technology in the ballroom' + 'Professional AV and sound setup' (AV/LED stated; no flat-screen claim published).",
+   "captures": [
+    "captures/discovery/andaz-condesa-cvent.html"
+   ]
+  },
+  "wifi": {
+   "status": "confirmed",
+   "evidence": "'High-speed Wi-Fi throughout the venue' + 'High speed internet' + 'Internet access'.",
+   "captures": [
+    "captures/discovery/andaz-condesa-cvent.html"
+   ]
+  },
+  "recording": {
+   "status": "unknown",
+   "evidence": "No recording/streaming policy stated in the captured pages.",
+   "captures": []
+  },
+  "catering": {
+   "status": "in_house_catering_indicated",
+   "evidence": "'in-house catering, personalized service' + 'Onsite Catering' amenity; 'Outside Caterers Allowed'.",
+   "captures": [
+    "captures/discovery/andaz-condesa-cvent.html"
+   ]
+  }
+ },
+ "transit": {
+  "status": "unknown",
+  "detail": "No station named in the cvent capture.",
+  "question": "Confirm the nearest Metro station for Aquascalientes 158, Condesa.",
+  "captures": []
+ },
+ "venue_status": "open",
+ "venue_status_note": "Operating Hyatt hotel in Condesa; the cvent venue page is live (200); the Hyatt meetings page returned 403 at T32 + T33 (Wayback snapshot 2023-09-24 used for the room cards).",
+ "verification_question_kinds": [
+  "cost_unknown",
+  "alcohol_licence",
+  "recording",
+  "availability",
+  "delivery",
+  "transit_unknown"
+ ],
+ "verification_questions": [
+  "Cost: no published rental rate. Request a written quote for the 105-person room (1561 sq ft) for a 09:00-17:00 day — does it stay within the USD 5,000 soft budget?",
+  "Hours: what are the event access hours (09:00-21:00 preferred, 09:00-17:00 acceptable)?",
+  "Alcohol: may alcohol be served at a privately-organised event (event-licence question — never assumed)?",
+  "Recording: is self-run recording/streaming permitted in hired rooms? No policy stated.",
+  "Delivery: 'Outside Caterers Allowed' per the cvent amenity — confirm load-in/dock arrangements.",
+  "Transit: confirm the nearest Metro station for Aquascalientes 158, Condesa.",
+  "Live pages: hyatt.com meetings returned 403 at T32 + T33 — confirm the current booking route (the Wayback snapshot 2023-09-24 may be stale)."
+ ],
+ "wifi_status": "confirmed"
+}

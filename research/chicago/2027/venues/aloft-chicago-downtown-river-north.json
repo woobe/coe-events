@@ -1,0 +1,233 @@
+{
+  "record": "run-a-venue-deep-dive/1",
+  "city": "chicago",
+  "task": "t_923d4580",
+  "generated_at": "2026-12-06",
+  "generated_by": "jnr-research",
+  "slug_rule_note": "slug = venue name lowercased, non-alphanumerics to hyphens (Munich precedent, t_f54d3d31). The Munich batch used a country-suffixed city slug ('munich-de'); the Chicago tree uses the plain slug 'chicago' (per research/chicago/2027/candidates.json).",
+  "schema_note": "Follows the Munich precedent structure (research/munich/2027/venues/impact-hub-munich.json) with Chicago/T04 additions: (1) every photo file carries a 'view_kind' derived from filename/alt context — image content NOT visually verified (no vision tooling in this lane; allowlist decisions belong to T09/#217); (2) closed-venue rows are retained with venue_status 'closed'; (3) fused AV+Wi-Fi verification questions are split into separate screen and wifi kinds per ruling #200. All prices are USD — no FX conversion applies; rate evidence dated 2026-12-06.",
+  "event_context": "Decentralized AI Day profile (from T03 candidates.json): 50 attendees; preferred 09:00-21:00, acceptable 09:00-17:00; soft budget USD 5,000; planning year 2027; never recommend a date. No scoring in this lane.",
+  "slug": "aloft-chicago-downtown-river-north",
+  "name": "Aloft Chicago Downtown River North",
+  "city_slug": "chicago",
+  "category": "hotel-conference",
+  "venue_status": "open",
+  "venue_status_note": "Operating hotel conference venue: live Vendry Dearborn Room space page and the hotel's Marriott events page captured 2026-12-06 with room-level JSON-LD (MeetingRoom entries) and F&B/A-V feature statements. No closure signal on any captured page.",
+  "address": "515 North Clark Street, Chicago, IL 60654",
+  "address_note": "Vendry venue JSON: 'street\":\"515 North Clark Street\",\"zip\":\"60654', neighborhood 'River North'; the page also embeds googlePlaceId 'ChIJDYRXNLIsDogR4kj1KCpjHf8' with name '515 N Clark St, Chicago, IL 60654, USA'. Nominatim resolves the address to a node named 'W XYZ Bar, 515, North Clark Street' — the hotel's bar; the pin is address/building level (see geo note).",
+  "address_verified_from": [
+    "captures/discovery/aloft-dearborn-room.html ('street\":\"515 North Clark Street\",\"zip\":\"60654', neighborhood 'River North')"
+  ],
+  "capacity_comfortable": 50,
+  "capacity_basis": "Dearborn Room 'Seated: 50' (Vendry) — exactly the attendee count; larger hotel rooms available (River Room 200 etc.)",
+  "capacity_note": "Dearborn Room (Vendry): 'A 702 sq. ft. private space at Aloft Chicago Downtown River North with capacity for 50 guests in Chicago, IL' + 'Seated: 50'. The hotel's Marriott events page JSON-LD lists MeetingRoom entries (maximumAttendeeCapacity): River Room 200, River Room A 45, River Room B 40, River Room C 80, River Room AB 120, River Room BC 120, Dearborn Room 60, Tactic 10, Clark Room 60 — note the Marriott page gives Dearborn a maximum of 60 while Vendry says seated 50 (different measures; both recorded). For a 50-attendee event: Dearborn (seated 50 / max 60) fits; River Room (200) or the AB/BC combinations are larger options. T03 also recorded banquet capacities 30/40/40/90/120/170 for other rooms in the capture.",
+  "capacity_public_stated": [
+    {"space": "Dearborn Room (Vendry)", "capacity": "Seated: 50; 702 sq. ft.", "capture": "captures/discovery/aloft-dearborn-room.html", "locator": "'A 702 sq. ft. private space at Aloft Chicago Downtown River North with capacity for 50 guests in Chicago, IL' + 'Seated: 50'"},
+    {"space": "Dearborn Room (Marriott events JSON-LD)", "capacity": "maximumAttendeeCapacity 60", "capture": "captures/venues/aloft-chicago-downtown-river-north/aloft-marriott-events.html", "locator": "'{\"@type\":\"MeetingRoom\",\"name\":\"Dearborn Room\",\"maximumAttendeeCapacity\":\"60\"'"},
+    {"space": "River Room", "capacity": "maximumAttendeeCapacity 200", "capture": "captures/venues/aloft-chicago-downtown-river-north/aloft-marriott-events.html", "locator": "'{\"@type\":\"MeetingRoom\",\"name\":\"River Room\",\"maximumAttendeeCapacity\":\"200\"'"},
+    {"space": "River Room AB / BC", "capacity": "maximumAttendeeCapacity 120 each", "capture": "captures/venues/aloft-chicago-downtown-river-north/aloft-marriott-events.html", "locator": "'{\"@type\":\"MeetingRoom\",\"name\":\"River Room AB\",\"maximumAttendeeCapacity\":\"120\"' + 'River Room BC ... 120'"},
+    {"space": "Clark Room", "capacity": "maximumAttendeeCapacity 60", "capture": "captures/venues/aloft-chicago-downtown-river-north/aloft-marriott-events.html", "locator": "'{\"@type\":\"MeetingRoom\",\"name\":\"Clark Room\",\"maximumAttendeeCapacity\":\"60\"'"},
+    {"space": "Tactic", "capacity": "maximumAttendeeCapacity 10", "capture": "captures/venues/aloft-chicago-downtown-river-north/aloft-marriott-events.html", "locator": "'{\"@type\":\"MeetingRoom\",\"name\":\"Tactic\",\"maximumAttendeeCapacity\":\"10\"'"}
+  ],
+  "screen_status": "confirmed_with_caveat",
+  "wifi_status": "unknown",
+  "catering_policy": "in_house_catering",
+  "recording_suitability": "unknown",
+  "technical_facts": {
+    "screen": {
+      "status": "confirmed_with_caveat",
+      "evidence": "Vendry Dearborn Room page lists 'A/V Equipment' as a room feature — A/V availability is published, but specific screen/projector equipment is not itemised, so this is recorded as confirmed-with-caveat rather than a confirmed screen. (Split from the fused AV/Wi-Fi question per ruling #200 — no Wi-Fi statement appears in the captures.)",
+      "captures": ["captures/discovery/aloft-dearborn-room.html"]
+    },
+    "wifi": {
+      "status": "unknown",
+      "evidence": "No captured page states event Wi-Fi. Verification question raised — split from the screen question per ruling #200.",
+      "captures": ["captures/discovery/aloft-dearborn-room.html"]
+    },
+    "recording": {
+      "status": "unknown",
+      "evidence": "No captured page states recording or streaming permission.",
+      "captures": ["captures/discovery/aloft-dearborn-room.html"]
+    },
+    "catering": {
+      "status": "in_house_catering",
+      "evidence": "Vendry Dearborn Room page: 'F&B Options  In-house catering' — in-house catering is listed as a room F&B option. Whether outside caterers may also be used is not stated.",
+      "captures": ["captures/discovery/aloft-dearborn-room.html"]
+    }
+  },
+  "estimated_cost_usd": null,
+  "cost_basis": "unknown",
+  "cost_local_amount": null,
+  "cost_local_currency": null,
+  "hourly_rate_usd": null,
+  "estimated_hours": null,
+  "rate_estimate_note": null,
+  "hourly_rate_local": null,
+  "rate_currency": null,
+  "cost_rate_unit": "unknown",
+  "cost_evidence": {
+    "value": null,
+    "status": "No rental rate published on the captured Vendry/Marriott pages (checked 2026-12-06); both carry enquiry routes. cost_unknown question raised.",
+    "capture": "captures/discovery/aloft-dearborn-room.html",
+    "quotes": []
+  },
+  "booking_url": "https://thevendry.com/venue/163387/aloft-chicago-downtown-river-north-chicago-il/space/28910",
+  "booking_path": {
+    "official": {
+      "route": "Vendry enquiry route for the Dearborn Room; the hotel's own events page (Marriott events, captured in the venue phase) is the hotel-direct route.",
+      "capture": "captures/discovery/aloft-dearborn-room.html",
+      "quotes": [],
+      "own_site_capture": "captures/venues/aloft-chicago-downtown-river-north/aloft-marriott-events.html"
+    },
+    "agency": {"route": "Vendry is a listing/marketplace enquiry route; the hotel rents direct via its Marriott events page.", "captures": ["captures/discovery/aloft-dearborn-room.html", "captures/venues/aloft-chicago-downtown-river-north/aloft-marriott-events.html"]}
+  },
+  "opening_hours": "unknown — no public/access hours for event hires published on captured pages",
+  "closing_time": null,
+  "max_booking_hours": null,
+  "event_window_status": "unknown",
+  "event_window_evidence": null,
+  "event_window": {
+    "supports_09_17_day": "unknown — no event access hours published on captured pages.",
+    "note": "Question for the venue: what are the meeting-room access hours on a booked day (preferred 09:00-21:00; acceptable 09:00-17:00)?",
+    "capture": "captures/discovery/aloft-dearborn-room.html"
+  },
+  "latitude": 41.8912931,
+  "longitude": -87.6308132,
+  "geo": {
+    "method": "Nominatim geocode of the verified address (515 North Clark Street, Chicago, IL 60654). Address verified from the Vendry venue JSON BEFORE geocoding. Top hit is a node named 'W XYZ Bar, 515, North Clark Street, River North' — the hotel's bar node at the same address; the pin is address/building level (naming note recorded).",
+    "address_verified_from": "captures/discovery/aloft-dearborn-room.html ('street\":\"515 North Clark Street\",\"zip\":\"60654')",
+    "nominatim_result": "Successful address query: bar node 'W XYZ Bar, 515, North Clark Street, River North, Near North Side, Chicago' at 41.8912931, -87.6308132 (hotel's bar at the verified address — building-level pin).",
+    "capture": "captures/geo/aloft-chicago-downtown-river-north-nominatim.json",
+    "source_capture": "captures/discovery/aloft-dearborn-room.html",
+    "failed_lookups": []
+  },
+  "photos": {
+    "operator_gallery": {
+      "source": "Vendry Dearborn Room space page + hotel Marriott events page.",
+      "count": 6,
+      "files": [
+      {
+            "file": "1663706729085_chicc-meeting-space-2297-hor-clsc.jpg",
+            "url": "https://s3.amazonaws.com/uploads.thevendry.co/24986/1663706729085_chicc-meeting-space-2297-hor-clsc.jpg",
+            "http_status": 200,
+            "verified_on": "2026-12-06",
+            "capture": "captures/discovery/aloft-dearborn-room.html",
+            "view_kind": "space (filename/alt-derived; not visually verified)",
+            "alt": ""
+      },
+      {
+            "file": "chicc-event-decor-2295-sq.jpg",
+            "url": "https://cache.marriott.com/content/dam/marriott-renditions/CHICC/chicc-event-decor-2295-sq.jpg?output-quality=70&interpolation=progressive-bilinear&downsize=564px:*",
+            "http_status": 200,
+            "verified_on": "2026-12-06",
+            "capture": "captures/venues/aloft-chicago-downtown-river-north/aloft-marriott-events.html",
+            "view_kind": "event (filename/alt-derived; not visually verified)",
+            "alt": ""
+      },
+      {
+            "file": "chicc-event-decor-2295-hor-wide.jpg",
+            "url": "https://cache.marriott.com/content/dam/marriott-renditions/CHICC/chicc-event-decor-2295-hor-wide.jpg?output-quality=70&interpolation=progressive-bilinear&downsize=992px:*",
+            "http_status": 200,
+            "verified_on": "2026-12-06",
+            "capture": "captures/venues/aloft-chicago-downtown-river-north/aloft-marriott-events.html",
+            "view_kind": "event (filename/alt-derived; not visually verified)",
+            "alt": ""
+      },
+      {
+            "file": "chicc-event-decor-2295-hor-pano.jpg",
+            "url": "https://cache.marriott.com/content/dam/marriott-renditions/CHICC/chicc-event-decor-2295-hor-pano.jpg?output-quality=70&interpolation=progressive-bilinear&downsize=1200px:*",
+            "http_status": 200,
+            "verified_on": "2026-12-06",
+            "capture": "captures/venues/aloft-chicago-downtown-river-north/aloft-marriott-events.html",
+            "view_kind": "event (filename/alt-derived; not visually verified)",
+            "alt": ""
+      },
+      {
+            "file": "chicc-event-decor-2295-hor-feat.jpg",
+            "url": "https://cache.marriott.com/content/dam/marriott-renditions/CHICC/chicc-event-decor-2295-hor-feat.jpg?output-quality=70&interpolation=progressive-bilinear&downsize=1920px:*",
+            "http_status": 200,
+            "verified_on": "2026-12-06",
+            "capture": "captures/venues/aloft-chicago-downtown-river-north/aloft-marriott-events.html",
+            "view_kind": "event (filename/alt-derived; not visually verified)",
+            "alt": ""
+      },
+      {
+            "file": "chicc-meeting-space-2297-hor-wide.jpg",
+            "url": "https://cache.marriott.com/content/dam/marriott-renditions/CHICC/chicc-meeting-space-2297-hor-wide.jpg?output-quality=70&interpolation=progressive-bilinear&downsize=2880px:*",
+            "http_status": 200,
+            "verified_on": "2026-12-06",
+            "capture": "captures/venues/aloft-chicago-downtown-river-north/aloft-marriott-events.html",
+            "view_kind": "space (filename/alt-derived; not visually verified)",
+            "alt": ""
+      }
+],
+      "rights": "Vendry / Marriott listing photography; no image-licence statement recorded — research reference only.",
+      "captures": ["captures/discovery/aloft-dearborn-room.html", "captures/venues/aloft-chicago-downtown-river-north/aloft-marriott-events.html"],
+      "note": "All candidates returned HTTP 200 on HEAD check (photos-checked/all.tsv, 2026-12-06). Image content not visually verified (no vision tooling in this lane). Allowlist decisions belong to T09 (#217) — candidates recorded only."
+    },
+    "wikimedia": "Not used — listing photos recorded as candidates; Wikimedia only where it depicts the room (none selected).",
+    "withheld": []
+  },
+  "food_drink_checks": {
+    "venue_catering": {
+      "status": "in_house_catering",
+      "detail": "Vendry Dearborn Room page: 'F&B Options  In-house catering' — in-house catering is listed. Outside-caterer policy not stated.",
+      "capture": "captures/discovery/aloft-dearborn-room.html",
+      "quotes": ["F&B Options  In-house catering"]
+    },
+    "delivery_allowed": {
+      "status": "unknown",
+      "detail": "Not stated on any captured page.",
+      "question": "Are catering deliveries or self-arranged outside caterers allowed for a booked event?",
+      "captures": []
+    },
+    "alcohol_allowed": {
+      "status": "unknown_event_licence_question",
+      "detail": "No captured page states whether alcohol may be served at private events. Alcohol is an event-licence question — never assumed yes; a hotel bar is never a yes by default. Route: Vendry enquiry / hotel events office.",
+      "capture": "captures/discovery/aloft-dearborn-room.html",
+      "question": "May alcohol be served at a privately-organised community event (which drinks, who may serve, what licence applies)?"
+    }
+  },
+  "transit": {
+    "status": "unknown",
+    "detail": "No CTA/Metra station or walking time is published on captured pages. The address is 515 North Clark Street, Chicago, IL 60654 (Nominatim: River North, Near North Side).",
+    "question": "Which CTA station(s) serve 515 North Clark Street, and what are the walking times from each?",
+    "captures": []
+  },
+  "source_url": "https://thevendry.com/venue/163387/aloft-chicago-downtown-river-north-chicago-il/space/28910",
+  "source_title": "Dearborn Room at Aloft Chicago Downtown River North - Hotel in in Chicago, IL | The Vendry",
+  "source_title_note": "Recorded from the live capture (2026-12-06); the 'in in' duplication is present in the source page title (quoted verbatim).",
+  "accessed_on": "2026-12-06",
+  "candidate_source": {
+    "name": "Aloft Chicago Downtown River North",
+    "source_url": "https://thevendry.com/venue/163387/aloft-chicago-downtown-river-north-chicago-il/space/28910",
+    "accessed_on": "2026-12-06",
+    "capture": "captures/discovery/aloft-dearborn-room.html",
+    "capacity_public": "Dearborn Room: 'Seated: 50', 702 sq ft; other hotel rooms in the capture: banquet capacities 30/40/40/90/120/170",
+    "fit_reason": "Downtown River North hotel; the Dearborn Room is a 702 sq ft private meeting space listed at 'Seated: 50' with in-house catering and A/V equipment (Vendry listing). The hotel's other Vendry-listed rooms carry banquet capacities from 30 to 170."
+  },
+  "sources": [
+    {"url": "https://thevendry.com/venue/163387/aloft-chicago-downtown-river-north-chicago-il/space/28910", "title": "Dearborn Room at Aloft Chicago Downtown River North - Hotel in in Chicago, IL | The Vendry", "http_code": 200, "accessed_on": "2026-12-06", "capture": "captures/discovery/aloft-dearborn-room.html", "role": "candidate source (discovery capture): venue JSON (street '515 North Clark Street', zip '60654', neighborhood 'River North', googlePlaceId), Dearborn meta ('A 702 sq. ft. private space ... with capacity for 50 guests'), 'Seated: 50', 'F&B Options  In-house catering', 'A/V Equipment'"},
+    {"url": "https://www.marriott.com/events/...", "title": "Aloft Chicago Downtown River North events page (Marriott)", "http_code": 200, "accessed_on": "2026-12-06", "capture": "captures/venues/aloft-chicago-downtown-river-north/aloft-marriott-events.html", "role": "venue-phase capture: MeetingRoom JSON-LD (River Room 200, A 45, B 40, C 80, AB 120, BC 120, Dearborn 60, Tactic 10, Clark Room 60)"},
+    {"url": "https://nominatim.openstreetmap.org/search?format=jsonv2&limit=3&addressdetails=1&q=515+N+Clark+St%2C+Chicago%2C+IL+60654", "title": "Nominatim geocode response (JSON)", "http_code": 200, "accessed_on": "2026-12-06", "capture": "captures/geo/aloft-chicago-downtown-river-north-nominatim.json", "role": "coordinate derivation: address-level node ('W XYZ Bar' at 515 N Clark — hotel's bar; building-level pin)"}
+  ],
+  "needs_human_verify": true,
+  "verification_questions": [
+    "Cost: no published rate — request a written quote (Vendry or hotel-direct) for the Dearborn Room (seated 50 / max 60) for a 09:00-17:00 day — within the USD 5,000 soft budget?",
+    "Capacity: Dearborn lists 'Seated: 50' (Vendry) vs maximumAttendeeCapacity 60 (Marriott JSON-LD) — confirm the usable seated capacity for 50 attendees with a screen setup; consider River Room (200) if more space is needed.",
+    "Alcohol: may alcohol be served at a privately-organised community event (event-licence question — never assumed; a hotel bar is never a yes by default)?",
+    "Catering: is in-house catering mandatory, and are outside caterers/deliveries allowed?",
+    "Screen/Wi-Fi/recording: 'A/V Equipment' is listed but not itemised — confirm screen/projector specifics, Wi-Fi and recording provisions. (Split per ruling #200.)",
+    "Access: what are the meeting-room access hours on a booked day (preferred 09:00-21:00; acceptable 09:00-17:00)?",
+    "Transit: which CTA station(s) serve 515 North Clark Street?"
+  ],
+  "verification_question_kinds": ["cost_unknown", "capacity_confirm", "alcohol_licence", "catering_policy", "screen", "wifi", "recording", "availability", "location"],
+  "access_issues": [],
+  "notes": [
+    "Dearborn capacity is recorded twice as printed by two sources (Vendry seated 50; Marriott JSON-LD max 60) — different measures, not reconciled.",
+    "The Marriott events JSON-LD gives the full room list; T03's 'banquet capacities 30/40/40/90/120/170' are recorded in candidate_source.capacity_public as T03 published them.",
+    "The Nominatim pin is the hotel's bar node ('W XYZ Bar') at the verified address — address/building level, naming note recorded.",
+    "Quotes are recorded as exact substrings of the cited captures.",
+    "No git commands run; memory_bank.md untouched (manager-owned); no cards created; other cities' trees untouched."
+  ]
+}

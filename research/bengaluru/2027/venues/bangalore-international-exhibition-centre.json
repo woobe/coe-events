@@ -1,0 +1,435 @@
+{
+  "record": "run-a-venue-deep-dive/1",
+  "city": "bengaluru",
+  "task": "t_cbc8aa87",
+  "generated_at": "2026-12-09",
+  "generated_by": "jnr-research",
+  "slug_rule_note": "slug = venue name lowercased, non-alphanumerics to hyphens (Munich precedent, t_f54d3d31).",
+  "schema_note": "Follows the Munich precedent structure (research/munich/2027/venues/impact-hub-munich.json) and the Chicago T04 set (research/chicago/2027/venues/). Deep-dive research record; the authoritative store-schema gate is the later deep-dive->store bridge.",
+  "event_context": {
+    "event": "Decentralized AI Day",
+    "attendance_target": "50 attendees (BLR2 card contract)",
+    "time_window": "preferred 09:00-21:00; acceptable 09:00-17:00 if the venue is strong (BLR2 card)",
+    "soft_budget": "local INR venue costs scored against the USD 5,000 soft budget per the bengaluru-in cities.json date_window_note; may be exceeded when a venue meets many needs (BLR2 card)",
+    "planning_year": 2027,
+    "date_rule": "never recommend a date (BLR2 card); the 2027 window covers 2027-01-01 through 2027-12-31, Saturday events preferred (cities.json bengaluru-in date_window_note)",
+    "source": "BLR2 card body (scope + hard rules), cities.json bengaluru-in record, and memory_bank.md per-city pipeline rules"
+  },
+  "slug": "bangalore-international-exhibition-centre",
+  "name": "Bangalore International Exhibition Centre (BIEC)",
+  "city_slug": "bengaluru",
+  "category": "convention-exhibition-centre",
+  "venue_status": "open",
+  "venue_status_note": "Open. The BIEC site is live (HTTP 200); the Hire Space listing (200) carries the indicative per-person rate. DEEP-DIVE WIN: the 'biec rate card' link (uncaptured at BLR2, DISP[13]) was fetched at deep-dive (captures/venues/biec/rate-card.pdf, HTTP 200, 150,930 bytes) and pypdf-extracted — it publishes the conference-hall capacities + day rates for April 2026-March 2027, covering the 2027 planning year.",
+  "address": "10th Mile, Tumkur Road, Madanayakanahalli, Bengaluru, Karnataka 562162",
+  "address_note": "District: biee-in.html JSON-LD: '10th mile, tumkur road, madanayakanahalli', '562162'; biee-hirespace.html: 'bangalore international exhibition centre 10th mile, tumkur road, bengaluru', '562 123' — PIN conflict 562162 vs 562 123 recorded unresolved (BLR2 sweep_notes[5]).",
+  "address_verified_from": [
+    "captures/discovery/biee-in.html (JSON-LD '10th mile, tumkur road, madanayakanahalli', '562162')",
+    "captures/discovery/biee-hirespace.html ('10th mile, tumkur road, bengaluru')"
+  ],
+  "capacity_comfortable": 100,
+  "capacity_basis": "Smallest published hall covering the 50-person target: Parijatha — rate card (captures/venues/biec/rate-card.pdf, April 2026-March 2027) 'CONFERENCE CENTRE DIMENSION OF HALLS AND CHARGES': Parijatha 168 sq mtrs, approx. capacity (theatre style) 100, Rs 45,630/day — 'In Hall Parijatha carpeting is done.' Bougainvillea (20) and Hibiscus boardroom (40) sit below the target — shortfall declared; Cassia 250 / Gulmohar 700 / Jacaranda 1400 / Amphitheatre 250 are above.",
+  "capacity_note": "Rate card conference-hall table: Full Convention Centre 532310; Jacaranda 1368 sq m / 1400 theatre / Rs 228,135; Gulmohar 679 / 700 / Rs 136,880; Cassia 330 / 250 / Rs 53,235; Parijatha 168 / 100 / Rs 45,630; Hibiscus (Boardroom) 164 / 40 board-room seating / Rs 68,450; Bougainvillea 60 / 20 / Rs 15,210; Protocol Lounge 193 / - / Rs 57,800; Lagoon 191 / - / Rs 38,025 ('Lagoon area to be used only for catering purposes'); Amphitheatre 250 / Rs 152,090; Stage Set-up 75 per sq. ft. Exhibition halls: Hall 1-5, total 77,200 sq mtrs, Rs 138/day/sq mtrs (setup & dismantle) / Rs 265 (exhibition period); columnless halls up to 75 metres (biee-in). Hire Space venue-wide maximumattendeecapacity 1000.",
+  "capacity_public_stated": [
+    {
+      "space": "Parijatha (conference hall)",
+      "capacity": "100 (theatre style), 168 sq mtrs — Rs 45,630/day",
+      "capture": "captures/venues/biec/rate-card.pdf",
+      "locator": "'Parijatha 168 100 45630' + 'In Hall Parijatha carpeting is done.'"
+    },
+    {
+      "space": "Bougainvillea / Hibiscus (below target)",
+      "capacity": "20 (60 sq mtrs, Rs 15,210/day) / 40 board-room seating (164 sq mtrs, Rs 68,450/day)",
+      "capture": "captures/venues/biec/rate-card.pdf",
+      "locator": "'Bougainvillea 60 20 15210', 'Hibiscus (Boardroom) 164 40 Board Room Seating 68450'"
+    },
+    {
+      "space": "Cassia / Gulmohar / Jacaranda / Amphitheatre (above target)",
+      "capacity": "250 (330 sq m, Rs 53,235) / 700 (679 sq m, Rs 136,880) / 1400 (1368 sq m, Rs 228,135) / 250 (Rs 152,090)",
+      "capture": "captures/venues/biec/rate-card.pdf",
+      "locator": "'Cassia 330 250 53235', 'Gulmohar 679 700 136880', 'Jacaranda 1368 1400 228135', 'Amphitheatre 250 152090'"
+    },
+    {
+      "space": "Exhibition halls (venue-wide)",
+      "capacity": "Hall 1-5 total 77,200 sq mtrs — Rs 138/day/sq mtrs (setup & dismantle), Rs 265 (exhibition period); columnless halls up to 75 metres; conference facility 5,600 sqm",
+      "capture": "captures/discovery/biee-in.html",
+      "locator": "'57 acres of lush green campus large exhibition facility of 77200 sqm', 'large conference facility of 5600 sqm', 'columnless exhibition halls spanning up to 75 metres' + rate card 'Total 77200' + 'Hall 1 6638 - 3893 10531 138 265'"
+    }
+  ],
+  "screen_status": "organizer-arranged (bare halls) — rate card: 'This rate is for bare halls (Jacaranda, Gulmohar & Cassia) with AC and general lights. Carpets, furniture, sound & special lighting system, stages etc. are to be arranged by the organizer at their own cost.'; 'Video Conferencing in Hibiscus (boardroom) will be at an additional cost of Rs.22,000/-per day.' Parijatha: 'In Hall Parijatha carpeting is done.'",
+  "wifi_status": "unknown — no Wi-Fi statement in the captures (the rate card lists 'LAN' for the front-upper-level AC offices only).",
+  "catering_policy": "food court on site — biee-in nav: 'food court' listed under visitors; rate card: 'FOOD COURT - 8200 SQ.MTS BUILT UP SPACE IN THREE FLOORS ... Ground Floor Fast Food & Take Away / First Floor Fine Dining / For Dinner First Floor Exclusive Rs.1,13,850/- per evening ... This facility will be managed by IMTMA'; event catering rate unknown — question at deep-dive.",
+  "recording_suitability": "unknown — no recording/streaming statement in the captures.",
+  "technical_facts": {
+    "screen": {
+      "status": "partial",
+      "evidence": "'Carpets, furniture, sound & special lighting system, stages etc. are to be arranged by the organizer at their own cost.' (bare halls) + 'Video Conferencing in Hibiscus (boardroom) will be at an additional cost of Rs.22,000/-per day.'",
+      "captures": [
+        "captures/venues/biec/rate-card.pdf"
+      ]
+    },
+    "wifi": {
+      "status": "unknown",
+      "evidence": null,
+      "captures": []
+    },
+    "recording": {
+      "status": "unknown",
+      "evidence": null,
+      "captures": []
+    },
+    "catering": {
+      "status": "partial",
+      "evidence": "'FOOD COURT - 8200 SQ.MTS BUILT UP SPACE IN THREE FLOORS' + 'For Dinner First Floor Exclusive Rs.1,13,850/- per evening' + 'This facility will be managed by IMTMA'",
+      "captures": [
+        "captures/venues/biec/rate-card.pdf",
+        "captures/discovery/biee-in.html"
+      ]
+    }
+  },
+  "estimated_cost_usd": 492.39,
+  "cost_basis": "rate card (captures/venues/biec/rate-card.pdf, 'CHARGES OF THE LICENSED PREMISES AND OTHER SUPPORT FACILITIES APRIL 2026 - MARCH 2027'): Parijatha conference hall Rs 45,630/day (theatre 100 — the smallest hall covering the 50-person target) ≈ 492.39 USD at INR->USD 0.010791 (captures/venues/fx-inr-usd-2026-12-09.json, time_last_update_utc 'Wed, 09 Dec 2026 00:02:32 +0000') — within the USD 5,000 soft budget. Alternative indicative: Hire Space 'from ₹125 / per person / day' (50 pax ≈ ₹6,250 ≈ 67.44 USD). Bare-hall caveat: sound/lighting/stages arranged by the organizer at their own cost (Jacaranda/Gulmohar/Cassia); Parijatha carpeting done. AC charges: 12 hours (8:00 am to 8:00 pm) per hall per day; night working Rs 50,000/night/hall.",
+  "cost_local_amount": 45630,
+  "cost_local_currency": "INR",
+  "hourly_rate_usd": null,
+  "estimated_hours": 8,
+  "rate_estimate_note": "Rate card April 2026-March 2027 (covers the 2027 planning year): Parijatha Rs 45,630/day ≈ 492.39 USD; Bougainvillea Rs 15,210 (20 cap, below target); Cassia Rs 53,235 (250); Hibiscus boardroom Rs 68,450 (40, below target) + video conferencing Rs 22,000/day extra. Hire Space indicative 'from ₹125 / per person / day' ≈ 67.44 USD for 50 pax. Confirm 2027 rates + organizer-arranged AV costs at deep-dive.",
+  "hourly_rate_local": null,
+  "rate_currency": "INR",
+  "cost_rate_unit": "day (conference-hall hire, BIEC rate card April 2026-March 2027)",
+  "cost_evidence": {
+    "value": 45630,
+    "status": "Published hall-level day rates in the deep-dive rate-card capture (BIEC's own PDF, April 2026-March 2027) + the Hire Space indicative per-person rate.",
+    "capture": "captures/venues/biec/rate-card.pdf",
+    "quotes": [
+      "Parijatha 168 100 45630",
+      "Bougainvillea 60 20 15210",
+      "Cassia 330 250 53235",
+      "Jacaranda 1368 1400 228135",
+      "from ₹125 / per person / day"
+    ]
+  },
+  "booking_url": "https://www.biec.in/",
+  "booking_path": {
+    "official": {
+      "route": "biee-in.html: 'telephone\": \"+91-80-6624-6600\"' + 'enquiry form' route + 'biec rate card' link (deep-dive capture: captures/venues/biec/rate-card.pdf).",
+      "capture": "captures/discovery/biee-in.html",
+      "quotes": [
+        "telephone\": \"+91-80-6624-6600\""
+      ]
+    },
+    "agency": {
+      "route": "Hire Space 'get_instant_quote' route ('get an instant indicative price estimate for hiring this space, based on your brief').",
+      "captures": [
+        "captures/discovery/biee-hirespace.html"
+      ]
+    }
+  },
+  "opening_hours": "Rate card: 'AC Charges- 12 Hours (Timings - 8:00 am to 8:00 pm)' — the AC charging window; access hours are not published separately. 'Night working charges are Rs. 50,000 per night per hall.'",
+  "closing_time": null,
+  "max_booking_hours": null,
+  "event_window_status": "partial_contains_09_17",
+  "event_window_evidence": "rate card: 'AC Charges- 12 Hours (Timings - 8:00 am to 8:00 pm)' — the published AC window contains the acceptable 09:00-17:00; the preferred 09:00-21:00 exceeds it (night working charges Rs 50,000/night/hall apply). Access hours not published separately — confirm at deep-dive.",
+  "event_window": {
+    "supports_09_17_day": "likely — the rate card's published AC window '8:00 am to 8:00 pm' contains 09:00-17:00; access hours are not published separately and the preferred 09:00-21:00 exceeds the AC window (night working Rs 50,000/night/hall).",
+    "note": "Question for the venue: confirm event-day access hours (09:00-21:00 preferred, 09:00-17:00 acceptable) and the night-working terms.",
+    "capture": "captures/venues/biec/rate-card.pdf"
+  },
+  "latitude": 13.0603307,
+  "longitude": 77.4747371,
+  "geo": {
+    "method": "Nominatim geocode AFTER address verification (biee-in JSON-LD '10th mile, tumkur road, madanayakanahalli', '562162'). Adopted hit: landuse/commercial node 'Bangalore International Exhibition Centre, Anchepalya, Madhavara, Kudhurgere Colony' (query 'Bangalore International Exhibition Centre') — the round-1 expressway-segment hit (13.0644078,77.4558076, highway/motorway) was superseded; the Hire Space listing geo ('latitude\":13.0620394,\"longitude\":77.4738452', DISP[14]) corroborates within ~250 m. PIN conflict 562162 (biee.in) vs 562 123 (Hire Space) recorded.",
+    "address_verified_from": "captures/discovery/biee-in.html (JSON-LD address) + captures/discovery/biee-hirespace.html",
+    "nominatim_result": "Adopted: Nominatim landuse/commercial node 'Bangalore International Exhibition Centre, Anchepalya, Madhavara, Kudhurgere Colony' 13.0603307,77.4747371 (query 'Bangalore International Exhibition Centre'); the round-1 expressway-segment hit 13.0644078,77.4558076 superseded; Hire Space listing geo 13.0620394,77.4738452 corroborates (~250 m); PIN conflict 562162 vs 562 123 recorded.",
+    "capture": "captures/geo/bangalore-international-exhibition-centre-nominatim.json",
+    "source_capture": "captures/discovery/biee-in.html",
+    "failed_lookups": [
+      "BIEC, Tumkur Road, Bengaluru, India"
+    ],
+    "lat": 13.0603307,
+    "lon": 77.4747371
+  },
+  "photos": {
+    "operator_gallery": {
+      "source": "BIEC site images extracted from the cited captures; view kinds derived from filename/alt, NOT visually verified.",
+      "count": 20,
+      "files": [
+        {
+          "file": "BIEC%20Logo%201.png",
+          "url": "https://biec.in/images/BIEC%20Logo%201.png",
+          "alt": "BIEC",
+          "http_status": null,
+          "verified_on": "2026-12-09",
+          "capture": "captures/discovery/biee-in.html",
+          "view_kind": "logo/icon (not a room view)"
+        },
+        {
+          "file": "slide02.jpg",
+          "url": "images/slide02.jpg",
+          "alt": "Image",
+          "http_status": null,
+          "verified_on": "2026-12-09",
+          "capture": "captures/discovery/biee-in.html",
+          "view_kind": "unclassified (filename/alt-derived; not visually verified)"
+        },
+        {
+          "file": "slide03.jpg",
+          "url": "images/slide03.jpg",
+          "alt": "Image",
+          "http_status": null,
+          "verified_on": "2026-12-09",
+          "capture": "captures/discovery/biee-in.html",
+          "view_kind": "unclassified (filename/alt-derived; not visually verified)"
+        },
+        {
+          "file": "twitter-x.png",
+          "url": "images/twitter-x.png",
+          "alt": "",
+          "http_status": null,
+          "verified_on": "2026-12-09",
+          "capture": "captures/discovery/biee-in.html",
+          "view_kind": "unclassified (filename/alt-derived; not visually verified)"
+        },
+        {
+          "file": "biec-black.png",
+          "url": "images/biec-black.png",
+          "alt": "Image",
+          "http_status": null,
+          "verified_on": "2026-12-09",
+          "capture": "captures/discovery/biee-in.html",
+          "view_kind": "unclassified (filename/alt-derived; not visually verified)"
+        },
+        {
+          "file": "imtma-logo.png",
+          "url": "images/imtma-logo.png",
+          "alt": "Image",
+          "http_status": null,
+          "verified_on": "2026-12-09",
+          "capture": "captures/discovery/biee-in.html",
+          "view_kind": "logo/icon (not a room view)"
+        },
+        {
+          "file": "Biec-slide1.webp",
+          "url": "images/Biec-slide1.webp",
+          "alt": "...",
+          "http_status": null,
+          "verified_on": "2026-12-09",
+          "capture": "captures/discovery/biee-in.html",
+          "view_kind": "unclassified (filename/alt-derived; not visually verified)"
+        },
+        {
+          "file": "Biec-slide2.webp",
+          "url": "images/Biec-slide2.webp",
+          "alt": "...",
+          "http_status": null,
+          "verified_on": "2026-12-09",
+          "capture": "captures/discovery/biee-in.html",
+          "view_kind": "unclassified (filename/alt-derived; not visually verified)"
+        },
+        {
+          "file": "Biec-slide3.webp",
+          "url": "images/Biec-slide3.webp",
+          "alt": "...",
+          "http_status": null,
+          "verified_on": "2026-12-09",
+          "capture": "captures/discovery/biee-in.html",
+          "view_kind": "unclassified (filename/alt-derived; not visually verified)"
+        },
+        {
+          "file": "Biec-slide4.webp",
+          "url": "images/Biec-slide4.webp",
+          "alt": "...",
+          "http_status": null,
+          "verified_on": "2026-12-09",
+          "capture": "captures/discovery/biee-in.html",
+          "view_kind": "unclassified (filename/alt-derived; not visually verified)"
+        },
+        {
+          "file": "3629364b-ea82-48f4-a5e3-cdfd2f6812f9.jpeg",
+          "url": "/images/spaces/215904/3629364b-ea82-48f4-a5e3-cdfd2f6812f9.jpeg?q=75&#38;w=1200",
+          "alt": "BANGLORE INTERNATIONAL EXHIBITION AND ...",
+          "http_status": null,
+          "verified_on": "2026-12-09",
+          "capture": "captures/discovery/biee-hirespace.html",
+          "view_kind": "unclassified (filename/alt-derived; not visually verified)"
+        },
+        {
+          "file": "cac7e13f-641b-465d-ba5c-7ed3094816a2.jpeg",
+          "url": "/images/spaces/215904/cac7e13f-641b-465d-ba5c-7ed3094816a2.jpeg?q=60&#38;w=640",
+          "alt": "BANGLORE INTERNATIONAL EXHIBITION AND ...",
+          "http_status": null,
+          "verified_on": "2026-12-09",
+          "capture": "captures/discovery/biee-hirespace.html",
+          "view_kind": "unclassified (filename/alt-derived; not visually verified)"
+        },
+        {
+          "file": "eb5bb10c-cbf5-479c-a3d2-9cf24b2f4c5c.webp",
+          "url": "/images/spaces/215904/eb5bb10c-cbf5-479c-a3d2-9cf24b2f4c5c.webp?q=60&#38;w=640",
+          "alt": "BIEC - Premier International Exhibition ...",
+          "http_status": null,
+          "verified_on": "2026-12-09",
+          "capture": "captures/discovery/biee-hirespace.html",
+          "view_kind": "unclassified (filename/alt-derived; not visually verified)"
+        },
+        {
+          "file": "3629364b-ea82-48f4-a5e3-cdfd2f6812f9.jpeg",
+          "url": "/images/spaces/215904/3629364b-ea82-48f4-a5e3-cdfd2f6812f9.jpeg?q=40&#38;w=640",
+          "alt": "Entry Plaza",
+          "http_status": null,
+          "verified_on": "2026-12-09",
+          "capture": "captures/discovery/biee-hirespace.html",
+          "view_kind": "unclassified (filename/alt-derived; not visually verified)"
+        },
+        {
+          "file": "cac7e13f-641b-465d-ba5c-7ed3094816a2.jpeg",
+          "url": "/images/spaces/215904/cac7e13f-641b-465d-ba5c-7ed3094816a2.jpeg?q=40&#38;w=640",
+          "alt": "Entry Plaza",
+          "http_status": null,
+          "verified_on": "2026-12-09",
+          "capture": "captures/discovery/biee-hirespace.html",
+          "view_kind": "unclassified (filename/alt-derived; not visually verified)"
+        },
+        {
+          "file": "eb5bb10c-cbf5-479c-a3d2-9cf24b2f4c5c.webp",
+          "url": "/images/spaces/215904/eb5bb10c-cbf5-479c-a3d2-9cf24b2f4c5c.webp?q=40&#38;w=640",
+          "alt": "Entry Plaza",
+          "http_status": null,
+          "verified_on": "2026-12-09",
+          "capture": "captures/discovery/biee-hirespace.html",
+          "view_kind": "unclassified (filename/alt-derived; not visually verified)"
+        },
+        {
+          "file": "54b00c07-15e4-4c80-86e2-f16c224f8df7.webp",
+          "url": "/images/spaces/215904/54b00c07-15e4-4c80-86e2-f16c224f8df7.webp?q=40&#38;w=640",
+          "alt": "Entry Plaza",
+          "http_status": null,
+          "verified_on": "2026-12-09",
+          "capture": "captures/discovery/biee-hirespace.html",
+          "view_kind": "unclassified (filename/alt-derived; not visually verified)"
+        },
+        {
+          "file": "c6986ba4-3c68-4b4d-bff0-a65b06acdbb9.webp",
+          "url": "/images/spaces/215904/c6986ba4-3c68-4b4d-bff0-a65b06acdbb9.webp?q=40&#38;w=640",
+          "alt": "Entry Plaza",
+          "http_status": null,
+          "verified_on": "2026-12-09",
+          "capture": "captures/discovery/biee-hirespace.html",
+          "view_kind": "unclassified (filename/alt-derived; not visually verified)"
+        },
+        {
+          "file": "5ec2bbea-533c-45e7-845b-c29e74a70a86.jpeg",
+          "url": "/images/spaces/215907/5ec2bbea-533c-45e7-845b-c29e74a70a86.jpeg?q=40&#38;w=640",
+          "alt": "Jacaranda",
+          "http_status": null,
+          "verified_on": "2026-12-09",
+          "capture": "captures/discovery/biee-hirespace.html",
+          "view_kind": "unclassified (filename/alt-derived; not visually verified)"
+        },
+        {
+          "file": "641dc92c-2dd8-4a40-ae57-5cdc75021b51.jpeg",
+          "url": "/images/spaces/215907/641dc92c-2dd8-4a40-ae57-5cdc75021b51.jpeg?q=40&#38;w=640",
+          "alt": "Jacaranda",
+          "http_status": null,
+          "verified_on": "2026-12-09",
+          "capture": "captures/discovery/biee-hirespace.html",
+          "view_kind": "unclassified (filename/alt-derived; not visually verified)"
+        }
+      ],
+      "rights": null,
+      "captures": [
+        "captures/discovery/biee-in.html",
+        "captures/discovery/biee-hirespace.html"
+      ],
+      "note": "Allowlist + visual verification belong to the photo card (#217), per the T14 ruling."
+    },
+    "wikimedia": null,
+    "withheld": []
+  },
+  "food_drink_checks": {
+    "venue_catering": {
+      "status": "partial",
+      "detail": "biee-in nav: 'food court' listed under visitors; rate card: 'FOOD COURT - 8200 SQ.MTS BUILT UP SPACE IN THREE FLOORS' + 'This facility will be managed by IMTMA' + 'For Dinner First Floor Exclusive Rs.1,13,850/- per evening'; event catering unknown.",
+      "capture": "captures/venues/biec/rate-card.pdf",
+      "question": "What is the event catering rate for a 50-pax event (food court is IMTMA-managed)?"
+    },
+    "delivery_allowed": {
+      "status": "unknown",
+      "detail": "Not stated in any capture.",
+      "question": "May outside delivery be brought in?",
+      "captures": []
+    },
+    "alcohol_allowed": {
+      "status": "unknown_event_licence_question",
+      "detail": "Event-licence question; the venue's own bar/café is never a yes for event service. Route: venue events/catering office + the address's excise/tax office (Karnataka Excise / Commercial Taxes jurisdiction — the specific office for the address is not stated in any capture — verify, never a desk assignment). Address: 10th Mile, Tumkur Road, Madanayakanahalli, Bengaluru 562162 (convention centre — no bar default).",
+      "capture": null,
+      "question": "May alcohol be served at a privately-organised community event (which drinks, who may serve, what licence applies)?"
+    }
+  },
+  "transit": {
+    "status": "public-transport route stated, no station named",
+    "detail": "biee-in.html nav: 'visitors getting here public transportation parking food court hotels along green metro line accomodation' [sic 'accomodation'] — a Green-Metro-line reference without a station name. Unknown: which Namma Metro station serves 10th Mile, Tumkur Road.",
+    "question": "Which Namma Metro station serves 10th Mile, Tumkur Road, Madanayakanahalli, Bengaluru, and what is the last-train time on the event day?",
+    "captures": [
+      "captures/discovery/biee-in.html"
+    ]
+  },
+  "source_url": "https://www.biec.in/",
+  "source_title": ":: BIEC - Premier International Exhibition Centre ::",
+  "source_title_note": null,
+  "accessed_on": "2026-12-09",
+  "candidate_source": {
+    "name": "Bangalore International Exhibition Centre (BIEC)",
+    "source_url": "https://www.biec.in/",
+    "accessed_on": "2026-12-09",
+    "capture": "captures/discovery/biee-in.html",
+    "capacity_public": "biee-in.html: 'large exhibition facility of 77200 sqm', 'large conference facility of 5600 sqm', 'columnless exhibition halls spanning up to 75 metres'; biee-hirespace.html venue JSON-LD 'maximumattendeecapacity\":1000'.",
+    "fit_reason": "A 77,200 sqm exhibition campus with a 5,600 sqm conference facility and columnless halls — orders of magnitude above the 50-person target, so the fit is a convention-centre option where a 50-person event would hire a single conference hall or breakout; the Hire Space indicative 'from ₹125 / per person / day' offer is the only published price. The 'biec rate card' link is not captured (question at deep-dive)."
+  },
+  "sources": [
+    {
+      "url": "https://www.biec.in/",
+      "title": ":: BIEC - Premier International Exhibition Centre ::",
+      "http_code": "200",
+      "accessed_on": "2026-12-09",
+      "capture": "captures/discovery/biee-in.html",
+      "role": "candidate source (BLR2 discovery capture): biee.in (200) — campus stats + address + nav; Hire Space (200) — indicative per-person rate + venue maximumattendeecapacity; DEEP-DIVE: captures/venues/biec/rate-card.pdf (200) — conference-hall capacities + day rates April 2026-March 2027 (resolves DISP[13])."
+    },
+    {
+      "url": "https://hirespace.com/Venues/Bangalore/97954/Bangalore-International-Exhibition-Centre",
+      "title": "Bangalore International Exhibition Centre - Venue Hire | Hire Space",
+      "http_code": "200",
+      "accessed_on": "2026-12-09",
+      "capture": "captures/discovery/biee-hirespace.html",
+      "role": "additional source (BLR2 discovery capture)."
+    }
+  ],
+  "needs_human_verify": true,
+  "verification_questions": [
+    "Confirm the 2027 Parijatha day rate (the rate card covers April 2026-March 2027) + organizer-arranged AV/sound/stage costs.",
+    "What is the event catering rate (food court is IMTMA-managed)?",
+    "May outside delivery be brought in?",
+    "May alcohol be served at a privately-organised community event (event-licence question)?",
+    "Confirm event-day access hours + night-working terms (AC window 8:00 am-8:00 pm published).",
+    "Which Namma Metro station serves 10th Mile, Tumkur Road (Green-Metro-line reference without a station name), and what is the last-train time?",
+    "PIN conflict: 562162 (biee.in) vs 562 123 (Hire Space) — confirm."
+  ],
+  "verification_question_kinds": [
+    "cost_unknown",
+    "catering_policy",
+    "delivery",
+    "alcohol_licence",
+    "availability",
+    "transit",
+    "address_conflict"
+  ],
+  "access_issues": [
+    "DEEP-DIVE RESOLUTION (DISP[13]): the 'biec rate card' link target was not fetched at BLR2 — fetched at deep-dive (https://www.biec.in/images/PDF/RateCard.pdf, HTTP 200, 150,930 bytes, sha256 0e2b59e9c45ce334fb68f25d1384dbbdc9781ab8cdd2a63bd13678bdca4cb797) and pypdf-extracted; hall-level rental now published.",
+    "PIN conflict recorded unresolved: 562162 (biee.in JSON-LD) vs 562 123 (Hire Space).",
+    "[sic] 'accomodation' kept verbatim from the biee-in nav."
+  ],
+  "notes": [
+    "'bangalore international exhibition center (biec) is a premier venue for exhibitions, events, and conferences' (Hire Space).",
+    "A 50-person event would hire a single conference hall (Parijatha, 100 theatre) or a breakout — the 77,200 sqm exhibition campus is orders of magnitude above the target; scale flag raised.",
+    "Rate card also publishes: exhibition-hall rates Rs 138/265 per sq m per day, open-area rates, AC office/VIP room/meeting-room facility rates, signage charges, and the IMTMA-managed food court."
+  ]
+}

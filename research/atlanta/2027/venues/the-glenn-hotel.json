@@ -1,0 +1,293 @@
+{
+  "record": "run-a-venue-deep-dive/1",
+  "city": "atlanta",
+  "task": "t_12516f07",
+  "generated_at": "2026-12-09",
+  "generated_by": "jnr-research",
+  "slug_rule_note": "slug = venue name lowercased, non-alphanumerics to hyphens (Munich precedent, t_f54d3d31; Chicago T04 convention). The Atlanta tree uses the plain city slug 'atlanta' (per research/atlanta/2027/candidates.json). Parenthetical qualifiers and em-dashes inside candidate names are hyphenated into the slug per the same rule.",
+  "schema_note": "Follows the Munich precedent structure with the Chicago T04 / Dubai T14 / Auckland T24 / Mexico T33 additions: (1) every photo file carries a 'view_kind' derived from filename/alt context — image content NOT visually verified (no vision tooling in this lane; allowlist decisions belong to the photo card, per the T14 ruling); (2) closed-venue rows are RETAINED and labelled with venue_status 'closed' per the card's closed-venue rule — never dropped; (3) fused AV+Wi-Fi verification questions are split into separate screen and wifi kinds per ruling #200. All prices are USD — no FX conversion applies (cities.json: Atlanta currency USD); rate evidence dated 2026-12-09. Discovery captures cited from research/atlanta/2027/captures/discovery/ (AL2 read-only input); deep-dive captures from research/atlanta/2027/captures/venues/ and captures/geo/.",
+  "event_context": "Decentralized AI Day profile (from AL2 candidates.json event_context): 50 attendees; preferred 09:00-21:00, acceptable 09:00-17:00 if the venue is strong; soft budget USD 5,000; planning year 2027; never recommend a date. No scoring in this lane.",
+  "slug": "the-glenn-hotel",
+  "name": "The Glenn Hotel",
+  "city_slug": "atlanta",
+  "category": "hotel-meeting-venue",
+  "venue_status": "open",
+  "venue_status_note": "Operating Autograph Collection hotel: live glennhotel.com meetings page captured 2026-12-08 (AL2); the capacity-chart PDF and sales-kit PDF were fetched 2026-12-09 at deep-dive (both HTTP 200) — the 'DOWNLOAD CAPACITY CHART' link from the meetings page resolves to the fetched chart.",
+  "address": "110 Marietta St NW, Atlanta, GA 30303",
+  "address_note": "glenn capture: '110 Marietta St NW Atlanta, GA 30303 404-521-2250' (footer) + address block; sales-kit PDF: 'The Glenn Hotel 110 Marietta NW Atlanta, GA 30303 Phone: 404 521-2250 www.glennhotel.com'.",
+  "address_verified_from": [
+    "captures/discovery/glenn-hotel-meetings.html ('110 Marietta St NW Atlanta, GA 30303 404-521-2250' footer)"
+  ],
+  "capacity_comfortable": 50,
+  "capacity_basis": "Eudora 'Reception 50' — exact match, published identically in both deep-dive PDFs: capacity chart 'Eudora 34x15x14 520 40 26 28 25 50 40' (header Theater Schoolroom Conference U-Shape Reception Banquet) and sales kit 'Eudora 520 50 24 28 40' (header Reception Rounds Conference Style Theater Style). SkyLounge 'Lounge Seating: Up to 50 guests' is also an exact-match figure.",
+  "capacity_note": "Sales-kit meeting table (page 5): 'Maya & Zora 850 65 40 N/A 30 Eudora 520 50 24 28 40 Maya 325 20 16 12 15 Zora 300 20 16 14 15 Boardroom 280 N/A N/A 12 N/A Harper 230 20 8 8 15 Harper & Patio 500 30 20 N/A N/A Eudora & Maya 845 65 40 40 45'. Capacity-chart PDF: 'Eudora 34x15x14 520 40 26 28 25 50 40 Maya 23x12x14 325 20 12 15 10 30 30 Zora 25x12x14 300 20 16 15 30 30 Maya, Zora & Common Area Combined 48x23x14 1,104 100 50 Harper 17x12x14 230 6 10 6 Boardroom 22x10x14 280 12'. Meetings capture: SkyLounge 'can host groups of 30 to 150 people'; 'five adaptable meeting rooms'; '2,250 total square feet'. CONFLICT recorded: chart PDF 'Second Floor' meeting rooms '2,148 total sq. ft.' vs meetings capture '2,250 total square feet'; SkyLounge '1,800 sq. ft.' (chart PDF) vs '2,000 square foot' (sales kit). Chart PDF vintage: 2022 (glenn-capacity-chart-220808). Eudora theater 40 / Maya 20 / Zora 20 / Harper 20 / Boardroom conference 12 are below the 50-person target; Eudora reception 50 and the Maya&Zora combined reception 65 cover it.",
+  "capacity_public_stated": [
+    {
+      "space": "Eudora (Second Floor meeting room)",
+      "capacity": "Reception 50; Theater 40; Conference 28; Rounds 24",
+      "capture": "captures/venues/the-glenn-hotel/glenn-capacity-chart.pdf",
+      "locator": "'Eudora 34x15x14 520 40 26 28 25 50 40' + sales kit 'Eudora 520 50 24 28 40'"
+    },
+    {
+      "space": "SkyLounge (rooftop)",
+      "capacity": "groups of 30 to 150 people; Full Buyout up to 150 people; Lounge Seating up to 50 guests; Reception Style up to 150 guests",
+      "capture": "captures/discovery/glenn-hotel-meetings.html",
+      "locator": "'this year-round space can host groups of 30 to 150 people' + sales kit 'Full Buyout: Up to 150 people Lounge Seating: Up to 50 guests Reception Style: Up to 150 guests'"
+    },
+    {
+      "space": "Events floor (five rooms)",
+      "capacity": "2,250 total square feet (meetings capture) vs 2,148 sq. ft. Second Floor (chart PDF) — conflict recorded",
+      "capture": "captures/discovery/glenn-hotel-meetings.html",
+      "locator": "'our 2,250 total square feet of space can host individual business meetings, festive social gatherings, and productive retreats'"
+    }
+  ],
+  "screen_status": "confirmed",
+  "wifi_status": "confirmed",
+  "catering_policy": "in_house_catering",
+  "recording_suitability": "unknown",
+  "technical_facts": {
+    "screen": {
+      "status": "confirmed",
+      "evidence": "Sales kit: 'Projector, screen and Wi-Fi available.' (five distinct rooms). Meetings capture: 'state-of-the-art audio/visual equipment' (each room); Zora 'private theater for presentations ... state-of-the-art projector'; BOARDROOM SUITE 'LCD projector and screen'. Chart PDF SkyLounge: 'House sound system with an 80\" Ultra HD TV for presentations, photos and videos'. (Split from the fused AV/Wi-Fi question per ruling #200.)",
+      "captures": [
+        "captures/venues/the-glenn-hotel/glenn-sales-kit.pdf",
+        "captures/discovery/glenn-hotel-meetings.html",
+        "captures/venues/the-glenn-hotel/glenn-capacity-chart.pdf"
+      ]
+    },
+    "wifi": {
+      "status": "confirmed",
+      "evidence": "Sales kit: 'Projector, screen and Wi-Fi available.' No other Wi-Fi statement in the captures.",
+      "captures": [
+        "captures/venues/the-glenn-hotel/glenn-sales-kit.pdf"
+      ]
+    },
+    "recording": {
+      "status": "unknown",
+      "evidence": "No captured page states recording or streaming permission.",
+      "captures": [
+        "captures/discovery/glenn-hotel-meetings.html"
+      ]
+    },
+    "catering": {
+      "status": "in_house_catering",
+      "evidence": "Meetings capture: 'Catering By Glenn's Kitchen Corporate events and special occasions are expertly executed.' Sales kit: 'GLENN'S KITCHEN ... Corporate Executive Chef Christopher \"Chris\" Blobaum ... LEGACY CATERING'. SkyLounge: 'Outside catering not permitted' (sales kit) — SkyLounge-specific.",
+      "captures": [
+        "captures/discovery/glenn-hotel-meetings.html",
+        "captures/venues/the-glenn-hotel/glenn-sales-kit.pdf"
+      ]
+    }
+  },
+  "estimated_cost_usd": null,
+  "cost_basis": "No published meeting-room hire rate in any capture. Sales kit: SkyLounge 'Please contact our Catering Manager for pricing' + 'Full Buyout events require a Food & Beverage minimum and facility fee'; 'Hotel/Event Security $175 - 1 per 50 guests'; valet '0 – 3 hours - $25 3 – 8 hours - $35 Overnight - $55'; 'Fees vary depending on the day of the week you select.' Question at deep-dive: per-room 2027 rates.",
+  "cost_local_amount": null,
+  "cost_local_currency": "USD",
+  "hourly_rate_usd": null,
+  "estimated_hours": null,
+  "rate_estimate_note": "No room-hire rate published. Published fee fragments: valet '0 – 3 hours - $25 3 – 8 hours - $35 Overnight - $55'; 'Hotel/Event Security $175 - 1 per 50 guests'; SkyLounge facility fee + F&B minimum (amounts not published).",
+  "hourly_rate_local": null,
+  "rate_currency": "USD",
+  "cost_rate_unit": "unknown",
+  "cost_evidence": {
+    "value": null,
+    "status": "No published meeting-room rate — SkyLounge pricing via the Catering Manager; fee fragments only.",
+    "capture": "captures/venues/the-glenn-hotel/glenn-sales-kit.pdf",
+    "quotes": [
+      "Please contact our Catering Manager for pricing",
+      "Hotel/Event Security $175  -  1 per 50 guests"
+    ]
+  },
+  "booking_url": "https://glennhotel.com/meetings-events/",
+  "booking_path": {
+    "official": {
+      "route": "Meetings page 'Contact us to learn more.' + 'T. 404.521.2250' / 'T. 404.469.0705' + 'DOWNLOAD SALES KIT' / 'DOWNLOAD CAPACITY CHART' routes; catering department email per the capture.",
+      "capture": "captures/discovery/glenn-hotel-meetings.html",
+      "quotes": [
+        "Contact us to learn more.",
+        "DOWNLOAD CAPACITY CHART"
+      ],
+      "phone": "404-521-2250",
+      "email": null
+    },
+    "agency": {
+      "route": "None — the hotel books direct; no booking agency appears on captured pages.",
+      "captures": []
+    }
+  },
+  "opening_hours": "unknown — no published event-access interval in any capture.",
+  "closing_time": null,
+  "max_booking_hours": null,
+  "event_window_status": "unknown",
+  "event_window_evidence": null,
+  "event_window": {
+    "supports_09_17_day": "unknown — no published interval",
+    "supports_preferred_09_21": "unknown — no published interval",
+    "note": "The meetings capture and both deep-dive PDFs publish no access hours.",
+    "capture": "captures/discovery/glenn-hotel-meetings.html"
+  },
+  "latitude": 33.7570128,
+  "longitude": -84.3929800,
+  "geo": {
+    "method": "Nominatim geocode of the verified address (110 Marietta St NW, Atlanta, GA 30303). Address verified from the meetings-page footer BEFORE geocoding. Top hit is the venue-level feature 'Glenn Hotel, Autograph Collection, 110, Marietta Street Northwest' — venue-level pin.",
+    "address_verified_from": "captures/discovery/glenn-hotel-meetings.html ('110 Marietta St NW Atlanta, GA 30303 404-521-2250' footer)",
+    "nominatim_result": "Successful query: top hit 'Glenn Hotel, Autograph Collection, 110, Marietta Street Northwest, Atlanta' at 33.7570128, -84.3929800 (venue-level pin).",
+    "capture": "captures/geo/the-glenn-hotel-nominatim.json",
+    "source_capture": "captures/discovery/glenn-hotel-meetings.html",
+    "failed_lookups": []
+  },
+  "photos": {
+    "operator_gallery": {
+      "source": "The Glenn Hotel own-site/listing photo candidates (primary discovery capture img tags; HEAD-checked 2026-12-09).",
+      "count": 4,
+      "files": [
+        {
+          "file": "cta-glenn-hotel-monopoly-life-meeting-room-banquet-1458115.jpg",
+          "url": "https://glennhotel.com/wp-content/uploads/2021/06/cta-glenn-hotel-monopoly-life-meeting-room-banquet-1458115.jpg",
+          "http_status": 200,
+          "verified_on": "2026-12-09",
+          "capture": "captures/discovery/glenn-hotel-meetings.html",
+          "view_kind": "venue photo (filename-derived; not visually verified)",
+          "alt": "Catering By Glenn’s Kitchen"
+        },
+        {
+          "file": "cta-glenn-hotel-guestroom-details-1458016.jpg",
+          "url": "https://glennhotel.com/wp-content/uploads/2021/06/cta-glenn-hotel-guestroom-details-1458016.jpg",
+          "http_status": 200,
+          "verified_on": "2026-12-09",
+          "capture": "captures/discovery/glenn-hotel-meetings.html",
+          "view_kind": "venue photo (filename-derived; not visually verified)",
+          "alt": "Information Packet"
+        },
+        {
+          "file": "glenn-hotel-monopoly-life-meeting-room-classroom-1458105.jpg",
+          "url": "https://glennhotel.com/wp-content/uploads/2021/06/glenn-hotel-monopoly-life-meeting-room-classroom-1458105.jpg",
+          "http_status": 200,
+          "verified_on": "2026-12-09",
+          "capture": "captures/discovery/glenn-hotel-meetings.html",
+          "view_kind": "meeting/reception (alt-derived; not visually verified)",
+          "alt": "Atlanta Meeting Rooms"
+        },
+        {
+          "file": "glenn-hotel-monopoloy-life-risk-meeting-room-reception-1458087.jpg",
+          "url": "https://glennhotel.com/wp-content/uploads/2021/06/glenn-hotel-monopoloy-life-risk-meeting-room-reception-1458087.jpg",
+          "http_status": 200,
+          "verified_on": "2026-12-09",
+          "capture": "captures/discovery/glenn-hotel-meetings.html",
+          "view_kind": "venue photo (filename-derived; not visually verified)",
+          "alt": "Special Events"
+        }
+      ],
+      "rights": "Operator/listing photography; no image-licence statement in the capture — research reference only.",
+      "captures": [
+        "captures/discovery/glenn-hotel-meetings.html"
+      ],
+      "note": "Candidates + view kinds only (filename/alt-derived, NOT visually verified; no vision tooling in this lane). Allowlist + visual verification belong to the photo card, per the T14 ruling."
+    },
+    "wikimedia": "Not used — operator/listing candidates recorded; Wikimedia only where it depicts the room (none selected).",
+    "withheld": []
+  },
+  "food_drink_checks": {
+    "venue_catering": {
+      "status": "in_house_catering",
+      "detail": "Meetings capture: 'Catering By Glenn's Kitchen Corporate events and special occasions are expertly executed.' Sales kit: Glenn's Kitchen + Corporate Executive Chef Christopher 'Chris' Blobaum + Legacy Catering. Confirm scope and pricing.",
+      "capture": "captures/discovery/glenn-hotel-meetings.html",
+      "quotes": [
+        "Catering By Glenn's Kitchen Corporate events and special occasions are expertly executed."
+      ]
+    },
+    "delivery_allowed": {
+      "status": "unknown",
+      "detail": "SkyLounge: 'Outside catering not permitted' (sales kit) — SkyLounge-specific. Meeting-room delivery policy not stated in any capture.",
+      "question": "May outside catering/delivery be brought into the meeting rooms?",
+      "captures": [
+        "captures/venues/the-glenn-hotel/glenn-sales-kit.pdf"
+      ]
+    },
+    "alcohol_allowed": {
+      "status": "unknown",
+      "detail": "Unknown — event-licence question; never a desk assignment. Route: venue events office + City of Atlanta event permits for the captured address (110 Marietta St NW, Atlanta, GA 30303); the tax office at the address is not stated in any capture — verify, never a desk assignment. SkyLounge carries a bar ('cocktail/lounge seating, bar and private restrooms', sales kit) — a hotel/venue bar is never a yes for event service.",
+      "captures": [],
+      "question": "Event-licence terms for a community event?"
+    }
+  },
+  "transit": {
+    "status": "unknown",
+    "detail": "No station named in any capture (meetings page, chart PDF, sales kit). AL2 transit_note: 'Unknown from captures — no station named on the meetings page.'",
+    "question": "Confirm the nearest MARTA station for 110 Marietta St NW.",
+    "captures": [
+      "captures/discovery/glenn-hotel-meetings.html"
+    ]
+  },
+  "source_url": "https://glennhotel.com/meetings-events/",
+  "source_title": "Meetings & Events - Glenn Hotel",
+  "source_title_note": "Recorded from the live capture (2026-12-08); the raw <title> concatenates 'Meetings & Events - Glenn HotelGlenn Hotel' — the duplication is a capture artifact.",
+  "accessed_on": "2026-12-09",
+  "candidate_source": {
+    "name": "The Glenn Hotel",
+    "source_url": "https://glennhotel.com/meetings-events/",
+    "additional_sources": [],
+    "accessed_on": "2026-12-08",
+    "capture": "captures/discovery/glenn-hotel-meetings.html",
+    "capacity_public": "meetings capture: '2,250 total square feet'; SkyLounge 'groups of 30 to 150 people'; 'five adaptable meeting rooms'; per-room capacities resolved at deep-dive via the chart PDF + sales kit (Eudora reception 50 exact match).",
+    "fit_reason": "Downtown Autograph Collection hotel with five meeting rooms totalling 2,250 sq ft plus a rooftop SkyLounge published for 'groups of 30 to 150 people' — a band that brackets the 50-person target. Deep-dive resolved the per-room chart: Eudora reception 50 (exact match)."
+  },
+  "sources": [
+    {
+      "url": "https://glennhotel.com/meetings-events/",
+      "title": "Meetings & Events - Glenn Hotel",
+      "http_code": 200,
+      "accessed_on": "2026-12-08",
+      "capture": "captures/discovery/glenn-hotel-meetings.html",
+      "role": "candidate source (AL2 discovery capture): address/footer, SkyLounge band '30 to 150 people', 'five adaptable meeting rooms', '2,250 total square feet', Glenn's Kitchen catering line, DOWNLOAD CAPACITY CHART link"
+    },
+    {
+      "url": "https://glennhotel.com/wp-content/uploads/2022/08/glenn-capacity-chart-220808.pdf",
+      "title": "Glenn capacity chart (PDF)",
+      "http_code": 200,
+      "accessed_on": "2026-12-09",
+      "capture": "captures/venues/the-glenn-hotel/glenn-capacity-chart.pdf",
+      "role": "deep-dive capture: per-room DIMENSIONS/CAPACITY table (Eudora reception 50 exact match; Maya/Zora/Boardroom/Harper figures), SkyLounge '1,800 sq. ft. ... up to to 150 people' + '80\" Ultra HD TV', '2,148 total sq. ft.' Second Floor (conflict with the 2,250 figure recorded)"
+    },
+    {
+      "url": "https://glennhotel.com/wp-content/uploads/2024/04/glenn-hotel-sales-kit-240404.pdf",
+      "title": "Glenn Hotel sales kit (PDF)",
+      "http_code": 200,
+      "accessed_on": "2026-12-09",
+      "capture": "captures/venues/the-glenn-hotel/glenn-sales-kit.pdf",
+      "role": "deep-dive capture: meeting-space table (Reception Rounds Conference Theater per room), 'Projector, screen and Wi-Fi available', SkyLounge 'up to 150 guests / 2,000 square foot' (conflict with 1,800 recorded), Catering Manager pricing route, valet + security fee fragments, 'Outside catering not permitted' (SkyLounge)"
+    },
+    {
+      "url": "https://nominatim.openstreetmap.org/search?format=jsonv2&limit=3&addressdetails=1&q=110+Marietta+St+NW%2C+Atlanta%2C+GA+30303",
+      "title": "Nominatim geocode response (JSON)",
+      "http_code": 200,
+      "accessed_on": "2026-12-09",
+      "capture": "captures/geo/the-glenn-hotel-nominatim.json",
+      "role": "coordinate derivation: venue-level pin at the verified address"
+    }
+  ],
+  "needs_human_verify": true,
+  "verification_questions": [
+    "Cost: no published meeting-room rate — confirm 2027 per-room rates + SkyLounge facility fee/F&B minimum amounts with the Catering Manager.",
+    "Capacity: Eudora theater 40 is below the 50 target (reception 50 exact match); confirm a 50-attendee seated/theater setup is possible in a named room.",
+    "Source conflict: '2,250 total square feet' (meetings capture) vs '2,148 total sq. ft.' (chart PDF); SkyLounge '1,800 sq. ft.' (chart) vs '2,000 square foot' (sales kit) — confirm current figures.",
+    "Transit: nearest MARTA station not named in any capture — confirm.",
+    "Alcohol: event-licence terms (route stated in food_drink_checks).",
+    "Wi-Fi/screen are confirmed from the sales kit — no question; recording: permission not stated — confirm.",
+    "Chart PDF vintage is 2022 (glenn-capacity-chart-220808) — confirm 2027 rates/capacities."
+  ],
+  "verification_question_kinds": [
+    "cost",
+    "capacity_confirm",
+    "source_conflict",
+    "transit",
+    "alcohol_licence_confirm",
+    "recording",
+    "rate_vintage"
+  ],
+  "access_issues": [],
+  "notes": [
+    "Deep-dive win: the AL2 'DOWNLOAD CAPACITY CHART' gap is RESOLVED — the chart PDF was fetched at 2026-12-09 and carries the per-room table; the sales-kit PDF independently confirms Eudora reception 50.",
+    "Raw captures encode some apostrophes as '&#x27;' — quotes preserve the raw forms.",
+    "No git commands run; memory_bank.md untouched (manager-owned); no cards created; other cities' trees untouched."
+  ]
+}

@@ -1,0 +1,376 @@
+{
+  "record": "run-a-venue-deep-dive/1",
+  "city": "bengaluru",
+  "task": "t_cbc8aa87",
+  "generated_at": "2026-12-09",
+  "generated_by": "jnr-research",
+  "slug_rule_note": "slug = venue name lowercased, non-alphanumerics to hyphens (Munich precedent, t_f54d3d31).",
+  "schema_note": "Follows the Munich precedent structure (research/munich/2027/venues/impact-hub-munich.json) and the Chicago T04 set (research/chicago/2027/venues/). Deep-dive research record; the authoritative store-schema gate is the later deep-dive->store bridge.",
+  "event_context": {
+    "event": "Decentralized AI Day",
+    "attendance_target": "50 attendees (BLR2 card contract)",
+    "time_window": "preferred 09:00-21:00; acceptable 09:00-17:00 if the venue is strong (BLR2 card)",
+    "soft_budget": "local INR venue costs scored against the USD 5,000 soft budget per the bengaluru-in cities.json date_window_note; may be exceeded when a venue meets many needs (BLR2 card)",
+    "planning_year": 2027,
+    "date_rule": "never recommend a date (BLR2 card); the 2027 window covers 2027-01-01 through 2027-12-31, Saturday events preferred (cities.json bengaluru-in date_window_note)",
+    "source": "BLR2 card body (scope + hard rules), cities.json bengaluru-in record, and memory_bank.md per-city pipeline rules"
+  },
+  "slug": "alliance-francaise-de-bangalore",
+  "name": "Alliance Française de Bangalore (AFB)",
+  "city_slug": "bengaluru",
+  "category": "cultural-institution-venue",
+  "venue_status": "open",
+  "venue_status_note": "Open. The AFB rent page is live (HTTP 200); the about page (200) + the official tariff PDF and booking-form PDF (both 200, pypdf-extracted) carry the capacities, session windows and rates.",
+  "address": "Thimmaiah Rd, Kaverappa Layout, Vasanth Nagar, Bengaluru, Karnataka 560001",
+  "address_note": "District: alliance-francaise-about.html: 'visit us alliance française de bangalore thimmaiah rd, kaverappa layout, vasanth nagar, bengaluru, karnataka 560001'. PIN conflict recorded: the booking-form notification address says 'VASANTHNAGAR BANGALORE 560052' — 560001 vs 560052 (BLR2 sweep_notes[5]).",
+  "address_verified_from": [
+    "captures/discovery/alliance-francaise-about.html ('thimmaiah rd, kaverappa layout, vasanth nagar, bengaluru, karnataka 560001')"
+  ],
+  "capacity_comfortable": 250,
+  "capacity_basis": "Main hireable space: the auditorium ('Auditorium • 250-person capacity (minus 10 passes for the management)', booking form) covers the 50-person target with headroom; the rent page advertises 'from our 250-seater auditorium'. Smaller options: Cinema Lounge 'Our brand new 60-person screening room and cultural events space' (covers 50); Atrium '100-person capacity available only on evenings and AFB holidays full day'; Joseph Square 'Available on all days from 10:00am to 6:00pm'; Classrooms 'Various capacities' unnumbered. Scale flag raised — confirm which space suits a 50-pax conference at deep-dive.",
+  "capacity_note": "'the exceptional premises includes a 250 -seater auditorium, a cinema room, an art gallery, a media centre, a cafeteria and outdoor spaces.' (about page).",
+  "capacity_public_stated": [
+    {
+      "space": "Auditorium",
+      "capacity": "250-person capacity (minus 10 passes for the management)",
+      "capture": "captures/discovery/alliance-francaise-bookingform-pdf.pdf",
+      "locator": "'Auditorium • 250-person capacity (minus 10 passes for the management)'"
+    },
+    {
+      "space": "Cinema Lounge",
+      "capacity": "60-person screening room and cultural events space",
+      "capture": "captures/discovery/alliance-francaise-bookingform-pdf.pdf",
+      "locator": "'Cinema Lounge • Our brand new 60-person screening room and cultural events space'"
+    },
+    {
+      "space": "Atrium",
+      "capacity": "100-person capacity, evenings and AFB holidays full day only",
+      "capture": "captures/discovery/alliance-francaise-bookingform-pdf.pdf",
+      "locator": "'Atrium • with clear skylight above • 100-person capacity available only on evenings and AFB holidays full day'"
+    },
+    {
+      "space": "Joseph Square",
+      "capacity": "available all days 10:00am to 6:00pm (no seat figure)",
+      "capture": "captures/discovery/alliance-francaise-bookingform-pdf.pdf",
+      "locator": "'Joseph Square • Available on all days from 10:00am to 6:00pm'"
+    }
+  ],
+  "screen_status": "unknown — no AV/screen statement in the captures.",
+  "wifi_status": "no (explicit) — booking form: 'AFB does not provide with any internet connection.' (organizer must arrange connectivity).",
+  "catering_policy": "in-house cafeteria — about page lists 'a cafeteria' among the premises; event catering rate unknown — question at deep-dive.",
+  "recording_suitability": "unknown — no recording/streaming statement in the captures.",
+  "technical_facts": {
+    "screen": {
+      "status": "unknown",
+      "evidence": null,
+      "captures": []
+    },
+    "wifi": {
+      "status": "no",
+      "evidence": "'AFB does not provide with any internet connection.' (booking form)",
+      "captures": [
+        "captures/discovery/alliance-francaise-bookingform-pdf.pdf"
+      ]
+    },
+    "recording": {
+      "status": "unknown",
+      "evidence": null,
+      "captures": []
+    },
+    "catering": {
+      "status": "in_house",
+      "evidence": "'a cafeteria' listed among the premises (about page)",
+      "captures": [
+        "captures/discovery/alliance-francaise-about.html"
+      ]
+    }
+  },
+  "estimated_cost_usd": null,
+  "cost_basis": "unknown — the official tariff (alliance-francaise-tariff-pdf.pdf, 'AS APPROVED IN THE EXECUTIVE COMMITTEE MEETING DATED 06th MARCH 2026', pypdf-extracted) publishes session windows + rate blocks, but the rate-block-to-space mapping is jumbled by table extraction: 'Rs. 22,900/- Rs. 29,900/- Rs. 44,900/-', 'Rs. 14,900/- Rs. 22,900/- Rs. 29,900/-', 'Rs. 14,900/- Rs. 20,900/- Rs. 27,900/-', 'Rs. 8,900/- Rs. 12,900/- Rs. 16,900/-', 'Rs. 13,900/- Rs. 19,900/- Rs. 25,900/-', 'Rs. 9,900/- Rs. 12,900/- Rs. 19,900/-', 'Rs. 6,900/- Rs. 9,900/- Rs. 14,900/-'; activity rooms 'Max 3 hours only Rs. 500/- Per hour'; cinema corner 'Rs. 7,500/- Per day' + 'SAT/SUN EVENINGS ONLY FOR 3 HOURS Rs. 1,500 /- Per hour /'. 'All the rates mentioned above are inclusive of GST.' Question: confirm which block covers corporate full-day hire at deep-dive.",
+  "cost_local_amount": null,
+  "cost_local_currency": null,
+  "hourly_rate_usd": null,
+  "estimated_hours": null,
+  "rate_estimate_note": "Tariff rates are GST-inclusive (published); the block-to-space mapping is jumbled by extraction — confirm at deep-dive. Activity rooms Rs 500/hr (max 3 hours) ≈ 5.40 USD; cinema corner Rs 7,500/day ≈ 80.93 USD at INR->USD 0.010791 (captures/venues/fx-inr-usd-2026-12-09.json, time_last_update_utc 'Wed, 09 Dec 2026 00:02:32 +0000').",
+  "hourly_rate_local": null,
+  "rate_currency": "INR",
+  "cost_rate_unit": "unknown — tariff rate blocks published but the block-to-space mapping is jumbled by extraction",
+  "cost_evidence": {
+    "value": null,
+    "status": "Official 2026-27 tariff published (session windows + GST-inclusive rate blocks); the rate-block-to-space mapping is jumbled by extraction — confirm at deep-dive.",
+    "capture": "captures/discovery/alliance-francaise-tariff-pdf.pdf",
+    "quotes": [
+      "Morning Session 9:00 AM - 1:30 PM",
+      "Evening Session 3:00 PM - 9:00 PM",
+      "Fullday 9:00 AM - 9:00 PM",
+      "All the rates mentioned above are inclusive of GST.",
+      "AS APPROVED IN THE EXECUTIVE COMMITTEE MEETING DATED 06th MARCH 2026",
+      "A security deposit of Rs. 10,000 shall be paid as security deposit for the auditorium."
+    ]
+  },
+  "booking_url": "https://bangalore.afindia.org/rent-our-spaces/",
+  "booking_path": {
+    "official": {
+      "route": "rent page 'explore our rental prices below' + tariff PDF link + 'please click below to access the official rental form: cultural spaces booking form 2026–2027' PDF; booking form 'LINK TO FORM: https://forms.gle/bK9CodTXwJnvzK2p6' (AFB Rental Promotion Form) + notification address 'ALLIANCE FRANCAISE DE BANGALORE INDO-FRENCH CULTURAL CENTER VASANTHNAGAR BANGALORE 560052'; about page 'contact us +91 78995 62404 +91 73380 26885'.",
+      "capture": "captures/discovery/alliance-francaise-rent.html",
+      "quotes": [
+        "contact us +91 78995 62404 +91 73380 26885"
+      ]
+    },
+    "agency": {
+      "route": null,
+      "captures": []
+    }
+  },
+  "opening_hours": "Office hours 'mon – sat: 9:30am – 5:30pm (lunch break: 1:30pm – 2:30pm)' (about page) — not venue availability. Tariff session windows: 'Morning Session 9:00 AM - 1:30 PM', 'Evening Session 3:00 PM - 9:00 PM', 'Fullday 9:00 AM - 9:00 PM'; Joseph Square 'Available on all days from 10:00am to 6:00pm'. Spaces 'available on all 365 days of the year subject to the availability' (tariff terms).",
+  "closing_time": null,
+  "max_booking_hours": null,
+  "event_window_status": "likely",
+  "event_window_evidence": "tariff: 'Fullday 9:00 AM - 9:00 PM' full-day sessions — exactly the preferred 09:00-21:00 window — under the 2026-27 tariff, with corporate/commercial sections ('CORPORATE/COMMERCIAL EVENTS (WEEK DAYS and WEEKENDS)': weekend hire 'SAT,SUN & FRI EVENING SESSION ONLY'; weekday hire 'MON, TUE, WED, THU & FRI MORNING SESSION ONLY'). Per-space corporate full-day availability needs confirmation at deep-dive (the rate-block-to-space mapping is jumbled in extraction).",
+  "event_window": {
+    "supports_09_17_day": "likely — the published 'Fullday 9:00 AM - 9:00 PM' session contains both windows, but the corporate/commercial section restricts weekend hire to the evening session and weekday hire to the morning session; confirm which section applies to a tech community event. The acceptable 09:00-17:00 window is contained by the Morning Session (9:00 AM - 1:30 PM) + Fullday only.",
+    "note": "Question for the venue: can a corporate/community tech event book the Fullday 9:00 AM - 9:00 PM session, or is it restricted to the cultural-events sections?",
+    "capture": "captures/discovery/alliance-francaise-tariff-pdf.pdf"
+  },
+  "latitude": 12.9916108,
+  "longitude": 77.597083,
+  "geo": {
+    "method": "Nominatim geocode AFTER address verification (about page 'thimmaiah rd, kaverappa layout, vasanth nagar, bengaluru, karnataka 560001'). No venue node in OSM at this address; round-2 hit: amenity/parking 'Alliance Francaise Parking, Thimmaiah Road' (street tier) — the venue-adjacent OSM feature; confirm the entrance at deep-dive.",
+    "address_verified_from": "captures/discovery/alliance-francaise-about.html ('thimmaiah rd, kaverappa layout, vasanth nagar, bengaluru, karnataka 560001')",
+    "nominatim_result": "best hit: 'Alliance Francaise Parking, Thimmaiah Road, Kaverappa Layout, Vasanth Nagar' (amenity/parking) 12.9916108,77.5970830 — street tier (venue-adjacent OSM feature); no venue node in OSM.",
+    "capture": "captures/geo/alliance-francaise-de-bangalore-nominatim.json",
+    "source_capture": "captures/discovery/alliance-francaise-about.html",
+    "failed_lookups": [],
+    "lat": 12.9916108,
+    "lon": 77.597083
+  },
+  "photos": {
+    "operator_gallery": {
+      "source": "AFB site images extracted from the cited captures; view kinds derived from filename/alt, NOT visually verified.",
+      "count": 12,
+      "files": [
+        {
+          "file": "AF-Bangalore-Logo-194x46-1.svg",
+          "url": "https://bangalore.afindia.org/wp-content/uploads/2025/07/AF-Bangalore-Logo-194x46-1.svg",
+          "alt": "Alliance française de Bangalore Logo",
+          "http_status": null,
+          "verified_on": "2026-12-09",
+          "capture": "captures/discovery/alliance-francaise-rent.html",
+          "view_kind": "logo/icon (not a room view)"
+        },
+        {
+          "file": "AF-Bangalore-Logo-194x46-1.svg",
+          "url": "https://bangalore.afindia.org/wp-content/uploads/2025/07/AF-Bangalore-Logo-194x46-1.svg",
+          "alt": "Alliance française de Bangalore Logo",
+          "http_status": null,
+          "verified_on": "2026-12-09",
+          "capture": "captures/discovery/alliance-francaise-rent.html",
+          "view_kind": "logo/icon (not a room view)"
+        },
+        {
+          "file": "AF-Bangalore-Logo-194x46-1.svg",
+          "url": "https://bangalore.afindia.org/wp-content/uploads/2025/07/AF-Bangalore-Logo-194x46-1.svg",
+          "alt": "Alliance française de Bangalore Logo",
+          "http_status": null,
+          "verified_on": "2026-12-09",
+          "capture": "captures/discovery/alliance-francaise-rent.html",
+          "view_kind": "logo/icon (not a room view)"
+        },
+        {
+          "file": "Website-Banners.jpeg",
+          "url": "https://bangalore.afindia.org/wp-content/uploads/2025/07/Website-Banners.jpeg",
+          "alt": "Rental Spaces",
+          "http_status": null,
+          "verified_on": "2026-12-09",
+          "capture": "captures/discovery/alliance-francaise-rent.html",
+          "view_kind": "room-view (alt-derived; not visually verified)"
+        },
+        {
+          "file": "AF-Bangalore-Logo-194x46-1.svg",
+          "url": "https://bangalore.afindia.org/wp-content/uploads/2025/07/AF-Bangalore-Logo-194x46-1.svg",
+          "alt": "Alliance française de Bangalore Logo",
+          "http_status": null,
+          "verified_on": "2026-12-09",
+          "capture": "captures/discovery/alliance-francaise-about.html",
+          "view_kind": "logo/icon (not a room view)"
+        },
+        {
+          "file": "AF-Bangalore-Logo-194x46-1.svg",
+          "url": "https://bangalore.afindia.org/wp-content/uploads/2025/07/AF-Bangalore-Logo-194x46-1.svg",
+          "alt": "Alliance française de Bangalore Logo",
+          "http_status": null,
+          "verified_on": "2026-12-09",
+          "capture": "captures/discovery/alliance-francaise-about.html",
+          "view_kind": "logo/icon (not a room view)"
+        },
+        {
+          "file": "AF-Bangalore-Logo-194x46-1.svg",
+          "url": "https://bangalore.afindia.org/wp-content/uploads/2025/07/AF-Bangalore-Logo-194x46-1.svg",
+          "alt": "Alliance française de Bangalore Logo",
+          "http_status": null,
+          "verified_on": "2026-12-09",
+          "capture": "captures/discovery/alliance-francaise-about.html",
+          "view_kind": "logo/icon (not a room view)"
+        },
+        {
+          "file": "Bannnerforaboutus111111-1024x325.jpg",
+          "url": "https://bangalore.afindia.org/wp-content/uploads/2026/03/Bannnerforaboutus111111-1024x325.jpg",
+          "alt": "",
+          "http_status": null,
+          "verified_on": "2026-12-09",
+          "capture": "captures/discovery/alliance-francaise-about.html",
+          "view_kind": "unclassified (filename/alt-derived; not visually verified)"
+        },
+        {
+          "file": "3-1024x512.jpg",
+          "url": "https://bangalore.afindia.org/wp-content/uploads/2026/03/3-1024x512.jpg",
+          "alt": "",
+          "http_status": null,
+          "verified_on": "2026-12-09",
+          "capture": "captures/discovery/alliance-francaise-about.html",
+          "view_kind": "unclassified (filename/alt-derived; not visually verified)"
+        },
+        {
+          "file": "2-1024x512.jpg",
+          "url": "https://bangalore.afindia.org/wp-content/uploads/2026/03/2-1024x512.jpg",
+          "alt": "",
+          "http_status": null,
+          "verified_on": "2026-12-09",
+          "capture": "captures/discovery/alliance-francaise-about.html",
+          "view_kind": "unclassified (filename/alt-derived; not visually verified)"
+        },
+        {
+          "file": "IMG_5582-1024x597.jpeg",
+          "url": "https://bangalore.afindia.org/wp-content/uploads/2025/07/IMG_5582-1024x597.jpeg",
+          "alt": "AF Network",
+          "http_status": null,
+          "verified_on": "2026-12-09",
+          "capture": "captures/discovery/alliance-francaise-about.html",
+          "view_kind": "unclassified (filename/alt-derived; not visually verified)"
+        },
+        {
+          "file": "Alliance_francaise_101_boulevard_Raspail_Paris_6e-1024x437.jpg",
+          "url": "https://bangalore.afindia.org/wp-content/uploads/2024/08/Alliance_francaise_101_boulevard_Raspail_Paris_6e-1024x437.jpg",
+          "alt": "",
+          "http_status": null,
+          "verified_on": "2026-12-09",
+          "capture": "captures/discovery/alliance-francaise-about.html",
+          "view_kind": "unclassified (filename/alt-derived; not visually verified)"
+        }
+      ],
+      "rights": null,
+      "captures": [
+        "captures/discovery/alliance-francaise-rent.html",
+        "captures/discovery/alliance-francaise-about.html"
+      ],
+      "note": "Allowlist + visual verification belong to the photo card (#217), per the T14 ruling."
+    },
+    "wikimedia": null,
+    "withheld": []
+  },
+  "food_drink_checks": {
+    "venue_catering": {
+      "status": "in_house",
+      "detail": "about page lists 'a cafeteria' among the premises — in-house cafeteria confirmed; event catering rate unknown.",
+      "capture": "captures/discovery/alliance-francaise-about.html",
+      "question": "What is the event catering rate for a 50-pax event?"
+    },
+    "delivery_allowed": {
+      "status": "unknown",
+      "detail": "Not stated in any capture.",
+      "question": "May outside delivery be brought in?",
+      "captures": []
+    },
+    "alcohol_allowed": {
+      "status": "unknown_event_licence_question",
+      "detail": "Event-licence question; the venue's own bar/café is never a yes for event service. Route: venue events/catering office + the address's excise/tax office (Karnataka Excise / Commercial Taxes jurisdiction — the specific office for the address is not stated in any capture — verify, never a desk assignment). Address: Thimmaiah Rd, Kaverappa Layout, Vasanth Nagar, Bengaluru 560001 (cafeteria — no event licence default).",
+      "capture": null,
+      "question": "May alcohol be served at a privately-organised community event (which drinks, who may serve, what licence applies)?"
+    }
+  },
+  "transit": {
+    "status": "unknown — no station named in the captures",
+    "detail": "Thimmaiah Road, Vasanth Nagar — confirm the serving Namma Metro station / BMTC stop at deep-dive.",
+    "question": "Which Namma Metro station / BMTC bus stop serves Thimmaiah Rd, Kaverappa Layout, Vasanth Nagar, Bengaluru 560001, and what is the last-train time on the event day?",
+    "captures": []
+  },
+  "source_url": "https://bangalore.afindia.org/rent-our-spaces/",
+  "source_title": "Rent Our Spaces – Alliance française de Bangalore",
+  "source_title_note": null,
+  "accessed_on": "2026-12-09",
+  "candidate_source": {
+    "name": "Alliance Française de Bangalore (AFB)",
+    "source_url": "https://bangalore.afindia.org/rent-our-spaces/",
+    "accessed_on": "2026-12-09",
+    "capture": "captures/discovery/alliance-francaise-rent.html",
+    "capacity_public": "alliance-francaise-rent.html: '250-seater auditorium'; alliance-francaise-about.html: 'the exceptional premises includes a 250 -seater auditorium, a cinema room, an art gallery, a media centre, a cafeteria and outdoor spaces.'; alliance-francaise-bookingform-pdf.pdf: 'Auditorium • 250-person capacity (minus 10 passes for the management)', 'Cinema Lounge • Our brand new 60-person screening room and cultural events space', 'Atrium • with clear skylight above • 100-person capacity available only on evenings and AFB holidays full day', 'Joseph Square • Available on all days from 10:00am to 6:00pm'.",
+    "fit_reason": "A 250-seater auditorium plus open-air atrium, cinema lounge and outdoor spaces for hire — well above the 50-person target with a cultural mission fit. The tariff publishes 'Fullday 9:00 AM - 9:00 PM' full-day sessions — exactly the preferred 09:00-21:00 window — with GST-inclusive rates; the booking form confirms 'Auditorium • 250-person capacity (minus 10 passes for the management)' and a Rs. 10,000 security deposit. Caveats for a tech event: 'AFB does not provide with any internet connection.' (organizer must arrange connectivity), 'personal, political & religious events are not permitted' (corporate/commercial is a separate tariff section — 'CORPORATE/COMMERCIAL EVENTS (WEEK DAYS and WEEKENDS)'), and 'No booking is confirmed unless full payment has been made.' The 2026-2027 tariff/booking-form cycle covers the 2027 planning year. Office hours 'mon – sat: 9:30am – 5:30pm' are not venue availability."
+  },
+  "sources": [
+    {
+      "url": "https://bangalore.afindia.org/rent-our-spaces/",
+      "title": "Rent Our Spaces – Alliance française de Bangalore",
+      "http_code": "200",
+      "accessed_on": "2026-12-09",
+      "capture": "captures/discovery/alliance-francaise-rent.html",
+      "role": "candidate source (BLR2 discovery capture): rent page (200) + about page (200) + tariff PDF (200, pypdf-extracted: session windows + GST-inclusive rates) + booking-form PDF (200, pypdf-extracted: per-space capacities + Rs 10,000 deposit + no-internet caveat + payment terms)."
+    },
+    {
+      "url": "https://bangalore.afindia.org/about-us_/",
+      "title": "About Us &#8211; Alliance française de Bangalore",
+      "http_code": "200",
+      "accessed_on": "2026-12-09",
+      "capture": "captures/discovery/alliance-francaise-about.html",
+      "role": "additional source (BLR2 discovery capture)."
+    },
+    {
+      "url": "https://bangalore.afindia.org/wp-content/uploads/2026/03/Auditorium-tariff-2026-27.pdf",
+      "title": null,
+      "http_code": "200",
+      "accessed_on": "2026-12-09",
+      "capture": "captures/discovery/alliance-francaise-tariff-pdf.pdf",
+      "role": "additional source (BLR2 discovery capture)."
+    },
+    {
+      "url": "https://bangalore.afindia.org/wp-content/uploads/2026/07/JulyAFB_Spaces_Rental_Form_2026-2027_VFF.pdf",
+      "title": null,
+      "http_code": "200",
+      "accessed_on": "2026-12-09",
+      "capture": "captures/discovery/alliance-francaise-bookingform-pdf.pdf",
+      "role": "additional source (BLR2 discovery capture)."
+    }
+  ],
+  "needs_human_verify": true,
+  "verification_questions": [
+    "Which tariff rate block covers the auditorium's corporate full-day hire (the block-to-space mapping is jumbled by extraction)?",
+    "Can a corporate/community tech event book the Fullday 9:00 AM - 9:00 PM session, or is it restricted to cultural events?",
+    "Does the 60-person Cinema Lounge or a classroom suit a 50-pax conference?",
+    "What is the event catering rate (cafeteria on site)?",
+    "May outside delivery be brought in?",
+    "May alcohol be served at a privately-organised community event (event-licence question)?",
+    "PIN conflict: 560001 (about page) vs 560052 (booking-form notification address) — confirm.",
+    "Which Namma Metro station / BMTC stop serves the address, and what is the last-train time?"
+  ],
+  "verification_question_kinds": [
+    "cost_unknown",
+    "capacity_confirm",
+    "catering_policy",
+    "delivery",
+    "alcohol_licence",
+    "address_conflict",
+    "availability",
+    "transit"
+  ],
+  "access_issues": [
+    "No internet: booking form 'AFB does not provide with any internet connection.' — the organizer must arrange connectivity for a Decentralized AI Day.",
+    "Event-type restrictions: 'personal, political & religious events are not permitted' (booking form); corporate/commercial is a separate tariff section with weekend-evening/weekday-morning restrictions.",
+    "Payment terms: 'For bookings 100% amount to be paid (Nonrefundable) except the security' + 'payment has to be made within 7 days or else the booking will be canceled.' + 'AFB has a strict no-refund policy.' + Rs 10,000 auditorium security deposit.",
+    "PIN conflict recorded: 560001 (about page) vs 560052 (booking-form notification address).",
+    "The tariff's rate-block-to-space mapping is jumbled by pypdf table extraction — confirm at deep-dive."
+  ],
+  "notes": [
+    "The 2026-2027 tariff/booking-form cycle covers the 2027 planning year (approved 06th March 2026).",
+    "Office hours 'mon – sat: 9:30am – 5:30pm' are not venue availability.",
+    "Spaces 'available on all 365 days of the year subject to the availability' (tariff terms)."
+  ]
+}

@@ -1,0 +1,213 @@
+{
+  "record": "run-a-venue-deep-dive/1",
+  "city": "chicago",
+  "task": "t_923d4580",
+  "generated_at": "2026-12-06",
+  "generated_by": "jnr-research",
+  "slug_rule_note": "slug = venue name lowercased, non-alphanumerics to hyphens (Munich precedent, t_f54d3d31). The Munich batch used a country-suffixed city slug ('munich-de'); the Chicago tree uses the plain slug 'chicago' (per research/chicago/2027/candidates.json).",
+  "schema_note": "Follows the Munich precedent structure (research/munich/2027/venues/impact-hub-munich.json) with Chicago/T04 additions: (1) every photo file carries a 'view_kind' derived from filename/alt context — image content NOT visually verified (no vision tooling in this lane; allowlist decisions belong to T09/#217); (2) closed-venue rows are retained with venue_status 'closed'; (3) fused AV+Wi-Fi verification questions are split into separate screen and wifi kinds per ruling #200. All prices are USD — no FX conversion applies; rate evidence dated 2026-12-06.",
+  "event_context": "Decentralized AI Day profile (from T03 candidates.json): 50 attendees; preferred 09:00-21:00, acceptable 09:00-17:00; soft budget USD 5,000; planning year 2027; never recommend a date. No scoring in this lane.",
+  "slug": "two-thirty",
+  "name": "Two Thirty",
+  "city_slug": "chicago",
+  "category": "coworking-tech-hub",
+  "venue_status": "open",
+  "venue_status_note": "Operating coworking/event venue: live twothirty.space pages captured 2026-12-06 — the 3:6 event-space page and the rooms/meeting-rental page with published hourly rates, booking hours, FAQs (outside food/drink, parking, transit, minimums) and an online booking portal. No closure signal on any captured page.",
+  "address": "230 W Superior St, Suite 300, Chicago IL 60654",
+  "address_note": "Rooms page JSON-LD: streetAddress '230 W Superior St, Suite 300'; FAQ: '230 W Superior St, Suite 300, Chicago IL 60654. River North, one block from the Chicago Brown Line stop.' Both agree.",
+  "address_verified_from": [
+    "captures/discovery/two-thirty-rooms.html ('streetAddress\": \"230 W Superior St, Suite 300' + FAQ '230 W Superior St, Suite 300, Chicago IL 60654')"
+  ],
+  "capacity_comfortable": 50,
+  "capacity_basis": "whole-floor 'Third Floor Entire Suite' ('Up to 50 people') and 3:6 event space ('up to 50-60 people' without tables; 'up to 60 attendees ... theater-style') — both cover 50 attendees",
+  "capacity_note": "3:6 Event Space (the biggest single room): conference table seats '15-20'; 'For events without tables, we can accommodate up to 50-60 people. In the past, we&#x27;ve hosted up to 60 attendees using a theater-style setup. Our biggest single room and our most flexible.' (raw capture encodes the apostrophe as &#x27;). Third Floor Entire Suite: 'buys out the whole floor with a conference room, 5 private offices, an open desk area, and a larger seminar room. Up to 50 people.' Other rooms: 'Rooms seat 1 to 25 people, whole floors up to 50'. For a 50-attendee event: 3:6 (up to 50-60) or the whole-floor suite (up to 50) both fit.",
+  "capacity_public_stated": [
+    {"space": "3:6 Event Space", "capacity": "conference table 15-20; up to 50-60 people (without tables); up to 60 attendees theater-style", "capture": "captures/discovery/two-thirty-event-space.html", "locator": "'For events without tables, we can accommodate up to 50-60 people. In the past, we&#x27;ve hosted up to 60 attendees using a theater-style setup. Our biggest single room and our most flexible.'"},
+    {"space": "Third Floor Entire Suite (whole floor)", "capacity": "Up to 50 people", "capture": "captures/discovery/two-thirty-rooms.html", "locator": "'Yes · the Third Floor Entire Suite buys out the whole floor with a conference room, 5 private offices, an open desk are[a], and a larger seminar room. Up to 50 people.'"},
+    {"space": "Rooms range", "capacity": "seat 1 to 25 people; whole floors up to 50", "capture": "captures/discovery/two-thirty-rooms.html", "locator": "'Rooms seat 1 to 25 people, whole floors up to 50, and book online in 15-minute increments with a 30-minute minimum, 6:00 AM to 10:00 PM.'"}
+  ],
+  "screen_status": "confirmed",
+  "wifi_status": "unknown",
+  "catering_policy": "outside_food_drink_welcome_self_cater",
+  "recording_suitability": "unknown",
+  "technical_facts": {
+    "screen": {
+      "status": "confirmed",
+      "evidence": "'Bring your AV person or use ours.' (3:6 page) and 'Amazing AV' (rooms page). The 3:6 photo alt text describes the room 'arranged for a corporate meeting with large display screen' — a display screen is evidenced. (Split from the fused AV/Wi-Fi question per ruling #200 — no Wi-Fi statement appears in the captures.)",
+      "captures": ["captures/discovery/two-thirty-event-space.html", "captures/discovery/two-thirty-rooms.html"]
+    },
+    "wifi": {
+      "status": "unknown",
+      "evidence": "No captured page states event Wi-Fi. Verification question raised — split from the screen question per ruling #200.",
+      "captures": ["captures/discovery/two-thirty-event-space.html"]
+    },
+    "recording": {
+      "status": "unknown",
+      "evidence": "No captured page states recording or streaming permission.",
+      "captures": ["captures/discovery/two-thirty-event-space.html"]
+    },
+    "catering": {
+      "status": "outside_food_drink_welcome_self_cater",
+      "evidence": "FAQ: 'Absolutely · outside food and drink are welcome. We have a full kitchen with counter space, fridge, and everything but an oven. BYOB if you&#x27;d like.' (raw capture encodes the apostrophe as &#x27;). 3:6 page: 'The kitchen next door means you can self-cater without anyone schlepping food across the building.' Outside food/drink explicitly welcome; self-catering kitchen available; no in-house catering service stated.",
+      "captures": ["captures/discovery/two-thirty-rooms.html", "captures/discovery/two-thirty-event-space.html"]
+    }
+  },
+  "estimated_cost_usd": 175,
+  "cost_basis": "Published 3:6 rate (captures/discovery/two-thirty-event-space.html, accessed 2026-12-06): '$175/hr with a two-hour minimum, book through the portal.' An 8-hour day (09:00-17:00) × $175 = $1,400 — comfortably within the USD 5,000 soft budget. Alternative whole-floor option: 'Conference rooms start at $60 per hour and go to $250 per hour for the full floor' — a full-floor day at the $250 ceiling would be $2,000. No date recommended.",
+  "cost_local_amount": 175,
+  "cost_local_currency": "USD",
+  "hourly_rate_usd": 175,
+  "estimated_hours": 8,
+  "rate_estimate_note": "Published rates: 3:6 event space '$175/hr with a two-hour minimum'; 'conference rooms are $60 to $250 per hour. $60 gets you a 6-person conference room'; 'Conference rooms start at $60 per hour and go to $250 per hour for the full floor'; rooms page title/meta: 'From $40/hr' (private offices) and 'Rooms from $40/hr'. Booking in '15-minute increments with a 30-minute minimum'.",
+  "hourly_rate_local": 175,
+  "rate_currency": "USD",
+  "cost_rate_unit": "hour",
+  "cost_evidence": {
+    "value": "3:6: '$175/hr with a two-hour minimum, book through the portal.' Rooms page: 'conference rooms are $60 to $250 per hour. $60 gets you a 6-person conference room.' and 'Conference rooms start at $60 per hour and go to $250 per hour for the full floor.' Title/meta: 'Meeting Room Rental in River North Chicago, From $40/hr | Two Thirty'.",
+    "capture": "captures/discovery/two-thirty-event-space.html",
+    "quotes": ["$175/hr with a two-hour minimum, book through the portal.", "conference rooms are $60 to $250 per hour. $60 gets you a 6-person conference room."]
+  },
+  "booking_url": "https://www.twothirty.space/meetings/3-6",
+  "booking_path": {
+    "official": {
+      "route": "Online booking portal ('book through the portal'; 'book online in 15-minute increments with a 30-minute minimum, 6:00 AM to 10:00 PM'); email hello@twothirty.space; phone (312) 602-3335.",
+      "capture": "captures/discovery/two-thirty-event-space.html",
+      "quotes": ["book through the portal", "hello@twothirty.space"],
+      "phone": "(312) 602 3335",
+      "email": "hello@twothirty.space"
+    },
+    "agency": {"route": "None — Two Thirty books direct via its portal; no booking agency appears on captured pages.", "captures": []}
+  },
+  "opening_hours": "Booking hours published: 'book online in 15-minute increments with a 30-minute minimum, 6:00 AM to 10:00 PM.' (rooms page FAQ).",
+  "closing_time": "22:00 (per the published 6:00 AM to 10:00 PM booking window)",
+  "max_booking_hours": null,
+  "event_window_status": "confirmed",
+  "event_window_evidence": "'book online in 15-minute increments with a 30-minute minimum, 6:00 AM to 10:00 PM.' (captures/discovery/two-thirty-rooms.html)",
+  "event_window": {
+    "supports_09_17_day": "yes — the published booking window '6:00 AM to 10:00 PM' fully contains the acceptable 09:00-17:00 window.",
+    "supports_preferred_09_21": "yes — the published booking window '6:00 AM to 10:00 PM' fully contains the preferred 09:00-21:00 window.",
+    "note": "Minimums: 'Thirty minutes on most rooms. Our event space, 3:6, has a two-hour minimum. Full-floor bookings vary, so just ask.'",
+    "capture": "captures/discovery/two-thirty-rooms.html"
+  },
+  "latitude": 41.8958928,
+  "longitude": -87.6354871,
+  "geo": {
+    "method": "Nominatim geocode of the verified address (230 W Superior St, Suite 300, Chicago IL 60654). Address verified from the rooms-page JSON-LD + FAQ BEFORE geocoding. Top hit is the address node '230, West Superior Street, River North, Near North Side' — address-level pin.",
+    "address_verified_from": "captures/discovery/two-thirty-rooms.html ('streetAddress\": \"230 W Superior St, Suite 300' + FAQ '230 W Superior St, Suite 300, Chicago IL 60654')",
+    "nominatim_result": "Successful address query: node '230, West Superior Street, River North, Near North Side, Chicago' at 41.8958928, -87.6354871.",
+    "capture": "captures/geo/two-thirty-nominatim.json",
+    "source_capture": "captures/discovery/two-thirty-rooms.html",
+    "failed_lookups": []
+  },
+  "photos": {
+    "operator_gallery": {
+      "source": "twothirty.space own-site photos (Webflow CDN). 8 candidates; map images (230map.png ×2), a video poster and a generic 'More information' webp thumbnail were excluded as non-room assets, leaving 4 room photographs from the venue's own photo series (DSC00175-Edit with alt '3:6 Event Space arranged for a corporate meeting with large display screen', plus image.jpeg, DSC00216-Edit, DSC00180-Edit).",
+      "count": 4,
+      "files": [
+      {
+            "file": "69f8cc7f6dc4ac740ede34bc_68f69bf8bc1f0c67c28677cd_DSC00175-Edit.jpeg",
+            "url": "https://cdn.prod.website-files.com/688d75610c02f884c876c920/69f8cc7f6dc4ac740ede34bc_68f69bf8bc1f0c67c28677cd_DSC00175-Edit.jpeg",
+            "http_status": 200,
+            "verified_on": "2026-12-06",
+            "capture": "captures/discovery/two-thirty-event-space.html",
+            "view_kind": "meeting (filename/alt-derived; not visually verified)",
+            "alt": "3:6 Event Space arranged for a corporate meeting with large display screen"
+      },
+      {
+            "file": "69fdf128df3aa3c0c7cf30a8_69fd6385f9ef6e60dcf161b8_image.jpeg",
+            "url": "https://cdn.prod.website-files.com/688d75610c02f884c876c920/69fdf128df3aa3c0c7cf30a8_69fd6385f9ef6e60dcf161b8_image.jpeg",
+            "http_status": 200,
+            "verified_on": "2026-12-06",
+            "capture": "captures/discovery/two-thirty-rooms.html",
+            "view_kind": "venue photo (filename-derived; not visually verified)",
+            "alt": "More information"
+      },
+      {
+            "file": "69fdf128df3aa3c0c7cf309b_69fd6472799dcbece37e33a5_69f8cc7f6dc4ac740ede3481_68f69d378ddf989488b2e0f0_DSC00216-Edit.jpeg",
+            "url": "https://cdn.prod.website-files.com/688d75610c02f884c876c920/69fdf128df3aa3c0c7cf309b_69fd6472799dcbece37e33a5_69f8cc7f6dc4ac740ede3481_68f69d378ddf989488b2e0f0_DSC00216-Edit.jpeg",
+            "http_status": 200,
+            "verified_on": "2026-12-06",
+            "capture": "captures/discovery/two-thirty-rooms.html",
+            "view_kind": "venue photo (filename-derived; not visually verified)",
+            "alt": "More information"
+      },
+      {
+            "file": "69fdf128df3aa3c0c7cf3095_69fd6432eb99db6c549fcb2f_69f8cc7f6dc4ac740ede3474_68f2a36f1962dd70a435e15c_DSC00180-Edit.jpeg",
+            "url": "https://cdn.prod.website-files.com/688d75610c02f884c876c920/69fdf128df3aa3c0c7cf3095_69fd6432eb99db6c549fcb2f_69f8cc7f6dc4ac740ede3474_68f2a36f1962dd70a435e15c_DSC00180-Edit.jpeg",
+            "http_status": 200,
+            "verified_on": "2026-12-06",
+            "capture": "captures/discovery/two-thirty-rooms.html",
+            "view_kind": "venue photo (filename-derived; not visually verified)",
+            "alt": "More information"
+      }
+],
+      "rights": "Two Thirty's own site photography; no image-licence statement in the capture — research reference only.",
+      "captures": ["captures/discovery/two-thirty-event-space.html", "captures/discovery/two-thirty-rooms.html"],
+      "note": "All candidates returned HTTP 200 on HEAD check (photos-checked/all.tsv, 2026-12-06). The 3:6 photo carries alt '3:6 Event Space arranged for a corporate meeting with large display screen'; the other three carry generic 'More information' alt text. Excluded assets: 230map.png / 230map-p-500.png (map), twothirtyandworkclubvideo_poster (video poster), d1011fea webp 'More information' thumbnail. Image content not visually verified (no vision tooling in this lane). Allowlist decisions belong to T09 (#217) — candidates recorded only."
+    },
+    "wikimedia": "Not used — the operator's own photos depict the rooms (rule: Wikimedia only where it depicts the room).",
+    "withheld": ["230map.png", "230map-p-500.png", "twothirtyandworkclubvideo_poster.0000000.jpg", "d1011fea-3d33-424e-9a9d-058be96badf5.webp"]
+  },
+  "food_drink_checks": {
+    "venue_catering": {
+      "status": "outside_food_drink_welcome_self_cater",
+      "detail": "FAQ: 'Absolutely · outside food and drink are welcome. We have a full kitchen with counter space, fridge, and everything but an oven.' 3:6 page: 'The kitchen next door means you can self-cater without anyone schlepping food across the building.' Outside food/drink explicitly welcome; self-catering kitchen available (no oven).",
+      "capture": "captures/discovery/two-thirty-rooms.html",
+      "quotes": ["Absolutely · outside food and drink are welcome. We have a full kitchen with counter space, fridge, and everything but an oven.", "The kitchen next door means you can self-cater without anyone schlepping food across the building."]
+    },
+    "delivery_allowed": {
+      "status": "likely_allowed_not_stated",
+      "detail": "Outside food/drink are welcome and a kitchen is available, but delivery logistics (dock, timing, load-in) are not published.",
+      "question": "Are catering deliveries allowed, and what are the load-in arrangements?",
+      "captures": []
+    },
+    "alcohol_allowed": {
+      "status": "allowed_per_source_faq",
+      "detail": "The venue FAQ states: 'outside food and drink are welcome ... BYOB if you&#x27;d like.' (raw capture encodes the apostrophe as &#x27;). BYOB is explicitly welcomed per the venue's own FAQ. Still confirm any licence/insurance requirements before relying on it — a FAQ statement is not a licence.",
+      "capture": "captures/discovery/two-thirty-rooms.html",
+      "quotes": ["BYOB if you&#x27;d like."],
+      "question": "Confirm any alcohol licence/insurance requirements for BYOB at a community event."
+    }
+  },
+  "transit": {
+    "status": "confirmed",
+    "detail": "3:6 page: 'Transit Conveniently located on the Chicago Brown Line and bus stop.' and 'Steps for Chicago&#x27;s Brown Line and CTA Route 77 Chicago in beautiful River North.' (raw capture encodes the apostrophe as &#x27;). Rooms-page FAQ: 'Easy street parking and several paid lots within a block. We&#x27;re also one block from the Brown Line at Chicago, with bus stops nearby.' (raw &#x27;). Stations: CTA Brown Line (Chicago stop, one block); CTA Route 77 bus; street parking + paid lots within a block.",
+    "captures": ["captures/discovery/two-thirty-event-space.html", "captures/discovery/two-thirty-rooms.html"]
+  },
+  "source_url": "https://www.twothirty.space/meetings/3-6",
+  "source_title": "Event Space (3:6) in River North Chicago | Two Thirty",
+  "source_title_note": "Recorded from the live capture (2026-12-06). The rooms page title is 'Meeting Room Rental in River North Chicago, From $40/hr | Two Thirty'.",
+  "accessed_on": "2026-12-06",
+  "candidate_source": {
+    "name": "Two Thirty",
+    "source_url": "https://www.twothirty.space/meetings/3-6",
+    "additional_sources": ["https://www.twothirty.space/conference-room-rental-chicago"],
+    "accessed_on": "2026-12-06",
+    "capture": "captures/discovery/two-thirty-event-space.html",
+    "capacity_public": "3:6 Event Space: conference table 15-20 / 'up to 50-60 people' / theater-style up to 60; whole floor: 'Up to 50 people.'; other rooms seat 1-25; rates from $40/hr (private offices) to $175/hr (3:6)",
+    "fit_reason": "River North coworking/event floor bookable by the hour: event space 3:6 has a large conference table seating '15-20' and 'can accommodate up to 50-60 people' / 'up to 60 attendees using a theater-style setup'; whole-floor buyouts for 'up to 50 people'; adjacent kitchen for self-catering; 'outside food and drink are welcome' (rooms page)."
+  },
+  "sources": [
+    {"url": "https://www.twothirty.space/meetings/3-6", "title": "Event Space (3:6) in River North Chicago | Two Thirty", "http_code": 200, "accessed_on": "2026-12-06", "capture": "captures/discovery/two-thirty-event-space.html", "role": "candidate source (discovery capture): 3:6 capacity statements (15-20 table / 50-60 / 60 theater-style), '$175/hr with a two-hour minimum, book through the portal', 'Bring your AV person or use ours', kitchen-next-door self-catering line, transit lines (Brown Line, CTA Route 77), address/phone footer ('(312) 602 3335'), hello@twothirty.space"},
+    {"url": "https://www.twothirty.space/conference-room-rental-chicago", "title": "Meeting Room Rental in River North Chicago, From $40/hr | Two Thirty", "http_code": 200, "accessed_on": "2026-12-06", "capture": "captures/discovery/two-thirty-rooms.html", "role": "additional source: rate range ('conference rooms are $60 to $250 per hour. $60 gets you a 6-person conference room'; 'start at $60 per hour and go to $250 per hour for the full floor'; 'From $40/hr'), room ranges ('Rooms seat 1 to 25 people, whole floors up to 50'), booking window ('15-minute increments with a 30-minute minimum, 6:00 AM to 10:00 PM'), FAQs (outside food/drink + 'BYOB if you&#x27;d like', parking, transit, minimums, Third Floor Entire Suite 'Up to 50 people'), streetAddress JSON-LD ('230 W Superior St, Suite 300'), venue photos"},
+    {"url": "https://nominatim.openstreetmap.org/search?format=jsonv2&limit=3&addressdetails=1&q=230+W+Superior+St%2C+Chicago%2C+IL+60654", "title": "Nominatim geocode response (JSON)", "http_code": 200, "accessed_on": "2026-12-06", "capture": "captures/geo/two-thirty-nominatim.json", "role": "coordinate derivation: address-level node at the verified address"}
+  ],
+  "needs_human_verify": true,
+  "verification_questions": [
+    "Cost: 3:6 at $175/hr × 8h = $1,400 is within the USD 5,000 soft budget — confirm the 2027 rate card and any cleaning/AV add-ons ('Bring your AV person or use ours' — what does 'use ours' include and cost?).",
+    "Capacity for 50: 3:6 takes 'up to 50-60 people' without tables and 'up to 60 attendees ... theater-style' — confirm a 50-attendee setup with tables is possible (the table seats 15-20).",
+    "Alcohol: the FAQ says 'BYOB if you&#x27;d like' — confirm any licence/insurance requirements for a community event.",
+    "Wi-Fi: no Wi-Fi statement — is event Wi-Fi available? (Split from the screen question per ruling #200; AV/screen is confirmed.)",
+    "Recording: is self-run recording/streaming permitted?",
+    "Whole-floor option: 'Full-floor bookings vary, so just ask' — confirm 2027 whole-floor availability and pricing if the whole floor (up to 50) is preferred."
+  ],
+  "verification_question_kinds": ["cost", "capacity_confirm", "alcohol_licence_confirm", "wifi", "recording", "availability"],
+  "access_issues": [],
+  "notes": [
+    "Raw captures encode apostrophes as '&#x27;' (e.g. 'we&#x27;ve', 'we&#x27;re', 'you&#x27;d', 'Chicago&#x27;s') — quotes preserve the raw forms.",
+    "Booking window '6:00 AM to 10:00 PM' covers both the preferred (09:00-21:00) and acceptable (09:00-17:00) windows — the only Chicago candidate so far with a published full booking window.",
+    "Map images, video poster and link thumbnails were excluded from the photo candidates (recorded in photos.withheld).",
+    "Quotes are recorded as exact substrings of the cited captures.",
+    "No git commands run; memory_bank.md untouched (manager-owned); no cards created; other cities' trees untouched."
+  ]
+}

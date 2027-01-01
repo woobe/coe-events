@@ -1,0 +1,168 @@
+Calendar cross-check report (fact #212 — mandatory publish gate)
+Generated: 2026-12-09 12:09 UTC
+Target page: summary/mexico-city-summary.html
+Target sha256: ad00088b0bf8c895e8aeeafa04ac2e972e71dbc5ef68b4caf806cbef3dd3156f
+Target year: 2027 | tabs: mexico(83 rows), us(17 rows), uk(19 rows), canada(12 rows), germany(21 rows), ireland(16 rows)
+
+Reference pages:
+  - kyoto (jp) summary/kyoto-summary.html | sha256 b4c90a9afbfeba4b7da59a6b15d96bcf9ce957d2987b2681eed21f1af73f4a7c | year 2027 | tabs: japan, us, uk, canada, germany, ireland
+  - athens (gr) summary/athens-summary.html | sha256 bdecf83812071124ad7a14eeb769308cb4191c4c991a4b4b4a2cef1447928982 | year 2027 | tabs: greece, us, uk, canada, germany, ireland
+  - oslo (no) summary/oslo-summary.html | sha256 c5a93e5fbc9692c5197df31e1ec7b0af3fa4df999831e75f0cb6b41a625e27c8 | year 2027 | tabs: norway, us, uk, canada, germany, ireland
+  - prague (cz) summary/prague-summary.html | sha256 5dd89bcdbcea433f2fe7441d71686235da42c9d8e80247c17d3a6e78432a34dc | year 2027 | tabs: czechia, us, uk, canada, germany, ireland
+  - singapore (sg) summary/singapore-summary.html | sha256 32d80656068894a8a91b9979da7233251368889e213ecc8fca8e80a0637891e7 | year 2027 | tabs: singapore, us, uk, canada, germany, ireland
+
+Reference agreement (comparison tabs):
+  - canada: REFERENCE DISAGREEMENT — athens, oslo, prague, singapore agree on 12 rows; outlier kyoto carries 12 rows (citation-only divergence)
+      kyoto vs baseline — citation-only divergence:
+        same break 'Summer Break' 2027-07-01..2027-09-05 [Vancouver School Board] cites source 'Vancouver District School Calendar 2026-2027 (compact, final)'; baseline cites 'VSB 2026-2027 and 2027-2028 Calendars (compact)'
+  - germany: REFERENCE DISAGREEMENT — athens, oslo, prague, singapore agree on 21 rows; outlier kyoto carries 28 rows (row-level disagreement)
+      kyoto vs baseline — row-level disagreement:
+        28 row(s) not in the baseline, e.g. public 2027-01-01..2027-01-01 'Neujahr' [Bavaria · Hesse]; public 2027-01-01..2027-01-01 'Neujahrstag' [Berlin]; public 2027-01-06..2027-01-06 'Heilige Drei Könige (Epiphanias)' [Bavaria]; …25 more
+        21 baseline row(s) absent, e.g. public 2027-01-01..2027-01-01 'Neujahr · New Year's Day' [Bavaria · Berlin · Hesse]; public 2027-01-06..2027-01-06 'Heilige Drei Könige (Epiphanias) · Epiphany' [Bavaria]; public 2027-03-08..2027-03-08 'Frauentag · International Women's Day' [Berlin]; …18 more
+  - ireland: 5/5 references identical (16 rows)
+  - uk: 5/5 references identical (19 rows)
+  - us: 5/5 references identical (17 rows)
+
+Reference disagreements are defects of the outlier pages, not of
+the target. They are named here for the manager to route; use
+--strict-refs to fail a run on them.
+
+Tab: mexico (host)
+  page rows: 83
+  no reference carries this country as a comparison tab;
+  the host tab is checked for internal labelling only.
+  verdict: PASS (no reference baseline; all additive
+  rows labelled)
+
+Tab: us (comparison)
+  page rows: 17
+  reference rows: 17 (baseline from 5 agreeing references)
+  differences: none
+  verdict: PASS
+
+Tab: uk (comparison)
+  page rows: 19
+  reference rows: 19 (baseline from 5 agreeing references)
+  differences: none
+  verdict: PASS
+
+Tab: canada (comparison)
+  page rows: 12
+  reference rows: 12 (baseline from 4 agreeing references)
+  differences: none
+  verdict: PASS
+
+Tab: germany (comparison)
+  page rows: 21
+  reference rows: 21 (baseline from 4 agreeing references)
+  differences: none
+  verdict: PASS
+
+Tab: ireland (comparison)
+  page rows: 16
+  reference rows: 16 (baseline from 5 agreeing references)
+  differences: none
+  verdict: PASS
+
+OVERALL (target page): PASS
+STRICT-REFS: reference disagreements present — run failed by request
+
+---
+
+T40 EXECUTION ADDENDUM (card t_9309092d — jnr-research run 1162, 2026-12-09 UTC)
+
+## Script run (T21 contract, exact command)
+cd ~/repo_dev/coe-events && \
+~/repo_dev/hermes-skills/.venv/bin/python \
+  /home/joe/.hermes/skills/plan-event/scripts/calendar_cross_check.py \
+  --target-page summary/mexico-city-summary.html \
+  --refs kyoto,athens,oslo,prague,singapore \
+  --report-out research/mexico-city/city/calendar-cross-check.txt \
+  --json research/mexico-city/city/calendar-cross-check.json \
+  --strict-refs
+-> EXIT 1; JSON failed=["refs"] ONLY — the sole failure cause is the strict-refs reference
+disagreement (the known kyoto outlier). Target OVERALL PASS all six tabs. stderr 0 bytes
+=> no reference substitution (the standing five used as-is). stdout/stderr saved in scratch:
+run-stdout.log 7efc27ad…, run-stderr.log e3b0c442… (empty).
+
+## Pinned inputs verified (all match)
+- page summary/mexico-city-summary.html ad00088b0bf8c895e8aeeafa04ac2e972e71dbc5ef68b4caf806cbef3dd3156f
+  (card pin ✓, T39 approved)
+- store research/mexico-city/city/city.json
+  26219d52731efbaa7641f3777bc1c6517d4dff4d4ce873622bc5b233c929367d (card pin prefix
+  26219d52731efbaa7641f377… ✓, T37)
+- registry: the store holiday_registry pin is references/editions/school_holidays-c04e8293.json
+  sha256 c04e8293567f258544970df84d60a8c14a37aa3c3d250f666268d482df5ced48 — the edition file
+  matches the pin exactly in BOTH plan-event trees; the current references/school_holidays.json
+  sha256 a2a180257ba5a00226077defaa1797a0f20739882cda05e1d6be54b2694008b7 is identical in both
+  trees and == edition school_holidays-a2a18025.json. MX + MX:mexico-city rows (12 holiday rows +
+  4 coverage rows) are byte-identical across the two editions; the 7 ids added after c04e8293
+  (AE:abu-dhabi, AU-QLD, AU-QLD:brisbane, IN, IN-KA:bengaluru, US-GA, US-GA:atlanta) are all
+  non-MX, 0 removed. The card body's references/school_holidays.json resolves tree-relative in the
+  plan-event trees (the coe-events repo root carries no references/ dir — same state T31 runs
+  982/983 recorded). research/mexico-city/city/holiday-supplement.json (12 holidays + 4 coverage,
+  MX + MX:mexico-city) == registry MX rows exact, all fields.
+
+## Reconciliation results (all independent, this run)
+- Store holidays 356/356 exact registry matches (all fields; 0 not-in-registry) = 344 base + 12 MX
+  layer (9 MX public + 3 MX:mexico-city school). Store coverage 92/92 exact. Scopes: store
+  jurisdiction_ids (34) == base (32) + MX + MX:mexico-city, exact both directions; all 32 base ids
+  present in the registry; per-jurisdiction row counts match the registry exactly (0 mismatches).
+  The AC's "32 comparison rows" maps to the 32 base jurisdictions (the T31 reviewer's recorded
+  interpretation); the page carries 85 comparison rows, all reconciled below.
+- MX + MX:mexico-city host rows present and FIRST (countries[0]=mexico): 8 public + 3 school page
+  rows == registry/store rows in the 2027 range; page source strings match registry source_titles
+  (LFT art. 74 Cámara de Diputados ×7 + INE for Jornada electoral 2027-06-06; SEP press release ×3).
+  The only off-page registry row is the 2028-01-01 MX Año Nuevo observance (out of the 2027 range,
+  never inferred).
+- 85/85 comparison rows: every row's (start,end) present in registry dates (85/85) + every source
+  fragment resolves to a registry source_title (85/85, 0 unresolved).
+- Host events: 72/72 page event rows match store events (name + fields.date_range.value); 0
+  unmatched in both directions. 4 store events carry end-null date ranges (organiser sources
+  publish no end date — never inferred) and the page renders them as single-day anchors (T21
+  precedent shape): Experiencia de amanecer sobre Kayak en Xochimilco Oculto 2027-01-01;
+  Mexico City | Claude Workshop 2027-01-23; Mexico City | Claude for Enterprise Governance
+  2027-02-12; Receso de clases por término del ciclo escolar 2027-07-10. Evidence complete 72/72
+  (source_url + verified_at + source_title); 60/60 distinct event source_urls resolve via the T35
+  fetchlog to existing captures (sha256 per capture recorded in
+  research/mexico-city/city/captures/INDEX.md, sha256 70fbf71d…). The declared SEP 2027-2028
+  PENDING-gap coverage row (absence_kind=pending) is on-page as an explicitly labelled event bar
+  (mexico-78, 2027-08-01..2027-12-31 clipped to the page year), never inferred.
+
+## Cross-city check (the headline)
+- us 17/17, uk 19/19, ireland 16/16 — target identical to ALL 5 references (5/5 agreeing).
+- canada: target 12 == 4-ref baseline (athens/oslo/prague/singapore identical); kyoto diverges on
+  exactly 1 row, citation-only.
+- germany: target 21 == 4-ref baseline (21 identical); kyoto carries 28 per-state German-only rows.
+- No reference carries mexico as a comparison tab (absence proven across all five — their tabs are
+  host + us/uk/canada/germany/ireland); the host tab is checked for internal labelling only — PASS,
+  all additive rows labelled.
+
+## Known dissent (FIRED — the sole exit-1 cause; audit-queued per the card AC)
+Same rows as T21/T31/Chicago:
+- canada (kyoto vs 4-ref baseline, citation-only, 1 row): same break 'Summer Break'
+  2027-07-01..2027-09-05 [Vancouver School Board] — kyoto cites 'Vancouver District School
+  Calendar 2026-2027 (compact, final)'; baseline cites 'VSB 2026-2027 and 2027-2028 Calendars
+  (compact)'.
+- germany (kyoto vs baseline, row-level): kyoto carries 28 per-state German-only rows (e.g. public
+  2027-01-01 'Neujahr' [Bavaria · Hesse]; 'Neujahrstag' [Berlin]; 2027-01-06 'Heilige Drei Könige
+  (Epiphanias)' [Bavaria]; …25 more) vs 21 baseline merged bilingual rows (e.g. 'Neujahr · New
+  Year's Day' [Bavaria · Berlin · Hesse]; …18 more absent from kyoto). Full 28+21+1 lists:
+  scratch t40/kyoto-dissent-full.txt, 14816 B, sha256 1227b943….
+Target matches the 4-ref baseline exactly on canada (12/12) + germany (21/21) — the dissent is
+entirely reference-side; kyoto is the defective page, not the target. Per the card AC: BLOCK for
+the manager ruling; no in-place fix, no reference substitution, no re-run. The T21 option-2
+precedent (card t_7ec4c986 comment 847) + the T31 manager ruling (2026-12-08 10:47 UTC) accepted
+the identical artefact shape with the dissent audit-queued (Joe parked the audit 2026-12-06;
+Chicago #43 published with the same dissent routed to the audit queue).
+
+## Artefacts of record
+- research/mexico-city/city/calendar-cross-check.txt — script output verbatim above + this marked
+  addendum
+- research/mexico-city/city/calendar-cross-check.json — script output; parses clean; verdicts all
+  six PASS, failed=["refs"], target_sha256 == page pin
+- research/mexico-city/city/captures/INDEX.md — capture manifest, sha256 per capture (70fbf71d…)
+
+Hard rules honoured: only the two artefacts + the captures INDEX written; page/store/registry/
+allowlist/other cities' artefacts untouched; no git; no cards; no memory_bank edit (manager-owned —
+no bank update needed). Scratch confined to ~/repo_dev/local/hermes-scratch/jnr-research/t40/.

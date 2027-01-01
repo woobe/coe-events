@@ -1,0 +1,214 @@
+{
+  "record": "run-a-venue-deep-dive/1",
+  "city": "chicago",
+  "task": "t_923d4580",
+  "generated_at": "2026-12-06",
+  "generated_by": "jnr-research",
+  "slug_rule_note": "slug = venue name lowercased, non-alphanumerics to hyphens (Munich precedent, t_f54d3d31). The Munich batch used a country-suffixed city slug ('munich-de'); the Chicago tree uses the plain slug 'chicago' (per research/chicago/2027/candidates.json).",
+  "schema_note": "Follows the Munich precedent structure (research/munich/2027/venues/impact-hub-munich.json) with Chicago/T04 additions: (1) every photo file carries a 'view_kind' derived from filename/alt context — image content NOT visually verified (no vision tooling in this lane; allowlist decisions belong to T09/#217); (2) closed-venue rows are retained with venue_status 'closed'; (3) fused AV+Wi-Fi verification questions are split into separate screen and wifi kinds per ruling #200. All prices are USD — no FX conversion applies; rate evidence dated 2026-12-06.",
+  "event_context": "Decentralized AI Day profile (from T03 candidates.json): 50 attendees; preferred 09:00-21:00, acceptable 09:00-17:00; soft budget USD 5,000; planning year 2027; never recommend a date. No scoring in this lane.",
+  "slug": "the-wheeler-mansion",
+  "name": "The Wheeler Mansion",
+  "city_slug": "chicago",
+  "category": "historic-venue",
+  "venue_status": "open",
+  "venue_status_note": "Operating venue: live Tagvenue venue page, whole-venue room listing and the mansion's own host-event page captured 2026-12-06 with address JSON-LD, a whole-venue capacity, from-fees and per-room price tiles. No closure signal on any captured page.",
+  "address": "2020 South Calumet Avenue, Chicago, IL 60616",
+  "address_note": "Tagvenue JSON-LD: streetAddress '2020 South Calumet Avenue', addressLocality 'Chicago', postalCode '60616'. District: 'Near South Side' per Tagvenue (T03 also notes the South Loop area); Nominatim: 'Wheeler Mansion, 2020, South Calumet Avenue, Motor Row, Near South Side'.",
+  "address_verified_from": [
+    "captures/discovery/wheeler-mansion-tagvenue.html ('streetAddress\":\"2020 South Calumet Avenue\",\"addressLocality\":\"Chicago\",\"postalCode\":\"60616')"
+  ],
+  "capacity_comfortable": 300,
+  "capacity_basis": "whole venue — 'capacity up to 300 guests' (Tagvenue whole-venue listing); per-room capacities are not published numerically on the captured pages (question raised)",
+  "capacity_note": "Whole-venue listing: 'Prices from $40000, capacity up to 300 guests.' (Tagvenue whole-venue page). Per-room numeric capacities are not published on the captured pages — only price tiles ('from $100 hire fee / per hour', 'from $3000 minimum spend / per session'). For a 50-attendee event: the whole-venue figure (300) is the only published capacity; whether individual rooms can be booked (and their capacities) is a quote question.",
+  "capacity_public_stated": [
+    {"space": "Whole venue", "capacity": "up to 300 guests", "capture": "captures/discovery/wheeler-mansion-whole-venue.html", "locator": "'Prices from $40000, capacity up to 300 guests.'"},
+    {"space": "Individual rooms", "capacity": "not published numerically — unknown", "capture": "captures/discovery/wheeler-mansion-tagvenue.html", "locator": "room price tiles only ('from $100 hire fee / per hour', 'from $3000 minimum spend / per session')"}
+  ],
+  "screen_status": "unknown",
+  "wifi_status": "unknown",
+  "catering_policy": "unknown",
+  "recording_suitability": "unknown",
+  "technical_facts": {
+    "screen": {
+      "status": "unknown",
+      "evidence": "No captured page states screens/projectors. Verification question raised — split from the Wi-Fi question per ruling #200.",
+      "captures": ["captures/discovery/wheeler-mansion-tagvenue.html"]
+    },
+    "wifi": {
+      "status": "unknown",
+      "evidence": "No captured page states event Wi-Fi. Verification question raised — split from the screen question per ruling #200.",
+      "captures": ["captures/discovery/wheeler-mansion-tagvenue.html"]
+    },
+    "recording": {
+      "status": "unknown",
+      "evidence": "No captured page states recording or streaming permission.",
+      "captures": ["captures/discovery/wheeler-mansion-tagvenue.html"]
+    },
+    "catering": {
+      "status": "unknown",
+      "evidence": "No captured page states a catering policy. A 'from $3000 minimum spend / per session' tile exists (catering minimums often attach to such tiles, but the capture does not say what it covers) — verification question raised.",
+      "captures": ["captures/discovery/wheeler-mansion-tagvenue.html"]
+    }
+  },
+  "estimated_cost_usd": 40000,
+  "cost_basis": "OVER BUDGET FLAG: whole-venue hire is listed 'from $40000 hire fee / per session' (Tagvenue whole-venue page, accessed 2026-12-06) — eight times the USD 5,000 soft budget. Room-level tiles on the venue page show 'from $100 hire fee / per hour' and 'from $3000 minimum spend / per session' (T03 summarises 'per-room price tiles from $100 to $3,000'), which could sit inside budget — but which rooms those tiles cover is not extractable. Whole-venue hire is not viable for this budget; room-level pricing needs a quote. No date recommended.",
+  "cost_local_amount": 40000,
+  "cost_local_currency": "USD",
+  "hourly_rate_usd": 100,
+  "estimated_hours": null,
+  "rate_estimate_note": "Published tiles: whole venue 'from $40000 hire fee / per session'; room-level 'from $100 hire fee / per hour' and 'from $3000 minimum spend / per session' (venue page). hourly_rate_usd records the $100/hr room tile; the room it covers is not identified on the capture.",
+  "hourly_rate_local": 100,
+  "rate_currency": "USD",
+  "cost_rate_unit": "hire_fee_from_per_session",
+  "cost_evidence": {
+    "value": "Whole venue: 'Price from: $40000 hire fee/per session' + 'Prices from $40000, capacity up to 300 guests.' + priceRange 'from $40000 hire fee / per session'. Room tiles: 'from $100 hire fee / per hour', 'from $3000 minimum spend / per session'.",
+    "capture": "captures/discovery/wheeler-mansion-whole-venue.html",
+    "quotes": ["from $40000 hire fee / per session", "capacity up to 300 guests", "from $100 hire fee / per hour", "from $3000 minimum spend / per session"]
+  },
+  "booking_url": "https://www.tagvenue.com/us/venues/chicago/50738/the-wheeler-mansion",
+  "booking_path": {
+    "official": {
+      "route": "Mansion's own host-event page: 'Host an Event - Revival Wheeler Mansion' — 'Let us host your next event.' enquiry form (revivalwheelermansion.com/host-event/).",
+      "capture": "captures/discovery/wheeler-mansion-host-event.html",
+      "quotes": ["Let us host your next event."],
+      "own_site_capture": "captures/discovery/wheeler-mansion-host-event.html"
+    },
+    "agency": {"route": "Tagvenue listing/enquiry routes (venue page + whole-venue room listing); the mansion rents direct via its own host-event page.", "captures": ["captures/discovery/wheeler-mansion-tagvenue.html", "captures/discovery/wheeler-mansion-whole-venue.html", "captures/discovery/wheeler-mansion-host-event.html"]}
+  },
+  "opening_hours": "unknown — no public/access hours for event hires published on captured pages",
+  "closing_time": null,
+  "max_booking_hours": null,
+  "event_window_status": "unknown",
+  "event_window_evidence": null,
+  "event_window": {
+    "supports_09_17_day": "unknown — no event access hours published on captured pages.",
+    "note": "Question for the venue: what are the event access hours on a booked day (preferred 09:00-21:00; acceptable 09:00-17:00)?",
+    "capture": "captures/discovery/wheeler-mansion-tagvenue.html"
+  },
+  "latitude": 41.8549031,
+  "longitude": -87.6194163,
+  "geo": {
+    "method": "Nominatim geocode of the verified address (2020 South Calumet Avenue, Chicago, IL 60616). Address verified from the Tagvenue JSON-LD BEFORE geocoding. Top hit is the guest_house node 'Wheeler Mansion, 2020, South Calumet Avenue, Motor Row, Near South Side' — building-level pin. CROSS-CHECK: the Tagvenue JSON-LD embeds GeoCoordinates (latitude 41.854897359516, longitude -87.61933861889) — the Nominatim pin agrees within roughly 7 m.",
+    "address_verified_from": "captures/discovery/wheeler-mansion-tagvenue.html ('streetAddress\":\"2020 South Calumet Avenue')",
+    "nominatim_result": "Successful address query: guest_house node 'Wheeler Mansion, 2020, South Calumet Avenue, Motor Row, Near South Side, Chicago' at 41.8549031, -87.6194163; Tagvenue JSON-LD GeoCoordinates: 41.854897359516, -87.61933861889 (agreement ~7 m).",
+    "capture": "captures/geo/the-wheeler-mansion-nominatim.json",
+    "source_capture": "captures/discovery/wheeler-mansion-tagvenue.html",
+    "failed_lookups": []
+  },
+  "photos": {
+    "operator_gallery": {
+      "source": "Tagvenue listing photos — 12 candidates; deduped by base filename and with the 'widen-1680-noupsize' renditions of 84382-new-space-room excluded (size duplicates of the fit-900-600 rendition), leaving 4 unique room photographs.",
+      "count": 4,
+      "files": [
+      {
+            "file": "fit-900-600;61620-event-space-room.jpg",
+            "url": "https://www.tagvenue.com/resize/c4/7c/fit-900-600;61620-event-space-room.jpg",
+            "http_status": 200,
+            "verified_on": "2026-12-06",
+            "capture": "captures/discovery/wheeler-mansion-tagvenue.html",
+            "view_kind": "room (filename/alt-derived; not visually verified)",
+            "alt": ""
+      },
+      {
+            "file": "fit-900-600;55067-event-space-room.jpg",
+            "url": "https://www.tagvenue.com/resize/0e/7d/fit-900-600;55067-event-space-room.jpg",
+            "http_status": 200,
+            "verified_on": "2026-12-06",
+            "capture": "captures/discovery/wheeler-mansion-tagvenue.html",
+            "view_kind": "room (filename/alt-derived; not visually verified)",
+            "alt": ""
+      },
+      {
+            "file": "fit-900-600;84134-versatile-event-space-room.jpg",
+            "url": "https://www.tagvenue.com/resize/88/e2/fit-900-600;84134-versatile-event-space-room.jpg",
+            "http_status": 200,
+            "verified_on": "2026-12-06",
+            "capture": "captures/discovery/wheeler-mansion-tagvenue.html",
+            "view_kind": "room (filename/alt-derived; not visually verified)",
+            "alt": ""
+      },
+      {
+            "file": "fit-900-600;84382-new-space-room.jpg",
+            "url": "https://www.tagvenue.com/resize/59/6d/fit-900-600;84382-new-space-room.jpg",
+            "http_status": 200,
+            "verified_on": "2026-12-06",
+            "capture": "captures/discovery/wheeler-mansion-tagvenue.html",
+            "view_kind": "room (filename/alt-derived; not visually verified)",
+            "alt": ""
+      }
+],
+      "rights": "Tagvenue listing photography; no image-licence statement recorded — research reference only.",
+      "captures": ["captures/discovery/wheeler-mansion-tagvenue.html", "captures/discovery/wheeler-mansion-whole-venue.html"],
+      "note": "All candidates returned HTTP 200 on HEAD check (photos-checked/all.tsv, 2026-12-06). Excluded assets: 'widen-1680-noupsize;84382-new-space-room.jpg' renditions (duplicates of the fit-900-600 rendition). Image content not visually verified (no vision tooling in this lane). Allowlist decisions belong to T09 (#217) — candidates recorded only."
+    },
+    "wikimedia": "Not used — listing photos recorded as candidates; Wikimedia only where it depicts the room (none selected).",
+    "withheld": ["widen-1680-noupsize;84382-new-space-room.jpg (rendition duplicate)"]
+  },
+  "food_drink_checks": {
+    "venue_catering": {
+      "status": "unknown",
+      "detail": "No captured page states a catering policy. The 'from $3000 minimum spend / per session' tile may relate to catering but the capture does not say. Verification question raised.",
+      "question": "Is there a catering policy (in-house, approved list, minimum spend), and what does the $3,000 minimum-spend tile cover?",
+      "captures": []
+    },
+    "delivery_allowed": {
+      "status": "unknown",
+      "detail": "Not stated on any captured page.",
+      "question": "Are catering deliveries or self-arranged outside caterers allowed for a booked event?",
+      "captures": []
+    },
+    "alcohol_allowed": {
+      "status": "unknown_event_licence_question",
+      "detail": "No captured page states whether alcohol may be served at private events. Alcohol is an event-licence question — never assumed yes. Route: Tagvenue enquiry / revivalwheelermansion.com host-event form.",
+      "capture": "captures/discovery/wheeler-mansion-tagvenue.html",
+      "question": "May alcohol be served at a privately-organised community event (which drinks, who may serve, what licence applies)?"
+    }
+  },
+  "transit": {
+    "status": "unknown",
+    "detail": "No CTA/Metra station or walking time is published on captured pages. The address is 2020 South Calumet Avenue, Chicago, IL 60616 (Nominatim: Motor Row, Near South Side).",
+    "question": "Which CTA station(s) serve 2020 South Calumet Avenue, and what are the walking times from each?",
+    "captures": []
+  },
+  "source_url": "https://www.tagvenue.com/us/venues/chicago/50738/the-wheeler-mansion",
+  "source_title": "The Wheeler Mansion Venue Rental in Chicago, IL | Photos & Prices",
+  "source_title_note": "Recorded from the live capture (2026-12-06); the raw HTML encodes '&' as '&amp;'. Other captured titles: 'Whole Venue - The Wheeler Mansion - Event Venue Rental - Tagvenue.com' and 'Host an Event - Revival Wheeler Mansion'.",
+  "accessed_on": "2026-12-06",
+  "candidate_source": {
+    "name": "The Wheeler Mansion",
+    "source_url": "https://www.tagvenue.com/us/venues/chicago/50738/the-wheeler-mansion",
+    "additional_sources": ["https://www.tagvenue.com/us/rooms/chicago/84382/the-wheeler-mansion/whole-venue", "https://revivalwheelermansion.com/host-event/"],
+    "accessed_on": "2026-12-06",
+    "capture": "captures/discovery/wheeler-mansion-tagvenue.html",
+    "capacity_published": "Whole venue: 'capacity up to 300' guests; 'from $40000 hire fee / per session' (Tagvenue room listing); per-room price tiles from $100 to $3,000 (venue page)",
+    "fit_reason": "Historic mansion venue with indoor and outdoor spaces — 'elegant and timeless decor, classic architectural details, vintage furnishings' (Tagvenue listing); whole-venue hire listed from $40,000 for up to 300 guests; the mansion's own host-event page offers a private-event enquiry form."
+  },
+  "sources": [
+    {"url": "https://www.tagvenue.com/us/venues/chicago/50738/the-wheeler-mansion", "title": "The Wheeler Mansion Venue Rental in Chicago, IL | Photos & Prices", "http_code": 200, "accessed_on": "2026-12-06", "capture": "captures/discovery/wheeler-mansion-tagvenue.html", "role": "candidate source (discovery capture): address JSON-LD ('2020 South Calumet Avenue', '60616') + GeoCoordinates (41.854897359516, -87.61933861889), 'This historic mansion is known for its elegant and timeless decor, featuring classic architectural details, vintage furnishings, and beautiful artwork.', room price tiles ('from $100 hire fee / per hour', 'from $3000 minimum spend / per session'), 'Near South Side' district"},
+    {"url": "https://www.tagvenue.com/us/rooms/chicago/84382/the-wheeler-mansion/whole-venue", "title": "Whole Venue - The Wheeler Mansion - Event Venue Rental - Tagvenue.com", "http_code": 200, "accessed_on": "2026-12-06", "capture": "captures/discovery/wheeler-mansion-whole-venue.html", "role": "additional source: 'Price from: $40000 hire fee/per session', 'Prices from $40000, capacity up to 300 guests.', priceRange 'from $40000 hire fee / per session'"},
+    {"url": "https://revivalwheelermansion.com/host-event/", "title": "Host an Event - Revival Wheeler Mansion", "http_code": 200, "accessed_on": "2026-12-06", "capture": "captures/discovery/wheeler-mansion-host-event.html", "role": "additional source: mansion's own host-event enquiry route ('Let us host your next event.')"},
+    {"url": "https://nominatim.openstreetmap.org/search?format=jsonv2&limit=3&addressdetails=1&q=2020+S+Calumet+Ave%2C+Chicago%2C+IL+60616", "title": "Nominatim geocode response (JSON)", "http_code": 200, "accessed_on": "2026-12-06", "capture": "captures/geo/the-wheeler-mansion-nominatim.json", "role": "coordinate derivation: Wheeler Mansion guest_house node (cross-checked against Tagvenue GeoCoordinates)"}
+  ],
+  "needs_human_verify": true,
+  "verification_questions": [
+    "Budget: whole-venue hire 'from $40000 hire fee / per session' is far above the USD 5,000 soft budget — confirm whether individual rooms can be booked instead (room tiles show 'from $100 hire fee / per hour' and 'from $3000 minimum spend / per session') and what each covers.",
+    "Capacity: per-room capacities are not published numerically — request room-level capacity data for a 50-attendee event.",
+    "Alcohol: may alcohol be served at a privately-organised community event (event-licence question — never assumed)?",
+    "Catering: is there a catering policy, and what does the '$3000 minimum spend' tile relate to? Are deliveries allowed?",
+    "Screen/Wi-Fi/recording: what AV (screen/projector), Wi-Fi and recording provisions exist? (Fused question split per ruling #200.)",
+    "Access: what are the event access hours (preferred 09:00-21:00; acceptable 09:00-17:00)? The listing mentions indoor and outdoor spaces — confirm outdoor options for 2027.",
+    "Transit: which CTA station(s) serve 2020 South Calumet Avenue?"
+  ],
+  "verification_question_kinds": ["budget_flag", "capacity_confirm", "alcohol_licence", "catering_policy", "screen", "wifi", "recording", "availability", "location"],
+  "access_issues": [
+    "BUDGET FLAG: whole-venue hire from $40,000 per session exceeds the USD 5,000 soft budget by a wide margin; only room-level tiles ($100/hr, $3,000 minimum spend) could fit — their coverage is not extractable from the capture."
+  ],
+  "notes": [
+    "The $100/hr and $3,000 minimum-spend tiles are room-level price labels on the venue page; which specific rooms they cover is not stated in the capture — recorded as printed, not inferred.",
+    "The Nominatim pin (guest_house node 'Wheeler Mansion') agrees with the Tagvenue JSON-LD GeoCoordinates within ~7 m — both recorded.",
+    "The venue's own brand appears as 'Revival Wheeler Mansion' on its host-event page; the Tagvenue name is 'The Wheeler Mansion' — both recorded.",
+    "Quotes are recorded as exact substrings of the cited captures.",
+    "No git commands run; memory_bank.md untouched (manager-owned); no cards created; other cities' trees untouched."
+  ]
+}

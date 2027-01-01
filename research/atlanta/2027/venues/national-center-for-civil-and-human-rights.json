@@ -1,0 +1,332 @@
+{
+  "record": "run-a-venue-deep-dive/1",
+  "city": "atlanta",
+  "task": "t_12516f07",
+  "generated_at": "2026-12-09",
+  "generated_by": "jnr-research",
+  "slug_rule_note": "slug = venue name lowercased, non-alphanumerics to hyphens (Munich precedent, t_f54d3d31; Chicago T04 convention). The Atlanta tree uses the plain city slug 'atlanta' (per research/atlanta/2027/candidates.json). Parenthetical qualifiers and em-dashes inside candidate names are hyphenated into the slug per the same rule.",
+  "schema_note": "Follows the Munich precedent structure with the Chicago T04 / Dubai T14 / Auckland T24 / Mexico T33 additions: (1) every photo file carries a 'view_kind' derived from filename/alt context — image content NOT visually verified (no vision tooling in this lane; allowlist decisions belong to the photo card, per the T14 ruling); (2) closed-venue rows are RETAINED and labelled with venue_status 'closed' per the card's closed-venue rule — never dropped; (3) fused AV+Wi-Fi verification questions are split into separate screen and wifi kinds per ruling #200. All prices are USD — no FX conversion applies (cities.json: Atlanta currency USD); rate evidence dated 2026-12-09. Discovery captures cited from research/atlanta/2027/captures/discovery/ (AL2 read-only input); deep-dive captures from research/atlanta/2027/captures/venues/ and captures/geo/.",
+  "event_context": "Decentralized AI Day profile (from AL2 candidates.json event_context): 50 attendees; preferred 09:00-21:00, acceptable 09:00-17:00 if the venue is strong; soft budget USD 5,000; planning year 2027; never recommend a date. No scoring in this lane.",
+  "slug": "national-center-for-civil-and-human-rights",
+  "name": "National Center for Civil and Human Rights",
+  "city_slug": "atlanta",
+  "category": "museum-event-venue",
+  "venue_status": "open",
+  "venue_status_note": "Operating downtown museum venue: civilandhumanrights.org host-private-event capture 2026-12-08; the EVENTS-POLICY_v2.pdf was fetched at deep-dive (2026-12-09, HTTP 200) and the discoveratlanta.com 403 Cloudflare wall was RESOLVED via a Wayback snapshot (2024-04-21, HTTP 200).",
+  "address": "100 Ivan Allen Jr Blvd NW, Atlanta, GA 30313",
+  "address_note": "cchr capture: 'location 100 Ivan Allen Jr Blvd NW Atlanta, GA 30313 Phone: (678) 999-8990'; vendry capture: 'National Center For Civil and Human Rights 100 Ivan Allen Junior Boulevard Northwest Atlanta, GA 30313'. NO CONFLICT (AL2 round-2 review F1 retraction): the gwcc-cvent capture's local-attractions listing pairs '168 Luckie Street NW' / 'Atlanta, GA, US 30303' with Skyview Atlanta — a neighbouring attraction (JSON-LD distance 4 blocks) — while the same listing's Center card gives '100 Ivan Allen Jr Blvd NW' / 'Atlanta, GA, US 30313', corroborating the two venue captures. The corrected attribution is carried per the AL2 round-1 fix.",
+  "address_verified_from": [
+    "captures/discovery/cchr-host-private-event.html ('location 100 Ivan Allen Jr Blvd NW Atlanta, GA 30313 Phone: (678) 999-8990')",
+    "captures/discovery/cchr-vendry-glenn-room.html ('100 Ivan Allen Junior Boulevard Northwest Atlanta, GA 30313')",
+    "captures/discovery/gwcc-cvent.html (Center card '100 Ivan Allen Jr Blvd NW / Atlanta, GA, US 30313'; the 168 Luckie/30303 pairing is Skyview Atlanta, a neighbouring attraction — NOT the Center)"
+  ],
+  "capacity_comfortable": 80,
+  "capacity_basis": "Atlanta Boardroom 'Capacity: 22 to 80 guests Starting price: $1,100' — the smallest published room covering 50 (band 22-80; rate table 'Atlanta Boardroom $1,100 80').",
+  "capacity_note": "Host capture: '60,000+ square feet of flexible indoor and outdoor space 8 unique spaces from 22-person rooms to 2,500-guest buyouts'; per-space bands: Atlanta Boardroom 22-80 $1,100; The Glenn 170-300 $2,600; Shirley Clarke Franklin Pavilion 140-300 $3,800; Georgia-Pacific Fountain Plaza 150-400 $2,800; Skyline Terrace 150-300 $4,900; Main Lobby & Mezzanine 150-800 $6,800; Full Facility Buyout 170-800 $8,200; 'Capacity: up to 2,500 guests Starting price: $25,500'. Rate table: 'The Glenn $2,600 300 The Shirley Clarke Franklin Pavilion $3,800 300 Atlanta Boardroom $1,100 80 Georgia-Pacific Fountain Plaza $2,800 400 Skyline Terrace $4,900 300 Main Lobby & Mezzanine $6,800 800 Lower Level Buyout $8,200 800 Full Facility Buyout, Evening $25,500 2,500 Full Facility Buyout, Daytime/Museum Closure $75,000 2,500 Full Facility Buyout, Daytime Into Evening $95,000 2,500'. cvent venue-wide: 'Standing capacity 1,500 Seating capacity 260' + 'Meeting rooms 11' + 'Total meeting space 60,000 sq.'; cvent room chart 'Main Lobby + Mezzanine 1 sq. ft. - 250 130 250 150 Mezzanine 1 sq. ft. - 4...' (chart cells per the cvent header). Vendry (The Glenn room): 'Capacity Seated: 250 Standing: 300'. Discoveratlanta Wayback: 'Total Meeting Rooms 4 Reception Style Capacity 500 Banquet Style Capacity 160' + 'for up to 1,100 guests'. CONFLICTS recorded, not resolved: 8 unique spaces (host capture) vs 11 meeting rooms (cvent) vs 4 total meeting rooms (discoveratlanta); 2,500-guest buyouts (host) vs up-to-1,100-guests (discoveratlanta). NAME-COLLISION note: 'The Glenn' is a CCHR space (named for a Southern Literary Lion, per the host capture's 'Named for Southern Literary Lions' framing on the hotel side) — distinct from The Glenn Hotel (lead[0], 110 Marietta St NW).",
+  "capacity_public_stated": [
+    {
+      "space": "Atlanta Boardroom",
+      "capacity": "22 to 80 guests; starting price $1,100; rate table 'Atlanta Boardroom $1,100 80'",
+      "capture": "captures/discovery/cchr-host-private-event.html",
+      "locator": "'Capacity: 22 to 80 guests Starting price: $1,100' + rate table 'Atlanta Boardroom $1,100 80'"
+    },
+    {
+      "space": "The Glenn (CCHR space)",
+      "capacity": "170 to 300 guests; starting price $2,600; vendry 'Capacity Seated: 250 Standing: 300'",
+      "capture": "captures/discovery/cchr-host-private-event.html",
+      "locator": "'Capacity: 170 to 300 guests Starting price: $2,600' + vendry 'Capacity Seated: 250 Standing: 300'"
+    },
+    {
+      "space": "Venue-wide",
+      "capacity": "8 unique spaces from 22-person rooms to 2,500-guest buyouts (host); cvent 'Standing capacity 1,500 Seating capacity 260 / Meeting rooms 11 / Total meeting space 60,000 sq.'; discoveratlanta Wayback 'Total Meeting Rooms 4 Reception Style Capacity 500 Banquet Style Capacity 160' + 'up to 1,100 guests' — conflicts recorded",
+      "capture": "captures/discovery/cchr-host-private-event.html",
+      "locator": "'8 unique spaces from 22-person rooms to 2,500-guest buyouts'"
+    }
+  ],
+  "screen_status": "confirmed",
+  "wifi_status": "confirmed",
+  "catering_policy": "preferred_caterer_model",
+  "recording_suitability": "confirmed",
+  "technical_facts": {
+    "screen": {
+      "status": "confirmed",
+      "evidence": "Host capture: 'full AV' + 'Several spaces also come with built-in A/V'; events policy: 'the Glenn's sound system and drop-down projector, the Pavilion's LED screen, and the Atlanta Boardroom's built-in A/V system, though hosts must arrange live technical support for that equipment and any other systems they will use separately'; vendry equipment 'A/V Equipment' + 'Projector & Screen' (The Glenn room). (Split from the fused AV/Wi-Fi question per ruling #200.)",
+      "captures": [
+        "captures/discovery/cchr-host-private-event.html",
+        "captures/venues/national-center-for-civil-and-human-rights/cchr-events-policy.pdf",
+        "captures/discovery/cchr-vendry-glenn-room.html"
+      ]
+    },
+    "wifi": {
+      "status": "confirmed",
+      "evidence": "Host capture: 'access to Wi-Fi'; events policy: 'Wi-Fi is available for events, and your event coordinator will send you the details before your event.' cvent FAQ 'Does Venue National Center for Civil and Human Rights have free Wi-Fi? No Information Available' — venue-statement vs FAQ conflict recorded; the own-site policy statement carries.",
+      "captures": [
+        "captures/discovery/cchr-host-private-event.html",
+        "captures/venues/national-center-for-civil-and-human-rights/cchr-events-policy.pdf",
+        "captures/discovery/cchr-cvent.html"
+      ]
+    },
+    "recording": {
+      "status": "confirmed",
+      "evidence": "Events policy: '19. Photography & Filming Photography and filming is allowed everywhere in the Center with the exception of the Martin Luther King Jr. exhibit. Any photo or film shoots need to book the space they're shooting in, the same as any other event. For event photography, the Center doesn't currently have an exclusive photography vendor, so you're free to bring your own photographer. Publishing your event photos is allowed without restrictions but we request that the Center be identified...'",
+      "captures": [
+        "captures/venues/national-center-for-civil-and-human-rights/cchr-events-policy.pdf"
+      ]
+    },
+    "catering": {
+      "status": "preferred_caterer_model",
+      "evidence": "Host capture: 'Do you have a preferred or exclusive caterer(s)? Yes' + 'Our Caterers' route; events policy: 'hosts will need to arrange catering, A/V, decor, and other service needs directly with the Center's approved vendors (see Sections 9 and 15)' + 'Your rental includes access to a catering prep area suited to your space'; vendry 'F&B Options In-house catering'; cvent 'Alcohol and catering Onsite catering'. Confirm the preferred list.",
+      "captures": [
+        "captures/discovery/cchr-host-private-event.html",
+        "captures/venues/national-center-for-civil-and-human-rights/cchr-events-policy.pdf",
+        "captures/discovery/cchr-vendry-glenn-room.html",
+        "captures/discovery/cchr-cvent.html"
+      ]
+    }
+  },
+  "estimated_cost_usd": 1100,
+  "cost_basis": "Atlanta Boardroom starting price $1,100 (host capture rate table 'Atlanta Boardroom $1,100 80'; 'Capacity: 22 to 80 guests Starting price: $1,100') — a 50-person boardroom booking at the published $1,100 starting rate sits inside the USD 5,000 soft budget. Events policy: 4-hour rental minimum ('the minimum applies to how the rental is priced, not how long your event runs'); 'events that begin in daytime and extend into evening will incur evening rates for that portion of the rental timeframe'. 50% deposit on contract signature; balance due no later than 14 days before the event. No date recommended.",
+  "cost_local_amount": 1100,
+  "cost_local_currency": "USD",
+  "hourly_rate_usd": null,
+  "estimated_hours": null,
+  "rate_estimate_note": "Per-event starting prices (rate table): 'Atlanta Boardroom $1,100 80' (22-80 guests); 'The Glenn $2,600 300'; 'Full Facility Buyout, Evening $25,500 2,500'. 4-hour rental minimum per the events policy.",
+  "hourly_rate_local": null,
+  "rate_currency": "USD",
+  "cost_rate_unit": "event",
+  "cost_evidence": {
+    "value": "Atlanta Boardroom 'Capacity: 22 to 80 guests Starting price: $1,100'; rate table 'Atlanta Boardroom $1,100 80'.",
+    "capture": "captures/discovery/cchr-host-private-event.html",
+    "quotes": [
+      "Capacity: 22 to 80 guests Starting price: $1,100",
+      "Atlanta Boardroom $1,100 80"
+    ]
+  },
+  "booking_url": "https://www.civilandhumanrights.org/host-private-event/",
+  "booking_path": {
+    "official": {
+      "route": "'inquire now' route + 'you'll get a dedicated event coordinator to help you plan, from your first inquiry through the day of your event' + 'Phone: (678) 999-8990'.",
+      "capture": "captures/discovery/cchr-host-private-event.html",
+      "quotes": [
+        "inquire now",
+        "you'll get a dedicated event coordinator to help you plan, from your first inquiry through the day of your event"
+      ],
+      "phone": "(678) 999-8990",
+      "email": null
+    },
+    "agency": {
+      "route": "Cvent venue page ('Request quote' route).",
+      "captures": [
+        "captures/discovery/cchr-cvent.html"
+      ]
+    }
+  },
+  "opening_hours": "Event access: '8am-12am access hours Monday–Sunday, depending on event space' (host capture). Events policy: amplified sound for outdoor events ends 11:00 PM; event end 'on weekdays' [cut off in capture] and 12:00 AM is the latest end time on Friday and Saturday nights per Atlanta's Noise Ordinance; 'Outdoor events can continue past these hours without amplified sound'. Museum hours: 'Today's Hours 10am – 5pm' / '5 PM Last entry: 4 PM Closed Thanksgiving Day and Christmas Day' (host capture) — attraction hours, not event access.",
+  "closing_time": null,
+  "max_booking_hours": null,
+  "event_window_status": "confirmed",
+  "event_window_evidence": "'8am-12am access hours Monday–Sunday, depending on event space' (captures/discovery/cchr-host-private-event.html)",
+  "event_window": {
+    "supports_09_17_day": "yes — the published access window 8am-12am contains 09:00-17:00.",
+    "supports_preferred_09_21": "yes — the published access window 8am-12am contains 09:00-21:00.",
+    "note": "4-hour rental minimum per the events policy; daytime/evening rates for events extending into evening; galleries stay open to the public during Center hours ('that access won't be exclusive to your guests while the museum is open to the public unless you reserve a Full Facility Buyout').",
+    "capture": "captures/discovery/cchr-host-private-event.html"
+  },
+  "latitude": 33.7640485,
+  "longitude": -84.3930405,
+  "geo": {
+    "method": "Nominatim geocode of the verified address (100 Ivan Allen Jr Blvd NW, Atlanta, GA 30313) — the exact-address query returned no result (recorded in failed_lookups); the venue-name query 'National Center for Civil and Human Rights, Atlanta, GA' resolved at retry to the venue-level OSM feature at 33.7640485, -84.3930405. Venue-level pin.",
+    "address_verified_from": "captures/discovery/cchr-host-private-event.html + cchr-vendry-glenn-room.html ('100 Ivan Allen Jr Blvd NW, Atlanta, GA 30313'); gwcc-cvent.html Center card corroborates (Skyview Atlanta carries 168 Luckie St NW / 30303)",
+    "nominatim_result": "Successful query (retry variant 'National Center for Civil and Human Rights, Atlanta, GA'): top hit 'National Center for Civil and Human Rights, 100, Ivan Allen Jr...' at 33.7640485, -84.3930405 (venue-level pin).",
+    "capture": "captures/geo/national-center-for-civil-and-human-rights-nominatim.json",
+    "source_capture": "captures/discovery/cchr-host-private-event.html",
+    "failed_lookups": [
+      "100 Ivan Allen Jr Blvd NW, Atlanta, GA 30313 -> no result",
+      "100 Ivan Allen Jr Boulevard Northwest, Atlanta, GA 30313 -> no result",
+      "Ivan Allen Jr Drive, Atlanta, GA -> no result"
+    ]
+  },
+  "photos": {
+    "operator_gallery": {
+      "source": "National Center for Civil and Human Rights own-site/listing photo candidates (primary discovery capture img tags; HEAD-checked 2026-12-09).",
+      "count": 4,
+      "files": [
+        {
+          "file": "glenn-main-page-1-1.png",
+          "url": "https://www.civilandhumanrights.org/wp-content/uploads/2026/09/glenn-main-page-1-1.png",
+          "http_status": 200,
+          "verified_on": "2026-12-09",
+          "capture": "captures/discovery/cchr-host-private-event.html",
+          "view_kind": "meeting/reception (alt-derived; not visually verified)",
+          "alt": "The Glenn event ballroom at NCCHR in Atlanta"
+        },
+        {
+          "file": "shirley-franklin-room-1.png",
+          "url": "https://www.civilandhumanrights.org/wp-content/uploads/2026/09/shirley-franklin-room-1.png",
+          "http_status": 200,
+          "verified_on": "2026-12-09",
+          "capture": "captures/discovery/cchr-host-private-event.html",
+          "view_kind": "meeting/reception (alt-derived; not visually verified)",
+          "alt": "Shirley Franklin Clarke event space at NCCHR"
+        },
+        {
+          "file": "event-space-boardroom-min.png",
+          "url": "https://www.civilandhumanrights.org/wp-content/uploads/2025/11/event-space-boardroom-min.png",
+          "http_status": 200,
+          "verified_on": "2026-12-09",
+          "capture": "captures/discovery/cchr-host-private-event.html",
+          "view_kind": "meeting/reception (alt-derived; not visually verified)",
+          "alt": "Atlanta Boardroom event space at The National Center for Civil and Human Rights"
+        },
+        {
+          "file": "",
+          "url": "https://px.ads.linkedin.com/collect/?pid=10295132&fmt=gif",
+          "http_status": 302,
+          "verified_on": "2026-12-09",
+          "capture": "captures/discovery/cchr-host-private-event.html",
+          "view_kind": "venue photo (filename-derived; not visually verified)",
+          "alt": ""
+        }
+      ],
+      "rights": "Operator/listing photography; no image-licence statement in the capture — research reference only.",
+      "captures": [
+        "captures/discovery/cchr-host-private-event.html"
+      ],
+      "note": "Candidates + view kinds only (filename/alt-derived, NOT visually verified; no vision tooling in this lane). Allowlist + visual verification belong to the photo card, per the T14 ruling."
+    },
+    "wikimedia": "Not used — operator/listing candidates recorded; Wikimedia only where it depicts the room (none selected).",
+    "withheld": []
+  },
+  "food_drink_checks": {
+    "venue_catering": {
+      "status": "preferred_caterer_model",
+      "detail": "Host capture: 'Do you have a preferred or exclusive caterer(s)? Yes' + 'Our Caterers' route; events policy: arrange catering with the Center's approved vendors (Sections 9 and 15) + catering prep area included; vendry 'F&B Options In-house catering'; cvent 'Onsite catering'. Confirm the preferred list.",
+      "capture": "captures/discovery/cchr-host-private-event.html",
+      "quotes": [
+        "Do you have a preferred or exclusive caterer(s)? Yes"
+      ]
+    },
+    "delivery_allowed": {
+      "status": "restricted_beverages_unknown_food",
+      "detail": "Host capture: 'Outside liquor and beverages are not allowed.' — outside beverages restricted; food delivery not stated.",
+      "question": "May outside food/catering be brought in beyond the preferred list?",
+      "captures": [
+        "captures/discovery/cchr-host-private-event.html"
+      ]
+    },
+    "alcohol_allowed": {
+      "status": "allowed_via_approved_vendor",
+      "detail": "Host capture: 'The Center holds a liquor license and alcoholic beverages are permitted on site' + 'liquor can only be provided and served by the Center's approved vendor, Complete Beverage Systems' + 'Outside liquor and beverages are not allowed'; events policy Section 11 repeats the approved-vendor rule. Route: Center events office + City of Atlanta event permits for 100 Ivan Allen Jr Blvd NW, Atlanta, GA 30313; the tax office at the address is not stated in any capture — verify, never a desk assignment.",
+      "capture": "captures/discovery/cchr-host-private-event.html",
+      "quotes": [
+        "The Center holds a liquor license and alcoholic beverages are permitted on site",
+        "liquor can only be provided and served by the Center's approved vendor, Complete Beverage Systems"
+      ],
+      "question": "Approved-vendor service terms for a community event?"
+    }
+  },
+  "transit": {
+    "status": "unknown",
+    "detail": "No station named in any capture. Host capture: 'Your rental includes a private shuttle entrance and the Georgia-Pacific Fountain Plaza' + 'Guests can park nearby at the World of Coca-Cola parking garage for a fee, subject to availability'; events policy: '12. Parking & Transportation Guest parking is available nearby at the World of Coca-Cola Parking Deck, 126 Ivan Allen Jr. Blvd. NW, Atlanta, G...'; 'Prepaid parking vouchers for your guests' (host capture). Discoveratlanta Wayback: 'transportation and parking Paid Self Parking' (amenity list).",
+    "question": "Confirm the nearest MARTA station for 100 Ivan Allen Jr Blvd NW.",
+    "captures": [
+      "captures/discovery/cchr-host-private-event.html",
+      "captures/venues/national-center-for-civil-and-human-rights/cchr-events-policy.pdf"
+    ]
+  },
+  "source_url": "https://www.civilandhumanrights.org/host-private-event/",
+  "source_title": "Host Private Event - National Center for Civil and Human Rights",
+  "source_title_note": "Recorded from the live capture (2026-12-08).",
+  "accessed_on": "2026-12-09",
+  "candidate_source": {
+    "name": "National Center for Civil and Human Rights",
+    "source_url": "https://www.civilandhumanrights.org/host-private-event/",
+    "additional_sources": [
+      "https://www.cvent.com/venues/atlanta/gallery-museum/center-for-civil-and-human-rights/venue-e18f0c12-2ff3-46fe-877d-e545dceb826a",
+      "https://thevendry.com/venue/121981/national-center-for-civil-and-human-rights-atlanta-ga/space/39524",
+      "https://discoveratlanta.com/meetings/partner/national-center-for-civil-and-human-rights/ (403 Cloudflare live; Wayback 2024-04-21 resolved at deep-dive)",
+      "https://www.cvent.com/venues/atlanta/convention-center/georgia-world-congress-center/venue-5bf71d20-a07d-4381-985e-d35dc5879a95 (Center card corroborates the address; Skyview Atlanta carries 168 Luckie/30303)",
+      "https://www.civilandhumanrights.org/wp-content/uploads/2026/09/EVENTS-POLICY_v2.pdf (fetched at deep-dive, HTTP 200)"
+    ],
+    "accessed_on": "2026-12-08",
+    "capture": "captures/discovery/cchr-host-private-event.html",
+    "capacity_public": "host capture per-space bands (Atlanta Boardroom 22-80 $1,100; The Glenn 170-300 $2,600; ... Full Facility Buyout up to 2,500 $25,500); cvent venue-wide 'Standing capacity 1,500 Seating capacity 260 / Meeting rooms 11'; vendry Glenn room 'Seated: 250 Standing: 300'; discoveratlanta Wayback 'Total Meeting Rooms 4 Reception 500 Banquet 160' + 'up to 1,100 guests' — conflicts recorded.",
+    "fit_reason": "Downtown museum venue with eight published spaces whose capacity bands bracket the 50-person target — Atlanta Boardroom '22 to 80 guests' from '$1,100' — plus a published access window '8am-12am' containing the preferred 09:00-21:00 interval. Address: 100 Ivan Allen Jr Blvd NW/30313 per the corrected AL2 attribution (168 Luckie/30303 is Skyview Atlanta, not the Center)."
+  },
+  "sources": [
+    {
+      "url": "https://www.civilandhumanrights.org/host-private-event/",
+      "title": "Host Private Event - National Center for Civil and Human Rights",
+      "http_code": 200,
+      "accessed_on": "2026-12-08",
+      "capture": "captures/discovery/cchr-host-private-event.html",
+      "role": "candidate source: 8 spaces + per-space capacity/price bands + rate table, '8am-12am access hours', liquor license + Complete Beverage Systems + outside-liquor rule, Wi-Fi + dedicated coordinator, address/phone, shuttle entrance + WoC parking, museum hours"
+    },
+    {
+      "url": "https://www.civilandhumanrights.org/wp-content/uploads/2026/09/EVENTS-POLICY_v2.pdf",
+      "title": "CCHR Events Policy v2 (PDF)",
+      "http_code": 200,
+      "accessed_on": "2026-12-09",
+      "capture": "captures/venues/national-center-for-civil-and-human-rights/cchr-events-policy.pdf",
+      "role": "deep-dive capture: 4-hour rental minimum + daytime/evening rates; approved-vendor catering/A/V/decor model; Section 11 alcohol (Complete Beverage Systems, outside not allowed); Section 12 parking (WoC Parking Deck 126 Ivan Allen Jr. Blvd. NW); Section 16 noise ordinance end times (11:00 PM amplified outdoor; 12:00 AM Fri/Sat); Section 19 photography/filming allowed (MLK exhibit exception, own photographer free); Wi-Fi for events; built-in A/V per space (Glenn sound system + drop-down projector, Pavilion LED screen, Boardroom built-in A/V); 50% deposit; COI $1,000,000"
+    },
+    {
+      "url": "https://www.cvent.com/venues/atlanta/gallery-museum/center-for-civil-and-human-rights/venue-e18f0c12-2ff3-46fe-877d-e545dceb826a",
+      "title": "National Center for Civil and Human Rights | Cvent",
+      "http_code": 200,
+      "accessed_on": "2026-12-08",
+      "capture": "captures/discovery/cchr-cvent.html",
+      "role": "additional source: 'Standing capacity 1,500 Seating capacity 260', 'Meeting rooms 11', 'Total meeting space 60,000 sq.', 'Alcohol and catering Onsite catering', Wi-Fi FAQ 'No Information Available', room chart cells"
+    },
+    {
+      "url": "https://thevendry.com/venue/121981/national-center-for-civil-and-human-rights-atlanta-ga/space/39524",
+      "title": "The Glenn Private Events Room at NCCHR (Vendry)",
+      "http_code": 200,
+      "accessed_on": "2026-12-08",
+      "capture": "captures/discovery/cchr-vendry-glenn-room.html",
+      "role": "additional source: 'Capacity Seated: 250 Standing: 300', 'F&B Options In-house catering', 'Equipment A/V Equipment Air Conditioning Projector & Screen', address '100 Ivan Allen Junior Boulevard Northwest Atlanta, GA 30313'"
+    },
+    {
+      "url": "http://web.archive.org/web/20240421175451/https://discoveratlanta.com/meetings/partner/national-center-for-civil-and-human-rights/",
+      "title": "Discover Atlanta NCCHR (Wayback 2024-04-21)",
+      "http_code": 200,
+      "accessed_on": "2026-12-09",
+      "capture": "captures/venues/national-center-for-civil-and-human-rights/discoveratlanta-cchr-wayback.html",
+      "role": "deep-dive RESOLUTION of the 403 wall: 'Total Meeting Rooms 4 Reception Style Capacity 500 Banquet Style Capacity 160' + 'In-house Audio Visual In-house Catering' + 'for up to 1,100 guests' (conflicts with the host capture's 8 spaces / 2,500 buyout recorded)"
+    },
+    {
+      "url": "https://nominatim.openstreetmap.org/search?format=jsonv2&limit=3&addressdetails=1&q=National+Center+for+Civil+and+Human+Rights%2C+Atlanta%2C+GA",
+      "title": "Nominatim geocode response (JSON)",
+      "http_code": 200,
+      "accessed_on": "2026-12-09",
+      "capture": "captures/geo/national-center-for-civil-and-human-rights-nominatim.json",
+      "role": "coordinate derivation: venue-level pin (retry variant; exact-address query recorded as failed)"
+    }
+  ],
+  "needs_human_verify": true,
+  "verification_questions": [
+    "Cost: $1,100 is the published STARTING rate — confirm the 2027 rate card, the 4-hour minimum, and daytime/evening rate boundaries for a 50-person boardroom booking.",
+    "Capacity: room-count conflicts (8 spaces host / 11 meeting rooms cvent / 4 discoveratlanta) and guest-ceiling conflicts (2,500 buyout host vs up-to-1,100 discoveratlanta) — confirm which spaces are rentable for a 50-person day.",
+    "Address: the corrected attribution is carried (Center = 100 Ivan Allen Jr Blvd NW/30313; 168 Luckie/30303 = Skyview Atlanta, neighbouring) per the AL2 round-1/round-2 fixes — no further question.",
+    "Transit: nearest MARTA station not named — confirm (private shuttle entrance + WoC Parking Deck 126 Ivan Allen Jr. Blvd. NW per the events policy).",
+    "Catering: confirm the approved/preferred caterer list (Sections 9 and 15). Alcohol: approved-vendor (Complete Beverage Systems) service terms. Recording: photography/filming allowed (MLK exhibit exception) — confirm streaming permission specifically.",
+    "Name collision: CCHR's 'The Glenn' space vs The Glenn Hotel lead — keep the rows distinct."
+  ],
+  "verification_question_kinds": [
+    "cost",
+    "capacity_confirm",
+    "address_confirmed",
+    "transit",
+    "catering_list",
+    "alcohol_licence_confirm",
+    "recording"
+  ],
+  "access_issues": [
+    "discoveratlanta.com NCCHR 403 Cloudflare (2026-12-08) — RESOLVED via Wayback 2024-04-21 at deep-dive."
+  ],
+  "notes": [
+    "Deep-dive wins: the EVENTS-POLICY_v2.pdf is captured (4-hour minimum, approved-vendor model, noise-ordinance end times, photography/filming policy, parking deck address, per-space built-in A/V); the discoveratlanta 403 wall is RESOLVED via Wayback.",
+    "AL2 round-1 fix carried: 168 Luckie/30303 = Skyview Atlanta (neighbouring attraction), NOT the Center; the Center's own card gives 100 Ivan Allen Jr Blvd NW/30313 — corrected attribution carried in address + address_note.",
+    "No git commands run; memory_bank.md untouched (manager-owned); no cards created; other cities' trees untouched."
+  ]
+}

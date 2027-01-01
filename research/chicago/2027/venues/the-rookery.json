@@ -1,0 +1,189 @@
+{
+  "record": "run-a-venue-deep-dive/1",
+  "city": "chicago",
+  "task": "t_923d4580",
+  "generated_at": "2026-12-06",
+  "generated_by": "jnr-research",
+  "slug_rule_note": "slug = venue name lowercased, non-alphanumerics to hyphens (Munich precedent, t_f54d3d31). The Munich batch used a country-suffixed city slug ('munich-de'); the Chicago tree uses the plain slug 'chicago' (per research/chicago/2027/candidates.json).",
+  "schema_note": "Follows the Munich precedent structure (research/munich/2027/venues/impact-hub-munich.json) with Chicago/T04 additions: (1) every photo file carries a 'view_kind' derived from filename/alt context — image content NOT visually verified (no vision tooling in this lane; allowlist decisions belong to T09/#217); (2) closed-venue rows are retained with venue_status 'closed'; (3) fused AV+Wi-Fi verification questions are split into separate screen and wifi kinds per ruling #200. All prices are USD — no FX conversion applies; rate evidence dated 2026-12-06.",
+  "event_context": "Decentralized AI Day profile (from T03 candidates.json): 50 attendees; preferred 09:00-21:00, acceptable 09:00-17:00; soft budget USD 5,000; planning year 2027; never recommend a date. No scoring in this lane.",
+  "slug": "the-rookery",
+  "name": "The Rookery (Rookery Building)",
+  "city_slug": "chicago",
+  "category": "historic-venue",
+  "venue_status": "open",
+  "venue_status_note": "Operating historic venue: live private-events page (therookerybuilding.com/private-events, Squarespace) captured 2026-12-06 with published Light Court capacities and a Jewell Events Catering booking route; the building site home page is also captured. No closure signal on any captured page.",
+  "address": "209 South LaSalle Street, Chicago, Illinois 60604",
+  "address_note": "Both captured pages (private-events and home) carry the address block '209 South LaSalle Street Chicago, Illinois 60604'.",
+  "address_verified_from": [
+    "captures/discovery/rookery-private-events.html ('209 South LaSalle Street &nbsp;Chicago, Illinois 60604')",
+    "captures/venues/the-rookery/rookery-home.html (same address block)"
+  ],
+  "capacity_comfortable": 170,
+  "capacity_basis": "seated dinner with band and dancefloor (Light Court) — the most conservative published seated figure; all published configurations comfortably cover 50 attendees",
+  "capacity_note": "The Rookery's Light Court: 'Capacities: Seated Dinner with Band and Dancefloor: 170 Guests / Seated Dinner with DJ and Dancefloor: 200 Guests / Cocktail Style Reception: 300 Guests'. The T03 locator also quotes 'Reception: 300 Guests' (a substring of the cocktail-reception row). For a 50-attendee event every published configuration fits; seated-dinner figures (170/200) are the conservative choice.",
+  "capacity_public_stated": [
+    {"space": "Light Court — seated dinner with band and dancefloor", "capacity": "170 Guests", "capture": "captures/discovery/rookery-private-events.html", "locator": "'Capacities: Seated Dinner with Band and Dancefloor: 170 Guests'"},
+    {"space": "Light Court — seated dinner with DJ and dancefloor", "capacity": "200 Guests", "capture": "captures/discovery/rookery-private-events.html", "locator": "'Seated Dinner with DJ and Dancefloor: 200 Guests'"},
+    {"space": "Light Court — cocktail style reception", "capacity": "300 Guests", "capture": "captures/discovery/rookery-private-events.html", "locator": "'Cocktail Style Reception: 300 Guests'"}
+  ],
+  "screen_status": "unknown",
+  "wifi_status": "unknown",
+  "catering_policy": "venue_catering_named_partner",
+  "recording_suitability": "unknown",
+  "technical_facts": {
+    "screen": {
+      "status": "unknown",
+      "evidence": "No captured page states screens/projectors for the Light Court. Verification question raised — split from the Wi-Fi question per ruling #200.",
+      "captures": ["captures/discovery/rookery-private-events.html"]
+    },
+    "wifi": {
+      "status": "unknown",
+      "evidence": "No captured page states event Wi-Fi. Verification question raised — split from the screen question per ruling #200.",
+      "captures": ["captures/discovery/rookery-private-events.html"]
+    },
+    "recording": {
+      "status": "unknown",
+      "evidence": "No captured page states recording or streaming permission.",
+      "captures": ["captures/discovery/rookery-private-events.html"]
+    },
+    "catering": {
+      "status": "venue_catering_named_partner",
+      "evidence": "Jewell Events Catering is the venue's named catering/reservation partner: 'Contact Jewell Events Catering for information on reserving The Rookery' (enquiry form; the email address is Cloudflare-obfuscated in the capture) and 'Jewell Events Catering presents its venue and a menu series explaining how to make its featured cocktail, The Devil in the White City, inspired by The Rookery.' Whether outside caterers may also be used is not stated.",
+      "captures": ["captures/discovery/rookery-private-events.html"]
+    }
+  },
+  "estimated_cost_usd": null,
+  "cost_basis": "unknown",
+  "cost_local_amount": null,
+  "cost_local_currency": null,
+  "hourly_rate_usd": null,
+  "estimated_hours": null,
+  "rate_estimate_note": null,
+  "hourly_rate_local": null,
+  "rate_currency": null,
+  "cost_rate_unit": "unknown",
+  "cost_evidence": {
+    "value": null,
+    "status": "No rental rate published on either captured page (private-events and home — checked 2026-12-06). Booking is enquiry-based via the Jewell Events Catering contact form. cost_unknown question raised.",
+    "capture": "captures/discovery/rookery-private-events.html",
+    "quotes": ["Contact Jewell Events Catering for information on reserving The Rookery"]
+  },
+  "booking_url": "https://www.therookerybuilding.com/private-events",
+  "booking_path": {
+    "official": {
+      "route": "Private-events enquiry form on therookerybuilding.com/private-events, routed to Jewell Events Catering ('Contact Jewell Events Catering for information on reserving The Rookery'); form acknowledgement text in the capture reads 'Thank you for contacting Jewell Events Catering. We will reply to your email shortly.' The form's email address is Cloudflare-obfuscated in the capture ('/cdn-cgi/l/email-protection' link); no email address was invented.",
+      "capture": "captures/discovery/rookery-private-events.html",
+      "quotes": ["Contact Jewell Events Catering for information on reserving The Rookery", "Thank you for contacting Jewell Events Catering. We will reply to your email shortly."]
+    },
+    "agency": {"route": "Jewell Events Catering (jewell.com per T03 candidate notes) is the venue's named catering/reservation partner — the enquiry route runs through them.", "captures": ["captures/discovery/rookery-private-events.html"]}
+  },
+  "opening_hours": "unknown — no public/access hours published on captured pages",
+  "closing_time": null,
+  "max_booking_hours": null,
+  "event_window_status": "unknown",
+  "event_window_evidence": null,
+  "event_window": {
+    "supports_09_17_day": "unknown — no event access hours published on captured pages.",
+    "note": "Question for the venue: what are the Light Court access hours on a booked event day (preferred 09:00-21:00; acceptable 09:00-17:00)?",
+    "capture": "captures/discovery/rookery-private-events.html"
+  },
+  "latitude": 41.8791059,
+  "longitude": -87.6318306,
+  "geo": {
+    "method": "Nominatim geocode of the verified address (209 South LaSalle Street, Chicago, IL 60604). Address verified from two captured pages BEFORE geocoding. Top hit is the building node 'The Rookery, 209, South LaSalle Street, Financial District, Loop' — building-level pin.",
+    "address_verified_from": "captures/discovery/rookery-private-events.html ('209 South LaSalle Street Chicago, Illinois 60604')",
+    "nominatim_result": "Successful address query: office/building node 'The Rookery, 209, South LaSalle Street, Financial District, Loop, Chicago' at 41.8791059, -87.6318306.",
+    "capture": "captures/geo/the-rookery-nominatim.json",
+    "source_capture": "captures/discovery/rookery-private-events.html",
+    "failed_lookups": []
+  },
+  "photos": {
+    "operator_gallery": {
+      "source": "The Rookery private-events page (Squarespace-hosted CDN images; page credits 'Photos provided by Photoflood Studio, Artistrie Co., Ann & Kam Photography & Cinema' — raw capture encodes '&' as '&amp;').",
+      "count": 12,
+      "files": [
+        {"file": "ArtistrieCo-Rookery1.jpg", "url": "https://images.squarespace-cdn.com/content/v1/5b27c803f93fd453d058584f/1539122759578-FOLZRO9XM0JYQSUIC5TN/ArtistrieCo-Rookery1.jpg", "http_status": 200, "verified_on": "2026-12-06", "capture": "captures/discovery/rookery-private-events.html", "view_kind": "event-space photo (filename-derived; not visually verified)"},
+        {"file": "Artistrie-Co-0031.jpg", "url": "https://images.squarespace-cdn.com/content/v1/5b27c803f93fd453d058584f/1539123093449-6W9IEFCI1EDHENBVLR60/Artistrie-Co-0031.jpg", "http_status": 200, "verified_on": "2026-12-06", "capture": "captures/discovery/rookery-private-events.html", "view_kind": "event-space photo (filename-derived; not visually verified)"},
+        {"file": "Artistrie-Co-0036.jpg", "url": "https://images.squarespace-cdn.com/content/v1/5b27c803f93fd453d058584f/1539123096249-SNPUK2QGMYF8YMUVEBHI/Artistrie-Co-0036.jpg", "http_status": 200, "verified_on": "2026-12-06", "capture": "captures/discovery/rookery-private-events.html", "view_kind": "event-space photo (filename-derived; not visually verified)"},
+        {"file": "Artistrie-Co-0055.jpg", "url": "https://images.squarespace-cdn.com/content/v1/5b27c803f93fd453d058584f/1539123096719-WMMBMEOY2G20GVX6BXXK/Artistrie-Co-0055.jpg", "http_status": 200, "verified_on": "2026-12-06", "capture": "captures/discovery/rookery-private-events.html", "view_kind": "event-space photo (filename-derived; not visually verified)"},
+        {"file": "Artistrie-Co-0059.jpg", "url": "https://images.squarespace-cdn.com/content/v1/5b27c803f93fd453d058584f/1539123100102-OWH16OKFEB6KTVQCQZTE/Artistrie-Co-0059.jpg", "http_status": 200, "verified_on": "2026-12-06", "capture": "captures/discovery/rookery-private-events.html", "view_kind": "event-space photo (filename-derived; not visually verified)"},
+        {"file": "Capture+5.jpg", "url": "https://images.squarespace-cdn.com/content/v1/5b27c803f93fd453d058584f/1544028903123-N3JKZ66KLM8LLH47X6OV/Capture+5.jpg", "http_status": 200, "verified_on": "2026-12-06", "capture": "captures/discovery/rookery-private-events.html", "view_kind": "event-space photo (filename-derived; not visually verified)"},
+        {"file": "Capture+6.jpg", "url": "https://images.squarespace-cdn.com/content/v1/5b27c803f93fd453d058584f/1544028903818-6ZVGBQMFTUROYGRJZFQ4/Capture+6.jpg", "http_status": 200, "verified_on": "2026-12-06", "capture": "captures/discovery/rookery-private-events.html", "view_kind": "event-space photo (filename-derived; not visually verified)"},
+        {"file": "EB6A0756.jpg", "url": "https://images.squarespace-cdn.com/content/v1/5b27c803f93fd453d058584f/1544028883169-FMKNJBLDF23W2YJ2PKKM/EB6A0756.jpg", "http_status": 200, "verified_on": "2026-12-06", "capture": "captures/discovery/rookery-private-events.html", "view_kind": "event-space photo (filename-derived; not visually verified)"},
+        {"file": "TamaraEvan-Slideshow-101.JPG", "url": "https://images.squarespace-cdn.com/content/v1/5b27c803f93fd453d058584f/1546468524562-9YA2IPAGOWDLS9UXQ6HC/TamaraEvan-Slideshow-101.JPG", "http_status": 200, "verified_on": "2026-12-06", "capture": "captures/discovery/rookery-private-events.html", "view_kind": "event-space photo (filename-derived; not visually verified)"},
+        {"file": "rookery-online-65.jpg", "url": "https://images.squarespace-cdn.com/content/v1/5b27c803f93fd453d058584f/1559228947080-GL0OM7X3YL9ESV8LET71/rookery-online-65.jpg", "http_status": 200, "verified_on": "2026-12-06", "capture": "captures/discovery/rookery-private-events.html", "view_kind": "event-space photo (filename-derived; not visually verified)"},
+        {"file": "rookery-online-151.jpg", "url": "https://images.squarespace-cdn.com/content/v1/5b27c803f93fd453d058584f/1559228953542-6OOEE9P854Y3TC0XIBMG/rookery-online-151.jpg", "http_status": 200, "verified_on": "2026-12-06", "capture": "captures/discovery/rookery-private-events.html", "view_kind": "event-space photo (filename-derived; not visually verified)"},
+        {"file": "rookery-online-233.jpg", "url": "https://images.squarespace-cdn.com/content/v1/5b27c803f93fd453d058584f/1559228960191-3TLYJLP4FDECCLJNKY7E/rookery-online-233.jpg", "http_status": 200, "verified_on": "2026-12-06", "capture": "captures/discovery/rookery-private-events.html", "view_kind": "event-space photo (filename-derived; not visually verified)"}
+      ],
+      "rights": "The Rookery's own site photography (credited to Photoflood Studio, Artistrie Co., Ann & Kam Photography & Cinema); no image-licence statement in the capture — research reference only, no redistribution rights recorded.",
+      "captures": ["captures/discovery/rookery-private-events.html", "captures/venues/the-rookery/rookery-home.html"],
+      "note": "All 12 candidates returned HTTP 200 on HEAD check (photos-checked/all.tsv, 2026-12-06). Filenames carry no room labels beyond the venue name, so view_kind is generically 'event-space photo'; image content not visually verified (no vision tooling in this lane). Allowlist decisions belong to T09 (#217) — candidates recorded only."
+    },
+    "wikimedia": "Not used — the operator's own gallery depicts the venue (rule: Wikimedia only where it depicts the room).",
+    "withheld": []
+  },
+  "food_drink_checks": {
+    "venue_catering": {
+      "status": "venue_catering_named_partner",
+      "detail": "Jewell Events Catering is the venue's named catering and reservation partner: 'Contact Jewell Events Catering for information on reserving The Rookery' and 'Jewell Events Catering presents its venue and a menu series explaining how to make its featured cocktail, The Devil in the White City, inspired by The Rookery.' Catering runs through Jewell Events Catering; whether outside caterers may also be used is not stated.",
+      "capture": "captures/discovery/rookery-private-events.html",
+      "quotes": ["Contact Jewell Events Catering for information on reserving The Rookery", "Jewell Events Catering presents its venue and a menu series explaining how to make its featured cocktail, The Devil in the White City, inspired by The Rookery."]
+    },
+    "delivery_allowed": {
+      "status": "unknown",
+      "detail": "Not stated on any captured page.",
+      "question": "Are catering deliveries or self-arranged outside caterers allowed alongside/instead of Jewell Events Catering?",
+      "captures": []
+    },
+    "alcohol_allowed": {
+      "status": "unknown_event_licence_question",
+      "detail": "No captured page states whether alcohol may be served at private events. Alcohol is an event-licence question — never assumed yes. Route: the Jewell Events Catering enquiry form on the private-events page.",
+      "capture": "captures/discovery/rookery-private-events.html",
+      "question": "May alcohol be served at a privately-organised community event (which drinks, who may serve, what licence applies)?"
+    }
+  },
+  "transit": {
+    "status": "unknown",
+    "detail": "No CTA/Metra station or walking time is published on either captured page (private-events and home — checked 2026-12-06). The address is 209 South LaSalle Street, Chicago, Illinois 60604 (Nominatim places it in the Financial District, Loop).",
+    "question": "Which CTA station(s) serve 209 South LaSalle Street, and what are the walking times from each?",
+    "captures": []
+  },
+  "source_url": "https://www.therookerybuilding.com/private-events",
+  "source_title": "PRIVATE EVENTS — The Rookery",
+  "source_title_note": "Recorded from the live capture (2026-12-06); the raw HTML encodes the em dash as '&mdash;'.",
+  "accessed_on": "2026-12-06",
+  "candidate_source": {
+    "name": "The Rookery (Rookery Building)",
+    "source_url": "https://www.therookerybuilding.com/private-events",
+    "accessed_on": "2026-12-06",
+    "capture": "captures/discovery/rookery-private-events.html",
+    "capacity_public": "Light Court: 'Reception: 300 Guests'; 'Seated Dinner with Band and Dancefloor: 170 Guests'; 'Seated Dinner with DJ and Dancefloor: 200 Guests'",
+    "fit_reason": "Historic Loop office building at 209 South LaSalle Street offering private events in its Light Court with published capacities up to 300 reception; Jewell Events Catering is the named catering partner."
+  },
+  "sources": [
+    {"url": "https://www.therookerybuilding.com/private-events", "title": "PRIVATE EVENTS — The Rookery", "http_code": 200, "accessed_on": "2026-12-06", "capture": "captures/discovery/rookery-private-events.html", "role": "candidate source (discovery capture): address block, Light Court capacity table, Frank Lloyd Wright Light Court description, Jewell Events Catering reservation route and menu-series video, photo credits"},
+    {"url": "https://www.therookerybuilding.com/", "title": "The Rookery (home)", "http_code": 200, "accessed_on": "2026-12-06", "capture": "captures/venues/the-rookery/rookery-home.html", "role": "venue-phase capture: same address block; building description 'As one of the most historically significant buildings in Chicago, The Rookery is a unique enclave for businesses that value a prestigious presence.'"},
+    {"url": "https://nominatim.openstreetmap.org/search?format=jsonv2&limit=3&addressdetails=1&q=209+S+LaSalle+St%2C+Chicago%2C+IL+60604", "title": "Nominatim geocode response (JSON)", "http_code": 200, "accessed_on": "2026-12-06", "capture": "captures/geo/the-rookery-nominatim.json", "role": "coordinate derivation: building node at the verified address"}
+  ],
+  "needs_human_verify": true,
+  "verification_questions": [
+    "Cost: no published rate — request a written quote from Jewell Events Catering for the Light Court for a 09:00-17:00 day (seated 170-200 or cocktail 300) — within the USD 5,000 soft budget?",
+    "Alcohol: may alcohol be served at a privately-organised community event (event-licence question — never assumed)?",
+    "Catering: must catering run through Jewell Events Catering, and are deliveries or outside caterers allowed?",
+    "Screen/Wi-Fi/recording: what AV (screen/projector), Wi-Fi and recording provisions exist for the Light Court? (Fused question split per ruling #200.)",
+    "Access: what are the Light Court access hours on a booked event day (preferred 09:00-21:00; acceptable 09:00-17:00)?",
+    "Transit: which CTA station(s) serve 209 South LaSalle Street?"
+  ],
+  "verification_question_kinds": ["cost_unknown", "alcohol_licence", "catering_policy", "screen", "wifi", "recording", "availability", "location"],
+  "access_issues": [
+    "The booking-form email address is Cloudflare-obfuscated in the capture ('/cdn-cgi/l/email-protection' link); no email address was invented."
+  ],
+  "notes": [
+    "The Light Court capacity table is quoted exactly as printed (three configurations); the T03 locator's 'Reception: 300 Guests' is a substring of the 'Cocktail Style Reception: 300 Guests' row.",
+    "Building description quote: 'As one of the most historically significant buildings in Chicago, The Rookery is a unique enclave for businesses that value a prestigious presence.' (captures/venues/the-rookery/rookery-home.html meta description).",
+    "Light Court description quote: 'You and your guests will be delighted by the timeless beauty of Frank Lloyd Wright's masterful designs within the building's Light Court. The ambiance at The Rookery cannot be matched.' (captures/discovery/rookery-private-events.html).",
+    "Quotes are recorded as exact substrings of the cited captures; where the raw HTML encodes entities the raw form is noted ('&amp;', '&mdash;', '&nbsp;').",
+    "No git commands run; memory_bank.md untouched (manager-owned); no cards created; other cities' trees untouched."
+  ]
+}

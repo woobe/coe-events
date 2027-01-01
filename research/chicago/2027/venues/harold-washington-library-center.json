@@ -1,0 +1,183 @@
+{
+  "record": "run-a-venue-deep-dive/1",
+  "city": "chicago",
+  "task": "t_923d4580",
+  "generated_at": "2026-12-06",
+  "generated_by": "jnr-research",
+  "slug_rule_note": "slug = venue name lowercased, non-alphanumerics to hyphens (Munich precedent, t_f54d3d31). The Munich batch used a country-suffixed city slug ('munich-de'); the Chicago tree uses the plain slug 'chicago' (per research/chicago/2027/candidates.json).",
+  "schema_note": "Follows the Munich precedent structure (research/munich/2027/venues/impact-hub-munich.json) with Chicago/T04 additions: (1) every photo file carries a 'view_kind' derived from filename/alt context — image content NOT visually verified (no vision tooling in this lane; allowlist decisions belong to T09/#217); (2) closed-venue rows are retained with venue_status 'closed'; (3) fused AV+Wi-Fi verification questions are split into separate screen and wifi kinds per ruling #200. All prices are USD — no FX conversion applies; rate evidence dated 2026-12-06.",
+  "event_context": "Decentralized AI Day profile (from T03 candidates.json): 50 attendees; preferred 09:00-21:00, acceptable 09:00-17:00; soft budget USD 5,000; planning year 2027; never recommend a date. No scoring in this lane.",
+  "slug": "harold-washington-library-center",
+  "name": "Harold Washington Library Center (Chicago Public Library)",
+  "city_slug": "chicago",
+  "category": "conference-venue",
+  "venue_status": "open",
+  "venue_status_note": "Operating public-library event venue: the Vendry venue listing is live (captured 2026-12-06) with room cards for the Reception Hall, Cindy Pritzker Auditorium and Video Theater, and Multi-Purpose Rooms. The Chicago Public Library's own private-event-rentals page (chipublib.org) returned HTTP 202 (bot challenge, 0 bytes) on two attempts on 2026-12-06 — kept as fetch-failure evidence; facts are cited from the Vendry captures. No closure signal.",
+  "address": "400 South State Street, Chicago, IL 60605",
+  "address_note": "Vendry venue JSON: '\"street\":\"400 South State Street\",\"zip\":\"60605\"' with neighborhood 'Loop'.",
+  "address_verified_from": [
+    "captures/discovery/hwlc-vendry.html (venue JSON: street '400 South State Street', zip '60605', neighborhood 'Loop')"
+  ],
+  "capacity_comfortable": 200,
+  "capacity_basis": "theater style (Multi-Purpose Rooms A&B)",
+  "capacity_note": "Multi-Purpose Rooms A&B: 'accommodate up to 200 people theater style' (Vendry room description) — the venue meta also says 'capacity for 200 guests'. For 50 attendees this room is ample; smaller configurations exist ('useLayoutCapacity':1 in the Vendry JSON). The Reception Hall is 'suited for VIP receptions' (intimate); the lower-level Cindy Pritzker Auditorium and Video Theater serve larger gatherings. Exact per-room numeric capacities beyond 200 are not stated in the captures.",
+  "capacity_public_stated": [
+    {"space": "Multi-Purpose Rooms A&B", "capacity": "up to 200 people theater style", "capture": "captures/discovery/hwlc-vendry.html", "locator": "'Steps away from the Cindy Pritzker Auditorium and Video Theater on the lower level, the Multi-Purpose Rooms accommodate up to 200 people theater style and are perfect for lectures, weekday luncheons, conferences and meetings.'"},
+    {"space": "Multi-Purpose Rooms (venue meta)", "capacity": "capacity for 200 guests", "capture": "captures/discovery/hwlc-multi-purpose-rooms.html", "locator": "meta description '...Harold Washington Library Center, Chicago Public Library with capacity for 200 guests in Chicago, IL'"},
+    {"space": "Reception Hall", "capacity": "not stated numerically — 'suited for VIP receptions. This intimate space'", "capture": "captures/discovery/hwlc-vendry.html", "locator": "'Located across from the Cindy Pritzker Auditorium on the lower level, the Reception Hall is suited for VIP receptions. This intimate space'"}
+  ],
+  "screen_status": "confirmed",
+  "wifi_status": "confirmed",
+  "catering_policy": "unknown",
+  "recording_suitability": "unknown",
+  "technical_facts": {
+    "screen": {
+      "status": "confirmed",
+      "evidence": "Vendry Multi-Purpose Rooms description: 'The rooms include a drop-down screen, WiFi, and a podium and microphone.' (split from the fused AV/Wi-Fi question per ruling #200 — the capture states them as separate items in one sentence).",
+      "captures": ["captures/discovery/hwlc-vendry.html"]
+    },
+    "wifi": {
+      "status": "confirmed",
+      "evidence": "Same sentence: 'The rooms include a drop-down screen, WiFi, and a podium and microphone.' — WiFi is listed as included equipment for the Multi-Purpose Rooms.",
+      "captures": ["captures/discovery/hwlc-vendry.html"]
+    },
+    "recording": {
+      "status": "unknown",
+      "evidence": "No captured page states recording or streaming permission for hired rooms.",
+      "captures": ["captures/discovery/hwlc-vendry.html"]
+    },
+    "catering": {
+      "status": "unknown",
+      "evidence": "No captured page states a catering policy (the chipublib.org rental page is unreachable from this host — HTTP 202). Verification question raised.",
+      "captures": []
+    }
+  },
+  "estimated_cost_usd": null,
+  "cost_basis": "unknown",
+  "cost_local_amount": null,
+  "cost_local_currency": null,
+  "hourly_rate_usd": null,
+  "estimated_hours": null,
+  "rate_estimate_note": null,
+  "hourly_rate_local": null,
+  "rate_currency": null,
+  "cost_rate_unit": "unknown",
+  "cost_evidence": {
+    "value": null,
+    "status": "No rental rate published in the captures. Vendry provides a 'Request Pricing' route only. The chipublib.org private-event-rentals page (the likely rate source) returned HTTP 202 from this host on two attempts (captures/discovery/hwlc-private-event-rentals.html is 0 bytes) — cost_unknown question raised.",
+    "capture": "captures/discovery/hwlc-vendry.html",
+    "quotes": ["Request Pricing"]
+  },
+  "booking_url": "https://www.thevendry.com/venue/21450/harold-washington-library-center-chicago-public-library-chicago-il",
+  "booking_path": {
+    "official": {
+      "route": "Chicago Public Library private-event rentals (chipublib.org/private-event-rentals/) — BLOCKED from this host (HTTP 202 bot challenge, two attempts; fetch-failure page kept). Vendry 'Request Pricing' route is the working enquiry path captured.",
+      "capture": "captures/discovery/hwlc-vendry.html",
+      "quotes": ["Request Pricing"],
+      "blocked_source": "https://www.chipublib.org/private-event-rentals/ (HTTP 202, 0 bytes — captures/discovery/hwlc-private-event-rentals.html)"
+    },
+    "agency": {"route": "Vendry (thevendry.com) is the marketplace route captured; the library itself rents direct via chipublib.org (unreachable from this host).", "captures": ["captures/discovery/hwlc-vendry.html"]}
+  },
+  "opening_hours": "unknown — no public/access hours for event hires published on captured pages (library public hours not stated in the captures either)",
+  "closing_time": null,
+  "max_booking_hours": null,
+  "event_window_status": "unknown",
+  "event_window_evidence": null,
+  "event_window": {
+    "supports_09_17_day": "unknown — no event access hours published on captured pages.",
+    "note": "Question for the venue: what are the event access hours (preferred 09:00-21:00; acceptable 09:00-17:00)? Note: a public library's event hours may be constrained — ask.",
+    "capture": "captures/discovery/hwlc-vendry.html"
+  },
+  "latitude": 41.8762833,
+  "longitude": -87.6282117,
+  "geo": {
+    "method": "Nominatim geocode of the verified address (400 S State St, Chicago, IL 60605). Address verified from the Vendry venue JSON BEFORE geocoding. Top hit is the library node 'Harold Washington Library Center, 400, South State Street, Printer's Row, Loop' — building-level pin.",
+    "address_verified_from": "captures/discovery/hwlc-vendry.html (venue JSON street '400 South State Street', zip '60605')",
+    "nominatim_result": "Successful address query: library node 'Harold Washington Library Center, 400, South State Street, Printer's Row, Loop, Chicago' at 41.8762833, -87.6282117.",
+    "capture": "captures/geo/harold-washington-library-center-nominatim.json",
+    "source_capture": "captures/discovery/hwlc-vendry.html",
+    "failed_lookups": []
+  },
+  "photos": {
+    "operator_gallery": {
+      "source": "Vendry venue listing room photos (S3-hosted), captured via the discovery capture.",
+      "count": 5,
+      "files": [
+        {"file": "south-hall-670x394-(1)-(1).jpg", "url": "https://s3.us-east-1.amazonaws.com/uploads.thevendry.co/36209/1710179249294_south-hall-670x394-%281%29-%281%29.jpg", "http_status": 200, "verified_on": "2026-12-06", "capture": "captures/discovery/hwlc-vendry.html", "view_kind": "hall (alt 'South Hall'; filename-derived; not visually verified)"},
+        {"file": "reception-hall-670x454.jpg", "url": "https://s3.us-east-1.amazonaws.com/uploads.thevendry.co/36209/1710178315449_reception-hall-670x454.jpg", "http_status": 200, "verified_on": "2026-12-06", "capture": "captures/discovery/hwlc-vendry.html", "view_kind": "reception-space (alt 'Reception Hall'; filename-derived; not visually verified)"},
+        {"file": "cindy-pritzker-auditorium-670x445.jpg", "url": "https://s3.us-east-1.amazonaws.com/uploads.thevendry.co/36209/1710178456486_cindy-pritzker-auditorium-670x445.jpg", "http_status": 200, "verified_on": "2026-12-06", "capture": "captures/discovery/hwlc-vendry.html", "view_kind": "auditorium (alt 'Cindy Pritzker Auditorium'; filename-derived; not visually verified)"},
+        {"file": "video-theater-670x376-(1)-(1).jpg", "url": "https://s3.us-east-1.amazonaws.com/uploads.thevendry.co/36209/1710178763145_video-theater-670x376-%281%29-%281%29.jpg", "http_status": 200, "verified_on": "2026-12-06", "capture": "captures/discovery/hwlc-vendry.html", "view_kind": "theater (alt 'Video Theater'; filename-derived; not visually verified)"},
+        {"file": "multi-purpose-room-670x344-(1)-(1).jpg", "url": "https://s3.us-east-1.amazonaws.com/uploads.thevendry.co/36209/1710178973349_multi-purpose-room-670x344-%281%29-%281%29.jpg", "http_status": 200, "verified_on": "2026-12-06", "capture": "captures/discovery/hwlc-vendry.html", "view_kind": "multi-purpose-room (alt 'Multi-Purpose Rooms A&B'; filename-derived; not visually verified)"}
+      ],
+      "rights": "Vendry listing images (third-party marketplace photos of the venue rooms); no image-licence statement recorded — research reference only.",
+      "captures": ["captures/discovery/hwlc-vendry.html"],
+      "note": "A sixth candidate (multi-purpose-room duplicate at a different S3 key) was deduped. Image content not visually verified; allowlist decisions belong to T09 (#217) — candidates recorded only."
+    },
+    "wikimedia": "Not used — Vendry images depict the rooms (rule: Wikimedia only where it depicts the room).",
+    "withheld": []
+  },
+  "food_drink_checks": {
+    "venue_catering": {
+      "status": "unknown",
+      "detail": "No captured page states a catering policy. The chipublib.org rental page (likely policy source) is unreachable from this host (HTTP 202).",
+      "question": "Is catering provided/approved through the library, and may outside caterers be used?",
+      "captures": []
+    },
+    "delivery_allowed": {
+      "status": "unknown",
+      "detail": "Not stated on any captured page.",
+      "question": "Are catering deliveries or self-arranged outside caterers allowed for a booked event?",
+      "captures": []
+    },
+    "alcohol_allowed": {
+      "status": "unknown_event_licence_question",
+      "detail": "No captured page states whether alcohol may be served at private events. Alcohol is an event-licence question — never assumed yes. Note: a public library building may have additional restrictions — ask. Route: chipublib.org private-event rentals (blocked from this host) / Vendry enquiry.",
+      "capture": "captures/discovery/hwlc-vendry.html",
+      "question": "May alcohol be served at a privately-organised community event in a public-library venue (event-licence question — never assumed)?"
+    }
+  },
+  "transit": {
+    "status": "unknown",
+    "detail": "No CTA/Metra station or walking time is published on any captured page (Vendry venue + Multi-Purpose Rooms pages — checked 2026-12-06; 'Station' hits in the Vendry capture are 'Invitations & Stationary' service-category noise). The address is 400 South State Street, Chicago, IL 60605 (Nominatim: Printer's Row, Loop).",
+    "question": "Which CTA station(s) serve 400 South State Street, and what are the walking times from each?",
+    "captures": []
+  },
+  "source_url": "https://www.thevendry.com/venue/21450/harold-washington-library-center-chicago-public-library-chicago-il",
+  "source_title": "Harold Washington Library Center, Chicago Public Library - Public Space in Chicago, IL | The Vendry",
+  "source_title_note": "Recorded as the rendered page title from the live capture (2026-12-06).",
+  "accessed_on": "2026-12-06",
+  "candidate_source": {
+    "name": "Harold Washington Library Center",
+    "source_url": "https://thevendry.com/venue/21450/harold-washington-library-center-chicago-public-library-chicago-il",
+    "accessed_on": "2026-12-06",
+    "capture": "captures/discovery/hwlc-vendry.html",
+    "capacity_public": "Multi-Purpose Rooms A&B: 'capacity for 200 guests' (Vendry space page)",
+    "fit_reason": "City library landmark rented for 'Weddings, corporate meetings, gala receptions, music or dance performances, and more' (Chicago Public Library private-event page — blocked from capture, see dispositions); Vendry lists the lower-level Auditorium and Video Theater, a Reception Hall and the Multi-Purpose Rooms A&B."
+  },
+  "sources": [
+    {"url": "https://thevendry.com/venue/21450/harold-washington-library-center-chicago-public-library-chicago-il", "title": "Harold Washington Library Center, Chicago Public Library - Public Space in Chicago, IL | The Vendry", "http_code": 200, "accessed_on": "2026-12-06", "capture": "captures/discovery/hwlc-vendry.html", "role": "candidate source (discovery capture): address JSON (400 South State Street, 60605, Loop), room descriptions (Reception Hall, Multi-Purpose Rooms 'accommodate up to 200 people theater style', 'drop-down screen, WiFi, and a podium and microphone'), room photos, 'Request Pricing' route"},
+    {"url": "https://www.thevendry.com/venue/21450/harold-washington-library-center-chicago-public-library-chicago-il/space/...", "title": "Multi-Purpose Rooms space page (Vendry)", "http_code": 200, "accessed_on": "2026-12-06", "capture": "captures/discovery/hwlc-multi-purpose-rooms.html", "role": "space meta: 'capacity for 200 guests'"},
+    {"url": "https://www.chipublib.org/private-event-rentals/", "title": "Chicago Public Library private event rentals", "http_code": 202, "accessed_on": "2026-12-06", "capture": "captures/discovery/hwlc-private-event-rentals.html", "role": "BLOCKED (HTTP 202 bot challenge, 0 bytes, two attempts) — fetch-failure page kept as evidence; likely rate/policy source, unretrievable from this host"},
+    {"url": "https://nominatim.openstreetmap.org/search?format=jsonv2&limit=3&addressdetails=1&q=400+S+State+St%2C+Chicago%2C+IL+60605", "title": "Nominatim geocode response (JSON)", "http_code": 200, "accessed_on": "2026-12-06", "capture": "captures/geo/harold-washington-library-center-nominatim.json", "role": "coordinate derivation: library node at the verified address"}
+  ],
+  "needs_human_verify": true,
+  "verification_questions": [
+    "Cost: no published rate in the captures — request pricing via the library's rental route (chipublib.org was unreachable from this host) for the Multi-Purpose Rooms (200 theater) for a 09:00-17:00 day — within the USD 5,000 soft budget?",
+    "Alcohol: may alcohol be served at a private event in a public-library venue (event-licence question — never assumed)?",
+    "Catering: is there a catering policy/approved-caterer list, and are deliveries allowed?",
+    "Recording: is self-run recording/streaming permitted in hired rooms?",
+    "Access: what are the event access hours (preferred 09:00-21:00; acceptable 09:00-17:00)? Library event hours may be constrained.",
+    "Booking route: chipublib.org/private-event-rentals returned HTTP 202 from this host — confirm the current booking channel.",
+    "Transit: which CTA station(s) serve 400 South State Street?"
+  ],
+  "verification_question_kinds": ["cost_unknown", "alcohol_licence", "catering_policy", "recording", "availability", "access_route", "location"],
+  "access_issues": [
+    "chipublib.org/private-event-rentals returned HTTP 202 (0 bytes, bot challenge) on two attempts on 2026-12-06 — not captured; fetch-failure page kept (captures/discovery/hwlc-private-event-rentals.html). Venue facts cited from Vendry captures instead."
+  ],
+  "notes": [
+    "Screen and Wi-Fi are confirmed from one Vendry sentence ('The rooms include a drop-down screen, WiFi, and a podium and microphone.') — recorded as separate screen and wifi facts per ruling #200 (the fused source statement was split, not fused).",
+    "Exact numeric capacities for the Reception Hall, Auditorium and Video Theater are not stated in the captures — left unknown, not inferred.",
+    "Quotes are recorded as exact substrings of the cited captures.",
+    "No git commands run; memory_bank.md untouched (manager-owned); no cards created; other cities' trees untouched."
+  ]
+}

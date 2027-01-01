@@ -1,0 +1,224 @@
+{
+  "record": "run-a-venue-deep-dive/1",
+  "city": "chicago",
+  "task": "t_923d4580",
+  "generated_at": "2026-12-06",
+  "generated_by": "jnr-research",
+  "slug_rule_note": "slug = venue name lowercased, non-alphanumerics to hyphens (Munich precedent, t_f54d3d31). The Munich batch used a country-suffixed city slug ('munich-de'); the Chicago tree uses the plain slug 'chicago' (per research/chicago/2027/candidates.json).",
+  "schema_note": "Follows the Munich precedent structure (research/munich/2027/venues/impact-hub-munich.json) with Chicago/T04 additions: (1) every photo file carries a 'view_kind' derived from filename/alt context — image content NOT visually verified (no vision tooling in this lane; allowlist decisions belong to T09/#217); (2) closed-venue rows are retained with venue_status 'closed'; (3) fused AV+Wi-Fi verification questions are split into separate screen and wifi kinds per ruling #200. All prices are USD — no FX conversion applies; rate evidence dated 2026-12-06.",
+  "event_context": "Decentralized AI Day profile (from T03 candidates.json): 50 attendees; preferred 09:00-21:00, acceptable 09:00-17:00; soft budget USD 5,000; planning year 2027; never recommend a date. No scoring in this lane.",
+  "slug": "dusable-black-history-museum",
+  "name": "DuSable Black History Museum and Education Center",
+  "city_slug": "chicago",
+  "category": "museum-gallery",
+  "venue_status": "open",
+  "venue_status_note": "Operating venue: live Cvent venue page, Blue Plate venue page and the museum's own site captured 2026-12-06 with published spaces, capacities, a room-rental fee range and an 'Alcohol and catering' amenity section ('Alcohol allowed', 'Onsite catering'). The museum's saved sales-kit PDF (dusable-sales-kit.pdf) is image-based — text-layer extraction returned 0 chunks and no OCR tooling exists on this host (gap recorded). No closure signal on any captured page.",
+  "address": "740 East 56th Place, Chicago, IL 60637",
+  "address_note": "Cvent JSON-LD PostalAddress: streetAddress '740 East 56th Place', postalCode '60637'; page display text: '740 East 56th Place, Chicago, IL, USA, 60637'; Blue Plate: '740 E 56th Pl'. T03 district note: 'Hyde Park & Washington Park — ... south side, outside the Loop/West Loop core districts — flagged'.",
+  "address_verified_from": [
+    "captures/discovery/dusable-cvent.html ('740 East 56th Place, Chicago, IL, USA, 60637' + JSON-LD streetAddress '740 East 56th Place', postalCode '60637')",
+    "captures/discovery/blueplate-dusable.html ('740 E 56th Pl')"
+  ],
+  "capacity_comfortable": 100,
+  "capacity_basis": "Ames Auditorium seated (Blue Plate 'AUDITORIUM: 100 Seated') — the published space that comfortably covers 50 attendees; the 445-seat Theater is the larger option",
+  "capacity_note": "Blue Plate lists two spaces: 'THEATER: 445 Seated' and 'AUDITORIUM: 100 Seated'. Cvent lists 'The Ames Auditorium' as a room (its totalSpace field is a placeholder — 'imperialValue\":1' / '1 sq. ft.' — not a real figure) and carries venue-level figures: 'The venue has a maximum standing capacity of 445 people and a minimum total meeting room capacity of 450 people.' plus 'Capacity\\\":445' and 'Capacity\\\":450' JSON fields. T03 recorded 'Cvent room capacities include 50/100/150/250/445/450'. Which Cvent room the 445/450 fields attach to is not extractable from the capture — recorded as printed per source, not force-mapped. For a 50-attendee event: the 100-seat Auditorium fits; the 445-seat Theater is the larger option.",
+  "capacity_public_stated": [
+    {"space": "Theater (Blue Plate)", "capacity": "445 Seated", "capture": "captures/discovery/blueplate-dusable.html", "locator": "'THEATER: 445 Seated'"},
+    {"space": "Auditorium (Blue Plate)", "capacity": "100 Seated", "capture": "captures/discovery/blueplate-dusable.html", "locator": "'AUDITORIUM: 100 Seated'"},
+    {"space": "Venue-level (Cvent)", "capacity": "maximum standing capacity 445; minimum total meeting room capacity 450", "capture": "captures/discovery/dusable-cvent.html", "locator": "'The venue has a maximum standing capacity of 445 people and a minimum total meeting room capacity of 450 people.'"},
+    {"space": "Cvent room JSON fields", "capacity": "Capacity\\\":445 and Capacity\\\":450 (room attribution not extractable)", "capture": "captures/discovery/dusable-cvent.html", "locator": "'Capacity\\\":445' + 'Capacity\\\":450' in the venue JSON"},
+    {"space": "The Ames Auditorium (Cvent room name)", "capacity": "room listed; totalSpace field is a placeholder ('imperialValue\":1' / '1 sq. ft.')", "capture": "captures/discovery/dusable-cvent.html", "locator": "'Open popper for The Ames Auditorium' + room JSON 'name\\\":\\\"The Ames Auditorium\\\",\\\"totalSpace\\\":{\\\"imperialValue\\\":1'"}
+  ],
+  "screen_status": "unknown",
+  "wifi_status": "unknown",
+  "catering_policy": "onsite_catering",
+  "recording_suitability": "unknown",
+  "technical_facts": {
+    "screen": {
+      "status": "unknown",
+      "evidence": "No captured page states screens/projectors for the hireable spaces. Verification question raised — split from the Wi-Fi question per ruling #200.",
+      "captures": ["captures/discovery/dusable-cvent.html"]
+    },
+    "wifi": {
+      "status": "unknown",
+      "evidence": "No captured page states event Wi-Fi. Verification question raised — split from the screen question per ruling #200.",
+      "captures": ["captures/discovery/dusable-cvent.html"]
+    },
+    "recording": {
+      "status": "unknown",
+      "evidence": "No captured page states recording or streaming permission. The image-only sales kit may contain AV details but cannot be parsed on this host (no OCR).",
+      "captures": []
+    },
+    "catering": {
+      "status": "onsite_catering",
+      "detail": "Cvent 'Alcohol and catering' amenity section lists 'Onsite catering'. T03 fit_reason: 'with preferred in-house catering'. Whether outside caterers may also be used is not stated.",
+      "captures": ["captures/discovery/dusable-cvent.html"]
+    }
+  },
+  "estimated_cost_usd": null,
+  "cost_basis": "partial — a published fee RANGE exists but no per-room pricing is extractable",
+  "cost_local_amount": null,
+  "cost_local_currency": null,
+  "hourly_rate_usd": null,
+  "estimated_hours": null,
+  "rate_estimate_note": "Published: 'Room Rental Fee' 'USD 600 - USD 5,000' (one rendering; a second rendering in the same capture reads 'USD 600 - USD 5000'). The range spans the USD 5,000 soft budget but no per-room figure is extractable from the capture — which room/configuration the range covers is unknown. The image-only sales kit (dusable-sales-kit.pdf) may contain the rate card but could not be text-extracted (0 chunks; no OCR on this host).",
+  "hourly_rate_local": null,
+  "rate_currency": "USD",
+  "cost_rate_unit": "range",
+  "cost_evidence": {
+    "value": "'Room Rental Fee' + 'USD 600 - USD 5,000' (and the second rendering 'USD 600 - USD 5000' in the same capture). No per-room pricing extractable; sales-kit PDF is image-based (text-layer extraction returned 0 chunks; no OCR tooling on this host).",
+    "capture": "captures/discovery/dusable-cvent.html",
+    "quotes": ["Room Rental Fee", "USD 600 - USD 5,000"]
+  },
+  "booking_url": "https://www.cvent.com/venues/chicago/gallery-museum/dusable-black-history-museum-and-education-center/venue-1cdb3352-86cd-4008-8a51-fa05e5cd3e82",
+  "booking_path": {
+    "official": {
+      "route": "Cvent venue enquiry route; Blue Plate event specialist ('Contact an Event Specialist' on the Blue Plate venue page); the museum's events team (sales-kit PDF saved as primary source — image-based, needs OCR).",
+      "capture": "captures/discovery/dusable-cvent.html",
+      "quotes": ["Contact an Event Specialist"],
+      "quote_capture": "captures/discovery/blueplate-dusable.html ('Contact an Event Specialist')"
+    },
+    "agency": {"route": "None — the museum rents direct (Cvent/own channels); Blue Plate is a preferred caterer listing page, not a booking agency.", "captures": []}
+  },
+  "opening_hours": "unknown — no public/access hours for event hires published on captured pages",
+  "closing_time": null,
+  "max_booking_hours": null,
+  "event_window_status": "unknown",
+  "event_window_evidence": null,
+  "event_window": {
+    "supports_09_17_day": "unknown — no event access hours published on captured pages.",
+    "note": "Question for the venue: what are the event access hours on a booked day (preferred 09:00-21:00; acceptable 09:00-17:00)?",
+    "capture": "captures/discovery/dusable-cvent.html"
+  },
+  "latitude": 41.7918736,
+  "longitude": -87.6069573,
+  "geo": {
+    "method": "Address-query geocode FAILED (false positive): the address query '740 E 56th Pl' resolved to a residential node on 'West 56th Place, Englewood ... 60621' — wrong side of town, recorded as a failed lookup. A name-based retry query ('DuSable Museum of African American History, Chicago') resolved to the museum node 'DuSable Black History Museum and Education Center, 740, East Administration Drive, Washington [Park]' at 41.7918736, -87.6069573 — used as the pin. STREET-NAME NOTE: the captures say '740 East 56th Place' while the OSM museum node says '740, East Administration Drive'; both are recorded, the mismatch is flagged, not resolved.",
+    "address_verified_from": "captures/discovery/dusable-cvent.html ('740 East 56th Place, Chicago, IL, USA, 60637') + captures/discovery/blueplate-dusable.html ('740 E 56th Pl')",
+    "nominatim_result": "Name-based retry: museum node 'DuSable Black History Museum and Education Center, 740, East Administration Drive, Washington Park' at 41.7918736, -87.6069573 (address query returned an Englewood false positive — recorded as failed).",
+    "capture": "captures/geo/dusable-black-history-museum-nominatim-retry.json (retry); captures/geo/dusable-black-history-museum-nominatim.json (failed address query, kept as evidence)",
+    "source_capture": "captures/discovery/dusable-cvent.html",
+    "failed_lookups": ["Address query '740 E 56th Pl, Chicago' resolved to 'West 56th Place, Englewood, Chicago ... 60621' (residential, wrong location) — rejected; name-based retry used instead."]
+  },
+  "photos": {
+    "operator_gallery": {
+      "source": "Cvent venue page images (4 unique venue photos at two size variants each, deduped by base filename).",
+      "count": 4,
+      "files": [
+      {
+            "file": "6138fe7f095e4aef9feda51606f742dd!_!2f00cfee7b75c6220cd0f0dfa1be9890.png",
+            "url": "https://images.cvent.com/CSN/1cdb3352-86cd-4008-8a51-fa05e5cd3e82/images/6138fe7f095e4aef9feda51606f742dd!_!2f00cfee7b75c6220cd0f0dfa1be9890.png?d=384&amp;f=webp&amp;lossless=false",
+            "http_status": 200,
+            "verified_on": "2026-12-06",
+            "capture": "captures/discovery/dusable-cvent.html",
+            "view_kind": "venue photo (filename-derived; not visually verified)",
+            "alt": ""
+      },
+      {
+            "file": "6416f92a2a914963af72fddb6beeccfd!_!465a257338ea8a3888961f7e74b077b8.png",
+            "url": "https://images.cvent.com/CSN/1cdb3352-86cd-4008-8a51-fa05e5cd3e82/images/6416f92a2a914963af72fddb6beeccfd!_!465a257338ea8a3888961f7e74b077b8.png?d=384&amp;f=webp&amp;lossless=false",
+            "http_status": 200,
+            "verified_on": "2026-12-06",
+            "capture": "captures/discovery/dusable-cvent.html",
+            "view_kind": "venue photo (filename-derived; not visually verified)",
+            "alt": ""
+      },
+      {
+            "file": "5f2b64e51e534f05a486d7a732cdb424!_!c8e8f8ff7ff9a619c9560110e1483c25.png",
+            "url": "https://images.cvent.com/CSN/1cdb3352-86cd-4008-8a51-fa05e5cd3e82/images/5f2b64e51e534f05a486d7a732cdb424!_!c8e8f8ff7ff9a619c9560110e1483c25.png?d=384&amp;f=webp&amp;lossless=false",
+            "http_status": 200,
+            "verified_on": "2026-12-06",
+            "capture": "captures/discovery/dusable-cvent.html",
+            "view_kind": "venue photo (filename-derived; not visually verified)",
+            "alt": ""
+      },
+      {
+            "file": "7fbadb3395684dc7a2b2db02936965bc!_!41bd5e159f248fd5d0e713667565f667.png",
+            "url": "https://images.cvent.com/CSN/1cdb3352-86cd-4008-8a51-fa05e5cd3e82/images/7fbadb3395684dc7a2b2db02936965bc!_!41bd5e159f248fd5d0e713667565f667.png?d=384&amp;f=webp&amp;lossless=false",
+            "http_status": 200,
+            "verified_on": "2026-12-06",
+            "capture": "captures/discovery/dusable-cvent.html",
+            "view_kind": "venue photo (filename-derived; not visually verified)",
+            "alt": ""
+      }
+],
+      "rights": "Cvent listing photography; no image-licence statement recorded — research reference only.",
+      "captures": ["captures/discovery/dusable-cvent.html"],
+      "note": "All candidates returned HTTP 200 on HEAD check (photos-checked/all.tsv, 2026-12-06). Two non-room assets excluded: 'PullSpark' and 'Audio Visual Productions Inc.' partner/vendor logos (recorded in photos.withheld). Image content not visually verified (no vision tooling in this lane). Allowlist decisions belong to T09 (#217) — candidates recorded only."
+    },
+    "wikimedia": "Not used — listing photos recorded as candidates; Wikimedia only where it depicts the room (none selected).",
+    "withheld": ["7.png (PullSpark partner logo)", "audiovp2.png (Audio Visual Productions Inc. logo)"]
+  },
+  "food_drink_checks": {
+    "venue_catering": {
+      "status": "onsite_catering",
+      "detail": "Cvent 'Alcohol and catering' amenity section lists 'Onsite catering'; T03 fit_reason notes 'preferred in-house catering'. Outside-caterer policy not stated.",
+      "capture": "captures/discovery/dusable-cvent.html",
+      "quotes": ["Onsite catering"]
+    },
+    "delivery_allowed": {
+      "status": "unknown",
+      "detail": "Not stated on any captured page.",
+      "question": "Are catering deliveries or self-arranged outside caterers allowed for a booked event?",
+      "captures": []
+    },
+    "alcohol_allowed": {
+      "status": "allowed_per_source_preferred_vendors",
+      "detail": "Cvent 'Alcohol and catering' amenity section states 'Alcohol allowed' with 'Alcohol (Preferred vendors)' — alcohol is allowed per the venue's own listing, with preferred vendors noted. Still confirm licence/insurance requirements and the preferred-vendor arrangement before relying on it; a listing amenity is not a licence.",
+      "capture": "captures/discovery/dusable-cvent.html",
+      "quotes": ["Alcohol allowed", "Alcohol (Preferred vendors)"],
+      "question": "Confirm any alcohol licence/insurance requirements and the preferred-vendor arrangement for a community event."
+    }
+  },
+  "transit": {
+    "status": "unknown",
+    "detail": "T03: 'Transit adjacency not stated in capture — unknown'. No CTA/Metra station or walking time is published on the captured pages. The address is 740 East 56th Place, Chicago, IL 60637 (T03: Hyde Park & Washington Park, south side — outside the Loop/West Loop core, flagged).",
+    "question": "Which CTA station(s)/bus routes serve 740 East 56th Place, and what are the walking times from each?",
+    "captures": []
+  },
+  "source_url": "https://www.cvent.com/venues/chicago/gallery-museum/dusable-black-history-museum-and-education-center/venue-1cdb3352-86cd-4008-8a51-fa05e5cd3e82",
+  "source_title": "DuSable Black History Museum and Education Center | Cvent",
+  "source_title_note": "Recorded from the live capture (2026-12-06). The Blue Plate page title is 'DuSable Museum | Blue Plate'; the museum's own site title is 'The DuSable Black History Museum and Education Center'.",
+  "accessed_on": "2026-12-06",
+  "candidate_source": {
+    "name": "DuSable Black History Museum and Education Center",
+    "source_url": "https://www.cvent.com/venues/chicago/gallery-museum/dusable-black-history-museum-and-education-center/venue-1cdb3352-86cd-4008-8a51-fa05e5cd3e82",
+    "additional_sources": ["https://blueplatechicago.com/venues/dusable-museum", "https://dusablemuseum.org/wp-content/uploads/2026/09/DuSable-Sales-Kit-2026-2.pdf"],
+    "accessed_on": "2026-12-06",
+    "capture": "captures/discovery/dusable-cvent.html",
+    "capacity_public": "Theater: 445 seated (Blue Plate); Ames Auditorium: 100 seated (Blue Plate); Cvent room capacities include 50/100/150/250/445/450; 'Room Rental Fee USD 600 - USD 5,000' (Cvent)",
+    "fit_reason": "Smithsonian-affiliate museum — 'the first non-profit museum dedicated to the collection, documentation, preservation, study and the dissemination of the history and culture of the Africans and African Americans' (Cvent listing) — offering event spaces from boardrooms to a 445-seat theater, with preferred in-house catering."
+  },
+  "sources": [
+    {"url": "https://www.cvent.com/venues/chicago/gallery-museum/dusable-black-history-museum-and-education-center/venue-1cdb3352-86cd-4008-8a51-fa05e5cd3e82", "title": "DuSable Black History Museum and Education Center | Cvent", "http_code": 200, "accessed_on": "2026-12-06", "capture": "captures/discovery/dusable-cvent.html", "role": "candidate source (discovery capture): address JSON-LD ('740 East 56th Place', '60637'), museum description ('the first non-profit museum dedicated to the collection, documentation, preservation, study and the dissemination of the history and culture of the Africans and African Americans'), 'The Ames Auditorium' room, venue capacity statements ('maximum standing capacity of 445 people ... minimum total meeting room capacity of 450 people'), 'Room Rental Fee' 'USD 600 - USD 5,000', 'Alcohol and catering' section ('Alcohol allowed', 'Alcohol (Preferred vendors)', 'Onsite catering')"},
+    {"url": "https://blueplatechicago.com/venues/dusable-museum", "title": "DuSable Museum | Blue Plate", "http_code": 200, "accessed_on": "2026-12-06", "capture": "captures/discovery/blueplate-dusable.html", "role": "additional source: 'THEATER: 445 Seated', 'AUDITORIUM: 100 Seated', '740 E 56th Pl', 'Contact an Event Specialist'"},
+    {"url": "https://dusablemuseum.org/wp-content/uploads/2026/09/DuSable-Sales-Kit-2026-2.pdf", "title": "DuSable Sales Kit 2026-2 (PDF)", "http_code": 200, "accessed_on": "2026-12-06", "capture": "captures/discovery/dusable-sales-kit.pdf + captures/venues/dusable-black-history-museum/paramount-dusable-roundhouse.pdf", "role": "saved primary source — image-based; stdlib text-layer extraction returned 0 chunks and no OCR tooling exists on this host (gap recorded)"},
+    {"url": "https://www.dusablemuseum.org/", "title": "The DuSable Black History Museum and Education Center", "http_code": 200, "accessed_on": "2026-12-06", "capture": "captures/venues/dusable-black-history-museum/dusable-home.html", "role": "venue-phase capture: museum home page"},
+    {"url": "https://nominatim.openstreetmap.org/search?format=jsonv2&limit=3&addressdetails=1&q=DuSable+Museum+of+African+American+History%2C+Chicago", "title": "Nominatim geocode response (JSON, name-based retry)", "http_code": 200, "accessed_on": "2026-12-06", "capture": "captures/geo/dusable-black-history-museum-nominatim-retry.json", "role": "coordinate derivation: museum node (address query failed — Englewood false positive, kept as evidence)"}
+  ],
+  "needs_human_verify": true,
+  "verification_questions": [
+    "Cost: the published 'Room Rental Fee USD 600 - USD 5,000' is a range — request per-room pricing (Cvent/Blue Plate route) for the Ames Auditorium (100 seated) or Theater (445 seated) for a 09:00-17:00 day — which end of the range applies, and is it within the USD 5,000 soft budget?",
+    "Sales kit: dusable-sales-kit.pdf is image-based (0 extractable text chunks; no OCR on this host) — obtain a text version or ask the museum for the rate card/AV details.",
+    "Alcohol: the Cvent listing says 'Alcohol allowed' with 'Alcohol (Preferred vendors)' — confirm licence/insurance requirements and the preferred-vendor arrangement for a community event.",
+    "Catering: 'Onsite catering' is listed — are outside caterers/deliveries allowed?",
+    "Screen/Wi-Fi/recording: what AV (screen/projector), Wi-Fi and recording provisions exist for the hireable spaces? (Fused question split per ruling #200.)",
+    "Capacity: confirm which Cvent rooms the 'Capacity\":445/450' fields attach to, and the usable seated capacity of the Ames Auditorium (Blue Plate says 100).",
+    "Access: what are the event access hours (preferred 09:00-21:00; acceptable 09:00-17:00)?",
+    "Transit: which CTA station(s)/bus routes serve 740 East 56th Place? (South side, outside the core districts — travel time for attendees should be assessed.)",
+    "Address/street name: captures say '740 East 56th Place'; the OSM museum node says '740, East Administration Drive' — confirm the correct street name for directions (recorded, not resolved)."
+  ],
+  "verification_question_kinds": ["cost", "access_route", "alcohol_licence_confirm", "catering_policy", "screen", "wifi", "recording", "capacity_confirm", "availability", "location", "address_conflict"],
+  "access_issues": [
+    "dusable-sales-kit.pdf is image-based — stdlib text-layer extraction returned 0 chunks ('== dusable-sales-kit.pdf: 0 chunks =='); no OCR tooling (tesseract/pdftotext/pdftoppm) on this host. Gap recorded, not fabricated.",
+    "Nominatim address query for '740 E 56th Pl' returned an Englewood false positive (residential node, 60621) — rejected; name-based retry used instead (museum node, 41.7918736, -87.6069573)."
+  ],
+  "notes": [
+    "Blue Plate's per-space figures ('THEATER: 445 Seated', 'AUDITORIUM: 100 Seated') and Cvent's venue-level figures (445 standing max / 450 total meeting-room min) are recorded per source; the Cvent room-level 'Capacity\":445/450' attribution is not extractable — flagged, not force-mapped.",
+    "The Cvent 'The Ames Auditorium' totalSpace field is a placeholder ('imperialValue\":1' / '1 sq. ft.') — not a real area figure.",
+    "Fee range appears in two renderings in the same capture: 'USD 600 - USD 5,000' and 'USD 600 - USD 5000' — both exist; the comma rendering is quoted (matches T03's locator).",
+    "District flag retained from T03: 'south side, outside the Loop/West Loop core districts — flagged'.",
+    "Quotes are recorded as exact substrings of the cited captures (escaped-quote forms preserved as in the raw JSON).",
+    "No git commands run; memory_bank.md untouched (manager-owned); no cards created; other cities' trees untouched."
+  ]
+}

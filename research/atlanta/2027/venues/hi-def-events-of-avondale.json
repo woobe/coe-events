@@ -1,0 +1,263 @@
+{
+  "record": "run-a-venue-deep-dive/1",
+  "city": "atlanta",
+  "task": "t_12516f07",
+  "generated_at": "2026-12-09",
+  "generated_by": "jnr-research",
+  "slug_rule_note": "slug = venue name lowercased, non-alphanumerics to hyphens (Munich precedent, t_f54d3d31; Chicago T04 convention). The Atlanta tree uses the plain city slug 'atlanta' (per research/atlanta/2027/candidates.json). Parenthetical qualifiers and em-dashes inside candidate names are hyphenated into the slug per the same rule.",
+  "schema_note": "Follows the Munich precedent structure with the Chicago T04 / Dubai T14 / Auckland T24 / Mexico T33 additions: (1) every photo file carries a 'view_kind' derived from filename/alt context — image content NOT visually verified (no vision tooling in this lane; allowlist decisions belong to the photo card, per the T14 ruling); (2) closed-venue rows are RETAINED and labelled with venue_status 'closed' per the card's closed-venue rule — never dropped; (3) fused AV+Wi-Fi verification questions are split into separate screen and wifi kinds per ruling #200. All prices are USD — no FX conversion applies (cities.json: Atlanta currency USD); rate evidence dated 2026-12-09. Discovery captures cited from research/atlanta/2027/captures/discovery/ (AL2 read-only input); deep-dive captures from research/atlanta/2027/captures/venues/ and captures/geo/.",
+  "event_context": "Decentralized AI Day profile (from AL2 candidates.json event_context): 50 attendees; preferred 09:00-21:00, acceptable 09:00-17:00 if the venue is strong; soft budget USD 5,000; planning year 2027; never recommend a date. No scoring in this lane.",
+  "slug": "hi-def-events-of-avondale",
+  "name": "Hi-Def Events of Avondale",
+  "city_slug": "atlanta",
+  "category": "independent-event-venue",
+  "venue_status": "open",
+  "venue_status_note": "Operating independent event venue: hidefatl.com events page + eventective + tagvenue captures 2026-12-08 (AL2, HTTP 200).",
+  "address": "1303 Columbia Drive, Suite D, Decatur, GA 30032",
+  "address_note": "eventective capture: 'Hi-Def Events 1303 Columbia Drive, Suite D, Decatur, GA' + JSON-LD streetAddress '1303 Columbia Drive', addressLocality 'Decatur', addressRegion 'GA', postalCode '30032'; hidefatl capture: 'It is located minutes from downtown Atlanta in the Avondale Estates area of Decatur, Georgia.'; eventective: 'in the Avondale Estates community of Decatur, Georgia'. Neighbourhood variance recorded for deep-dive (round-2 review F7d): the tagvenue capture's map label gives 'Belvedere Park, GA' while the eventective + hidefatl captures give the Avondale Estates area of Decatur — the host-municipality boundary is to confirm at deep-dive.",
+  "address_verified_from": [
+    "captures/discovery/hidef-eventective.html ('1303 Columbia Drive, Suite D, Decatur, GA' + JSON-LD streetAddress/postalCode)",
+    "captures/discovery/hidef-events-about.html ('Avondale Estates area of Decatur, Georgia')"
+  ],
+  "capacity_comfortable": 200,
+  "capacity_basis": "'The venue will have seating for up to 200 guests. Capacity of 300.' (eventective JSON-LD) — the published seating figure covers 50. The venue is a single 4,500 sq ft space with two private suites; tagvenue figures 'Capacity Standing up to 250 Dining up to 205 Cabaret up to 120' are the per-set-up maxima for the same space; 'All rentals include ... Tables (15 Round, 12 Rectangular) - Chairs (150)'.",
+  "capacity_note": "'The space is 4,500 square feet and has a beautiful open floor space, clean lines, a dedicated bridal suite, groom's suite, catering prep area, and plenty of free parking.' (hidefatl) + eventective '300 Capacity $1,495 to $9,200 / Wedding' + 'The venue will have seating for up to 200 guests. Capacity of 300.' + 'All rentals include: - Venue Rental (6 or 8hrs) - Private Suite - Catering Prep area - Tables (15 Round, 12 Rectangular) - Chairs (150) - Blue tooth Speaker - Microphone - Free Parking' + tagvenue 'Minimum booking duration: 2 hours Capacity Standing up to 250 Dining up to 205 Cabaret up to 120 Catering and drinks No in-house catering available External catering allowed Bring your own food or hire a caterer of your choice' + 'from $1999 hire fee / per day' + 'Prices Sunday Open 24 hours from $1999 hire fee per day Per day Open 24 hours from $1999 hire fee per day All prices include sales tax.'",
+  "capacity_public_stated": [
+    {
+      "space": "Venue (single 4,500 sq ft space)",
+      "capacity": "300 capacity; seating up to 200 guests; standing 250 / dining 205 / cabaret 120",
+      "capture": "captures/discovery/hidef-eventective.html",
+      "locator": "'300 Capacity' + 'The venue will have seating for up to 200 guests. Capacity of 300.' + tagvenue 'Capacity Standing up to 250 Dining up to 205 Cabaret up to 120'"
+    },
+    {
+      "space": "Space",
+      "capacity": "4,500 sq ft; two private suites (bridal suite, groom's suite); catering prep area",
+      "capture": "captures/discovery/hidef-events-about.html",
+      "locator": "'The space is 4,500 square feet and has a beautiful open floor space, clean lines, a dedicated bridal suite, groom's suite, catering prep area, and plenty of free parking.'"
+    }
+  ],
+  "screen_status": "partial",
+  "wifi_status": "unknown",
+  "catering_policy": "external_caterers",
+  "recording_suitability": "unknown",
+  "technical_facts": {
+    "screen": {
+      "status": "partial",
+      "evidence": "'All rentals include: ... Blue tooth Speaker - Microphone' (audio); no screen/projector statement. Question at deep-dive.",
+      "captures": [
+        "captures/discovery/hidef-eventective.html"
+      ]
+    },
+    "wifi": {
+      "status": "unknown",
+      "evidence": "No Wi-Fi statement in any capture. Question at deep-dive.",
+      "captures": [
+        "captures/discovery/hidef-eventective.html"
+      ]
+    },
+    "recording": {
+      "status": "unknown",
+      "evidence": "No captured page states recording or streaming permission.",
+      "captures": [
+        "captures/discovery/hidef-events-about.html"
+      ]
+    },
+    "catering": {
+      "status": "external_caterers",
+      "evidence": "tagvenue 'No in-house catering available' + 'External catering allowed Bring your own food or hire a caterer of your choice' + eventective 'Catering Prep area' included in rentals — caterer-hire model.",
+      "captures": [
+        "captures/discovery/hidef-tagvenue.html",
+        "captures/discovery/hidef-eventective.html"
+      ]
+    }
+  },
+  "estimated_cost_usd": 1999,
+  "cost_basis": "tagvenue 'from $1999 hire fee / per day' + 'All prices include sales tax.' — a full-day hire at the published $1,999/day sits inside the USD 5,000 soft budget. eventective 'Hourly Rates $250 per hour' (a 12-hour day would be ~$3,000) + 'Events Bronze Package 300 people max $1,495 - $3,700 per event' + '$1,495 to $9,200 / Wedding'. 'All rentals include: - Venue Rental (6 or 8hrs) ...'. No date recommended.",
+  "cost_local_amount": 1999,
+  "cost_local_currency": "USD",
+  "hourly_rate_usd": 250,
+  "estimated_hours": null,
+  "rate_estimate_note": "'Hourly Rates $250 per hour'; 'Events Bronze Package 300 people max $1,495 - $3,700 per event'; '$1,495 to $9,200 / Wedding'; tagvenue 'from $1999 hire fee / per day' + 'All prices include sales tax.' + 'Minimum booking duration: 2 hours'.",
+  "hourly_rate_local": 250,
+  "rate_currency": "USD",
+  "cost_rate_unit": "day",
+  "cost_evidence": {
+    "value": "tagvenue 'from $1999 hire fee / per day' (tax included); eventective 'Hourly Rates $250 per hour'.",
+    "capture": "captures/discovery/hidef-tagvenue.html",
+    "quotes": [
+      "from $1999 hire fee / per day",
+      "All prices include sales tax."
+    ]
+  },
+  "booking_url": "https://www.hidefatl.com/events--about",
+  "booking_path": {
+    "official": {
+      "route": "eventective 'Phone 678-597-8777'; hidefatl 'events@hidefatl.com' + 'Schedule a Visit' + 'Please contact us for answers to your questions or to schedule an appointment.'",
+      "capture": "captures/discovery/hidef-eventective.html",
+      "quotes": [
+        "Phone 678-597-8777"
+      ],
+      "phone": "678-597-8777",
+      "email": "events@hidefatl.com"
+    },
+    "agency": {
+      "route": "Eventective + Tagvenue listing pages (additional sources).",
+      "captures": [
+        "captures/discovery/hidef-eventective.html",
+        "captures/discovery/hidef-tagvenue.html"
+      ]
+    }
+  },
+  "opening_hours": "tagvenue 'Open 24 hours' per-day rows (published availability); no separate event-access interval.",
+  "closing_time": null,
+  "max_booking_hours": null,
+  "event_window_status": "published",
+  "event_window_evidence": "tagvenue 'Prices Sunday Open 24 hours from $1999 hire fee per day Per day Open 24 hours from $1999 hire fee per day'.",
+  "event_window": {
+    "supports_09_17_day": "YES — tagvenue 'Open 24 hours from $1999 hire fee per day' per-day rows contain the acceptable 09:00-17:00 interval (published availability)",
+    "supports_preferred_09_21": "YES — 'Open 24 hours' contains the preferred 09:00-21:00 interval (published availability)",
+    "note": "'Open 24 hours' per the tagvenue pricing rows — the widest published window among the Atlanta leads (candidate note carried).",
+    "capture": "captures/discovery/hidef-tagvenue.html"
+  },
+  "latitude": 33.7509809,
+  "longitude": -84.2651911,
+  "geo": {
+    "method": "Nominatim geocode of the verified address (1303 Columbia Dr SE, Decatur, GA 30032). Address verified from the eventective capture BEFORE geocoding. The venue node was not found in OSM — the retry resolved to a house node at the address labelled 'Domino's' in OSM: 'Domino's, 1303, Columbia Drive, Decatur' at 33.7509809, -84.2651911 — address-level pin; the OSM label discrepancy is recorded.",
+    "address_verified_from": "captures/discovery/hidef-eventective.html + hidef-events-about.html ('1303 Columbia Drive, Decatur, GA 30032')",
+    "nominatim_result": "Successful query (retry variant): top hit 'Domino's, 1303, Columbia Drive, Decatur' at 33.7509809, -84.2651911 — a house node at the verified address, labelled 'Domino's' in OSM (the venue node is not in OSM; label discrepancy recorded).",
+    "capture": "captures/geo/hi-def-events-of-avondale-nominatim.json",
+    "source_capture": "captures/discovery/hidef-events-about.html",
+    "failed_lookups": [
+      "'Hi-Def Events of Avondale' venue-name query -> no result (venue node not in OSM; retry variant resolved to the house node at 1303 Columbia Drive, OSM label 'Domino's')"
+    ]
+  },
+  "photos": {
+    "operator_gallery": {
+      "source": "Hi-Def Events of Avondale own-site/listing photo candidates (primary discovery capture img tags; HEAD-checked 2026-12-09).",
+      "count": 1,
+      "files": [
+        {
+          "file": "3283135fccf04467823c25a2802d121d.png",
+          "url": "https://site-5agz2dpy.dewsecdn1.dotezcdn.com/uploads/r/247-238-238-238-4-0/3283135fccf04467823c25a2802d121d.png?v=252903061227",
+          "http_status": 200,
+          "verified_on": "2026-12-09",
+          "capture": "captures/discovery/hidef-events-about.html",
+          "view_kind": "venue photo (filename-derived; not visually verified)",
+          "alt": "HDE&#x20;Logo&#x20;2024"
+        }
+      ],
+      "rights": "Operator/listing photography; no image-licence statement in the capture — research reference only.",
+      "captures": [
+        "captures/discovery/hidef-events-about.html"
+      ],
+      "note": "Candidates + view kinds only (filename/alt-derived, NOT visually verified; no vision tooling in this lane). Allowlist + visual verification belong to the photo card, per the T14 ruling."
+    },
+    "wikimedia": "Not used — operator/listing candidates recorded; Wikimedia only where it depicts the room (none selected).",
+    "withheld": []
+  },
+  "food_drink_checks": {
+    "venue_catering": {
+      "status": "external_caterers",
+      "detail": "tagvenue 'No in-house catering available' + 'External catering allowed Bring your own food or hire a caterer of your choice' + eventective 'Catering Prep area' included in rentals — caterer-hire model.",
+      "capture": "captures/discovery/hidef-tagvenue.html",
+      "quotes": [
+        "No in-house catering available"
+      ]
+    },
+    "delivery_allowed": {
+      "status": "allowed_per_source",
+      "detail": "tagvenue 'External catering allowed Bring your own food or hire a caterer of your choice' — outside catering/delivery permitted.",
+      "captures": [
+        "captures/discovery/hidef-tagvenue.html"
+      ]
+    },
+    "alcohol_allowed": {
+      "status": "unknown",
+      "detail": "Unknown — event-licence question; never a desk assignment. Route: venue events office + City of Atlanta event permits for the captured address (1303 Columbia Drive, Decatur, GA 30032 — Avondale Estates area; municipality boundary to confirm at deep-dive); the tax office at the address is not stated in any capture — verify, never a desk assignment.",
+      "captures": [],
+      "question": "Event-licence terms for a community event?"
+    }
+  },
+  "transit": {
+    "status": "unknown",
+    "detail": "No station named in any capture.",
+    "question": "Confirm the nearest MARTA station (Avondale Estates area) at deep-dive.",
+    "captures": [
+      "captures/discovery/hidef-events-about.html"
+    ]
+  },
+  "source_url": "https://www.hidefatl.com/events--about",
+  "source_title": "ABOUT - Events - Hi Def Entertainment: Award Winning Entertainment Services",
+  "source_title_note": "Recorded from the live capture (2026-12-08).",
+  "accessed_on": "2026-12-09",
+  "candidate_source": {
+    "name": "Hi-Def Events of Avondale",
+    "source_url": "https://www.hidefatl.com/events--about",
+    "additional_sources": [
+      "https://www.eventective.com/decatur-ga/hi-def-events-737582.html",
+      "https://www.tagvenue.com/us/rooms/decatur/71382/hi-def-events-of-avondale/event-space"
+    ],
+    "accessed_on": "2026-12-08",
+    "capture": "captures/discovery/hidef-events-about.html",
+    "capacity_public": "eventective '300 Capacity' + 'seating for up to 200 guests'; tagvenue 'Standing up to 250 Dining up to 205 Cabaret up to 120'; hidefatl '4,500 square feet'.",
+    "fit_reason": "Independent 4,500 sq ft event venue with published capacities spanning the target; hourly '$250 per hour' + 'from $1999 hire fee / per day' with 'Open 24 hours' per-day rows — a 09:00-21:00 day is within the published 24-hour availability (the widest published window among the leads). Rentals include tables/chairs/catering prep."
+  },
+  "sources": [
+    {
+      "url": "https://www.hidefatl.com/events--about",
+      "title": "ABOUT - Events - Hi Def Entertainment: Award Winning Entertainment Services",
+      "http_code": 200,
+      "accessed_on": "2026-12-08",
+      "capture": "captures/discovery/hidef-events-about.html",
+      "role": "candidate source: '4,500 square feet ... open floor space ... dedicated bridal suite, groom's suite, catering prep area, and plenty of free parking', 'Avondale Estates area of Decatur, Georgia', events@hidefatl.com + 'Schedule a Visit'"
+    },
+    {
+      "url": "https://www.eventective.com/decatur-ga/hi-def-events-737582.html",
+      "title": "Hi-Def Events - Decatur, GA - Wedding Venue",
+      "http_code": 200,
+      "accessed_on": "2026-12-08",
+      "capture": "captures/discovery/hidef-eventective.html",
+      "role": "additional source: '300 Capacity $1,495 to $9,200 / Wedding', 'seating for up to 200 guests. Capacity of 300.', 'Hourly Rates $250 per hour', 'Bronze Package 300 people max $1,495 - $3,700 per event', 'All rentals include ... Tables/Chairs/Blue tooth Speaker/Microphone', address + JSON-LD, phone 678-597-8777"
+    },
+    {
+      "url": "https://www.tagvenue.com/us/rooms/decatur/71382/hi-def-events-of-avondale/event-space",
+      "title": "Event Space - Hi-Def Events of Avondale - Event Venue Rental - Tagvenue.com",
+      "http_code": 200,
+      "accessed_on": "2026-12-08",
+      "capture": "captures/discovery/hidef-tagvenue.html",
+      "role": "additional source: 'Minimum booking duration: 2 hours', 'Capacity Standing up to 250 Dining up to 205 Cabaret up to 120', 'No in-house catering available', 'External catering allowed', 'from $1999 hire fee / per day', 'Open 24 hours' per-day rows, 'All prices include sales tax.', map label 'Belvedere Park, GA' (neighbourhood variance recorded)"
+    },
+    {
+      "url": "https://nominatim.openstreetmap.org/search?format=jsonv2&limit=3&addressdetails=1&q=1303+Columbia+Dr+SE%2C+Decatur%2C+GA+30032",
+      "title": "Nominatim geocode response (JSON)",
+      "http_code": 200,
+      "accessed_on": "2026-12-09",
+      "capture": "captures/geo/hi-def-events-of-avondale-nominatim.json",
+      "role": "coordinate derivation: house node at the verified address, OSM label 'Domino's' (venue node missing — recorded)"
+    }
+  ],
+  "needs_human_verify": true,
+  "verification_questions": [
+    "Cost: '$1,999/day' (tax included) vs '$250 per hour' vs Bronze Package band '$1,495 - $3,700 per event' — confirm 2027 rates + the 'Venue Rental (6 or 8hrs)' included frame.",
+    "Capacity: single space — seating 200 / cabaret 120 — confirm the 50-person set-up.",
+    "Transit: nearest MARTA station not named — confirm (Avondale Estates area).",
+    "Wi-Fi: no statement — confirm. Recording: permission not stated. Screen: audio-only rentals named (Bluetooth speaker, microphone) — confirm AV.",
+    "Alcohol: route stated; the host-municipality boundary (Avondale Estates vs Belvedere Park label, round-2 review F7d) is to confirm."
+  ],
+  "verification_question_kinds": [
+    "cost",
+    "capacity_confirm",
+    "transit",
+    "wifi",
+    "recording",
+    "screen",
+    "alcohol_licence_confirm",
+    "source_conflict"
+  ],
+  "access_issues": [],
+  "notes": [
+    "Deep-dive: geo venue node missing in OSM — house node at 1303 Columbia Drive labelled 'Domino's' recorded; the municipality boundary variance (Avondale Estates vs Belvedere Park label, round-2 review F7d) is carried for confirmation.",
+    "'Open 24 hours' per the tagvenue pricing rows — the widest published window among the Atlanta leads.",
+    "No git commands run; memory_bank.md untouched (manager-owned); no cards created; other cities' trees untouched."
+  ]
+}

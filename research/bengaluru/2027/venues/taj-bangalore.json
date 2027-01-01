@@ -1,0 +1,337 @@
+{
+  "record": "run-a-venue-deep-dive/1",
+  "city": "bengaluru",
+  "task": "t_cbc8aa87",
+  "generated_at": "2026-12-09",
+  "generated_by": "jnr-research",
+  "slug_rule_note": "slug = venue name lowercased, non-alphanumerics to hyphens (Munich precedent, t_f54d3d31).",
+  "schema_note": "Follows the Munich precedent structure (research/munich/2027/venues/impact-hub-munich.json) and the Chicago T04 set (research/chicago/2027/venues/). Deep-dive research record; the authoritative store-schema gate is the later deep-dive->store bridge.",
+  "event_context": {
+    "event": "Decentralized AI Day",
+    "attendance_target": "50 attendees (BLR2 card contract)",
+    "time_window": "preferred 09:00-21:00; acceptable 09:00-17:00 if the venue is strong (BLR2 card)",
+    "soft_budget": "local INR venue costs scored against the USD 5,000 soft budget per the bengaluru-in cities.json date_window_note; may be exceeded when a venue meets many needs (BLR2 card)",
+    "planning_year": 2027,
+    "date_rule": "never recommend a date (BLR2 card); the 2027 window covers 2027-01-01 through 2027-12-31, Saturday events preferred (cities.json bengaluru-in date_window_note)",
+    "source": "BLR2 card body (scope + hard rules), cities.json bengaluru-in record, and memory_bank.md per-city pipeline rules"
+  },
+  "slug": "taj-bangalore",
+  "name": "Taj Bangalore (near Kempegowda International Airport)",
+  "city_slug": "bengaluru",
+  "category": "hotel-banquet-venue",
+  "venue_status": "open",
+  "venue_status_note": "Open. The Cvent venue page is live (HTTP 200); the official Taj events page returns 403 (Akamai) — the Wayback wrapper (snapshot 2024-11-05) carries the room specifications; the snapshot predates 2027 (recorded).",
+  "address": "Near/opposite Kempegowda International Airport, Devanahalli, Bengaluru, 560300, India",
+  "address_note": "District: cvent JSON-LD 'near kempegowda international airport devanhalli', '560300' [sic 'devanhalli']; the Wayback capture's hotel-address JSON 'addressline1\":\"opposite kempegowda international airport, devanahalli\"' + 'opposite kempegowda international airport, devanahalli, bengaluru, 560300, indiann' [sic 'indiann']. Airport-adjacent, Devanahalli.",
+  "address_verified_from": [
+    "captures/discovery/taj-bangalore-cvent.html (JSON-LD 'near kempegowda international airport devanhalli', '560300')",
+    "captures/discovery/taj-bangalore-events-wayback.html (hotel-address JSON 'opposite kempegowda international airport, devanahalli')"
+  ],
+  "capacity_comfortable": 50,
+  "capacity_basis": "Exact-target room: Meeting Room 7 publishes boardroom 50 / square 50 / classroom 60 — cells exactly at the 50-person target ('up to 125 guests' overall; theatre 75, circular 40, u-shaped 40, reception 125).",
+  "capacity_note": "Grand Ballroom (Wayback) 'up to 1,400 guests' (round table 400, reception 1400, theatre 950, classroom 350, boardroom 180, u-shaped 220, square 250; 873 sq m, 36 m x 23 m, 8 m ceiling); cvent: 'our largest banquet hall being the biggest pillarless banquet hall in bangalore measure 9,400sqft in size and can accommodate up to 1000 people.' + 'Total meeting space 19,224 sq. ft.' + 'Largest room 7,200 sq. ft.' + 'Second largest room 6,200 sq. ft.' + 'Seating capacity 100' + 'Meeting rooms 13' + 'we possess a total of 25,000sqft banquet facility at our hotel.' CONFLICTS recorded: cvent prose 25,000 sq ft vs cvent stats 19,224 sq ft; cvent largest hall 9,400 sq ft / up to 1,000 people (prose) vs 'Largest room 7,200 sq. ft.' (stats) vs Wayback Grand Ballroom up to 1,400 guests. Smaller rooms 'up to 16 guests' (u-shaped/boardroom 16; theatre 14, circular 16, u-shaped 12, boardroom 12).",
+  "capacity_public_stated": [
+    {
+      "space": "Meeting Room 7",
+      "capacity": "up to 125 guests — theatre 75, circular 40, u-shaped 40, classroom 60, reception 125, boardroom 50, square 50 (205 sq m; 30 m x 7 m, 4 m ceiling)",
+      "capture": "captures/discovery/taj-bangalore-events-wayback.html",
+      "locator": "'title: meeting room 7 description: one of the more popular banquet halls in bangalore with its large windows and views making it instantly appealing. perfect for a large gathering or conference, it has every facility a meeting could ever want. specifications: 1: 205 sq m 2: 30 m x 7 m with a 4 m ceiling 3: up to 125 guests seating style 1: theatre: 75 2: circular: 40 3: u-shaped: 40 4: classroom: 60 5: reception: 125 6: boardroom: 50 7: square: 50'"
+    },
+    {
+      "space": "Grand Ballroom",
+      "capacity": "up to 1,400 guests — round table 400, reception 1400, theatre 950, classroom 350, boardroom 180, u-shaped 220, square 250 (873 sq m; 36 m x 23 m, 8 m ceiling)",
+      "capture": "captures/discovery/taj-bangalore-events-wayback.html",
+      "locator": "'title: grand ballroom description: the splendour of the grand ballroom is due to its eight-metre-high ceilings and its pillarless layout' + '1: 873 sq m 2: 36 m x 23 m with a 8 m ceiling 3: up to 1,400 guests seating style 1: round table: 400 2: reception: 1400 3: theatre: 950 4: classroom: 350 5: boardroom: 180 6: u-shaped: 220 7: square: 250'"
+    },
+    {
+      "space": "Venue-wide (cvent)",
+      "capacity": "25,000 sq ft banquet facility prose vs 19,224 sq ft total meeting space stats; 13 meeting rooms; largest hall 9,400 sq ft / up to 1,000 people (prose) vs 7,200 sq ft largest room (stats)",
+      "capture": "captures/discovery/taj-bangalore-cvent.html",
+      "locator": "'we possess a total of 25,000sqft banquet facility at our hotel. our largest banquet hall being the biggest pillarless banquet hall in bangalore measure 9,400sqft in size and can accommodate up to 1000 people.' + 'total meeting space 19,224 sq. ft. largest room 7,200 sq. ft.' + 'meeting rooms 13'"
+    }
+  ],
+  "screen_status": "unknown — no AV/screen statement in the captures.",
+  "wifi_status": "partial — cvent FAQ: 'does venue taj bangalore have free wi-fi? internet is available, and standard wi-fi is included for up to three devices in taj club rooms.' (guest-room scope — meeting-room Wi-Fi not stated); confirm at deep-dive.",
+  "catering_policy": "in-house — cvent amenity 'onsite catering'; price list not published.",
+  "recording_suitability": "unknown — no recording/streaming statement.",
+  "technical_facts": {
+    "screen": {
+      "status": "unknown",
+      "evidence": null,
+      "captures": []
+    },
+    "wifi": {
+      "status": "partial",
+      "evidence": "'internet is available, and standard wi-fi is included for up to three devices in taj club rooms.' (guest-room scope)",
+      "captures": [
+        "captures/discovery/taj-bangalore-cvent.html"
+      ]
+    },
+    "recording": {
+      "status": "unknown",
+      "evidence": null,
+      "captures": []
+    },
+    "catering": {
+      "status": "in_house",
+      "evidence": "'onsite catering' amenity",
+      "captures": [
+        "captures/discovery/taj-bangalore-cvent.html"
+      ]
+    }
+  },
+  "estimated_cost_usd": null,
+  "cost_basis": "unknown — no rental rate published in any capture ('enquire now' / 'request quote' routes only). Question: request the venue quote at deep-dive. Question: request the banquet quote at deep-dive.",
+  "cost_local_amount": null,
+  "cost_local_currency": null,
+  "hourly_rate_usd": null,
+  "estimated_hours": null,
+  "rate_estimate_note": null,
+  "hourly_rate_local": null,
+  "rate_currency": null,
+  "cost_rate_unit": "unknown",
+  "cost_evidence": {
+    "value": null,
+    "status": "No priced terms published on any captured page.",
+    "capture": "captures/discovery/taj-bangalore-cvent.html",
+    "quotes": []
+  },
+  "booking_url": "https://www.tajhotels.com/en-in/hotels/taj-bangalore/meetings-and-event-venues",
+  "booking_path": {
+    "official": {
+      "route": "Wayback snapshot 'enquire now' + 'venue enquiry' routes; cvent 'contact us' + 'request quote'.",
+      "capture": "captures/discovery/taj-bangalore-events-wayback.html",
+      "quotes": [
+        "enquire now"
+      ]
+    },
+    "agency": {
+      "route": "Cvent venue page (third-party booking platform).",
+      "captures": [
+        "captures/discovery/taj-bangalore-cvent.html"
+      ]
+    }
+  },
+  "opening_hours": "Not published in the captures.",
+  "closing_time": null,
+  "max_booking_hours": null,
+  "event_window_status": "unknown",
+  "event_window_evidence": null,
+  "event_window": {
+    "supports_09_17_day": "unknown — no access hours or booking windows published in any capture.",
+    "note": "Question for the venue: what are the access hours on a booked event day (09:00-21:00 preferred, 09:00-17:00 acceptable)?",
+    "capture": "captures/discovery/taj-bangalore-cvent.html"
+  },
+  "latitude": 13.1971021,
+  "longitude": 77.7106532,
+  "geo": {
+    "method": "Nominatim geocode AFTER address verification (cvent JSON-LD 'near kempegowda international airport devanhalli' + Wayback hotel-address JSON 'opposite kempegowda international airport, devanahalli'). Round-2 hit: tourism/hotel node; the Wayback capture's own coordinate strings ('13.197109511375574' / '77.7105194299303', DISP[14]) corroborate the Nominatim pin within ~15 m.",
+    "address_verified_from": "captures/discovery/taj-bangalore-cvent.html (JSON-LD address) + captures/discovery/taj-bangalore-events-wayback.html (hotel-address JSON)",
+    "nominatim_result": "best hit: 'Taj Bangalore, Bangalore International Airport Road' (tourism/hotel) 13.1971021,77.7106532 — venue-level OSM hotel node.",
+    "capture": "captures/geo/taj-bangalore-nominatim.json",
+    "source_capture": "captures/discovery/taj-bangalore-cvent.html",
+    "failed_lookups": [
+      "Taj Bangalore, Kempegowda International Airport, Devanahalli, India",
+      "Taj hotel, Kempegowda International Airport, Bengaluru"
+    ],
+    "lat": 13.1971021,
+    "lon": 77.7106532
+  },
+  "photos": {
+    "operator_gallery": {
+      "source": "Cvent venue page images extracted from the cited capture; view kinds derived from filename/alt, NOT visually verified.",
+      "count": 10,
+      "files": [
+        {
+          "file": "23430cafe04d437f90b3491dd9942056_large!_!82a6a3fafdaf1fb81f9af5400eb19efb.jpg",
+          "url": "https://images.cvent.com/csn/a16c934c-9468-49e5-bc18-e062865527ab/images/23430cafe04d437f90b3491dd9942056_large!_!82a6a3fafdaf1fb81f9af5400eb19efb.jpg?d=1920&amp;f=webp&amp;lossless=false",
+          "alt": "Venue image",
+          "http_status": null,
+          "verified_on": "2026-12-09",
+          "capture": "captures/discovery/taj-bangalore-cvent.html",
+          "view_kind": "room-view (alt-derived; not visually verified)"
+        },
+        {
+          "file": "aebe9f8d3cf34e2182176ede5bc15c2f_large!_!e5298106ade99535fac0be5a21a9062d.jpg",
+          "url": "https://images.cvent.com/csn/a16c934c-9468-49e5-bc18-e062865527ab/images/aebe9f8d3cf34e2182176ede5bc15c2f_large!_!e5298106ade99535fac0be5a21a9062d.jpg?d=1920&amp;f=webp&amp;lossless=false",
+          "alt": "Venue image",
+          "http_status": null,
+          "verified_on": "2026-12-09",
+          "capture": "captures/discovery/taj-bangalore-cvent.html",
+          "view_kind": "room-view (alt-derived; not visually verified)"
+        },
+        {
+          "file": "image",
+          "url": "/venues/_next/image?url=https%3A%2F%2Fimg.youtube.com%2Fvi%2FJvt4Mykcv6Y%2Fhqdefault.jpg&amp;w=1920&amp;q=80",
+          "alt": "Venue image",
+          "http_status": null,
+          "verified_on": "2026-12-09",
+          "capture": "captures/discovery/taj-bangalore-cvent.html",
+          "view_kind": "room-view (alt-derived; not visually verified)"
+        },
+        {
+          "file": "b8e91aa908164e5aaf833035281d802c_large!_!d39a6bf99042398276fc4b9fcfa683ed.jpg",
+          "url": "https://images.cvent.com/csn/a16c934c-9468-49e5-bc18-e062865527ab/images/b8e91aa908164e5aaf833035281d802c_large!_!d39a6bf99042398276fc4b9fcfa683ed.jpg?d=1920&amp;f=webp&amp;lossless=false",
+          "alt": "Venue image",
+          "http_status": null,
+          "verified_on": "2026-12-09",
+          "capture": "captures/discovery/taj-bangalore-cvent.html",
+          "view_kind": "room-view (alt-derived; not visually verified)"
+        },
+        {
+          "file": "23430cafe04d437f90b3491dd9942056_large!_!82a6a3fafdaf1fb81f9af5400eb19efb.jpg",
+          "url": "https://images.cvent.com/csn/a16c934c-9468-49e5-bc18-e062865527ab/images/23430cafe04d437f90b3491dd9942056_large!_!82a6a3fafdaf1fb81f9af5400eb19efb.jpg?d=1920&amp;f=webp&amp;lossless=false",
+          "alt": "Venue image",
+          "http_status": null,
+          "verified_on": "2026-12-09",
+          "capture": "captures/discovery/taj-bangalore-cvent.html",
+          "view_kind": "room-view (alt-derived; not visually verified)"
+        },
+        {
+          "file": "image",
+          "url": "/venues/_next/image?url=https%3A%2F%2Fres.cloudinary.com%2Fhoodheroes-prod%2Fimage%2Fupload%2Fc_scale%2Cw_auto%2Fv1754960255%2Fstandards%2Fcertifications%2F92c52f9e-3ef1-46f1-cebb-08db1bf5a962%2Flogo%2Flogo.png&amp;w=128&amp;q=75",
+          "alt": "Sustainability Certifications",
+          "http_status": null,
+          "verified_on": "2026-12-09",
+          "capture": "captures/discovery/taj-bangalore-cvent.html",
+          "view_kind": "unclassified (filename/alt-derived; not visually verified)"
+        },
+        {
+          "file": "e7852331fb5e485083166e53412b8fa8!_!dad875fd5f6c43f5102e8c3b367d8c87.jpg",
+          "url": "https://images.cvent.com/39d92645a2ba48d4828770bbf2a6d535/pix/rfp/a16c934c946849e5bc18e062865527ab/e7852331fb5e485083166e53412b8fa8!_!dad875fd5f6c43f5102e8c3b367d8c87.jpg?d=1920&amp;f=webp&amp;lossless=false",
+          "alt": "Meeting room image",
+          "http_status": null,
+          "verified_on": "2026-12-09",
+          "capture": "captures/discovery/taj-bangalore-cvent.html",
+          "view_kind": "room-view (alt-derived; not visually verified)"
+        },
+        {
+          "file": "0a6e1ba3de114491bd1bbca1812fb948_LARGE!_!089b22d20a730bb87b7a201daafc3e19.jpg",
+          "url": "https://images.cvent.com/CSN/a16c934c-9468-49e5-bc18-e062865527ab/images/0a6e1ba3de114491bd1bbca1812fb948_LARGE!_!089b22d20a730bb87b7a201daafc3e19.jpg?d=1920&amp;f=webp&amp;lossless=false",
+          "alt": "Meeting room image",
+          "http_status": null,
+          "verified_on": "2026-12-09",
+          "capture": "captures/discovery/taj-bangalore-cvent.html",
+          "view_kind": "room-view (alt-derived; not visually verified)"
+        },
+        {
+          "file": "65c0fd9acccd4a808b7fe17c9897dd8e_medium!_!a3752de7bd721329495d6c44d5766186.jpg",
+          "url": "https://images.cvent.com/csn/a16c934c-9468-49e5-bc18-e062865527ab/images/65c0fd9acccd4a808b7fe17c9897dd8e_medium!_!a3752de7bd721329495d6c44d5766186.jpg?d=1920&amp;f=webp&amp;lossless=false",
+          "alt": "Meeting room image",
+          "http_status": null,
+          "verified_on": "2026-12-09",
+          "capture": "captures/discovery/taj-bangalore-cvent.html",
+          "view_kind": "room-view (alt-derived; not visually verified)"
+        },
+        {
+          "file": "ec1158d0bfc34a03aef264a630fa9bb1!_!222051d5dc8b07043abf0be4d664d09d.jpg",
+          "url": "https://images.cvent.com/39d92645a2ba48d4828770bbf2a6d535/pix/rfp/a16c934c946849e5bc18e062865527ab/ec1158d0bfc34a03aef264a630fa9bb1!_!222051d5dc8b07043abf0be4d664d09d.jpg?d=1920&amp;f=webp&amp;lossless=false",
+          "alt": "Meeting room image",
+          "http_status": null,
+          "verified_on": "2026-12-09",
+          "capture": "captures/discovery/taj-bangalore-cvent.html",
+          "view_kind": "room-view (alt-derived; not visually verified)"
+        }
+      ],
+      "rights": null,
+      "captures": [
+        "captures/discovery/taj-bangalore-cvent.html"
+      ],
+      "note": "Allowlist + visual verification belong to the photo card (#217), per the T14 ruling."
+    },
+    "wikimedia": null,
+    "withheld": []
+  },
+  "food_drink_checks": {
+    "venue_catering": {
+      "status": "in_house",
+      "detail": "cvent amenity 'onsite catering' — in-house catering confirmed; price list not published.",
+      "capture": "captures/discovery/taj-bangalore-cvent.html",
+      "question": "What are the 2027 banquet per-plate rates?"
+    },
+    "delivery_allowed": {
+      "status": "unknown",
+      "detail": "Not stated in any capture.",
+      "question": "May outside delivery be brought in?",
+      "captures": []
+    },
+    "alcohol_allowed": {
+      "status": "unknown_event_licence_question",
+      "detail": "Event-licence question; the venue's own bar/café is never a yes for event service. Route: venue events/catering office + the address's excise/tax office (Karnataka Excise / Commercial Taxes jurisdiction — the specific office for the address is not stated in any capture — verify, never a desk assignment). Address: opposite Kempegowda International Airport, Devanahalli, Bengaluru 560300.",
+      "capture": null,
+      "question": "May alcohol be served at a privately-organised community event (which drinks, who may serve, what licence applies)?"
+    }
+  },
+  "transit": {
+    "status": "partial (airport terminals named with distances; no metro station)",
+    "detail": "cvent: 'easy access from terminal 1, being 300mts away from the hotel with dedicated pedestrian pathway that connects directly to the west wing of the hotel. we recommend availing airport transfer to access terminal 2. terminal 2 is approximately 4km away from the hotel.' — airport terminals named with distances; no metro station in any capture.",
+    "question": "Which Namma Metro station (if any) serves Devanahalli/airport, and what is the last-train time on the event day?",
+    "captures": [
+      "captures/discovery/taj-bangalore-cvent.html"
+    ]
+  },
+  "source_url": "https://www.tajhotels.com/en-in/hotels/taj-bangalore/meetings-and-event-venues",
+  "source_title": "Taj Bangalore | Cvent",
+  "source_title_note": null,
+  "accessed_on": "2026-12-09",
+  "candidate_source": {
+    "name": "Taj Bangalore (near Kempegowda International Airport)",
+    "source_url": "https://www.tajhotels.com/en-in/hotels/taj-bangalore/meetings-and-event-venues",
+    "accessed_on": "2026-12-09",
+    "capture": "captures/discovery/taj-bangalore-cvent.html",
+    "capacity_public": "taj-bangalore-cvent.html: 'our largest banquet hall being the biggest pillarless banquet hall in bangalore measure 9,400sqft in size and can accommodate up to 1000 people.', 'total meeting space 19,224 sq. ft. meeting rooms 13 largest room 7,200 sq. ft. second largest room 6,200 sq. ft. seating capacity 100'; taj-bangalore-events-wayback.html: Grand Ballroom 'up to 1,400 guests seating style 1: round table: 400 2: reception: 1400 3: theatre: 950 4: classroom: 350 5: boardroom: 180 6: u-shaped: 220 7: square: 250'; Meeting Room 7 'up to 125 guests seating style 1: theatre: 75 2: circular: 40 3: u-shaped: 40 4: classroom: 60 5: reception: 125 6: boardroom: 50 7: square: 50'; smaller rooms 'up to 16 guests seating style 1: u-shaped: 16 2: boardroom: 16' + 'up to 16 guests seating style 1: theatre: 14 2: circular: 16 3: u-shaped: 12 4: boardroom: 12'.",
+    "fit_reason": "Meeting Room 7 publishes boardroom 50 / square 50 / classroom 60 — cells exactly at the 50-person target; the Grand Ballroom (125-1,400) and 13 rooms give breakouts. Airport-adjacent (Terminal 1 300mts with a dedicated pedestrian pathway) — convenient for fly-in speakers; the Wayback snapshot (2024-11-05) predates 2027. 'onsite catering' amenity on cvent."
+  },
+  "sources": [
+    {
+      "url": "https://www.cvent.com/venues/bengaluru/luxury-hotel/taj-bangalore/venue-a16c934c-9468-49e5-bc18-e062865527ab",
+      "title": "Taj Bangalore | Cvent",
+      "http_code": "200",
+      "accessed_on": "2026-12-09",
+      "capture": "captures/discovery/taj-bangalore-cvent.html",
+      "role": "candidate source (BLR2 discovery capture): cvent venue page (200) — capacity stats + airport-access prose + 'onsite catering'; Wayback wrapper of the official Taj events page (origin 403 Akamai) — room specifications."
+    },
+    {
+      "url": "https://web.archive.org/web/2024/https://www.tajhotels.com/en-in/hotels/taj-bangalore/meetings-and-event-venues",
+      "title": "Event Spaces &amp; Banquet Halls in Bangalore - Taj Bangalore",
+      "http_code": "200",
+      "accessed_on": "2026-12-09",
+      "capture": "captures/discovery/taj-bangalore-events-wayback.html",
+      "role": "additional source (BLR2 discovery capture)."
+    },
+    {
+      "url": "https://www.tajhotels.com/en-in/hotels/taj-bangalore/meetings-and-event-venues",
+      "title": "Access Denied",
+      "http_code": "403",
+      "accessed_on": "2026-12-09",
+      "capture": "captures/discovery/taj-bangalore-events.html",
+      "role": "additional capture (BLR2 discovery): origin failure evidence kept per the T13/T23/T32 precedent."
+    }
+  ],
+  "needs_human_verify": true,
+  "verification_questions": [
+    "What are the 2027 venue-hire rates for Meeting Room 7 (boardroom 50 / square 50 published)?",
+    "Capacity conflicts: cvent prose '25,000sqft banquet facility' vs stats '19,224 sq. ft.'; largest hall '9,400sqft in size and can accommodate up to 1000 people' (prose) vs 'Largest room 7,200 sq. ft.' (stats) vs Wayback Grand Ballroom 'up to 1,400 guests' — confirm.",
+    "What are the 2027 banquet per-plate rates?",
+    "May outside delivery be brought in?",
+    "May alcohol be served at a privately-organised community event (event-licence question)?",
+    "Which Namma Metro station (if any) serves Devanahalli/airport, and what is the last-train time on the event day?"
+  ],
+  "verification_question_kinds": [
+    "cost_unknown",
+    "capacity_confirm",
+    "catering_policy",
+    "delivery",
+    "alcohol_licence",
+    "transit"
+  ],
+  "access_issues": [
+    "Official tajhotels.com events page returns 403 Akamai ('Access Denied', 455 bytes, kept as failure evidence) — the Wayback wrapper (snapshot 2024-11-05) carries the room data.",
+    "The Wayback snapshot predates 2027 — room data may have changed; confirm at deep-dive.",
+    "[sic] 'devanhalli' (cvent JSON-LD) and 'indiann' (Wayback hotel-address JSON) kept verbatim."
+  ],
+  "notes": [
+    "Airport-adjacent: Terminal 1 300mts with a dedicated pedestrian pathway connecting directly to the hotel's west wing (cvent) — convenient for fly-in speakers.",
+    "13 meeting rooms give breakout headroom; the Grand Ballroom is the largest pillarless hall in Bangalore per the cvent prose."
+  ]
+}

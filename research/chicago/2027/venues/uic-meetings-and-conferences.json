@@ -1,0 +1,287 @@
+{
+  "record": "run-a-venue-deep-dive/1",
+  "city": "chicago",
+  "task": "t_923d4580",
+  "generated_at": "2026-12-06",
+  "generated_by": "jnr-research",
+  "slug_rule_note": "slug = venue name lowercased, non-alphanumerics to hyphens (Munich precedent, t_f54d3d31). For multi-office university entries the slug follows the T03 lead name as used in the evidence filenames (photos/ and geo/). The Munich batch used a country-suffixed city slug ('munich-de'); the Chicago tree uses the plain slug 'chicago'.",
+  "schema_note": "Follows the Munich precedent structure (research/munich/2027/venues/impact-hub-munich.json) with Chicago/T04 additions: (1) every photo file carries a 'view_kind' derived from filename/alt context — image content NOT visually verified (no vision tooling in this lane; allowlist decisions belong to T09/#217); (2) closed-venue rows are retained with venue_status 'closed'; (3) fused AV+Wi-Fi verification questions are split into separate screen and wifi kinds per ruling #200. All prices are USD — no FX conversion applies; rate evidence dated 2026-12-06.",
+  "event_context": "Decentralized AI Day profile (from T03 candidates.json): 50 attendees; preferred 09:00-21:00, acceptable 09:00-17:00; soft budget USD 5,000; planning year 2027; never recommend a date. No scoring in this lane.",
+  "slug": "uic-meetings-and-conferences",
+  "name": "University of Illinois Chicago (UIC) — Meetings & Conferences / Venues & Events",
+  "city_slug": "chicago",
+  "category": "university",
+  "venue_status": "open",
+  "venue_status_note": "Operating university venues: live UIC meetings page, venues page and Student Services Building capacities page captured 2026-12-06. The meetings page states UIC provides space for 'Registered Student Organizations, University departments, and non-university clients' — non-university clients are explicitly eligible. No closure signal on any captured page.",
+  "address": "UIC campus, Near West Side — multiple addresses: Student Center East, 750 S. Halsted St. (Suite B-19); Student Center West, 828 S. Wolcott Ave.; Student Services Building, 1200 W. Harrison St.; Venues office, 525 S Racine Ave.",
+  "address_note": "Meetings page: '750 S. Halsted' and '750 S. Halsted St., Student Center East Suite B-19', '1200 W. Harrison St.', '828 S. Wolcott' (Student Center West); venues page: '525 S Racine Ave.' (Venues office). Nominatim geocoded the Student Center East address (university node).",
+  "address_verified_from": [
+    "captures/discovery/uic-meetings-conferences.html ('750 S. Halsted St., Student Center East Suite B-19', '1200 W. Harrison St.', '828 S. Wolcott')",
+    "captures/discovery/uic-venues-events.html ('525 S Racine Ave.')"
+  ],
+  "capacity_comfortable": 300,
+  "capacity_basis": "Student Services Building meeting rooms — 'lecture of 300 or dinners for 200 guests' (divisible into three rooms with air-walls); Dorin Forum (2,500 seats) and CU1 Arena (up to 8,500) cover larger gatherings",
+  "capacity_note": "SSB meeting rooms (B+C): 'The versatile rooms can accommodate lecture of 300 or dinners for 200 guests. Large air-walls allow the space to be divided into three separate rooms each allowing enough [space]...' (capacities page); 'each room equipped with its own audio and visual components' and 'views of the Chicago Skyline'. Dorin Forum: '2,500 seat venue with 300+ seat conference ro[oms]'; CU1 Arena: 'Up tp 8,500 capacity multi-purpose arena' (source typo 'Up tp' preserved). For a 50-attendee event: SSB rooms (lecture 300 / dinners 200, divisible) are the meeting-room fit; Dorin Forum's 300+ seat conference rooms are the mid option; the arena is far larger than needed.",
+  "capacity_public_stated": [
+    {"space": "SSB Meeting Rooms B+C", "capacity": "lecture of 300 or dinners for 200 guests; divisible into three rooms with air-walls", "capture": "captures/discovery/uic-ssb-capacities.html", "locator": "'The versatile rooms can accommodate lecture of 300 or dinners for 200 guests. Large air-walls allow the space to be divided into three separate rooms'"},
+    {"space": "Dorin Forum", "capacity": "2,500 seat venue with 300+ seat conference rooms", "capture": "captures/discovery/uic-venues-events.html", "locator": "'Dorin Forum' + '2,500 seat venue with 300+ seat conference ro'"},
+    {"space": "CU1 Arena", "capacity": "Up tp 8,500 capacity multi-purpose arena (source typo 'Up tp' preserved)", "capture": "captures/discovery/uic-venues-events.html", "locator": "'Up tp 8,500 capacity multi-purpose arena that hosts'"}
+  ],
+  "screen_status": "confirmed",
+  "wifi_status": "unknown",
+  "catering_policy": "unknown",
+  "recording_suitability": "unknown",
+  "technical_facts": {
+    "screen": {
+      "status": "confirmed",
+      "evidence": "SSB capacities page: 'the space is multi-functional with each room equipped with its own audio and visual components.' — each SSB room has its own audio-visual (screen) equipment. (Split from the fused AV/Wi-Fi question per ruling #200 — no Wi-Fi statement appears in the captures.)",
+      "captures": ["captures/discovery/uic-ssb-capacities.html"]
+    },
+    "wifi": {
+      "status": "unknown",
+      "evidence": "No captured page states event Wi-Fi. Verification question raised — split from the screen question per ruling #200.",
+      "captures": ["captures/discovery/uic-ssb-capacities.html"]
+    },
+    "recording": {
+      "status": "unknown",
+      "evidence": "No captured page states recording or streaming permission.",
+      "captures": ["captures/discovery/uic-ssb-capacities.html"]
+    },
+    "catering": {
+      "status": "unknown",
+      "evidence": "No captured page states a catering policy. Verification question raised.",
+      "captures": []
+    }
+  },
+  "estimated_cost_usd": null,
+  "cost_basis": "unknown",
+  "cost_local_amount": null,
+  "cost_local_currency": null,
+  "hourly_rate_usd": null,
+  "estimated_hours": null,
+  "rate_estimate_note": null,
+  "hourly_rate_local": null,
+  "rate_currency": null,
+  "cost_rate_unit": "unknown",
+  "cost_evidence": {
+    "value": null,
+    "status": "No rental rate published on the captured pages (meetings, venues, SSB capacities — checked 2026-12-06); booking is enquiry-based (uicmeetings@uic.edu / uicvenues@uic.edu). cost_unknown question raised.",
+    "capture": "captures/discovery/uic-meetings-conferences.html",
+    "quotes": []
+  },
+  "booking_url": "https://meetings.uic.edu/",
+  "booking_path": {
+    "official": {
+      "route": "Meetings office: uicmeetings@uic.edu / (312) 965-1708; Venues office: uicvenues@uic.edu / (312) 413-5700. Space is available to 'Registered Student Organizations, University departments, and non-university clients' — non-university clients explicitly eligible.",
+      "capture": "captures/discovery/uic-meetings-conferences.html",
+      "quotes": ["uicmeetings@uic.edu", "(312) 965-1708", "Registered Student Organizations, University departments, and non-university clients"]
+    },
+    "agency": {"route": "None — UIC rents direct via its meetings/venues offices; no booking agency appears on captured pages.", "captures": []}
+  },
+  "opening_hours": "unknown — no public/access hours for event hires published on captured pages",
+  "closing_time": null,
+  "max_booking_hours": null,
+  "event_window_status": "unknown",
+  "event_window_evidence": null,
+  "event_window": {
+    "supports_09_17_day": "unknown — no event access hours published on captured pages.",
+    "note": "Question for the venue: what are the room access hours on a booked day (preferred 09:00-21:00; acceptable 09:00-17:00)?",
+    "capture": "captures/discovery/uic-meetings-conferences.html"
+  },
+  "latitude": 41.8719689,
+  "longitude": -87.6479391,
+  "geo": {
+    "method": "Nominatim geocode of the verified Student Center East address (750 S. Halsted St.). Address verified from the meetings page BEFORE geocoding. Top hit is the university node 'Student Center East, 750, South Halsted Street, Little Italy, Near West Side' — building-level pin for one of several campus addresses (see address_note).",
+    "address_verified_from": "captures/discovery/uic-meetings-conferences.html ('750 S. Halsted St., Student Center East Suite B-19')",
+    "nominatim_result": "Successful address query: university node 'Student Center East, 750, South Halsted Street, Little Italy, Near West Side, Chicago' at 41.8719689, -87.6479391.",
+    "capture": "captures/geo/uic-meetings-and-conferences-nominatim.json",
+    "source_capture": "captures/discovery/uic-meetings-conferences.html",
+    "failed_lookups": []
+  },
+  "photos": {
+    "operator_gallery": {
+      "source": "UIC meetings/venues pages (room slides: MC_Slides_Meet_*; venue tiles: Cardinal/ILARM/Monarch/RM301.3/SCW).",
+      "count": 12,
+      "files": [
+      {
+            "file": "MC_Slides_Meet_Room603.jpg",
+            "url": "https://meetings.uic.edu/wp-content/uploads/sites/224/2018/04/MC_Slides_Meet_Room603.jpg",
+            "http_status": 200,
+            "verified_on": "2026-12-06",
+            "capture": "captures/discovery/uic-meetings-conferences.html",
+            "view_kind": "room (filename/alt-derived; not visually verified)",
+            "alt": ""
+      },
+      {
+            "file": "MC_Slides_Meet_SCWRoom204.jpg",
+            "url": "https://meetings.uic.edu/wp-content/uploads/sites/224/2018/04/MC_Slides_Meet_SCWRoom204.jpg",
+            "http_status": 200,
+            "verified_on": "2026-12-06",
+            "capture": "captures/discovery/uic-meetings-conferences.html",
+            "view_kind": "room (filename/alt-derived; not visually verified)",
+            "alt": ""
+      },
+      {
+            "file": "MC_Slides_Meet_SCWRoom216.jpg",
+            "url": "https://meetings.uic.edu/wp-content/uploads/sites/224/2018/04/MC_Slides_Meet_SCWRoom216.jpg",
+            "http_status": 200,
+            "verified_on": "2026-12-06",
+            "capture": "captures/discovery/uic-meetings-conferences.html",
+            "view_kind": "room (filename/alt-derived; not visually verified)",
+            "alt": ""
+      },
+      {
+            "file": "MC_HomeBanner.jpg",
+            "url": "https://meetings.uic.edu/wp-content/uploads/sites/224/2018/04/MC_HomeBanner.jpg",
+            "http_status": 200,
+            "verified_on": "2026-12-06",
+            "capture": "captures/discovery/uic-meetings-conferences.html",
+            "view_kind": "meeting (filename/alt-derived; not visually verified)",
+            "alt": ""
+      },
+      {
+            "file": "Cardinal1-1090x541.jpg",
+            "url": "https://meetings.uic.edu/wp-content/uploads/sites/224/2024/01/Cardinal1-1090x541.jpg",
+            "http_status": 200,
+            "verified_on": "2026-12-06",
+            "capture": "captures/discovery/uic-meetings-conferences.html",
+            "view_kind": "meeting (filename/alt-derived; not visually verified)",
+            "alt": ""
+      },
+      {
+            "file": "ILARM1-1090x541.jpg",
+            "url": "https://meetings.uic.edu/wp-content/uploads/sites/224/2024/01/ILARM1-1090x541.jpg",
+            "http_status": 200,
+            "verified_on": "2026-12-06",
+            "capture": "captures/discovery/uic-meetings-conferences.html",
+            "view_kind": "meeting (filename/alt-derived; not visually verified)",
+            "alt": ""
+      },
+      {
+            "file": "Monarch1-1090x541.jpg",
+            "url": "https://meetings.uic.edu/wp-content/uploads/sites/224/2024/01/Monarch1-1090x541.jpg",
+            "http_status": 200,
+            "verified_on": "2026-12-06",
+            "capture": "captures/discovery/uic-meetings-conferences.html",
+            "view_kind": "meeting (filename/alt-derived; not visually verified)",
+            "alt": ""
+      },
+      {
+            "file": "RM301.3-1090x541.jpg",
+            "url": "https://meetings.uic.edu/wp-content/uploads/sites/224/2024/01/RM301.3-1090x541.jpg",
+            "http_status": 200,
+            "verified_on": "2026-12-06",
+            "capture": "captures/discovery/uic-meetings-conferences.html",
+            "view_kind": "meeting (filename/alt-derived; not visually verified)",
+            "alt": ""
+      },
+      {
+            "file": "MC_Slides_Meet_SCWThompson.jpg",
+            "url": "https://meetings.uic.edu/wp-content/uploads/sites/224/2018/04/MC_Slides_Meet_SCWThompson.jpg",
+            "http_status": 200,
+            "verified_on": "2026-12-06",
+            "capture": "captures/discovery/uic-meetings-conferences.html",
+            "view_kind": "meeting (filename/alt-derived; not visually verified)",
+            "alt": ""
+      },
+      {
+            "file": "MC_Slides_Meet_SSBconferenceA.jpg",
+            "url": "https://meetings.uic.edu/wp-content/uploads/sites/224/2018/04/MC_Slides_Meet_SSBconferenceA.jpg",
+            "http_status": 200,
+            "verified_on": "2026-12-06",
+            "capture": "captures/discovery/uic-meetings-conferences.html",
+            "view_kind": "meeting (filename/alt-derived; not visually verified)",
+            "alt": ""
+      },
+      {
+            "file": "MC_Slides_Meet_SSBconferenceB.jpg",
+            "url": "https://meetings.uic.edu/wp-content/uploads/sites/224/2018/04/MC_Slides_Meet_SSBconferenceB.jpg",
+            "http_status": 200,
+            "verified_on": "2026-12-06",
+            "capture": "captures/discovery/uic-meetings-conferences.html",
+            "view_kind": "meeting (filename/alt-derived; not visually verified)",
+            "alt": ""
+      },
+      {
+            "file": "SC_Tile_SCW-600x365.jpg",
+            "url": "https://meetings.uic.edu/wp-content/uploads/sites/224/2018/04/SC_Tile_SCW-600x365.jpg",
+            "http_status": 200,
+            "verified_on": "2026-12-06",
+            "capture": "captures/discovery/uic-meetings-conferences.html",
+            "view_kind": "meeting (filename/alt-derived; not visually verified)",
+            "alt": ""
+      }
+],
+      "rights": "University of Illinois Chicago site photography; no image-licence statement recorded — research reference only.",
+      "captures": ["captures/discovery/uic-meetings-conferences.html", "captures/discovery/uic-venues-events.html", "captures/discovery/uic-ssb-capacities.html"],
+      "note": "All candidates returned HTTP 200 on HEAD check (photos-checked/all.tsv, 2026-12-06). Image content not visually verified (no vision tooling in this lane). Allowlist decisions belong to T09 (#217) — candidates recorded only."
+    },
+    "wikimedia": "Not used — operator photography recorded as candidates; Wikimedia only where it depicts the room (none selected).",
+    "withheld": []
+  },
+  "food_drink_checks": {
+    "venue_catering": {
+      "status": "unknown",
+      "detail": "No captured page states a catering policy. University catering is not assumed; verification question raised.",
+      "question": "Is catering provided through UIC (e.g. UIC Dining), and may outside caterers be used for a non-university client event?",
+      "captures": []
+    },
+    "delivery_allowed": {
+      "status": "unknown",
+      "detail": "Not stated on any captured page.",
+      "question": "Are catering deliveries or self-arranged outside caterers allowed for a booked event?",
+      "captures": []
+    },
+    "alcohol_allowed": {
+      "status": "unknown_event_licence_question",
+      "detail": "No captured page states whether alcohol may be served at private events — a university campus has specific alcohol policies, and this is an event-licence question. Never assumed yes. Route: uicmeetings@uic.edu / uicvenues@uic.edu.",
+      "capture": "captures/discovery/uic-meetings-conferences.html",
+      "question": "May alcohol be served at a privately-organised community event on a UIC campus (which drinks, who may serve, what licence/policy applies to non-university clients)?"
+    }
+  },
+  "transit": {
+    "status": "unknown",
+    "detail": "No CTA/Metra station or walking time is published on captured pages. The campus sits in the Near West Side (Nominatim: 'Student Center East, 750, South Halsted Street, Little Italy, Near West Side'); multiple campus addresses exist (750 S. Halsted, 828 S. Wolcott, 1200 W. Harrison, 525 S Racine).",
+    "question": "Which CTA station(s) serve the relevant UIC building(s) (750 S. Halsted / 828 S. Wolcott / 1200 W. Harrison / 525 S Racine), and what are the walking times from each?",
+    "captures": []
+  },
+  "source_url": "https://meetings.uic.edu/",
+  "source_title": "Meetings & Conferences | University of Illinois Chicago",
+  "source_title_note": "Recorded from the live capture (2026-12-06); the raw HTML encodes '&' as '&amp;'. The venues page title is 'University of Illinois Chicago' (Venues & Events section).",
+  "accessed_on": "2026-12-06",
+  "candidate_source": {
+    "name": "University of Illinois Chicago (UIC) — Meetings & Conferences / Venues & Events",
+    "source_url": "https://meetings.uic.edu/",
+    "additional_sources": ["https://venues.uic.edu/", "https://meetings.uic.edu/facilities/student-services-building"],
+    "accessed_on": "2026-12-06",
+    "capture": "captures/discovery/uic-meetings-conferences.html",
+    "capacity_published": "SSB Meeting Rooms B+C: 'lecture of 300 or dinners for 200 guests' (divisible into three rooms); Dorin Forum: 2,500-seat venue; CU1 Arena: up to 8,500 capacity",
+    "fit_reason": "Public research university renting meeting rooms and venues to 'Registered Student Organizations, University departments, and non-university clients'; SSB rooms divide with air-walls for multi-room formats; Dorin Forum and CU1 Arena cover larger gatherings."
+  },
+  "sources": [
+    {"url": "https://meetings.uic.edu/", "title": "Meetings & Conferences | University of Illinois Chicago", "http_code": 200, "accessed_on": "2026-12-06", "capture": "captures/discovery/uic-meetings-conferences.html", "role": "candidate source (discovery capture): eligibility ('Registered Student Organizations, University departments, and non-university clients'), addresses ('750 S. Halsted St., Student Center East Suite B-19', '1200 W. Harrison St.', '828 S. Wolcott'), contacts uicmeetings@uic.edu / (312) 965-1708"},
+    {"url": "https://venues.uic.edu/", "title": "University of Illinois Chicago (Venues & Events)", "http_code": 200, "accessed_on": "2026-12-06", "capture": "captures/discovery/uic-venues-events.html", "role": "additional source: 'Credit Union 1 Arena, Dorin Forum, and campus meeting/conference rooms', Dorin Forum '2,500 seat venue with 300+ seat conference rooms', CU1 Arena 'Up tp 8,500 capacity', '525 S Racine Ave.', uicvenues@uic.edu / (312) 413-5700"},
+    {"url": "https://meetings.uic.edu/facilities/student-services-building", "title": "Student Services Building (UIC meetings)", "http_code": 200, "accessed_on": "2026-12-06", "capture": "captures/discovery/uic-ssb-capacities.html", "role": "additional source: SSB rooms 'each room equipped with its own audio and visual components', 'lecture of 300 or dinners for 200 guests', air-wall divisibility, Chicago Skyline views"},
+    {"url": "https://nominatim.openstreetmap.org/search?format=jsonv2&limit=3&addressdetails=1&q=750+S+Halsted+St%2C+Chicago%2C+IL", "title": "Nominatim geocode response (JSON)", "http_code": 200, "accessed_on": "2026-12-06", "capture": "captures/geo/uic-meetings-and-conferences-nominatim.json", "role": "coordinate derivation: Student Center East university node"}
+  ],
+  "needs_human_verify": true,
+  "verification_questions": [
+    "Cost: no published rate — request a written quote (uicmeetings@uic.edu / uicvenues@uic.edu) for the SSB rooms (lecture 300 / dinners 200) for a 09:00-17:00 day — within the USD 5,000 soft budget?",
+    "Eligibility: confirm the 'non-university clients' route applies to this community event (the meetings page states UIC provides space for 'Registered Student Organizations, University departments, and non-university clients').",
+    "Which building is intended: SSB (1200 W. Harrison), Student Center East/West (750 S. Halsted / 828 S. Wolcott) or Venues office (525 S Racine)?",
+    "Alcohol: may alcohol be served at a privately-organised community event on campus (university alcohol policy + event-licence question — never assumed)?",
+    "Catering: is there a catering policy (UIC Dining, approved list, outside caterers), and are deliveries allowed?",
+    "Wi-Fi/recording: is event Wi-Fi available in the booked rooms, and is self-run recording/streaming permitted? (Screen/A-V is confirmed from 'each room equipped with its own audio and visual components'; Wi-Fi and recording split per ruling #200.)",
+    "Access: what are the room access hours on a booked day (preferred 09:00-21:00; acceptable 09:00-17:00)?",
+    "Transit: which CTA station(s) serve the relevant campus building(s)?"
+  ],
+  "verification_question_kinds": ["cost_unknown", "eligibility", "building_choice", "alcohol_licence", "catering_policy", "wifi", "recording", "availability", "location"],
+  "access_issues": [],
+  "notes": [
+    "CU1 Arena capacity string carries the source typo 'Up tp 8,500' — preserved verbatim per the citation rule.",
+    "The Nominatim pin is the Student Center East building (one of four campus addresses) — address_choice question raised.",
+    "Dorin Forum '2,500 seat venue with 300+ seat conference ro[oms]' — the sentence is cut at the capture boundary; the 300+ figure is recorded as printed.",
+    "Quotes are recorded as exact substrings of the cited captures.",
+    "No git commands run; memory_bank.md untouched (manager-owned); no cards created; other cities' trees untouched."
+  ]
+}

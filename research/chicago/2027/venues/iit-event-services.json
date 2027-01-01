@@ -1,0 +1,187 @@
+{
+  "record": "run-a-venue-deep-dive/1",
+  "city": "chicago",
+  "task": "t_923d4580",
+  "generated_at": "2026-12-06",
+  "generated_by": "jnr-research",
+  "slug_rule_note": "slug = venue name lowercased, non-alphanumerics to hyphens (Munich precedent, t_f54d3d31). For multi-office university entries the slug follows the T03 lead name as used in the evidence filenames (photos/ and geo/). The Munich batch used a country-suffixed city slug ('munich-de'); the Chicago tree uses the plain slug 'chicago'.",
+  "schema_note": "Follows the Munich precedent structure (research/munich/2027/venues/impact-hub-munich.json) with Chicago/T04 additions: (1) every photo file carries a 'view_kind' derived from filename/alt context — image content NOT visually verified (no vision tooling in this lane; allowlist decisions belong to T09/#217); (2) closed-venue rows are retained with venue_status 'closed'; (3) fused AV+Wi-Fi verification questions are split into separate screen and wifi kinds per ruling #200. All prices are USD — no FX conversion applies; rate evidence dated 2026-12-06.",
+  "event_context": "Decentralized AI Day profile (from T03 candidates.json): 50 attendees; preferred 09:00-21:00, acceptable 09:00-17:00; soft budget USD 5,000; planning year 2027; never recommend a date. No scoring in this lane.",
+  "slug": "iit-event-services",
+  "name": "Illinois Institute of Technology (IIT) — Event Services / University Technology Park",
+  "city_slug": "chicago",
+  "category": "university",
+  "venue_status": "open",
+  "venue_status_note": "Operating university venues: live IIT Event Services space-request page and UTP conference-spaces page captured 2026-12-06 with published space types, a ballroom/auditorium capacity statement, UTP location and hours, and contact routes. No closure signal on any captured page.",
+  "address": "Main campus: 10 West 35th Street, Chicago, IL 60616; University Technology Park conference spaces: 3440 South Dearborn Street, Chicago, Illinois",
+  "address_note": "Event Services page footer: '10 West 35th Street Chicago, IL 60616'; UTP page: 'Location and Hours 3440 South Dearborn Street Chicago, Illinois' and the same 10 West 35th Street footer. Nominatim geocoded the main-campus address (university node).",
+  "address_verified_from": [
+    "captures/discovery/iit-event-services.html ('10 West 35th Street Chicago, IL 60616')",
+    "captures/discovery/iit-utp-conference-spaces.html ('3440 South Dearborn Street Chicago, Illinois')"
+  ],
+  "capacity_comfortable": 300,
+  "capacity_basis": "ballroom — 'a ballroom that will accommodate 300 banquet style events'; smaller conference rooms exist ('from conference rooms for smaller to midsized meetings') but their capacities are not stated in the capture; the auditorium seats 836",
+  "capacity_note": "Event Services page: 'There are a variety of meeting spaces available on our campuses, from conference rooms for smaller to midsized meetings, to a ballroom that will accommodate 300 banquet style events, to an auditorium that will seat 836 attendees.' The UTP conference-room capacities are not stated in the capture. For a 50-attendee event: the 'conference rooms for smaller to midsized meetings' are the natural fit (capacities unknown — question raised); the ballroom (300 banquet) and auditorium (836) are larger options.",
+  "capacity_public_stated": [
+    {"space": "Ballroom", "capacity": "300 banquet style events", "capture": "captures/discovery/iit-event-services.html", "locator": "'a ballroom that will accommodate 300 banquet style events'"},
+    {"space": "Auditorium", "capacity": "836 attendees (seated)", "capture": "captures/discovery/iit-event-services.html", "locator": "'an auditorium that will seat 836 attendees'"},
+    {"space": "Conference rooms (smaller/midsized)", "capacity": "not stated in capture — unknown", "capture": "captures/discovery/iit-event-services.html", "locator": "'from conference rooms for smaller to midsized meetings'"},
+    {"space": "UTP conference spaces", "capacity": "not stated in capture — unknown", "capture": "captures/discovery/iit-utp-conference-spaces.html", "locator": "UTP page gives location/hours only ('Location and Hours 3440 South Dearborn Street')"}
+  ],
+  "screen_status": "unknown",
+  "wifi_status": "unknown",
+  "catering_policy": "unknown",
+  "recording_suitability": "unknown",
+  "technical_facts": {
+    "screen": {
+      "status": "unknown",
+      "evidence": "No captured page states screens/projectors per space. Verification question raised — split from the Wi-Fi question per ruling #200.",
+      "captures": ["captures/discovery/iit-event-services.html"]
+    },
+    "wifi": {
+      "status": "unknown",
+      "evidence": "No captured page states event Wi-Fi. Verification question raised — split from the screen question per ruling #200.",
+      "captures": ["captures/discovery/iit-event-services.html"]
+    },
+    "recording": {
+      "status": "unknown",
+      "evidence": "No captured page states recording or streaming permission.",
+      "captures": ["captures/discovery/iit-event-services.html"]
+    },
+    "catering": {
+      "status": "unknown",
+      "evidence": "No captured page states a catering policy. Verification question raised.",
+      "captures": []
+    }
+  },
+  "estimated_cost_usd": null,
+  "cost_basis": "unknown",
+  "cost_local_amount": null,
+  "cost_local_currency": null,
+  "hourly_rate_usd": null,
+  "estimated_hours": null,
+  "rate_estimate_note": null,
+  "hourly_rate_local": null,
+  "rate_currency": null,
+  "cost_rate_unit": "unknown",
+  "cost_evidence": {
+    "value": null,
+    "status": "No rental rate published on the captured pages (event-services, UTP conference-spaces — checked 2026-12-06); booking is enquiry-based (events@illinoistech.edu). cost_unknown question raised.",
+    "capture": "captures/discovery/iit-event-services.html",
+    "quotes": []
+  },
+  "booking_url": "http://www.iit.edu/event-services/space-request",
+  "booking_path": {
+    "official": {
+      "route": "Event Services space-request form; 'Submit an event request by emailing events@illinoistech.edu'; general questions 312-567-3700; summer conferences: summerconferences@illinoistech.edu.",
+      "capture": "captures/discovery/iit-event-services.html",
+      "quotes": ["events@illinoistech.edu", "312-567-3700", "summerconferences@illinoistech.edu"]
+    },
+    "agency": {"route": "None — IIT rents direct via Event Services; no booking agency appears on captured pages.", "captures": []}
+  },
+  "opening_hours": "UTP conference spaces: 'Monday-Friday: 8 a.m.–6 p.m. Saturday: 8 a.m.–1p.m.' (source renders '1p.m.' without space); no hours published for the main-campus event spaces",
+  "closing_time": null,
+  "max_booking_hours": null,
+  "event_window_status": "partial",
+  "event_window_evidence": "captures/discovery/iit-utp-conference-spaces.html — 'Monday-Friday: 8 a.m.–6 p.m. Saturday: 8 a.m.–1p.m.' (UTP Technology Business Center location and hours).",
+  "event_window": {
+    "supports_09_17_day": "likely_for_UTP — UTP hours run 8 a.m.–6 p.m. weekdays, which covers the acceptable 09:00-17:00 window; the preferred 09:00-21:00 window is NOT covered (closes 6 p.m.). Main-campus spaces have no published hours.",
+    "note": "Confirm UTP access hours for the booked day and the hours for the main-campus spaces (preferred 09:00-21:00; acceptable 09:00-17:00).",
+    "capture": "captures/discovery/iit-utp-conference-spaces.html"
+  },
+  "latitude": 41.8370671,
+  "longitude": -87.6250265,
+  "geo": {
+    "method": "Nominatim geocode of the verified main-campus address (10 West 35th Street, Chicago, IL 60616). Address verified from the Event Services page footer BEFORE geocoding. Top hit is the university node 'Illinois Institute of Technology, 10, West 35th Street, Bronzeville, Douglas' — building-level pin for the main campus (UTP is a separate address at 3440 South Dearborn Street — see address_note).",
+    "address_verified_from": "captures/discovery/iit-event-services.html ('10 West 35th Street Chicago, IL 60616')",
+    "nominatim_result": "Successful address query: university node 'Illinois Institute of Technology, 10, West 35th Street, Bronzeville, Douglas, Chicago' at 41.8370671, -87.6250265.",
+    "capture": "captures/geo/iit-event-services-nominatim.json",
+    "source_capture": "captures/discovery/iit-event-services.html",
+    "failed_lookups": []
+  },
+  "photos": {
+    "operator_gallery": {
+      "source": "IIT UTP conference-spaces page (1 image: utp_conference_space_2400x1200_0.jpg).",
+      "count": 1,
+      "files": [
+      {
+            "file": "utp_conference_space_2400x1200_0.jpg",
+            "url": "https://www.iit.edu/sites/default/files/2020-03/utp_conference_space_2400x1200_0.jpg",
+            "http_status": 200,
+            "verified_on": "2026-12-06",
+            "capture": "captures/discovery/iit-utp-conference-spaces.html",
+            "view_kind": "space (filename/alt-derived; not visually verified)",
+            "alt": ""
+      }
+],
+      "rights": "Illinois Institute of Technology site photography; no image-licence statement recorded — research reference only.",
+      "captures": ["captures/discovery/iit-utp-conference-spaces.html"],
+      "note": "The candidate returned HTTP 200 on HEAD check (photos-checked/all.tsv, 2026-12-06). Only one image candidate was extracted from the UTP page — a thin gallery; more room photography likely exists on IIT pages not captured. Image content not visually verified (no vision tooling in this lane). Allowlist decisions belong to T09 (#217) — candidates recorded only."
+    },
+    "wikimedia": "Not used — operator photography recorded as candidates; Wikimedia only where it depicts the room (none selected).",
+    "withheld": []
+  },
+  "food_drink_checks": {
+    "venue_catering": {
+      "status": "unknown",
+      "detail": "No captured page states a catering policy. University catering is not assumed; verification question raised.",
+      "question": "Is catering provided through IIT (e.g. Campus Dining), and may outside caterers be used?",
+      "captures": []
+    },
+    "delivery_allowed": {
+      "status": "unknown",
+      "detail": "Not stated on any captured page.",
+      "question": "Are catering deliveries or self-arranged outside caterers allowed for a booked event?",
+      "captures": []
+    },
+    "alcohol_allowed": {
+      "status": "unknown_event_licence_question",
+      "detail": "No captured page states whether alcohol may be served at private events — a university campus has specific alcohol policies, and this is an event-licence question. Never assumed yes. Route: events@illinoistech.edu / 312-567-3700.",
+      "capture": "captures/discovery/iit-event-services.html",
+      "question": "May alcohol be served at a privately-organised community event on an IIT campus (which drinks, who may serve, what licence/policy applies)?"
+    }
+  },
+  "transit": {
+    "status": "unknown",
+    "detail": "No CTA/Metra station or walking time is published on captured pages. Main campus: 10 West 35th Street, Chicago, IL 60616 (Nominatim: Bronzeville, Douglas); UTP: 3440 South Dearborn Street. T03 transit_note: not stated.",
+    "question": "Which CTA station(s)/bus routes serve 10 West 35th Street (and 3440 South Dearborn Street for UTP), and what are the walking times from each?",
+    "captures": []
+  },
+  "source_url": "http://www.iit.edu/event-services/space-request",
+  "source_title": "Space Request | Illinois Institute of Technology",
+  "source_title_note": "Recorded from the live capture (2026-12-06). The UTP page title is 'Conference Spaces | Illinois Institute of Technology'.",
+  "accessed_on": "2026-12-06",
+  "candidate_source": {
+    "name": "Illinois Institute of Technology (IIT) — Event Services / University Technology Park",
+    "source_url": "http://www.iit.edu/event-services/space-request",
+    "additional_sources": ["http://www.iit.edu/utp/facilities/conference-spaces"],
+    "accessed_on": "2026-12-06",
+    "capture": "captures/discovery/iit-event-services.html",
+    "capacity_published": "Ballroom: 300 banquet style; auditorium: 836 seats; UTP conference-room capacities not stated in capture",
+    "fit_reason": "Private tech university whose Office of Event Services offers 'a variety of meeting spaces ... from conference rooms for smaller to midsized meetings, to a ballroom that will accommodate 300 banquet style events, to an auditorium that will seat 836 attendees'; the UTP Technology Business Center offers conference space at 3440 South Dearborn Street (hours Mon-Fri 8-6, Sat 8-1 per the UTP page)."
+  },
+  "sources": [
+    {"url": "http://www.iit.edu/event-services/space-request", "title": "Space Request | Illinois Institute of Technology", "http_code": 200, "accessed_on": "2026-12-06", "capture": "captures/discovery/iit-event-services.html", "role": "candidate source (discovery capture): 'There are a variety of meeting spaces available on our campuses, from conference rooms for smaller to midsized meetings, to a ballroom that will accommodate 300 banquet style events, to an auditorium that will seat 836 attendees', 'Submit an event request by emailing events@illinoistech.edu', 'Event Questions General questions? 312-567-3700', 'Summer Conferences Inquiries: summerconferences@illinoistech.edu', footer '10 West 35th Street Chicago, IL 60616'"},
+    {"url": "http://www.iit.edu/utp/facilities/conference-spaces", "title": "Conference Spaces | Illinois Institute of Technology", "http_code": 200, "accessed_on": "2026-12-06", "capture": "captures/discovery/iit-utp-conference-spaces.html", "role": "additional source: 'The Technology Business Center at University Technology Park offers st[aff/facility...]', 'Location and Hours 3440 South Dearborn Street Chicago, Illinois', 'Monday-Friday: 8 a.m.–6 p.m. Saturday: 8 a.m.–1p.m.'"},
+    {"url": "https://nominatim.openstreetmap.org/search?format=jsonv2&limit=3&addressdetails=1&q=10+West+35th+Street%2C+Chicago%2C+IL+60616", "title": "Nominatim geocode response (JSON)", "http_code": 200, "accessed_on": "2026-12-06", "capture": "captures/geo/iit-event-services-nominatim.json", "role": "coordinate derivation: main-campus university node"}
+  ],
+  "needs_human_verify": true,
+  "verification_questions": [
+    "Cost: no published rate — request a written quote (events@illinoistech.edu / 312-567-3700) for a 09:00-17:00 day — within the USD 5,000 soft budget?",
+    "Which spaces: main campus (10 W 35th St) conference rooms, the ballroom (300 banquet), the auditorium (836), or UTP (3440 S Dearborn)? UTP conference-room capacities are not stated in the capture.",
+    "Alcohol: may alcohol be served at a privately-organised community event (university alcohol policy + event-licence question — never assumed)?",
+    "Catering: is there a catering policy (IIT Campus Dining, approved list, outside caterers), and are deliveries allowed?",
+    "Screen/Wi-Fi/recording: what AV (screen/projector), Wi-Fi and recording provisions exist for the booked space? (Fused question split per ruling #200.)",
+    "Access: UTP hours are 8 a.m.–6 p.m. weekdays (covers the acceptable 09:00-17:00 window but not the preferred 09:00-21:00) — confirm access hours for the booked space and evening options.",
+    "Transit: which CTA station(s)/bus routes serve 10 West 35th Street (and 3440 South Dearborn Street)?"
+  ],
+  "verification_question_kinds": ["cost_unknown", "space_choice", "alcohol_licence", "catering_policy", "screen", "wifi", "recording", "availability", "location"],
+  "access_issues": [],
+  "notes": [
+    "UTP Saturday hours render as '8 a.m.–1p.m.' in the capture (missing space) — quoted verbatim.",
+    "The UTP page's offer sentence is cut at the capture boundary ('offers st...'); the location/hours lines are the usable facts.",
+    "Only one image candidate was extracted from the UTP page — thin gallery recorded as a gap, not padded.",
+    "Quotes are recorded as exact substrings of the cited captures.",
+    "No git commands run; memory_bank.md untouched (manager-owned); no cards created; other cities' trees untouched."
+  ]
+}

@@ -1,0 +1,299 @@
+{
+  "record": "run-a-venue-deep-dive/1",
+  "city": "atlanta",
+  "task": "t_12516f07",
+  "generated_at": "2026-12-09",
+  "generated_by": "jnr-research",
+  "slug_rule_note": "slug = venue name lowercased, non-alphanumerics to hyphens (Munich precedent, t_f54d3d31; Chicago T04 convention). The Atlanta tree uses the plain city slug 'atlanta' (per research/atlanta/2027/candidates.json). Parenthetical qualifiers and em-dashes inside candidate names are hyphenated into the slug per the same rule.",
+  "schema_note": "Follows the Munich precedent structure with the Chicago T04 / Dubai T14 / Auckland T24 / Mexico T33 additions: (1) every photo file carries a 'view_kind' derived from filename/alt context — image content NOT visually verified (no vision tooling in this lane; allowlist decisions belong to the photo card, per the T14 ruling); (2) closed-venue rows are RETAINED and labelled with venue_status 'closed' per the card's closed-venue rule — never dropped; (3) fused AV+Wi-Fi verification questions are split into separate screen and wifi kinds per ruling #200. All prices are USD — no FX conversion applies (cities.json: Atlanta currency USD); rate evidence dated 2026-12-09. Discovery captures cited from research/atlanta/2027/captures/discovery/ (AL2 read-only input); deep-dive captures from research/atlanta/2027/captures/venues/ and captures/geo/.",
+  "event_context": "Decentralized AI Day profile (from AL2 candidates.json event_context): 50 attendees; preferred 09:00-21:00, acceptable 09:00-17:00 if the venue is strong; soft budget USD 5,000; planning year 2027; never recommend a date. No scoring in this lane.",
+  "slug": "loews-atlanta-hotel",
+  "name": "Loews Atlanta Hotel",
+  "city_slug": "atlanta",
+  "category": "hotel-conference-venue",
+  "venue_status": "open",
+  "venue_status_note": "Operating Midtown hotel: loewshotels.com function-space capture 2026-12-08 (HTTP 200) renders the full room chart; the capacity-charts PDF was fetched at deep-dive (2026-12-09, HTTP 200) and independently confirms the same per-room cells.",
+  "address": "1065 Peachtree Street NE, Atlanta, Georgia, 30309",
+  "address_note": "loews capture: '1065 Peachtree Street NE , Atlanta , Georgia , 30309 Phone: 404-745-5000' + JSON 'street_address\":\"1065 Peachtree Street NE\",\"city_id\":5,\"zip\":\"30309\"' + 'overlooking the heart of midtown Atlanta and Piedmont Park'.",
+  "address_verified_from": [
+    "captures/discovery/loews-atlanta-function-space.html ('1065 Peachtree Street NE , Atlanta , Georgia , 30309' + JSON street_address + zip 30309)"
+  ],
+  "capacity_comfortable": 50,
+  "capacity_basis": "Exact-match chart cells, confirmed by TWO independent sources (rendered HTML chart + capacity-charts PDF): 'Dunwoody 42 × 30 1,260 12 72 36/24 50 40 36 27' + 'Piedmont 38 × 22 836 12 80 36/24 50 40 28 30' + 'Chastain 26 × 30 780 12 66 24/16 50 30 22 21' (PDF header 'Theater Classroom Reception Rounds Conference U-Shape') — Reception 50 exact match in all three rooms. The HTML chart agrees ('Dunwoody ... 50 72 ...', 'Piedmont ... 50 80 ...', 'Chastain ... 50 66 ...'). Ashland Private Dining 'Max Capacity 54' also covers 50 (private dining).",
+  "capacity_note": "'In total, we have two ballrooms plus 10 breakout rooms, ranging from 480 to 1,260 square feet, with two dedicated offices for meeting planners.' PDF chart rows: 'Loews Overlook 12,000 1,000 770'; 'Ellington Ballroom 123 × 90 11,070 950 630/420 1,000 770 90 100'; 'Salon A, B, C, or F 41 × 30 1,230 22 85 72/48 130 90 30 30'; 'Salon D 41 × 90 3,690 22 250 210/140 400 300 55 55'; 'Salon E 41 × 60 2,460 22 140 120/80 275 170 50 50'; 'Ellington Pre-function 145 × 32 4,640 16 500 260'; 'The Terrace 120 × 40 4,800 22 260 340'; 'Mercer Ballroom 105 × 52 5,460 700 300/200 420 360 100 100'; 'Mercer Pre-function 16 × 82 1,312 18 181'; 'Inman 32 × 22 704 12 72 36/24 40 30 36 24'; 'Candler 23 × 22 506 12 24 21/14 15 30 12 8'; 'Ardmore 26 × 22 572 12 54 24/16 30 30 24 21'; 'Pittman 25 × 23 575 12 54 24/16 30 30 24 24'; 'Centennial 32 × 24 768 12 60 24/16 35 30 24 24'; 'Office 1/2 14 × 22 308 12 12 9/6 8 9 8'; 'Executive Boardroom 20 × 24 480 12 18'; 'Midtown 500 10 - - 20 24 24 16 - - 18'; 'Grant 1/2 22x37 836 9 - 48 40 60 60 32 30 24 30'; 'Grant 1 & 2 45x37 1672 9 - 96 90 96 120 - - 48 48'; 'Ashland Private Dining Room ... 54 54'. Prose: 'Dunwoody can seat up to 72.'; 'Ravinia At 924 square feet, this space can seat 65 in style.'; 'You can seat 80 in this medium-sized space that's a comfortable 836 square feet.' (Piedmont); 'Candler is 506 square feet and can accommodate up to 30 people.'; 'Pittman is a comfortable 575 square feet and can seat up to 30 people.'; 'Seat up to 30 in this 572-square-foot space.' (Ardmore); 'Up to 540 people can be hosted at one time within the space.' (Terrace/Overlook context); 'This open-air space is 4,800 square feet and can accommodate up to 340 people.' (The Terrace); 'With dramatic 22-foot ceilings, this gorgeous space is 5,460 square feet and can be divided into three sections and will seat over 600.' (Mercer); 'the latest technology and high-speed Internet access'; 'state-of-the-art equipment'. NOTE: the prose 'Max Capacity N' labels interleave with room cards in the HTML capture — the chart tables (HTML + PDF, which agree) are treated as authoritative; the label ambiguity is recorded. Below-target rooms: Candler 30 theatre / 15 reception, Executive Boardroom conference 15, Midtown 24 theatre, Pittman 30 reception, Ardmore 30 reception, Inman 40 reception, Grant 1/2 48 (prose 'Max Capacity 48'), Centennial 35 prose 'Max Capacity 35'.",
+  "capacity_public_stated": [
+    {
+      "space": "Dunwoody",
+      "capacity": "Reception 50 (exact match); Theater 72; 'Dunwoody can seat up to 72.'",
+      "capture": "captures/venues/loews-atlanta-hotel/loews-capacity-charts.pdf",
+      "locator": "'Dunwoody 42 × 30 1,260 12 72 36/24 50 40 36 27'"
+    },
+    {
+      "space": "Piedmont",
+      "capacity": "Reception 50 (exact match); Theater 80; 'You can seat 80 in this medium-sized space that's a comfortable 836 square feet.'",
+      "capture": "captures/venues/loews-atlanta-hotel/loews-capacity-charts.pdf",
+      "locator": "'Piedmont 38 × 22 836 12 80 36/24 50 40 28 30'"
+    },
+    {
+      "space": "Chastain",
+      "capacity": "Reception 50 (exact match); Theater 66; 'Max Capacity 50' (prose)",
+      "capture": "captures/venues/loews-atlanta-hotel/loews-capacity-charts.pdf",
+      "locator": "'Chastain 26 × 30 780 12 66 24/16 50 30 22 21'"
+    },
+    {
+      "space": "Ravinia",
+      "capacity": "'can seat 65 in style'; chart 'Ravinia 42 × 22 924 12 65 36/24 40 40 36 33'",
+      "capture": "captures/venues/loews-atlanta-hotel/loews-capacity-charts.pdf",
+      "locator": "'Ravinia At 924 square feet, this space can seat 65 in style.'"
+    },
+    {
+      "space": "Ashland Private Dining Room",
+      "capacity": "'Max Capacity 54'",
+      "capture": "captures/discovery/loews-atlanta-function-space.html",
+      "locator": "'Max Capacity 54' (Ashland Private Dining Room)"
+    },
+    {
+      "space": "Venue-wide",
+      "capacity": "'two ballrooms plus 10 breakout rooms, ranging from 480 to 1,260 square feet'",
+      "capture": "captures/discovery/loews-atlanta-function-space.html",
+      "locator": "'In total, we have two ballrooms plus 10 breakout rooms, ranging from 480 to 1,260 square feet, with two dedicated offices for meeting planners.'"
+    }
+  ],
+  "screen_status": "partial",
+  "wifi_status": "confirmed",
+  "catering_policy": "in_house_catering",
+  "recording_suitability": "unknown",
+  "technical_facts": {
+    "screen": {
+      "status": "partial",
+      "evidence": "The capture names 'state-of-the-art equipment' + 'the latest technology' (generic prose); no screen/projector statement. Question at deep-dive.",
+      "captures": [
+        "captures/discovery/loews-atlanta-function-space.html"
+      ]
+    },
+    "wifi": {
+      "status": "confirmed",
+      "evidence": "The capture names 'high-speed Internet access' for the meeting spaces ('our smart-looking spaces are made even smarter thanks to the latest technology and high-speed Internet access') + a 'WiFi' feature checkbox (slug 'wifi', name 'WiFi') + guest-suite 'free Wi-Fi' prose.",
+      "captures": [
+        "captures/discovery/loews-atlanta-function-space.html"
+      ]
+    },
+    "recording": {
+      "status": "unknown",
+      "evidence": "No captured page states recording or streaming permission.",
+      "captures": [
+        "captures/discovery/loews-atlanta-function-space.html"
+      ]
+    },
+    "catering": {
+      "status": "in_house_catering",
+      "evidence": "'When it comes to catering, our menus, and our staff are well-seasoned.' + 'Floor Plans & Capacity Chart Banquet Menu For Catering inquiries, please contact Hanna Bates' + '404-745-5750' + 'we'll help with selecting the right china, linens, and wine pairings'.",
+      "captures": [
+        "captures/discovery/loews-atlanta-function-space.html"
+      ]
+    }
+  },
+  "estimated_cost_usd": null,
+  "cost_basis": "No rental rate in the capture. Question at deep-dive: per-room rates for the exact-50 rooms (Dunwoody/Piedmont/Chastain reception 50).",
+  "cost_local_amount": null,
+  "cost_local_currency": "USD",
+  "hourly_rate_usd": null,
+  "estimated_hours": null,
+  "rate_estimate_note": "No published rate — the capture carries no rate figures.",
+  "hourly_rate_local": null,
+  "rate_currency": "USD",
+  "cost_rate_unit": "unknown",
+  "cost_evidence": {
+    "value": null,
+    "status": "No published rate in the capture.",
+    "capture": "captures/discovery/loews-atlanta-function-space.html",
+    "quotes": []
+  },
+  "booking_url": "https://www.loewshotels.com/atlanta-hotel/meetings/function-space",
+  "booking_path": {
+    "official": {
+      "route": "'For Catering inquiries, please contact Hanna Bates at [email protected] or 404-745-5750' + 'Phone: 404-745-5000' + 'Reservations Phone: 1-877-872-0104' + 'Plan Your Meeting' route.",
+      "capture": "captures/discovery/loews-atlanta-function-space.html",
+      "quotes": [
+        "For Catering inquiries, please contact Hanna Bates"
+      ],
+      "phone": "404-745-5000",
+      "email": null
+    },
+    "agency": {
+      "route": "None — Loews books direct; the Loews Banquet Menu dcatalog link is the venue's own menu portal.",
+      "captures": [
+        "captures/discovery/loews-atlanta-function-space.html"
+      ]
+    }
+  },
+  "opening_hours": "unknown — no published event-access interval in the capture.",
+  "closing_time": null,
+  "max_booking_hours": null,
+  "event_window_status": "unknown",
+  "event_window_evidence": null,
+  "event_window": {
+    "supports_09_17_day": "unknown — no published interval",
+    "supports_preferred_09_21": "unknown — no published interval",
+    "note": "No access hours in the capture.",
+    "capture": "captures/discovery/loews-atlanta-function-space.html"
+  },
+  "latitude": 33.7839377,
+  "longitude": -84.3834800,
+  "geo": {
+    "method": "Nominatim geocode of the verified address (1065 Peachtree St NE, Atlanta, GA 30309). Address verified from the function-space capture address block + JSON BEFORE geocoding. Top hit is an address-level node '1065, Peachtree Street Northeast, Midtown' — address-level pin. The capture's own JSON geocode (33.783366, -84.383188, recorded in the AL2 disposition) is within ~60 m of the Nominatim pin — agreement recorded.",
+    "address_verified_from": "captures/discovery/loews-atlanta-function-space.html (address block + JSON street_address/zip)",
+    "nominatim_result": "Successful query: top hit '1065, Peachtree Street Northeast, Midtown, Atlanta, Fulton County' at 33.7839377, -84.3834800 (address-level pin; the capture's own JSON geocode 33.783366/-84.383188 is within ~60 m — agreement recorded).",
+    "capture": "captures/geo/loews-atlanta-hotel-nominatim.json",
+    "source_capture": "captures/discovery/loews-atlanta-function-space.html",
+    "failed_lookups": []
+  },
+  "photos": {
+    "operator_gallery": {
+      "source": "Loews Atlanta Hotel own-site/listing photo candidates (primary discovery capture img tags; HEAD-checked 2026-12-09).",
+      "count": 4,
+      "files": [
+        {
+          "file": "27276ca7117b15aa97a07583737f265c.jpg",
+          "url": "https://cdn.loewshotels.com/loewshotels.com-2466770763/cms/cache/v2/616dc3603fc26.jpg/400x500/fit;c:125,0,685,700/80/27276ca7117b15aa97a07583737f265c.jpg",
+          "http_status": 200,
+          "verified_on": "2026-12-09",
+          "capture": "captures/discovery/loews-atlanta-function-space.html",
+          "view_kind": "venue photo (filename-derived; not visually verified)",
+          "alt": "A Person Standing In Front Of A Mirror Posing For The Camera"
+        },
+        {
+          "file": "599d5f395da0b.png",
+          "url": "https://cdn.loewshotels.com/loewshotels.com-2466770763/cms/imagepool/599d5f395da0b.png",
+          "http_status": 200,
+          "verified_on": "2026-12-09",
+          "capture": "captures/discovery/loews-atlanta-function-space.html",
+          "view_kind": "venue photo (filename-derived; not visually verified)",
+          "alt": "Atlanta"
+        },
+        {
+          "file": "privacyoptions29x14.png",
+          "url": "https://www.loewshotels.com/skins/skin-prodloews/assets/desktop/images/privacyoptions29x14.png",
+          "http_status": 200,
+          "verified_on": "2026-12-09",
+          "capture": "captures/discovery/loews-atlanta-function-space.html",
+          "view_kind": "venue photo (filename-derived; not visually verified)",
+          "alt": "California Consumer Privacy Act (CCPA) Opt-Out Icon"
+        },
+        {
+          "file": "f9ff0b1a772b774ad3966c92432abdbc.jpg",
+          "url": "https://cdn.loewshotels.com/loewshotels.com-2466770763/cms/cache/v2/5c0fb9e63eed0.jpg/1200x1200/fit/80/f9ff0b1a772b774ad3966c92432abdbc.jpg",
+          "http_status": 200,
+          "verified_on": "2026-12-09",
+          "capture": "captures/discovery/loews-atlanta-function-space.html",
+          "view_kind": "meeting/reception (alt-derived; not visually verified)",
+          "alt": "Ellington meeting space in Loews Atlanta Hotel"
+        }
+      ],
+      "rights": "Operator/listing photography; no image-licence statement in the capture — research reference only.",
+      "captures": [
+        "captures/discovery/loews-atlanta-function-space.html"
+      ],
+      "note": "Candidates + view kinds only (filename/alt-derived, NOT visually verified; no vision tooling in this lane). Allowlist + visual verification belong to the photo card, per the T14 ruling."
+    },
+    "wikimedia": "Not used — operator/listing candidates recorded; Wikimedia only where it depicts the room (none selected).",
+    "withheld": []
+  },
+  "food_drink_checks": {
+    "venue_catering": {
+      "status": "in_house_catering",
+      "detail": "'When it comes to catering, our menus, and our staff are well-seasoned.' + catering inquiries via Hanna Bates (404-745-5750) + Banquet Menu portal. Confirm scope and pricing.",
+      "capture": "captures/discovery/loews-atlanta-function-space.html",
+      "quotes": [
+        "When it comes to catering, our menus, and our staff are well-seasoned."
+      ]
+    },
+    "delivery_allowed": {
+      "status": "unknown",
+      "detail": "Not stated in any capture.",
+      "question": "May outside catering/delivery be brought in?",
+      "captures": []
+    },
+    "alcohol_allowed": {
+      "status": "unknown",
+      "detail": "Unknown — event-licence question; never a desk assignment. Route: venue events office + City of Atlanta event permits for the captured address (1065 Peachtree St NE, Atlanta, GA 30309); the tax office at the address is not stated in any capture — verify, never a desk assignment. 'wine pairings' prose + hotel bars are never a yes for event service.",
+      "captures": [
+        "captures/discovery/loews-atlanta-function-space.html"
+      ],
+      "question": "Event-licence terms for a community event?"
+    }
+  },
+  "transit": {
+    "status": "unknown",
+    "detail": "No station named in any capture (function-space page or PDF).",
+    "question": "Confirm the nearest MARTA station for 1065 Peachtree St NE.",
+    "captures": [
+      "captures/discovery/loews-atlanta-function-space.html"
+    ]
+  },
+  "source_url": "https://www.loewshotels.com/atlanta-hotel/meetings/function-space",
+  "source_title": "Atlanta Meeting Space | Loews Atlanta Hotel",
+  "source_title_note": "Recorded from the live capture (2026-12-08).",
+  "accessed_on": "2026-12-09",
+  "candidate_source": {
+    "name": "Loews Atlanta Hotel",
+    "source_url": "https://www.loewshotels.com/atlanta-hotel/meetings/function-space",
+    "additional_sources": [
+      "//cdn.loewshotels.com/loewshotels.com-2466770763/cms/pressroom/a_080822_latl_meeting_floor_plans_capacity_charts.pdf (fetched at deep-dive, HTTP 200)",
+      "https://Loews-Atlanta.dcatalog.com/v/Banquet-Menu/"
+    ],
+    "accessed_on": "2026-12-08",
+    "capture": "captures/discovery/loews-atlanta-function-space.html",
+    "capacity_public": "rendered HTML chart + capacity-charts PDF (deep-dive): Dunwoody/Piedmont/Chastain Reception 50 exact match; Dunwoody 72 / Ravinia 65 / Piedmont 80 prose seating; Ashland 54; Candler 30; Grant 1/2 48; two ballrooms + 10 breakout rooms 480-1,260 sq ft.",
+    "fit_reason": "Midtown hotel with two ballrooms + 10 breakout rooms and published per-room seating; the deep-dive chart read (HTML + PDF agreeing) resolves the AL2 chart-cell-to-column mapping question — three rooms carry an exact-50 reception cell."
+  },
+  "sources": [
+    {
+      "url": "https://www.loewshotels.com/atlanta-hotel/meetings/function-space",
+      "title": "Atlanta Meeting Space | Loews Atlanta Hotel",
+      "http_code": 200,
+      "accessed_on": "2026-12-08",
+      "capture": "captures/discovery/loews-atlanta-function-space.html",
+      "role": "candidate source: rendered room chart (Ellington/Mercer/Dunwoody/Ravinia/Piedmont/Chastain/Centennial/Candler/Inman/Pittman/Ardmore/Grant/Ashland/Executive Boardroom/Midtown rows), prose seatings, 'two ballrooms plus 10 breakout rooms', catering (Hanna Bates), 'high-speed Internet access', address + JSON geocode, phone 404-745-5000"
+    },
+    {
+      "url": "https://cdn.loewshotels.com/loewshotels.com-2466770763/cms/pressroom/a_080822_latl_meeting_floor_plans_capacity_charts.pdf",
+      "title": "Loews meeting floor plans + capacity charts (PDF, Aug 2022)",
+      "http_code": 200,
+      "accessed_on": "2026-12-09",
+      "capture": "captures/venues/loews-atlanta-hotel/loews-capacity-charts.pdf",
+      "role": "deep-dive capture: independent per-room capacity chart confirming the HTML cells (Dunwoody/Piedmont/Chastain Reception 50 exact match; Ellington/Mercer/Terrace/Overlook rows; room dimensions + ceiling heights)"
+    },
+    {
+      "url": "https://nominatim.openstreetmap.org/search?format=jsonv2&limit=3&addressdetails=1&q=1065+Peachtree+St+NE%2C+Atlanta%2C+GA+30309",
+      "title": "Nominatim geocode response (JSON)",
+      "http_code": 200,
+      "accessed_on": "2026-12-09",
+      "capture": "captures/geo/loews-atlanta-hotel-nominatim.json",
+      "role": "coordinate derivation: address-level pin at the verified address"
+    }
+  ],
+  "needs_human_verify": true,
+  "verification_questions": [
+    "Cost: no published rate — confirm 2027 per-room rates for the exact-50 rooms (Dunwoody/Piedmont/Chastain reception 50).",
+    "Capacity: the prose 'Max Capacity N' labels interleave with room cards in the HTML capture — the chart tables (HTML + PDF, agreeing) are treated as authoritative; confirm. Grant 1/2 48 is below target — confirm combining ('Grant 1 & 2 ... 96').",
+    "Transit: nearest MARTA station not named — confirm.",
+    "Alcohol: event-licence terms (route stated). Recording: permission not stated. Screen: generic 'state-of-the-art equipment' prose — confirm AV.",
+    "Chart PDF vintage is Aug 2022 (a_080822) — confirm 2027 figures."
+  ],
+  "verification_question_kinds": [
+    "cost",
+    "capacity_confirm",
+    "source_conflict",
+    "transit",
+    "alcohol_licence_confirm",
+    "recording",
+    "screen",
+    "rate_vintage"
+  ],
+  "access_issues": [],
+  "notes": [
+    "Deep-dive win: the capacity-charts PDF independently confirms the rendered HTML chart — the AL2 'chart-cell-to-column mapping' question is resolved by two agreeing sources (Reception 50 exact match for Dunwoody/Piedmont/Chastain).",
+    "No git commands run; memory_bank.md untouched (manager-owned); no cards created; other cities' trees untouched."
+  ]
+}

@@ -1,0 +1,217 @@
+{
+ "budget_usd": 5000.0,
+ "city_name": "Istanbul",
+ "city_slug": "istanbul-tr",
+ "country": "Turkey",
+ "currency": "TRY",
+ "timezone": "Europe/Istanbul",
+ "date_window": "2027-01-01 to 2027-12-31",
+ "event_duration_hours": 8,
+ "metro_radius_km": 50,
+ "metro_radius_note": "50 km metro radius is the convention used by comparable cities in this repo. All researched venues are inside the city (Beşiktaş, Şişli, Kadıköy clusters plus two labelled adjacent-district venues: Sarıyer, Güngören).",
+ "target_attendance": 50,
+ "target_date": null,
+ "research_completed_on": "2026-12-13",
+ "workflow_phase": "venue",
+ "currency_assumptions": [
+  "Every printed TRY figure is stored as cost_local_amount/cost_local_currency with the source capture; USD values use the dated FX rate TRY->USD 0.019519 (open.er-api.com, time_last_update_utc \"Sun, 13 Dec 2026 00:02:32 +0000\", capture captures/events/fx-TRY-usd.json).",
+  "No date is selected or proposed; the 2027 planning window covers the whole calendar year; calendar conflicts are contextual evidence only."
+ ],
+ "holiday_and_school_context_note": "Read-only reference: plan-event/references/editions/school_holidays-f8744935.json (sha256 f8744935a6f0978c2d8f563c36ee3f441abdb3702ddd313b4ccb15706019412b; the live registry file references/school_holidays.json hashes to the same edition). Exact jurisdiction keys found in the registry: \"TR\" (21 national public-holiday rows for 2027-01-01..2028-01-01, all attested; 20 rows start in 2027) and \"TR:istanbul\" (10 school-calendar rows from the MEB 2026-2027 genelge and the İstanbul İl MEM Çalışma Takvimi, all attested; plus 4 coverage rows). School year, verbatim from the registry rows: first term ends 22 January 2027 (TR-IST-COV-01); Yarıyıl Tatili 25 January - 5 February 2027 (TR-IST-COV-03 / TR-IST-02); second term 8 February - 25 June 2027 (TR-IST-COV-05 / TR-IST-09); 2. Dönem Ara Tatili 8-12 March 2027 (TR-IST-COV-05 evidence / TR-IST-03). School-break spans in calendar_conflicts.json are copied verbatim from the registry rows, never from prose. This card did not edit, re-derive or re-verify any holiday date.",
+ "events": [
+  {
+   "event_id": "ist-ev-eduai-2027",
+   "event_name": "EduAI 2027 International Conference on Artificial Intelligence and Education",
+   "start_date": "2027-02-04",
+   "end_date": "2027-02-07",
+   "venue": "İstanbul Üniversitesi Beyazıt Merkez Kampüsü",
+   "relevance_class": "ai",
+   "kind": "related",
+   "source_url": "https://www.okan.edu.tr/duyuru/13980/eduai-2027-uluslararasi-egitim-ve-yapay-zeka-konferansi/",
+   "source_title": "EduAI 2027 Uluslararası Yapay Zekâ ve Eğitim Konferansı - İstanbul Okan Üniversitesi",
+   "accessed_on": "2026-12-13",
+   "quoted_spans": [
+    {
+     "capture": "captures/events/eduai-2027-istanbuluni-announcement.txt",
+     "quote": "İstanbul Üniversitesi ev sahipliğinde, Avrupa Birliği tarafından desteklenen EduAI Projesi kapsamında düzenlenecek “EduAI 2027 Uluslararası Yapay Zekâ ve Eğitim Konferansı”, 4–7 Şubat 2027 tarihleri arasında İstanbul Üniversitesi Beyazıt Merkez Kampüsü’nde gerçekleştirilecektir."
+    },
+    {
+     "capture": "captures/events/eduai-2027-project.txt",
+     "quote": "EduAI2027 International Conference on AI and Education 4-7 February 2027 | Istanbul, Türkiye"
+    },
+    {
+     "capture": "captures/events/eduai-2027-project.txt",
+     "quote": "The EduAI2027 International Conference on Artificial Intelligence and Education will take place in Istanbul, Türkiye, from 4 to 7 February 2027, bringing together researchers, educators and practitioners to explore how artificial intelligence is transforming teaching, learning, assessment, research and educational systems."
+    }
+   ],
+   "verification_questions": [
+    "Confirm the 2027 dates, venue hall and registration with the organisers (the İstanbul Üniversitesi official page eduai.istanbul.edu.tr returned a 5,230-byte JavaScript shell at access date; the university announcement capture is a third-party (Okan Üniversitesi) repost of the same announcement).",
+    "The event spans 4–7 February 2027; the İstanbul school mid-year break (registry row TR-IST-02) runs 25 January – 5 February 2027 — the first two days fall inside the school break. Confirm the attendance mix assumption."
+   ]
+  },
+  {
+   "event_id": "ist-ev-afaq-2027",
+   "event_name": "AFAQ AI Youth Conference, Istanbul",
+   "start_date": "2027-04-02",
+   "end_date": "2027-04-04",
+   "venue": "venue not printed in the capture (Istanbul)",
+   "relevance_class": "ai",
+   "kind": "related",
+   "source_url": "https://afaqai.org/",
+   "source_title": "ملتقى آفاق للذكاء الاصطناعي 2027 | AFAQ AI Youth Conference – Istanbul, 2–4 April 2027",
+   "accessed_on": "2026-12-13",
+   "quoted_spans": [
+    {
+     "capture": "captures/events/afaq-ai-2027.txt",
+     "quote": "AFAQ AI Youth Conference – Istanbul, 2–4 April 2027"
+    },
+    {
+     "capture": "captures/events/afaq-ai-2027.html",
+     "quote": "Istanbul · 2–4 April 2027 · Event No. 138"
+    },
+    {
+     "capture": "captures/events/afaq-ai-2027.txt",
+     "quote": "info@afaqai.org · +90 505 060 88 79"
+    }
+   ],
+   "verification_questions": [
+    "No venue is printed in the capture (the og:description metadata line \"Istanbul · 2–4 April 2027 · Event No. 138\" is capture text; the page body is a 226-byte text extract over a 653,650-byte JavaScript-dependent page) — confirm the venue with the organisers.",
+    "Confirm the 2027 agenda and registration; the page prints contact info@afaqai.org and +90 505 060 88 79."
+   ]
+  },
+  {
+   "event_id": "ist-ev-takeoff-2027",
+   "event_name": "Take Off İstanbul 2027 (Take Off Startup Summit)",
+   "start_date": "2027-06-23",
+   "end_date": "2027-06-24",
+   "venue": "venue not printed in the capture (İstanbul)",
+   "relevance_class": "other",
+   "kind": "major_other",
+   "source_url": "https://www.star.com.tr/ekonomi/girisimcilik-ekosisteminin-kuresel-bulusmasi-take-off-istanbul-23-24-haziranda-haber-2055941/",
+   "source_title": "Girişimcilik ekosisteminin küresel buluşması Take Off İstanbul 23-24 haziranda | Star",
+   "accessed_on": "2026-12-13",
+   "quoted_spans": [
+    {
+     "capture": "captures/events/takeoff-star-news.txt",
+     "quote": "Take Off İstanbul, 23-24 Haziran 2027 tarihlerinde dünyanın dört bir yanından girişimleri, yatırımcıları ve teknoloji dünyasının öncü aktörlerini İstanbul'da bir araya getirecek."
+    },
+    {
+     "capture": "captures/events/takeoff-star-news.txt",
+     "quote": "Off İstanbul, özgün yapısı ve küresel vizyonuyla 23-24 Haziran 2027 tarihlerinde girişimcilik dünyasını yeniden İstanbul'da ağırlayacak!"
+    },
+    {
+     "capture": "captures/events/takeoff-2027.txt",
+     "quote": "TAKE OFF 2027 +90 212 501 94 34"
+    }
+   ],
+   "verification_questions": [
+    "Logistics: a two-day city-wide startup summit on 23–24 June 2027 (Wednesday–Thursday) — confirm the venue and expected crowding/hotel demand with the organisers (no venue printed in any capture; the organiser site takeoffistanbul.com/tr/ prints \"TAKE OFF 2027\" and contact details but no date or venue in its captured text).",
+    "Confirm the 2027 dates directly with the organiser before planning around them."
+   ]
+  },
+  {
+   "event_id": "ist-ev-webrazzi-2027",
+   "event_name": "Webrazzi Summit 2027 (18th edition)",
+   "start_date": "2027-10-20",
+   "end_date": "2027-10-20",
+   "venue": "Wyndham Grand İstanbul Levent Hotel & Conference Center",
+   "relevance_class": "other",
+   "kind": "major_other",
+   "source_url": "https://webrazzi.com/etkinlik/2027/summit",
+   "source_title": "Webrazzi Summit 2027",
+   "accessed_on": "2026-12-13",
+   "quoted_spans": [
+    {
+     "capture": "captures/events/webrazzi-summit-2027.txt",
+     "quote": "Türkiye’nin en etkili teknoloji ve girişimcilik konferansı Webrazzi Summit, 20 Ekim 2027’de 18. kez İstanbul’da gerçekleşecek!"
+    },
+    {
+     "capture": "captures/events/webrazzi-summit-2027.txt",
+     "quote": "Wyndham Grand İstanbul Levent Hotel & Conference Center 20 Ekim 2027"
+    }
+   ],
+   "verification_questions": [
+    "Logistics: a one-day major technology and entrepreneurship conference at Wyndham Grand İstanbul Levent Hotel & Conference Center on 20 October 2027 (Wednesday) — confirm hotel/venue demand with the organiser.",
+    "Confirm the agenda; the captured page prints ticket and sponsorship links but no session detail."
+   ]
+  },
+  {
+   "event_id": "ist-ev-icbc-2027",
+   "event_name": "International Conference on Blockchain and Cryptocurrencies (ICBC) Istanbul 2027",
+   "start_date": "2027-08-16",
+   "end_date": "2027-08-17",
+   "venue": "venue not printed in the capture (Istanbul, Turkey)",
+   "relevance_class": "crypto",
+   "kind": "related",
+   "source_url": "https://conferenceindex.org/event/international-conference-on-blockchain-and-cryptocurrencies-icbc-2027-august-istanbul-tr",
+   "source_title": "International Conference on Blockchain and Cryptocurrencies ICBC, August, Istanbul, TR - Conference Index",
+   "accessed_on": "2026-12-13",
+   "quoted_spans": [
+    {
+     "capture": "captures/events/icbc-2027-conferenceindex.txt",
+     "quote": "Cryptocurrencies ICBC on August 16-17, 2027 in Istanbul, Turkey"
+    },
+    {
+     "capture": "captures/events/icbc-2027-conferenceindex.txt",
+     "quote": "Location: Istanbul, Turkey Date: August 16-17, 2027 Final Submission: July 15, 2027 Notification: September 16, 2026 Organization: World Academy of Science, Engineering and Technology"
+    },
+    {
+     "capture": "captures/events/icbc-2027-wired.txt",
+     "quote": "Istanbul, Turkey Istanbul, Turkey Start Date 02/11/2027 Start Time 9:00 AM End Date 02/12/2027 End Time 5:00 PM"
+    }
+   ],
+   "verification_questions": [
+    "Source conflict carried as printed: Conference Index (organiser WASET) prints \"August 16-17, 2027\" while Wired Currencies prints \"Start Date 02/11/2027 ... End Date 02/12/2027\" — confirm the 2027 dates with WASET (the wasset.org programme page returned HTTP 403 at access date).",
+    "No venue printed in either capture — confirm with the organiser."
+   ]
+  },
+  {
+   "event_id": "ist-ev-aie21-2027",
+   "event_name": "AI-ESS-21 Istanbul (AI, Education & Social Sciences conference)",
+   "start_date": "2027-12-25",
+   "end_date": "2027-12-29",
+   "venue": "Swissôtel The Bosphorus Istanbul, Vişnezade, Acısu Sk. NO 19, 34357 Beşiktaş/İstanbul, Turkey",
+   "relevance_class": "ai",
+   "kind": "related",
+   "source_url": "https://www.aaseconference.org/2027-events/ai-ess-21-december-25-29-2027-istanbul-turkey",
+   "source_title": "AI-ESS-21 Istanbul 2027 | AI, Education & Social Science Conference",
+   "accessed_on": "2026-12-13",
+   "quoted_spans": [
+    {
+     "capture": "captures/events/ai-ess-21.txt",
+     "quote": "AI-ESS-21 | December 25–29, 2027 | Istanbul, Turkey"
+    },
+    {
+     "capture": "captures/events/ai-ess-21.txt",
+     "quote": "Venue:  Swissôtel The Bosphorus Istanbul Address: Vişnezade, Acısu Sk. NO 19, 34357 Beşiktaş/İstanbul, Turkey Phone: +90 212 326 11 00"
+    },
+    {
+     "capture": "captures/events/ai-ess-21.txt",
+     "quote": "Date: 12/25/2027 09:00 AM - 12/29/2027 05:00 PM Location Istanbul, İstanbul, Turkey"
+    }
+   ],
+   "verification_questions": [
+    "Confirm the 2027 dates, venue and programme with AASE (the page prints \"session allocations and timings remain subject to refinement\").",
+    "The conference runs 25–29 December 2027 — after the İstanbul school year has ended (registry row TR-IST-09, 25 June 2027)."
+   ]
+  }
+ ],
+ "excluded_candidates_count": 9,
+ "conflicts_summary": [
+  "Event-school: EduAI 2027 (4-7 February 2027) has its first two days inside the TR:istanbul mid-year break (registry row TR-IST-02, 25 January - 5 February 2027, verbatim span copied into calendar_conflicts.json).",
+  "Event-school: Take Off İstanbul (23-24 June 2027) falls inside the school year and ends one day before the printed year-end row (TR-IST-09, 25 June 2027).",
+  "Event-holiday: none of the six included events overlaps an attested national holiday date (TR rows); the weekday census is in _holiday_weekday_census.json.",
+  "Source conflict: ICBC 2027 dates — Conference Index (organiser WASET) \"August 16-17, 2027\" vs Wired Currencies \"Start Date 02/11/2027 ... End Date 02/12/2027\"; both carried as printed with a confirmation question.",
+  "Source conflict: Istanbul Blockchain Week 2027 — the EAK guide capture prints \"Dates and venue awaiting announcement\" while a trip1.com search snippet prints \"Jun 1–2, 2027 · dates TBA\" (aggregator, not captured); the event is excluded for lack of an organiser-dated 2027 edition."
+ ],
+ "gap_disclosure": "See reviewed-inputs.json declared_gaps and evidence_summary.md (declared gaps above sources). Headline gaps: four 2027-dated event leads (IBW 2027, ICGAWAWL 2027, IASEAI'27, Digital Age Tech Summit 2027) are excluded because no capture prints their 2027 dates at access date; one coordinate pin (Regus Beşiktaş) is unsourced after three empty Nominatim queries; several venue lanes are JS shells, 403 walls or aggregator-only (see reviewed-inputs); no closed venues were found among candidates at access date.",
+ "open_questions": [
+  "No date is selected or proposed; every event retains its own verification question.",
+  "Confirm the ICBC 2027 dates with WASET (two captured aggregator dates conflict: August 16-17 vs February 11-12).",
+  "Confirm the İstanbul Blockchain Week 2027 dates and venue with the organiser before the next research pass.",
+  "Confirm the 2027-2028 MEB school calendar when published (the approved registry edition covers 2026-2027 only)."
+ ],
+ "recommendation": {
+  "rationale": "No date or venue is selected. 27 venue records are evidenced across Beşiktaş (7), Şişli (8), Kadıköy (10) and two labelled adjacent-district venues (2); 6 carry a printed TRY rate converted at the dated FX rate (TRY->USD 0.019519, Sun, 13 Dec 2026 00:02:32 +0000) and the rest stay inquiry-based with confirm-cost questions. 6 dated 2027 events are evidenced from captured organiser/announcement sources (4 topic-related: AI x3, crypto x1; plus 2 major-other logistics records: Take Off İstanbul, Webrazzi Summit), each with source_url, accessed_on, verbatim quoted spans and capture paths; 9 candidates were excluded with reasons. 9 community records carry public contact routes ({\"intermittent\": 6, \"active\": 3} activity grades). Tier assignments come from score_venues.py on the validated raw records."
+ }
+}

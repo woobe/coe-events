@@ -1,0 +1,182 @@
+{
+  "record": "run-a-venue-deep-dive/1",
+  "city": "chicago",
+  "task": "t_923d4580",
+  "generated_at": "2026-12-06",
+  "generated_by": "jnr-research",
+  "slug_rule_note": "slug = venue name lowercased, non-alphanumerics to hyphens (Munich precedent, t_f54d3d31). The Munich batch used a country-suffixed city slug ('munich-de'); the Chicago tree uses the plain slug 'chicago' (per research/chicago/2027/candidates.json).",
+  "schema_note": "Follows the Munich precedent structure (research/munich/2027/venues/impact-hub-munich.json) with Chicago/T04 additions: (1) every photo file carries a 'view_kind' derived from filename/alt context — image content NOT visually verified (no vision tooling in this lane; allowlist decisions belong to T09/#217); (2) closed-venue rows are retained with venue_status 'closed'; (3) fused AV+Wi-Fi verification questions are split into separate screen and wifi kinds per ruling #200. All prices are USD — no FX conversion applies; rate evidence dated 2026-12-06.",
+  "event_context": "Decentralized AI Day profile (from T03 candidates.json): 50 attendees; preferred 09:00-21:00, acceptable 09:00-17:00; soft budget USD 5,000; planning year 2027; never recommend a date. No scoring in this lane.",
+  "slug": "worklife-meetings-at-the-mart",
+  "name": "WorkLife Meetings at THE MART (WorkLife Meetings conference center)",
+  "city_slug": "chicago",
+  "category": "conference-venue",
+  "venue_status": "open",
+  "venue_status_note": "Operating conference centre: live venue site (worklifemeetingsatthemart.com, Wix) captured 2026-12-06 with gallery/floorplan and a 'DOWNLOAD PLAN AND ROOM RATES' link; a published tenant rate card PDF (worklife-meetings-rates.pdf, captured 2026-12-06, text layer extractable) lists room-by-room full-day/half-day/2-hour rates; a Room Inquiry Form (Tripleseat) is linked from the venue page. THE MART amenities page describes '15 reservable rooms from 1 person to 300 people'. No closure signal on any captured page.",
+  "address": "222 Merchandise Mart Plaza, Chicago, IL 60654",
+  "address_note": "Venue page gives '222 Merchandise Mart Plaza, Chicago IL 60654' with phone (872) 373-8164. Same building as 1871 (separate bookable venues).",
+  "address_verified_from": [
+    "captures/discovery/worklife-meetings-mart.html ('222 Merchandise Mart Plaza, Chicago IL 60654' + '(872) 373-8164')"
+  ],
+  "capacity_comfortable": 150,
+  "capacity_basis": "seated/standing (Glass (North Half) or Granite (South Half) — the published rooms that comfortably cover 50 attendees below the main-room rate)",
+  "capacity_note": "Flagship main room = Glass & Granite: 'Glass & Granite 300' (max occupancy 300; venue page: 'designed to host events for up to 300 people'; THE MART amenities: 'networking spaces for up to 300 guests'; '15 reservable rooms from 1 person to 300 people'). The rate card splits it: Glass (North Half) 150 and Granite (South Half) 150 — each at $1,800 full day, well inside the USD 5,000 soft budget for 50 attendees. Full rate card (max occupancy | full day | half day | 2-hour): Glass & Granite 300|3,500|1,800|-; Glass (North Half) 150|1,800|900|-; Granite (South Half) 150|1,800|900|-; Quartz 30|1,600|800|-; Limestone 24|1,200|600|-; Marble 14|800|400|250; Bronze 10|400|200|150; Zinc 8|400|200|150; Carbon* 6|400|200|150 (*'Carbon is complimentary when reserved with Glass & Granite'); Brass 6|400|200|150; Alloy 6|400|200|150; Cobalt 6|400|200|150; Steel 3|Complimentary; Stone 3|Complimentary; Copper 3|Complimentary; Focus 1|Complimentary.",
+  "capacity_public_stated": [
+    {"space": "Venue-wide", "capacity": "up to 300 guests / 15 reservable rooms from 1 person to 300 people", "capture": "captures/discovery/mart-amenities.html", "locator": "'15 reservable rooms from 1 person to 300 people with an on-site team available at your service.'"},
+    {"space": "Glass & Granite (main room)", "capacity": "300", "capture": "captures/discovery/worklife-meetings-rates.pdf", "locator": "ROOM SCHEDULE row 'Glass & Granite | 300 | 3,500 | 1,800' (max occupancy | full day rate | half day rate); venue page: 'state-of-the-art AV, designed to host events for up to 300 people'"},
+    {"space": "Glass (North Half) / Granite (South Half)", "capacity": "150 each", "capture": "captures/discovery/worklife-meetings-rates.pdf", "locator": "ROOM SCHEDULE rows 'Glass (North Half) | 150 | 1,800 | 900' and 'Granite (South Half) | 150 | 1,800 | 900'"},
+    {"space": "Quartz", "capacity": "30", "capture": "captures/discovery/worklife-meetings-rates.pdf", "locator": "ROOM SCHEDULE row 'Quartz | 30 | 1,600 | 800'"},
+    {"space": "Marble", "capacity": "14", "capture": "captures/discovery/worklife-meetings-rates.pdf", "locator": "ROOM SCHEDULE row 'Marble | 14 | 800 | 400 | 250'"},
+    {"space": "Focus (smallest)", "capacity": "1", "capture": "captures/discovery/worklife-meetings-rates.pdf", "locator": "ROOM SCHEDULE row 'Focus | 1 | Complimentary | Complimentary | Complimentary'"}
+  ],
+  "screen_status": "confirmed",
+  "wifi_status": "confirmed",
+  "catering_policy": "exclusive_catering_partner",
+  "recording_suitability": "unknown",
+  "technical_facts": {
+    "screen": {
+      "status": "confirmed",
+      "evidence": "Rate card 'INCLUDED TECHNOLOGY / AV CAPABILITIES' list: 'Wired audio/video connectivity', 'On-premise AV manager', 'Assisted listening systems in the Glass & Granite Room', 'In-room light, shade, and AV controls'. Venue page adds 'state-of-the-art AV'. THE MART amenities list 'Screens / Space Dividers' among available equipment.",
+      "captures": ["captures/discovery/worklife-meetings-rates.pdf", "captures/discovery/worklife-meetings-mart.html", "captures/discovery/mart-amenities.html"]
+    },
+    "wifi": {
+      "status": "confirmed",
+      "evidence": "Rate card 'INCLUDED TECHNOLOGY / AV CAPABILITIES' list includes 'High-speed wireless internet'. (Split from the fused AV/Wi-Fi question per ruling #200 — the rate card states them as separate included-technology items.)",
+      "captures": ["captures/discovery/worklife-meetings-rates.pdf"]
+    },
+    "recording": {
+      "status": "unknown",
+      "evidence": "No captured page states recording or streaming permission for hired rooms. The AV list covers presentation equipment, not a recording policy.",
+      "captures": ["captures/discovery/worklife-meetings-rates.pdf"]
+    },
+    "catering": {
+      "status": "exclusive_catering_partner",
+      "evidence": "Rate card FEATURES INCLUDE: 'Exclusive catering partner Marshall's Landing' (raw PDF text encodes the apostrophe as \\222). No statement that outside caterers may be used; delivery policy not published.",
+      "captures": ["captures/discovery/worklife-meetings-rates.pdf"]
+    }
+  },
+  "estimated_cost_usd": 1800,
+  "cost_basis": "published rate card (captures/discovery/worklife-meetings-rates.pdf, accessed 2026-12-06): Glass (North Half) or Granite (South Half), max occupancy 150, full-day rate $1,800 — the published rooms that comfortably cover 50 attendees at the lowest full-day price below the main room. Alternative: Glass & Granite full day $3,500. Both within the USD 5,000 soft budget. No date recommended.",
+  "cost_local_amount": 1800,
+  "cost_local_currency": "USD",
+  "hourly_rate_usd": null,
+  "estimated_hours": null,
+  "rate_estimate_note": "Full-day rates only; the rate card's 2-hour column is blank ('-') for Glass & Granite/Glass/Granite/Quartz/Limestone. Half-day rates: Glass & Granite $1,800; Glass/Granite halves $900; Quartz $800.",
+  "hourly_rate_local": null,
+  "rate_currency": "USD",
+  "cost_rate_unit": "full_day",
+  "cost_evidence": {
+    "value": "Glass & Granite: max occupancy 300, full day $3,500, half day $1,800; Glass (North Half): 150, $1,800 / $900; Granite (South Half): 150, $1,800 / $900; Quartz: 30, $1,600 / $800; Limestone: 24, $1,200 / $600; Marble: 14, $800 / $400 / 2-hour $250; Bronze/Zinc/Carbon*/Brass/Alloy/Cobalt: $400 / $200 / 2-hour $150; Steel/Stone/Copper/Focus: Complimentary. '* Carbon is complimentary when reserved with Glass & Granite'. Footer: 'Tenant Rental Rates'.",
+    "capture": "captures/discovery/worklife-meetings-rates.pdf",
+    "quotes": ["Glass & Granite", "3,500", "1,800", "Tenant Rental Rates", "WorkLife Meetings is a 21,000 sq. ft. conference center"]
+  },
+  "booking_url": "https://www.worklifemeetingsatthemart.com/",
+  "booking_path": {
+    "official": {
+      "route": "Email worklifemeetings@themart.com; phone (872) 373-8164; 'Book your room directly through the Live.Work.Do. app' (liveworkdo.com per rate card); the venue page links a 'Room Inquiry Form' (Tripleseat: https://vornadothemartworklifemeetings.tripleseat.com/party_request/46011).",
+      "capture": "captures/discovery/worklife-meetings-rates.pdf",
+      "quotes": ["worklifemeetings@themart.com", "Book your room directly through the Live.Work.Do. app"],
+      "phone_capture": "captures/discovery/worklife-meetings-mart.html ('(872) 373-8164')",
+      "form_capture": "captures/discovery/worklife-meetings-mart.html ('Room Inquiry Form' link href https://vornadothemartworklifemeetings.tripleseat.com/party_request/46011)"
+    },
+    "agency": {"route": "None — the venue sells direct (Live.Work.Do app / Tripleseat form); no booking agency appears on captured pages.", "captures": []}
+  },
+  "opening_hours": "unknown — no opening/access hours published on the venue page or rate card (the venue page describes a concierge desk and dedicated event team, not hours)",
+  "closing_time": null,
+  "max_booking_hours": null,
+  "event_window_status": "unknown",
+  "event_window_evidence": null,
+  "event_window": {
+    "supports_09_17_day": "unknown — no access hours or booking windows published on captured pages. The rate card sells full-day, half-day and 2-hour slots without naming days or times.",
+    "note": "Question for the venue: what are the access hours on a booked event day (preferred 09:00-21:00; acceptable 09:00-17:00)? max_booking_hours not published.",
+    "capture": "captures/discovery/worklife-meetings-rates.pdf"
+  },
+  "latitude": 41.8885435,
+  "longitude": -87.6353813,
+  "geo": {
+    "method": "Nominatim geocode of the verified address (222 Merchandise Mart Plaza, Chicago, IL). Address verified from the venue page BEFORE geocoding. Top hit is the Merchandise Mart mall node — building-level pin (same building as 1871).",
+    "address_verified_from": "captures/discovery/worklife-meetings-mart.html ('222 Merchandise Mart Plaza, Chicago IL 60654')",
+    "nominatim_result": "Successful address query: mall node 'Merchandise Mart, 222, West Merchandise Mart Plaza, River North, Near North Side, Chicago' at 41.8885435, -87.6353813.",
+    "capture": "captures/geo/worklife-meetings-at-the-mart-nominatim.json",
+    "source_capture": "captures/discovery/worklife-meetings-mart.html",
+    "failed_lookups": []
+  },
+  "photos": {
+    "operator_gallery": {
+      "source": "THE MART site (themart.com, captured via the WorkLife venue page's building content) and the WorkLife venue page (Wix).",
+      "count": 3,
+      "files": [
+        {"file": "THE-MART-Transformation_The-Founders-Room.webp", "url": "https://www.themart.com/wp-content/uploads/2023-07-04_THE-MART-Transformation_The-Founders-Room_Courtesy-Gensler-Gillian-Fry-and-THE-MART-scaled.webp", "http_status": 200, "verified_on": "2026-12-06", "capture": "captures/discovery/worklife-meetings-mart.html", "view_kind": "room/meeting-space (filename-derived — 'The Founders Room'; not visually verified)"},
+        {"file": "Marshalls-Landing-1.png", "url": "https://www.themart.com/wp-content/uploads/2023/02/Marshalls-Landing-1.png", "http_status": 200, "verified_on": "2026-12-06", "capture": "captures/discovery/worklife-meetings-mart.html", "view_kind": "catering-partner-space (filename-derived — Marshall's Landing, the exclusive catering partner; not visually verified)"},
+        {"file": "Food-Hall.png", "url": "https://www.themart.com/wp-content/uploads/2023/02/Food-Hall.png", "http_status": 200, "verified_on": "2026-12-06", "capture": "captures/discovery/worklife-meetings-mart.html", "view_kind": "building-amenity (filename-derived — THE MART food hall; not visually verified)"}
+      ],
+      "rights": "THE MART / WorkLife site assets; no image-licence statement in the captures — research reference only.",
+      "captures": ["captures/discovery/worklife-meetings-mart.html", "captures/discovery/mart-amenities.html"],
+      "note": "The WorkLife venue page is a Wix site whose photo URLs are mostly logo/favicon crops (excluded as non-room assets); the three room-relevant images above come from the building site content captured alongside. The rate card links a 'video tour' QR ('Scan for a video tour of the venue') — not captured. Image content not visually verified; allowlist decisions belong to T09 (#217) — candidates recorded only."
+    },
+    "wikimedia": "Not used — operator/building galleries take precedence (rule: Wikimedia only where it depicts the room).",
+    "withheld": []
+  },
+  "food_drink_checks": {
+    "venue_catering": {
+      "status": "exclusive_catering_partner",
+      "detail": "Rate card: 'Exclusive catering partner Marshall's Landing'. The venue page also notes 'Upon arrival, guests are welcomed at the WorkLife Concierge Desk'. No in-house kitchen statement; the exclusive-partner wording implies events are catered through Marshall's Landing.",
+      "capture": "captures/discovery/worklife-meetings-rates.pdf",
+      "quotes": ["Exclusive catering partner", "Marshall\\222s Landing"]
+    },
+    "delivery_allowed": {
+      "status": "unknown",
+      "detail": "Not stated on any captured page. With an exclusive catering partner named, whether outside caterers or deliveries may be used is not published.",
+      "question": "Are catering deliveries or self-arranged outside caterers allowed, given the exclusive catering partner (Marshall's Landing)?",
+      "captures": []
+    },
+    "alcohol_allowed": {
+      "status": "unknown_event_licence_question",
+      "detail": "No captured page states whether alcohol may be served at private events (the word does not appear in the rate card or venue page content). Alcohol is an event-licence question — never assumed yes. Route: worklifemeetings@themart.com / (872) 373-8164.",
+      "capture": "captures/discovery/worklife-meetings-rates.pdf",
+      "question": "May alcohol be served at a privately-organised community event (which drinks, who may serve, what licence applies)?"
+    }
+  },
+  "transit": {
+    "status": "confirmed",
+    "detail": "Venue page: 'The building is easily reached via CTA trains and buses, including a direct second-floor connection to the Brown and Purple Lines. It&rsquo;s also a short walk to Ogilvie and Union Station for Metra service' (raw capture encodes the apostrophe as &rsquo;). Building amenities page: 'THE MART has unbeatable public transit access with a dedicated CTA Brown Line stop in-building and Metra stations within a short walk.' Stations: Brown & Purple Lines (in-building second-floor connection); Metra at Ogilvie and Union Station (short walk).",
+    "captures": ["captures/discovery/worklife-meetings-mart.html", "captures/discovery/mart-amenities.html"]
+  },
+  "source_url": "https://www.worklifemeetingsatthemart.com/",
+  "source_title": "WorkLife Meetings at THE MART | Conferencing Center in vibrant city of Chicago",
+  "source_title_note": "Recorded as the rendered page title from the live capture (2026-12-06).",
+  "accessed_on": "2026-12-06",
+  "candidate_source": {
+    "name": "THE MART — WorkLife Meetings conference center",
+    "source_url": "https://www.worklifemeetingsatthemart.com/",
+    "accessed_on": "2026-12-06",
+    "capture": "captures/discovery/worklife-meetings-mart.html",
+    "capacity_public": "WorkLife Meetings: 'networking spaces for up to 300 guests' (rate card); main room Glass & Granite max occupancy 300; THE MART: '15 reservable rooms from 1 person to 300 people' (amenities page)",
+    "fit_reason": "21,000 sq ft conference center inside THE MART with '15 reservable rooms from 1 person to 300 people', on-site AV/event coordination and catering partner Marshall's Landing; the published tenant rate card gives a 300-capacity main room (Glass & Granite) at $3,500 full day / $1,800 half day, mid rooms from $400, and 1-3-person rooms free."
+  },
+  "sources": [
+    {"url": "https://www.worklifemeetingsatthemart.com/", "title": "WorkLife Meetings at THE MART | Conferencing Center in vibrant city of Chicago", "http_code": 200, "accessed_on": "2026-12-06", "capture": "captures/discovery/worklife-meetings-mart.html", "role": "candidate source (discovery capture): address, phone (872) 373-8164, transit (Brown/Purple direct connection, Ogilvie/Union Metra), 'state-of-the-art AV, designed to host events for up to 300 people', concierge desk, 'DOWNLOAD PLAN AND ROOM RATES', Room Inquiry Form (Tripleseat) link"},
+    {"url": "https://www.worklifemeetingsatthemart.com/_files/ugd/d03a04_690c268675574da9a49bce0e8382c4b7.pdf", "title": "WorkLife Meetings rate card (PDF)", "http_code": 200, "accessed_on": "2026-12-06", "capture": "captures/discovery/worklife-meetings-rates.pdf", "role": "rate card: full room schedule (Glass & Granite 300|$3,500|$1,800 … Focus 1|Complimentary), included technology/AV (wired A/V, high-speed wireless internet, on-premise AV manager, assisted listening), exclusive catering partner Marshall's Landing, contact worklifemeetings@themart.com, Live.Work.Do app booking; text layer extractable with stdlib zlib (no pdftotext on this host)"},
+    {"url": "https://www.themart.com/amenities/", "title": "THE MART amenities", "http_code": 200, "accessed_on": "2026-12-06", "capture": "captures/discovery/mart-amenities.html", "role": "building facts: '15 reservable rooms from 1 person to 300 people'; transit 'dedicated CTA Brown Line stop in-building'; equipment lists (screens/space dividers, theater/auditorium seating)"},
+    {"url": "https://www.choosechicago.com/listing/worklife-meetings-at-the-mart/", "title": "Choose Chicago listing", "http_code": 200, "accessed_on": "2026-12-06", "capture": "captures/discovery/worklife-choosechicago.html", "role": "directory corroboration (T03 additional source)"},
+    {"url": "https://nominatim.openstreetmap.org/search?format=jsonv2&limit=3&addressdetails=1&q=222+Merchandise+Mart+Plaza%2C+Chicago%2C+IL", "title": "Nominatim geocode response (JSON)", "http_code": 200, "accessed_on": "2026-12-06", "capture": "captures/geo/worklife-meetings-at-the-mart-nominatim.json", "role": "coordinate derivation: Merchandise Mart mall node at the verified address"}
+  ],
+  "needs_human_verify": true,
+  "verification_questions": [
+    "Cost: confirm 2027 rates — the captured rate card is a 'Tenant Rental Rates' card (accessed 2026-12-06); request a written quote for Glass (North Half) or Granite (South Half) (150 cap) or Glass & Granite (300 cap) for a 09:00-17:00 day including AV — within the USD 5,000 soft budget?",
+    "Alcohol: may alcohol be served at a privately-organised community event (event-licence question — never assumed)?",
+    "Catering: is the exclusive catering partner (Marshall's Landing) mandatory, and are outside caterers or deliveries ever allowed?",
+    "Recording: is self-run recording/streaming permitted in hired rooms?",
+    "Access: what are the event access hours (preferred 09:00-21:00; acceptable 09:00-17:00)? No hours published.",
+    "Bookability: confirm the Live.Work.Do app / Tripleseat Room Inquiry Form is the current booking route for a community event (not just tenant bookings — the card is headed 'Tenant Rental Rates')."
+  ],
+  "verification_question_kinds": ["cost", "alcohol_licence", "catering_policy", "recording", "availability", "booking_terms"],
+  "access_issues": [],
+  "notes": [
+    "The rate card is headed 'Tenant Rental Rates' (footer of captures/discovery/worklife-meetings-rates.pdf) — it may price tenant (Merchandise Mart tenants) bookings differently from public/community hires; flagged for verification.",
+    "PDF text was extracted with a stdlib zlib script (no pdftotext/tesseract on this host); the rate table row 'Glass & Granite | 300 | 3,500 | 1,800' quoted by T03 was re-verified against the extracted text layer on 2026-12-06.",
+    "The rate card's peak/off-season wording was not present; only full-day/half-day/2-hour columns (2-hour blank for the large rooms).",
+    "Quotes are recorded as exact substrings of the cited captures; PDF text chunks are joined where the extraction split phrases across chunks (e.g. 'Exclusive catering partner' + 'Marshall\\222s Landing').",
+    "No git commands run; memory_bank.md untouched (manager-owned); no cards created; other cities' trees untouched."
+  ]
+}

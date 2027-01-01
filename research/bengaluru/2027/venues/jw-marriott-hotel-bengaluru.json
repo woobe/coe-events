@@ -1,0 +1,309 @@
+{
+  "record": "run-a-venue-deep-dive/1",
+  "city": "bengaluru",
+  "task": "t_cbc8aa87",
+  "generated_at": "2026-12-09",
+  "generated_by": "jnr-research",
+  "slug_rule_note": "slug = venue name lowercased, non-alphanumerics to hyphens (Munich precedent, t_f54d3d31).",
+  "schema_note": "Follows the Munich precedent structure (research/munich/2027/venues/impact-hub-munich.json) and the Chicago T04 set (research/chicago/2027/venues/). Deep-dive research record; the authoritative store-schema gate is the later deep-dive->store bridge.",
+  "event_context": {
+    "event": "Decentralized AI Day",
+    "attendance_target": "50 attendees (BLR2 card contract)",
+    "time_window": "preferred 09:00-21:00; acceptable 09:00-17:00 if the venue is strong (BLR2 card)",
+    "soft_budget": "local INR venue costs scored against the USD 5,000 soft budget per the bengaluru-in cities.json date_window_note; may be exceeded when a venue meets many needs (BLR2 card)",
+    "planning_year": 2027,
+    "date_rule": "never recommend a date (BLR2 card); the 2027 window covers 2027-01-01 through 2027-12-31, Saturday events preferred (cities.json bengaluru-in date_window_note)",
+    "source": "BLR2 card body (scope + hard rules), cities.json bengaluru-in record, and memory_bank.md per-city pipeline rules"
+  },
+  "slug": "jw-marriott-hotel-bengaluru",
+  "name": "JW Marriott Hotel Bengaluru",
+  "city_slug": "bengaluru",
+  "category": "hotel-banquet-venue",
+  "venue_status": "open",
+  "venue_status_note": "Open. The Marriott events page is live (HTTP 200) and publishes the capacity chart + catering price list + FAQ; the Cvent venue page (200) corroborates.",
+  "address": "24/1 Vittal Mallya Road, UB City, Bengaluru, India, 560001",
+  "address_note": "District: both captures agree — marriott events capture '24/1 vittal mallya road, bengaluru, india, 560001'; cvent JSON-LD '24/1 vittal mallya road ub city', '560001'. UB City / Vittal Mallya Road, central Bengaluru.",
+  "address_verified_from": [
+    "captures/discovery/jw-marriott-blr-events.html ('24/1 vittal mallya road, bengaluru, india, 560001')",
+    "captures/discovery/jw-marriott-blr-cvent.html (JSON-LD '24/1 vittal mallya road ub city', '560001')"
+  ],
+  "capacity_comfortable": 50,
+  "capacity_basis": "Exact-target room: the Living Room publishes u-shape 50 — the 50-person target sits inside published cells (theater 90 / schoolroom 60 / conference 80 / u-shape 50 / reception 100 / banquet 100).",
+  "capacity_note": "JW Lawns (outdoor) '334.7x255.9x- 7954.6 600 300 150 150 1500 800'; venue stats '10 event rooms 1120 sq mt total event space 1500 capacity largest space 10 breakout rooms'; FAQ 'jw marriott hotel bengaluru has 10 event rooms.' + 'the largest capacity event room is the jw lawns. it has a capacity of 1500.'; cvent: Grand Ballroom row '500 120 320 500 180 240' under 'maximum capacity u-shape banquet rounds theater classroom boardroom', 'total meeting space 12,056 sq. ft. guest rooms 281', 'available meeting rooms 10'. The marriott '1120 sq mt total event space' equals the cvent '12,056 sq. ft.' (1120 sq mt ≈ 12,055 sq ft) — consistent.",
+  "capacity_public_stated": [
+    {
+      "space": "The Living Room",
+      "capacity": "1902 sq ft — theater 90, schoolroom 60, conference 80, u-shape 50, reception 100, banquet 100",
+      "capture": "captures/discovery/jw-marriott-blr-events.html",
+      "locator": "'the living room 79.4x24x36.1 1902 90 60 80 50 100 100' + legend 'the living room dimensions (lxwxh) 79.4x24x36.1 area (sq.ft) 1902 theater 90 schoolroom 60 conference 80 u-shape 50 reception 100 banquet 100'"
+    },
+    {
+      "space": "JW Lawns (outdoor)",
+      "capacity": "7954.6 sq ft — 600, 300, 150, 150, 1500, 800 (largest space)",
+      "capture": "captures/discovery/jw-marriott-blr-events.html",
+      "locator": "'jw lawns 334.7x255.9x- 7954.6 600 300 150 150 1500 800' + FAQ 'the largest capacity event room is the jw lawns. it has a capacity of 1500.'"
+    },
+    {
+      "space": "Grand Ballroom (cvent)",
+      "capacity": "5,016.0 sq ft — 85.3 x 59.1 sq. ft., 105.0 ft ceiling; 500 / 120 / 320 / 500 / 180 / 240 under maximum capacity u-shape banquet rounds theater classroom boardroom",
+      "capture": "captures/discovery/jw-marriott-blr-cvent.html",
+      "locator": "'the grand ballroom 5,016.0 sq. ft. 85.3 x 59.1 sq. ft. 105.0 ft. 500 120 320 500 180 240'"
+    },
+    {
+      "space": "Venue-wide",
+      "capacity": "10 event rooms / 1120 sq mt total event space / 1500 capacity largest space / 10 breakout rooms; cvent total meeting space 12,056 sq. ft.",
+      "capture": "captures/discovery/jw-marriott-blr-events.html",
+      "locator": "'10 event rooms 1120 sq mt total event space 1500 capacity largest space 10 breakout rooms'"
+    }
+  ],
+  "screen_status": "partial — venue prose 'choose a bengaluru city centre event venue with modern av technology and high-speed wi-fi' + the chain-generic equipment list ('35mm projector av technician film projector with screen lcd panel lcd projector microphone overhead projector pa system tv tv production service provider teleconferencing video camera videoconferencing'); confirm room-level AV at deep-dive.",
+  "wifi_status": "yes (venue-level claim) — 'high-speed wi-fi' per the venue prose on the marriott events capture.",
+  "catering_policy": "in-house — published catering services price list (INR per person): afternoon break ₹1000.00, coffee break ₹1000.00, continental breakfast ₹1250.00, dinner ₹2500.00, full breakfast ₹1250.00, lunch ₹2000.00, reception ₹2000.00; plus 'dedicated catering, state-of-the-art facilities, and expert planning assistance for all business & social gatherings' prose. Venue rental rates unknown.",
+  "recording_suitability": "unknown — no recording/streaming statement; the equipment list includes videoconferencing capability (chain-generic).",
+  "technical_facts": {
+    "screen": {
+      "status": "partial",
+      "evidence": "'modern av technology' (venue prose) + chain-generic equipment list 'audio-visual equipment 35mm projector av technician film projector with screen lcd panel lcd projector'",
+      "captures": [
+        "captures/discovery/jw-marriott-blr-events.html"
+      ]
+    },
+    "wifi": {
+      "status": "yes",
+      "evidence": "'choose a bengaluru city centre event venue with modern av technology and high-speed wi-fi'",
+      "captures": [
+        "captures/discovery/jw-marriott-blr-events.html"
+      ]
+    },
+    "recording": {
+      "status": "unknown",
+      "evidence": null,
+      "captures": []
+    },
+    "catering": {
+      "status": "in_house",
+      "evidence": "catering services price list 'afternoon break:₹1000.00 / person coffee break:₹1000.00 / person continental breakfast:₹1250.00 / person dinner:₹2500.00 / person full breakfast:₹1250.00 / person lunch:₹2000.00 / person reception:₹2000.00 / person'",
+      "captures": [
+        "captures/discovery/jw-marriott-blr-events.html"
+      ]
+    }
+  },
+  "estimated_cost_usd": null,
+  "cost_basis": "unknown for venue rental — no rental rate published in any capture. Catering per-person price list published (INR): the capture carries the only complete INR per-person catering list among the hotel leads. Orientation only: 50 pax × reception ₹2,000 = ₹100,000 ≈ 1079.10 USD at INR->USD 0.010791 (captures/venues/fx-inr-usd-2026-12-09.json, time_last_update_utc 'Wed, 09 Dec 2026 00:02:32 +0000') — catering only, venue rental extra; confirm 2027 rates at deep-dive.",
+  "cost_local_amount": null,
+  "cost_local_currency": null,
+  "hourly_rate_usd": null,
+  "estimated_hours": null,
+  "rate_estimate_note": "Catering orientation: 50 pax × reception ₹2,000/person = ₹100,000 ≈ 1079.10 USD (FX INR->USD 0.010791, captures/venues/fx-inr-usd-2026-12-09.json). Venue rental rates not published — cost_unknown question raised.",
+  "hourly_rate_local": null,
+  "rate_currency": null,
+  "cost_rate_unit": "unknown — venue rental not published; catering per-person price list published (INR)",
+  "cost_evidence": {
+    "value": null,
+    "status": "No venue-rental rate published. Catering per-person price list published on the marriott events capture.",
+    "capture": "captures/discovery/jw-marriott-blr-events.html",
+    "quotes": [
+      "afternoon break:₹1000.00 / person coffee break:₹1000.00 / person continental breakfast:₹1250.00 / person dinner:₹2500.00 / person full breakfast:₹1250.00 / person lunch:₹2000.00 / person reception:₹2000.00 / person"
+    ]
+  },
+  "booking_url": "https://marriott.com/en-us/hotels/blrjw-jw-marriott-hotel-bengaluru/events",
+  "booking_path": {
+    "official": {
+      "route": "Marriott events page 'start planning your meetings or events here' route + JSON-LD reserveaction target marshacode 'blrjw'; cvent 'request quote' route (telephone field empty).",
+      "capture": "captures/discovery/jw-marriott-blr-events.html",
+      "quotes": [
+        "start planning your meetings or events here"
+      ]
+    },
+    "agency": {
+      "route": "Cvent venue page (third-party booking platform).",
+      "captures": [
+        "captures/discovery/jw-marriott-blr-cvent.html"
+      ]
+    }
+  },
+  "opening_hours": "Not published in the captures.",
+  "closing_time": null,
+  "max_booking_hours": null,
+  "event_window_status": "unknown",
+  "event_window_evidence": null,
+  "event_window": {
+    "supports_09_17_day": "unknown — no access hours or booking windows published in any capture.",
+    "note": "Question for the venue: what are the access hours on a booked event day (09:00-21:00 preferred, 09:00-17:00 acceptable)?",
+    "capture": "captures/discovery/jw-marriott-blr-events.html"
+  },
+  "latitude": 12.9724281,
+  "longitude": 77.5949595,
+  "geo": {
+    "method": "Nominatim geocode AFTER address verification (marriott events capture + cvent JSON-LD agree on 24/1 Vittal Mallya Road, UB City). Round-2 retry hit: tourism/hotel node; the marriott capture's own coordinate strings ('12.9725810' / '77.5951990', DISP[14]) corroborate the Nominatim pin within ~30 m.",
+    "address_verified_from": "captures/discovery/jw-marriott-blr-events.html ('24/1 vittal mallya road, bengaluru, india, 560001') + captures/discovery/jw-marriott-blr-cvent.html (JSON-LD)",
+    "nominatim_result": "best hit: 'JW Marriott, Vittal Mallya Road, D'Souza Layout, Shanthala Nagar' (tourism/hotel) 12.9724281,77.5949595 — venue-level OSM hotel node.",
+    "capture": "captures/geo/jw-marriott-hotel-bengaluru-nominatim.json",
+    "source_capture": "captures/discovery/jw-marriott-blr-events.html",
+    "failed_lookups": [
+      "24/1 Vittal Mallya Road, UB City, Bengaluru, Karnataka 560001, India",
+      "JW Marriott Hotel Bengaluru, Vittal Mallya Road, India",
+      "JW Marriott, Vittal Mallya Road, Bengaluru"
+    ],
+    "lat": 12.9724281,
+    "lon": 77.5949595
+  },
+  "photos": {
+    "operator_gallery": {
+      "source": "Marriott events page images extracted from the cited capture; view kinds derived from filename/alt, NOT visually verified.",
+      "count": 7,
+      "files": [
+        {
+          "file": "jw_logo_L_W.png",
+          "url": "https://cache.marriott.com/content/dam/marriott-digital/jw/global-property-shared/en_us/logo/assets/jw_logo_L_W.png",
+          "alt": "",
+          "http_status": null,
+          "verified_on": "2026-12-09",
+          "capture": "captures/discovery/jw-marriott-blr-events.html",
+          "view_kind": "logo/icon (not a room view)"
+        },
+        {
+          "file": "jw_logo_L.png",
+          "url": "https://cache.marriott.com/content/dam/marriott-digital/jw/global-property-shared/en_us/logo/assets/jw_logo_L.png",
+          "alt": "JW Marriott Logo",
+          "http_status": null,
+          "verified_on": "2026-12-09",
+          "capture": "captures/discovery/jw-marriott-blr-events.html",
+          "view_kind": "logo/icon (not a room view)"
+        },
+        {
+          "file": "pdt-0513-DCA-125892172130576.png",
+          "url": "/content/dam/marriott-digital/digital-merchandising/us-canada/en_us/cobrand-cards/assets/pdt-0513-DCA-125892172130576.png",
+          "alt": "Credit Card",
+          "http_status": null,
+          "verified_on": "2026-12-09",
+          "capture": "captures/discovery/jw-marriott-blr-events.html",
+          "view_kind": "unclassified (filename/alt-derived; not visually verified)"
+        },
+        {
+          "file": "blrjw-pre-function-3314-hor-wide.jpg",
+          "url": "https://cache.marriott.com/content/dam/marriott-renditions/BLRJW/blrjw-pre-function-3314-hor-wide.jpg?output-quality=70&amp;interpolation=progressive-bilinear&amp;downsize=2880px:*",
+          "alt": "Pre-Function Living Room",
+          "http_status": null,
+          "verified_on": "2026-12-09",
+          "capture": "captures/discovery/jw-marriott-blr-events.html",
+          "view_kind": "room-view (alt-derived; not visually verified)"
+        },
+        {
+          "file": "blrjw-ceremony-setup-3708-hor-wide.jpg",
+          "url": "https://cache.marriott.com/content/dam/marriott-renditions/BLRJW/blrjw-ceremony-setup-3708-hor-wide.jpg?output-quality=70&amp;interpolation=progressive-bilinear&amp;downsize=1920px:*",
+          "alt": "JW Lawns - Ceremony Setup",
+          "http_status": null,
+          "verified_on": "2026-12-09",
+          "capture": "captures/discovery/jw-marriott-blr-events.html",
+          "view_kind": "unclassified (filename/alt-derived; not visually verified)"
+        },
+        {
+          "file": "ausjw-dining-0067-hor-clsc.jpg",
+          "url": "https://cache.marriott.com/content/dam/marriott-renditions/AUSJW/ausjw-dining-0067-hor-clsc.jpg?output-quality=70&amp;interpolation=progressive-bilinear&amp;downsize=1200px:*",
+          "alt": "private dining austin",
+          "http_status": null,
+          "verified_on": "2026-12-09",
+          "capture": "captures/discovery/jw-marriott-blr-events.html",
+          "view_kind": "dining (alt-derived; not visually verified)"
+        },
+        {
+          "file": "bonvoy-marriott-bonvoy-logo-33903.svg",
+          "url": "https://cache.marriott.com/content/dam/marriott-digital/bonvoy/global/en_us/logo/internal/assets/bonvoy-marriott-bonvoy-logo-33903.svg",
+          "alt": "Marriott Bonvoy Logo",
+          "http_status": null,
+          "verified_on": "2026-12-09",
+          "capture": "captures/discovery/jw-marriott-blr-events.html",
+          "view_kind": "logo/icon (not a room view)"
+        }
+      ],
+      "rights": null,
+      "captures": [
+        "captures/discovery/jw-marriott-blr-events.html"
+      ],
+      "note": "Allowlist + visual verification belong to the photo card (#217), per the T14 ruling."
+    },
+    "wikimedia": null,
+    "withheld": []
+  },
+  "food_drink_checks": {
+    "venue_catering": {
+      "status": "in_house",
+      "detail": "Published catering services price list (INR per person) — in-house catering confirmed by the price list itself.",
+      "capture": "captures/discovery/jw-marriott-blr-events.html",
+      "question": "Confirm the 2027 per-person catering rates for a 50-pax event."
+    },
+    "delivery_allowed": {
+      "status": "unknown",
+      "detail": "Not stated in any capture.",
+      "question": "May outside delivery be brought in?",
+      "captures": []
+    },
+    "alcohol_allowed": {
+      "status": "unknown_event_licence_question",
+      "detail": "Event-licence question; the venue's own bar/café is never a yes for event service. Route: venue events/catering office + the address's excise/tax office (Karnataka Excise / Commercial Taxes jurisdiction — the specific office for the address is not stated in any capture — verify, never a desk assignment). Address: 24/1 Vittal Mallya Road, UB City, Bengaluru 560001.",
+      "capture": null,
+      "question": "May alcohol be served at a privately-organised community event (which drinks, who may serve, what licence applies)?"
+    }
+  },
+  "transit": {
+    "status": "unknown — no station named in the captures",
+    "detail": "Cubbon Park and Indiranagar stations are plausible candidates for UB City/Vittal Mallya Road — confirm at deep-dive.",
+    "question": "Which Namma Metro station / BMTC bus stop serves 24/1 Vittal Mallya Road, Bengaluru 560001, and what is the last-train time on the event day?",
+    "captures": []
+  },
+  "source_url": "https://marriott.com/en-us/hotels/blrjw-jw-marriott-hotel-bengaluru/events",
+  "source_title": "Events & Weddings | JW Marriott Hotel Bengaluru",
+  "source_title_note": null,
+  "accessed_on": "2026-12-09",
+  "candidate_source": {
+    "name": "JW Marriott Hotel Bengaluru",
+    "source_url": "https://marriott.com/en-us/hotels/blrjw-jw-marriott-hotel-bengaluru/events",
+    "accessed_on": "2026-12-09",
+    "capture": "captures/discovery/jw-marriott-blr-events.html",
+    "capacity_public": "jw-marriott-blr-events.html chart: 'the living room 79.4x24x36.1 1902 90 60 80 50 100 100' (legend: 'the living room dimensions (lxwxh) 79.4x24x36.1 area (sq.ft) 1902 theater 90 schoolroom 60 conference 80 u-shape 50 reception 100 banquet 100'); 'jw lawns 334.7x255.9x- 7954.6 600 300 150 150 1500 800'; stats '10 event rooms 1120 sq mt total event space 1500 capacity largest space 10 breakout rooms'; FAQ 'jw marriott hotel bengaluru has 10 event rooms.' + 'the largest capacity event room is the jw lawns. it has a capacity of 1500.'; cvent: 'total meeting space 12,056 sq. ft.', 'available meeting rooms 10', Grand Ballroom row '500 120 320 500 180 240' under 'maximum capacity u-shape banquet rounds theater classroom boardroom'.",
+    "fit_reason": "The Living Room publishes u-shape 50 / reception 100 / banquet 100 — the 50-person target sits inside published cells; the capture carries the only complete INR per-person catering price list among the hotel leads (₹1,000-₹2,500). Five-star at UB City/Vittal Mallya Road; 10 event rooms for breakouts; Grand Ballroom 500 for scale."
+  },
+  "sources": [
+    {
+      "url": "https://marriott.com/en-us/hotels/blrjw-jw-marriott-hotel-bengaluru/events",
+      "title": "Events & Weddings | JW Marriott Hotel Bengaluru",
+      "http_code": "200",
+      "accessed_on": "2026-12-09",
+      "capture": "captures/discovery/jw-marriott-blr-events.html",
+      "role": "candidate source (BLR2 discovery capture): capacity chart + catering price list + FAQ + address + booking route; cvent capture corroborates room counts + Grand Ballroom row."
+    },
+    {
+      "url": "https://www.cvent.com/venues/bengaluru/hotel/jw-marriott-hotel-bengaluru/venue-9e768371-d0a2-4dcc-8b5f-fefbf09273fb",
+      "title": "JW Marriott Hotel Bengaluru | Cvent",
+      "http_code": "200",
+      "accessed_on": "2026-12-09",
+      "capture": "captures/discovery/jw-marriott-blr-cvent.html",
+      "role": "additional source (BLR2 discovery capture)."
+    }
+  ],
+  "needs_human_verify": true,
+  "verification_questions": [
+    "What are the 2027 venue-hire rates for a 50-pax event (rental not published)?",
+    "Confirm the Living Room u-shape 50 configuration for a 50-pax event and its AV.",
+    "Confirm the 2027 catering per-person rates (published list is undated).",
+    "May outside delivery be brought in?",
+    "May alcohol be served at a privately-organised community event (event-licence question)?",
+    "Which Namma Metro station / BMTC stop serves the address, and what is the last-train time?"
+  ],
+  "verification_question_kinds": [
+    "cost_unknown",
+    "capacity_confirm",
+    "catering_policy",
+    "delivery",
+    "alcohol_licence",
+    "transit"
+  ],
+  "access_issues": [
+    "cvent venue page telephone field empty ('telephone\":\"\"') — no direct phone on the agency capture."
+  ],
+  "notes": [
+    "The marriott '1120 sq mt total event space' and the cvent '12,056 sq. ft.' are consistent (1120 sq mt ≈ 12,055 sq ft).",
+    "Captured coordinate strings '12.9725810' / '77.5951990' (marriott events capture, DISP[14]) recorded as corroboration, not adopted (Nominatim hotel node adopted)."
+  ]
+}

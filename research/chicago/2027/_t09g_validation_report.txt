@@ -1,0 +1,68 @@
+========================================================================
+T09g VALIDATION REPORT — research/chicago/2027/photo-verdicts.json
+========================================================================
+RESULT: PASS  (0 error(s), 0 warning(s))
+
+Final counts:
+  total verdicts: 157  (allowlist 108 / withheld 49)
+  venues: 23
+  meta: verified_on=2026-12-07 verifier_profile=jnr-design
+
+Per-venue breakdown (candidates/allowed/withheld | view_kinds | pool | tile):
+  1871                                         6/  6/  0 | interior:4, past_event:2               |  6 | 4
+  aloft-chicago-downtown-river-north           6/  6/  0 | interior:6                             |  6 | 4
+  association-forum                            9/  2/  7 | interior:2                             |  2 | 2
+  chicago-architecture-center                  4/  4/  0 | interior:3, past_event:1               |  4 | 4
+  chicago-cultural-center                      2/  2/  0 | interior:2                             |  2 | 2
+  chicago-history-museum                      12/ 12/  0 | interior:8, past_event:4               | 12 | 4
+  dusable-black-history-museum                 4/  2/  2 | interior:1, past_event:1               |  2 | 2
+  eurostars-magnificent-mile                  12/  3/  9 | interior:3                             |  3 | 3
+  harold-washington-library-center             5/  5/  0 | interior:5                             |  5 | 4
+  hotel-505-river-north                        6/  5/  1 | interior:5                             |  5 | 4
+  iit-event-services                           1/  1/  0 | past_event:1                           |  1 | 1
+  impact-house                                11/  2/  9 | interior:2                             |  2 | 2
+  logan-center-for-the-arts                    7/  7/  0 | exterior:2, interior:4, past_event:1   |  5 | 4
+  mhub                                         8/  6/  2 | interior:3, past_event:3               |  6 | 4
+  pianoforte-chicago                           8/  5/  3 | interior:5                             |  5 | 4
+  platform-conference-center-320-s-canal       1/  0/  1 |                                        |  0 | 0
+  thalia-hall                                 10/  7/  3 | interior:5, past_event:2               |  7 | 4
+  the-rookery                                 12/ 12/  0 | interior:3, past_event:9               | 12 | 4
+  the-wheeler-mansion                          4/  1/  3 | interior:1                             |  1 | 1
+  two-thirty                                   4/  4/  0 | interior:4                             |  4 | 4
+  uic-meetings-and-conferences                12/ 12/  0 | exterior:1, interior:11                | 11 | 4
+  wndr-museum                                 10/  4/  6 | interior:1, past_event:3               |  4 | 4
+  worklife-meetings-at-the-mart                3/  0/  3 |                                        |  0 | 0
+
+Venues with zero allowed: ['platform-conference-center-320-s-canal', 'worklife-meetings-at-the-mart']
+
+Reason-class distribution (withheld):
+   31  wrong_room
+    9  view_kind_mismatch
+    5  identity_unconfirmed
+    3  other
+    1  url_unreachable_at_verdict
+
+Merged file:
+  path:   /home/joe/repo_dev/coe-events/research/chicago/2027/photo-verdicts.json
+  sha256: 0418c4ed17afdd5c5390d8f7c801350dd10c501d35b6fb5a1e9e86995115e788
+  bytes:  454396
+
+Input integrity (unchanged since merge — read-only proof):
+  OK  photo-verdicts.part1.json
+  OK  photo-verdicts.part2.json
+  OK  photo-verdicts.part3.json
+  OK  photo-verdicts.part4.json
+  OK  photo-verdicts.part5.json
+  OK  liveness-manifest.json
+
+All acceptance criteria verified:
+  [x] Munich shape {allowlist, withheld, meta}; meta key set == Munich
+  [x] 157 verdicts / 23 venues; per-venue counts match parts AND manifest
+  [x] all 108 allowed carry the full #211 set (verified, 2xx recheck, rights/licence,
+      http(s) url, identity evidence, view kind, local_path, sha256, source) + manifest cross-check
+  [x] all 49 excluded carry a valid reason class ('other' x3 with detail)
+  [x] idx 154 (worklife Founders Room) excluded url_unreachable_at_verdict; manifest's only non-200
+  [x] per_venue recomputation exact (view_kinds, room_view_pool, tile_prediction per renderer logic)
+  [x] renderer RIGHTS_REFUSED gate replicated: 0 hits after normalization
+  [x] finding: manifest-inherited duplicate (association-forum idx 13/14, byte-identical
+      tagvenue asset, both excluded) faithfully carried; allowed set has no duplicate (venue,url)

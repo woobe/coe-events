@@ -1,0 +1,877 @@
+{
+  "kind": "venue-discovery-candidates",
+  "schema": "coe-events-discovery/1",
+  "city": "atlanta",
+  "city_name": "Atlanta",
+  "period": "2027",
+  "phase": "al2-discovery",
+  "task_id": "t_56c74f80",
+  "generated_on": "2026-12-08",
+  "platform_note": "No Atlanta coverage in the plan-event venue-platform registry: venue_platform_instructions.py --registry references/venue_platforms.json --cities references/cities.json --city atlanta-ga-us printed \"Bookable marketplace first-pass for atlanta-ga-us: No active platform coverage in registry; standard web discovery used.\" (captures/discovery/platform-helper-output.txt, 2026-12-08); the 'atlanta' alias resolves to the same atlanta-ga-us output. Case-insensitive grep found 0 'atlanta' matches in references/venue_platforms.json. Atlanta cities.json onboarding (AL1 t_b3d8dd8c) was APPROVED 2026-12-08 (cities.json 50 entries, sha f6bae964…) so the city slug resolves, but no bookable platform covers Atlanta. Standard web discovery used.",
+  "event_context": {
+    "event": "Decentralized AI Day",
+    "attendance_target": "50 attendees (AL2 card global contract)",
+    "time_window": "preferred 09:00-21:00; acceptable 09:00-17:00 if the venue is strong (AL2 card)",
+    "soft_budget_usd": 5000,
+    "planning_year": 2027,
+    "date_rule": "never recommend a date (AL2 card)",
+    "source": "AL2 card body (scope + hard rules) and memory_bank.md per-city pipeline rules"
+  },
+  "candidate_count": 30,
+  "candidates": [
+    {
+      "name": "The Glenn Hotel",
+      "cluster": "downtown-cbd",
+      "category": "hotel-meeting-venue",
+      "status": "open",
+      "district": "110 Marietta St NW, Atlanta, GA 30303 — glenn capture: '110 Marietta St NW, Atlanta, GA 30303' (address block) and 'The Glenn Hotel 110 Marietta St NW Atlanta, GA 30303 404-521-2250' (footer).",
+      "transit_note": "Unknown from captures — no station named on the meetings page. Question: confirm the nearest MARTA station at deep-dive.",
+      "source_url": "https://glennhotel.com/meetings-events/",
+      "additional_sources": [],
+      "capture": "captures/discovery/glenn-hotel-meetings.html",
+      "additional_captures": [],
+      "locator": "glenn-hotel-meetings.html — 'Named for Southern Literary Lions, our 2,250 total square feet of space can host individual business meetings, festive social gatherings, and productive retreats', 'this year-round space can host groups of 30 to 150 people' (SkyLounge), 'Catering By Glenn's Kitchen Corporate events and special occasions are expertly executed.', 'five adaptable meeting rooms', 'DOWNLOAD CAPACITY CHART', '110 Marietta St NW Atlanta, GA 30303 404-521-2250'.",
+      "fit_reason": "Downtown Autograph Collection hotel with five meeting rooms totalling 2,250 sq ft plus a rooftop SkyLounge published for 'groups of 30 to 150 people' — a band that brackets the 50-person target. Per-room capacities sit behind the 'DOWNLOAD CAPACITY CHART' link (not captured) — question at deep-dive. No published hours interval in the capture (09:00-21:00 window not established — unknown).",
+      "capacity_published": "glenn capture: 'our 2,250 total square feet of space can host individual business meetings, festive social gatherings, and productive retreats'; 'this year-round space can host groups of 30 to 150 people' (SkyLounge rooftop); 'five adaptable meeting rooms'.",
+      "price_published": "Unknown — no rental rate in the capture. What is missing: per-room rates and the capacity-chart PDF contents (question at deep-dive).",
+      "food_drink_checks": {
+        "venue_catering": "glenn capture: 'Catering By Glenn's Kitchen Corporate events and special occasions are expertly executed.' — in-house catering indicated; confirm scope and pricing.",
+        "delivery_allowed": "Unknown — not stated in any capture. Question: may outside catering/delivery be brought in?",
+        "alcohol_allowed": "Unknown — event-licence question; never a desk assignment. Route: venue events office + City of Atlanta event permits for the captured address (110 Marietta St NW, Atlanta, GA 30303); the tax office at the address is not stated in any capture — verify, never a desk assignment. A hotel bar is never a yes."
+      },
+      "contact_route": "glenn capture: 'T. 404.521.2250' / '404.469.0705' + 'Contact us to learn more.' + 'DOWNLOAD SALES KIT'.",
+      "accessed_on": "2026-12-08"
+    },
+    {
+      "name": "Hyatt Regency Atlanta",
+      "cluster": "downtown-cbd",
+      "category": "hotel-conference-venue",
+      "status": "open",
+      "district": "265 Peachtree Street NE, Atlanta, GA — eventective capture: '265 Peachtree Street NE, Atlanta, GA' (address block); cvent capture FAQ: 'It is located at 265 Peachtree St, Northeast, Atlanta, Georgia, United States of America.'; hyatt.com events capture returned HTTP 403 (kept as evidence).",
+      "transit_note": "cvent capture: 'Hyatt Regency Atlanta is a direct train ride to and from the airport on Atlanta's MARTA rapid transit line. Take trains North from the airport and exit at Peachtree Center Station.'; eventective capture: 'We're connected to the MARTA train system's Peachtree Center station via Peachtree Center Mall, so you and your guests have a direct link to Hartsfield-Jackson Atlanta International Airport.' Station: Peachtree Center Station (MARTA).",
+      "source_url": "https://www.cvent.com/venues/atlanta/hotel/hyatt-regency-atlanta/venue-7ded7811-54eb-4259-9627-95065bd88ccc",
+      "additional_sources": [
+        "https://www.eventective.com/atlanta-ga/hyatt-regency-atlanta-2687.html",
+        "https://www.hyatt.com/hyatt-regency/en-US/atlra-hyatt-regency-atlanta/meetings (403 — kept as evidence)",
+        "https://assets.hyatt.com/content/dam/hyatt/hyattdam/documents/2019-10-28/1412/Hyatt-Regency-Atlanta-Capacity-Chart-English.pdf (404 — kept as evidence)"
+      ],
+      "capture": "captures/discovery/hyatt-regency-cvent.html",
+      "additional_captures": [
+        "captures/discovery/hyatt-regency-eventective.html",
+        "captures/discovery/hyatt-regency-meetings.html",
+        "captures/discovery/hyatt-regency-capacity-pdf.html"
+      ],
+      "locator": "hyatt-regency-cvent.html — 'It is a downtown meetings hotel with 1,260 updated guestrooms and suites, 181,173 sq ft / 16,831.5 sq m of meeting space, and Georgia's largest hotel ballroom.', 'The meeting facilities have a minimum total capacity of 2,260 people.', room-chart row 'Centennial Ballroom 30,000 sq. ft. 275 x 105 sq. ft. 26.7 ft. 3200 - 2420 3000 3200 1998 - -' and 'Regency Ballroom 17,000 sq. ft. 133 x 136.5 sq. ft. 18 ft. 1621 - 1420 1150 1621 1050 - -' (header 'Name Room size Ceiling height Maximum capacity U-Shape Banquet rounds Cocktail rounds Theater Classroom Boardroom Hollow square'), 'Take trains North from the airport and exit at Peachtree Center Station.'; hyatt-regency-eventective.html — '265 Peachtree Street NE, Atlanta, GA 3,200 Capacity $3,400 to $6,000 for 50 Guests', 'Featuring 1,260 luxurious guestrooms and 180,000 square feet of flexible meeting space', 'Centennial Ballroom - the Largest Hotel Ballroom in Georgia Ballroom 2,200 Capacity', '3,200 people max $68 - $120 per person', 'Amenities Full Bar/Lounge On-Site Catering Service'.",
+      "fit_reason": "Downtown meetings hotel with a published capacity chart spanning the 50-person target across 95 listed rooms ('View all rooms (95)' per the cvent capture's guest-room block context; the meeting-room table itself lists Centennial/Regency ballrooms and pre-function areas); eventective publishes '$3,400 to $6,000 for 50 Guests' and menus '3,200 people max $68 - $120 per person'. Chart cells map to the cvent header order (Maximum capacity first) — e.g. Centennial Ballroom max 3200. 'Our meeting space is distributed over three stacked levels, which can accommodate groups of any size'. No published hours interval (09:00-21:00 not established — unknown).",
+      "capacity_published": "cvent capture: '181,173 sq ft / 16,831.5 sq m of meeting space, and Georgia's largest hotel ballroom'; 'The meeting facilities have a minimum total capacity of 2,260 people.'; 'Centennial Ballroom 30,000 sq. ft. 275 x 105 sq. ft. 26.7 ft. 3200 - 2420 3000 3200 1998 - -'; 'Regency Ballroom 17,000 sq. ft. 133 x 136.5 sq. ft. 18 ft. 1621 - 1420 1150 1621 1050 - -'; eventective capture: '3,200 Capacity'; 'Centennial Ballroom - the Largest Hotel Ballroom in Georgia Ballroom 2,200 Capacity'; 'Host a training, a major presentation, or a grand banquet for as many as 2,200 guests in this elegant venue.'; 'Host as many as 1,150 guests for a banquet or reception, or seat 1,320 in a theater setup.'; 'Host 480 at a meeting or training session, or seat 1,050 in a theater configuration.'",
+      "price_published": "eventective capture: '$3,400 to $6,000 for 50 Guests' (wedding pricing band); 'Menu Options Starting At 3,200 people max $68 - $120 per person'. Venue rental rates: unknown — not published in any capture (question at deep-dive).",
+      "food_drink_checks": {
+        "venue_catering": "eventective capture amenity: 'On-Site Catering Service'; cvent capture: 'Our acclaimed chefs partner with 70 local farms to bring fresh, seasonal ingredients to our banquets and restaurants including Polaris, Atlanta's iconic rotating rooftop lounge.' — in-house catering.",
+        "delivery_allowed": "Unknown — not stated in any capture. Question: may outside catering/delivery be brought in?",
+        "alcohol_allowed": "Unknown — event-licence question; never a desk assignment. Route: venue events office + City of Atlanta event permits for the captured address (265 Peachtree St NE, Atlanta, GA); the tax office at the address is not stated in any capture — verify, never a desk assignment. Hotel bars (e.g. Polaris per the cvent capture) are never a yes."
+      },
+      "contact_route": "eventective capture: 'Phone 404-460-6500'; cvent capture: 'jessica.schultz@hyatt.com' + 'Contact us today to start planning.'",
+      "accessed_on": "2026-12-08"
+    },
+    {
+      "name": "Atlanta Marriott Marquis",
+      "cluster": "downtown-cbd",
+      "category": "hotel-conference-venue",
+      "status": "open",
+      "district": "265 Peachtree Center Avenue, Atlanta, Georgia, USA, 30303 — marriott capture address block: '265 Peachtree Center Avenue, Atlanta, Georgia, USA, 30303' + JSON-LD: 'streetAddress\":\"265 Peachtree Center Avenue\",\"addressLocality\":\"Atlanta\",\"addressRegion\":\"Georgia\",\"addressCountry\":\"US\",\"postalCode\":\"30303\"'.",
+      "transit_note": "marriott capture: 'Situated in the heart of downtown Atlanta, near premier attractions and the MARTA Red and Gold lines to the ATL airport, corporate travelers are seamlessly connected to the best of the city.' — lines named, no station. Question: confirm the nearest MARTA station at deep-dive.",
+      "source_url": "https://www.marriott.com/en-us/hotels/atlmq-atlanta-marriott-marquis/events/",
+      "additional_sources": [],
+      "capture": "captures/discovery/marriott-marquis-events.html",
+      "additional_captures": [],
+      "locator": "marriott-marquis-events.html — '74 Event Rooms 162526 SQ FT Total Event Space 4600 Capacity Largest Space 54 Breakout Rooms', 'Marquis Ballroom 247.0x89.0x18.0 22273.0 2220 1500 - - 2200 1780 MQ Salon A 59.0x89.0x18.0 5431.0 540 350 - - 500 430 MQ Salon B 82.0x89.0x18.0 7185.0 720 460 - - 700 570 MQ Salon C 55.0x89.0x18.0 5067.0 500 300 - - 480 400 MQ Salon D 51.0x89.0x18.0 4590.0 450 300 - - 450 400' (header 'Meeting Room Dimensions (LxWxH) Area (sq.ft) Theater Schoolroom Conference U-Shape Reception Banquet'), 'our 52-story downtown Atlanta hotel offers an incredible 162,526 square feet of modern event space', 'combined 459,000 square feet of meeting options via the sky bridge that connect to neighboring Hyatt and Hilton hotels', 'the MARTA Red and Gold lines to the ATL airport', 'full-service banquet and pastry kitchen'.",
+      "fit_reason": "Downtown 52-story hotel with 74 event rooms and 54 breakout rooms; the published chart includes mid-size salons (MQ Salon D 4,590 sq ft, theater 450 per the header order) that can be split for a 50-person track; 'Host a meeting with up to 4,600 attendees in one of our grand Atlanta ballrooms with natural light'. Sky-bridge connectivity to neighboring Hyatt and Hilton hotels (combined 459,000 sq ft) is a multi-hotel option. No published hours interval (09:00-21:00 not established — unknown).",
+      "capacity_published": "marriott capture: '74 Event Rooms 162526 SQ FT Total Event Space 4600 Capacity Largest Space 54 Breakout Rooms'; 'Host a meeting with up to 4,600 attendees in one of our grand Atlanta ballrooms with natural light'; chart row 'MQ Salon D 51.0x89.0x18.0 4590.0 450 300 - - 450 400' (theater 450, schoolroom 300, reception 450, banquet 400 per the header order); 'Marquis Ballroom 247.0x89.0x18.0 22273.0 2220 1500 - - 2200 1780'; JSON-LD 'maximumAttendeeCapacity\":\"2220\"' (Marquis Ballroom).",
+      "price_published": "Unknown — no rental rate in the capture. What is missing: per-room rates (question at deep-dive).",
+      "food_drink_checks": {
+        "venue_catering": "marriott capture: 'From reception-style stations and butler passed hors d'oeuvres to plated menu options and buffet-style service, we can craft a memorable culinary experience for you and your guests in our full-service banquet and pastry kitchen.' — in-house catering.",
+        "delivery_allowed": "Unknown — not stated in any capture. Question: may outside catering/delivery be brought in?",
+        "alcohol_allowed": "Unknown — event-licence question; never a desk assignment. Route: venue events office + City of Atlanta event permits for the captured address (265 Peachtree Center Ave NE, Atlanta, GA 30303); the tax office at the address is not stated in any capture — verify, never a desk assignment. Bourbon Bar and the onsite restaurants per the capture are never a yes."
+      },
+      "contact_route": "marriott capture: 'Start Planning Your Meetings or Events Here Tell us about your event, then we'll contact you and plan it together' + 'How do I book a meeting or event at Atlanta Marriott Marquis? To book a meeting or event at Atlanta Marriott Marquis click here'.",
+      "accessed_on": "2026-12-08"
+    },
+    {
+      "name": "Georgia World Congress Center",
+      "cluster": "downtown-cbd",
+      "category": "convention-center",
+      "status": "open",
+      "district": "285 Andrew Young International Boulevard NorthWest, Atlanta, GA, USA, 30313-1591 — cvent capture: 'Georgia World Congress Center 285 Andrew Young International Boulevard NorthWest, Atlanta, GA, USA, 30313-1591' + FAQ 'It is located at 285 Andrew Young International Boulevard Northwest in Atlanta, Georgia, United States of America.'; gwcc capture: '285 Andrew Young International Blvd NW Atlanta, GA 30313' and 'J. Pargen Robertson, Jr., Legal Counsel, 285 Andrew Young International Blvd., NW, Atlanta, GA 30313-1591.'",
+      "transit_note": "Unknown from captures — neither the gwcc.com nor the cvent capture names a station (the cvent 'Getting Here' block lists 'Distance from airport 10.4 mi' and 'Paid parking ( $15.00 / day )'). Question: confirm the nearest MARTA station at deep-dive.",
+      "source_url": "https://www.gwcc.com/plan-an-event/",
+      "additional_sources": [
+        "https://www.cvent.com/venues/atlanta/convention-center/georgia-world-congress-center/venue-5bf71d20-a07d-4381-985e-d35dc5879a95",
+        "https://www.gwcca.org/our-venues/ (403 Cloudflare — kept as evidence)",
+        "https://discoveratlanta.com/meetings/facilities-and-venues/georgia-world-congress-center/ (403 Cloudflare — kept as evidence)"
+      ],
+      "capture": "captures/discovery/gwcc-plan-event.html",
+      "additional_captures": [
+        "captures/discovery/gwcc-cvent.html",
+        "captures/discovery/gwcc-our-venues.html",
+        "captures/discovery/gwcc-discoveratlanta.html"
+      ],
+      "locator": "gwcc-plan-event.html — 'Georgia World Congress Center (GWCC) offers approximately 3.9 million square feet of total space, including more than 1.5 million square feet of flexible exhibit halls', '285 Andrew Young International Blvd NW Atlanta, GA 30313', '(404) 223-4000'; gwcc-cvent.html — 'Georgia World Congress Center features 3.9 million square feet with 1.4 million square feet of prime exhibit space, 12 exhibit halls, over 100 meeting rooms and 2 grand ballrooms.', 'Meeting rooms Total meeting space 350,000 sq.', 'Meeting rooms 98 Standing capacity 7,000 Largest room 1,366,000 sq.', 'View all rooms (124)', 'It is a convention center on a 200-acre campus designed for conventions, trade shows, sporting events, and special', 'Paid parking ( $15.00 / day )'.",
+      "fit_reason": "Landmark downtown convention campus on a 200-acre site with over 100 meeting rooms per the cvent capture ('Meeting rooms 98' in the stats block vs 'View all rooms (124)' in the room table — conflict recorded, not resolved). Large-scale venue: published figures are venue-wide (no per-small-room capacity in the captures) — a 50-person day would use smaller meeting rooms/breakouts (question at deep-dive). No published hours interval.",
+      "capacity_published": "gwcc-plan-event capture: 'approximately 3.9 million square feet of total space, including more than 1.5 million square feet of flexible exhibit halls'; cvent capture: 'Georgia World Congress Center features 3.9 million square feet with 1.4 million square feet of prime exhibit space, 12 exhibit halls, over 100 meeting rooms and 2 grand ballrooms.'; 'Meeting rooms Total meeting space 350,000 sq.'; 'Meeting rooms 98 Standing capacity 7,000 Largest room 1,366,000 sq.'; 'View all rooms (124)'; 'It is a convention center on a 200-acre campus'.",
+      "price_published": "Unknown — no rental rate in the captures; the cvent capture's only published figure is 'Paid parking ( $15.00 / day )'. What is missing: meeting-room hire rates (question at deep-dive).",
+      "food_drink_checks": {
+        "venue_catering": "cvent capture facilities: 'Onsite catering Onsite gift shop Onsite restaurant' + 'A Southern inspired coffee café in the heart of Atlanta's Georgia World Congress Center.' (Southern Roots Cafe) — onsite catering/restaurants indicated; confirm scope.",
+        "delivery_allowed": "Unknown — not stated in any capture. Question: may outside catering/delivery be brought in?",
+        "alcohol_allowed": "Unknown — event-licence question; never a desk assignment. Route: venue events office + City of Atlanta event permits for the captured address (285 Andrew Young International Blvd NW, Atlanta, GA 30313); the tax office at the address is not stated in any capture — verify, never a desk assignment. Campus restaurants/bars are never a yes."
+      },
+      "contact_route": "gwcc capture: '(404) 223-4000' + 'Submit a Request for proposal'; cvent capture: 'Request quote' route.",
+      "accessed_on": "2026-12-08"
+    },
+    {
+      "name": "National Center for Civil and Human Rights",
+      "cluster": "downtown-cbd",
+      "category": "museum-event-venue",
+      "status": "open",
+      "district": "100 Ivan Allen Jr Blvd NW, Atlanta, GA 30313 — cchr capture: 'location 100 Ivan Allen Jr Blvd NW Atlanta, GA 30313 Phone: (678) 999-8990'; vendry capture: 'National Center For Civil and Human Rights 100 Ivan Allen Junior Boulevard Northwest Atlanta, GA 30313'. No conflict (round-2 review F1 retraction): the gwcc-cvent capture's local-attractions listing pairs '168 Luckie Street NW' / 'Atlanta, GA, US 30303' with Skyview Atlanta — a neighbouring attraction (JSON-LD distance 4 blocks) — while the same listing's Center card gives '100 Ivan Allen Jr Blvd NW' / 'Atlanta, GA, US 30313', corroborating the two venue captures.",
+      "transit_note": "Unknown from captures — no station named. cchr capture: 'Your rental includes a private shuttle entrance and the Georgia-Pacific Fountain Plaza.' + 'Guests can park nearby at the World of Coca-Cola parking garage for a fee, subject to availability.' Question: confirm the nearest MARTA station at deep-dive.",
+      "source_url": "https://www.civilandhumanrights.org/host-private-event/",
+      "additional_sources": [
+        "https://www.cvent.com/venues/atlanta/gallery-museum/center-for-civil-and-human-rights/venue-e18f0c12-2ff3-46fe-877d-e545dceb826a",
+        "https://thevendry.com/venue/121981/national-center-for-civil-and-human-rights-atlanta-ga/space/39524",
+        "https://discoveratlanta.com/meetings/partner/national-center-for-civil-and-human-rights/ (403 Cloudflare — kept as evidence)",
+        "https://www.cvent.com/venues/atlanta/convention-center/georgia-world-congress-center/venue-5bf71d20-a07d-4381-985e-d35dc5879a95"
+      ],
+      "capture": "captures/discovery/cchr-host-private-event.html",
+      "additional_captures": [
+        "captures/discovery/cchr-cvent.html",
+        "captures/discovery/cchr-vendry-glenn-room.html",
+        "captures/discovery/discoveratlanta-cchr.html",
+        "captures/discovery/gwcc-cvent.html"
+      ],
+      "locator": "cchr-host-private-event.html — '60,000+ square feet of flexible indoor and outdoor space 8 unique spaces from 22-person rooms to 2,500-guest buyouts 8am-12am access hours Monday–Sunday, depending on event space', 'Capacity: 22 to 80 guests Starting price: $1,100' (Atlanta Boardroom), 'Capacity: 170 to 300 guests Starting price: $2,600' (The Glenn), 'Capacity: 140 to 300 guests Starting price: $3,800' (Shirley Clarke Franklin Pavilion), 'Capacity: 150 to 400 guests Starting price: $2,800' (Georgia-Pacific Fountain Plaza), 'Capacity: 150 to 300 guests Starting price: $4,900' (Skyline Terrace), 'Capacity: 150 to 800 guests Starting price: $6,800' (Main Lobby & Mezzanine), 'Capacity: 170 to 800 guests Starting price: $8,200' (Full Facility Buyout), 'Capacity: up to 2,500 guests Starting price: $25,500', rate table 'The Glenn $2,600 300 The Shirley Clarke Franklin Pavilion $3,800 300 Atlanta Boardroom $1,100 80 Georgia-Pacific Fountain Plaza $2,800 400 Skyline Terrace $4,900 300 Main Lobby & Mezzanine $6,800 800 Lower Level Buyout $8,200 800 Full Facility Buyout, Evening $25,500 2,500 Full Facility Buyout, Daytime/Museum Closure $75,000 2,500 Full Facility Buyout, Daytime Into Evening $95,000 2,500', 'The Center holds a liquor license and alcoholic beverages are permitted on site', 'liquor can only be provided and served by the Center's approved vendor, Complete Beverage Systems', 'Outside liquor and beverages are not allowed', 'Do you have a preferred or exclusive caterer(s)? Yes'; cchr-cvent.html — 'Standing capacity 1,500 Seating capacity 260', 'Meeting rooms 11', 'Total meeting space 60,000 sq.', 'Alcohol and catering Onsite catering'; cchr-vendry-glenn-room.html — 'Capacity Seated: 250 Standing: 300 F&B Options In-house catering'.",
+      "fit_reason": "Downtown museum venue with eight published spaces whose capacity bands bracket the 50-person target — Atlanta Boardroom '22 to 80 guests' from '$1,100' and The Glenn '170 to 300 guests' from '$2,600' — plus a published access window '8am-12am access hours Monday–Sunday' that contains the preferred 09:00-21:00 interval (the only lead whose own-site capture publishes such a window besides Hi-Def's 24-hour rows and Pullman Yards' 7am-midnight rows). The cvent capture gives venue-wide 'Standing capacity 1,500 Seating capacity 260'. Built-in A/V on several spaces; dedicated event coordinator per the capture.",
+      "capacity_published": "cchr capture: '8 unique spaces from 22-person rooms to 2,500-guest buyouts'; 'Capacity: 22 to 80 guests Starting price: $1,100'; 'Capacity: 170 to 300 guests Starting price: $2,600'; 'Capacity: 140 to 300 guests Starting price: $3,800'; 'Capacity: 150 to 400 guests Starting price: $2,800'; 'Capacity: 150 to 300 guests Starting price: $4,900'; 'Capacity: 150 to 800 guests Starting price: $6,800'; 'Capacity: 170 to 800 guests Starting price: $8,200'; 'Capacity: up to 2,500 guests Starting price: $25,500'; rate table 'The Glenn $2,600 300' + 'Full Facility Buyout, Daytime Into Evening $95,000 2,500'; cvent capture: 'Standing capacity 1,500 Seating capacity 260', 'Meeting rooms 11', 'Total meeting space 60,000 sq.'; vendry capture: 'Capacity Seated: 250 Standing: 300'.",
+      "price_published": "cchr capture starting rates: 'Atlanta Boardroom $1,100 80' (22-80 guests), 'The Glenn $2,600 300', 'Shirley Clarke Franklin Pavilion $3,800 300', 'Georgia-Pacific Fountain Plaza $2,800 400', 'Skyline Terrace $4,900 300', 'Main Lobby & Mezzanine $6,800 800', 'Lower Level Buyout $8,200 800', 'Full Facility Buyout, Evening $25,500 2,500'. A 50-person boardroom booking at the published $1,100 starting rate sits inside the USD 5,000 soft budget.",
+      "food_drink_checks": {
+        "venue_catering": "cchr capture: 'Do you have a preferred or exclusive caterer(s)? Yes.' + 'Our Caterers' route + 'Your venue rental includes the specified room or space and the associated catering prep area(s).'; vendry capture: 'F&B Options In-house catering'; cvent capture: 'Alcohol and catering Onsite catering' — preferred-caterer model; confirm the list.",
+        "delivery_allowed": "cchr capture: 'Outside liquor and beverages are not allowed.' — outside beverages restricted; food delivery not stated. Question: may outside food/catering be brought in beyond the preferred list?",
+        "alcohol_allowed": "cchr capture: 'The Center holds a liquor license and alcoholic beverages are permitted on site' + 'liquor can only be provided and served by the Center's approved vendor, Complete Beverage Systems' — permitted via the approved vendor only. Route: Center events office + City of Atlanta event permits for the captured address (100 Ivan Allen Jr Blvd NW, Atlanta, GA 30313); the tax office at the address is not stated in any capture — verify, never a desk assignment."
+      },
+      "contact_route": "cchr capture: 'Phone: (678) 999-8990' + 'inquire now' + 'you'll get a dedicated event coordinator to help you plan, from your first inquiry through the day of your event'; cchr-cvent 'Request quote' route.",
+      "accessed_on": "2026-12-08"
+    },
+    {
+      "name": "Chick-fil-A College Football Hall of Fame",
+      "cluster": "downtown-cbd",
+      "category": "museum-event-venue",
+      "status": "open",
+      "district": "250 Marietta St NW, Atlanta — cfbhall capture: 'Address 250 Marietta St.' + 'Atlanta, GA 30313 Phone [404] 880-4800'; cvent capture FAQ: 'The venue is located at 250 Marietta St. NW in Atlanta, Georgia, but train access information is not provided.'; vendry capture: '250 Marietta St NW, Atlanta, GA 30303, USA Downtown'. Zip conflict 30313 (venue site + cvent) vs 30303 (vendry) — recorded, not resolved.",
+      "transit_note": "cvent capture: 'The venue is located at 250 Marietta St. NW in Atlanta, Georgia, but train access information is not provided.' — explicit unknown. Question: confirm the nearest MARTA station at deep-dive.",
+      "source_url": "https://www.cfbhall.com/book-event/",
+      "additional_sources": [
+        "https://www.cvent.com/venues/atlanta/special-event-venue/college-football-hall-of-fame/venue-85f207fe-3213-4d08-8867-640057934426",
+        "https://thevendry.com/venue/25526/college-football-hall-of-fame-atlanta-ga"
+      ],
+      "capture": "captures/discovery/cfbhof-book-event.html",
+      "additional_captures": [
+        "captures/discovery/cfbhof-cvent.html",
+        "captures/discovery/cfbhof-vendry.html"
+      ],
+      "locator": "cfbhof-book-event.html — 'The Playing Field Dynamic Playing Field Theater 800 | Banquet 525 | Reception 800 *for additional guest count please contact', 'The Rotunda Prestigious Downtown Skyline View Banquet 100 | Reception 150', 'The state-of-the-art facility features 50,000 sq ft of event space', 'Address 250 Marietta St.', 'Atlanta, GA 30313 Phone [404] 880-4800', '404-880-4858 | events@cfbhall.com'; cfbhof-cvent.html — 'The state-of-the-art facility features 50,000 square feet of unique event space, including a 45-yard indoor Playing Field that can accommodate approximately 900 people for a sit-down meal and up to 1,450 people for a reception.', 'the ultra-high-definition theater will be able to accommodate 150 people for corporate meetings and presentations.', 'Standing capacity 1,330 Seating capacity 10,000', 'Total meeting space 28,000 sq.', 'Meeting rooms 5', 'Largest room 6,981 sq.', 'The nearest major airport is 12 miles / 19.3 km away.'; cfbhof-vendry.html — 'Spaces Playing Field Max Seated: 1,400 Max Standing: 1,330 The Quad Max Seated: 350 Max Standing: 600 Game Day Theater Max Seated: 150 Hall of Fame Rotunda Max Seated: 200', 'Perfect for business meetings, presentations, and small receptions for 75 or less.'",
+      "fit_reason": "Downtown museum venue with per-room published capacities that bracket the 50-person target: Game Day Theater 150 (vendry 'Game Day Theater Max Seated: 150'; cvent 'the ultra-high-definition theater will be able to accommodate 150 people for corporate meetings and presentations'), Hall of Fame Rotunda 200 seated (vendry), Quad 350 seated / 600 standing (vendry), Playing Field 1,400 seated / 1,330 standing (vendry). Conflict recorded: the cvent stats block 'Seating capacity 10,000' is a venue-wide figure not reconciled with the room-level maxima (question at deep-dive). No published hours interval.",
+      "capacity_published": "cfbhof capture: 'The Playing Field Dynamic Playing Field Theater 800 | Banquet 525 | Reception 800'; 'The Rotunda Prestigious Downtown Skyline View Banquet 100 | Reception 150'; '50,000 sq ft of event space'; cvent capture: 'a 45-yard indoor Playing Field that can accommodate approximately 900 people for a sit-down meal and up to 1,450 people for a reception'; 'the ultra-high-definition theater will be able to accommodate 150 people for corporate meetings and presentations'; 'Standing capacity 1,330 Seating capacity 10,000'; 'Total meeting space 28,000 sq.'; 'Meeting rooms 5'; 'Largest room 6,981 sq.'; vendry capture: 'Playing Field Max Seated: 1,400 Max Standing: 1,330 The Quad Max Seated: 350 Max Standing: 600 Game Day Theater Max Seated: 150 Hall of Fame Rotunda Max Seated: 200'; 'small receptions for 75 or less'.",
+      "price_published": "Unknown — no rental rate in any capture ('Request Pricing' route on vendry; 'Book Now' on the venue site). What is missing: per-room hire rates (question at deep-dive).",
+      "food_drink_checks": {
+        "venue_catering": "Unknown — catering not stated in the captured pages (the cvent capture lists 'Catering' only as a preferred-vendor category). Question: does the venue provide catering or a preferred caterer list?",
+        "delivery_allowed": "Unknown — not stated in any capture. Question: may outside catering/delivery be brought in?",
+        "alcohol_allowed": "Unknown — event-licence question; never a desk assignment. Route: venue events office + City of Atlanta event permits for the captured address (250 Marietta St NW, Atlanta, GA); the tax office at the address is not stated in any capture — verify, never a desk assignment."
+      },
+      "contact_route": "cfbhof capture: '404-880-4858 | events@cfbhall.com' + 'Phone [404] 880-4800' + 'Fill out the form below to discover how you can host your special event with us!'",
+      "accessed_on": "2026-12-08"
+    },
+    {
+      "name": "World of Coca-Cola",
+      "cluster": "downtown-cbd",
+      "category": "attraction-event-venue",
+      "status": "open",
+      "district": "121 Baker St. NW, Atlanta, GA 30313 — wocc capture: '121 Baker St. NW Atlanta, GA 30313 (404) 676-5151 1-800-676-COKE (2653)'.",
+      "transit_note": "Unknown from captures — no station named; wocc capture: 'The World of Coca-Cola parking garage is available for your guests.' Question: confirm the nearest MARTA station at deep-dive.",
+      "source_url": "https://www.worldofcoca-cola.com/book-event-space",
+      "additional_sources": [
+        "https://www.cvent.com/venues/atlanta/gallery-museum/the-world-of-coca-cola/venue-f6978db1-dccd-4d20-8dc3-e82dfcd32733/meetingRoom-4e800727-fc21-4bc9-af53-6893fe03e97a"
+      ],
+      "capture": "captures/discovery/wocc-book-event.html",
+      "additional_captures": [
+        "captures/discovery/wocc-cvent-meetingroom.html"
+      ],
+      "locator": "wocc-book-event.html — 'The Lobby and The Loft can accommodate up to 100 guests for your evening reception and up to 80 guests for a seated dinner. MAXIMUM CAPACITY 100 People RENTAL $3,000', 'MAXIMUM CAPACITY 225 People RENTAL $2,500' (Coca-Cola Theater), 'The Hub With over 8,000 sq ft spanning two levels, The Hub can accommodate up to 320 for a seated dinner or 800 for an evening reception. MAXIMUM CAPACITY 800 People RENTAL $11,000', 'Taste It! can accommodate up to 100 guests for a seated dinner or up to 150 for an evening reception. MAXIMUM CAPACITY 100 people (seated dinner) 150 people (reception) RENTAL $5,000', 'This unique space features over 1,200 total square feet of versatile event space in (2) adjoining rooms. MAXIMUM CAPACITY up to 70 RENTAL $3,000', 'MAXIMUM CAPACITY 1,200 people on a flow basis RENTAL $19,000', 'AREA 160,000 sq ft RENTAL $10,000', 'Rental rates include up to four (4) hours of event time that may begin once the exhibit has closed to the public for the day.', 'Only our approved caterers listed below can provide catering event services at World of Coca‑Cola.', 'The World of Coca-Cola parking garage is available for your guests.', '121 Baker St. NW Atlanta, GA 30313 (404) 676-5151'; wocc-cvent-meetingroom.html — 'Room size 8,510 sq. ft. Ceiling height - Room dimension - Maximum capacity 800 Meeting Room Capacities Banquet rounds 350 Cocktail rounds 800 Theater 225'.",
+      "fit_reason": "Downtown attraction with six published spaces and per-space rental rates; the Bottle Cap Suite ('MAXIMUM CAPACITY up to 70 RENTAL $3,000') and Lobby & Loft ('MAXIMUM CAPACITY 100 People RENTAL $3,000') bracket the 50-person target, and the Coca-Cola Theater ('225 People RENTAL $2,500') offers headroom. Published rates include 'up to four (4) hours of event time' — a full 09:00-21:00 day is not established by the capture (question at deep-dive). Events begin once the exhibit closes to the public.",
+      "capacity_published": "wocc capture: 'MAXIMUM CAPACITY 100 People' (Lobby & Loft; 'up to 100 guests for your evening reception and up to 80 guests for a seated dinner'); 'MAXIMUM CAPACITY 225 People' (Coca-Cola Theater); 'The Hub can accommodate up to 320 for a seated dinner or 800 for an evening reception. MAXIMUM CAPACITY 800 People'; 'Taste It! can accommodate up to 100 guests for a seated dinner or up to 150 for an evening reception'; 'MAXIMUM CAPACITY up to 70' (Bottle Cap Suite; 'over 1,200 total square feet'); 'MAXIMUM CAPACITY 1,200 people on a flow basis' (Full Attraction); 'AREA 160,000 sq ft' (Pemberton Place); cvent capture: 'Maximum capacity 800 Meeting Room Capacities Banquet rounds 350 Cocktail rounds 800 Theater 225' (The Hub room, 'Room size 8,510 sq. ft.').",
+      "price_published": "wocc capture rental rates: 'RENTAL $3,000' (Lobby & Loft), 'RENTAL $2,500' (Coca-Cola Theater), 'RENTAL $11,000' (The Hub), 'RENTAL $5,000' (Taste It!), 'RENTAL $3,000' (Bottle Cap Suite), 'RENTAL $19,000' (Full Attraction), 'RENTAL $10,000' (Pemberton Place); 'Rental rates include up to four (4) hours of event time'.",
+      "food_drink_checks": {
+        "venue_catering": "wocc capture: 'Only our approved caterers listed below can provide catering event services at World of Coca‑Cola.' + 'World of Coca‑Cola's Holiday All-Inclusive Package brings the venue, festive décor, catering, cocktails, interactive experiences' — approved-caterer list model; confirm the list at deep-dive.",
+        "delivery_allowed": "wocc capture: 'Please contact the Event Manager for details on contracting an external vendor.' — external vendors by arrangement. Question: confirm outside-catering rules with the Event Manager.",
+        "alcohol_allowed": "Unknown — event-licence question; never a desk assignment. Route: venue events office + City of Atlanta event permits for the captured address (121 Baker St NW, Atlanta, GA 30313); the tax office at the address is not stated in any capture — verify, never a desk assignment. Tasting bars are never a yes."
+      },
+      "contact_route": "wocc capture: '121 Baker St. NW Atlanta, GA 30313 (404) 676-5151 1-800-676-COKE (2653)' + 'Inquire about events REQUEST INFO' + 'Please contact your Event Manager to ask about available start times.'",
+      "accessed_on": "2026-12-08"
+    },
+    {
+      "name": "Tabernacle Presented by iTHINK Financial",
+      "cluster": "downtown-cbd",
+      "category": "historic-music-venue",
+      "status": "open",
+      "district": "152 Luckie St NW, Atlanta, GA 30303 — livenation capture: 'Contact Tabernacle Presented by iTHINK Financial 152 Luckie St NW Atlanta, GA 30303 tabernacleatl.com work 404.577.4855' + JSON-LD: 'streetAddress\": \"152 Luckie St NW\"'.",
+      "transit_note": "Unknown from captures — no station named; livenation capture: 'Located 2 blocks from the Georgia World Congress Center and 12 major hotel brands' + 'Tabernacle Presented by iTHINK Financial's event team can provide parking and valet options for your meeting or private event when applicable.' Question: confirm the nearest MARTA station at deep-dive.",
+      "source_url": "https://specialevents.livenation.com/venues/tabernacle",
+      "additional_sources": [
+        "https://www.tabernacleatl.com/private-events (429 Vercel checkpoint — kept as evidence)",
+        "https://www.venuescanner.com/us/venues/atlanta/book/tabernacle",
+        "https://www.uniquevenues.com/venue/tabernacle/ (403 Cloudflare — kept as evidence)"
+      ],
+      "capture": "captures/discovery/tabernacle-livenation.html",
+      "additional_captures": [
+        "captures/discovery/tabernacle-venuescanner.html",
+        "captures/discovery/tabernacle-private-events.html",
+        "captures/discovery/tabernacle-uniquevenues.html"
+      ],
+      "locator": "tabernacle-livenation.html — 'can accommodate 25 to 2,200 guests', 'Located 2 blocks from the Georgia World Congress Center and 12 major hotel brands', 'Located in Centennial Olympic Park District, this 40,000 square-foot historic venue', 'the 4,436 square-foot Cotton Club is often used in conjunction with the Music Hall', 'can host receptions up to 500 or a seated gathering for 250 guests', 'With a capacity of 2,200, the Music Hall boosts a modular stage and three large service bars.', 'This exclusive VIP space features two TV screens, a deluxe sound system and an ornate bar to provide libations and entertainment for your next intimate event, accommodating up to 150 guests', 'this 2nd level balcony of the Music Hall features two bars and 525 fixed original church seats', capacity table 'Tabernacle Building 2200 - 1700 The Room 120 - - Artist Lounge 120 - - SM VIP 1 28 - - SM VIP 2 28 - - Boardroom - - 15 Cotton Club 400 120 - First Balcony - - 475 Second Balcony - - 525' (header 'location reception banquet theater'), 'Let our culinary experts create an unparalleled dining experience with custom catering menus and bar packages.', 'Host your event and receive up to $500 in credit for event enhancements.', 'These RFP emails go to Barbara.'; tabernacle-venuescanner.html — 'Tabernacle in Atlanta offers 7 spaces for up to 2200 guests', 'Spaces At This Venue Main Hall $ POA up to 2200 standing Artist Lounge $ POA up to 120 standing SM VIP 1 $ POA up to 28 standing SM VIP 2 $ POA up to 28 standing Concert Hall $ POA up to 1500 standing Cotton Club $ POA up to 400 standing'.",
+      "fit_reason": "Historic 40,000 sq ft music venue in the Centennial Olympic Park District, 2 blocks from GWCC, with published spaces spanning 15-2,200 (livenation capacity table) — the Boardroom (theater 15), The Room (reception 120) and Artist Lounge (120) bracket the 50-person target. Venuescanner prices are all 'POA' (price on application) — no published rate. No published hours interval.",
+      "capacity_published": "livenation capture: 'can accommodate 25 to 2,200 guests'; capacity table 'Tabernacle Building 2200 - 1700 The Room 120 - - Artist Lounge 120 - - SM VIP 1 28 - - SM VIP 2 28 - - Boardroom - - 15 Cotton Club 400 120 - First Balcony - - 475 Second Balcony - - 525' (header 'location reception banquet theater'); 'the 4,436 square-foot Cotton Club' + 'can host receptions up to 500 or a seated gathering for 250 guests'; 'With a capacity of 2,200, the Music Hall'; 'This exclusive VIP space features two TV screens, a deluxe sound system and an ornate bar to provide libations and entertainment for your next intimate event, accommodating up to 150 guests'; 'this 2nd level balcony of the Music Hall features two bars and 525 fixed original church seats'; venuescanner capture: '7 spaces for up to 2200 guests' + 'Main Hall $ POA up to 2200 standing Artist Lounge $ POA up to 120 standing SM VIP 1 $ POA up to 28 standing SM VIP 2 $ POA up to 28 standing Concert Hall $ POA up to 1500 standing Cotton Club $ POA up to 400 standing'.",
+      "price_published": "venuescanner capture: all spaces '$ POA' (price on application) — no published rate in any capture. What is missing: per-space hire rates (question at deep-dive). livenation capture: 'Host your event and receive up to $500 in credit for event enhancements.'",
+      "food_drink_checks": {
+        "venue_catering": "livenation capture: 'We offer exceptional full-service event planning services with an experienced in-house team and established partnerships with premier vendors.' + 'Let our culinary experts create an unparalleled dining experience with custom catering menus and bar packages.' — in-house culinary team.",
+        "delivery_allowed": "Unknown — not stated in any capture. Question: may outside catering/delivery be brought in?",
+        "alcohol_allowed": "livenation capture: 'Craft Beer Bars & Mixology' amenity + 'custom catering menus and bar packages' — venue bars are never a yes for event service; event-licence question. Route: venue events office + City of Atlanta event permits for the captured address (152 Luckie St NW, Atlanta, GA 30303); the tax office at the address is not stated in any capture — verify, never a desk assignment."
+      },
+      "contact_route": "livenation capture: 'work 404.577.4855' + 'SpecialEvents@livenation.com' + 'These RFP emails go to Barbara.' + 'Contact us today to learn more about our services and how we can make your event a one-of-a-kind experience.'",
+      "accessed_on": "2026-12-08"
+    },
+    {
+      "name": "Georgia Aquarium (and Wolfgang Puck Catering)",
+      "cluster": "downtown-cbd",
+      "category": "attraction-event-venue",
+      "status": "open",
+      "district": "225 Baker Street NW, Atlanta, GA — eventective capture: 'Georgia Aquarium and Wolfgang Puck Catering 225 Baker Street NW, Atlanta, GA' + 'Located in downtown Atlanta GA'.",
+      "transit_note": "Unknown from captures — no station named. The eventective capture carries a user-review mention: 'they would not have to rent a car because the Metro Atlanta Rapid Transit Authority or MARTA is a reliable city wide transportation system with buses, trains, and shuttles from all around the metro area' (review text, not a venue statement). Question: confirm the nearest MARTA station at deep-dive.",
+      "source_url": "https://www.eventective.com/atlanta-ga/georgia-aquarium-and-wolfgang-puck-catering-26696.html",
+      "additional_sources": [],
+      "capture": "captures/discovery/georgia-aquarium-eventective.html",
+      "additional_captures": [],
+      "locator": "georgia-aquarium-eventective.html — '5,000 Capacity $1,500 to $25,000 / Event', 'the Aquarium's extraordinary Oceans Ballroom event venue is designed to house private events that make a serious splash. With up to 23,000 square feet of flexible space, Oceans Ballroom can be tailored to suit your event needs perfectly.', 'Event Pricing Details Venue Rental $1,500 - $7,000 per event Details Food & Beverage Minimums $4,000 - $25,000 per event Details Wedding Offering 100 - 800 people $9,000 - $50,000 per event', 'Event Spaces Arctic Ballroom Ballroom 340 Capacity See details Atlantic Ballroom Ballroom 400 Capacity See details Oceans Ballroom Ballroom 1,500 Capacity See details Pacific Ballroom Ballroom 700 Capacity See details', 'creative menu options from Wolfgang Puck Catering', 'in house catering services for your guests' (review text), 'Phone 404-581-4126'.",
+      "fit_reason": "Downtown attraction with four published ballrooms (Arctic 340, Atlantic 400, Oceans 1,500, Pacific 700 per the event-space list in the capture) and published venue-rental band '$1,500 - $7,000 per event' plus 'Food & Beverage Minimums $4,000 - $25,000 per event' — the rental band's low end sits inside the USD 5,000 soft budget but the F&B minimum can exceed it. No small-room figure below 340 in the capture (question: breakouts at deep-dive). No published hours interval.",
+      "capacity_published": "eventective capture: '5,000 Capacity'; 'Event Spaces Arctic Ballroom Ballroom 340 Capacity See details Atlantic Ballroom Ballroom 400 Capacity See details Oceans Ballroom Ballroom 1,500 Capacity See details Pacific Ballroom Ballroom 700 Capacity See details'; 'With up to 23,000 square feet of flexible space, Oceans Ballroom can be tailored to suit your event needs perfectly.'",
+      "price_published": "eventective capture: '$1,500 to $25,000 / Event'; 'Venue Rental $1,500 - $7,000 per event'; 'Food & Beverage Minimums $4,000 - $25,000 per event'; 'Wedding Offering 100 - 800 people $9,000 - $50,000 per event'.",
+      "food_drink_checks": {
+        "venue_catering": "eventective capture: 'Georgia Aquarium and Wolfgang Puck Catering' + 'satisfy even the most picky palate with our creative menu options from Wolfgang Puck Catering.' — Wolfgang Puck catering partnership; review text: 'in house catering services for your guests'.",
+        "delivery_allowed": "Unknown — not stated in any capture. Question: may outside catering/delivery be brought in?",
+        "alcohol_allowed": "Unknown — event-licence question; never a desk assignment. Route: venue events office + City of Atlanta event permits for the captured address (225 Baker Street NW, Atlanta, GA); the tax office at the address is not stated in any capture — verify, never a desk assignment. Aquarium bars are never a yes."
+      },
+      "contact_route": "eventective capture: 'Phone 404-581-4126' + 'Read more' route.",
+      "accessed_on": "2026-12-08"
+    },
+    {
+      "name": "Fox Theatre",
+      "cluster": "midtown",
+      "category": "historic-theatre-venue",
+      "status": "open",
+      "district": "660 Peachtree Street NE, Atlanta, GA 30308 — eventective capture: 'Fox Theatre 660 Peachtree Street NE, Atlanta, GA' + JSON-LD: 'streetAddress\":\"660 Peachtree Street NE\",\"addressLocality\":\"Atlanta\",\"addressRegion\":\"GA\",\"postalCode\":\"30308\"' + 'Positioned at the iconic corner of Peachtree and Ponce, on the Midtown Mile' + 'Neighborhood Midtown'; bizbash capture: 'Address 660 Peachtree St NE 30308 Atlanta, GA'.",
+      "transit_note": "Unknown from captures — no station named in either capture. Question: confirm the nearest MARTA station at deep-dive.",
+      "source_url": "https://www.eventective.com/atlanta-ga/fox-theatre-28137.html",
+      "additional_sources": [
+        "https://directory.bizbash.com/venue/the-fox-theatre/",
+        "https://www.foxtheatre.org/explore-spaces-at-the-fox (406 — kept as evidence)",
+        "https://www.foxtheatre.org/assets/doc/FOX_Private-Events_Corporate_9.26.24-06eec5d2a0.pdf (406 — kept as evidence)"
+      ],
+      "capture": "captures/discovery/fox-theatre-eventective.html",
+      "additional_captures": [
+        "captures/discovery/bizbash-fox.html",
+        "captures/discovery/fox-spaces.html",
+        "captures/discovery/fox-brochure-pdf.html"
+      ],
+      "locator": "fox-theatre-eventective.html — '4,665 Capacity $500 to $9,000 for 50 Guests', 'Rental Rates $500 - $9,000 per event', 'Catering Menu Options Starting At $50 - $87.50 per person', 'Event Spaces Egyptian Ballroom Ballroom 600 Capacity See details Auditorium Auditorium 4,665 Capacity See details Grand Salon and Terrace General Event Space 200 Capacity See details Spanish Room General Event Space See details Landmark's Lounge General Event Space 30 Capacity See details', 'Amenities On-Site Catering', 'Neighborhood Midtown', 'Phone 404-881-2021'; bizbash-fox.html — 'Auditorium Min. capacity: 3499 Max. capacity (standing): 4665 Max. capacity (seated): 4665 Egyptian Ballroom Area: 6,840 square feet Min. capacity: 360 Max. capacity (standing): 800 Max. capacity (seated): 480 Grand Salon & Terrace Area: 3,350 square feet Min. capacity: 150 Max. capacity (standing): 300 Max. capacity (seated): 200', '404-881-2100'.",
+      "fit_reason": "Landmark Midtown theatre with published per-space capacities: Grand Salon and Terrace 200 (eventective; bizbash 'Max. capacity (seated): 200' / standing 300), Egyptian Ballroom 600 (eventective; bizbash seated 480 / standing 800), Landmark's Lounge 30 (below target). Rental band '$500 - $9,000 per event' with '$500 to $9,000 for 50 Guests' published — the low end sits inside the USD 5,000 soft budget. Phone conflict: 404-881-2021 (eventective) vs 404-881-2100 (bizbash) — recorded, not resolved. No published hours interval.",
+      "capacity_published": "eventective capture: '4,665 Capacity'; 'Egyptian Ballroom Ballroom 600 Capacity'; 'Auditorium Auditorium 4,665 Capacity'; 'Grand Salon and Terrace General Event Space 200 Capacity' (JSON-LD 'maximumAttendeeCapacity\":200'); 'Landmark's Lounge General Event Space 30 Capacity' (JSON-LD 'maximumAttendeeCapacity\":30'); bizbash capture: 'Auditorium Min. capacity: 3499 Max. capacity (standing): 4665 Max. capacity (seated): 4665'; 'Egyptian Ballroom Area: 6,840 square feet Min. capacity: 360 Max. capacity (standing): 800 Max. capacity (seated): 480'; 'Grand Salon & Terrace Area: 3,350 square feet Min. capacity: 150 Max. capacity (standing): 300 Max. capacity (seated): 200'.",
+      "price_published": "eventective capture: '$500 to $9,000 for 50 Guests'; 'Rental Rates $500 - $9,000 per event'; 'Catering Menu Options Starting At $50 - $87.50 per person'.",
+      "food_drink_checks": {
+        "venue_catering": "eventective capture: 'Amenities On-Site Catering' + 'Catering Menu Options Starting At $50 - $87.50 per person' — on-site catering published.",
+        "delivery_allowed": "Unknown — not stated in any capture. Question: may outside catering/delivery be brought in?",
+        "alcohol_allowed": "Unknown — event-licence question; never a desk assignment. Route: venue events office + City of Atlanta event permits for the captured address (660 Peachtree St NE, Atlanta, GA 30308); the tax office at the address is not stated in any capture — verify, never a desk assignment. Bar services are never a yes."
+      },
+      "contact_route": "eventective capture: 'Phone 404-881-2021'; bizbash capture: '404-881-2100' + 'Send inquiry'.",
+      "accessed_on": "2026-12-08"
+    },
+    {
+      "name": "Alliance Theatre",
+      "cluster": "midtown",
+      "category": "theatre-rental",
+      "status": "open",
+      "district": "1280 Peachtree Street NE, Atlanta, GA 30309 — alliance capture: '1280 Peachtree Street NE, Atlanta, GA 30309 Box Office: Tuesday – Sunday, 12-4 PM (in-person) // 12-5 PM (phone) 404.733.4600'.",
+      "transit_note": "Unknown from captures — no station named. Question: confirm the nearest MARTA station at deep-dive.",
+      "source_url": "https://www.alliancetheatre.org/about/stages-facilities/rentals/",
+      "additional_sources": [],
+      "capture": "captures/discovery/alliance-theatre-rentals.html",
+      "additional_captures": [],
+      "locator": "alliance-theatre-rentals.html — 'Alliance Theatre offers facility rentals for performances, meetings, special events, and more.', 'The 65-seat Selig Family Black Box Theatre and seven other education classrooms and spaces are available to rent for auditions and rehearsals, meetings, and special events.', 'Submit Event Request Form', 'The Events Team at the Woodruff Arts Center coordinates bookings for all other Woodruff Arts Center spaces.', '1280 Peachtree Street NE, Atlanta, GA 30309', 'Call 404.733.4600'.",
+      "fit_reason": "Woodruff Arts Center theatre with a published 65-seat Black Box room plus seven rentable classrooms/spaces — the 65-seat room brackets the 50-person target. Larger stage capacities are not published in the capture (question at deep-dive). No published event-access hours interval (the box-office hours 'Tuesday – Sunday, 12-4 PM' are not access hours).",
+      "capacity_published": "alliance capture: 'The 65-seat Selig Family Black Box Theatre and seven other education classrooms and spaces are available to rent for auditions and rehearsals, meetings, and special events.' — 65 seats (Black Box); other spaces' capacities not stated in the capture.",
+      "price_published": "Unknown — no rental rate in the capture ('Submit Event Request Form' route). What is missing: per-space rates (question at deep-dive).",
+      "food_drink_checks": {
+        "venue_catering": "Unknown — not stated in the capture. Question: catering options?",
+        "delivery_allowed": "Unknown — not stated in any capture. Question: may outside catering/delivery be brought in?",
+        "alcohol_allowed": "Unknown — event-licence question; never a desk assignment. Route: venue events office + City of Atlanta event permits for the captured address (1280 Peachtree St NE, Atlanta, GA 30309); the tax office at the address is not stated in any capture — verify, never a desk assignment."
+      },
+      "contact_route": "alliance capture: 'Call 404.733.4600' + 'Submit Event Request Form' + 'The Events Team at the Woodruff Arts Center coordinates bookings for all other Woodruff Arts Center spaces.' + 'Contact Us'.",
+      "accessed_on": "2026-12-08"
+    },
+    {
+      "name": "Loews Atlanta Hotel",
+      "cluster": "midtown",
+      "category": "hotel-conference-venue",
+      "status": "open",
+      "district": "1065 Peachtree Street NE, Atlanta, Georgia, 30309 — loews capture: '1065 Peachtree Street NE , Atlanta , Georgia , 30309 Phone: 404-745-5000' + JSON: 'street_address\":\"1065 Peachtree Street NE\",\"city_id\":5,\"zip\":\"30309\"' + 'overlooking the heart of midtown Atlanta and Piedmont Park'.",
+      "transit_note": "Unknown from captures — no station named. Question: confirm the nearest MARTA station at deep-dive.",
+      "source_url": "https://www.loewshotels.com/atlanta-hotel/meetings/function-space",
+      "additional_sources": [],
+      "capture": "captures/discovery/loews-atlanta-function-space.html",
+      "additional_captures": [],
+      "locator": "loews-atlanta-function-space.html — 'In total, we have two ballrooms plus 10 breakout rooms, ranging from 480 to 1,260 square feet, with two dedicated offices for meeting planners.', 'Ellington Ballroom 123x90 11,070 22 630 770 1,000 950 462 180 132 90' (header 'Classroom Banquet Reception Theater Cresent Hollow Sq. U-Shape Conference' per the capture's chart), 'Mercer Ballroom With dramatic 22-foot ceilings, this gorgeous space is 5,460 square feet and can be divided into three sections and will seat over 600.', 'Dunwoody can seat up to 72.', 'Ravinia At 924 square feet, this space can seat 65 in style.', 'You can seat 80 in this medium-sized space that's a comfortable 836 square feet.' (Piedmont), 'Chastain This exquisite 780-square-foot meeting space features direct access to the outdoor Terrace.', 'Centennial At 768 square feet, this space is just right for a medium-sized function.', 'Candler is 506 square feet and can accommodate up to 30 people.', 'This open-air space is 4,800 square feet and can accommodate up to 340 people.' (The Terrace), 'Max Capacity 54' (Ashland Private Dining Room), 'Floor Plans & Capacity Chart Banquet Menu For Catering inquiries, please contact Hanna Bates', 'When it comes to catering, our menus, and our staff are well-seasoned.', '1065 Peachtree Street NE , Atlanta , Georgia , 30309'.",
+      "fit_reason": "Midtown hotel with two ballrooms + 10 breakout rooms (480-1,260 sq ft) and published per-room seating: Dunwoody 72, Ravinia 65, Piedmont 80, Candler 30, Ashland private dining 54, plus 780/768 sq ft rooms (Chastain/Centennial) — a 50-person band of right-sized rooms. Chart-cell-to-column mapping follows the header order in the capture; confirm at deep-dive. No published hours interval.",
+      "capacity_published": "loews capture: 'In total, we have two ballrooms plus 10 breakout rooms, ranging from 480 to 1,260 square feet, with two dedicated offices for meeting planners.'; 'Dunwoody can seat up to 72.'; 'Ravinia At 924 square feet, this space can seat 65 in style.'; 'You can seat 80 in this medium-sized space that's a comfortable 836 square feet.'; 'Candler is 506 square feet and can accommodate up to 30 people.'; 'Max Capacity 54' (Ashland Private Dining Room); 'With dramatic 22-foot ceilings, this gorgeous space is 5,460 square feet and can be divided into three sections and will seat over 600.'; 'This open-air space is 4,800 square feet and can accommodate up to 340 people.'; 'Up to 540 people can be hosted at one time within the space.'",
+      "price_published": "Unknown — no rental rate in the capture. What is missing: per-room rates (question at deep-dive).",
+      "food_drink_checks": {
+        "venue_catering": "loews capture: 'When it comes to catering, our menus, and our staff are well-seasoned.' + 'Floor Plans & Capacity Chart Banquet Menu For Catering inquiries, please contact Hanna Bates' + '404-745-5750' — in-house catering.",
+        "delivery_allowed": "Unknown — not stated in any capture. Question: may outside catering/delivery be brought in?",
+        "alcohol_allowed": "Unknown — event-licence question; never a desk assignment. Route: venue events office + City of Atlanta event permits for the captured address (1065 Peachtree St NE, Atlanta, GA 30309); the tax office at the address is not stated in any capture — verify, never a desk assignment. Hotel bars are never a yes."
+      },
+      "contact_route": "loews capture: 'Phone: 404-745-5000' + 'Reservations Phone: 1-877-872-0104' + 'For Catering inquiries, please contact Hanna Bates', '404-745-5750'.",
+      "accessed_on": "2026-12-08"
+    },
+    {
+      "name": "Station 11 (LVRM — The Living Room)",
+      "cluster": "midtown",
+      "category": "private-event-venue",
+      "status": "open",
+      "district": "30 North Ave NE, Atlanta, GA — eventective capture: 'Station 11 30 North Ave NE, Atlanta, GA' + 'located above Station 11 in the heart of Midtown Atlanta' + 'Set within the historic Station 11 firehouse' + 'Neighborhood Midtown'.",
+      "transit_note": "Unknown from captures — no station named on the individual listing page. (The eventective meeting-venues p4 listing carries, in the Factory Atlanta venue block, the line 'We are conveniently located between 2 MARTA stations' — Factory Atlanta's own text, not Station 11's; not claimed for this row; see dispositions.) Question: confirm the nearest MARTA station at deep-dive.",
+      "source_url": "https://www.eventective.com/atlanta-ga/station-11-756845.html",
+      "additional_sources": [
+        "https://www.eventective.com/atlanta-ga/meeting-venues/?p=4 (listing page; capture retained)"
+      ],
+      "capture": "captures/discovery/station11-eventective.html",
+      "additional_captures": [
+        "captures/discovery/eventective-meeting-venues-p4.html"
+      ],
+      "locator": "station11-eventective.html — '120 Capacity $1,250 to $4,250 for 50 Guests', 'Step into LVRM (The Living Room) at Station 11—a warm, stylish private event space located above Station 11 in the heart of Midtown Atlanta.', 'Set within the historic Station 11 firehouse, LVRM combines the character of the building with the energy, hospitality and culinary experience of Station 11.', 'Event Pricing Details Space Rental 120 people max $1,500 - $2,250 per event Details Passed Appetizer Cocktail Party 30 - 120 people $25 - $65 per person Details Buffet Dinner 30 - 80 people $50 - $85 per person', 'Event Spaces Living Room Private Dining Room 120 Capacity See details Speakeasy General Event Space', 'Amenities ADA/ACA Accessible Full Bar/Lounge Fully Equipped Kitchen On-Site Catering Service Outdoor Function Area Outside Catering Allowed Wireless Internet/Wi-Fi', 'Max Number of People for an Event: 120 Number of Event/Function Spaces: 2 Special Features: Full Service Event Space with Bar and Catering Services available. Total Meeting Room Space (Square Feet): 1,800 Year Renovated: 2025', 'Phone 917-825-3395'.",
+      "fit_reason": "Midtown private event space above a historic firehouse with a published 120-person maximum and per-event pricing 'Space Rental 120 people max $1,500 - $2,250 per event' plus food/drink menus for 30-120 guests — comfortably fits a 50-person day inside the USD 5,000 soft budget. Two event spaces (Living Room 120, Speakeasy). No published hours interval.",
+      "capacity_published": "eventective capture: '120 Capacity'; 'Max Number of People for an Event: 120'; 'Number of Event/Function Spaces: 2'; 'Total Meeting Room Space (Square Feet): 1,800'; 'Event Spaces Living Room Private Dining Room 120 Capacity'.",
+      "price_published": "eventective capture: '$1,250 to $4,250 for 50 Guests'; 'Space Rental 120 people max $1,500 - $2,250 per event'; 'Passed Appetizer Cocktail Party 30 - 120 people $25 - $65 per person'; 'Buffet Dinner 30 - 80 people $50 - $85 per person'.",
+      "food_drink_checks": {
+        "venue_catering": "eventective capture: 'On-Site Catering Service' + 'Fully Equipped Kitchen' + 'Full Service Event Space with Bar and Catering Services available.' — in-house catering.",
+        "delivery_allowed": "eventective capture amenity: 'Outside Catering Allowed' — outside catering permitted.",
+        "alcohol_allowed": "eventective capture amenity: 'Full Bar/Lounge' + 'Bar and Catering Services available' — a venue bar is never a yes for event service; event-licence question. Route: venue events office (917-825-3395) + City of Atlanta event permits for the captured address (30 North Ave NE, Atlanta, GA); the tax office at the address is not stated in any capture — verify, never a desk assignment."
+      },
+      "contact_route": "eventective capture: 'Phone 917-825-3395' + 'Read more' route.",
+      "accessed_on": "2026-12-08"
+    },
+    {
+      "name": "Politan Row at Colony Square",
+      "cluster": "midtown",
+      "category": "food-hall-event-venue",
+      "status": "open",
+      "district": "1197 Peachtree St NE Suite 150, Atlanta, GA — eventective capture: 'Politan Row at Colony Square 1197 Peachtree St NE Suite 150, Atlanta, GA' + 'Neighborhood Midtown'.",
+      "transit_note": "Unknown from captures — no station named; amenity 'Valet Parking' per the eventective capture. Question: confirm the nearest MARTA station at deep-dive.",
+      "source_url": "https://www.eventective.com/atlanta-ga/politan-row-at-colony-square-736754.html",
+      "additional_sources": [
+        "https://www.politanrow.com/private-event (sameAs in the capture's JSON-LD)",
+        "https://www.eventective.com/atlanta-ga/meeting-venues/?p=4 (listing page; capture retained)"
+      ],
+      "capture": "captures/discovery/politanrow-eventective.html",
+      "additional_captures": [
+        "captures/discovery/eventective-meeting-venues-p4.html"
+      ],
+      "locator": "politanrow-eventective.html — '900 Capacity $1,500 to $45,000 / Event', 'Each turn-key event space is uniquely beautiful with private bar and custom catering options available.', 'create the perfect menu from our up to 11 local chefs', 'With spaces for 20-900 guests, we have the perfect venue for any type of event.', 'Event Pricing Details Restaurant Menu Options Starting At 700 people max $1,500 - $45,000 per event', 'Event Spaces The Blue Room - Midtown General Event Space 120 Capacity See details The Roselight Room General Event Space 75 Capacity See details Jojo's Beloved Cocktail Lounge Restaurant/Lounge 80 Capacity See details Midtown Food Hall Buyout Restaurant/Lounge 900 Capacity See details', 'Max Number of People for an Event: 900 Number of Event/Function Spaces: 6 Special Features: Fully custom catering menus from local chefs Award-winning beverage team Stunning design', 'Phone 404-500-8871'.",
+      "fit_reason": "Midtown food hall at Colony Square with four published private rooms: The Blue Room 120, The Roselight Room 75, Jojo's Beloved Cocktail Lounge 80, plus food-hall buyout 900 — rooms that bracket the 50-person target ('With spaces for 20-900 guests'). Published band '$1,500 - $45,000 per event' — the low end sits inside the USD 5,000 soft budget. No published hours interval.",
+      "capacity_published": "eventective capture: '900 Capacity'; 'With spaces for 20-900 guests'; 'Event Spaces The Blue Room - Midtown General Event Space 120 Capacity See details The Roselight Room General Event Space 75 Capacity See details Jojo's Beloved Cocktail Lounge Restaurant/Lounge 80 Capacity See details Midtown Food Hall Buyout Restaurant/Lounge 900 Capacity See details'; 'Max Number of People for an Event: 900 Number of Event/Function Spaces: 6'.",
+      "price_published": "eventective capture: '$1,500 to $45,000 / Event'; 'Restaurant Menu Options Starting At 700 people max $1,500 - $45,000 per event'.",
+      "food_drink_checks": {
+        "venue_catering": "eventective capture: 'private bar and custom catering options available' + 'Fully custom catering menus from local chefs' + 'Award-winning beverage team' + amenity 'On-Site Catering Service' — in-house catering across up to 11 local chefs.",
+        "delivery_allowed": "Unknown — not stated in any capture. Question: may outside catering/delivery be brought in?",
+        "alcohol_allowed": "eventective capture: 'craft cocktail bar' + 'Award-winning beverage team' — a venue bar is never a yes for event service; event-licence question. Route: venue events office (404-500-8871) + City of Atlanta event permits for the captured address (1197 Peachtree St NE Suite 150, Atlanta, GA); the tax office at the address is not stated in any capture — verify, never a desk assignment."
+      },
+      "contact_route": "eventective capture: 'Phone 404-500-8871' + 'Reach out to learn more!' + sameAs 'https://www.politanrow.com/private-event'.",
+      "accessed_on": "2026-12-08"
+    },
+    {
+      "name": "Grand Hyatt Atlanta in Buckhead",
+      "cluster": "buckhead",
+      "category": "hotel-conference-venue",
+      "status": "open",
+      "district": "3300 Peachtree Rd Ne, Atlanta, GA 30305 — eventective capture: 'Grand Hyatt Atlanta in Buckhead 3300 Peachtree Rd Ne, Atlanta, GA' + JSON-LD: 'streetAddress\":\"3300 Peachtree Rd Ne\",\"addressLocality\":\"Atlanta\",\"addressRegion\":\"GA\",\"postalCode\":\"30305\"' + geo 'latitude\":33.84505,\"longitude\":-84.36935'; cvent capture: 'Located on Peachtree Road in the heart of Buckhead'; hyatt.com meetings capture returned HTTP 403 (kept as evidence).",
+      "transit_note": "cvent capture: 'Conveniently located within walking distance of the MARTA public train system, Grand Hyatt Atlanta provides easy access to the airport, convention center, sports venues, parks, and more.' + FAQ 'It can be reached by walking to the nearby MARTA public train system.' — system named, no station. Question: confirm the nearest MARTA station at deep-dive.",
+      "source_url": "https://www.cvent.com/venues/atlanta/hotel/grand-hyatt-atlanta-in-buckhead-leed-silver-certified/venue-6b5c5493-38d4-4408-96bd-05186c3c3fc3",
+      "additional_sources": [
+        "https://eventective.com/atlanta-ga/grand-hyatt-atlanta-in-buckhead-9394.html",
+        "https://www.hyatt.com/grand-hyatt/en-US/atlgh-grand-hyatt-atlanta-in-buckhead/meetings (403 — kept as evidence)"
+      ],
+      "capture": "captures/discovery/grandhyatt-buckhead-cvent.html",
+      "additional_captures": [
+        "captures/discovery/grandhyatt-buckhead-eventective.html",
+        "captures/discovery/grand-hyatt-buckhead-meetings.html"
+      ],
+      "locator": "grandhyatt-buckhead-cvent.html — '42,000 sq ft / 3,901.9 sq m of flexible event space', 'The largest event space can accommodate up to 1,250 guests for a reception or 750 guests for a banquet.', 'Total meeting space 42,000 sq. ft.', 'Tax rate 8.9%', room-chart rows 'Buckhead Ballroom 3,066 sq. ft. 73 x 42 sq. ft. 11 ft. 250 48 240 250 250 180 55 - 60' and 'Buckhead Ballroom I 1,512 sq. ft. 26 x 42 sq. ft. 11 ft. 140 30 90 120 140 90 30 - 36' (header 'Name Room size Ceiling height Maximum capacity U-Shape Banquet rounds Cocktail rounds Theater Classroom Boardroom'), 'Peachtree Meeting Room holds up to 70 guests for a reception or 100 guests in a theater setting.', 'Facilities Onsite catering', 'View all rooms (40)'; grandhyatt-buckhead-eventective.html — '1,000 Capacity', 'Grand Hyatt Atlanta in Buckhead offers 42,000 total square feet of event space comprising ballrooms, smaller meeting rooms, and outdoor venues.', 'Event Menus 1,000 people max $67 - $115 per person', 'Grand Ballroom Ballroom 1,250 Capacity See details', 'Phone 404-237-1234', '3300 Peachtree Rd Ne, Atlanta, GA'.",
+      "fit_reason": "Buckhead hotel with 42,000 sq ft of event space and 40 listed rooms per the cvent capture ('View all rooms (40)'), with per-room figures including 'Peachtree Meeting Room holds up to 70 guests for a reception or 100 guests in a theater setting' — a right-sized room for the 50-person target. Published menus '1,000 people max $67 - $115 per person'. 'LEED Silver Certified' per the cvent title; '2025 CVENT Top Meeting Hotel in North America' per the awards block in the capture. No published hours interval.",
+      "capacity_published": "cvent capture: 'The largest event space can accommodate up to 1,250 guests for a reception or 750 guests for a banquet.'; 'The total meeting space is 42,000 sq ft / 3,901.9 sq m.'; 'View all rooms (40)'; 'Peachtree Meeting Room holds up to 70 guests for a reception or 100 guests in a theater setting.'; chart rows 'Buckhead Ballroom 3,066 sq. ft. 73 x 42 sq. ft. 11 ft. 250 48 240 250 250 180 55 - 60' and 'Buckhead Ballroom I 1,512 sq. ft. 26 x 42 sq. ft. 11 ft. 140 30 90 120 140 90 30 - 36' (header order per the capture); eventective capture: '1,000 Capacity'; 'Grand Ballroom Ballroom 1,250 Capacity See details'; 'This 1,100 square foot space opens onto a terrace for a seamless indoor-outdoor experience.' (JSON-LD 'maximumAttendeeCapacity\":100').",
+      "price_published": "eventective capture: 'Event Menus 1,000 people max $67 - $115 per person'. Venue rental rates: unknown — not published in any capture (cvent capture: 'Get availability, pricing and more today!'). Question at deep-dive.",
+      "food_drink_checks": {
+        "venue_catering": "cvent capture: 'Facilities Onsite catering' — in-house catering indicated.",
+        "delivery_allowed": "Unknown — not stated in any capture. Question: may outside catering/delivery be brought in?",
+        "alcohol_allowed": "cvent capture FAQ: 'What is the venue's policy on alcohol service? No Information Available' — explicit unknown. Route: hotel events office + City of Atlanta event permits for the captured address (3300 Peachtree Rd Ne, Atlanta, GA 30305); the tax office at the address is not stated in any capture — verify, never a desk assignment. A hotel bar is never a yes."
+      },
+      "contact_route": "eventective capture: 'Phone 404-237-1234'; cvent capture: 'Contact us' + 'Please contact your Hyatt corporate account manager to discuss opportunities at the corporate level.'",
+      "accessed_on": "2026-12-08"
+    },
+    {
+      "name": "The Westin Buckhead Atlanta",
+      "cluster": "buckhead",
+      "category": "hotel-conference-venue",
+      "status": "open",
+      "district": "3391 Peachtree Road Northeast, Atlanta, GA, USA, 30326-1098 — cvent capture: 'The Westin Buckhead Atlanta (Newly Renovated!) 3391 Peachtree Road Northeast, Atlanta, GA, USA, 30326-1098' + FAQ 'It is located at 3391 Peachtree Road Northeast in Atlanta, Georgia, United States of America.' + JSON-LD: 'streetAddress\":\"3391 Peachtree Road Northeast\",\"addressLocality\":\"Atlanta\",\"addressRegion\":\"GA\",\"postalCode\":\"30326-1098\"'.",
+      "transit_note": "cvent capture: 'within walking distance of the Lenox MARTA Station, providing convenient rail access throughout the city.' + 'How can I reach The Westin Buckhead Atlanta (Newly Renovated!) by train? Guests can reach it by walking to the nearby Lenox MARTA Station.' Station: Lenox (MARTA).",
+      "source_url": "https://www.cvent.com/venues/atlanta/hotel/the-westin-buckhead-atlanta-newly-renovated-/venue-9e1a162e-3215-4b83-9a09-78c43ffd58b5",
+      "additional_sources": [],
+      "capture": "captures/discovery/westin-buckhead-cvent.html",
+      "additional_captures": [],
+      "locator": "westin-buckhead-cvent.html — 'more than 37,000 square feet of versatile meeting and event space, including 23 meeting rooms and a Grand Ballroom accommodating up to 1,200 guests.', 'Total meeting space 37,000 sq. ft.', 'Guest Rooms 368', 'Built 1991 Renovated 2023', room-chart rows 'West Paces 675 sq. ft. 27 x 25 sq. ft. 10 ft. 70 24 40 70 70 28 20 30 East Paces 675 sq. ft. 27 x 25 sq. ft. 10 ft. 70 24 40 70 70 28 20 30 Outdoor Terrace 732 sq. ft. 37.1 x 38.1 sq. ft. 8.7 ft. 50 - 30 50 - 30 - - Grand Ballroom 10,058 sq. ft. 135 x 75 sq. ft. 18 ft. 1200 - 680 1200 1000 480 - -' (header 'Name Room size Ceiling height Maximum capacity U-Shape Banquet rounds Cocktail rounds Theater Classroom Boardroom Hollow square'), 'View all rooms (35)', 'Tax rate 8.9%', 'within walking distance of the Lenox MARTA Station', 'approximately 20 miles from Hartsfield-Jackson Atlanta International Airport', 'Download catering menus for this venue.', 'nutritious catering options'.",
+      "fit_reason": "Buckhead hotel, fully renovated September 2023 ('Fully renovated in September 2023 and recognized as a Four Diamond hotel'), 23 meeting rooms over 37,000 sq ft. The published chart includes an 'Outdoor Terrace' room at 732 sq ft with a 50 maximum-capacity cell — an exact-target room candidate (chart-cell mapping per the header in the capture; confirm at deep-dive); West Paces / East Paces rooms at 675 sq ft with 70 max-capacity cells; Grand Ballroom 1,200. Lenox MARTA Station within walking distance. No published hours interval.",
+      "capacity_published": "cvent capture: 'more than 37,000 square feet of versatile meeting and event space, including 23 meeting rooms and a Grand Ballroom accommodating up to 1,200 guests.'; 'Total meeting space 37,000 sq. ft.'; 'View all rooms (35)'; chart row 'Outdoor Terrace 732 sq. ft. 37.1 x 38.1 sq. ft. 8.7 ft. 50 - 30 50 - 30 - -' (Maximum capacity 50 per the header order); 'West Paces 675 sq. ft. 27 x 25 sq. ft. 10 ft. 70 24 40 70 70 28 20 30'; 'Grand Ballroom 10,058 sq. ft. 135 x 75 sq. ft. 18 ft. 1200 - 680 1200 1000 480 - -'.",
+      "price_published": "Unknown — no rental rate in the capture ('Request quote' route; 'Tax rate 8.9%' is a tax figure, not a hire rate). What is missing: per-room rates (question at deep-dive).",
+      "food_drink_checks": {
+        "venue_catering": "cvent capture: 'Virtual Hotel Tour Menus Download catering menus for this venue.' + 'nutritious catering options' — in-house catering indicated; confirm menus.",
+        "delivery_allowed": "Unknown — not stated in any capture. Question: may outside catering/delivery be brought in?",
+        "alcohol_allowed": "Unknown — event-licence question; never a desk assignment. Route: venue events office + City of Atlanta event permits for the captured address (3391 Peachtree Rd NE, Atlanta, GA 30326); the tax office at the address is not stated in any capture — verify, never a desk assignment. Hotel bars are never a yes."
+      },
+      "contact_route": "cvent capture: 'Contact us' + 'Request quote' route + 'Get availability, pricing and more today!'",
+      "accessed_on": "2026-12-08"
+    },
+    {
+      "name": "Atlanta History Center",
+      "cluster": "buckhead",
+      "category": "museum-grounds-event-venue",
+      "status": "open",
+      "district": "130 West Paces Ferry Road NW, Atlanta, GA 30305 — eventective capture: 'Atlanta History Center 130 West Paces Ferry Road North West, Atlanta, GA 30305' + JSON-LD: 'streetAddress\":\"130 West Paces Ferry Road North West\",\"addressLocality\":\"Atlanta\",\"addressRegion\":\"GA\",\"postalCode\":\"30305\"' + geo 'latitude\":33.831383,\"longitude\":-84.38506'; AHC capture: 'Buckhead Campus\",\"address\":\"130 West Paces Ferry Road NW \\r\\nAtlanta, GA 30305' + 'On 33 acres in beautiful Buckhead'.",
+      "transit_note": "Unknown from captures — no station named. Question: confirm the nearest MARTA station at deep-dive.",
+      "source_url": "https://www.atlantahistorycenter.com/private-events/",
+      "additional_sources": [
+        "https://www.eventective.com/atlanta-ga/atlanta-history-center-725554.html",
+        "https://www.atlantahistorycenter.com/app/uploads/2025/01/AHC-Private-Events-Rentals-Brochure-January-2025.pdf (25.4 MB — kept as evidence; text not extracted at discovery)"
+      ],
+      "capture": "captures/discovery/ahc-private-events.html",
+      "additional_captures": [
+        "captures/discovery/ahc-eventective.html",
+        "captures/discovery/ahc-brochure-pdf.pdf"
+      ],
+      "locator": "ahc-private-events.html — 'Atlanta History Center offers seven indoor and outdoor venues for weddings corporate and nonprofit events social events of any occasion and photo shoots.', 'Buckhead Campus\",\"address\":\"130 West Paces Ferry Road NW \\r\\nAtlanta, GA 30305', 'open Tuesday\\u2013Sunday from 9am\\u20134pm' (museum hours); ahc-eventective.html — '750 Capacity $7,000 to $13,500 / Wedding', 'Venue Pricing 25 - 300 people $7,000 - $13,500 per event', 'Event Spaces Swan House Gardens Outdoor Venue 300 Capacity See details Atlanta History Museum General Event Space 600 Capacity See details', JSON-LD 'maximumAttendeeCapacity\":750' (Grand Overlook), 'maximumAttendeeCapacity\":600' (Atlanta History Museum), 'maximumAttendeeCapacity\":300' (Column Side), 'maximumAttendeeCapacity\":398' ('Some spaces may be rented separately during the day.'), 'maximumAttendeeCapacity\":110' (The Cox Room), 'Catering would be provided through one of our amazing catering companies we partner with and can average $120 to $200 per guest.', 'It is about $65 per person for a 4-hour premium full bar.', 'The facility rental fee for the Swan Gardens, Atlanta History Museum, and Grand Overlook ballroom on a Saturday is $13,500 and we have an additional $5,500 beverage minimum.', 'Fridays and Sundays are $10,000 with a $2,500 beverage minimum.', 'Beverage service and bartenders are additional and are provided by the History Center.', 'we allow beverages in the exhibits for a very fun cocktail hour', 'Phone 404-814-4090'.",
+      "fit_reason": "33-acre Buckhead campus with seven published indoor/outdoor venues; per-space maxima include The Cox Room 110 and a 398-capacity space ('Some spaces may be rented separately during the day.') that bracket the 50-person target, plus larger spaces (History Museum 600, Grand Overlook 750, Swan House Gardens 300). Published pricing '$7,000 - $13,500 per event' for 25-300 people — above the USD 5,000 soft budget at the published bands (the card allows exceeding it when a venue meets many needs). Museum hours Tuesday–Sunday 9am–4pm are attraction hours, not a published event-access interval (question at deep-dive). The 25.4 MB brochure PDF is retained as evidence; its text is not extracted at discovery (deep-dive candidate).",
+      "capacity_published": "eventective capture: '750 Capacity'; 'Venue Pricing 25 - 300 people $7,000 - $13,500 per event'; 'Event Spaces Swan House Gardens Outdoor Venue 300 Capacity See details Atlanta History Museum General Event Space 600 Capacity See details'; JSON-LD 'maximumAttendeeCapacity\":750' (Grand Overlook), 'maximumAttendeeCapacity\":600' (Atlanta History Museum; 'Rental of the Atlanta History Museum does not include the Cyclorama wing.'), 'maximumAttendeeCapacity\":300' ('The Column Side can host a ceremony, cocktail hour, or an open-air reception.'), 'maximumAttendeeCapacity\":398', 'maximumAttendeeCapacity\":110' (The Cox Room); AHC capture: 'seven indoor and outdoor venues' (body text) vs 'offers five indoor and outdoor venues for weddings, corporate & non-profit events' (meta description) — conflict recorded, not resolved.",
+      "price_published": "eventective capture: '$7,000 to $13,500 / Wedding'; 'Venue Pricing 25 - 300 people $7,000 - $13,500 per event'; 'Catering would be provided through one of our amazing catering companies we partner with and can average $120 to $200 per guest.'; 'about $65 per person for a 4-hour premium full bar.'; 'The facility rental fee for the Swan Gardens, Atlanta History Museum, and Grand Overlook ballroom on a Saturday is $13,500 and we have an additional $5,500 beverage minimum.'; 'Fridays and Sundays are $10,000 with a $2,500 beverage minimum.'",
+      "food_drink_checks": {
+        "venue_catering": "eventective capture: 'Catering would be provided through one of our amazing catering companies we partner with and can average $120 to $200 per guest.' + 'Beverage service and bartenders are additional and are provided by the History Center.' — partner-caterer model; in-house beverage service.",
+        "delivery_allowed": "Unknown — not stated in any capture. Question: may outside catering/delivery be brought in?",
+        "alcohol_allowed": "eventective capture: 'we allow beverages in the exhibits for a very fun cocktail hour' + 'about $65 per person for a 4-hour premium full bar' — beverages permitted by arrangement; event-licence question for a standalone event. Route: venue events office (404-814-4090) + City of Atlanta event permits for the captured address (130 West Paces Ferry Rd NW, Atlanta, GA 30305); the tax office at the address is not stated in any capture — verify, never a desk assignment."
+      },
+      "contact_route": "eventective capture: 'Phone 404-814-4090'; AHC capture: 'Submit Inquiry' route.",
+      "accessed_on": "2026-12-08"
+    },
+    {
+      "name": "The Westin Atlanta Perimeter North",
+      "cluster": "perimeter-north",
+      "category": "hotel-conference-venue",
+      "status": "open",
+      "district": "7 Concourse Parkway NE, Atlanta, Georgia, USA, 30328 — marriott capture address block: '7 Concourse Parkway NE, Atlanta, Georgia, USA, 30328' + JSON-LD: 'streetAddress\":\"7 Concourse Parkway NE\",\"addressLocality\":\"Atlanta\",\"addressRegion\":\"Georgia\",\"addressCountry\":\"US\",\"postalCode\":\"30328\"'.",
+      "transit_note": "Unknown from captures — no station named. Question: confirm the nearest MARTA station at deep-dive.",
+      "source_url": "https://www.marriott.com/en-us/hotels/atlpn-the-westin-atlanta-perimeter-north/events/",
+      "additional_sources": [],
+      "capture": "captures/discovery/westin-perimeter-events.html",
+      "additional_captures": [],
+      "locator": "westin-perimeter-events.html — '10 Event Rooms 25332 SQ FT Total Event Space 900 Capacity Largest Space 10 Breakout Rooms', 'the Grand Ballroom, welcomes events of up to 550 guests', 'It has a capacity of 900.', 'The largest capacity event room is the Grand Ballroom.', 'Bernstein Ballroom 65x44x12 2860 250 150 - 50 275 200' (header 'Meeting Room Dimensions (LxWxH) Area (sq.ft) Theater Schoolroom Conference U-Shape Reception Banquet'), JSON-LD: 'MeetingRoom\",\"name\":\"Bernstein Ballroom\",\"maximumAttendeeCapacity\":\"275\",\"floorSize\":{\"@type\":\"QuantitativeValue\",\"value\":\"2860\"', 'Experienced culinary team catering Indian and kosher dinners', '+1 770-395-3900', '7 Concourse Parkway NE, Atlanta, Georgia, USA, 30328'.",
+      "fit_reason": "North-Perimeter hotel with 10 event rooms over 25,332 sq ft; the published chart includes the Bernstein Ballroom (2,860 sq ft, maximumAttendeeCapacity 275 per JSON-LD; chart cells '250 150 - 50 275 200' per the header order) — large rooms that can be split for a 50-person track (question: breakouts at deep-dive). No published hours interval.",
+      "capacity_published": "marriott capture: '10 Event Rooms 25332 SQ FT Total Event Space 900 Capacity Largest Space 10 Breakout Rooms'; 'the Grand Ballroom, welcomes events of up to 550 guests'; 'It has a capacity of 900.'; 'The largest capacity event room is the Grand Ballroom.'; chart row 'Bernstein Ballroom 65x44x12 2860 250 150 - 50 275 200'; JSON-LD 'maximumAttendeeCapacity\":\"275\",\"floorSize\":{\"@type\":\"QuantitativeValue\",\"value\":\"2860\"'.",
+      "price_published": "Unknown — no rental rate in the capture. What is missing: per-room rates (question at deep-dive).",
+      "food_drink_checks": {
+        "venue_catering": "marriott capture: 'Experienced culinary team catering Indian and kosher dinners' — in-house culinary team.",
+        "delivery_allowed": "Unknown — not stated in any capture. Question: may outside catering/delivery be brought in?",
+        "alcohol_allowed": "Unknown — event-licence question; never a desk assignment. Route: venue events office + City of Atlanta event permits for the captured address (7 Concourse Pkwy NE, Atlanta, GA 30328); the tax office at the address is not stated in any capture — verify, never a desk assignment. Hotel bars are never a yes."
+      },
+      "contact_route": "marriott capture: '+1 770-395-3900' + 'Start Planning Your Meetings or Events Here'.",
+      "accessed_on": "2026-12-08"
+    },
+    {
+      "name": "Roam Dunwoody — Theatre room",
+      "cluster": "perimeter-north",
+      "category": "coworking-meeting-room",
+      "status": "open",
+      "district": "1155 Mt Vernon Hwy NE Suite 800 (2nd floor), Atlanta, GA 30338 (Dunwoody) — roam capture: 'Address 1155 Mt Vernon Hwy NE Suite 800 (2nd floor) Atlanta, GA 30338 770.648.2921' + 'Theatre 1155 Mt Vernon Hwy NE Dunwoody' + 'Parking Perimeter Pointe Shopping Center'.",
+      "transit_note": "roam capture: 'Nearby Lines Sandy Springs MARTA Station, Red Line' — station: Sandy Springs (MARTA Red Line), named by the venue. Question: confirm walking distance at deep-dive.",
+      "source_url": "https://book.meetatroam.com/dunwoody/theatre/",
+      "additional_sources": [],
+      "capture": "captures/discovery/roam-dunwoody-theatre.html",
+      "additional_captures": [],
+      "locator": "roam-dunwoody-theatre.html — 'Theatre - Training Room Seating 50 at Roam Dunwoody', 'Theatre 1155 Mt Vernon Hwy NE Dunwoody 10-50 Training Room', 'Designed to allow for brainstorming and customization, the Theatre is an ideal meeting space for seminars, training workshops and strategy sessions.', 'Business Hours Monday - Friday, 8am - 6pm Evening and weekend rentals available', 'Nearby Lines Sandy Springs MARTA Station, Red Line', 'All-Inclusive Meeting Experience Full-service catering Onsite hospitality team No food + beverage minimum Complimentary A/V + technology features Individually curated packages for attendees Onsite tech support Access to onsite coffee bar Green meeting solutions Dedicated Roam Meeting Coordinator Add-on enhancement packages Starting at $800/day', 'Connect with our booking team: 678-903-1474', 'View Sample Menu'.",
+      "fit_reason": "Coworking meeting room with an exact-target published seating ('Seating 50', band '10-50') and an all-inclusive meeting experience with full-service catering and 'No food + beverage minimum'. Published business hours 'Monday - Friday, 8am - 6pm' with 'Evening and weekend rentals available' — the 8am-6pm interval does NOT establish the preferred 09:00-21:00 window as a published interval (question at deep-dive). 'Starting at $800/day' is attached to 'Add-on enhancement packages', not the room hire (see price_published).",
+      "capacity_published": "roam capture: 'Theatre - Training Room Seating 50 at Roam Dunwoody'; 'Theatre 1155 Mt Vernon Hwy NE Dunwoody 10-50 Training Room' (capacity band 10-50).",
+      "price_published": "roam capture: 'Add-on enhancement packages Starting at $800/day' — the $800/day figure is attached to add-on enhancement packages, not to the room hire. Room hire rate: unknown — not published in the capture (question at deep-dive).",
+      "food_drink_checks": {
+        "venue_catering": "roam capture: 'All-Inclusive Meeting Experience Full-service catering Onsite hospitality team No food + beverage minimum Complimentary A/V + technology features Individually curated packages for attendees Onsite tech support Access to onsite coffee bar' + 'View Sample Menu' — in-house full-service catering.",
+        "delivery_allowed": "Unknown — not stated in any capture. Question: may outside catering/delivery be brought in?",
+        "alcohol_allowed": "Unknown — not stated in the capture; event-licence question. Route: Roam booking team (678-903-1474) + event permits for the captured address (1155 Mt Vernon Hwy NE, Atlanta, GA 30338 — Dunwoody/Perimeter; host-municipality permits to confirm at deep-dive); the tax office at the address is not stated in any capture — verify, never a desk assignment."
+      },
+      "contact_route": "roam capture: 'Connect with our booking team: 678-903-1474' + '770.648.2921' + 'BOOK ROOM'/'REQUEST ROOM' + 'Schedule Tour'.",
+      "accessed_on": "2026-12-08"
+    },
+    {
+      "name": "Fernbank Museum of Natural History",
+      "cluster": "east-dekalb",
+      "category": "museum-event-venue",
+      "status": "open",
+      "district": "767 Clifton Road, Atlanta, GA 30307 — fernbank capture: '767 Clifton Road, Atlanta, GA 30307 Guest.Services@FernbankMuseum.org 404.929.6300'; vendry capture: 'Fernbank Museum of Natural History 767 Clifton Road Atlanta, GA 30307'. The fernbank capture notes: 'Fernbank is a nonprofit natural history museum, giant screen theater and old-growth forest, and is not affiliated with Fernbank Science Center, which operates as a division of DeKalb County Schools.'",
+      "transit_note": "Unknown from captures — no station named. Question: confirm the nearest MARTA station at deep-dive.",
+      "source_url": "https://fernbankmuseum.org/events/host-an-event/available-facilities/",
+      "additional_sources": [
+        "https://thevendry.com/venue/23615/fernbank-museum-of-natural-history-atlanta-ga/space/39171"
+      ],
+      "capture": "captures/discovery/fernbank-facilities.html",
+      "additional_captures": [
+        "captures/discovery/fernbank-vendry.html"
+      ],
+      "locator": "fernbank-facilities.html — 'can accommodate 400 people for a seated dinner and 600 people for a standing reception', 'The Café can accommodate up to 100 people for a seated dinner and 125 for a standing reception.', 'Stephensen Hall can accommodate up to 350 for a reception and are available nightly after 6 p.m.', 'Collectively measuring 836 square feet, the conference rooms can seat 10 to 100 people depending on set-up.', 'The Board Room seats 12 people and is available from 9 a.m.', 'The rental fee is $500.*', 'The Auditorium seats 171 people and is available from 9 a.m.', 'The rental fee is $1,500.*', 'The Giant Screen Theater rents for $2,500 (includes one showing of an in-house film).', 'Rental fees range from $5,500 - $6,000.*', 'Rental fees range from $2,000 - $3,500.*', 'The Conference Rooms are available from 9 a.m. – 5 p.m. Monday – Sunday. Rental for one side is $750 and $1,000 for the full room.', 'There is a $6,000 rental minimum, as well as $4,000 beverage minimum, for all Saturday evening events.', 'The Dinosaur Plaza can accommodate up to 250 for a standing reception or 150 for a ceremony and is available nightly March-September after 6 p.m.', 'The Terrace can accommodate up to 250 for a standing reception or 150 for a ceremony and is available nightly March-September after 6 p.m.'; fernbank-vendry.html — 'Capacity Seated: 100 Square Feet: 836 ft 2 F&B Options Preferred catering available' (Conference Rooms), 'The Conference Rooms are available Monday – Sunday from 9am – 5pm.', 'ranging from a small gathering to a large party of up to 2,500 guests.'",
+      "fit_reason": "Nonprofit museum in the Atlanta/DeKalb east-end with published per-room capacities and rental fees: conference rooms seat 10-100 ('Rental for one side is $750 and $1,000 for the full room'), Board Room 12 ($500), Auditorium 171 ($1,500), Café 100/125 ($2,000-$3,500), Great Hall 400/600 ($5,500-$6,000). A 50-person day fits the conference rooms; the published availability 'from 9 a.m. – 5 p.m. Monday – Sunday' supports the acceptable 09:00-17:00 window (not the preferred 09:00-21:00). Saturday evening events carry '$6,000 rental minimum, as well as $4,000 beverage minimum'.",
+      "capacity_published": "fernbank capture: 'Collectively measuring 836 square feet, the conference rooms can seat 10 to 100 people depending on set-up.'; 'The Board Room seats 12 people'; 'The Auditorium seats 171 people'; 'The Café can accommodate up to 100 people for a seated dinner and 125 for a standing reception.'; Great Hall 'can accommodate 400 people for a seated dinner and 600 people for a standing reception.'; 'Stephensen Hall can accommodate up to 350 for a reception'; 'The Dinosaur Plaza can accommodate up to 250 for a standing reception or 150 for a ceremony'; 'The Terrace can accommodate up to 250 for a standing reception or 150 for a ceremony'; vendry capture: 'Capacity Seated: 100' (Conference Rooms), 'up to 2,500 guests' (venue-wide).",
+      "price_published": "fernbank capture: 'The rental fee is $500.*' (Board Room); 'The rental fee is $1,500.*' (Auditorium); 'The Giant Screen Theater rents for $2,500'; 'Rental fees range from $5,500 - $6,000.*' (Great Hall); 'Rental fees range from $2,000 - $3,500.*' (Café); 'Rental for one side is $750 and $1,000 for the full room.' (Conference Rooms); 'There is a $6,000 rental minimum, as well as $4,000 beverage minimum, for all Saturday evening events.'",
+      "food_drink_checks": {
+        "venue_catering": "vendry capture: 'F&B Options Preferred catering available' (Conference Rooms); fernbank capture: Bean Sprouts Café on site (nav) — preferred-caterer model; confirm the list.",
+        "delivery_allowed": "Unknown — not stated in any capture. Question: may outside catering/delivery be brought in?",
+        "alcohol_allowed": "fernbank capture: 'There is a $6,000 rental minimum, as well as $4,000 beverage minimum, for all Saturday evening events.' — beverage service indicated; event-licence question for a standalone event. Route: venue events office (Guest.Services@FernbankMuseum.org, 404.929.6300) + event permits for the captured address (767 Clifton Rd, Atlanta, GA 30307); the tax office at the address is not stated in any capture — verify, never a desk assignment."
+      },
+      "contact_route": "fernbank capture: 'Contact us for more information and/or a detailed quote.' + 'Guest.Services@FernbankMuseum.org 404.929.6300'.",
+      "accessed_on": "2026-12-08"
+    },
+    {
+      "name": "Hi-Def Events of Avondale",
+      "cluster": "east-dekalb",
+      "category": "independent-event-venue",
+      "status": "open",
+      "district": "1303 Columbia Drive, Suite D, Decatur, GA 30032 — eventective capture: 'Hi-Def Events 1303 Columbia Drive, Suite D, Decatur, GA' + JSON-LD: 'streetAddress\":\"1303 Columbia Drive\",\"addressLocality\":\"Decatur\",\"addressRegion\":\"GA\",\"postalCode\":\"30032\"'; hidefatl capture: 'It is located minutes from downtown Atlanta in the Avondale Estates area of Decatur, Georgia.'; eventective capture: 'in the Avondale Estates community of Decatur, Georgia'. Neighbourhood variance recorded for deep-dive (round-2 review F7d): the tagvenue capture's map label gives 'Belvedere Park, GA' while the eventective + hidefatl captures give the Avondale Estates area of Decatur — the host-municipality boundary is to confirm at deep-dive.",
+      "transit_note": "Unknown from captures — no station named. Question: confirm the nearest MARTA station (Avondale Estates area) at deep-dive.",
+      "source_url": "https://www.hidefatl.com/events--about",
+      "additional_sources": [
+        "https://www.eventective.com/decatur-ga/hi-def-events-737582.html",
+        "https://www.tagvenue.com/us/rooms/decatur/71382/hi-def-events-of-avondale/event-space"
+      ],
+      "capture": "captures/discovery/hidef-events-about.html",
+      "additional_captures": [
+        "captures/discovery/hidef-eventective.html",
+        "captures/discovery/hidef-tagvenue.html"
+      ],
+      "locator": "hidef-events-about.html — 'The space is 4,500 square feet and has a beautiful open floor space, clean lines, a dedicated bridal suite, groom's suite, catering prep area, and plenty of free parking.'; hidef-eventective.html — 'Hi-Def Events 1303 Columbia Drive, Suite D, Decatur, GA Recommend Availability 300 Capacity $1,495 to $9,200 / Wedding', 'The venue will have seating for up to 200 guests. Capacity of 300.' (JSON-LD), 'All rentals include: - Venue Rental (6 or 8hrs) - Private Suite - Catering Prep area - Tables (15 Round, 12 Rectangular) - Chairs (150) - Blue tooth Speaker - Microphone - Free Parking', 'Event Pricing Details Hourly Rates $250 per hour Details Events Bronze Package 300 people max $1,495 - $3,700 per event', 'Phone 678-597-8777'; hidef-tagvenue.html — 'Minimum booking duration: 2 hours Capacity Standing up to 250 Dining up to 205 Cabaret up to 120 Catering and drinks No in-house catering available External catering allowed Bring your own food or hire a caterer of your choice', 'from $1999 hire fee / per day', 'Prices Sunday Open 24 hours from $1999 hire fee per day Per day Open 24 hours from $1999 hire fee per day All prices include sales tax.'",
+      "fit_reason": "Independent 4,500 sq ft event venue in Avondale Estates (Decatur) with published capacities spanning the target: 'seating for up to 200 guests', 'Capacity Standing up to 250 Dining up to 205 Cabaret up to 120', 300-person max packages. Published hourly rate '$250 per hour' and 'from $1999 hire fee / per day' with 'Open 24 hours' per-day rows — a 09:00-21:00 day is within the published 24-hour availability (the widest published window among the leads). Rentals include tables/chairs/catering prep.",
+      "capacity_published": "eventective capture: '300 Capacity'; 'The venue will have seating for up to 200 guests. Capacity of 300.'; '4,500 square feet of space, two private suites'; tagvenue capture: 'Capacity Standing up to 250 Dining up to 205 Cabaret up to 120'; hidefatl capture: 'The space is 4,500 square feet'.",
+      "price_published": "eventective capture: '$1,495 to $9,200 / Wedding'; 'Hourly Rates $250 per hour'; 'Bronze Package 300 people max $1,495 - $3,700 per event'; tagvenue capture: 'from $1999 hire fee / per day' + 'All prices include sales tax.' — a 12-hour day at the published $250/hr or $1,999/day sits inside the soft budget.",
+      "food_drink_checks": {
+        "venue_catering": "tagvenue capture: 'No in-house catering available' — none in-house; eventective capture: 'Catering Prep area' included in rentals — caterer-hire model.",
+        "delivery_allowed": "tagvenue capture: 'External catering allowed Bring your own food or hire a caterer of your choice' — outside catering/delivery permitted.",
+        "alcohol_allowed": "Unknown — not stated in any capture; event-licence question. Route: venue events office (678-597-8777) + permits of the host municipality for the captured address (1303 Columbia Drive, Decatur, GA 30032 — Avondale Estates area; municipality boundary to confirm at deep-dive); the tax office at the address is not stated in any capture — verify, never a desk assignment."
+      },
+      "contact_route": "eventective capture: 'Phone 678-597-8777'; hidefatl capture: 'events@hidefatl.com' + 'Schedule a Visit' + 'Please contact us for answers to your questions or to schedule an appointment.'",
+      "accessed_on": "2026-12-08"
+    },
+    {
+      "name": "No Mas! Cantina",
+      "cluster": "castleberry-hill",
+      "category": "restaurant-buyout-venue",
+      "status": "open",
+      "district": "180 Walker Street SW, Atlanta, GA — eventective capture: 'No Mas! Cantina 180 Walker Street SW, Atlanta, GA' + 'Neighborhood Castleberry Hill'.",
+      "transit_note": "Unknown from captures — no station named. Question: confirm the nearest MARTA station at deep-dive.",
+      "source_url": "https://www.eventective.com/atlanta-ga/no-mas-cantina-386032.html",
+      "additional_sources": [
+        "https://www.eventective.com/atlanta-ga/meeting-venues/?p=4 (listing page; capture retained)"
+      ],
+      "capture": "captures/discovery/nomascantina-eventective.html",
+      "additional_captures": [
+        "captures/discovery/eventective-meeting-venues-p4.html"
+      ],
+      "locator": "nomascantina-eventective.html — '500 Capacity $650 to $1,250 for 50 Guests', 'Whether it is an intimate gatherings or up to 500 person events, No Mas! Cantina will make your event special and memorable.', 'Our uniquely designed restaurant transports guests to a true Mexican experience.', 'Event Pricing Details Catering Menu 500 people max $13 - $25 per person', 'Venue Types Restaurant, Bar, Pub', 'Amenities ADA/ACA Accessible Full Bar/Lounge On-Site Catering Service Wireless Internet/Wi-Fi', 'Max Number of People for an Event: 500 Number of Event/Function Spaces: 5 Special Features: Large Venue with full buyout possible at 500 people Total Meeting Room Space (Square Feet): 1 Year Renovated: 2021', 'private, festive Tequila Room', 'Phone 404-574-5678'.",
+      "fit_reason": "Castleberry Hill restaurant with a published full-buyout option at 500 and per-50-guest pricing '$650 to $1,250 for 50 Guests' — among the lowest published 50-guest bands among the captured leads (cheapest ceiling $1,250 and narrowest band; the Fox Theatre publishing a lower $500 floor per its own eventective capture), well inside the USD 5,000 soft budget. Five event spaces; 'Total Meeting Room Space (Square Feet): 1' is an implausible listing figure (recorded as-is). No published hours interval.",
+      "capacity_published": "eventective capture: '500 Capacity'; 'Max Number of People for an Event: 500'; 'Number of Event/Function Spaces: 5'; 'Large Venue with full buyout possible at 500 people'; 'up to 500 person events'.",
+      "price_published": "eventective capture: '$650 to $1,250 for 50 Guests'; 'Catering Menu 500 people max $13 - $25 per person'.",
+      "food_drink_checks": {
+        "venue_catering": "eventective capture: 'On-Site Catering Service' + 'Catering Menu 500 people max $13 - $25 per person' — in-house restaurant catering.",
+        "delivery_allowed": "Unknown — not stated in any capture. Question: may outside catering/delivery be brought in?",
+        "alcohol_allowed": "eventective capture: 'Full Bar/Lounge' + 'Venue Types Restaurant, Bar, Pub' + 'private, festive Tequila Room' — a restaurant bar is never a yes for event service; event-licence question. Route: venue events office (404-574-5678) + City of Atlanta event permits for the captured address (180 Walker St SW, Atlanta, GA); the tax office at the address is not stated in any capture — verify, never a desk assignment."
+      },
+      "contact_route": "eventective capture: 'Phone 404-574-5678' + 'Read more' route.",
+      "accessed_on": "2026-12-08"
+    },
+    {
+      "name": "The Westside Warehouse",
+      "cluster": "westside-blandtown",
+      "category": "industrial-event-venue",
+      "status": "open",
+      "district": "996 Huff Rd NW, Atlanta, GA 30318 — eventective capture: 'The Westside Warehouse 996 Huff Rd NW, Atlanta, GA' + JSON-LD: 'streetAddress\":\"996 Huff Rd NW\",\"addressLocality\":\"Atlanta\",\"addressRegion\":\"GA\",\"postalCode\":\"30318\"' + 'Neighborhood Blandtown'; home capture: '996 Huff Rd NW, Atlanta, GA 30318, United States' + 'west-midtown creative district'.",
+      "transit_note": "Unknown from captures — no station named; home capture amenity: 'Plenty of free Parking'. Question: confirm the nearest MARTA station at deep-dive.",
+      "source_url": "https://thewestsidewarehouse.com/",
+      "additional_sources": [
+        "https://www.eventective.com/atlanta-ga/the-westside-warehouse-683839.html",
+        "https://desiconnectevents.com/products/westside-warehouse (403 Cloudflare — kept as evidence; its search-result line 'Capacity: 215 Location: 996 Huff Rd NW, Atlanta, GA 30318' is snippet only, not claimed)"
+      ],
+      "capture": "captures/discovery/westsidewarehouse-home.html",
+      "additional_captures": [
+        "captures/discovery/westsidewarehouse-eventective.html",
+        "captures/discovery/westsidewarehouse-desiconnect.html"
+      ],
+      "locator": "westsidewarehouse-home.html — 'With 6,400 sqft of indoor space and over 5,000 sqft of outdoor space', 'Starting Rates: $6,250 Saturday | $4,750 Friday & Sunday | $3,750 Monday - Thursday', '996 Huff Rd NW, Atlanta, GA 30318, United States', '+1 404-352-1960 info@thewestsidewarehouse.com', 'Multiple Indoor Spaces Multiple Outdoor Spaces Dressing Rooms ADA-Accessible Tables & Chairs Included Plenty of free Parking Flexible Vendor Options', 'As seen on Married at First Sight and The Real Housewives of Atlanta!'; westsidewarehouse-eventective.html — '215 Capacity $3,750 to $6,250 / Wedding', 'Monday-Thursday 215 people max $3,750 per event Details Friday & Sunday 1 - 215 people $4,750 per event Details Saturday 1 - 215 people $6,250 per event', 'The venue easily accommodates intimate gatherings of 50 guests up to larger celebrations of up to 250 guests.', 'Main Space General Event Space 275 Capacity', 'We allow clients to bring in their own alcohol for their events, as long as it is served by a licensed and insured bartender.', 'Yes, we maintain an open vendor policy, allowing you to hire and bring in any licensed event caterers, planners, and vendors of your choice.', 'Pricing is based on a 4-hour event time frame.', 'extra hours can be added for $400 per hour.', 'Neighborhood Blandtown', 'It also includes over 4,000 sq ft for staging and prep, and over 5,000 sq ft of outdoor areas.'",
+      "fit_reason": "West-midtown (Blandtown) converted warehouse with published rates by day ('$3,750 Monday - Thursday' band), a 4-hour included time frame (+$400/hr extra), and per-room capacity 215/275 per the eventective capture statement 'The venue easily accommodates intimate gatherings of 50 guests up to larger celebrations of up to 250 guests.' A 12-hour day (09:00-21:00) at the published per-event rates plus extra hours is inside or near the USD 5,000 soft budget (question: rate for a full day at deep-dive). Open vendor policy + BYO alcohol with a licensed insured bartender.",
+      "capacity_published": "eventective capture: '215 Capacity'; 'The venue easily accommodates intimate gatherings of 50 guests up to larger celebrations of up to 250 guests.'; 'Main Space General Event Space 275 Capacity'; home capture: 'With 6,400 sqft of indoor space and over 5,000 sqft of outdoor space'; eventective capture: 'It also includes over 4,000 sq ft for staging and prep, and over 5,000 sq ft of outdoor areas.'",
+      "price_published": "eventective capture: '$3,750 to $6,250 / Wedding'; 'Monday-Thursday 215 people max $3,750 per event'; 'Friday & Sunday 1 - 215 people $4,750 per event'; 'Saturday 1 - 215 people $6,250 per event'; 'Pricing is based on a 4-hour event time frame.'; 'extra hours can be added for $400 per hour.'; home capture: 'Starting Rates: $6,250 Saturday | $4,750 Friday & Sunday | $3,750 Monday - Thursday'.",
+      "food_drink_checks": {
+        "venue_catering": "eventective capture: 'Yes, we maintain an open vendor policy, allowing you to hire and bring in any licensed event caterers, planners, and vendors of your choice.' — no in-house catering stated; caterer-hire model.",
+        "delivery_allowed": "eventective capture: open vendor policy ('any licensed event caterers, planners, and vendors of your choice') — outside catering permitted.",
+        "alcohol_allowed": "eventective capture: 'We allow clients to bring in their own alcohol for their events, as long as it is served by a licensed and insured bartender.' — BYO alcohol permitted with a licensed and insured bartender. Route: venue events office (+1 404-352-1960) + City of Atlanta event permits for the captured address (996 Huff Rd NW, Atlanta, GA 30318); the tax office at the address is not stated in any capture — verify, never a desk assignment."
+      },
+      "contact_route": "home capture: '+1 404-352-1960 info@thewestsidewarehouse.com'; eventective capture: 'Phone 404-352-1960' + 'Schedule a tour today!'.",
+      "accessed_on": "2026-12-08"
+    },
+    {
+      "name": "The Trolley Barn",
+      "cluster": "inman-park",
+      "category": "historic-building-venue",
+      "status": "open",
+      "district": "963 Edgewood Ave NE, Atlanta, GA 30307 — vendry capture: 'The Trolley Barn Historic Building 963 Edgewood Ave NE, Atlanta, GA 30307, USA Inman Park' + '963 Edgewood Avenue Northeast, Atlanta, GA' + 'nestled in the walkable, tree-lined neighborhood of Inman Park' + 'just two miles east of Atlanta's downtown business district'.",
+      "transit_note": "Unknown from captures — no station named; vendry capture: 'conveniently reached by guests from all parts of Atlanta'. Question: confirm the nearest MARTA station (Inman Park area) at deep-dive.",
+      "source_url": "https://thevendry.com/venue/8680/the-trolley-barn-atlanta-ga",
+      "additional_sources": [],
+      "capture": "captures/discovery/trolley-barn-vendry.html",
+      "additional_captures": [],
+      "locator": "trolley-barn-vendry.html — 'Request Pricing # of Spaces 5 Space s Capacity Max Seated: 225 Max Standing: 250', 'Spaces Main Hall Max Seated: 200 Max Standing: 250 Full Buyout Max Seated: 225 Mezzanine Patio General Purpose Room', 'Designed in 1880 with thoughtful awareness of its residential surroundings, The Trolley Barn is an architectural gem and a graceful reminder of the past that serves today as a unique site for your special event.', 'just two miles east of Atlanta's downtown business district'.",
+      "fit_reason": "Historic 1880 building in Inman Park with five published spaces (Main Hall seated 200 / standing 250; full buyout seated 225; Mezzanine Patio; General Purpose Room) — the Main Hall brackets the 50-person target with room to spare. 'Request Pricing' — no published rate (question at deep-dive). No published hours interval.",
+      "capacity_published": "vendry capture: '# of Spaces 5 Space s Capacity Max Seated: 225 Max Standing: 250'; 'Main Hall Max Seated: 200 Max Standing: 250'; 'Full Buyout Max Seated: 225'.",
+      "price_published": "vendry capture: 'Request Pricing' — no published rate. What is missing: per-space hire rates (question at deep-dive).",
+      "food_drink_checks": {
+        "venue_catering": "Unknown — not stated in the capture. Question: catering options?",
+        "delivery_allowed": "Unknown — not stated in any capture. Question: may outside catering/delivery be brought in?",
+        "alcohol_allowed": "Unknown — event-licence question; never a desk assignment. Route: venue events office + City of Atlanta event permits for the captured address (963 Edgewood Ave NE, Atlanta, GA 30307); the tax office at the address is not stated in any capture — verify, never a desk assignment."
+      },
+      "contact_route": "vendry capture: 'Request Pricing' + 'Do you work for The Trolley Barn ? Contact us to learn more about who's managing this profile or gain access.'",
+      "accessed_on": "2026-12-08"
+    },
+    {
+      "name": "Pullman Yards (Buildings 1/5 district)",
+      "cluster": "kirkwood-westside",
+      "category": "historic-railworks-event-district",
+      "status": "open",
+      "district": "225 Rogers Street Northeast, Building 1, Atlanta, GA 30317 (Kirkwood) — tagvenue capture: '225 Rogers Street Northeast, Building 1, Atlanta, GA 30317 – Show map Kirkwood, Atlanta, GA' + JSON-LD: 'streetAddress\":\"225 Rogers Street Northeast\",\"addressLocality\":\"Atlanta\",\"postalCode\":\"30317\"' + GeoCoordinates 'latitude\":\"33.759763036381\",\"longitude\":\"-84.327807173569\"'; cvent capture: 'postalCode\":\"30317\",\"latitude\":33.758589,\"longitude\":-84.327929' + 'As the first building built on the site, Building 1 served as the machine shop under Pratt-Engineering.' The pullmanyards.com eventbookings capture returned 403 Cloudflare — kept as evidence; no pullmanyards.com homepage capture row exists in the manifest; the thirteen-buildings-at-the-Pratt-Pullman-Landmark-District line is search-result text only, not claimed.",
+      "transit_note": "Unknown from captures — no station named; tagvenue capture: 'Free on-street parking • Paid parking is available on-site • Paid parking facilities available nearby'. Question: confirm the nearest MARTA station at deep-dive.",
+      "source_url": "https://www.tagvenue.com/us/rooms/atlanta/87526/pullman-yards/building-5",
+      "additional_sources": [
+        "https://www.cvent.com/venues/atlanta/special-event-venue/pullman-yards/venue-3b786434-4892-44c1-ba85-1053323abaed/meetingRoom-c872a5ab-8c8e-442c-8dd7-6f573521a83b",
+        "https://www.pullmanyards.com/eventbookings (403 Cloudflare — kept as evidence)"
+      ],
+      "capture": "captures/discovery/pullmanyards-tagvenue-b5.html",
+      "additional_captures": [
+        "captures/discovery/pullmanyards-cvent-b1.html",
+        "captures/discovery/pullmanyards-eventbookings.html"
+      ],
+      "locator": "pullmanyards-tagvenue-b5.html — 'Up to 1108 seats Up to 2087 standing', 'Venue offers catering External catering allowed', 'With a capacity of 2,087, the expansive layout serves as a customizable blank canvas for a variety of occasions.', 'Capacity Standing up to 2087 Dining up to 1108 Cabaret up to 200', 'In-house catering available Venue can organise food and drink External catering allowed Bring your own food or hire a caterer of your choice', 'from $15000 hire fee / per day', 'Prices Sunday 7:00 am – 12:00 am from $15000 hire fee per day Per day 7:00 am – 12:00 am from $15000 hire fee per day Alcohol licence until 5:00 am.', 'Pricing details Thursday 7:00 am – 12:00 am from $19500 hire fee per day Per day 7:00 am – 12:00 am from $19500 hire fee per day Alcohol licence until 5:00 am.', 'Other spaces and event packages at this venue from $20750 hire fee / per day', 'Building 6 from $15000 hire fee / per day', 'Outdoor Space at an Event Venue Private space 2500 5500', 'Transfer Table from $9350 hire fee'; pullmanyards-cvent-b1.html — 'Room size 17,800 sq. ft. Ceiling height 57 ft.', '1,000 AMPS 2,580 STANDING CAPACITY 1,369 SEATED CAPACITY', meta 'Explore Building 1 at Pullman Yards, featuring 17800 sq. ft. of event space with versatile setups for events.'",
+      "fit_reason": "Historic railworks district venue (Building 1 machine shop under Pratt-Engineering, Pullman upholstery shop from 1927 per the cvent capture) with published per-building figures: Building 5 'Up to 1108 seats Up to 2087 standing', Building 1 '2,580 STANDING CAPACITY 1,369 SEATED CAPACITY' / 17,800 sq ft. Published hire fees from '$15000' (Sun-Wed) / '$19500' (Thu-Sat) per day for Building 5 — above the USD 5,000 soft budget at the whole-building level (the card allows exceeding it when a venue meets many needs); smaller private spaces within the district ('Transfer Table from $9350', 'Outdoor Space at an Event Venue Private space 2500 5500') are the 50-person candidates (question at deep-dive). Published per-day window '7:00 am – 12:00 am' contains the preferred 09:00-21:00 interval, and 'Alcohol licence until 5:00 am' is published.",
+      "capacity_published": "tagvenue capture: 'Up to 1108 seats Up to 2087 standing'; 'With a capacity of 2,087'; 'Capacity Standing up to 2087 Dining up to 1108 Cabaret up to 200'; cvent capture: 'Room size 17,800 sq. ft. Ceiling height 57 ft.'; '1,000 AMPS 2,580 STANDING CAPACITY 1,369 SEATED CAPACITY'; meta 'featuring 17800 sq. ft. of event space'.",
+      "price_published": "tagvenue capture: 'from $15000 hire fee / per day' (Sunday-Wednesday rows), 'from $19500 hire fee per day' (Thursday/Friday/Saturday rows), 'Alcohol licence until 5:00 am.', 'Other spaces and event packages at this venue from $20750 hire fee / per day', 'Building 6 from $15000 hire fee / per day', 'Outdoor Space at an Event Venue Private space 2500 5500', 'Transfer Table from $9350 hire fee'.",
+      "food_drink_checks": {
+        "venue_catering": "tagvenue capture: 'Venue offers catering' + 'In-house catering available Venue can organise food and drink' — in-house catering available.",
+        "delivery_allowed": "tagvenue capture: 'External catering allowed Bring your own food or hire a caterer of your choice' — outside catering permitted.",
+        "alcohol_allowed": "tagvenue capture: 'Alcohol licence until 5:00 am.' — venue holds a published alcohol licence until 5:00 am (a venue licence, not a desk assignment for a standalone event; confirm event-service terms). Route: venue events office + City of Atlanta event permits for the captured address (225 Rogers St NE, Atlanta, GA 30317); the tax office at the address is not stated in any capture — verify, never a desk assignment."
+      },
+      "contact_route": "tagvenue capture: 'Your Personal Event Manager from Pullman Yards Response rate - 90% Response time - 3h' + 'Enquire now'; cvent capture: 'Ready to send your inquiry?'.",
+      "accessed_on": "2026-12-08"
+    },
+    {
+      "name": "Ali Events at Lakewood",
+      "cluster": "lakewood-south",
+      "category": "independent-event-venue",
+      "status": "open",
+      "district": "1800 Jonesboro Road SE, Atlanta, Georgia 30315 — ali capture: 'INFO@AEATLAKEWOOD.COM 1800 JONESBORO ROAD SE • ATLANTA, GEORGIA 30315 www.aeatlakewood.com (404) 490-7320' + 'located in the charming neighborhood of Lakewood Heights'.",
+      "transit_note": "Unknown from captures — no station named. Question: confirm the nearest MARTA station at deep-dive.",
+      "source_url": "https://www.aeatlakewood.com/",
+      "additional_sources": [],
+      "capture": "captures/discovery/ali-lakewood-home.html",
+      "additional_captures": [],
+      "locator": "ali-lakewood-home.html — 'With a whopping 6,000 total square feet space, including a jaw-dropping open floor space of over 3,600 sq ft', 'Ali Events is the perfect gathering spot for groups from 20 to 300.', 'Ali Events at Lakewood is the perfect place to host your next event located in the charming neighborhood of Lakewood Heights, which offers great proximity to all of Metro Atlanta.', 'Industrial yet chic, Ali Events at Lakewood is the ideal spot for parties, weddings, receptions, corporate functions, or any other gathering.', 'our highly trained staff takes care of every tiny detail you can think of', 'INFO@AEATLAKEWOOD.COM 1800 JONESBORO ROAD SE • ATLANTA, GEORGIA 30315 www.aeatlakewood.com (404) 490-7320'.",
+      "fit_reason": "South-metro (Lakewood Heights) independent event space, 6,000 total sq ft with over 3,600 sq ft open floor, published for 'groups from 20 to 300' — brackets the 50-person target. The site carries a 'Rates' nav page (not captured) — no published rate in the home capture (question at deep-dive). No published hours interval.",
+      "capacity_published": "ali capture: 'Ali Events is the perfect gathering spot for groups from 20 to 300.'; 'With a whopping 6,000 total square feet space, including a jaw-dropping open floor space of over 3,600 sq ft'.",
+      "price_published": "Unknown — no rate in the captured home page ('Rates' nav page not captured). What is missing: hire rates (question at deep-dive).",
+      "food_drink_checks": {
+        "venue_catering": "ali capture: 'our highly trained staff takes care of every tiny detail you can think of' — staff service indicated; catering not explicitly stated. Question: catering options?",
+        "delivery_allowed": "Unknown — not stated in any capture. Question: may outside catering/delivery be brought in?",
+        "alcohol_allowed": "Unknown — not stated; event-licence question. Route: venue events office (INFO@AEATLAKEWOOD.COM, (404) 490-7320) + City of Atlanta event permits for the captured address (1800 Jonesboro Rd SE, Atlanta, GA 30315); the tax office at the address is not stated in any capture — verify, never a desk assignment."
+      },
+      "contact_route": "ali capture: 'INFO@AEATLAKEWOOD.COM 1800 JONESBORO ROAD SE • ATLANTA, GEORGIA 30315 www.aeatlakewood.com (404) 490-7320' + 'CONTACT US' + 'Book your next showstopping event with us'.",
+      "accessed_on": "2026-12-08"
+    },
+    {
+      "name": "The Lola",
+      "cluster": "old-fourth-ward",
+      "category": "members-club-event-space",
+      "status": "open",
+      "district": "621 North Ave NE, Building D, Atlanta, GA 30308 — lola capture: 'Contact Us 621 North Ave NE, Building D Atlanta, GA 30308' + 'Located in the Historic Old Fourth Ward across from Ponce City Market' + 'Guests By Appointment Only'.",
+      "transit_note": "Unknown from captures — no station named. Question: confirm the nearest MARTA station at deep-dive.",
+      "source_url": "https://the-lola.com/atlanta-event-venue/",
+      "additional_sources": [],
+      "capture": "captures/discovery/the-lola-venue.html",
+      "additional_captures": [],
+      "locator": "the-lola-venue.html — 'This 5,000-square-foot space spans two levels and includes large gathering areas, quiet workspaces, a bar/café', 'screening and theater areas, and multiple conference rooms.', 'The Lola is a member-based space in Atlanta designed for gatherings, business meetings, and intentional programming—bringing together women to connect, collaborate, and grow in a thoughtfully curated environment.', 'For those interested in utilizing The Lola in this way, we invite you to inquire about membership to learn more.', 'Guests By Appointment Only', '621 North Ave NE, Building D Atlanta, GA 30308', '678.802.9220 hello@the-lola.com'.",
+      "fit_reason": "Old Fourth Ward members-based space across from Ponce City Market: 5,000 sq ft over two levels with 'multiple conference rooms', 'screening and theater areas' and a bar/café — physically suitable for a 50-person gathering, but hire runs through membership inquiry ('Guests By Appointment Only'). No numeric capacity published (gap — question at deep-dive). No published hours interval.",
+      "capacity_published": "Unknown — no numeric capacity in the capture. What is missing: per-room capacities ('multiple conference rooms' and the '5,000-square-foot space spans two levels' figure are the only spatial statements published). Question at deep-dive.",
+      "price_published": "Unknown — no rate in the capture ('inquire about membership' route). What is missing: hire/membership rates (question at deep-dive).",
+      "food_drink_checks": {
+        "venue_catering": "lola capture: 'a bar/café' within the space — catering not explicitly stated. Question: catering options for non-member events?",
+        "delivery_allowed": "Unknown — not stated in any capture. Question: may outside catering/delivery be brought in?",
+        "alcohol_allowed": "lola capture: 'a bar/café' — the bar/café is never a yes for event service; event-licence question. Route: venue membership/events office (678.802.9220) + City of Atlanta event permits for the captured address (621 North Ave NE, Building D, Atlanta, GA 30308); the tax office at the address is not stated in any capture — verify, never a desk assignment."
+      },
+      "contact_route": "lola capture: '678.802.9220 hello@the-lola.com' + 'BOOK A TOUR' + 'Join The Lola'.",
+      "accessed_on": "2026-12-08"
+    },
+    {
+      "name": "Limelight Mainstage (Atlanta Fringe Festival)",
+      "cluster": "old-fourth-ward",
+      "category": "performance-space",
+      "status": "open",
+      "district": "349 Decatur St SE Suite L, Atlanta, GA — atlantafringe capture: 'Venue Details Address 349 Decatur St SE Suite L Atlanta, GA' + 'right on Decatur St SE (right next to the Pencil Factory Flats)'.",
+      "transit_note": "atlantafringe capture: 'If taking MARTA, take the train or bus to King Memorial Station and exit towards Decatur St.' Station: King Memorial (MARTA), named by the venue. 'Note: Parking is the Pencil Factory parking deck.'",
+      "source_url": "https://atlantafringe.org/venues/limelight-mainstage/",
+      "additional_sources": [],
+      "capture": "captures/discovery/limelight-atlantafringe.html",
+      "additional_captures": [],
+      "locator": "limelight-atlantafringe.html — 'Limelight regularly hosts indie artists of all stripes in their two performance spaces connected by a fun little bar and lobby/gathering area.', 'A great performance space in an awesome location right on Decatur St SE (right next to the Pencil Factory Flats)', 'Venue Details Address 349 Decatur St SE Suite L Atlanta, GA', 'From underground films screenings to stand-up comedy, variety shows, music showcases, and more' (meta description), 'If taking MARTA, take the train or bus to King Memorial Station and exit towards Decatur St.', 'Note: Parking is the Pencil Factory parking deck.'",
+      "fit_reason": "Old Fourth Ward performance venue with two spaces connected by a bar/lobby — an indie venue per its own listing; hire terms for non-festival events are not published (the capture is a festival venue listing). No numeric capacity published (gap — question at deep-dive). No published hours interval.",
+      "capacity_published": "Unknown — no numeric capacity in the capture ('two performance spaces' are named without figures). What is missing: per-space capacities (question at deep-dive).",
+      "price_published": "Unknown — no rate in the capture. What is missing: hire rates (question at deep-dive).",
+      "food_drink_checks": {
+        "venue_catering": "atlantafringe capture: 'a fun little bar and lobby/gathering area' — bar present; catering not stated. Question: catering options?",
+        "delivery_allowed": "Unknown — not stated in any capture. Question: may outside catering/delivery be brought in?",
+        "alcohol_allowed": "atlantafringe capture: 'fun little bar' — a venue bar is never a yes for event service; event-licence question. Route: venue/Atlanta Fringe contact route + City of Atlanta event permits for the captured address (349 Decatur St SE Suite L, Atlanta, GA); the tax office at the address is not stated in any capture — verify, never a desk assignment."
+      },
+      "contact_route": "atlantafringe capture: 'Contact' nav + 'Support Volunteer' + 'Venues nearby' routes.",
+      "accessed_on": "2026-12-08"
+    },
+    {
+      "name": "Star Community Bar",
+      "cluster": "little-five-points",
+      "category": "live-music-bar",
+      "status": "closed",
+      "district": "437 Moreland Avenue, Little Five Points, Atlanta, GA — tonetoatl capture: 'opened Star Community Bar on Halloween night 1991 at 437 Moreland Avenue in the heart of Little 5 Points.' + 'The bar occupied a roughly 6,000 square foot space'.",
+      "transit_note": "Unknown from captures — no station named. (Moot for 2027 — venue closed.) Question: n/a.",
+      "source_url": "https://www.tonetoatl.com/2026/10/Star-Community-Bar-Closing-Little-five-points-Red-Light-Cafe.html",
+      "additional_sources": [
+        "https://www.ajc.com/arts-entertainment/2026/10/star-bar-atlanta-closing-red-light-cafe-opening/ (HTTP 202, 0 bytes — bot block; kept as evidence)",
+        "https://roughdraftatlanta.com/2026-10-29/star-bar-closing-little-five-points-red-light-cafe-taking-over/ (HTTP 429 rate-limit stub — kept as evidence)"
+      ],
+      "capture": "captures/discovery/star-bar-tonetoatl.html",
+      "additional_captures": [
+        "captures/discovery/star-bar-ajc.html",
+        "captures/discovery/starbar-roughdraft.html"
+      ],
+      "locator": "star-bar-tonetoatl.html — '[ALERT] Star Community Bar to Shutter After 35 Years in Business' (title), 'Thursday, October 29, 2026' (byline), 'The owners of Midtown's Red Light Cafe have purchased The Star Bar and while they plan to retain some of the venue's programming and are offering employment to its staff, they will be retiring the Star Bar name.', 'opened Star Community Bar on Halloween night 1991 at 437 Moreland Avenue in the heart of Little 5 Points.', 'The bar occupied a roughly 6,000 square foot space previously home to the \"Moreland Avenue Office\" of Citizens & Southern National Bank (C&S Bank).', 'Plans call for both Red Light Cafe's last day in Amsterdam Walk and Star Bar's last day in business to occur December 31, with Red Light slated to reopen in the Star Bar space soon after the new year.', 'In addition to serving as a venue for local and regional musical acts, the Star Bar also hosted weekly comedy and karaoke nights.'",
+      "fit_reason": "CLOSED row kept per the card rule: Star Community Bar's last day in business is scheduled December 31 (2026, per the October 29, 2026 capture) — not bookable for a 2027 event. Red Light Cafe (Midtown owners Ellen Chamberlain per the capture) purchased the venue and will retain some programming under a new name. Historic 35-year Little Five Points live-music bar in a roughly 6,000 sq ft former bank building.",
+      "capacity_published": "tonetoatl capture: 'The bar occupied a roughly 6,000 square foot space previously home to the \"Moreland Avenue Office\" of Citizens & Southern National Bank (C&S Bank).' — footprint only; no seating/standing capacity published.",
+      "price_published": "Unknown — closure article carries no rates. (Moot — closed.)",
+      "food_drink_checks": {
+        "venue_catering": "Unknown — bar/venue, not a caterer; moot (closed).",
+        "delivery_allowed": "Unknown — moot (closed).",
+        "alcohol_allowed": "tonetoatl capture: 'In addition to serving as a venue for local and regional musical acts, the Star Bar also hosted weekly comedy and karaoke nights.' — a bar venue; a venue bar is never a yes for event service; event-licence question, moot (closed). Route: Red Light Cafe takeover per the capture; the tax office at the address is not stated in any capture — verify, never a desk assignment."
+      },
+      "contact_route": "tonetoatl capture: 'The owners of Midtown's Red Light Cafe have purchased The Star Bar' — takeover route via Red Light Cafe (no direct contact published in the capture).",
+      "accessed_on": "2026-12-08"
+    },
+    {
+      "name": "V12 Restaurant & Sports Bar",
+      "cluster": "midtown",
+      "category": "restaurant-sports-bar",
+      "status": "closed",
+      "district": "610 Spring Street NW, Midtown, Atlanta, GA — atlantafi capture: 'V12 opened in May 2024 at 610 Spring St. NW in Midtown, above a BP gas station near The Varsity and Georgia Tech.'; hoodline capture: 'V12 opened May 4, 2024, at 610 Spring Street NW in Midtown Atlanta, tucked above a BP gas station across from The Varsity and near Georgia Tech.'",
+      "transit_note": "Unknown from captures — no station named. (Moot for 2027 — venue closed.) Question: n/a.",
+      "source_url": "https://atlantafi.com/v12-restaurant-sports-bar-closes-doors/",
+      "additional_sources": [
+        "https://hoodline.com/2026/11/quavo-s-midtown-spot-v12-shuts-down-for-good-after-two-and-a-half-years/"
+      ],
+      "capture": "captures/discovery/v12-closed-atlantafi.html",
+      "additional_captures": [
+        "captures/discovery/v12-hoodline.html"
+      ],
+      "locator": "v12-closed-atlantafi.html — 'V12 Restaurant & Sports Bar in Atlanta Abruptly Closes Doors' (title), 'CJ Johnson November 21, 2026 Atlanta, GA — November 21, 2026 — V12 Restaurant & Sports Bar, the upscale Midtown Atlanta venue co-owned by Vinny Watson, his sisters, and Migos rapper Quavo, has permanently closed its doors, according to an announcement shared by the ownership team.', 'In a statement posted to Instagram the owners described the decision as an “executive” one made “after much thought and consideration” effective immediately.', 'V12 opened in May 2024 at 610 Spring St. NW in Midtown, above a BP gas station near The Varsity and Georgia Tech.', 'The 7,500-square-foot space was positioned as a high-end sports lounge and restaurant with a chef-driven menu, imported furnishings, private VIP rooms named “The Kelan” and “The Vinny,” a retractable rooftop element, extensive TVs, and an elevated bar program.'; v12-hoodline.html — 'Quavo's V12 Restaurant Closes Permanently in Midtown Atlanta' (title), 'Published on November 23, 2026', 'V12, the upscale Midtown Atlanta restaurant and sports bar co-owned by Quavo and the Watson siblings, has permanently closed its doors after roughly two and a half years in business.', '“After much contemplation and consideration it is with great sadness that we have made the decision to close the doors of V12 restaurant permanently,” Watson said.', 'The venue occupied roughly 7,500 square feet'.",
+      "fit_reason": "CLOSED row kept per the card rule: V12 permanently closed (atlantafi capture dated November 21, 2026; hoodline capture November 23, 2026), effective immediately per the owners' statement — not bookable for a 2027 event. Celebrity-backed (Quavo) Midtown sports lounge/restaurant, 7,500 sq ft, opened May 2024; private VIP rooms 'The Kelan' and 'The Vinny' per the captures.",
+      "capacity_published": "atlantafi capture: 'The 7,500-square-foot space was positioned as a high-end sports lounge and restaurant'; hoodline capture: 'The venue occupied roughly 7,500 square feet' — footprint only; no seating capacity published.",
+      "price_published": "Unknown — closure articles carry no rates. (Moot — closed.)",
+      "food_drink_checks": {
+        "venue_catering": "atlantafi capture: 'chef-driven menu' + 'high-end sports lounge and restaurant' — full restaurant service while open; moot (closed).",
+        "delivery_allowed": "Unknown — moot (closed).",
+        "alcohol_allowed": "atlantafi capture: 'an elevated bar program' — a venue bar is never a yes for event service; event-licence question, moot (closed). Route: n/a (closed); the tax office at the address is not stated in any capture — verify, never a desk assignment."
+      },
+      "contact_route": "atlantafi/hoodline captures: ownership statement via Instagram (atlantafi capture); no direct contact published. (Moot — closed.)",
+      "accessed_on": "2026-12-08"
+    }
+  ],
+  "dispositions": [
+    {
+      "subject": "Venue platform registry (plan-event references/venue_platforms.json + cities.json for atlanta-ga-us)",
+      "disposition": "no Atlanta registry coverage — standard web discovery used",
+      "evidence": "captures/discovery/platform-helper-output.txt — venue_platform_instructions.py --registry references/venue_platforms.json --cities references/cities.json --city atlanta-ga-us printed 'Bookable marketplace first-pass for atlanta-ga-us: No active platform coverage in registry; standard web discovery used.' (2026-12-08); the 'atlanta' alias resolves to the same atlanta-ga-us output; grep -i -c atlanta references/venue_platforms.json returned 0. Atlanta cities.json onboarding (AL1 t_b3d8dd8c) was APPROVED 2026-12-08 (cities.json 50 entries, sha f6bae964…) so the city slug resolves, but no bookable platform covers Atlanta."
+    },
+    {
+      "subject": "web_extract backend in this environment",
+      "disposition": "broken as the card states (ddgs) — all captures fetched with curl",
+      "evidence": "card tooling note; this run fetched all 64 attempts with the curl-based scratch fetcher (fetch.py); web_search served via firecrawl rescue on ddgs failures (backend_error recorded in search output)."
+    },
+    {
+      "subject": "Identified-but-not-kept (20-30 band): DoubleTree by Hilton Hotel Atlanta Airport",
+      "disposition": "capture retained for the deep-dive card; row not created to stay inside the band",
+      "evidence": "captures/discovery/doubletree-airport-eventective.html (HTTP 200) — '3400 Norman Berry Drive, Atlanta, GA', '350 Capacity $848 to $2,750 for 50 Guests', 'Our 4,500 square feet of flexible meeting space features a 450-person ballroom that can be split into three breakout rooms.', conflicts recorded: individual page '$848 to $2,750 for 50 Guests' vs the p4 listing '$848 to $3,998 for 50 People'; 'Number of Event/Function Spaces: 2' vs 'Choose from four ballrooms'; '4,500 square feet of flexible meeting space' vs 'Total Meeting Room Space (Square Feet): 4,716'."
+    },
+    {
+      "subject": "Soft-failure captures kept as evidence",
+      "disposition": "kept per the Chicago T03 / Dubai T13 / Auckland T23 / Mexico T32 precedent",
+      "evidence": "star-bar-ajc.html (HTTP 202, 0 bytes — AJC bot block); starbar-roughdraft.html (429, 1,168 B); hyatt-regency-meetings.html (403); grand-hyatt-buckhead-meetings.html (403); gwcc-our-venues.html (403 Cloudflare); gwcc-discoveratlanta.html (403 Cloudflare); discoveratlanta-cchr.html (403 Cloudflare); pullmanyards-eventbookings.html (403 Cloudflare); tabernacle-private-events.html (429 Vercel checkpoint); tabernacle-uniquevenues.html (403 Cloudflare); westsidewarehouse-desiconnect.html (403 Cloudflare); fox-spaces.html (406, 0 bytes); fox-brochure-pdf.html (406, 0 bytes); hyatt-regency-capacity-pdf.html (404, 196 B)."
+    },
+    {
+      "subject": "Snippet-only claims recorded in dispositions, NOT claimed",
+      "disposition": "search-result text retained for the deep-dive card only",
+      "evidence": "Station 11 row: the p4 listing's 'We are conveniently located between 2 MARTA stations' line belongs to the Factory Atlanta venue block (Factory Atlanta's own text, not Station 11's) — not claimed for Station 11; Westside Warehouse desiconnect 'Capacity: 215 Location: 996 Huff Rd NW, Atlanta, GA 30318' (search result; the capture is a Cloudflare stub); Pullman Yards 'thirteen buildings at the Pratt-Pullman Landmark District' (pullmanyards.com homepage search text; 403 capture); CCHR 'capacity for 300 guests' (vendry search text; the capture carries 'Capacity Seated: 250 Standing: 300'); Hi-Def '$1999 full-day rates' (Tagvenue search text; the capture carries 'from $1999 hire fee / per day'); Georgia Aquarium '922 unique party venue listings' (giggster search text)."
+    },
+    {
+      "subject": "Source conflicts recorded, not resolved",
+      "disposition": "both readings kept in the row text",
+      "evidence": "CCHR street address: NO CONFLICT — retracted per round-2 review F1: the gwcc-cvent local-attractions listing pairs 168 Luckie Street NW / Atlanta, GA, US 30303 with Skyview Atlanta (a neighbouring attraction; JSON-LD distance 4 blocks), and the same listing's Center card gives 100 Ivan Allen Jr Blvd NW / Atlanta, GA, US 30313, corroborating the cchr + vendry captures; CFB HoF zip 30313 (cfbhof capture + cvent capture) vs 30303 (vendry capture); Fox phone 404-881-2021 (eventective) vs 404-881-2100 (bizbash); GWCC meeting-room count 98 (cvent stats) vs 'View all rooms (124)' (cvent room table); DoubleTree price band (see identified-but-not-kept)."
+    },
+    {
+      "subject": "Coordinates",
+      "disposition": "not claimed at discovery — the T32 schema carries no geo key; geocode values present in captures are recorded for the deep-dive card",
+      "evidence": "Pullman Yards tagvenue GeoCoordinates latitude 33.759763036381 longitude -84.327807173569; Pullman Yards cvent latitude 33.758589 longitude -84.327929; Grand Hyatt eventective geo latitude 33.84505 longitude -84.36935; Loews JSON lat 33.783366 lng -84.383188; AHC eventective geo latitude 33.831383 longitude -84.38506; Westin Perimeter marriott longitude -84.3529120. Form nuance (round-2 review F7g, T32-F7e class): the Westin Perimeter longitude is carried in the marriott capture's script text as a quoted string with an escaped minus (backslash-u-002D before 84.3529120; the og:longitude meta carries the bare -84.3529120), and the Pullman Yards tagvenue GeoCoordinates values are quoted strings while the cvent / eventective / Loews / AHC geocode values are bare JSON numbers — values verified as recorded. Derivation after address verification belongs to the deep-dive card (venue-deep-dive skill geo protocol)."
+    },
+    {
+      "subject": "Atlanta History Center brochure PDF",
+      "disposition": "retained as evidence; text not extracted at discovery",
+      "evidence": "captures/discovery/ahc-brochure-pdf.pdf (HTTP 200, 25,422,239 bytes) — per-room capacity tables inside the PDF are a deep-dive candidate."
+    }
+  ],
+  "sweep_notes": [
+    "All captures fetched 2026-12-08 (UTC) with curl into research/atlanta/2027/captures/discovery/ (HTML files + one 25.4 MB PDF + platform-helper-output.txt); capture_manifest.tsv records slug, URL, HTTP code, bytes, sha256, effective URL and fetched_at_utc per attempt (64 rows). Failure evidence kept per the Chicago T03 / Dubai T13 / Auckland T23 / Mexico T32 precedent: 403/404/406/429/202 pages kept as files.",
+    "30 rows: 28 open candidates + 2 closed-venue rows (Star Community Bar — last day in business scheduled December 31, 2026 per the October 29, 2026 tonetoatl capture; V12 Restaurant & Sports Bar — permanently closed November 21, 2026 per the atlantafi capture). Both kept labelled 'closed' per the card rule. Cluster spread DERIVED from captured addresses/neighborhood fields (not a preset): downtown-cbd 9 (Glenn, Hyatt Regency, Marriott Marquis, GWCC, CCHR, CFB HoF, World of Coca-Cola, Tabernacle, Georgia Aquarium), midtown 5 (Fox, Alliance, Loews, Station 11, Politan Row), buckhead 3 (Grand Hyatt, Westin Buckhead, Atlanta History Center), perimeter-north 2 (Westin Perimeter North, Roam Dunwoody), east-dekalb 2 (Fernbank, Hi-Def Avondale), castleberry-hill 1 (No Mas! Cantina), westside-blandtown 1 (Westside Warehouse), inman-park 1 (Trolley Barn), kirkwood-westside 1 (Pullman Yards), lakewood-south 1 (Ali Events), old-fourth-ward 2 (The Lola, Limelight); closed rows: little-five-points 1 (Star Bar), midtown 1 (V12).",
+    "Discovery sources: the persisted batch1.json (18 URLs from the killed run 1037 — continued, not redone, per the manager resume note) + batch2/3/4/5 from web_search (firecrawl-rescued ddgs failures per the card's tooling note). Every search-result claim was re-verified against a curl capture before use; snippet-only claims are recorded in dispositions, not claimed.",
+    "Dedupe by venue identity: Grand Hyatt Atlanta in Buckhead = one row (hyatt.com 403 + cvent + eventective); Westin Buckhead Atlanta = one row (cvent); Hyatt Regency Atlanta = one row (hyatt.com 403 + cvent + eventective); Atlanta Marriott Marquis vs The Westin Atlanta Perimeter North = distinct hotels, distinct rows; Tabernacle = one row (livenation + venuescanner + tabernacleatl.com 429); Pullman Yards = one row covering Building 1 (cvent) + Building 5 (tagvenue) + the district (aliases noted in the row); Fernbank Conference Rooms kept as a room of Fernbank Museum (one row, vendry + facilities); The Lola = members-based space (one row); Limelight = Atlanta Fringe Festival venue listing (one row). No duplicate source_url; no duplicate normalized names.",
+    "12-hour-window evidence (published intervals containing 09:00-21:00): CCHR '8am-12am access hours Monday–Sunday'; Pullman Yards '7:00 am – 12:00 am' per-day rows + 'Alcohol licence until 5:00 am'; Hi-Def 'Open 24 hours' per-day rows. Roam 'Monday - Friday, 8am - 6pm Evening and weekend rentals available' does NOT establish the preferred window (noted in the row). Fernbank 'from 9 a.m. – 5 p.m. Monday – Sunday' supports the acceptable 09:00-17:00 window. All other rows: no published interval — unknown, flagged for deep-dive.",
+    "Three food/drink checks per row recorded unknown-where-unknown, with the alcohol route stated per row (venue events office + City of Atlanta event permits for the captured address; the tax office at the address is not stated in any capture — verify, never a desk assignment). Capture-grounded alcohol facts: CCHR (liquor license, approved vendor Complete Beverage Systems, outside liquor not allowed), Westside Warehouse (BYO with licensed insured bartender), Pullman Yards (alcohol licence until 5:00 am). Capture-grounded delivery facts: Station 11 'Outside Catering Allowed'; Hi-Def 'External catering allowed'; Pullman Yards 'External catering allowed'; Westside Warehouse open vendor policy; World of Coca-Cola approved-caterers-only; CCHR preferred/exclusive caterers 'Yes'.",
+    "Transit per row: station + source where a capture names one — Hyatt Regency (Peachtree Center Station, cvent + eventective), Westin Buckhead (Lenox MARTA Station, cvent), Roam Dunwoody (Sandy Springs MARTA Station Red Line, roam capture), Limelight (King Memorial Station, atlantafringe capture). System-without-station noted (Grand Hyatt 'MARTA public train system', Marriott Marquis 'MARTA Red and Gold lines', Georgia Aquarium review-text mention). Explicit unknown + question elsewhere. Station-to-venue distances not stated in any capture — flagged for deep-dive.",
+    "Registry coverage: venue_platform_instructions.py --city atlanta-ga-us printed 'Bookable marketplace first-pass for atlanta-ga-us: No active platform coverage in registry; standard web discovery used.' — platform-helper-output.txt retained in captures/discovery/ (not in the manifest, per the T32 precedent).",
+    "Identified-but-not-kept (20-30 band): DoubleTree by Hilton Hotel Atlanta Airport (see dispositions). Also observed in the p4 listing but not captured individually: T Knock Music House, Big Kahuna, Chops Lobster Bar, Kyma, Rhodes Hall, Millennium Gate Museum, The Brookview at GNL, Bowlero Atlantic Station, ASW Distillery, Atlanta Marriott Perimeter Center, Hyatt Place Perimeter Center, Hyatt Centric Buckhead, Hilton Garden Inn Buckhead, Hyatt Regency Perimeter at Villa Christina, Kupcakerie Grant Park, The Bakery CoWork, Terminal West, Soft Loft ATL, One Sixteen, The West Venue, Factory Atlanta, Wild Leap, Evolve Soccer, Believe Music Hall, Studio House, 42west, 25th Dynasty, Blue Mark Studios, Bold Monk Brewing, Boone's, Dimora Di Lusso, Embassy Suites x2, Enon Ranch, Gypsy Kitchen, LS Acting Studios, Maggiano's, New York Prime, Ray's on the River, Savannah Event Center, Topgolf, The Legacies, Atlanta Ballet, Atlanta Event Center, Atlanta Fish Market, Atlanta Golf Social, Courtyard Perimeter, Hilton Garden Inn Perimeter — the p4 listing capture (eventective-meeting-venues-p4.html) is retained for the deep-dive card.",
+    "No date is recommended anywhere in this file (card rule); the campaign window is calendar 2027 ONLY per the AL2 card and cities.json date_window_note (atlanta-ga-us, AL1-approved).",
+    "Round-2 review F2 (Hi-Def escaped-apostrophe handling — aligns the file with the earlier handoff's recorded-conflict list): the hidef-eventective.html capture's JSON-LD text carries the prep-area phrase with an escaped apostrophe (backslash-u-0027 form; 2 occurrences of the escaped phrase, 6 raw u0027 sequences in the file). lead[20]'s quotes stop before the escape region — '4,500 square feet of space, two private suites' (capacity_published) and 'Catering Prep area' (the visible 'All rentals include' list) — so no claim depends on the escaped form. Recorded as an escape-handling note, not an unresolved source conflict."
+  ]
+}

@@ -1,0 +1,504 @@
+{
+  "schema_version": "city-reviewed-inputs/1",
+  "city_slug": "zagreb-hr",
+  "event_context": {
+    "attendance": 50,
+    "duration_hours": 8,
+    "preferred_duration_hours": 12,
+    "preferred_window": "09:00–21:00",
+    "start_local": "09:00",
+    "soft_budget_usd": 5000
+  },
+  "holiday_registry": {
+    "host_jurisdiction_id": "HR:zagreb",
+    "public_jurisdiction_id": "HR",
+    "edition_note": "Registry edition school_holidays-b10b4b74.json, sha256 b10b4b747a74bf65d3a604a73afcf29a5e06499f3071ee82a61c962936b150cb; HR 15 public_holiday rows + 28 coverage rows, HR:zagreb 3 school_holiday rows + 11 coverage rows (39 coverage rows); 0 substitute_workday rows; ledger 160 scopes / 868 rows, ledger_revision 2. Task start edition school_holidays-2212bf5f.json (sha256 2212bf5f7def81bff42131f3e2731b35c8333c39912ab8cf4ed586407119331d, 158 scopes / 845 rows) had identical HR and HR:zagreb rows. HR:zagreb coverage: pending summer, autumn declared_absent, winter pending.",
+    "hr_public_holiday_rows": 15,
+    "hr_zagreb_school_rows": 3,
+    "coverage_rows": 39,
+    "calendar_conflict_rows": 18,
+    "hr_weekday_public_holiday_rows": 8
+  },
+  "local_requirements": {
+    "language": "Croatian; English widely used in tech and business venues",
+    "currency": "EUR",
+    "fx_basis": "ECB daily reference XML 2026-12-29: EUR 1 = USD 1.0662 (captures_src/fx_ecb_latest.xml)"
+  },
+  "brief": {
+    "attendance": 50,
+    "preferred_window": "09:00–21:00",
+    "acceptable_window": "09:00–17:00 if the venue is strong",
+    "soft_budget_usd": 5000,
+    "calendar": "2027 only; never recommend a date"
+  },
+  "access_date": "2026-12-30",
+  "declared_gaps": [
+    {
+      "kind": "photos",
+      "verified_at": "2026-12-30",
+      "text": "Declared photo gap: no operator image naming a specific room was downloaded; all 25 room records in photos.raw.json are withheld with empty_state_reason no_downloaded_room_photo and four view_kinds_needed (exterior, room_wide, screen_wall, access_route)."
+    },
+    {
+      "kind": "accessibility",
+      "verified_at": "2026-12-30",
+      "text": "3 rooms print an access value (\"Pristup za osobe s invaliditetom\" in three Sala.hr room captures: captures/venue_sala_shift.html, captures/venue_sala_cubit.html and captures/venue_sala_iuris.html, quoted whole); the other 22 rooms print no room-specific access value and carry a material accessibility verification question (22 questions). Dvorana Incubator's own \"Sadržaji i oprema\" section prints \"Nema rezultata.\"; the \"Pristup za osobe s invaliditetom\" line in its \"Slični prostori\" sidebar describes Vinarija Iuris, not Incubator."
+    },
+    {
+      "kind": "transit",
+      "verified_at": "2026-12-30",
+      "text": "4 Esplanade rooms print named stations (\"Glavni kolodvor: 1 minuta pješice · Autobusni kolodvor: 10 minuta pješice\"); 2 HOK rooms print garage distances only, not a named station, and 19 rooms print no station text — all 21 carry an explicit transit_quote and a location question (transit_known 4, transit_unknown 21 in summary_counts.json)."
+    },
+    {
+      "kind": "coordinate_provenance",
+      "verified_at": "2026-12-30",
+      "text": "25 rooms are backed by 14 distinct saved geocoder responses in captures/geo/; 0 rooms unsourced. Every address and coordinate comes from those saved responses, not listing text."
+    },
+    {
+      "kind": "opening_hours",
+      "verified_at": "2026-12-30",
+      "text": "14 rooms print a sourced access window (all event_window_status allows_to_6): 4 BIZkoshnica rooms (\"Events 8 – 22h\"), 2 WESPA Spaces rooms (\"Radno vrijeme08:00-18:00\"), 2 S-space rooms (\"08:00-21:00\"), CU-BIT (\"07:00-22:00\"), 2 HOK rooms (\"8.00-16.00 h\" and \"16.00-21.00 h\" hire bands) and 3 ZICER rooms (\"8:00-16:00h\" day band plus \"16:00-8:00h\" evening band). 11 rooms declare event_window_status unknown with an event_window verification question; 0 rooms carry cannot_to_5. The 2 WESPA rooms close at 18:00 and cannot support a 21:00 end; the 3 ZICER rooms print a 16:00-8:00h evening hire band and support a 21:00 end at the printed evening hourly rate. NET CITY prints 24h listing hours with the caveat \"Capacity and opening hours do not confirm event availability.\" opening_hours is populated on 15 records, closing_time on 11."
+    },
+    {
+      "kind": "pricing",
+      "verified_at": "2026-12-30",
+      "text": "22 rooms print a price (units: 8 day, 1 event, 9 hour, 4 package) and 3 print no price (cost_basis unknown, no USD estimate). ECB 2026-12-29 EUR 1 = USD 1.0662 applied to printed EUR figures preserving the printed unit; HOK and Impact House prices exclude VAT (+25%) as printed; HUB385 EUR 44.40/h is a \"from\" anniversary rate valid for events up to 2027-02-28; Esplanade EUR 90 is per person (50 participants = EUR 4,500 / USD 4,797.90)."
+    },
+    {
+      "kind": "event_sources_blocked",
+      "verified_at": "2026-12-30",
+      "text": "Required event sources checked: miragather.com, miragather.com/?tab=side and miragather.com/ai loaded (HTTP 200; 418,696 / 418,705 / other bytes) and list Money Motion 2027-03-10..2027-03-11 in Zagreb on home and ?tab=side, 0 Zagreb rows on /ai; aitinkerers.org/all_cities loaded (HTTP 200) and lists \"Zagreb\" under Eastern Europe among \"Cities (287)\", no dated events; luma.com/decentralized_ai_events?period=past loaded (HTTP 200) as a JS shell with \"Upcoming / Past\" and \"You have 0 events pending approval by the calendar admin.\", 0 dated Zagreb events. Game Changer Zagreb 6.0 (mid-October 2027, Z Centar) and BIRD Incubator rent-space both failed curl capture (HTTP/2 PROTOCOL_ERROR / empty reply) and are declared unconfirmed gaps, not evidence."
+    },
+    {
+      "kind": "price_conflict",
+      "verified_at": "2026-12-30",
+      "text": "Impact House prints \"Capacity: max. 45 persons in different rooms and spaces.\" and separately \"Impact House for an event (up to 40 persons)\". Both lines are quoted whole in the record; capacity_comfortable 40 is the conservative printed figure."
+    },
+    {
+      "kind": "closed_venues",
+      "verified_at": "2026-12-30",
+      "text": "1 closed/inactive record separated in venues.closed.json: Sudski tumači EuroCon Zagreb (Jurišićeva 19) prints \"EUROCON PRIJEVODI d.o.o. u likvidaciji\" and \"Poslovni subjekt ne posluje od ožujak 2016. godine\" in captures/venue_eurocon_closed.html; held out of active scoring."
+    },
+    {
+      "kind": "community_contact_gap",
+      "verified_at": "2026-12-30",
+      "text": "Build with Claude Zagreb (RZLT case study) prints \"140 builders in Zagreb\" and \"A WhatsApp group of 100+ builders\" but only a generic \"Visit luma.com\" link; it is declared a contact-route gap and omitted from communities.raw.json rather than counted with a generic root URL."
+    },
+    {
+      "kind": "net_city_capacity_conflict",
+      "verified_at": "2026-12-30",
+      "text": "NET CITY ZAGREB event room prints both \"The room holds up to 150 people.\" and \"Guest capacityNot yet confirmed. Ask the venue about your room layout.\" in captures/venue_cev_netcity.html / captures_src/venue_cev_netcity.txt; both lines are quoted whole in the record, capacity_comfortable 150 is recorded with a material capacity question, and no capacity is invented."
+    }
+  ],
+  "venue_coordinates": {
+    "Business Centre (Esplanade Zagreb Hotel)": {
+      "latitude": 45.8052318,
+      "longitude": 15.9759467,
+      "geo": "https://nominatim.openstreetmap.org/search?q=mihanoviceva1_zg",
+      "geo_capture": "captures/geo/geo_mihanoviceva1_zg.json",
+      "coordinate_precision": "street_address",
+      "sourced": true
+    },
+    "Venice Room (Esplanade Zagreb Hotel)": {
+      "latitude": 45.8052318,
+      "longitude": 15.9759467,
+      "geo": "https://nominatim.openstreetmap.org/search?q=mihanoviceva1_zg",
+      "geo_capture": "captures/geo/geo_mihanoviceva1_zg.json",
+      "coordinate_precision": "street_address",
+      "sourced": true
+    },
+    "Paris Room (Esplanade Zagreb Hotel)": {
+      "latitude": 45.8052318,
+      "longitude": 15.9759467,
+      "geo": "https://nominatim.openstreetmap.org/search?q=mihanoviceva1_zg",
+      "geo_capture": "captures/geo/geo_mihanoviceva1_zg.json",
+      "coordinate_precision": "street_address",
+      "sourced": true
+    },
+    "Istanbul Room (Esplanade Zagreb Hotel)": {
+      "latitude": 45.8052318,
+      "longitude": 15.9759467,
+      "geo": "https://nominatim.openstreetmap.org/search?q=mihanoviceva1_zg",
+      "geo_capture": "captures/geo/geo_mihanoviceva1_zg.json",
+      "coordinate_precision": "street_address",
+      "sourced": true
+    },
+    "BIZ Event (BIZkoshnica Britanac)": {
+      "latitude": 45.8125056,
+      "longitude": 15.9650121,
+      "geo": "https://nominatim.openstreetmap.org/search?q=ilica71",
+      "geo_capture": "captures/geo/geo_ilica71.json",
+      "coordinate_precision": "street_address",
+      "sourced": true
+    },
+    "Dvorana Ban Jelačić (Hotel Dubrovnik)": {
+      "latitude": 45.8124201,
+      "longitude": 15.9766508,
+      "geo": "https://nominatim.openstreetmap.org/search?q=gajeva1_short",
+      "geo_capture": "captures/geo/geo_gajeva1_short.json",
+      "coordinate_precision": "street_address",
+      "sourced": true
+    },
+    "Impact House (Impact Hub Zagreb)": {
+      "latitude": 45.8175879,
+      "longitude": 15.9739843,
+      "geo": "https://nominatim.openstreetmap.org/search?q=basaricekova11",
+      "geo_capture": "captures/geo/geo_basaricekova11.json",
+      "coordinate_precision": "street_address",
+      "sourced": true
+    },
+    "Dvorana Apostoli (BIZkoshnica Jabukovac)": {
+      "latitude": 45.8221787,
+      "longitude": 15.9731383,
+      "geo": "https://nominatim.openstreetmap.org/search?q=jabukovac37",
+      "geo_capture": "captures/geo/geo_jabukovac37.json",
+      "coordinate_precision": "street",
+      "sourced": true
+    },
+    "Dvorana Zlatna jabuka (BIZkoshnica Jabukovac)": {
+      "latitude": 45.8221787,
+      "longitude": 15.9731383,
+      "geo": "https://nominatim.openstreetmap.org/search?q=jabukovac37",
+      "geo_capture": "captures/geo/geo_jabukovac37.json",
+      "coordinate_precision": "street",
+      "sourced": true
+    },
+    "Mala dvorana (Hrvatska obrtnička komora)": {
+      "latitude": 45.8126413,
+      "longitude": 15.9680849,
+      "geo": "https://nominatim.openstreetmap.org/search?q=ilica49",
+      "geo_capture": "captures/geo/geo_ilica49.json",
+      "coordinate_precision": "street_address",
+      "sourced": true
+    },
+    "Velika dvorana (Hrvatska obrtnička komora)": {
+      "latitude": 45.8126413,
+      "longitude": 15.9680849,
+      "geo": "https://nominatim.openstreetmap.org/search?q=ilica49",
+      "geo_capture": "captures/geo/geo_ilica49.json",
+      "coordinate_precision": "street_address",
+      "sourced": true
+    },
+    "Dvorana I (Nadbiskupijski pastoralni institut)": {
+      "latitude": 45.8152307,
+      "longitude": 15.9795164,
+      "geo": "https://nominatim.openstreetmap.org/search?q=kaptol29a",
+      "geo_capture": "captures/geo/geo_kaptol29a.json",
+      "coordinate_precision": "street_address",
+      "sourced": true
+    },
+    "Dvorana Zlatni ždral (BIZkoshnica Jabukovac)": {
+      "latitude": 45.8221787,
+      "longitude": 15.9731383,
+      "geo": "https://nominatim.openstreetmap.org/search?q=jabukovac37",
+      "geo_capture": "captures/geo/geo_jabukovac37.json",
+      "coordinate_precision": "street",
+      "sourced": true
+    },
+    "Academy (HUB385)": {
+      "latitude": 45.8075458,
+      "longitude": 15.9569596,
+      "geo": "https://nominatim.openstreetmap.org/search?q=petraciceva6",
+      "geo_capture": "captures/geo/geo_petraciceva6.json",
+      "coordinate_precision": "street_address",
+      "sourced": true
+    },
+    "Central Academy (HUB385)": {
+      "latitude": 45.8075458,
+      "longitude": 15.9569596,
+      "geo": "https://nominatim.openstreetmap.org/search?q=petraciceva6",
+      "geo_capture": "captures/geo/geo_petraciceva6.json",
+      "coordinate_precision": "street_address",
+      "sourced": true
+    },
+    "Dvorana Incubator (WESPA Spaces)": {
+      "latitude": 45.80264,
+      "longitude": 16.00211,
+      "geo": "https://nominatim.openstreetmap.org/search?q=radnicka50_exact",
+      "geo_capture": "captures/geo/geo_radnicka50_exact.json",
+      "coordinate_precision": "street_address",
+      "sourced": true
+    },
+    "Dvorana Shift (WESPA Spaces)": {
+      "latitude": 45.80264,
+      "longitude": 16.00211,
+      "geo": "https://nominatim.openstreetmap.org/search?q=radnicka50_exact",
+      "geo_capture": "captures/geo/geo_radnicka50_exact.json",
+      "coordinate_precision": "street_address",
+      "sourced": true
+    },
+    "S-space London 1 (Sala.hr / Veslačka 2A)": {
+      "latitude": 45.7902347,
+      "longitude": 15.9572708,
+      "geo": "https://nominatim.openstreetmap.org/search?q=veslacka2a_exact",
+      "geo_capture": "captures/geo/geo_veslacka2a_exact.json",
+      "coordinate_precision": "street_address",
+      "sourced": true
+    },
+    "S-space Zagreb (Sala.hr / Veslačka 2A)": {
+      "latitude": 45.7902347,
+      "longitude": 15.9572708,
+      "geo": "https://nominatim.openstreetmap.org/search?q=veslacka2a_exact",
+      "geo_capture": "captures/geo/geo_veslacka2a_exact.json",
+      "coordinate_precision": "street_address",
+      "sourced": true
+    },
+    "Prezentacijska dvorana (ZICER)": {
+      "latitude": 45.7804441,
+      "longitude": 15.9721722,
+      "geo": "https://nominatim.openstreetmap.org/search?q=dubrovnik15",
+      "geo_capture": "captures/geo/geo_dubrovnik15.json",
+      "coordinate_precision": "street_address",
+      "sourced": true
+    },
+    "Akcelerator dvorana (ZICER)": {
+      "latitude": 45.7804441,
+      "longitude": 15.9721722,
+      "geo": "https://nominatim.openstreetmap.org/search?q=dubrovnik15",
+      "geo_capture": "captures/geo/geo_dubrovnik15.json",
+      "coordinate_precision": "street_address",
+      "sourced": true
+    },
+    "Kreativna dvorana (ZICER)": {
+      "latitude": 45.7804441,
+      "longitude": 15.9721722,
+      "geo": "https://nominatim.openstreetmap.org/search?q=dubrovnik15",
+      "geo_capture": "captures/geo/geo_dubrovnik15.json",
+      "coordinate_precision": "street_address",
+      "sourced": true
+    },
+    "CU-BIT Space (Sala.hr)": {
+      "latitude": 45.7632778,
+      "longitude": 15.9129203,
+      "geo": "https://nominatim.openstreetmap.org/search?q=pogaciceva1_exact",
+      "geo_capture": "captures/geo/geo_pogaciceva1_exact.json",
+      "coordinate_precision": "street",
+      "sourced": true
+    },
+    "Vinarija Iuris": {
+      "latitude": 45.7292016,
+      "longitude": 16.0087031,
+      "geo": "https://nominatim.openstreetmap.org/search?q=hrascanska40_exact",
+      "geo_capture": "captures/geo/geo_hrascanska40_exact.json",
+      "coordinate_precision": "street",
+      "sourced": true
+    },
+    "NET CITY ZAGREB event room": {
+      "latitude": 45.7642125,
+      "longitude": 15.9801299,
+      "geo": "https://nominatim.openstreetmap.org/search?q=horvatova82",
+      "geo_capture": "captures/geo/geo_horvatova82.json",
+      "coordinate_precision": "street_address",
+      "sourced": true
+    }
+  },
+  "photos": {
+    "declared_photo_gap": "Declared photo gap: no operator image naming a specific room was downloaded; all 25 room records in photos.raw.json are withheld with empty_state_reason no_downloaded_room_photo and four view_kinds_needed (exterior, room_wide, screen_wall, access_route).",
+    "records": 25
+  },
+  "sources": [
+    {
+      "check_status": "checked_ok",
+      "checked_on": "2026-12-30",
+      "title": "miragather.com (home, ?tab=side, /ai; Money Motion Zagreb 2027-03-10..11 on home and side; 0 on /ai)",
+      "url": "https://miragather.com/"
+    },
+    {
+      "check_status": "checked_ok_city_listed",
+      "checked_on": "2026-12-30",
+      "title": "aitinkerers.org/all_cities (HTTP 200; \"Cities (287)\" lists \"Zagreb\" under Eastern Europe, no dated events)",
+      "url": "https://aitinkerers.org/all_cities"
+    },
+    {
+      "check_status": "checked_ok_js_shell_no_dated_zagreb_events",
+      "checked_on": "2026-12-30",
+      "title": "luma.com/decentralized_ai_events?period=past (JS shell; 0 dated events printed)",
+      "url": "https://luma.com/decentralized_ai_events?period=past"
+    },
+    {
+      "check_status": "checked_ok",
+      "checked_on": "2026-12-30",
+      "title": "ECB daily reference XML 2026-12-29 EUR 1 = USD 1.0662",
+      "url": "https://www.ecb.europa.eu/stats/eurofxref/eurofxref-daily.xml"
+    },
+    {
+      "check_status": "checked_ok",
+      "checked_on": "2026-12-30",
+      "title": "Registry edition school_holidays-b10b4b74.json (sha256 b10b4b747a74bf65d3a604a73afcf29a5e06499f3071ee82a61c962936b150cb); HR 15 + HR:zagreb 3 holiday rows, 39 coverage rows",
+      "url": "https://narodne-novine.nn.hr/clanci/sluzbeni/2026_06_58_724.html"
+    },
+    {
+      "check_status": "checked_ok",
+      "checked_on": "2026-12-30",
+      "title": "Captured source: captures/community_alice_events.html",
+      "url": "https://www.aliceinblockchains.io/event-list"
+    },
+    {
+      "check_status": "checked_ok",
+      "checked_on": "2026-12-30",
+      "title": "Captured source: captures/community_bigdata_meetup.html",
+      "url": "https://www.meetup.com/big-data-developers-in-zagreb/"
+    },
+    {
+      "check_status": "checked_ok",
+      "checked_on": "2026-12-30",
+      "title": "Captured source: captures/community_croai_clubs.html",
+      "url": "https://croai.org/en/events/thematic-clubs"
+    },
+    {
+      "check_status": "checked_ok",
+      "checked_on": "2026-12-30",
+      "title": "Captured source: captures/community_croai_luma.html",
+      "url": "https://luma.com/croaicalendar"
+    },
+    {
+      "check_status": "checked_ok",
+      "checked_on": "2026-12-30",
+      "title": "Captured source: captures/community_ethzg_luma.html",
+      "url": "https://luma.com/user/ethzg"
+    },
+    {
+      "check_status": "checked_ok",
+      "checked_on": "2026-12-30",
+      "title": "Captured source: captures/community_ubik_luma.html",
+      "url": "https://luma.com/user/udruga_ubik"
+    },
+    {
+      "check_status": "checked_ok",
+      "checked_on": "2026-12-30",
+      "title": "Captured source: captures/community_zagreb_aitinkerers.html",
+      "url": "https://zagreb.aitinkerers.org/"
+    },
+    {
+      "check_status": "checked_ok",
+      "checked_on": "2026-12-30",
+      "title": "Captured source: captures/event_bsides2027.html",
+      "url": "https://bsideszagreb.com"
+    },
+    {
+      "check_status": "checked_ok",
+      "checked_on": "2026-12-30",
+      "title": "Captured source: captures/event_ethicalai2027.html",
+      "url": "https://ethical-ai-zagreb-2027.fhs.unizg.hr/practical-info"
+    },
+    {
+      "check_status": "checked_ok",
+      "checked_on": "2026-12-30",
+      "title": "Captured source: captures/event_fida2027.html",
+      "url": "https://fida-festival.com"
+    },
+    {
+      "check_status": "checked_ok",
+      "checked_on": "2026-12-30",
+      "title": "Captured source: captures/event_money_motion.html",
+      "url": "https://www.money-motion.eu/"
+    },
+    {
+      "check_status": "checked_ok",
+      "checked_on": "2026-12-30",
+      "title": "Captured source: captures/venue_bizkoshnica_najam.html",
+      "url": "https://bizkoshnica.biz/najam-prostora/"
+    },
+    {
+      "check_status": "checked_ok",
+      "checked_on": "2026-12-30",
+      "title": "Captured source: captures/venue_cev_netcity.html",
+      "url": "https://croatiaeventvenues.com/net-city-zagreb-event-room-cc58418e/"
+    },
+    {
+      "check_status": "checked_ok",
+      "checked_on": "2026-12-30",
+      "title": "Captured source: captures/venue_dubrovnik_meetings.html",
+      "url": "https://hotel-dubrovnik.hr/hr/sastanci-i-dogadaji"
+    },
+    {
+      "check_status": "checked_ok",
+      "checked_on": "2026-12-30",
+      "title": "Captured source: captures/venue_esplanade_meetings.pdf",
+      "url": "https://www.esplanade.hr/press/download/brochures/Esplanade-Zagreb-Hotel-Meetings-Events.pdf"
+    },
+    {
+      "check_status": "checked_ok",
+      "checked_on": "2026-12-30",
+      "title": "Captured source: captures/venue_eurocon_closed.html",
+      "url": "https://crobiz.net/info/eurocon-prijevodi-zagreb/Vn2o1zor"
+    },
+    {
+      "check_status": "checked_ok",
+      "checked_on": "2026-12-30",
+      "title": "Captured source: captures/venue_hok_cjenik.doc",
+      "url": "https://www.hok.hr/sites/default/files/page-docs/2023-04/Cjenik%20usluga.doc"
+    },
+    {
+      "check_status": "checked_ok",
+      "checked_on": "2026-12-30",
+      "title": "Captured source: captures/venue_hub385_26.html",
+      "url": "https://hub385.com/26"
+    },
+    {
+      "check_status": "checked_ok",
+      "checked_on": "2026-12-30",
+      "title": "Captured source: captures/venue_impacthub_events.html",
+      "url": "https://zagreb.impacthub.net/events"
+    },
+    {
+      "check_status": "checked_ok",
+      "checked_on": "2026-12-30",
+      "title": "Captured source: captures/venue_npi_dvorane.html",
+      "url": "https://zg-nadbiskupija.hr/nadbiskupijski-pastoralni-institut/3574"
+    },
+    {
+      "check_status": "checked_ok",
+      "checked_on": "2026-12-30",
+      "title": "Captured source: captures/venue_sala_cubit.html",
+      "url": "https://sala.hr/space/cu-bit-space-sivo5"
+    },
+    {
+      "check_status": "checked_ok",
+      "checked_on": "2026-12-30",
+      "title": "Captured source: captures/venue_sala_incubator.html",
+      "url": "https://sala.hr/space/dvorana-incubator-e7tkp"
+    },
+    {
+      "check_status": "checked_ok",
+      "checked_on": "2026-12-30",
+      "title": "Captured source: captures/venue_sala_iuris.html",
+      "url": "https://sala.hr/space/vinarija-iuris-29s96"
+    },
+    {
+      "check_status": "checked_ok",
+      "checked_on": "2026-12-30",
+      "title": "Captured source: captures/venue_sala_london1.html",
+      "url": "https://sala.hr/space/s-space-london-1-0zi7n"
+    },
+    {
+      "check_status": "checked_ok",
+      "checked_on": "2026-12-30",
+      "title": "Captured source: captures/venue_sala_shift.html",
+      "url": "https://sala.hr/space/dvorana-shift-y0apu"
+    },
+    {
+      "check_status": "checked_ok",
+      "checked_on": "2026-12-30",
+      "title": "Captured source: captures/venue_sala_sspace_zagreb.html",
+      "url": "https://sala.hr/space/s-space-zagreb-apwiu"
+    },
+    {
+      "check_status": "checked_ok",
+      "checked_on": "2026-12-30",
+      "title": "Captured source: captures/venue_zicer_cjenik_2026.pdf",
+      "url": "https://zicer.hr/wp-content/uploads/2026/12/zicer-cjenik-vektorski.pdf"
+    },
+    {
+      "check_status": "fetch_failed_http2",
+      "checked_on": "2026-12-30",
+      "title": "game-changer.tech/event/game-changer-zagreb and bird-incubator.com/rent-space (0 bytes, HTTP/2 PROTOCOL_ERROR / empty reply; not evidence)",
+      "url": "https://game-changer.tech/event/game-changer-zagreb"
+    },
+    {
+      "check_status": "checked_ok_js_shell",
+      "checked_on": "2026-12-30",
+      "title": "regus.com / spacesworks.com Zagreb meeting rooms (848 / 1,163-byte JS shells; not evidence)",
+      "url": "https://regus.com/hr/hr/zagreb-grad/meeting-rooms"
+    }
+  ]
+}

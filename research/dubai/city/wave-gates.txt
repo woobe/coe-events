@@ -1,0 +1,106 @@
+T20 — DUBAI WAVE GATES EVIDENCE
+card t_bb0388d1 (jnr-dev) | resumed after manager pause | #215 one-job-one-deliverable
+This is a clean resume from the approved store + photo allowlist. Run 922's partial
+state was independently verified read-only first; the exact render and full gate
+battery were then re-run fresh (run 923). No city store, allowlist, manifest, or
+other city edited by this evidence-file write.
+
+============================================================================
+1. APPROVED INPUTS, MERGE VERIFICATION, AND PINNED HASHES
+============================================================================
+Approved T18 store (photo-free input; backup reverified):
+  research/dubai/city/city.json before photo merge: d037ae733aae891c9ba6fed085b25fc6a3c9ab3ec24572f516aead4a25c94dde (1,224,831 B)
+  verified byte-for-byte at hermes-scratch/jnr-dev/t20/dubai-city.pre-t20.json
+Approved T19 photo allowlist:
+  research/dubai/2027/photo-verdicts.json: 3a01d20473a6b790aa958fa7c1106c4333c9f417cae0426604391a7d08ef1d47 (400,536 B)
+  128 allowed / 55 withheld of 183 across 17 researched venues.
+Render-input store (approved store + this card's reviewed photo merge):
+  research/dubai/city/city.json: 7d26d40ac73c769e7efa0763e793d3aad966f78391d12ff5ec76b9c48466ba70 (1,552,462 B)
+Rendered page:
+  summary/dubai-summary.html: 27d93d9245c172ac95d7bae9a6d57451cd33e8c24130ef6f1a7e54e4e047bdf4 (1,601,222 B)
+
+Merge verification (fresh read-only script verify_r20.py; exit 0, ALL PASS):
+- Approved backup, allowlist, and render-input store hashes match pins.
+- 128 store photo records equal the allowlist verbatim, ordered and keyed by venue_id; 13 venues have photos; 17 per-venue records; 7 venues without candidates + 4 with 0 allowed have no photo entries.
+- No withheld URL leaked; every entry passes city_page._photo_cleared (verified record + 2xx + rights text + http(s) URL).
+- Store holidays identical to approved input; 352 rows comprise 8 AE host rows and 344 rows across the 32 comparison jurisdictions (34 jurisdiction IDs total including AE and AE:dubai). AE federal = 3 rows; AE:dubai KHDA = 5 rows.
+- Venues and all non-target top-level fields (incl. declared_gaps) identical; declared_gaps count 10; only photos, runs, updated_at changed by the merge.
+- city_store.py --check research/dubai/city/city.json: exit 0 (schema city-store/1, 24 venues).
+
+============================================================================
+2. DOUBLE RENDER — IDENTICAL
+============================================================================
+Command (both fresh runs, L tree renderer, Playwright venv Python):
+  ~/repo_dev/hermes-skills/.venv/bin/python ~/.hermes/skills/plan-event/scripts/city_page.py --store research/dubai/city/city.json --out <scratch>/render-{a,b}2.html
+Run A: exit 0, 1,601,222 B; sha256 27d93d9245c172ac95d7bae9a6d57451cd33e8c24130ef6f1a7e54e4e047bdf4
+Run B: exit 0, 1,601,222 B; sha256 27d93d9245c172ac95d7bae9a6d57451cd33e8c24130ef6f1a7e54e4e047bdf4
+A==B byte-for-byte; installed summary/dubai-summary.html hash matches both.
+
+============================================================================
+3. CALENDAR LABEL GATE — exit 0 (GREEN)
+============================================================================
+Command: venv python tests/calendar_label_gate.py --input-page summary/dubai-summary.html --city dubai-ae --json <scratch>/label-gate-r2.json
+CITY Dubai (united-arab-emirates), spans=31, views=22; page sha matches deliverable.
+key_parity store=31 page=31, missing=0 extra=0.
+Built-in viewports: 1440x900 and 390x844. JSON audit rows: 230 at each viewport; red=0 at both.
+G1 GREEN (2027-01, 12/12 named); G2 GREEN (2027-06/07, 10/10); G3 GREEN (2027-07/08, 22/22); G4 GREEN (no multi-variant spans; no assertion); G5 GREEN (all 12 months, 122/122 named); G6 GREEN (0 pairs).
+Labels expected=61 painted=61 red=0; forms full=57, marker=10, short=14, English-only=2, pair=2.
+#168 English glosses: both bilingual Eid rows have their name_en glosses printed (Eid al-Fitr — festival marking the end of Ramadan; Eid al-Adha — Feast of Sacrifice). Gate JSON records zero label reds; page verified to carry both glosses.
+Non-red gaps reported: office-only closures (store records no office rows); no recorded span in 2027-06.
+Evidence: scratch t20/label-gate-r2.json and label-gate-r2-stdout.txt.
+
+============================================================================
+4. TAB LABEL LINT — exit 0 (GREEN)
+============================================================================
+Command: venv python scripts/tab_label_lint.py --page summary/dubai-summary.html --store research/dubai/city/city.json
+Page tab order: UAE | US | UK | Canada | Germany | Ireland. UAE host is first; short country labels accepted.
+Evidence: scratch t20/tab-lint-r2.txt.
+
+============================================================================
+5. SCHOOL COMPLETENESS — exit 1, ONLY the declared OWNED pending gap
+============================================================================
+Command: venv python scripts/school_completeness.py --city dubai-ae --store research/dubai/city/city.json --json <scratch>/completeness-r2.json
+Exact exit: 1; VERDICT FAIL — 1/1 cities failed.
+OWNED scope AE:dubai (shape khda-dubai): expected 3, present 2, declared_absent 0, gaps 1. Sole gating gap: AE:dubai/summer — no break row and no printed_none declaration; the coverage row for 2027-07-03..2028-06-30 declares summer pending.
+Accepted disposition (card contract): this one exit-1 is solely the declared typed gap [8] kind=khda_2027_28_calendar_pending. It states that the 2027-28 KHDA calendar is unpublished in pinned registry edition 3710cfac and the spans remain pending, never inferred. KHDA evidence s=224 says no approved calendar found. This is the exact permitted pending-gap condition; not a waiver of an unreviewed gap.
+Non-gating comparison diagnostics: GB-ENG:camden/summer, GB-NIR/summer, US-NY:nycps/summer (three known registry-wide silent-gaps; do not drive the Dubai verdict and are not Dubai-owned gaps). All other comparison scopes PASS. This matches the London Camden precedent and the task's restriction that comparison diagnostics do not gate the city.
+IMPORTANT: first invocation without --store returned 1 due to lookup of nonexistent research/dubai-ae/city/city.json; it was an invalid invocation, not a city result. The correct explicit --store invocation above was rerun fresh and yields the exact accepted exit.
+Evidence: scratch t20/completeness-r2.txt and completeness-r2.json.
+
+============================================================================
+6. HOST TAB, MERGE GATE, AND COMPARISON PROTECTION
+============================================================================
+- UAE host tab first (tab-label lint PASS); short labels; no stripes/hatching/unnamed spans (calendar label gate 0 red).
+- Label gate G4: no multi-variant school span in this store, therefore no >=75% merge case asserted. No merge claim is made for an inapplicable case.
+- Source merge protection: 352 holiday rows are byte-equivalent before/after photo merge; all 32 comparison jurisdiction ids (344 rows) plus AE federal (3) and AE:dubai (5) intact. Photo merge did not touch holidays.
+- Page/store holiday parity: 31/31 page spans with no missing or extra keys; G1-G6 all green; holiday label gate at both viewport sizes reported 0 red.
+- Printed access windows preserved: Dubai profile `printed_access_window=True`; render uses the original store venue access-window values (merge verification confirms all venue records byte-identical).
+- No stripes/hatching or unnamed spans are reported by the calendar label gate. This is a factual result; not a claim about its detector's unimplemented rules.
+
+============================================================================
+7. RENDERER PROFILE CHECK
+============================================================================
+Dubai was NOT covered by an existing/default English profile; run 922 added explicit `dubai-ae` PAGE_PROFILES entry in city_page.py in both trees (L ~/.hermes/skills/plan-event and M ~/repo_dev/hermes-skills/plan-event); this was necessary, so the exception in the card applied. L/M byte-identical: city_page.py sha256 334eb41e429997360560e9a0423089707c232a26f68d8ad0092a18706baaf02b. The profile uses calendar_country united-arab-emirates, lead labels, evidence/access-window/status sections, and GLOSS_CSS; profile code documents host-lane decisions and map center. `khda-dubai` shape + dated authority in school_completeness.py in both trees also supports the exact owned scope gate; L/M sha256 df205d2378f25510ea39e5f07aaa4ffd8d1e964ebd796d9c8cd64e720a706811. Both trees are uncommitted manager-owned edits; no commit made.
+
+============================================================================
+8. UI/DESIGN GATE (#152, impeccable, #168)
+============================================================================
+Impeccable v0.1.27 direct binary (`IMPECCABLE_BIN=~/.impeccable/bin/0.1.27/impeccable`; `IMPECCABLE_BROWSER=~/.hermes/bin/chrome-nosandbox.sh`) `detect --json`:
+- 1440x900: exit 0, [] (0 findings).
+- 390x844: exit 0, [] (0 findings).
+#152 responsive Playwright probe (2560x1440 FIRST, then 1440x900, 1280x800, 1024x768, 390x844, 320x568): all six horizontal overflow=0px; all 42 gallery tiles present; tile heights uniform per viewport (172/172/142/94/61/48px); the largest gallery shows 4 tiles per row at every width. No column took leftover width (page uses capped columns; `responsive-152.json` confirms no overflow). Photo gallery renders 4-up, fixed-height; venues with no verified photos do not prevent a render.
+Evidence: scratch t20/impeccable-r2-1440.json, impeccable-r2-390.json, responsive-152.json.
+
+============================================================================
+9. VERIFICATION / LIMITS / OWNERSHIP
+============================================================================
+Fresh focused pytest:
+  cd ~/repo_dev/hermes-skills/plan-event
+  ~/repo_dev/hermes-skills/.venv/bin/python -m pytest tests/test_city_page.py tests/test_city_store.py tests/test_calendar_label_gate.py tests/test_school_completeness.py -q --basetemp=<scratch>/pytest-narrow-r2
+Result: 299 passed in 57.67s (exit 0).
+Attempted full tests/ suite but call timed out at 420s after 14%; no suite summary obtained; full suite not verified.
+No separate test needed for the directory's pre-existing test changes. No unrelated city, manifest or approved store/allowlist edits by this card; no git commit/push.
+No bank update needed — manager-owned.
+
+Deliverables: summary/dubai-summary.html (sha 27d93d92...) + research/dubai/city/wave-gates.txt (this evidence).
+Evidence root: ~/repo_dev/local/hermes-scratch/jnr-dev/t20/

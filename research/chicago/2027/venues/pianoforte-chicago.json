@@ -1,0 +1,244 @@
+{
+  "record": "run-a-venue-deep-dive/1",
+  "city": "chicago",
+  "task": "t_923d4580",
+  "generated_at": "2026-12-06",
+  "generated_by": "jnr-research",
+  "slug_rule_note": "slug = venue name lowercased, non-alphanumerics to hyphens (Munich precedent, t_f54d3d31). The Munich batch used a country-suffixed city slug ('munich-de'); the Chicago tree uses the plain slug 'chicago' (per research/chicago/2027/candidates.json).",
+  "schema_note": "Follows the Munich precedent structure (research/munich/2027/venues/impact-hub-munich.json) with Chicago/T04 additions: (1) every photo file carries a 'view_kind' derived from filename/alt context — image content NOT visually verified (no vision tooling in this lane; allowlist decisions belong to T09/#217); (2) closed-venue rows are retained with venue_status 'closed'; (3) fused AV+Wi-Fi verification questions are split into separate screen and wifi kinds per ruling #200. All prices are USD — no FX conversion applies; rate evidence dated 2026-12-06.",
+  "event_context": "Decentralized AI Day profile (from T03 candidates.json): 50 attendees; preferred 09:00-21:00, acceptable 09:00-17:00; soft budget USD 5,000; planning year 2027; never recommend a date. No scoring in this lane.",
+  "slug": "pianoforte-chicago",
+  "name": "PianoForte Chicago",
+  "city_slug": "chicago",
+  "category": "music-venue",
+  "venue_status": "open",
+  "venue_status_note": "Operating venue: live Cvent venue page captured 2026-12-06 with address JSON-LD, seating/standing capacities, the 3,000 sq ft space description and an embedded venue coordinate pair. No closure signal on the captured page.",
+  "address": "1335 South Michigan Ave, 2nd Floor, Chicago, IL 60605",
+  "address_note": "Cvent JSON-LD PostalAddress: streetAddress '1335 South Michigan Ave 2nd Floor', addressLocality 'Chicago', addressRegion 'IL', postalCode '60605'; venue JSON: address1 '1335 South Michigan Ave', address2 '2nd Floor'; page display text: '1335 South Michigan Ave 2nd Floor, Chicago, IL, USA, 60605'. District: South Loop.",
+  "address_verified_from": [
+    "captures/discovery/pianoforte-cvent.html ('1335 South Michigan Ave 2nd Floor, Chicago, IL, USA, 60605' + JSON-LD PostalAddress)"
+  ],
+  "capacity_comfortable": 100,
+  "capacity_basis": "seated — 'The venue has seating for 100 people and a maximum standing capacity of 75' (Cvent listing); the single 3,000 sq ft space covers 50 attendees with room to spare",
+  "capacity_note": "Cvent listing: 'The venue has seating for 100 people and a maximum standing capacity of 75.' Venue description: '...our 3000 sq ft. space is ideally suited for concerts, meetings, seminars, conferences, networking events and more with seating for 100.' For a 50-attendee event: seated 100 / standing 75 both cover 50 comfortably.",
+  "capacity_public_stated": [
+    {"space": "Main space", "capacity": "seating for 100; maximum standing capacity 75", "capture": "captures/discovery/pianoforte-cvent.html", "locator": "'The venue has seating for 100 people and a maximum standing capacity of 75.'"},
+    {"space": "Main space (description)", "capacity": "3000 sq ft. space, seating for 100", "capture": "captures/discovery/pianoforte-cvent.html", "locator": "'our 3000 sq ft. space is ideally suited for concerts, meetings, seminars, conferences, networking events and more with seating for 100.'"}
+  ],
+  "screen_status": "unknown",
+  "wifi_status": "unknown",
+  "catering_policy": "unknown",
+  "recording_suitability": "unknown",
+  "technical_facts": {
+    "screen": {
+      "status": "unknown",
+      "evidence": "No captured page states screens/projectors — the space is piano/concert-oriented ('suited for concerts, meetings, seminars, conferences, networking events'). Verification question raised — split from the Wi-Fi question per ruling #200.",
+      "captures": ["captures/discovery/pianoforte-cvent.html"]
+    },
+    "wifi": {
+      "status": "unknown",
+      "evidence": "No captured page states event Wi-Fi. Verification question raised — split from the screen question per ruling #200.",
+      "captures": ["captures/discovery/pianoforte-cvent.html"]
+    },
+    "recording": {
+      "status": "unknown",
+      "evidence": "No captured page states recording or streaming permission.",
+      "captures": ["captures/discovery/pianoforte-cvent.html"]
+    },
+    "catering": {
+      "status": "unknown",
+      "evidence": "No captured page states a catering policy. Verification question raised.",
+      "captures": []
+    }
+  },
+  "estimated_cost_usd": null,
+  "cost_basis": "unknown",
+  "cost_local_amount": null,
+  "cost_local_currency": null,
+  "hourly_rate_usd": null,
+  "estimated_hours": null,
+  "rate_estimate_note": null,
+  "hourly_rate_local": null,
+  "rate_currency": null,
+  "cost_rate_unit": "unknown",
+  "cost_evidence": {
+    "value": null,
+    "status": "No rental rate published on the captured Cvent page (checked 2026-12-06); the page carries an enquiry route. cost_unknown question raised.",
+    "capture": "captures/discovery/pianoforte-cvent.html",
+    "quotes": []
+  },
+  "booking_url": "https://cvent.com/venues/chicago/entertainment-venue/pianoforte-chicago/venue-75cd6924-09de-44b5-9a8c-c91501eb3ad8",
+  "booking_path": {
+    "official": {
+      "route": "Cvent venue enquiry route (venue page captured).",
+      "capture": "captures/discovery/pianoforte-cvent.html",
+      "quotes": []
+    },
+    "agency": {"route": "None — the venue rents via its Cvent listing; no booking agency appears on the captured page.", "captures": []}
+  },
+  "opening_hours": "unknown — no public/access hours for event hires published on the captured page",
+  "closing_time": null,
+  "max_booking_hours": null,
+  "event_window_status": "unknown",
+  "event_window_evidence": null,
+  "event_window": {
+    "supports_09_17_day": "unknown — no event access hours published on the captured page.",
+    "note": "Question for the venue: what are the space access hours on a booked day (preferred 09:00-21:00; acceptable 09:00-17:00)?",
+    "capture": "captures/discovery/pianoforte-cvent.html"
+  },
+  "latitude": 41.8647842,
+  "longitude": -87.6236954,
+  "geo": {
+    "method": "Nominatim geocode of the verified address (1335 South Michigan Ave, 2nd Floor, Chicago, IL 60605). Address verified from the Cvent JSON-LD BEFORE geocoding. Top hit is an address-level building node in the South Loop. CROSS-CHECK: the Cvent venue JSON embeds the venue's own coordinates (latitude 41.864776, longitude -87.623845) — the Nominatim pin (41.8647842, -87.6236954) agrees within roughly 15 m, so the address-level pin is used and the source coordinate pair is recorded.",
+    "address_verified_from": "captures/discovery/pianoforte-cvent.html ('1335 South Michigan Ave 2nd Floor, Chicago, IL, USA, 60605')",
+    "nominatim_result": "Successful address query: building node '1335, South Michigan Avenue, Central Station, South Loop, Near South Side, Chicago' at 41.8647842, -87.6236954; source coordinate pair from the Cvent venue JSON: 41.864776, -87.623845 (agreement ~15 m).",
+    "capture": "captures/geo/pianoforte-chicago-nominatim.json",
+    "source_capture": "captures/discovery/pianoforte-cvent.html",
+    "failed_lookups": []
+  },
+  "photos": {
+    "operator_gallery": {
+      "source": "Cvent venue page images (creator-space/gallery/event-space photos + Hall-Rental-Gallery set) — 12 candidates; the four '-300x200' thumbnail renditions are excluded as size duplicates of the full-size files, leaving 8 unique room photographs.",
+      "count": 8,
+      "files": [
+      {
+            "file": "fit-900-600;86033-creator-space-events-room.jpg",
+            "url": "https://www.tagvenue.com/resize/f7/a9/fit-900-600;86033-creator-space-events-room.jpg",
+            "http_status": 200,
+            "verified_on": "2026-12-06",
+            "capture": "captures/venues/pianoforte-chicago/pianoforte-tagvenue.html",
+            "view_kind": "room (filename/alt-derived; not visually verified)",
+            "alt": ""
+      },
+      {
+            "file": "fit-900-600;108268-the-gallery-workspace-room-93GmuaU3.jpg",
+            "url": "https://www.tagvenue.com/resize/202609/6d/27/fit-900-600;108268-the-gallery-workspace-room-93GmuaU3.jpg",
+            "http_status": 200,
+            "verified_on": "2026-12-06",
+            "capture": "captures/venues/pianoforte-chicago/pianoforte-tagvenue.html",
+            "view_kind": "room (filename/alt-derived; not visually verified)",
+            "alt": ""
+      },
+      {
+            "file": "fit-900-600;98513-event-space-room-Gy1g1XQ2-enhanced-v1-4563864.jpg",
+            "url": "https://www.tagvenue.com/resize/202507/44/cb/fit-900-600;98513-event-space-room-Gy1g1XQ2-enhanced-v1-4563864.jpg",
+            "http_status": 200,
+            "verified_on": "2026-12-06",
+            "capture": "captures/venues/pianoforte-chicago/pianoforte-tagvenue.html",
+            "view_kind": "room (filename/alt-derived; not visually verified)",
+            "alt": ""
+      },
+      {
+            "file": "Hall-Rental-Gallery-3.jpg",
+            "url": "https://pianofortechicago.com/wp-content/uploads/2017/04/Hall-Rental-Gallery-3.jpg",
+            "http_status": 200,
+            "verified_on": "2026-12-06",
+            "capture": "captures/venues/pianoforte-chicago/pianoforte-event-rental.html",
+            "view_kind": "hall (filename/alt-derived; not visually verified)",
+            "alt": ""
+      },
+      {
+            "file": "Hall-Rental-Gallery-4.jpg",
+            "url": "https://pianofortechicago.com/wp-content/uploads/2017/04/Hall-Rental-Gallery-4.jpg",
+            "http_status": 200,
+            "verified_on": "2026-12-06",
+            "capture": "captures/venues/pianoforte-chicago/pianoforte-event-rental.html",
+            "view_kind": "hall (filename/alt-derived; not visually verified)",
+            "alt": ""
+      },
+      {
+            "file": "Hall-Rental-Gallery-6.jpg",
+            "url": "https://pianofortechicago.com/wp-content/uploads/2017/04/Hall-Rental-Gallery-6.jpg",
+            "http_status": 200,
+            "verified_on": "2026-12-06",
+            "capture": "captures/venues/pianoforte-chicago/pianoforte-event-rental.html",
+            "view_kind": "hall (filename/alt-derived; not visually verified)",
+            "alt": ""
+      },
+      {
+            "file": "Hall-Rental-Gallery-7.jpg",
+            "url": "https://pianofortechicago.com/wp-content/uploads/2017/04/Hall-Rental-Gallery-7.jpg",
+            "http_status": 200,
+            "verified_on": "2026-12-06",
+            "capture": "captures/venues/pianoforte-chicago/pianoforte-event-rental.html",
+            "view_kind": "hall (filename/alt-derived; not visually verified)",
+            "alt": ""
+      },
+      {
+            "file": "Hall-Rental-Gallery-10.jpg",
+            "url": "https://pianofortechicago.com/wp-content/uploads/2017/04/Hall-Rental-Gallery-10.jpg",
+            "http_status": 200,
+            "verified_on": "2026-12-06",
+            "capture": "captures/venues/pianoforte-chicago/pianoforte-event-rental.html",
+            "view_kind": "hall (filename/alt-derived; not visually verified)",
+            "alt": ""
+      }
+],
+      "rights": "Cvent listing photography; no image-licence statement recorded — research reference only.",
+      "captures": ["captures/discovery/pianoforte-cvent.html"],
+      "note": "All candidates returned HTTP 200 on HEAD check (photos-checked/all.tsv, 2026-12-06). Excluded assets: Hall-Rental-Gallery-3/4/6/7 '-300x200' thumbnail renditions (size duplicates). Image content not visually verified (no vision tooling in this lane). Allowlist decisions belong to T09 (#217) — candidates recorded only."
+    },
+    "wikimedia": "Not used — listing photos recorded as candidates; Wikimedia only where it depicts the room (none selected).",
+    "withheld": ["Hall-Rental-Gallery-3-300x200.jpg", "Hall-Rental-Gallery-4-300x200.jpg", "Hall-Rental-Gallery-6-300x200.jpg", "Hall-Rental-Gallery-7-300x200.jpg"]
+  },
+  "food_drink_checks": {
+    "venue_catering": {
+      "status": "unknown",
+      "detail": "No captured page states a catering policy. Verification question raised.",
+      "question": "Is catering available (in-house, approved list), and may outside caterers be used?",
+      "captures": []
+    },
+    "delivery_allowed": {
+      "status": "unknown",
+      "detail": "Not stated on any captured page.",
+      "question": "Are catering deliveries or self-arranged outside caterers allowed for a booked event?",
+      "captures": []
+    },
+    "alcohol_allowed": {
+      "status": "unknown_event_licence_question",
+      "detail": "No captured page states whether alcohol may be served at private events. Alcohol is an event-licence question — never assumed yes. Route: Cvent venue enquiry.",
+      "capture": "captures/discovery/pianoforte-cvent.html",
+      "question": "May alcohol be served at a privately-organised community event (which drinks, who may serve, what licence applies)?"
+    }
+  },
+  "transit": {
+    "status": "unknown",
+    "detail": "No CTA/Metra station or walking time is published on the captured page. The address is 1335 South Michigan Ave, 2nd Floor, Chicago, IL 60605 (Nominatim: Central Station, South Loop). Note the space is on the 2nd floor — access/elevator question raised.",
+    "question": "Which CTA station(s) serve 1335 South Michigan Avenue, and is there step-free/elevator access to the 2nd-floor space?",
+    "captures": []
+  },
+  "source_url": "https://cvent.com/venues/chicago/entertainment-venue/pianoforte-chicago/venue-75cd6924-09de-44b5-9a8c-c91501eb3ad8",
+  "source_title": "PianoForte Chicago | Cvent",
+  "source_title_note": "Recorded from the live capture (2026-12-06).",
+  "accessed_on": "2026-12-06",
+  "candidate_source": {
+    "name": "PianoForte Chicago",
+    "source_url": "https://cvent.com/venues/chicago/entertainment-venue/pianoforte-chicago/venue-75cd6924-09de-44b5-9a8c-c91501eb3ad8",
+    "accessed_on": "2026-12-06",
+    "capture": "captures/discovery/pianoforte-cvent.html",
+    "capacity_published": "Seating 100 / standing 75; 'our 3000 sq ft. space' (Cvent listing)",
+    "fit_reason": "Piano-focused South Loop venue — 'South Loop suited for concerts, meetings' — with a 3,000 sq ft space; Cvent lists seating for 100 with standing capacity 75."
+  },
+  "sources": [
+    {"url": "https://cvent.com/venues/chicago/entertainment-venue/pianoforte-chicago/venue-75cd6924-09de-44b5-9a8c-c91501eb3ad8", "title": "PianoForte Chicago | Cvent", "http_code": 200, "accessed_on": "2026-12-06", "capture": "captures/discovery/pianoforte-cvent.html", "role": "candidate source (discovery capture): JSON-LD PostalAddress ('1335 South Michigan Ave 2nd Floor', '60605'), venue JSON (address1/address2, postalCode, latitude 41.864776, longitude -87.623845), 'The venue has seating for 100 people and a maximum standing capacity of 75.', description ('our 3000 sq ft. space is ideally suited for concerts, meetings, seminars, conferences, networking events and more with seating for 100.'), 'South Loop suited for concerts, meetings'"},
+    {"url": "https://nominatim.openstreetmap.org/search?format=jsonv2&limit=3&addressdetails=1&q=1335+S+Michigan+Ave%2C+Chicago%2C+IL+60605", "title": "Nominatim geocode response (JSON)", "http_code": 200, "accessed_on": "2026-12-06", "capture": "captures/geo/pianoforte-chicago-nominatim.json", "role": "coordinate derivation: address-level building node (cross-checked against the Cvent source coordinate pair)"}
+  ],
+  "needs_human_verify": true,
+  "verification_questions": [
+    "Cost: no published rate — request a written quote (Cvent route) for the 3,000 sq ft space for a 09:00-17:00 day — within the USD 5,000 soft budget?",
+    "Alcohol: may alcohol be served at a privately-organised community event (event-licence question — never assumed)?",
+    "Catering: is there a catering policy, and are deliveries allowed?",
+    "Screen/Wi-Fi/recording: what AV (screen/projector), Wi-Fi and recording provisions exist? The space is concert/piano-oriented — confirm presentation equipment. (Fused question split per ruling #200.)",
+    "Access: what are the space access hours (preferred 09:00-21:00; acceptable 09:00-17:00)? The space is on the 2nd floor — confirm step-free/elevator access.",
+    "Transit: which CTA station(s) serve 1335 South Michigan Avenue?"
+  ],
+  "verification_question_kinds": ["cost_unknown", "alcohol_licence", "catering_policy", "screen", "wifi", "recording", "availability", "accessibility", "location"],
+  "access_issues": [],
+  "notes": [
+    "The Cvent venue JSON embeds the venue's own coordinate pair (41.864776, -87.623845); the Nominatim address-level pin agrees within ~15 m — both recorded.",
+    "The venue is a piano store/event space ('PianoForte') — the space is on the 2nd Floor per the address JSON; accessibility not stated.",
+    "Capacity figures: seating 100 and standing 75 are both published; for 50 attendees both work.",
+    "Quotes are recorded as exact substrings of the cited captures.",
+    "No git commands run; memory_bank.md untouched (manager-owned); no cards created; other cities' trees untouched."
+  ]
+}

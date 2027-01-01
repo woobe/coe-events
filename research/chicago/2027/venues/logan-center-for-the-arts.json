@@ -1,0 +1,242 @@
+{
+  "record": "run-a-venue-deep-dive/1",
+  "city": "chicago",
+  "task": "t_923d4580",
+  "generated_at": "2026-12-06",
+  "generated_by": "jnr-research",
+  "slug_rule_note": "slug = venue name lowercased, non-alphanumerics to hyphens (Munich precedent, t_f54d3d31). For multi-office university entries the slug follows the T03 lead name as used in the evidence filenames (photos/ and geo/). The Munich batch used a country-suffixed city slug ('munich-de'); the Chicago tree uses the plain slug 'chicago'.",
+  "schema_note": "Follows the Munich precedent structure (research/munich/2027/venues/impact-hub-munich.json) with Chicago/T04 additions: (1) every photo file carries a 'view_kind' derived from filename/alt context — image content NOT visually verified (no vision tooling in this lane; allowlist decisions belong to T09/#217); (2) closed-venue rows are retained with venue_status 'closed'; (3) fused AV+Wi-Fi verification questions are split into separate screen and wifi kinds per ruling #200. All prices are USD — no FX conversion applies; rate evidence dated 2026-12-06.",
+  "event_context": "Decentralized AI Day profile (from T03 candidates.json): 50 attendees; preferred 09:00-21:00, acceptable 09:00-17:00; soft budget USD 5,000; planning year 2027; never recommend a date. No scoring in this lane.",
+  "slug": "logan-center-for-the-arts",
+  "name": "Logan Center for the Arts (University of Chicago)",
+  "city_slug": "chicago",
+  "category": "university",
+  "venue_status": "open",
+  "venue_status_note": "Operating venue: live Logan Center facilities page captured 2026-12-06 with room capacities, A/V inclusion in space-use fees, building hours and a space-request contact. No closure signal on the captured page.",
+  "address": "915 East 60th Street, Chicago, IL 60637",
+  "address_note": "Facilities page JSON-LD: 'addressLine1\":\"915 East 60th Street\",\"addressLine2\":\"Chicago, IL, 60637' and 'address\":\"915 East 60th Street\\nChicago, IL, 60637\\nUnited States'. District: Hyde Park (UChicago campus) — outside the Loop/West Loop core districts (T03 flag retained).",
+  "address_verified_from": [
+    "captures/discovery/logan-center-facilities.html ('addressLine1\":\"915 East 60th Street\",\"addressLine2\":\"Chicago, IL, 60637')"
+  ],
+  "capacity_comfortable": 110,
+  "capacity_basis": "Performance Penthouse — 'Seating up to 110' (the closest published space above 50); seminar classrooms accommodate 'up to 28' / 'up to 30' / 'up to 90'; Performance Hall seats 474",
+  "capacity_note": "Published capacities: Performance Hall — 'the largest performance space in the Logan Center, the 474-seat hall hosts a wide range of events'; Performance Penthouse — 'Seating up to 110, the Performance Penthouse is an intima[te space]'; seminar classrooms — 'Specifications: Capacity of up to 28; Installed A/V systems with HD [projectors]', 'Capacity of up to 90; Installed A/V systems with HD [projectors]', 'Capacity of up to 30; Various media-specific furnitu[res]'. For a 50-attendee event: the Performance Penthouse (110) is the closest fit; a 90-capacity classroom also fits; the 474-seat hall is far larger than needed.",
+  "capacity_public_stated": [
+    {"space": "Performance Hall", "capacity": "474 seats", "capture": "captures/discovery/logan-center-facilities.html", "locator": "'the largest performance space in the Logan Center, the 474-seat hall hosts a wide range of events'"},
+    {"space": "Performance Penthouse", "capacity": "Seating up to 110", "capture": "captures/discovery/logan-center-facilities.html", "locator": "'Seating up to 110, the Performance Penthouse is an intima'"},
+    {"space": "Seminar classroom (largest)", "capacity": "Capacity of up to 90", "capture": "captures/discovery/logan-center-facilities.html", "locator": "'Specifications: Capacity of up to 90; Installed A/V systems with HD'"},
+    {"space": "Seminar classroom (mid)", "capacity": "Capacity of up to 30", "capture": "captures/discovery/logan-center-facilities.html", "locator": "'Specifications: Capacity of up to 30; Various media-specific furnitu'"},
+    {"space": "Seminar classroom (small)", "capacity": "Capacity of up to 28", "capture": "captures/discovery/logan-center-facilities.html", "locator": "'Specifications: Capacity of up to 28; Installed A/V systems with HD'"}
+  ],
+  "screen_status": "confirmed",
+  "wifi_status": "unknown",
+  "catering_policy": "unknown",
+  "recording_suitability": "unknown",
+  "technical_facts": {
+    "screen": {
+      "status": "confirmed",
+      "evidence": "Facilities page: 'lighting, audio, and projection systems are included in space use fees' — projection (screen) systems are included; seminar rooms carry 'Installed A/V systems with HD [projectors]'. (Split from the fused AV/Wi-Fi question per ruling #200 — no Wi-Fi statement appears in the captures.)",
+      "captures": ["captures/discovery/logan-center-facilities.html"]
+    },
+    "wifi": {
+      "status": "unknown",
+      "evidence": "No captured page states event Wi-Fi. Verification question raised — split from the screen question per ruling #200.",
+      "captures": ["captures/discovery/logan-center-facilities.html"]
+    },
+    "recording": {
+      "status": "unknown",
+      "evidence": "No captured page states recording or streaming permission.",
+      "captures": ["captures/discovery/logan-center-facilities.html"]
+    },
+    "catering": {
+      "status": "unknown",
+      "evidence": "No captured page states a catering policy. University/arts-centre catering is not assumed; verification question raised.",
+      "captures": []
+    }
+  },
+  "estimated_cost_usd": null,
+  "cost_basis": "partial — 'Space Use Fees' exist (they include 'basic Security and Custodial staffing and event furniture (when available)' and 'lighting, audio, and projection systems'), but no fee amounts are published on the captured page",
+  "cost_local_amount": null,
+  "cost_local_currency": null,
+  "hourly_rate_usd": null,
+  "estimated_hours": null,
+  "rate_estimate_note": "Space-use fees are published as a concept (security/custodial staffing + event furniture + lighting/audio/projection included) but no amounts appear on the capture. cost_unknown question raised.",
+  "hourly_rate_local": null,
+  "rate_currency": null,
+  "cost_rate_unit": "unknown",
+  "cost_evidence": {
+    "value": "'Space Use Fees' section: fees 'include basic Security and Custodial staffing and event furniture (when available)'; 'lighting, audio, and projection systems are included in space use fees, although additional staff may be [required]'. No amounts published.",
+    "capture": "captures/discovery/logan-center-facilities.html",
+    "quotes": ["Space Use Fees", "include basic Security and Custodial staffing and event furniture (when available)", "lighting, audio, and projection systems are included in space use fees"]
+  },
+  "booking_url": "https://www.logancenter.uchicago.edu/resources2/facilities",
+  "booking_path": {
+    "official": {
+      "route": "Space requests via loganops@uchicago.edu ('for more information contact loganops@uchicago.edu to request o[r space]'; 'for specifications, please contact loganops@uchicago.edu'); a Space Reservation Requirements Form is referenced on the page.",
+      "capture": "captures/discovery/logan-center-facilities.html",
+      "quotes": ["loganops@uchicago.edu"]
+    },
+    "agency": {"route": "None — the Logan Center rents direct; no booking agency appears on the captured page.", "captures": []}
+  },
+  "opening_hours": "Building hours: 'BUILDING HOURS Sun — Sat / 8am — 10pm' (visible text); the page's JSON-LD openingHours ranges render '9am - 5pm' for some days — both recorded, discrepancy flagged",
+  "closing_time": null,
+  "max_booking_hours": null,
+  "event_window_status": "partial",
+  "event_window_evidence": "captures/discovery/logan-center-facilities.html — 'BUILDING HOURS Sun — Sat / 8am — 10pm' and 'regular building hours of operation (Sun–Sat, 8am–10pm)'.",
+  "event_window": {
+    "supports_09_17_day": "likely — building hours Sun–Sat 8am–10pm cover both the preferred 09:00-21:00 and acceptable 09:00-17:00 windows; confirm the specific space's bookable hours.",
+    "note": "The JSON-LD openingHours render '9am - 5pm' for some ranges — recorded as a discrepancy; confirm bookable space hours (preferred 09:00-21:00; acceptable 09:00-17:00).",
+    "capture": "captures/discovery/logan-center-facilities.html"
+  },
+  "latitude": 41.7853649,
+  "longitude": -87.6039333,
+  "geo": {
+    "method": "First Nominatim address query ('915 E 60th Street') resolved to a BUS STOP node ('915 E 60th Street, East 60th Street, Woodlawn') — not the building; recorded as a failed/unsuitable lookup. A first retry returned no results. The second retry ('Logan Center for the Arts, Chicago') resolved to the theatre node 'Logan Center for the Arts, 915, East 60th Street, Woodlawn' at 41.7853649, -87.6039333 — used as the pin. Address verified from the page JSON-LD BEFORE geocoding.",
+    "address_verified_from": "captures/discovery/logan-center-facilities.html ('addressLine1\":\"915 East 60th Street\",\"addressLine2\":\"Chicago, IL, 60637')",
+    "nominatim_result": "Name-based retry 2: theatre node 'Logan Center for the Arts, 915, East 60th Street, Woodlawn, Chicago' at 41.7853649, -87.6039333 (initial address query returned a bus stop; first retry empty — both recorded).",
+    "capture": "captures/geo/logan-center-for-the-arts-nominatim-retry2.json (pin); captures/geo/logan-center-for-the-arts-nominatim.json (bus-stop hit, kept as evidence); captures/geo/logan-center-for-the-arts-nominatim-retry.json (empty result)",
+    "source_capture": "captures/discovery/logan-center-facilities.html",
+    "failed_lookups": ["Address query '915 E 60th Street, Chicago' resolved to a bus_stop node (not the building) — rejected.", "First name-based retry returned no results — second retry used."]
+  },
+  "photos": {
+    "operator_gallery": {
+      "source": "Logan Center facilities page (room photography: Performance Hall, Penthouse, screening room, courtyard, seminar room, practice room) — 12 candidates, deduped to 7 unique images (query-string size variants collapse to one file each).",
+      "count": 7,
+      "files": [
+      {
+            "file": "performance_penthouse_lobby_w_sculpture.jpeg",
+            "url": "http://static1.squarespace.com/static/631bccd58157204f1e64d547/63bb1e97937ac41ea4b6a6ad/63bb1e98937ac41ea4b6a737/1792016204270/performance_penthouse_lobby_w_sculpture.jpeg?format=1500w",
+            "http_status": 200,
+            "verified_on": "2026-12-06",
+            "capture": "captures/discovery/logan-center-facilities.html",
+            "view_kind": "space (filename/alt-derived; not visually verified)",
+            "alt": ""
+      },
+      {
+            "file": "Performance+Hall_empty.jpg",
+            "url": "https://images.squarespace-cdn.com/content/v1/631bccd58157204f1e64d547/1673317906489-WHLAVCKPZ6URKYVQN9EG/Performance+Hall_empty.jpg",
+            "http_status": 200,
+            "verified_on": "2026-12-06",
+            "capture": "captures/discovery/logan-center-facilities.html",
+            "view_kind": "hall (filename/alt-derived; not visually verified)",
+            "alt": ""
+      },
+      {
+            "file": "Performance_penthouse_recital.jpg",
+            "url": "https://images.squarespace-cdn.com/content/v1/631bccd58157204f1e64d547/01e89bb0-c117-4c65-b641-0c147602bc3c/Performance_penthouse_recital.jpg",
+            "http_status": 200,
+            "verified_on": "2026-12-06",
+            "capture": "captures/discovery/logan-center-facilities.html",
+            "view_kind": "space (filename/alt-derived; not visually verified)",
+            "alt": ""
+      },
+      {
+            "file": "screening-room.jpg",
+            "url": "https://images.squarespace-cdn.com/content/v1/631bccd58157204f1e64d547/c603a9a8-d601-471a-b5fd-7b9191f19e69/screening-room.jpg",
+            "http_status": 200,
+            "verified_on": "2026-12-06",
+            "capture": "captures/discovery/logan-center-facilities.html",
+            "view_kind": "room (filename/alt-derived; not visually verified)",
+            "alt": ""
+      },
+      {
+            "file": "Courtyard_Dusk.jpg",
+            "url": "https://images.squarespace-cdn.com/content/v1/631bccd58157204f1e64d547/0f218f1e-1945-41a3-aa94-fc9c573400e3/Courtyard_Dusk.jpg",
+            "http_status": 200,
+            "verified_on": "2026-12-06",
+            "capture": "captures/discovery/logan-center-facilities.html",
+            "view_kind": "space (filename/alt-derived; not visually verified)",
+            "alt": ""
+      },
+      {
+            "file": "Seminar+Terrace+Room+2_Jason+Smith.jpeg",
+            "url": "https://images.squarespace-cdn.com/content/v1/631bccd58157204f1e64d547/1552134e-d8cf-40e8-85f2-718846d1ac8b/Seminar+Terrace+Room+2_Jason+Smith.jpeg",
+            "http_status": 200,
+            "verified_on": "2026-12-06",
+            "capture": "captures/discovery/logan-center-facilities.html",
+            "view_kind": "room (filename/alt-derived; not visually verified)",
+            "alt": ""
+      },
+      {
+            "file": "practice_room_8556487317_o.jpg",
+            "url": "https://images.squarespace-cdn.com/content/v1/631bccd58157204f1e64d547/74780d1b-0b6d-4943-aac3-e42267efbb17/practice_room_8556487317_o.jpg",
+            "http_status": 200,
+            "verified_on": "2026-12-06",
+            "capture": "captures/discovery/logan-center-facilities.html",
+            "view_kind": "room (filename/alt-derived; not visually verified)",
+            "alt": ""
+      }
+],
+      "rights": "University of Chicago / Logan Center site photography; no image-licence statement recorded — research reference only. The page also links a 'Performance Hall Technical Brochure' PDF and a 'Performance Penthouse Technical Brochure' (not saved as captures in this lane).",
+      "captures": ["captures/discovery/logan-center-facilities.html"],
+      "note": "All candidates returned HTTP 200 on HEAD check (photos-checked/all.tsv, 2026-12-06). Image content not visually verified (no vision tooling in this lane). Allowlist decisions belong to T09 (#217) — candidates recorded only."
+    },
+    "wikimedia": "Not used — operator photography recorded as candidates; Wikimedia only where it depicts the room (none selected).",
+    "withheld": []
+  },
+  "food_drink_checks": {
+    "venue_catering": {
+      "status": "unknown",
+      "detail": "No captured page states a catering policy. University/arts-centre catering is not assumed; verification question raised.",
+      "question": "Is catering provided through the Logan Center/UChicago, and may outside caterers be used?",
+      "captures": []
+    },
+    "delivery_allowed": {
+      "status": "unknown",
+      "detail": "Not stated on any captured page.",
+      "question": "Are catering deliveries or self-arranged outside caterers allowed for a booked event?",
+      "captures": []
+    },
+    "alcohol_allowed": {
+      "status": "unknown_event_licence_question",
+      "detail": "No captured page states whether alcohol may be served at private events — a university campus has specific alcohol policies, and this is an event-licence question. Never assumed yes. Route: loganops@uchicago.edu.",
+      "capture": "captures/discovery/logan-center-facilities.html",
+      "question": "May alcohol be served at a privately-organised community event on the UChicago campus (which drinks, who may serve, what licence/policy applies)?"
+    }
+  },
+  "transit": {
+    "status": "unknown",
+    "detail": "T03: 'Transit adjacency not stated in capture — unknown'. No CTA/Metra station or walking time is published on the captured page. The address is 915 East 60th Street, Chicago, IL 60637 (Nominatim: Woodlawn; UChicago campus, Hyde Park area) — outside the Loop/West Loop core districts (T03 flag retained).",
+    "question": "Which CTA station(s)/bus routes serve 915 East 60th Street (UChicago campus), and what are the walking times from each?",
+    "captures": []
+  },
+  "source_url": "https://www.logancenter.uchicago.edu/resources2/facilities",
+  "source_title": "Facilities & Spaces — Logan Center",
+  "source_title_note": "Recorded from the live capture (2026-12-06); the raw HTML encodes the ampersand as '&amp;' and the em dash as '&mdash;'.",
+  "accessed_on": "2026-12-06",
+  "candidate_source": {
+    "name": "Logan Center for the Arts (University of Chicago)",
+    "source_url": "https://www.logancenter.uchicago.edu/resources2/facilities",
+    "accessed_on": "2026-12-06",
+    "capture": "captures/discovery/logan-center-facilities.html",
+    "capacity_published": "Performance Hall: 474 seats; Performance Penthouse: 'Seating up to 110'; classrooms: 'Capacity of up to 28', 'up to 30', 'up to 90' (per room)",
+    "fit_reason": "Eleven-story arts center — '184,000 square feet of mixed-use creative space' — with performance hall, theaters, screening room, performance penthouse, classrooms and studios; space use fees include security/custodial staffing and event furniture; regular hours Sun-Sat 8am-10pm; requests via loganops@uchicago.edu (24-72h response per page)."
+  },
+  "sources": [
+    {"url": "https://www.logancenter.uchicago.edu/resources2/facilities", "title": "Facilities & Spaces — Logan Center", "http_code": 200, "accessed_on": "2026-12-06", "capture": "captures/discovery/logan-center-facilities.html", "role": "candidate source (discovery capture): address JSON-LD ('915 East 60th Street', 'Chicago, IL, 60637'), 'The Logan Center, with eleven stories and 184,000 square feet of mixed-use creative space', 'the 474-seat hall', 'Seating up to 110', classroom capacities ('up to 28'/'up to 30'/'up to 90') with 'Installed A/V systems with HD', 'Space Use Fees ... include basic Security and Custodial staffing and event furniture (when available)', 'lighting, audio, and projection systems are included in space use fees', 'BUILDING HOURS Sun — Sat / 8am — 10pm', response times ('within 24 hours ... may occasionally take 24–72 hours'), loganops@uchicago.edu"},
+    {"url": "https://nominatim.openstreetmap.org/search?q=Logan+Center+for+the+Arts%2C+Chicago&format=jsonv2&limit=3&addressdetails=1", "title": "Nominatim geocode response (JSON, name-based retry 2)", "http_code": 200, "accessed_on": "2026-12-06", "capture": "captures/geo/logan-center-for-the-arts-nominatim-retry2.json", "role": "coordinate derivation: theatre node (initial address query returned a bus stop — recorded as failed)"}
+  ],
+  "needs_human_verify": true,
+  "verification_questions": [
+    "Cost: 'Space Use Fees' exist but no amounts are published — request a written quote (loganops@uchicago.edu) for the Performance Penthouse (110) or a classroom for a 09:00-17:00 day — within the USD 5,000 soft budget?",
+    "Which space suits 50 attendees: Performance Penthouse (110), a 90-capacity classroom, or another room?",
+    "Alcohol: may alcohol be served at a privately-organised community event on the UChicago campus (university alcohol policy + event-licence question — never assumed)?",
+    "Catering: is there a catering policy (Logan Center/UChicago, approved list, outside caterers), and are deliveries allowed?",
+    "Wi-Fi/recording: is event Wi-Fi available, and is self-run recording/streaming permitted? (Screen/projection is confirmed — 'lighting, audio, and projection systems are included in space use fees'; Wi-Fi and recording split per ruling #200.)",
+    "Access: building hours are Sun–Sat 8am–10pm but the page JSON-LD renders some ranges as '9am - 5pm' — confirm the bookable space hours (preferred 09:00-21:00; acceptable 09:00-17:00).",
+    "Technical brochures: the page links a 'Performance Hall Technical Brochure' PDF and a 'Performance Penthouse Technical Brochure' — worth saving for AV specifics (not captured in this lane).",
+    "Transit: which CTA station(s)/bus routes serve 915 East 60th Street? (Hyde Park/Woodlawn — outside the core districts; travel time for attendees should be assessed.)"
+  ],
+  "verification_question_kinds": ["cost_unknown", "space_choice", "alcohol_licence", "catering_policy", "wifi", "recording", "availability", "hours_conflict", "location"],
+  "access_issues": [
+    "Initial Nominatim address query returned a bus-stop node, not the building; first name-based retry returned no results — second name-based retry used for the pin (all three captures kept as evidence).",
+    "The page's JSON-LD openingHours ranges ('9am - 5pm') conflict with the visible building-hours text ('Sun — Sat / 8am — 10pm') — recorded as a discrepancy, not resolved."
+  ],
+  "notes": [
+    "The '24-72h response' in the T03 fit_reason is verified: the page says it hopes to respond 'within 24 hours' but 'it may occasionally take 24–72 hours' (en dash in source).",
+    "Classroom capacity figures ('up to 28'/'up to 30'/'up to 90') are per-room rows; which room is which is not fully extractable — recorded as printed.",
+    "The district flag is retained from T03: 'Hyde Park (UChicago campus) ... outside the Loop/West Loop core districts — flagged'.",
+    "Quotes are recorded as exact substrings of the cited captures (capture-boundary truncations marked with [...]).",
+    "No git commands run; memory_bank.md untouched (manager-owned); no cards created; other cities' trees untouched."
+  ]
+}

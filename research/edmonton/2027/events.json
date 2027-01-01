@@ -1,0 +1,45 @@
+{
+ "schema_note": "Custom research shape (validate_schema.py has no 'events' kind). Every event carries source_url + accessed_on + quoted_spans + venue + relevance_class.",
+ "city_slug": "edmonton-ab-ca",
+ "generated_on": "2026-12-14",
+ "calendar_scope": "2027 only; organiser-dated events captured on 2026-12-14. No date is recommended in this lane.",
+ "events": [],
+ "excluded_sources": [
+  {
+   "source": "https://miragather.com/",
+   "title": "Miragather home allEvents (401 event records)",
+   "reason": "12 Canada events (Toronto, Montreal, Vancouver, Calgary); none with city=Edmonton. The single Alberta event \"Alberta Family Office and High Net Worth Conference\" (2027-05-20) has city [\"Calgary\"] and timezone America/Edmonton — excluded because the city is Calgary, not Edmonton.",
+   "capture": "captures/discovery/miragather-home.html"
+  },
+  {
+   "source": "https://miragather.com/?tab=side",
+   "title": "Miragather side-events tab",
+   "reason": "Same allEvents content as the home page (one Edmonton token = the Calgary event's America/Edmonton timezone); no Edmonton-city event.",
+   "capture": "captures/discovery/miragather-side.html"
+  },
+  {
+   "source": "https://miragather.com/ai",
+   "title": "Miragather AI events (aiSideEvents, 416 records)",
+   "reason": "7 Canada events (Ottawa, Calgary, Vancouver, Toronto, Montreal); none with city=Edmonton.",
+   "capture": "captures/discovery/miragather-ai.html"
+  },
+  {
+   "source": "https://aitinkerers.org/all_cities",
+   "title": "AI Tinkerers all-cities",
+   "reason": "HTTP 403 Cloudflare challenge shell (\"Just a moment...\"); no Edmonton rows visible in the capture.",
+   "capture": "captures/discovery/aitinkerers-all-cities.html"
+  },
+  {
+   "source": "https://luma.com/decentralized_ai_events?period=past",
+   "title": "Decentralized AI Days past events",
+   "reason": "Client-rendered list; 8 past-event start timestamps printed (2025-03-29..2026-10-10) with city labels New York, San Francisco, Tokyo, Vienna, Warsaw; no Edmonton event and no 2027 date in the capture. Owner's own past event names/venues not visible.",
+   "capture": "captures/discovery/luma-decentralized-ai-past.html"
+  },
+  {
+   "source": "https://edmonton.aitinkerers.org/",
+   "title": "AI Tinkerers Edmonton chapter",
+   "reason": "Live (HTTP 200) but lists past 2026 meetups (organisers \"Adam +3\"; an AltaML partnership; Edmonton Unlimited sponsorship); no dated 2027 event in the capture. Chapter is active — kept as a community, not as a 2027 event.",
+   "capture": "captures/communities/edmonton.aitinkerers.org_.html"
+  }
+ ]
+}

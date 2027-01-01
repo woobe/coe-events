@@ -1,0 +1,285 @@
+{
+  "record": "run-a-venue-deep-dive/1",
+  "city": "chicago",
+  "task": "t_923d4580",
+  "generated_at": "2026-12-06",
+  "generated_by": "jnr-research",
+  "slug_rule_note": "slug = venue name lowercased, non-alphanumerics to hyphens (Munich precedent, t_f54d3d31). The Munich batch used a country-suffixed city slug ('munich-de'); the Chicago tree uses the plain slug 'chicago' (per research/chicago/2027/candidates.json).",
+  "schema_note": "Follows the Munich precedent structure (research/munich/2027/venues/impact-hub-munich.json) with Chicago/T04 additions: (1) every photo file carries a 'view_kind' derived from filename/alt context — image content NOT visually verified (no vision tooling in this lane; allowlist decisions belong to T09/#217); (2) closed-venue rows are retained with venue_status 'closed'; (3) fused AV+Wi-Fi verification questions are split into separate screen and wifi kinds per ruling #200. All prices are USD — no FX conversion applies; rate evidence dated 2026-12-06.",
+  "event_context": "Decentralized AI Day profile (from T03 candidates.json): 50 attendees; preferred 09:00-21:00, acceptable 09:00-17:00; soft budget USD 5,000; planning year 2027; never recommend a date. No scoring in this lane.",
+  "slug": "impact-house",
+  "name": "Impact House",
+  "city_slug": "chicago",
+  "category": "coworking-tech-hub",
+  "venue_status": "open",
+  "venue_status_note": "Operating hireable venue: live Tagvenue listing and Eventective listing captured 2026-12-06 with room-level JSON-LD (capacities, equipment, availability windows, 'Outside Catering Allowed' feature flag) and price ranges; the venue's own events page (myimpacthouse.com/events) is a JavaScript shell — captured as-is, minimal content (gap recorded). No closure signal on any captured page.",
+  "address": "200 West Madison Street, Chicago, IL 60606",
+  "address_note": "Tagvenue JSON-LD: streetAddress '200 West Madison Street', postalCode '60606'; Eventective: '200 W Madison St'; Tagvenue FAQ: 'Impact House is located at 200 West Madison Street, in Theatre District, Chicago, IL.' All sources agree.",
+  "address_verified_from": [
+    "captures/discovery/impact-house-tagvenue.html ('streetAddress\":\"200 West Madison Street', 'postalCode\":\"60606', FAQ 'Impact House is located at 200 West Madison Street, in Theatre District, Chicago, IL.')",
+    "captures/discovery/impact-house-eventective.html ('200 W Madison St')"
+  ],
+  "capacity_comfortable": 152,
+  "capacity_basis": "max capacity, Level 4 Town Hall (A+B) — the published room that comfortably covers 50 attendees in classroom style (84) or above",
+  "capacity_note": "Tagvenue JSON-LD venue-level maximumAttendeeCapacity: 175. Eventective room-level JSON-LD: Level 4 Town Hall (A+B) 'accommodating 84 people classroom style, with a max capacity of 152'; Training Room 'accommodating 40 people classroom style, with a max capacity of 60'; Level 4 Boardroom 'comfortably seats 22 people at the table and has a max capacity of 64'; Boardroom 3A 'can accommodate up to 14 people'; Conference room 3E 'can accommodate up to 8 people'; Conference room 3F 'can accommodate up to 6 people'; smaller rooms with maximumAttendeeCapacity 16, 24, 8, 8. For a 50-attendee event: Town Hall (A+B) (84 classroom / 152 max) is the fit; Training Room (40 classroom / 60 max) is tight for 50 seated but works at reception; Boardroom (64 max) also works. Tagvenue's venue-level 175 is recorded as printed.",
+  "capacity_public_stated": [
+    {"space": "Venue-level (Tagvenue JSON-LD)", "capacity": "maximumAttendeeCapacity 175", "capture": "captures/discovery/impact-house-tagvenue.html", "locator": "'\"maximumAttendeeCapacity\":175'"},
+    {"space": "Level 4 Town Hall (A+B)", "capacity": "84 classroom style; max capacity 152", "capture": "captures/discovery/impact-house-eventective.html", "locator": "'The Level 4 Town Hall (A\\u002BB) is perfect for your large meeting needs, accommodating 84 people classroom style, with a max capacity of 152.' (raw JSON-LD encodes '+' as \\u002B)"},
+    {"space": "Training Room", "capacity": "40 classroom style; max capacity 60", "capture": "captures/discovery/impact-house-eventective.html", "locator": "'accommodating 40 people classroom style, with a max capacity of 60. The Training Room comes equipped with: Chairs and tables arranges as requested'"},
+    {"space": "Level 4 Boardroom", "capacity": "seats 22 at the table; max capacity 64", "capture": "captures/discovery/impact-house-eventective.html", "locator": "'This formal meeting room comfortably seats 22 people at the table and has a max capacity of 64.'"},
+    {"space": "Boardroom 3A", "capacity": "up to 14 people", "capture": "captures/discovery/impact-house-eventective.html", "locator": "'Boardroom 3A can accommodate up to 14 people.'"},
+    {"space": "Conference room 3E / 3F", "capacity": "up to 8 / up to 6 people", "capture": "captures/discovery/impact-house-eventective.html", "locator": "'Conference room 3E can accommodate up to 8 people' / 'Conference room 3F can accommodate up to 6 people'"}
+  ],
+  "screen_status": "confirmed",
+  "wifi_status": "unknown",
+  "catering_policy": "outside_catering_allowed_no_in_house",
+  "recording_suitability": "content_room_available",
+  "technical_facts": {
+    "screen": {
+      "status": "confirmed",
+      "evidence": "Room equipment lists (Eventective JSON-LD): Level 4 Town Hall (A+B) 'comes equipped with: Chairs and tables arranges as requested; layout options provided BYOD design 2-drop-down wall screens and 2-projectors'; Training Room 'BYOD design 3-drop-down wall screens and 3-projectors AV input locations'; Level 4 Boardroom '98\\u201D video monitor AV input plate Wall mounted video camera Ceiling speakers Table microphones' (raw JSON-LD encodes the inch mark as \\u201D). (Split from the fused AV/Wi-Fi question per ruling #200 — no Wi-Fi statement appears in the captures.)",
+      "captures": ["captures/discovery/impact-house-eventective.html"]
+    },
+    "wifi": {
+      "status": "unknown",
+      "evidence": "No captured listing states event Wi-Fi. Verification question raised — split from the screen question per ruling #200.",
+      "captures": ["captures/discovery/impact-house-eventective.html"]
+    },
+    "recording": {
+      "status": "content_room_available",
+      "evidence": "Tagvenue description: 'The building includes a dedicated content room for filming or podcasting, kitchenettes on several levels to support catering, and on-site staff to manage event logistics.' A content room for filming/podcasting is published; the Level 4 Boardroom lists a 'Wall mounted video camera'. Whether self-run recording at events is permitted is not stated as a policy — question raised.",
+      "captures": ["captures/discovery/impact-house-tagvenue.html", "captures/discovery/impact-house-eventective.html"]
+    },
+    "catering": {
+      "status": "outside_catering_allowed_no_in_house",
+      "evidence": "Eventective JSON-LD feature: '\"name\":\"Outside Catering Allowed\",\"value\":true' and '*We do not provide in house catering services'; Tagvenue: 'kitchenettes on several levels to support catering'. Outside catering is explicitly allowed; no in-house catering is provided.",
+      "captures": ["captures/discovery/impact-house-eventective.html", "captures/discovery/impact-house-tagvenue.html"]
+    }
+  },
+  "estimated_cost_usd": 380,
+  "cost_basis": "Eventective published price range (captures/discovery/impact-house-eventective.html, accessed 2026-12-06): 'Parties from $380 to $6,000 / Event'. The $380 floor is the published starting price per event; Tagvenue adds 'from $350 minimum spend'. Which room/configuration the floor price covers is not stated — the all-in cost for a 09:00-17:00 day with 50 attendees is unconfirmed and a quote is required. Both figures are far inside the USD 5,000 soft budget at the low end; no date recommended.",
+  "cost_local_amount": 380,
+  "cost_local_currency": "USD",
+  "hourly_rate_usd": null,
+  "estimated_hours": null,
+  "rate_estimate_note": "Published ranges: '$380 to $6,000 / Event' (Eventective meta description); 'from $350 minimum spend' (Tagvenue). No hourly rate table published.",
+  "hourly_rate_local": null,
+  "rate_currency": "USD",
+  "cost_rate_unit": "event_from",
+  "cost_evidence": {
+    "value": "Eventective meta description: 'Host your event at Impact House in Chicago, Illinois with Parties from $380 to $6,000 / Event.' Tagvenue: 'from $350 minimum spend'. Reservation note: 'Reservation includes: 1 hour for set up and 30 minutes for tear down Event Planning Guidance Audiovisual Equipment Lounge Furniture Music Bre[ak]...' (truncated in capture).",
+    "capture": "captures/discovery/impact-house-eventective.html",
+    "quotes": ["from $380 to $6,000 / Event", "Reservation includes: 1 hour for set up and 30 minutes for tear down"]
+  },
+  "booking_url": "https://www.tagvenue.com/us/venues/chicago/29013/impact-house",
+  "booking_path": {
+    "official": {
+      "route": "Tagvenue and Eventective enquiry routes (both captured). The venue's own events page (myimpacthouse.com/events) is a JavaScript shell — captured as-is with minimal content; no direct email/phone appears in the captures.",
+      "capture": "captures/discovery/impact-house-tagvenue.html",
+      "quotes": [],
+      "own_site_capture": "captures/discovery/impact-house-events.html (JS shell — title 'Events - Impact House')"
+    },
+    "agency": {"route": "Tagvenue and Eventective are listing/marketplace enquiry routes; the venue rents via its own channels (own-site events page is a JS shell — gap recorded).", "captures": ["captures/discovery/impact-house-tagvenue.html", "captures/discovery/impact-house-eventective.html"]}
+  },
+  "opening_hours": "Room availability windows (Eventective JSON-LD): 'The Level 4 Boardroom is rentable Monday - Friday from 8:00am to 5:00pm'; 'The Level 4 Town Hall (A\\u002BB) ... is rentable Monday - Friday from 8:00am to 5:00pm' (raw JSON-LD encodes '+' as \\u002B). Whole-venue hours not published.",
+  "closing_time": null,
+  "max_booking_hours": null,
+  "event_window_status": "partial",
+  "event_window_evidence": "Eventective room availability: 'rentable Monday - Friday from 8:00am to 5:00pm' (Level 4 Boardroom and Level 4 Town Hall A+B)",
+  "event_window": {
+    "supports_09_17_day": "yes for the published rooms on weekdays — 'rentable Monday - Friday from 8:00am to 5:00pm' fully contains the acceptable 09:00-17:00 window.",
+    "supports_preferred_09_21": "no evidence — the published windows end at 5:00pm; the acceptable window (09:00-17:00) is supported per the captures.",
+    "note": "Question for the venue: are evening extensions (to 21:00) possible, and are weekend bookings available? (Preferred window 09:00-21:00 is not evidenced by the captured availability windows.)",
+    "capture": "captures/discovery/impact-house-eventective.html"
+  },
+  "latitude": 41.8822634,
+  "longitude": -87.6344471,
+  "geo": {
+    "method": "Source-provided pin preferred (one of 4 discovery pages carrying a pin): the Tagvenue JSON-LD carries geo latitude '41.8822634', longitude '-87.6344471'; Eventective carries 41.882263, -87.634445 — the two source pins agree to ~10 m. Address independently verified from both listings BEFORE using the pin. Nominatim cross-check of the verified address returned 'Madison Plaza, 200, West Madison Street, Financial District, Loop' at 41.8822821, -87.6343590 — ~60 m from the source pin.",
+    "address_verified_from": "captures/discovery/impact-house-tagvenue.html ('streetAddress\":\"200 West Madison Street', FAQ 'Impact House is located at 200 West Madison Street, in Theatre District, Chicago, IL.')",
+    "nominatim_result": "Successful address query: commercial node 'Madison Plaza, 200, West Madison Street, Financial District, Loop, Chicago' at 41.8822821, -87.6343590 (cross-check).",
+    "capture": "captures/discovery/impact-house-tagvenue.html (GeoCoordinates pin); captures/geo/impact-house-nominatim.json (cross-check)",
+    "source_capture": "captures/discovery/impact-house-tagvenue.html",
+    "failed_lookups": []
+  },
+  "photos": {
+    "operator_gallery": {
+      "source": "Tagvenue listing photos (12 candidates). Filenames carry generic room-type tokens (event-hall, event-space, main-hall, south-ballroom, recording-studio, gallery ×2, nych-art-gallery, entire-venue ×2 resize variants); one file (default_space.jpg) carries alt 'Boardroom 3A' matching a real room name from the Eventective JSON-LD.",
+      "count": 11,
+      "files": [
+      {
+            "file": "fit-900-600;85977-the-event-hall-room.jpg",
+            "url": "https://www.tagvenue.com/resize/20/d9/fit-900-600;85977-the-event-hall-room.jpg",
+            "http_status": 200,
+            "verified_on": "2026-12-06",
+            "capture": "captures/discovery/impact-house-tagvenue.html",
+            "view_kind": "hall (filename/alt-derived; not visually verified)",
+            "alt": ""
+      },
+      {
+            "file": "fit-900-600;61620-event-space-room.jpg",
+            "url": "https://www.tagvenue.com/resize/c4/7c/fit-900-600;61620-event-space-room.jpg",
+            "http_status": 200,
+            "verified_on": "2026-12-06",
+            "capture": "captures/discovery/impact-house-tagvenue.html",
+            "view_kind": "room (filename/alt-derived; not visually verified)",
+            "alt": ""
+      },
+      {
+            "file": "fit-900-600;89859-main-hall-room.jpg",
+            "url": "https://www.tagvenue.com/resize/7d/03/fit-900-600;89859-main-hall-room.jpg",
+            "http_status": 200,
+            "verified_on": "2026-12-06",
+            "capture": "captures/discovery/impact-house-tagvenue.html",
+            "view_kind": "hall (filename/alt-derived; not visually verified)",
+            "alt": ""
+      },
+      {
+            "file": "fit-900-600;65780-south-ballroom-room.jpg",
+            "url": "https://www.tagvenue.com/resize/98/3b/fit-900-600;65780-south-ballroom-room.jpg",
+            "http_status": 200,
+            "verified_on": "2026-12-06",
+            "capture": "captures/discovery/impact-house-tagvenue.html",
+            "view_kind": "room (filename/alt-derived; not visually verified)",
+            "alt": ""
+      },
+      {
+            "file": "fit-900-600;81544-recording-studio-room.jpg",
+            "url": "https://www.tagvenue.com/resize/5c/03/fit-900-600;81544-recording-studio-room.jpg",
+            "http_status": 200,
+            "verified_on": "2026-12-06",
+            "capture": "captures/discovery/impact-house-tagvenue.html",
+            "view_kind": "room (filename/alt-derived; not visually verified)",
+            "alt": ""
+      },
+      {
+            "file": "fit-900-600;71600-gallery-room.jpg",
+            "url": "https://www.tagvenue.com/resize/f0/98/fit-900-600;71600-gallery-room.jpg",
+            "http_status": 200,
+            "verified_on": "2026-12-06",
+            "capture": "captures/discovery/impact-house-tagvenue.html",
+            "view_kind": "room (filename/alt-derived; not visually verified)",
+            "alt": ""
+      },
+      {
+            "file": "fit-900-600;95079-gallery-room.jpg",
+            "url": "https://www.tagvenue.com/resize/202505/3a/20/fit-900-600;95079-gallery-room.jpg",
+            "http_status": 200,
+            "verified_on": "2026-12-06",
+            "capture": "captures/discovery/impact-house-tagvenue.html",
+            "view_kind": "room (filename/alt-derived; not visually verified)",
+            "alt": ""
+      },
+      {
+            "file": "fit-900-600;86364-nych-art-gallery-room.jpeg",
+            "url": "https://www.tagvenue.com/resize/98/f7/fit-900-600;86364-nych-art-gallery-room.jpeg",
+            "http_status": 200,
+            "verified_on": "2026-12-06",
+            "capture": "captures/discovery/impact-house-tagvenue.html",
+            "view_kind": "room (filename/alt-derived; not visually verified)",
+            "alt": ""
+      },
+      {
+            "file": "default_space.jpg",
+            "url": "https://media.eventective.com/default_space.jpg",
+            "http_status": 200,
+            "verified_on": "2026-12-06",
+            "capture": "captures/discovery/impact-house-eventective.html",
+            "view_kind": "room (filename/alt-derived; not visually verified)",
+            "alt": "Boardroom 3A"
+      },
+      {
+            "file": "widen-1680-noupsize;59080-entire-venue-room.jpg",
+            "url": "https://www.tagvenue.com/resize/bb/9d/widen-1680-noupsize;59080-entire-venue-room.jpg",
+            "http_status": 200,
+            "verified_on": "2026-12-06",
+            "capture": "captures/discovery/impact-house-tagvenue.html",
+            "view_kind": "room (filename/alt-derived; not visually verified)",
+            "alt": ""
+      },
+      {
+            "file": "fit-900-600;59080-entire-venue-room.jpg",
+            "url": "https://www.tagvenue.com/resize/bb/9d/fit-900-600;59080-entire-venue-room.jpg",
+            "http_status": 200,
+            "verified_on": "2026-12-06",
+            "capture": "captures/discovery/impact-house-tagvenue.html",
+            "view_kind": "room (filename/alt-derived; not visually verified)",
+            "alt": ""
+      }
+],
+      "rights": "Tagvenue listing photos (third-party marketplace); no image-licence statement recorded — research reference only.",
+      "captures": ["captures/discovery/impact-house-tagvenue.html"],
+      "note": "All candidates returned HTTP 200 on HEAD check (photos-checked/all.tsv, 2026-12-06). Because most filenames are generic room-type tokens (and one, 'nych-art-gallery', looks like marketplace stock from another city), these may not depict Impact House's actual rooms — treated as unverified candidates; image content not visually verified (no vision tooling in this lane). Allowlist decisions belong to T09 (#217) — candidates recorded only."
+    },
+    "wikimedia": "Not used — listing photos recorded as candidates; Wikimedia only where it depicts the room (none selected).",
+    "withheld": []
+  },
+  "food_drink_checks": {
+    "venue_catering": {
+      "status": "outside_catering_allowed_no_in_house",
+      "detail": "Eventective JSON-LD: '\"name\":\"Outside Catering Allowed\",\"value\":true' and '*We do not provide in house catering services'; Tagvenue: 'kitchenettes on several levels to support catering'. Outside catering explicitly allowed; no in-house catering.",
+      "capture": "captures/discovery/impact-house-eventective.html",
+      "quotes": ["Outside Catering Allowed", "*We do not provide in house catering services"]
+    },
+    "delivery_allowed": {
+      "status": "likely_allowed_not_stated",
+      "detail": "'Outside Catering Allowed' implies external caterers may operate in the space; delivery logistics (dock, timing, load-in) are not published.",
+      "question": "Are catering deliveries allowed, and what are the load-in arrangements?",
+      "captures": []
+    },
+    "alcohol_allowed": {
+      "status": "unknown_event_licence_question",
+      "detail": "Room equipment lists state 'Food is allowed' (several rooms) but no captured page states whether ALCOHOL may be served. Alcohol is an event-licence question — never assumed yes; 'Food is allowed' is not fused into an alcohol answer. Route: Tagvenue/Eventective enquiry or the venue's own site (JS shell).",
+      "capture": "captures/discovery/impact-house-eventective.html",
+      "quotes": ["Food is allowed"],
+      "question": "May alcohol be served at a privately-organised community event (which drinks, who may serve, what licence applies)?"
+    }
+  },
+  "transit": {
+    "status": "unknown",
+    "detail": "No CTA/Metra station or walking time is published on any captured page. The address is 200 West Madison Street, Chicago, IL 60606 ('Theatre District' per the Tagvenue FAQ; Nominatim: Financial District, Loop).",
+    "question": "Which CTA station(s) serve 200 West Madison Street, and what are the walking times from each?",
+    "captures": []
+  },
+  "source_url": "https://www.tagvenue.com/us/venues/chicago/29013/impact-house",
+  "source_title": "Impact House Venue Rental in Chicago, IL | Reviews, Photos & Prices",
+  "source_title_note": "Recorded from the live capture (2026-12-06); the raw HTML encodes '&' as '&amp;'. Eventective's title is 'Impact House - Chicago, IL - Party Venue'; the venue's own events page title is 'Events - Impact House'.",
+  "accessed_on": "2026-12-06",
+  "candidate_source": {
+    "name": "Impact House",
+    "source_url": "https://www.tagvenue.com/us/venues/chicago/29013/impact-house",
+    "additional_sources": ["https://www.eventective.com/chicago-il/impact-house-755623.html", "https://www.myimpacthouse.com/events"],
+    "accessed_on": "2026-12-06",
+    "capture": "captures/discovery/impact-house-tagvenue.html",
+    "capacity_public": "Venue capacity 175 (Tagvenue JSON-LD); Eventective rooms include '40 people classroom style, with a max capacity of 60' and further rooms at 16/22/24/160 (JSON-LD); events '$380 to $6,000 / Event'",
+    "fit_reason": "'Work club that combines coworking and adaptable event spaces for mission-driven organizations' — a philanthropy hub where 'private hires get access to multiple floors of adaptable rooms, open lounges and meeting suites that can be rearranged for talks, receptions or workshops' (Tagvenue listing). The venue's own events page (myimpacthouse.com/events) is a JS shell — captured as-is, minimal content."
+  },
+  "sources": [
+    {"url": "https://www.tagvenue.com/us/venues/chicago/29013/impact-house", "title": "Impact House Venue Rental in Chicago, IL | Reviews, Photos & Prices", "http_code": 200, "accessed_on": "2026-12-06", "capture": "captures/discovery/impact-house-tagvenue.html", "role": "candidate source (discovery capture): venue description ('work club that combines coworking and adaptable event spaces for mission-driven organizations'), venue highlights ('Private hires get access to multiple floors of adaptable rooms, open lounges and meeting suites that can be rearranged for talks, receptions or workshops'), 'dedicated content room for filming or podcasting, kitchenettes on several levels to support catering, and on-site staff to manage event logistics', maximumAttendeeCapacity 175, GeoCoordinates pin, 'from $350 minimum spend', FAQ address ('Theatre District, Chicago, IL'), 12 photo rows"},
+    {"url": "https://www.eventective.com/chicago-il/impact-house-755623.html", "title": "Impact House - Chicago, IL - Party Venue", "http_code": 200, "accessed_on": "2026-12-06", "capture": "captures/discovery/impact-house-eventective.html", "role": "additional source: room-level JSON-LD (Level 4 Boardroom seats 22/max 64 with '98\\u201D video monitor', Level 4 Town Hall A+B 84 classroom/max 152 with '2-drop-down wall screens and 2-projectors', Training Room 40 classroom/max 60 with '3-drop-down wall screens and 3-projectors', Boardroom 3A up to 14, Conference rooms 3E/3F up to 8/6, smaller rooms 16/24/8/8), 'Outside Catering Allowed' true, '*We do not provide in house catering services', 'Food is allowed', availability 'rentable Monday - Friday from 8:00am to 5:00pm', 'Parties from $380 to $6,000 / Event', 'Reservation includes: 1 hour for set up and 30 minutes for tear down'"},
+    {"url": "https://www.myimpacthouse.com/events", "title": "Events - Impact House", "http_code": 200, "accessed_on": "2026-12-06", "capture": "captures/discovery/impact-house-events.html", "role": "venue's own events page — JavaScript shell, minimal content (gap recorded)"},
+    {"url": "https://nominatim.openstreetmap.org/search?format=jsonv2&limit=3&addressdetails=1&q=200+W+Madison+St%2C+Chicago%2C+IL+60606", "title": "Nominatim geocode response (JSON)", "http_code": 200, "accessed_on": "2026-12-06", "capture": "captures/geo/impact-house-nominatim.json", "role": "coordinate cross-check: commercial node at the verified address (41.8822821, -87.6343590)"}
+  ],
+  "needs_human_verify": true,
+  "verification_questions": [
+    "Cost: '$380 to $6,000 / Event' is a range, not a room quote — request a written quote for the Level 4 Town Hall (A+B) (84 classroom / 152 max) or Training Room (40 classroom / 60 max) for a 09:00-17:00 day — confirm against the USD 5,000 soft budget and the 'from $350 minimum spend'.",
+    "Alcohol: rooms state 'Food is allowed' — is ALCOHOL allowed at a privately-organised community event (event-licence question — never assumed)?",
+    "Wi-Fi: no Wi-Fi statement in the captures — is event Wi-Fi available? (Split from the screen question per ruling #200; screen/AV is confirmed from the room equipment lists.)",
+    "Recording: a 'dedicated content room for filming or podcasting' exists — is self-run recording/streaming at events permitted?",
+    "Access/availability: published windows are 'Monday - Friday from 8:00am to 5:00pm' for the Level 4 rooms — are evening extensions (to 21:00) or weekend bookings possible (preferred window 09:00-21:00)?",
+    "Booking route: myimpacthouse.com/events is a JS shell — confirm the direct booking channel (no email/phone appears in the captures).",
+    "Transit: which CTA station(s) serve 200 West Madison Street?"
+  ],
+  "verification_question_kinds": ["cost", "alcohol_licence", "wifi", "recording", "availability", "access_route", "location"],
+  "access_issues": [
+    "myimpacthouse.com/events (the venue's own events page) is a JavaScript shell — captured as-is with minimal content; room data rests on the Tagvenue and Eventective listings.",
+    "Most Tagvenue photo filenames are generic room-type tokens (and one looks like out-of-city marketplace stock) — recorded as unverified candidates."
+  ],
+  "notes": [
+    "Raw Eventective JSON-LD encodes '+' as '\\u002B' and the inch mark as '\\u201D' (e.g. 'Level 4 Town Hall (A\\u002BB)', '98\\u201D video monitor') — quotes preserve the raw forms.",
+    "'Food is allowed' (room equipment lists) is recorded under catering/food checks only — NOT fused into an alcohol answer (alcohol is a separate event-licence question).",
+    "GeoCoordinates: the source-provided Tagvenue pin (41.8822634, -87.6344471) is used as the primary pin per the 'source pin preferred' rule; the Eventective pin (41.882263, -87.634445) agrees to ~10 m; the Nominatim cross-check is ~60 m away.",
+    "Quotes are recorded as exact substrings of the cited captures.",
+    "No git commands run; memory_bank.md untouched (manager-owned); no cards created; other cities' trees untouched."
+  ]
+}

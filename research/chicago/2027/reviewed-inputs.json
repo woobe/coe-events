@@ -1,0 +1,324 @@
+{
+  "schema_version": "city-reviewed-inputs/1",
+  "city_slug": "chicago-il-us",
+  "event_context": {
+    "attendance": 50,
+    "duration_hours": 8,
+    "preferred_duration_hours": 12,
+    "soft_budget_usd": 5000.0,
+    "start_local": "09:00"
+  },
+  "local_requirements": {
+    "venue_event": {
+      "claim_id": "cl-chicago-venue-event-dcase-special-event-permit",
+      "type": "venue_event",
+      "check_status": "checked",
+      "checked_on": "2026-12-07",
+      "verified_at": "2026-12-07",
+      "language": "en-US",
+      "needs_human_verify": true,
+      "value": {
+        "observed_rule": "City of Chicago special-event rules turn on the event's components. The DCASE Special Events Permit Application page prints 'ALL Outdoor events held in the City of Chicago must complete a DCASE Special Event Permit Application if ANY of the following apply' — closing City streets (street closures are not allowed for private events); selling/serving food on a public/private property (open to the public); selling/serving alcohol; selling merchandise; tents larger than 20 ft x 20 ft (400 sq ft); stages taller than 2 ft; and, for bar crawls, expecting to exceed 500 participants or including 5+ stops (or 3+ stops on the same street block). The same page lists what does NOT need a DCASE Special Event Permit: an 'Outdoor Wedding/Reception', an 'Outdoor Private Event (Invitation Only Event) - (not open to the public)', block parties (contact the alderman), and parades/processions and rallies/marches (contact CDOT). The DCASE FAQ adds that 'Events taking place on park property (most green space and lakefront trail) require a permit from the Chicago Park District.' and that a Police Commander Review Letter 'is required before a Special Event Permit can be issued' (issued through the DCASE/City review process, not by contacting districts directly). Application window and fees (as printed): applications 'may be submitted up to 180 days prior to the event and must be submitted at least 21 days prior to the start of the event'; the DCASE processing fee runs $100 (completed 180-60 days prior) to $2,000 (completed 28-21 days prior), and 'Applications will not be accepted if completed less than 21 days before the event'. Temporary structures: the DCASE application page quotes Chicago Building Code 14A-4-405.6 — where a temporary structure requires both a building permit and an Outdoor Special Event Permit under Municipal Code Section 10-8-335, the building official must deny the building permit unless a substantially complete building permit application is received 'at least 14 calendar days before the start of the event'; the DOB Permit Prep Guide: Events prints: 'For temporary structures exceeding 400 square feet, the permit application must identify a general contractor licensed with the City of Chicago responsible for the erection and removal of the structure.' County scope: within Chicago's corporate limits the city rules above govern; 235 ILCS 5/4-2 (captured under the alcohol claim) confines the county liquor commissioner's authority to 'that area in any county which lies outside the corporate limits of the cities', so Cook County rules are not the applicable layer for a city venue.",
+        "state": "open_question",
+        "unknown": "No venue or event has been selected. Whether a specific 2027 event needs a DCASE Special Event Permit depends on facts not yet fixed: indoor vs outdoor; open to the public vs invitation-only private; street closures; food/alcohol/merchandise sales or service; tent and stage sizes; park-property use. The venue's own permit, insurance, fire/EMS and accessibility conditions are venue-contract questions the captured sources do not answer; the DCASE application page links 'Outdoor Event EMS Requirements' and 'Fire Prevention and Safety Regulations for Vendors', whose contents were not captured. The 2025 Special Events Resource Guide PDF could not be captured (declared_gaps: resource_guide_not_captured).",
+        "scope_note": "The quoted rules are City of Chicago (DCASE) rules for outdoor special events and events on public, private-open-to-public or park property; they do not state that an indoor event at a private venue requires a DCASE permit, and no venue-specific permit is asserted. Fees, windows and the fee schedule are as printed on 2026-12-07 (the DCASE fee schedule is printed as effective September 29, 2025) and can change; 2027 values must be re-checked before any application. No date is recommended."
+      },
+      "source_title": "City of Chicago :: Special Events Permit Application (DCASE)",
+      "source_url": "https://chicago.gov/city/en/depts/dca/supp_info/neighborhood_festivals.html",
+      "source_locator": "'Online Special Events Permit Application' section, bold lead-in above the trigger list — anchor: 'ALL Outdoor events held in the City of Chicago must complete a DCASE Special Event Permit Application if ANY of the following apply'. Official City of Chicago (DCASE) page. Fetched live 2026-12-07 by card t_4eb33539 (capture research/chicago/2027/captures/local_requirements/dca-special-event-permit-application.html, sha256 1b0122f7514acff13a4e011a6ffffe039c89fad106495040b9d1f5b43c25ad82; HTTP 200, direct curl).",
+      "quote": "ALL Outdoor events held in the City of Chicago must complete a DCASE Special Event Permit Application if ANY of the following apply",
+      "supplementary_source_title": "City of Chicago :: Special Event Frequently Asked Questions (DCASE)",
+      "supplementary_source_url": "https://chicago.gov/city/en/depts/dca/supp_info/special_event_faqs.html",
+      "supplementary_source_locator": "'When do I need a Park District Permit?' answer — anchor: 'Events taking place on park property (most green space and lakefront trail) require a permit from the Chicago Park District'. (The tag-stripped capture text prints 'Chicago Park District .' with a space before the period; the quote is the sentence as printed on the page.) Official City of Chicago (DCASE) page. Fetched live 2026-12-07 by card t_4eb33539 (capture research/chicago/2027/captures/local_requirements/dca-special-event-faqs.html, sha256 5bd96615e4210301cc477d29fe07949a7105a1684eb1b71d61f88ecba5aa8258; HTTP 200, direct curl).",
+      "supplementary_quote": "Events taking place on park property (most green space and lakefront trail) require a permit from the Chicago Park District.",
+      "supplementary2_source_title": "City of Chicago :: Special Events Permit Application (DCASE) — permit exemptions",
+      "supplementary2_source_url": "https://chicago.gov/city/en/depts/dca/supp_info/neighborhood_festivals.html",
+      "supplementary2_source_locator": "Exemption list under the asterisked lead-in '*You do NOT need a DCASE Special Event Permit for the following' — anchor: 'Outdoor Private Event (Invitation Only Event) - (not open to the public)'. Same capture as the primary source (research/chicago/2027/captures/local_requirements/dca-special-event-permit-application.html, sha256 1b0122f7514acff13a4e011a6ffffe039c89fad106495040b9d1f5b43c25ad82; HTTP 200, direct curl).",
+      "supplementary2_quote": "Outdoor Private Event (Invitation Only Event) - (not open to the public)",
+      "verification_questions": [
+        "Is the event indoor or outdoor, and is it open to the public or invitation-only private? The DCASE trigger list and the private-event exemption turn on these facts.",
+        "Will the event close streets, sell or serve food/alcohol/merchandise, or use tents over 400 sq ft or stages over 2 ft? Will any part be on Chicago Park District property?",
+        "What permits, insurance, fire/EMS review and accessibility conditions does the selected venue impose for a hired event?"
+      ]
+    },
+    "food": {
+      "claim_id": "cl-chicago-food-city-license-retail-food-establishment",
+      "type": "food",
+      "check_status": "checked",
+      "checked_on": "2026-12-07",
+      "verified_at": "2026-12-07",
+      "language": "en-US",
+      "needs_human_verify": true,
+      "value": {
+        "observed_rule": "Food service in Chicago is licensed by the City of Chicago. The BACP Food Licenses page prints 'A City of Chicago license is required any time food is prepared, served, stored, sold or distributed', and 'A Retail Food Establishment license is required any time food is prepared, served, stored, sold, or distributed from a building or other fixed establishment such as a restaurant, café, nightclub, grocery store, food markets, bakeries, or concession stand'; it also prints a Pop-Up Food license 'required for the short-term, temporary operation of a food business at a location for 90 days or less'. The city's food-inspection licensing page (published by the Chicago Department of Public Health) prints 'No person shall engage in the business of a food establishment without first obtaining a food establishment license', requires that 'All food establishments must have a person certified in Food Service Sanitation by the City of Chicago' on duty when potentially hazardous food is prepared or served, and directs food-licence questions to the Chicago Department of Revenue and the Chicago Department of Public Health. Off-site catering: the BACP liquor-licensing page prints that 'A Caterer’s License allows catering companies or restaurants located within the city limits to cater food and alcoholic beverages off site and within the City of Chicago' and that holders 'are required to have a valid City of Chicago Retail Food Establishment License as well'; caterers located outside the city need a Caterer’s Registration (fee $6,600 per the same page, which references Municipal Code section 04-60-081). Event food service: the DCASE FAQ prints 'Food: Special Event Food License Fee - $75', and the DCASE application page lists Single Event Food License, 180 Day Special Event Food Booth License and Special Event Food Sampling applications to BACP. State layer: the Illinois Department of Public Health page prints that 'Retail food establishments in Illinois, including restaurants, bakeries, grocery stores, and food trucks, are regulated by local health departments serving the jurisdiction where the establishment is located' and that 'Temporary food establishments and events have separate requirements'; Illinois has adopted the 2022 FDA Food Code (same page).",
+        "competent_office": "City of Chicago: BACP issues the food-establishment licences; CDPH is the city's food-inspection authority (the city licensing requirements page is published by CDPH and directs food-licence questions to CDPH at (312) 746-8030). State of Illinois: IDPH sets the framework (Illinois Food Code, 2022 FDA Food Code) and refers operators to 'the local health department where you intend to operate', printing a directory of local health departments. The sources print office types and published contacts, not a per-address desk; the office for the selected venue's address must be confirmed with the venue or CDPH.",
+        "state": "open_question",
+        "unknown": "The caterer/operator is unknown. Whether the event sells, samples or only serves food, and whether it is open to the public, determines whether an event food licence or vendor licensing is triggered; the venue's own catering rules (outside caterers, deliveries, commissary/inspection lead times) are venue-contract questions the captured sources do not answer. The 2025 Special Events Resource Guide, which prints commissary/retail-food-establishment inspection lead times for event food vendors, could not be captured (declared_gaps: resource_guide_not_captured).",
+        "scope_note": "The quoted rules bind food businesses and operators (venues, caterers, vendors); they impose no catering duty on the event organiser itself and print no blanket event-catering permit. Rules are as printed on 2026-12-07 and can change; 2027 values must be re-checked. No date is recommended."
+      },
+      "source_title": "Food Licenses — City of Chicago (BACP)",
+      "source_url": "https://www.chicago.gov/city/en/sites/chicago-business-licensing/home/foodlicenses.html",
+      "source_locator": "Page lead under the 'Food Licenses' heading — anchor: 'A City of Chicago license is required any time food is prepared, served, stored, sold or distributed'. Official City of Chicago (BACP) page. Fetched live 2026-12-07 by card t_4eb33539 (capture research/chicago/2027/captures/local_requirements/bacp-food-licenses.html, sha256 0542ba5a5e757a51eb13de1386885def7fb98f9833a8a7d5b66d3b7bce482cfa; HTTP 200, direct curl).",
+      "quote": "A City of Chicago license is required any time food is prepared, served, stored, sold or distributed.",
+      "supplementary_source_title": "Health Inspection - Lic Requirements — City of Chicago (CDPH)",
+      "supplementary_source_url": "https://webapps1.chicago.gov/healthinspection/licrequirements",
+      "supplementary_source_locator": "'Licensing Requirements for Food Establishments' summary, sentence beginning 'No person shall engage in the business' — anchor: 'No person shall engage in the business of a food establishment without first obtaining a food establishment license'. Official City of Chicago page (page footer: Chicago Department of Public Health, 333 S State St Room 200). Fetched live 2026-12-07 by card t_4eb33539 (capture research/chicago/2027/captures/local_requirements/healthinspection-licrequirements.html, sha256 0a5194b7efbbf03d91d20e1ce09a939b3ea93b2eb55e4d06cdd0bbb56bb3ef45; HTTP 200, direct curl).",
+      "supplementary_quote": "No person shall engage in the business of a food establishment without first obtaining a food establishment license.",
+      "supplementary2_source_title": "Retail Food — Illinois Department of Public Health (IDPH)",
+      "supplementary2_source_url": "https://dph.illinois.gov/topics-services/food-safety/retail-food.html",
+      "supplementary2_source_locator": "'Retail Food' main section, paragraph beginning 'Retail food establishments in Illinois' — anchor: 'Retail food establishments in Illinois, including restaurants, bakeries, grocery stores, and food trucks, are regulated by local health departments serving the jurisdiction where the establishment is located'. Official State of Illinois (IDPH) page. Fetched live 2026-12-07 by card t_4eb33539 (capture research/chicago/2027/captures/local_requirements/idph-retail-food.html, sha256 8d77f21ec52492fbcdb28eefc5c65951b753600adcddf5b37503caf4f6ce0bdc; HTTP 200, direct curl).",
+      "supplementary2_quote": "Retail food establishments in Illinois, including restaurants, bakeries, grocery stores, and food trucks, are regulated by local health departments serving the jurisdiction where the establishment is located.",
+      "verification_questions": [
+        "Who is the food business operator for the event (venue kitchen/catering, external caterer), and does that operator hold the city licence or registration and a City-certified Food Service Sanitation person on duty for the event hours?",
+        "Does the event sell, sample or serve food, is it open to the public, and does the venue allow outside caterers or deliveries?"
+      ]
+    },
+    "alcohol": {
+      "claim_id": "cl-chicago-alcohol-licence-route-event",
+      "type": "alcohol",
+      "check_status": "checked",
+      "checked_on": "2026-12-07",
+      "verified_at": "2026-12-07",
+      "language": "en-US",
+      "needs_human_verify": true,
+      "value": {
+        "observed_rule": "Alcohol is an event-licence question with a City of Chicago layer and a State of Illinois layer; a hotel bar is never a yes. City retail route: the BACP liquor-licensing page prints 'You must have a City of Chicago Liquor License to sell liquor'; for on-premises consumption it prints that 'Restaurants, hotels, banquet halls, theaters and bowling alleys that would like to sell liquor are required to have a Consumption on Premises-Incidental Activity (COP) license' — a hotel or banquet-hall bar is therefore a licensed-premises question for that venue's own business, and whether such a licence extends to a hired room, the event's hours and the service style is venue-specific and unverified. The same page prints that 'The City of Chicago does not regulate the practice of BYOB. However, businesses that wish to engage in BYOB are responsible for ensuring that all laws and ordinances concerning the consumption of alcohol on their premises are followed' and that off-site catering of food and alcohol requires a city Caterer’s License (in-city caterers; must also hold a valid Retail Food Establishment License) or a Caterer’s Registration (outside caterers; $6,600 per the page). Event route (City of Chicago): the DCASE Special Event Permit trigger list includes 'Will serve Alcohol' (FAQ wording) / 'Will sell/serve alcohol' (application-page wording), and the DCASE FAQ prints event liquor fees — for-profit: 'State Liquor License Fee - $150 (1 day) OR $250 (2-15 days)' plus 'City Fee - $150 (if received 20 days before event)'; non-for-profit: 'State Liquor License Fee - $25' and 'City Fee N/A'. The DCASE application page names the three event liquor applications: 'Special Use City Liquor License Application For Profit', 'Application for State of Illinois Special Use Permit Liquor License' and \"State of Illinois Special Event Retailer's Liquor License Application Not-For-Profit\". State route (State of Illinois): ILCC form IL 567-0028 (1/2019) defines the Special Event Retailer's License (Not-for-Profit) as permitting purchase from an Illinois licensed distributor and retail sale 'only at the location and on the specific date(s) designated for the special event on the license', with a maximum duration of 15 days per theme per location; it prints that 'Local liquor licensing authority approval is required for this license' and that the applicant 'MUST submit proof of local authority approval for your event', generally 'a letter, a certificate, or a rubber stamp' from the local municipality (the form names 'the City of Chicago Liquor Commission' as an example stamp/seal authority); for-profit organisations without a current state liquor licence 'will be required to obtain a standard Retailer’s Liquor License for $750.00 that covers the date(s) of the special event'. The same form prints the private-party rule: 'PRIVATE PARTY is an event where attendance is by invitation only, the host controls access to the premises, and alcoholic beverages are provided to invited guests at no charge. A Special Event Liquor License is not required for a private party.' State framework: 235 ILCS 5/4-2 (captured) provides that the mayor of each city 'or his or her designee' 'shall be the local liquor control commissioner' charged with administration of the Act's provisions in the city's jurisdiction — the state statute behind the city's local licensing authority; the Illinois Liquor Control Commission issues the state forms and administers the state layer (form addresses: 50 W. Washington St., Suite 209, Chicago and 300 W. Jefferson St., Suite 300, Springfield).",
+        "licence_route": "State the route applicable to the address, never a desk assignment: (1) Alcohol sold at the venue's own licensed premises — City of Chicago Liquor License (BACP administers the application; the COP class covers hotels/banquet halls/theaters for on-premises sales), under the local liquor control commissioner's administration per 235 ILCS 5/4-2 (mayor or designee). (2) Temporary alcohol service for an event at the address — a two-jurisdiction event-licence question: City of Chicago (DCASE Special Event Permit trigger 'Will serve Alcohol'; the city event liquor applications named on the DCASE application page; DCASE fee schedule) AND State of Illinois (ILCC Special Event Retailer's Liquor License (NFP) / Special Use Permit, or a standard Retailer's Liquor License for for-profit events without a state licence; local liquor licensing authority approval required; dram-shop insurance and the 14-day application lead time per IL 567-0028). (3) Private invited guests with free alcohol — the ILCC form states a Special Event Liquor License is not required for a private party (invitation only, host controls access, no charge); whether a specific event qualifies is a confirmation question for the venue and the local liquor authority. A hotel bar is never a yes: the hotel's own COP licence covers its own licensed premises; event service is licensed per (2) or confirmed per (3), venue-specific and unverified here.",
+        "state": "open_question",
+        "unknown": "No venue or event selected. Whether alcohol will be sold, served free, or both; whether the event qualifies as a private party (invitation only, host-controlled access, no charge); whether the applicant is for-profit or not-for-profit; whether the venue's own licence covers the hired room, hours and service style; who holds each licence (venue, caterer, organiser); local-approval lead times and dram-shop insurance for the specific event — none of this is printed by the sources for a given address. The DCASE event-liquor application PDFs could not be captured (declared_gaps: dcase_event_liquor_pdfs_not_captured); the state-side route is evidenced by the captured ILCC form PDF and 235 ILCS 5/4-2.",
+        "scope_note": "The quoted rules are City of Chicago liquor-licence rules (BACP/DCASE) and State of Illinois rules (ILCC form IL 567-0028 (1/2019); 235 ILCS 5/4-2 of the Illinois Liquor Control Act). They state licensing requirements and routes; they do not assert that any venue, caterer or organiser is licensed, and they grant no approval of any event. Fees, forms and lead times are as printed on 2026-12-07 and change without notice; 2027 values must be re-checked. No date is recommended."
+      },
+      "source_title": "Liquor Licenses — City of Chicago (BACP)",
+      "source_url": "https://www.chicago.gov/city/en/sites/chicago-business-licensing/home/liquorlicenses.html",
+      "source_locator": "'License Overview' section, first sentence — anchor: 'You must have a City of Chicago Liquor License to sell liquor.' Official City of Chicago (BACP) page. Fetched live 2026-12-07 by card t_4eb33539 (capture research/chicago/2027/captures/local_requirements/bacp-liquor-licenses.html, sha256 c27f66960ac83949997c20e21110d4738c291533c3c2f4ec66e08b4cf27a9d6f; HTTP 200, direct curl).",
+      "quote": "You must have a City of Chicago Liquor License to sell liquor.",
+      "supplementary_source_title": "Application for State of Illinois Special Event Retailer's Liquor License (Not-For-Profit), form IL 567-0028 (1/2019) — Illinois Liquor Control Commission",
+      "supplementary_source_url": "https://ilcc.illinois.gov/content/dam/soi/en/web/ilcc/sitecollectiondocuments/special-event-retailer-liquor-license-nfp.pdf",
+      "supplementary_source_locator": "Page 1 of the form, private-party note under the fee block — anchor: 'PRIVATE PARTY is an event where attendance is by invitation only'. Official State of Illinois (Illinois Liquor Control Commission) application form. Fetched live 2026-12-07 by card t_4eb33539 (capture research/chicago/2027/captures/local_requirements/ilcc-special-event-retailer-nfp.pdf, sha256 458fd68e054ae7594b172dd4aa379bde89b384cb116a83dc915624519ef4820c; HTTP 200, direct curl).",
+      "supplementary_quote": "PRIVATE PARTY is an event where attendance is by invitation only, the host controls access to the premises, and alcoholic beverages are provided to invited guests at no charge. A Special Event Liquor License is not required for a private party.",
+      "supplementary2_source_title": "235 ILCS 5/4-2 — Illinois Compiled Statutes — Illinois General Assembly",
+      "supplementary2_source_url": "https://www.ilga.gov/legislation/ilcs/fulltext.asp?DocName=023500050K4-2",
+      "supplementary2_source_locator": "Sec. 4-2, first paragraph — anchor: 'The mayor or president of the board of trustees of each city, village or incorporated town or his or her designee'. Official Illinois General Assembly statute page; captured 2026-12-07 by card t_4eb33539 as a Wayback Machine snapshot (http://web.archive.org/web/20250508203509/https://www.ilga.gov/legislation/ilcs/fulltext.asp?DocName=023500050K4-2, snapshot 2025-05-08) because the ilga.gov hosts timed out at the connection level from this machine at fetch time (capture research/chicago/2027/captures/local_requirements/ilcs-235-5-4-2.html, sha256 81b02de20db5a35a705bbd97c3618b6d42bf6c6307a2b02cb3ccaf3fc41328d4; HTTP 200).",
+      "supplementary2_quote": "The mayor or president of the board of trustees of each city, village or incorporated town or his or her designee, and the president or chairman of the county board or his or her designee, shall be the local liquor control commissioner for their respective cities, villages, incorporated towns and counties, and shall be charged with the administration in their respective jurisdictions of the appropriate provisions of this Act",
+      "verification_questions": [
+        "Will alcohol be sold, served free, or both, and is attendance invitation-only with the host controlling access (the ILCC private-party rule)? Is the applicant for-profit or not-for-profit, and does any applicant already hold a state liquor licence?",
+        "Does the venue's own liquor licence (class, premises, hours) cover the hired room and the event's service arrangement, or are event licences needed on both the city DCASE route and the state ILCC route — and who applies for and holds them, with what lead times, dram-shop insurance and local-approval steps?"
+      ]
+    },
+    "accessibility": {
+      "claim_id": "cl-chicago-accessibility-public-accommodations",
+      "type": "accessibility",
+      "check_status": "checked",
+      "checked_on": "2026-12-07",
+      "verified_at": "2026-12-07",
+      "language": "en-US",
+      "needs_human_verify": true,
+      "value": {
+        "observed_rule": "Federal layer: 28 CFR Part 36 (eCFR, captured) § 36.201(a) prints 'No individual shall be discriminated against on the basis of disability in the full and equal enjoyment of the goods, services, facilities, privileges, advantages, or accommodations of any place of public accommodation by any private entity who owns, leases (or leases to), or operates a place of public accommodation'; § 36.104 defines 'Place of public accommodation' as 'a facility operated by a private entity whose operations affect commerce and fall within at least one of the following categories' (the ADA's twelve categories — lodging, restaurants, bars/taverns, theatres, sales establishments, etc.); § 36.201(b) makes both the landlord who owns the building and the tenant who operates the place 'public accommodations subject to the requirements of this part'. The ADA.gov 'Businesses That Are Open to the Public' page (U.S. Department of Justice, Civil Rights Division) lists covered businesses — 'Restaurants', 'Hotels/motels', 'Shops', 'Movie theaters', 'Private schools (including housing)', 'Doctors’ offices and private hospitals', 'Day care centers', 'Gyms' and organisations offering courses/examinations — and prints the general requirement that 'Businesses must provide people with disabilities an equal opportunity to access the goods or services that they offer', with specific requirements to communicate effectively, make reasonable modifications, allow service animals, follow design standards for new construction/alterations, meet ticket-sales requirements, and remove architectural barriers where readily achievable ('Readily achievable means easy to do without much difficulty or expense.'); the page notes Title III 'does not apply to' religious organizations and private clubs, and its footer states its guidance documents 'do not establish legally enforceable responsibilities beyond what is required by the terms of the applicable statutes, regulations, or binding judicial precedent'. State layer: 775 ILCS 5/5-102 (captured) makes it 'a civil rights violation for any person on the basis of unlawful discrimination to: (A) Enjoyment of Facilities, Goods, and Services. Deny or refuse to another the full and equal enjoyment of the facilities, goods, and services of any public place of accommodation;'. The Illinois Accessibility Code page (Capital Development Board) prints 'The Illinois Accessibility Code ensures Illinois citizens with disabilities are treated fairly and equally' under the Environmental Barriers Act, under which certain newly-constructed or renovated buildings must comply with accessibility standards (paraphrase of the page's sentence on those standards) — a construction/renovation layer, not an event-operation permit. City layer: the Mayor's Office for People with Disabilities Accessibility Compliance Unit 'Examines and permits plans for compliance with the accessibility provisions of the Chicago Building Code and Illinois Accessibility Code' and 'Provides technical assistance to individuals and businesses regarding federal state and local disability rights and accessibility requirements'; the Department of Buildings' 2019 CBC 14B-11 accessibility presentation prints that 'The New 2019 CBC 14B-11 originated from the IBC. It replaced the Old 2004 CBC 18-11, and became effective on Dec. 1, 2019', that 'Being in compliance with the new revised CBC 14B-11 is not safe harbor under ADA, Section 504 of the Rehab. Act of 1973, FHAA, or any State Accessibility laws, including the Environmental Barriers Act.', and that 'The City of Chicago is not responsible for enforcement of State or Federal Accessibility laws, except as specifically provided in CBC Chapter 14B-11.'",
+        "state": "open_question",
+        "unknown": "No venue has been selected or surveyed. Whether the selected venue falls within an ADA public-accommodation category, what accessibility features and services it currently provides (accessible entrance/route, seating, restrooms, auxiliary aids, service-animal policy), whether the event needs interpreters, captions or alternative-format materials, and whether event structures or venue alterations trigger CBC 14B-11 plan review with the MOPD Accessibility Compliance Unit — all unverified. The DCASE application page links an 'Accessibility at Outdoor Events' resource whose contents were not captured.",
+        "scope_note": "The quoted layers cover: ADA Title III (federal — privately operated public accommodations and commercial facilities, including the continuing barrier-removal obligation where readily achievable); the Illinois Human Rights Act public-accommodation provision (state civil-rights layer); and the Illinois Accessibility Code / Environmental Barriers Act plus Chicago Building Code 14B-11 (construction, renovation and permit layers). None of the quoted rules is an event-operation permit, and the City of Chicago states it does not enforce state or federal accessibility laws except as provided in CBC 14B-11. No venue-specific compliance is asserted. Rules are as published on the captured editions of 2026-12-07; the eCFR 'current' page and ADA.gov are rolling official editions, and the captured sha256 digests identify the exact text verified. No date is recommended."
+      },
+      "source_title": "28 CFR Part 36 — Nondiscrimination on the Basis of Disability by Public Accommodations and in Commercial Facilities (eCFR, current)",
+      "source_url": "https://www.ecfr.gov/current/title-28/chapter-I/part-36",
+      "source_locator": "Subpart B, § 36.201 General, paragraph (a) Prohibition of discrimination — anchor: 'No individual shall be discriminated against on the basis of disability in the full and equal enjoyment'. Official eCFR (U.S. Office of the Federal Register) text of 28 CFR Part 36, current edition. Fetched live 2026-12-07 by card t_4eb33539 (capture research/chicago/2027/captures/local_requirements/ecfr-28-cfr-36.html, sha256 870c369f25e3880bd340fd3a5f1787693d5239f2ceab9d27d5338f5860673887; HTTP 200, direct curl).",
+      "quote": "No individual shall be discriminated against on the basis of disability in the full and equal enjoyment of the goods, services, facilities, privileges, advantages, or accommodations of any place of public accommodation by any private entity who owns, leases (or leases to), or operates a place of public accommodation.",
+      "supplementary_source_title": "Businesses That Are Open to the Public — ADA.gov (U.S. Department of Justice, Civil Rights Division)",
+      "supplementary_source_url": "https://www.ada.gov/topics/title-iii/",
+      "supplementary_source_locator": "'General Requirement' section, single sentence — anchor: 'Businesses must provide people with disabilities an equal opportunity to access the goods or services that they offer'. Official U.S. Department of Justice ADA.gov page. Fetched live 2026-12-07 by card t_4eb33539 (capture research/chicago/2027/captures/local_requirements/ada-title-iii.html, sha256 e93bfbe516f2bc84763a6391d731d19bb1bf4409200a7bc929d13634abcaffb8; HTTP 200, direct curl).",
+      "supplementary_quote": "Businesses must provide people with disabilities an equal opportunity to access the goods or services that they offer.",
+      "supplementary2_source_title": "775 ILCS 5/5-102 — Illinois Compiled Statutes — Illinois General Assembly",
+      "supplementary2_source_url": "https://www.ilga.gov/documents/legislation/ilcs/documents/077500050K5-102.htm",
+      "supplementary2_source_locator": "Sec. 5-102 opening and subparagraph (A) — anchor: 'It is a civil rights violation for any person on the basis of unlawful discrimination to: (A) Enjoyment of Facilities, Goods, and Services.' Official Illinois General Assembly statute page; captured 2026-12-07 by card t_4eb33539 as a Wayback Machine snapshot (http://web.archive.org/web/20260515200754/https://www.ilga.gov/documents/legislation/ilcs/documents/077500050K5-102.htm, snapshot 2026-05-15) because the ilga.gov hosts timed out at the connection level from this machine at fetch time (capture research/chicago/2027/captures/local_requirements/ilcs-775-5-5-102.html, sha256 65d2cd28cfa8a816d792747196f00f9ab5f15b621351c3303cd2e8689a2c15ab; HTTP 200).",
+      "supplementary2_quote": "It is a civil rights violation for any person on the basis of unlawful discrimination to: (A) Enjoyment of Facilities, Goods, and Services. Deny or refuse to another the full and equal enjoyment of the facilities, goods, and services of any public place of accommodation;",
+      "verification_questions": [
+        "Does the selected venue fall within an ADA public-accommodation category, and what accessibility features and services does it provide (accessible route, seating, restrooms, auxiliary aids, service-animal policy)?",
+        "Will the event need interpreters, captions or alternative-format materials, and do event structures or venue alterations trigger CBC 14B-11 plan review with the MOPD Accessibility Compliance Unit?"
+      ]
+    }
+  },
+  "holiday_registry": {
+    "host_jurisdiction_id": "US-IL:cps"
+  },
+  "declared_gaps": [
+    {
+      "kind": "resource_guide_not_captured",
+      "text": "The 2025 Special Events Resource Guide PDF (https://www.chicago.gov/content/dam/city/depts/dca/permit_app/resourceguide2026.pdf) could not be captured: direct fetch returns HTTP 403 ('Access Denied', Akamai edge) and the Wayback Machine holds no snapshot (CDX query 2026-12-07 returned []). No claim in this record depends on it; the captured DCASE pages carry the permit triggers, fee schedule and liquor-application names. Its content (e.g. commissary inspection lead times for event food vendors, the Local Liquor Control Commissioner's special-event liquor determinations) is therefore not cited and remains unverified — not proof that it adds nothing.",
+      "verified_at": "2026-12-07"
+    },
+    {
+      "kind": "dcase_event_liquor_pdfs_not_captured",
+      "text": "The DCASE event-liquor application PDFs (retailerliquor_nfp.pdf and liquor_app.pdf, linked from the captured DCASE landing pages) are likewise Akamai-protected (HTTP 403) with no Wayback snapshot (CDX queries 2026-12-07 returned []). The state-side event-licence route is evidenced by the captured ILCC form IL 567-0028 and 235 ILCS 5/4-2; the city-side application contents remain uncaptured.",
+      "verified_at": "2026-12-07"
+    },
+    {
+      "kind": "venue_not_selected",
+      "text": "No venue or event has been selected. Venue-specific permit, licence, catering, insurance and accessibility coverage is unverified for any candidate address; every claim above is a rule/route statement, not a venue determination.",
+      "verified_at": "2026-12-07"
+    },
+    {
+      "kind": "food_operator_unknown",
+      "text": "The caterer/operator is unknown. Whether this one-off event activity requires a city food licence or registration, and whether any operator is licensed, remain operator/CDPH/venue checks; no event-specific catering permit is asserted.",
+      "verified_at": "2026-12-07"
+    },
+    {
+      "kind": "alcohol_event_specifics_unknown",
+      "text": "Whether alcohol is sold, served free, or both; whether the event qualifies as a private party under the ILCC rule; applicant type (for-profit vs not-for-profit); existing state licences; who holds each licence; local-approval lead times and dram-shop insurance for the specific event — all unverified for a given address.",
+      "verified_at": "2026-12-07"
+    },
+    {
+      "kind": "accessibility_venue_unsurveyed",
+      "text": "No venue accessibility survey exists. ADA Title III applicability to the selected venue, its current features/services, event communication needs, and CBC 14B-11 plan-review triggers are unverified.",
+      "verified_at": "2026-12-07"
+    },
+    {
+      "kind": "county_scope",
+      "text": "No Cook County gathering/event rules were captured. Within Chicago's corporate limits the city rules quoted govern; 235 ILCS 5/4-2 confines the county liquor commissioner's authority to territory outside corporate limits. County-level rules for unincorporated Cook County are out of scope for a Chicago venue and remain unverified if a county address is ever considered.",
+      "verified_at": "2026-12-07"
+    },
+    {
+      "kind": "language_not_researched_in_T07",
+      "text": "T07's claim list is venue/event, food/alcohol and accessibility; no event-language rule was researched (the Munich record's language claim is deliberately not replicated). If a downstream card needs a language/interpretation claim for Chicago, it must research it separately.",
+      "verified_at": "2026-12-07"
+    },
+    {
+      "kind": "photos",
+      "text": "Zero photo records in this package: the photo lane is a separate research card (T09) and has not run. The store carries an empty photos dict; the page stage must not expect gallery tiles.",
+      "verified_at": "2026-12-07"
+    },
+    {
+      "kind": "venue_status",
+      "text": "3 venues are permanently closed (Congress Theater, Double Door, The Mid). They are retained as unranked closed-venue data points per the T08 card rule, with venue_status 'closed', capacity recorded as 0, and derived not-applicable screen/Wi-Fi/cost questions. They are never ranked or made selectable.",
+      "verified_at": "2026-12-07"
+    }
+  ],
+  "notes": [
+    "Research-only package for the 2027 Chicago venue decision. Bundle: venues.raw.json (26 bridged records, validate_schema venue PASS), venues.shortlist.json (score_venues.py: 0 eligible / 0 shortlist_ready / 26 lead), communities.raw.json (14, validate_schema local_community PASS), 0 calendar-conflict rows (T06 researched zero), and local requirements from T07 (4 claims). No photos (T09 not run).",
+    "BLOCKER — language claim: the city-store validator requires dated language, alcohol and food claims (LOCAL_REQUIREMENT_KEYS). T07 produced venue/event, food, alcohol and accessibility claims but explicitly did NOT research an event-language rule and declared the gap 'language_not_researched_in_T07' ('If a downstream card needs a language/interpretation claim for Chicago, it must research it separately'). This store card is scoped to reviewed research only, so it cannot research or invent a language claim. The merge and city_store --check therefore refuse until a manager ruling supplies the language claim (authorise a narrow official-source capture, extend T07, or rule the requirement waived). T07's 4 claims are carried here byte-identical; nothing is fabricated.",
+    "event_context carries the standing programme profile: attendance 50, duration_hours 8 (fallback window 09:00-17:00), preferred_duration_hours 12 (preferred window 09:00-21:00), start_local 09:00, soft_budget_usd 5000.0. No preferred-window exclusion applies.",
+    "holiday_registry.host_jurisdiction_id is US-IL:cps (Chicago Public Schools). The host lane keeps US (federal, already among the 32 comparison ids) plus US-IL plus US-IL:cps; US-IL and US-IL:cps are appended (the Paris/Milan append pattern). All host rows are verbatim edition-81fa6611 rows; no holiday research, no invented dates.",
+    "All 26 venues tier as 'lead' (0 shortlist_ready, 0 eligible). Flagged for the reviewer: every open venue carries a material verification question (the alcohol/recording questions map to other_material, a material kind) and the 3 closed venues have capacity 0 (< 40). This is the documented bridge-contract consequence plus the data, not a defect introduced here; a city-wide relabel would be a tiering decision for the reviewer.",
+    "The five mandatory calendar sources are not re-checked in this run; the converter records them honestly as not_checked with no date rather than an invented one."
+  ],
+  "sources": [
+    {
+      "url": "https://chicago.gov/city/en/depts/dca/supp_info/neighborhood_festivals.html",
+      "title": "City of Chicago :: Special Events Permit Application (DCASE)",
+      "checked_on": "2026-12-07",
+      "check_status": "checked",
+      "note": "Official City of Chicago (DCASE) page: permit trigger list, private-event exemptions, DOB 14A-4-405.6 / Section 10-8-335 interaction, fee schedule, Park District permit note, event food and liquor application names. Fetched via curl 2026-12-07 (HTTP 200); capture research/chicago/2027/captures/local_requirements/dca-special-event-permit-application.html, sha256 1b0122f7514acff13a4e011a6ffffe039c89fad106495040b9d1f5b43c25ad82."
+    },
+    {
+      "url": "https://chicago.gov/city/en/depts/dca/supp_info/special_event_faqs.html",
+      "title": "City of Chicago :: Special Event Frequently Asked Questions (DCASE)",
+      "checked_on": "2026-12-07",
+      "check_status": "checked",
+      "note": "Official City of Chicago (DCASE) page: permit components, Park District permit answer, Police Commander Review Letter, application window, food/liquor fee lines. Fetched via curl 2026-12-07 (HTTP 200); capture research/chicago/2027/captures/local_requirements/dca-special-event-faqs.html, sha256 5bd96615e4210301cc477d29fe07949a7105a1684eb1b71d61f88ecba5aa8258."
+    },
+    {
+      "url": "https://chicago.gov/city/en/depts/dca/supp_info/dob_permit.html",
+      "title": "City of Chicago :: Chicago Department of Buildings (DOB) Permit Prep Guide: Events",
+      "checked_on": "2026-12-07",
+      "check_status": "checked",
+      "note": "Official City of Chicago page: temporary-structure permit requirements (400 sq ft threshold, licensed general contractor). Fetched via curl 2026-12-07 (HTTP 200); capture research/chicago/2027/captures/local_requirements/dca-dob-permit-prep-events.html, sha256 76412b20a9194d52a49172b1620ff46777594ad167d120f88f24989d8f0036d1."
+    },
+    {
+      "url": "https://www.chicago.gov/city/en/sites/chicago-business-licensing/home/foodlicenses.html",
+      "title": "Food Licenses — City of Chicago (BACP)",
+      "checked_on": "2026-12-07",
+      "check_status": "checked",
+      "note": "Official City of Chicago (BACP) page: city food-licence requirement, Retail Food Establishment / Shared Kitchen / Mobile Food / Pop-Up Food / Wholesale licences. Fetched via curl 2026-12-07 (HTTP 200); capture research/chicago/2027/captures/local_requirements/bacp-food-licenses.html, sha256 0542ba5a5e757a51eb13de1386885def7fb98f9833a8a7d5b66d3b7bce482cfa."
+    },
+    {
+      "url": "https://webapps1.chicago.gov/healthinspection/licrequirements",
+      "title": "Health Inspection - Lic Requirements — City of Chicago (CDPH)",
+      "checked_on": "2026-12-07",
+      "check_status": "checked",
+      "note": "Official City of Chicago page (footer: Chicago Department of Public Health): food-establishment licensing summary, sanitation-certificate duty, municipal-code chapters 4-8, 7-38, 7-40, 7-42. Fetched via curl 2026-12-07 (HTTP 200); capture research/chicago/2027/captures/local_requirements/healthinspection-licrequirements.html, sha256 0a5194b7efbbf03d91d20e1ce09a939b3ea93b2eb55e4d06cdd0bbb56bb3ef45."
+    },
+    {
+      "url": "https://dph.illinois.gov/topics-services/food-safety/retail-food.html",
+      "title": "Retail Food — Illinois Department of Public Health (IDPH)",
+      "checked_on": "2026-12-07",
+      "check_status": "checked",
+      "note": "Official State of Illinois (IDPH) page: local-health-department regulation of retail food establishments, 2022 FDA Food Code adoption, temporary food establishments/events separate requirements, local-health-department directory. Fetched via curl 2026-12-07 (HTTP 200); capture research/chicago/2027/captures/local_requirements/idph-retail-food.html, sha256 8d77f21ec52492fbcdb28eefc5c65951b753600adcddf5b37503caf4f6ce0bdc."
+    },
+    {
+      "url": "https://www.chicago.gov/city/en/sites/chicago-business-licensing/home/liquorlicenses.html",
+      "title": "Liquor Licenses — City of Chicago (BACP)",
+      "checked_on": "2026-12-07",
+      "check_status": "checked",
+      "note": "Official City of Chicago (BACP) page: city liquor-licence requirement, licence classes (Tavern, Packaged Goods, COP, Caterer's License/Registration, Outdoor Patio, Late Hour), BYOB note, inspections, neighbourhood notification. Fetched via curl 2026-12-07 (HTTP 200); capture research/chicago/2027/captures/local_requirements/bacp-liquor-licenses.html, sha256 c27f66960ac83949997c20e21110d4738c291533c3c2f4ec66e08b4cf27a9d6f."
+    },
+    {
+      "url": "https://www.chicago.gov/city/en/depts/dca/supp_info/special_event10.html",
+      "title": "City of Chicago :: Special Event Retailer's Liquor License Not-For-Profit (DCASE)",
+      "checked_on": "2026-12-07",
+      "check_status": "checked",
+      "note": "Official City of Chicago (DCASE) landing page linking the Not-For-Profit special-event liquor application PDF (retailerliquor_nfp.pdf). The linked PDF is Akamai-protected (HTTP 403) with no Wayback snapshot; the state-side content is evidenced by the captured ILCC form. Fetched via curl 2026-12-07 (HTTP 200); capture research/chicago/2027/captures/local_requirements/dca-special-event-liquor-nfp.html, sha256 43d23e7f43876088cf596c1cc176bbad51057c2b5f9460087a35dc806cdbfa49."
+    },
+    {
+      "url": "https://www.chicago.gov/city/en/depts/dca/supp_info/special_event9.html",
+      "title": "City of Chicago :: Special Use City Liquor License Application For Profit (DCASE)",
+      "checked_on": "2026-12-07",
+      "check_status": "checked",
+      "note": "Official City of Chicago (DCASE) landing page linking the For-Profit special-use city liquor application PDF (liquor_app.pdf). The linked PDF is Akamai-protected (HTTP 403) with no Wayback snapshot. Fetched via curl 2026-12-07 (HTTP 200); capture research/chicago/2027/captures/local_requirements/dca-special-use-city-liquor-forprofit.html, sha256 51a5bab3bd7a9edb563e173ade1f54c0c756605d0123e491a6aad1d48f5d0edd."
+    },
+    {
+      "url": "https://ilcc.illinois.gov/content/dam/soi/en/web/ilcc/sitecollectiondocuments/special-event-retailer-liquor-license-nfp.pdf",
+      "title": "Application for State of Illinois Special Event Retailer's Liquor License (Not-For-Profit), form IL 567-0028 (1/2019) — Illinois Liquor Control Commission",
+      "checked_on": "2026-12-07",
+      "check_status": "checked",
+      "note": "Official State of Illinois (ILCC) application form: NFP special-event retailer's licence definition (location/date-specific, max 15 days per theme), eligibility, $25 fee and 14-day lead time, dram-shop insurance, local-authority-approval requirement (City of Chicago Liquor Commission named as example), for-profit $750 standard-licence note, private-party exemption. Fetched via curl 2026-12-07 (HTTP 200); capture research/chicago/2027/captures/local_requirements/ilcc-special-event-retailer-nfp.pdf, sha256 458fd68e054ae7594b172dd4aa379bde89b384cb116a83dc915624519ef4820c."
+    },
+    {
+      "url": "https://www.ilga.gov/legislation/ilcs/fulltext.asp?DocName=023500050K4-2",
+      "title": "235 ILCS 5/4-2 — Illinois Compiled Statutes — Illinois General Assembly",
+      "checked_on": "2026-12-07",
+      "check_status": "checked",
+      "note": "Official Illinois General Assembly statute page (local liquor control commissioner = mayor/designee; county authority limited to territory outside corporate limits). ilga.gov timed out at the connection level from this machine; captured 2026-12-07 as a Wayback Machine snapshot (2025-05-08): capture research/chicago/2027/captures/local_requirements/ilcs-235-5-4-2.html, sha256 81b02de20db5a35a705bbd97c3618b6d42bf6c6307a2b02cb3ccaf3fc41328d4 (HTTP 200)."
+    },
+    {
+      "url": "https://www.ilga.gov/documents/legislation/ilcs/documents/077500050K5-102.htm",
+      "title": "775 ILCS 5/5-102 — Illinois Compiled Statutes — Illinois General Assembly",
+      "checked_on": "2026-12-07",
+      "check_status": "checked",
+      "note": "Official Illinois General Assembly statute page (Illinois Human Rights Act, public accommodations civil-rights violations). ilga.gov timed out at the connection level from this machine; captured 2026-12-07 as a Wayback Machine snapshot (2026-05-15): capture research/chicago/2027/captures/local_requirements/ilcs-775-5-5-102.html, sha256 65d2cd28cfa8a816d792747196f00f9ab5f15b621351c3303cd2e8689a2c15ab (HTTP 200)."
+    },
+    {
+      "url": "https://www.ecfr.gov/current/title-28/chapter-I/part-36",
+      "title": "28 CFR Part 36 — Nondiscrimination on the Basis of Disability by Public Accommodations and in Commercial Facilities (eCFR, current)",
+      "checked_on": "2026-12-07",
+      "check_status": "checked",
+      "note": "Official eCFR (U.S. Office of the Federal Register) text of 28 CFR Part 36, current rolling edition captured 2026-12-07 (§ 36.101, § 36.104 definitions, § 36.201 general prohibition and landlord/tenant responsibilities, plus part appendices). Fetched via curl 2026-12-07 (HTTP 200); capture research/chicago/2027/captures/local_requirements/ecfr-28-cfr-36.html, sha256 870c369f25e3880bd340fd3a5f1787693d5239f2ceab9d27d5338f5860673887."
+    },
+    {
+      "url": "https://www.ada.gov/topics/title-iii/",
+      "title": "Businesses That Are Open to the Public — ADA.gov (U.S. Department of Justice, Civil Rights Division)",
+      "checked_on": "2026-12-07",
+      "check_status": "checked",
+      "note": "Official U.S. Department of Justice ADA.gov page: Title III public-accommodation categories, general requirement, reasonable modifications, effective communication, service animals, barrier removal (readily achievable), ticket sales, new construction/alterations, exemptions, guidance disclaimer. Fetched via curl 2026-12-07 (HTTP 200); capture research/chicago/2027/captures/local_requirements/ada-title-iii.html, sha256 e93bfbe516f2bc84763a6391d731d19bb1bf4409200a7bc929d13634abcaffb8."
+    },
+    {
+      "url": "https://www.chicago.gov/city/en/depts/mopd/provdrs/comply.html",
+      "title": "City of Chicago :: Accessibility Compliance (Mayor's Office for People with Disabilities)",
+      "checked_on": "2026-12-07",
+      "check_status": "checked",
+      "note": "Official City of Chicago page (MOPD Accessibility Compliance Unit): plan examination/permitting for Chicago Building Code and Illinois Accessibility Code compliance, pre-permit review, technical assistance to businesses. Fetched via curl 2026-12-07 (HTTP 200); capture research/chicago/2027/captures/local_requirements/chicago-mopd-accessibility-compliance.html, sha256 69917b61db7a94f15ffb6725122d7a12c9b6325e438dd251cb97ff9dbde57f9c."
+    },
+    {
+      "url": "https://www.chicago.gov/content/dam/city/depts/bldgs/general/Self_Cert_Program/2019/05-ACCESSIBILITY.pdf",
+      "title": "Accessibility Requirements — City of Chicago Department of Buildings (2019 CBC 14B-11 program presentation)",
+      "checked_on": "2026-12-07",
+      "check_status": "checked",
+      "note": "Official City of Chicago Department of Buildings presentation on the 2019 Chicago Building Code Chapter 14B-11 accessibility provisions (origin from IBC, effective Dec. 1 2019; no ADA safe harbor; city does not enforce state/federal accessibility laws except as provided in 14B-11). Direct fetch is Akamai-protected (HTTP 403); captured 2026-12-07 as a Wayback Machine raw snapshot (2026-04-02): capture research/chicago/2027/captures/local_requirements/chicago-bldgs-accessibility-requirements.pdf, sha256 f23bb6c03ed18b3cb90a7ba95dbd324bcec4bf0da0d0112022e1b314a020d843 (HTTP 200)."
+    },
+    {
+      "url": "https://cdb.illinois.gov/business/codes/illinoisaccessibilitycode.html",
+      "title": "Illinois Accessibility Code — Illinois Capital Development Board",
+      "checked_on": "2026-12-07",
+      "check_status": "checked",
+      "note": "Official State of Illinois (Capital Development Board) page: Illinois Accessibility Code purpose statement and Environmental Barriers Act newly-constructed/renovated-building standards. Fetched via curl 2026-12-07 (HTTP 200); capture research/chicago/2027/captures/local_requirements/cdb-illinois-accessibility-code.html, sha256 8044edb8ee4f15ed273ec3ad307443a2150e8d4802c49d37973e254543b0a18c."
+    }
+  ]
+}

@@ -1,0 +1,332 @@
+{
+  "record": "run-a-venue-deep-dive/1",
+  "city": "brisbane",
+  "task": "t_ab6c36dd",
+  "generated_at": "2026-12-08",
+  "generated_by": "jnr-research",
+  "slug_rule_note": "slug = venue name lowercased, non-alphanumerics to hyphens (Munich precedent, t_f54d3d31; Chicago T04 / Dubai T14 / Auckland T24 same rule; BRB2 discovery slugs followed where a discovery slug exists).",
+  "schema_note": "Follows the Munich precedent structure (research/munich/2027/venues/), the Chicago T04 set (research/chicago/2027/venues/), the Dubai T14 set (research/dubai/2027/venues/) and the Auckland T24 set (research/auckland/2027/venues/) — 62 keys, key-set identical. Deep-dive research record; the authoritative store-schema gate is the later deep-dive->store bridge.",
+  "event_context": {
+    "event": "Decentralized AI Day",
+    "attendance_target": "50 attendees (BRB2 card global contract)",
+    "time_window": "preferred 09:00-21:00; acceptable 09:00-17:00 if the venue is strong (BRB2 card)",
+    "soft_budget_usd": 5000,
+    "planning_year": 2027,
+    "date_rule": "never recommend a date (BRB2 card)",
+    "source": "BRB2 card body (scope + hard rules) and memory_bank.md per-city pipeline rules"
+  },
+  "slug": "brisbane-city-hall",
+  "name": "Brisbane City Hall (Epicure function rooms)",
+  "city_slug": "brisbane",
+  "category": "heritage-civic-venue",
+  "venue_status": "open",
+  "venue_status_note": "Open. Epicure (caterer/operator) page + Brisbane City Council venue page (both HTTP 200, captured 2026-12-08). Council: 'Hire Brisbane City Hall function rooms, courtyards, and King George Square for events like conferences, weddings, and exhibitions.'",
+  "address": "Brisbane City Hall / King George Square, Adelaide Street, Brisbane City QLD 4000 (street address not stated in the captured pages; OSM venue feature '64 Adelaide Street')",
+  "address_note": "Council capture: 'Hire Brisbane City Hall function rooms, courtyards, and King George Square for events like conferences, weddings, and exhibitions.' No street address in either capture. OSM Nominatim venue feature: 'Brisbane City Hall, 64, Adelaide Street, Frogs Hollow, Brisbane City'.",
+  "address_verified_from": [
+    "captures/discovery/cityhall-council.html ('Hire Brisbane City Hall function rooms, courtyards, and King George Square'); OSM venue feature 'Brisbane City Hall, 64, Adelaide Street' (captures/geo/brisbane-city-hall-nominatim.json)"
+  ],
+  "capacity_comfortable": 76,
+  "capacity_basis": "Right-sized room for a 50-attendee event: Balmoral Room 'Banquet 76 Cocktail 100 Theatre 80 Cabaret 63' '140 square metres' (epicure capture card; corroborated by the inthebooth chart 'Balmoral Room Banquet 76 | Cocktail 100 | Theatre 80 | Cabaret 63 140 square metres'). Windsor Room 'Banquet 70' also covers 50.",
+  "capacity_note": "Epicure: 'events from 20 to 2,000 guests with a choice of 11 rooms and locations'. Council: 'City Hall has 13 function rooms available for hire. They accommodate events for 20 to 2,000 guests.' CONFLICT recorded unresolved: 11 rooms and locations (Epicure) vs 13 function rooms (Council). Per-room cards (epicure capture, capacity cells adjacent to each room-name card): Balmoral Room 'Banquet 76 Cocktail 100 Theatre 80 Cabaret 63' '140 square metres'; Hamilton Lounge 'Banquet 108 Cocktail 200 Theatre 72 Cabaret 90' '282 square metres'; Sherwood Room 'Banquet 230 Cocktail 250 Theatre 352 Cabaret 216' '317 square metres'; Sister Cities Room 'Banquet 140 Cocktail 220 Theatre 129 Cabaret 128' '277 square metres'; Sandgate Room 'Banquet 100 Cocktail 250 Theatre 253 Cabaret 108' '278 square metres'; Ithaca Auditorium 'Banquet 200 Cocktail 350 Theatre 370 Cabaret 180' '286 square metres'; Brisbane Room 'Banquet 200 Cocktail 250 Theatre 200 Cabaret 180' '366 square metres'; Windsor Room 'Banquet 70 Cocktail 90 Theatre 100'; Oak Table Room 'Banquet 24 Cocktail 85'; Kedron Room 'Banquet 150 Cocktail 230 Theatre 236 Cabaret 135'. The inthebooth deep-dive capture corroborates the chart (see capacity_public_stated).",
+  "capacity_public_stated": [
+    {
+      "space": "Balmoral Room",
+      "capacity": "'Banquet 76 Cocktail 100 Theatre 80 Cabaret 63' '140 square metres'",
+      "capture": "captures/discovery/cityhall-epicure.html",
+      "locator": "'BALMORAL ROOM' 'Banquet 76 Cocktail 100 Theatre 80 Cabaret 63' '140 square metres'"
+    },
+    {
+      "space": "Windsor Room",
+      "capacity": "'Banquet 70 Cocktail 90 Theatre 100'",
+      "capture": "captures/discovery/cityhall-epicure.html",
+      "locator": "'Windsor Room' 'Banquet 70 Cocktail 90 Theatre 100'"
+    },
+    {
+      "space": "Brisbane Room",
+      "capacity": "'Banquet 200 Cocktail 250 Theatre 200 Cabaret 180' '366 square metres'",
+      "capture": "captures/discovery/cityhall-epicure.html",
+      "locator": "'BRISBANE ROOM' 'Banquet 200 Cocktail 250 Theatre 200 Cabaret 180' '366 square metres'"
+    },
+    {
+      "space": "Main Auditorium (inthebooth chart)",
+      "capacity": "'Main Auditorium Banquet 660 | Cocktail 1200 | Theatre 1178 | Cabaret 594 928 square metres'",
+      "capture": "captures/venues/brisbane-city-hall/inthebooth-live.html",
+      "locator": "'Main Auditorium Banquet 660 | Cocktail 1200 | Theatre 1178 | Cabaret 594 928 square metres'"
+    },
+    {
+      "space": "Venue-wide",
+      "capacity": "'events from 20 to 2,000 guests with a choice of 11 rooms and locations' (Epicure); 'City Hall has 13 function rooms available for hire. They accommodate events for 20 to 2,000 guests.' (Council)",
+      "capture": "captures/discovery/cityhall-epicure.html",
+      "locator": "'events from 20 to 2,000 guests with a choice of 11 rooms and locations'"
+    }
+  ],
+  "screen_status": "partial — epicure/council captures do not publish a room-level screen specification; the inthebooth chart lists rooms with AV but no screen spec. Question: confirm projector/LED provision per room.",
+  "wifi_status": "unknown — no Wi-Fi statement on any captured page.",
+  "catering_policy": "In-house/central catering: council 'City Hall has a large central kitchen facility to cater for events, as well as modern audiovisual equipment.' Epicure: 'Our people deliver culinary and service excellence' (Epicure operates the catering relationship).",
+  "recording_suitability": "unknown — no recording/streaming statement on any captured page.",
+  "technical_facts": {
+    "screen": {
+      "status": "unknown",
+      "evidence": "No room-level screen specification on any captured page.",
+      "captures": []
+    },
+    "wifi": {
+      "status": "unknown",
+      "evidence": "No Wi-Fi statement captured.",
+      "captures": []
+    },
+    "recording": {
+      "status": "unknown",
+      "evidence": "No recording statement captured.",
+      "captures": []
+    },
+    "catering": {
+      "status": "in_house_central_kitchen",
+      "evidence": "Council: 'City Hall has a large central kitchen facility to cater for events, as well as modern audiovisual equipment.' Epicure: 'Our people deliver culinary and service excellence'.",
+      "captures": [
+        "captures/discovery/cityhall-council.html",
+        "captures/discovery/cityhall-epicure.html"
+      ]
+    }
+  },
+  "estimated_cost_usd": null,
+  "cost_basis": "unknown — no hire rate in either capture. The council capture's fee table is for flags/banners ('One banner' 'Up to 14 days' 'Base fee' '$229.41' 'GST' '$22.94' 'Total fee' '$252.35' charity; '$611.27' '$61.13' '$672.40' commercial) — not room hire. Epicure enquiry + Council quote route.",
+  "cost_local_amount": null,
+  "cost_local_currency": null,
+  "hourly_rate_usd": null,
+  "estimated_hours": null,
+  "rate_estimate_note": null,
+  "hourly_rate_local": null,
+  "rate_currency": null,
+  "cost_rate_unit": "unknown",
+  "cost_evidence": {
+    "value": null,
+    "status": "No room-hire rate published. Council fee table is flags/banners, not rooms.",
+    "capture": "captures/discovery/cityhall-council.html",
+    "quotes": [
+      "Request a venue hire quote"
+    ]
+  },
+  "booking_url": "https://epicure.com.au/brisbane-city-hall",
+  "booking_path": {
+    "official": {
+      "route": "Epicure 'MAKE AN ENQUIRY' form; Council 'Request a venue hire quote' + 'phone Council during business hours' + 'Business Hotline team'.",
+      "capture": "captures/discovery/cityhall-epicure.html",
+      "quotes": [
+        "MAKE AN ENQUIRY"
+      ]
+    },
+    "agency": {
+      "route": "Brisbane City Council venue-hire quote route.",
+      "captures": [
+        "captures/discovery/cityhall-council.html"
+      ]
+    }
+  },
+  "opening_hours": "unknown — no opening/access hours published on any captured page.",
+  "closing_time": null,
+  "max_booking_hours": null,
+  "event_window_status": "unknown",
+  "event_window_evidence": null,
+  "event_window": {
+    "supports_09_17_day": "unknown — no access hours or booking windows published on any captured page.",
+    "note": "Question for the venue: what are the access hours on a booked event day (09:00-21:00 preferred, 09:00-17:00 acceptable)?",
+    "capture": "captures/discovery/cityhall-council.html"
+  },
+  "latitude": -27.4689738,
+  "longitude": 153.0234885,
+  "geo": {
+    "method": "Nominatim (OSM) geocode attempted AFTER address verification; building (venue-named OSM feature). Best hit 'Brisbane City Hall, 64, Adelaide Street, Frogs Hollow, Brisbane City, Brisbane, Queensland, 4000'. The council/epicure captures carry no street address; the OSM feature 'Brisbane City Hall, 64, Adelaide Street' supplies the venue-level pin (the capture-verified venue is Brisbane City Hall / King George Square).",
+    "address_verified_from": "captures/discovery/cityhall-council.html ('Hire Brisbane City Hall function rooms, courtyards, and King George Square'; no street address in the capture) + OSM venue feature 'Brisbane City Hall, 64, Adelaide Street'",
+    "nominatim_result": "best hit: 'Brisbane City Hall, 64, Adelaide Street, Frogs Hollow, Brisbane City, Brisbane, Queensland, 4000'",
+    "capture": "captures/geo/brisbane-city-hall-nominatim.json",
+    "source_capture": "captures/discovery/cityhall-epicure.html",
+    "failed_lookups": [],
+    "lat": -27.4689738,
+    "lon": 153.0234885
+  },
+  "photos": {
+    "operator_gallery": {
+      "source": "Primary capture image set (BRB3 deep-dive scan of the operator/venue page: captures/discovery/cityhall-epicure.html).",
+      "count": 8,
+      "files": [
+        {
+          "file": "Epicure-Brisbane-City-Hall-DancingCEOS_2022_0083.jpg",
+          "url": "https://www.epicure.com.au/wp-content/uploads/2022/05/Epicure-Brisbane-City-Hall-DancingCEOS_2022_0083.jpg",
+          "alt": "",
+          "http_status": "000",
+          "verified_on": "2026-12-08",
+          "capture": "captures/discovery/cityhall-epicure.html",
+          "view_kind": "unclassified"
+        },
+        {
+          "file": "Epicure-Brisbane-City-Hall-DancingCEOS_2022_0083.jpg",
+          "url": "https://www.epicure.com.au/wp-content/uploads/2022/05/Epicure-Brisbane-City-Hall-DancingCEOS_2022_0083.jpg",
+          "alt": "",
+          "http_status": "000",
+          "verified_on": "2026-12-08",
+          "capture": "captures/discovery/cityhall-epicure.html",
+          "view_kind": "unclassified"
+        },
+        {
+          "file": "brisbane-city-hall-brisbane-room.jpg",
+          "url": "https://www.epicure.com.au/wp-content/uploads/2022/05/brisbane-city-hall-brisbane-room.jpg",
+          "alt": "",
+          "http_status": "000",
+          "verified_on": "2026-12-08",
+          "capture": "captures/discovery/cityhall-epicure.html",
+          "view_kind": "meeting-room"
+        },
+        {
+          "file": "brisbane-city-hall-brisbane-room.jpg",
+          "url": "https://www.epicure.com.au/wp-content/uploads/2022/05/brisbane-city-hall-brisbane-room.jpg",
+          "alt": "",
+          "http_status": "000",
+          "verified_on": "2026-12-08",
+          "capture": "captures/discovery/cityhall-epicure.html",
+          "view_kind": "meeting-room"
+        },
+        {
+          "file": "Epicure-Brisbane-City-Hall-King-George-Square-Panorama5.jpg",
+          "url": "https://www.epicure.com.au/wp-content/uploads/2022/06/Epicure-Brisbane-City-Hall-King-George-Square-Panorama5.jpg",
+          "alt": "",
+          "http_status": "000",
+          "verified_on": "2026-12-08",
+          "capture": "captures/discovery/cityhall-epicure.html",
+          "view_kind": "unclassified"
+        },
+        {
+          "file": "Epicure-Brisbane-City-Hall-King-George-Square-Panorama5.jpg",
+          "url": "https://www.epicure.com.au/wp-content/uploads/2022/06/Epicure-Brisbane-City-Hall-King-George-Square-Panorama5.jpg",
+          "alt": "",
+          "http_status": "000",
+          "verified_on": "2026-12-08",
+          "capture": "captures/discovery/cityhall-epicure.html",
+          "view_kind": "unclassified"
+        },
+        {
+          "file": "Epicure-brisbane-city-hall-balmoral-suites-balmoral-room.jpg",
+          "url": "https://www.epicure.com.au/wp-content/uploads/2022/05/Epicure-brisbane-city-hall-balmoral-suites-balmoral-room.jpg",
+          "alt": "",
+          "http_status": "000",
+          "verified_on": "2026-12-08",
+          "capture": "captures/discovery/cityhall-epicure.html",
+          "view_kind": "meeting-room"
+        },
+        {
+          "file": "Epicure-brisbane-city-hall-balmoral-suites-balmoral-room.jpg",
+          "url": "https://www.epicure.com.au/wp-content/uploads/2022/05/Epicure-brisbane-city-hall-balmoral-suites-balmoral-room.jpg",
+          "alt": "",
+          "http_status": "000",
+          "verified_on": "2026-12-08",
+          "capture": "captures/discovery/cityhall-epicure.html",
+          "view_kind": "meeting-room"
+        }
+      ],
+      "rights": "Operator's own page; no image-licence statement in the capture — rights recorded as operator-owned, reuse terms unknown.",
+      "captures": [
+        "captures/discovery/cityhall-epicure.html"
+      ],
+      "note": "view kinds are filename/alt-derived, NOT visually verified (no vision tooling in this lane). Allowlist + visual verification belong to the photo card (#217), per the T14 ruling."
+    },
+    "wikimedia": "Not used — the operator's own page depicts the venue (rule: Wikimedia only where it depicts the room).",
+    "withheld": []
+  },
+  "food_drink_checks": {
+    "venue_catering": {
+      "status": "in_house_central_kitchen",
+      "detail": "Council: 'City Hall has a large central kitchen facility to cater for events, as well as modern audiovisual equipment.' Epicure: 'Our people deliver culinary and service excellence'.",
+      "capture": "captures/discovery/cityhall-council.html",
+      "question": "Confirm catering scope and pricing for a 50-person event."
+    },
+    "delivery_allowed": {
+      "status": "unknown",
+      "detail": "Not stated in any capture.",
+      "question": "May outside catering/delivery be brought in?",
+      "captures": []
+    },
+    "alcohol_allowed": {
+      "status": "unknown_event_licence_question",
+      "detail": "No captured page states whether alcohol may be served at private events. The venue's own bar is never a yes.",
+      "capture": "captures/discovery/cityhall-council.html",
+      "question": "May alcohol be served at a privately-organised community event (which drinks, who may serve, what Queensland liquor licence applies to King George Square / Adelaide Street)?"
+    }
+  },
+  "transit": {
+    "status": "partial (council capture, no station named)",
+    "detail": "Council capture: 'City Hall and King George Square are centrally located. They are a short walk from train stations, ferry terminals, and bus stops.' No station named.",
+    "question": "Which train/ferry station serves the Brisbane City Hall / King George Square address, and what is the last-service time on the event day?",
+    "captures": [
+      "captures/discovery/cityhall-council.html"
+    ]
+  },
+  "source_url": "https://epicure.com.au/brisbane-city-hall",
+  "source_title": "Brisbane City Hall | Epicure",
+  "source_title_note": null,
+  "accessed_on": "2026-12-08",
+  "candidate_source": {
+    "name": "Brisbane City Hall (Epicure function rooms)",
+    "source_url": "https://epicure.com.au/brisbane-city-hall",
+    "accessed_on": "2026-12-08",
+    "capture": "captures/discovery/cityhall-epicure.html",
+    "capacity_public": "epicure 'events from 20 to 2,000 guests with a choice of 11 rooms and locations'; council '13 function rooms ... 20 to 2,000 guests' (11-vs-13 conflict recorded); per-room cards Balmoral 'Banquet 76', Windsor 'Banquet 70', etc.",
+    "fit_reason": "Heritage CBD civic venue; published room bands span the 50-person target. Central kitchen facility for catering. No published hire rate — Epicure enquiry + Council quote route."
+  },
+  "sources": [
+    {
+      "url": "https://epicure.com.au/brisbane-city-hall",
+      "title": "Brisbane City Hall | Epicure",
+      "http_code": "200",
+      "accessed_on": "2026-12-08",
+      "capture": "captures/discovery/cityhall-epicure.html",
+      "role": "primary operator page: 'events from 20 to 2,000 guests with a choice of 11 rooms and locations', per-room capacity cards, 'MAKE AN ENQUIRY'"
+    },
+    {
+      "url": "https://brisbane.qld.gov.au/libraries-venues-and-facilities/venue-and-places/brisbane-city-hall-and-king-george-square",
+      "title": "Brisbane City Hall and King George Square | Brisbane City Council",
+      "http_code": "200",
+      "accessed_on": "2026-12-08",
+      "capture": "captures/discovery/cityhall-council.html",
+      "role": "council venue page: '13 function rooms ... 20 to 2,000 guests', 'large central kitchen facility', 'Request a venue hire quote', transit 'short walk from train stations, ferry terminals, and bus stops'"
+    },
+    {
+      "url": "https://inthebooth.com.au/partners/brisbane-city-hall/",
+      "title": "Brisbane City Hall | In the Booth Brisbane",
+      "http_code": "200",
+      "accessed_on": "2026-12-08",
+      "capture": "captures/venues/brisbane-city-hall/inthebooth-live.html",
+      "role": "deep-dive corroboration of the room/capacity chart (Main Auditorium 660/1200/1178/594, Balmoral 76/100/80/63, Windsor 70/90/100/63, etc.)"
+    }
+  ],
+  "needs_human_verify": true,
+  "verification_questions": [
+    "Cost: request a written proposal for a 50-person 09:00-17:00 day in 2027; confirm hire terms against the USD 5,000 soft budget.",
+    "Availability: what are the access hours on a booked event day (09:00-21:00 preferred, 09:00-17:00 acceptable)?",
+    "Catering: confirm the central-kitchen catering scope and pricing; may outside catering be brought in?",
+    "Alcohol: may alcohol be served at a privately-organised community event (which drinks, who may serve, what licence applies)?",
+    "Recording: is recording/streaming of a community event permitted?",
+    "Screen/AV: confirm room-level AV provision (projector/LED) for the right-sized room.",
+    "Transit: which train/ferry station serves the King George Square / Adelaide Street address, and what is the last-service time?",
+    "Room count: reconcile the 11 rooms and locations (Epicure) vs 13 function rooms (Council)."
+  ],
+  "verification_question_kinds": [
+    "cost_unknown",
+    "availability",
+    "catering_policy",
+    "alcohol_licence",
+    "recording",
+    "screen_av",
+    "location",
+    "capacity_conflict"
+  ],
+  "access_issues": [
+    "No opening-hours, Wi-Fi or recording specification published.",
+    "No street address in either capture — OSM venue feature '64 Adelaide Street' supplies the venue-level pin.",
+    "Room-count conflict (Epicure 11 vs Council 13) recorded unresolved."
+  ],
+  "notes": [
+    "The inthebooth deep-dive capture corroborates the epicure per-room capacity chart (held-claim resolution: the snippet-only corroboration is now a captured value).",
+    "Alcohol is an event-licence question; the venue's own bar is never a yes."
+  ]
+}

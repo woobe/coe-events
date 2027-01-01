@@ -1,0 +1,321 @@
+{
+  "record": "run-a-venue-deep-dive/1",
+  "city": "atlanta",
+  "task": "t_12516f07",
+  "generated_at": "2026-12-09",
+  "generated_by": "jnr-research",
+  "slug_rule_note": "slug = venue name lowercased, non-alphanumerics to hyphens (Munich precedent, t_f54d3d31; Chicago T04 convention). The Atlanta tree uses the plain city slug 'atlanta' (per research/atlanta/2027/candidates.json). Parenthetical qualifiers and em-dashes inside candidate names are hyphenated into the slug per the same rule.",
+  "schema_note": "Follows the Munich precedent structure with the Chicago T04 / Dubai T14 / Auckland T24 / Mexico T33 additions: (1) every photo file carries a 'view_kind' derived from filename/alt context — image content NOT visually verified (no vision tooling in this lane; allowlist decisions belong to the photo card, per the T14 ruling); (2) closed-venue rows are RETAINED and labelled with venue_status 'closed' per the card's closed-venue rule — never dropped; (3) fused AV+Wi-Fi verification questions are split into separate screen and wifi kinds per ruling #200. All prices are USD — no FX conversion applies (cities.json: Atlanta currency USD); rate evidence dated 2026-12-09. Discovery captures cited from research/atlanta/2027/captures/discovery/ (AL2 read-only input); deep-dive captures from research/atlanta/2027/captures/venues/ and captures/geo/.",
+  "event_context": "Decentralized AI Day profile (from AL2 candidates.json event_context): 50 attendees; preferred 09:00-21:00, acceptable 09:00-17:00 if the venue is strong; soft budget USD 5,000; planning year 2027; never recommend a date. No scoring in this lane.",
+  "slug": "atlanta-history-center",
+  "name": "Atlanta History Center",
+  "city_slug": "atlanta",
+  "category": "museum-grounds-event-venue",
+  "venue_status": "open",
+  "venue_status_note": "Operating Buckhead museum campus: atlantahistorycenter.com private-events capture 2026-12-08 (AL2) + eventective capture; the 25.4 MB AHC-Private-Events-Rentals-Brochure-January-2025.pdf text was extracted at deep-dive (pypdf) — per-room capacities + rate bands resolved.",
+  "address": "130 West Paces Ferry Road NW, Atlanta, GA 30305",
+  "address_note": "eventective capture: 'Atlanta History Center 130 West Paces Ferry Road North West, Atlanta, GA 30305' + JSON-LD streetAddress '130 West Paces Ferry Road North West', postalCode '30305' + geo 'latitude\":33.831383,\"longitude\":-84.38506'; AHC capture: 'Buckhead Campus\",\"address\":\"130 West Paces Ferry Road NW \\r\\nAtlanta, GA 30305' + 'On 33 acres in beautiful Buckhead'. All agree.",
+  "address_verified_from": [
+    "captures/discovery/ahc-eventective.html ('130 West Paces Ferry Road North West, Atlanta, GA 30305' + JSON-LD)",
+    "captures/discovery/ahc-private-events.html ('Buckhead Campus' address block)"
+  ],
+  "capacity_comfortable": 60,
+  "capacity_basis": "Draper Room 'can seat approximately 60 guests for a seated served function, 75 for a lecture, or 100 standing for a cocktail reception' (AHC brochure) — the smallest published room covering 50. Blair Room 'can seat approximately 7 around the table' (below target); McElreath Atrium 'can host up to 100 for a cocktail reception'; Cox Room '110 standing or seated'; Woodruff Auditorium '398 fixed seats'; Grand Overlook '750 standing, 500 seated (no stage or AV), 350 seated with stage and projection'; Swan House Gardens '300 wedding ceremony, 200 seated'; Cyclorama '600 standing, 200 seated dinner'; Upper Gallery '140 standing, 110 seated'. Eventective per-space maxima: 750 (Grand Overlook), 600 (Atlanta History Museum), 300 (Column Side), 398, 110 (The Cox Room).",
+  "capacity_note": "AHC capture: 'Atlanta History Center offers seven indoor and outdoor venues for weddings corporate and nonprofit events social events of any occasion and photo shoots.' + 'On 33 acres in beautiful Buckhead' — CONFLICT recorded (candidate): 'seven indoor and outdoor venues' (body text) vs 'offers five indoor and outdoor venues for weddings, corporate & non-profit events' (meta description) — conflict recorded, not resolved. Brochure (deep-dive): 'McElreath Hall includes the Draper Room, Woodruff Auditorium, McElreath Atrium and the Blair Room. Some spaces may be rented separately during the day.' + 'Woodruff Auditorium has 398 fixed seats and can be used for commencements, lectures, or meetings. The stage is 10' by 23'. There is no backstage area. It includes a podium and microphone.' + 'The Cox Room ... intimate space to host an all-day corporate meeting, rehearsal dinner or birthday party' + 'Rental of the Atlanta History Museum does not include the Cyclorama wing.' + 'Rental of the Cyclorama does not include the [Atlanta History Museum]' + eventective 'The Column Side can host a ceremony, cocktail hour, or an open-air reception.' + 'Events at the historic Swan House are only held outside. There are no restrooms for events at the Swan House' + 'Restrooms for events in the Swan Garden are a two-to-five-minute walk to McElreath Hall'. 'open Tuesday\\u2013Sunday from 9am\\u20134pm' (museum hours — attraction hours, not a published event-access interval).",
+  "capacity_public_stated": [
+    {
+      "space": "Draper Room",
+      "capacity": "~60 seated served / 75 lecture / 100 standing cocktail",
+      "capture": "captures/discovery/ahc-brochure-pdf.pdf",
+      "locator": "'The Draper Room can seat approximately 60 guests for a seated served function, 75 for a lecture, or 100 standing for a cocktail reception.'"
+    },
+    {
+      "space": "McElreath Atrium",
+      "capacity": "up to 100 cocktail reception",
+      "capture": "captures/discovery/ahc-brochure-pdf.pdf",
+      "locator": "'It can host up to 100 for a cocktail reception.'"
+    },
+    {
+      "space": "Cox Room",
+      "capacity": "110 standing or seated",
+      "capture": "captures/discovery/ahc-brochure-pdf.pdf",
+      "locator": "'Capacity 110 standing or seated' + eventective 'maximumAttendeeCapacity\\\":110' (The Cox Room)"
+    },
+    {
+      "space": "Woodruff Auditorium",
+      "capacity": "398 fixed seats",
+      "capture": "captures/discovery/ahc-brochure-pdf.pdf",
+      "locator": "'Woodruff Auditorium has 398 fixed seats' + eventective 'maximumAttendeeCapacity\\\":398'"
+    },
+    {
+      "space": "Grand Overlook Ballroom",
+      "capacity": "750 standing / 500 seated (no stage or AV) / 350 seated with stage and projection / 300 seated with stage and dancefloor",
+      "capture": "captures/discovery/ahc-brochure-pdf.pdf",
+      "locator": "'750 standing, 500 seated (no stage or AV), 350 seated with stage and projection, 300 seated with stage and dancefloor (wedding)'"
+    },
+    {
+      "space": "Blair Room",
+      "capacity": "~7 around the table (below target)",
+      "capture": "captures/discovery/ahc-brochure-pdf.pdf",
+      "locator": "'can seat approximately 7 around the table. It can serve as a small conference room or greenroom.'"
+    }
+  ],
+  "screen_status": "confirmed",
+  "wifi_status": "unknown",
+  "catering_policy": "partner_caterers",
+  "recording_suitability": "unknown",
+  "technical_facts": {
+    "screen": {
+      "status": "confirmed",
+      "evidence": "Brochure: Woodruff Auditorium 'The 9.25' by 16.5' screen and projector are available to use with an additional AV technician fee of $2,000.' + Draper Room 'Two screens and projectors are available to use with an additional AV technician fee of $1,000.' + Grand Overlook '350 seated with stage and projection'. (Split from the fused AV/Wi-Fi question per ruling #200.)",
+      "captures": [
+        "captures/discovery/ahc-brochure-pdf.pdf"
+      ]
+    },
+    "wifi": {
+      "status": "unknown",
+      "evidence": "No Wi-Fi statement in the brochure or the AHC/eventective captures. Question at deep-dive.",
+      "captures": [
+        "captures/discovery/ahc-brochure-pdf.pdf"
+      ]
+    },
+    "recording": {
+      "status": "unknown",
+      "evidence": "No captured page states recording or streaming permission.",
+      "captures": [
+        "captures/discovery/ahc-private-events.html"
+      ]
+    },
+    "catering": {
+      "status": "partner_caterers",
+      "evidence": "Eventective: 'Catering would be provided through one of our amazing catering companies we partner with and can average $120 to $200 per guest.' + 'Beverage service and bartenders are additional and are provided by the History Center.'",
+      "captures": [
+        "captures/discovery/ahc-eventective.html"
+      ]
+    }
+  },
+  "estimated_cost_usd": 2500,
+  "cost_basis": "AHC brochure rate table: 'EVENT VENUE, DAYTIME — 60 guests max for daytime events MONDAY – FRIDAY — The Cox Room, Boxwood Garden, Woodruff Auditorium, or Draper Room — $2,500' — a 50-person weekday daytime event at the Draper Room (seats ~60) rents at the published $2,500, inside the USD 5,000 soft budget. 'McElreath Hall: Atrium, Draper Room & Woodruff Auditorium $3,500 $4,000'. Eventective band 'Venue Pricing 25 - 300 people $7,000 - $13,500 per event' exceeds the soft budget at the published bands (the card allows exceeding it when a venue meets many needs). No date recommended.",
+  "cost_local_amount": 2500,
+  "cost_local_currency": "USD",
+  "hourly_rate_usd": null,
+  "estimated_hours": null,
+  "rate_estimate_note": "Brochure rate table rows: Grand Overlook Ballroom $5,000 $6,000; Atlanta History Museum $5,500 $6,500; Museum & Grand Overlook $8,000 $9,000; Swan House Gardens $10,000 $11,000 / $13,500*; Grand Overlook with Swan House Gardens $8,500 $9,500; Cyclorama & Locomotion $5,500 $6,500 (add-on to History Museum $2,500); Cyclorama, Locomotion, & The Cox Room $6,500 $7,500; McElreath Hall (Atrium, Draper Room & Woodruff Auditorium) $3,500 $4,000; Entrance Garden/Olguita's Garden & Museum Terraces (add-on) $1,000; EVENT VENUE, DAYTIME (60 guests max, MONDAY-FRIDAY; Cox Room, Boxwood Garden, Woodruff Auditorium, or Draper Room) $2,500. Bar: 'Each bar staff is $225.00 for up to four hours of service and $250.00 for a four and a half or five-hour bar. One bartender is required for every sixty people'; 'The four hour custom bar is $65.00, the five hour custom bar is $76.00, per person plus tax'; beverage minimum '$2,500.00 ... for all Fridays and Sundays, and a $5,500.00 beverage minimum for all Saturdays, Sundays before holidays, and Fridays in December'.",
+  "hourly_rate_local": null,
+  "rate_currency": "USD",
+  "cost_rate_unit": "event",
+  "cost_evidence": {
+    "value": "EVENT VENUE, DAYTIME — 60 guests max for daytime events MONDAY – FRIDAY — The Cox Room, Boxwood Garden, Woodruff Auditorium, or Draper Room — $2,500 (AHC brochure rate table).",
+    "capture": "captures/discovery/ahc-brochure-pdf.pdf",
+    "quotes": [
+      "60 guests max for daytime events MONDAY – FRIDAY",
+      "The Cox Room, Boxwood Garden, Woodruff Auditorium, or Draper Room $2,500"
+    ]
+  },
+  "booking_url": "https://www.atlantahistorycenter.com/private-events/",
+  "booking_path": {
+    "official": {
+      "route": "eventective 'Phone 404-814-4090'; AHC capture 'Submit Inquiry' route.",
+      "capture": "captures/discovery/ahc-eventective.html",
+      "quotes": [
+        "Phone 404-814-4090"
+      ],
+      "phone": "404-814-4090",
+      "email": null
+    },
+    "agency": {
+      "route": "Eventective listing page (the candidate source).",
+      "captures": [
+        "captures/discovery/ahc-eventective.html"
+      ]
+    }
+  },
+  "opening_hours": "'open Tuesday\\u2013Sunday from 9am\\u20134pm' (museum hours — attraction hours, not a published event-access interval). Brochure load-in/breakdown: 'being completed by 2:00am or a fee of $500.00 per hour' + 'Additional time is $300 per hour (McElreath Hall $200)' — extended event access indicated; confirm event access hours.",
+  "closing_time": null,
+  "max_booking_hours": null,
+  "event_window_status": "unknown",
+  "event_window_evidence": null,
+  "event_window": {
+    "supports_09_17_day": "museum hours 'open Tuesday–Sunday from 9am–4pm' end at 16:00 — the acceptable 09:00-17:00 window is NOT covered by museum hours; the brochure's load-in/breakdown terms indicate extended event access — confirm event access hours",
+    "supports_preferred_09_21": "same basis — the brochure names 'being completed by 2:00am or a fee of $500.00 per hour' + 'Additional time is $300 per hour (McElreath Hall $200)'; confirm event access hours",
+    "note": "Museum hours are attraction hours, not event-access hours.",
+    "capture": "captures/discovery/ahc-private-events.html"
+  },
+  "latitude": 33.8417815,
+  "longitude": -84.3860102,
+  "geo": {
+    "method": "Nominatim geocode of the verified address (130 West Paces Ferry Rd NW, Atlanta, GA 30305). Address verified from the eventective + AHC captures BEFORE geocoding. Top hit is the venue-level feature 'Atlanta History Center, 130, West Paces Ferry Road Northwest, Buckhead' — venue-level pin. The eventective capture's own JSON geocode (33.831383/-84.38506) sits ~1.1 km south of the Nominatim pin — discrepancy recorded; the Nominatim pin matches the 'Atlanta History Center' venue node at 130 West Paces Ferry Rd NW.",
+    "address_verified_from": "captures/discovery/ahc-eventective.html + ahc-private-events.html ('130 West Paces Ferry Road NW, Atlanta, GA 30305')",
+    "nominatim_result": "Successful query: top hit 'Atlanta History Center, 130, West Paces Ferry Road Northwest, Buckhead, Atlanta' at 33.8417815, -84.3860102 (venue-level pin; the eventective capture's own JSON geocode 33.831383/-84.38506 sits ~1.1 km south — discrepancy recorded).",
+    "capture": "captures/geo/atlanta-history-center-nominatim.json",
+    "source_capture": "captures/discovery/ahc-private-events.html",
+    "failed_lookups": []
+  },
+  "photos": {
+    "operator_gallery": {
+      "source": "Atlanta History Center listing photo candidates (eventective capture img tags; HEAD-checked 2026-12-09). The primary capture (ahc-private-events.html) carries 0 <img> tags — candidates are taken from the eventective capture per the AL2 photo-gap note.",
+      "count": 5,
+      "files": [
+        {
+          "file": "3771374_lg.jpg",
+          "url": "https://media.eventective.com/3771374_lg.jpg",
+          "http_status": 200,
+          "verified_on": "2026-12-09",
+          "capture": "captures/discovery/ahc-eventective.html",
+          "view_kind": "venue photo (filename-derived; not visually verified)",
+          "alt": ""
+        },
+        {
+          "file": "3771375_lg.jpg",
+          "url": "https://media.eventective.com/3771375_lg.jpg",
+          "http_status": 200,
+          "verified_on": "2026-12-09",
+          "capture": "captures/discovery/ahc-eventective.html",
+          "view_kind": "venue photo (filename-derived; not visually verified)",
+          "alt": ""
+        },
+        {
+          "file": "3771376_lg.jpg",
+          "url": "https://media.eventective.com/3771376_lg.jpg",
+          "http_status": 200,
+          "verified_on": "2026-12-09",
+          "capture": "captures/discovery/ahc-eventective.html",
+          "view_kind": "venue photo (filename-derived; not visually verified)",
+          "alt": ""
+        },
+        {
+          "file": "3771377_lg.jpg",
+          "url": "https://media.eventective.com/3771377_lg.jpg",
+          "http_status": 200,
+          "verified_on": "2026-12-09",
+          "capture": "captures/discovery/ahc-eventective.html",
+          "view_kind": "venue photo (filename-derived; not visually verified)",
+          "alt": ""
+        },
+        {
+          "file": "3771378_lg.jpg",
+          "url": "https://media.eventective.com/3771378_lg.jpg",
+          "http_status": 200,
+          "verified_on": "2026-12-09",
+          "capture": "captures/discovery/ahc-eventective.html",
+          "view_kind": "venue photo (filename-derived; not visually verified)",
+          "alt": ""
+        }
+      ],
+      "rights": "Operator/listing photography; no image-licence statement in the capture — research reference only.",
+      "captures": [
+        "captures/discovery/ahc-eventective.html"
+      ],
+      "note": "Candidates + view kinds only (filename/alt-derived, NOT visually verified; no vision tooling in this lane). Allowlist + visual verification belong to the photo card, per the T14 ruling."
+    },
+    "wikimedia": "Not used — operator/listing candidates recorded; Wikimedia only where it depicts the room (none selected).",
+    "withheld": []
+  },
+  "food_drink_checks": {
+    "venue_catering": {
+      "status": "partner_caterers",
+      "detail": "'Catering would be provided through one of our amazing catering companies we partner with and can average $120 to $200 per guest.' + 'Beverage service and bartenders are additional and are provided by the History Center.' Confirm the partner list.",
+      "capture": "captures/discovery/ahc-eventective.html",
+      "quotes": [
+        "Catering would be provided through one of our amazing catering companies we partner with and can average $120 to $200 per guest."
+      ]
+    },
+    "delivery_allowed": {
+      "status": "unknown",
+      "detail": "Alcohol may not be brought onsite (liquor license); outside food catering not explicitly addressed. Question at deep-dive.",
+      "question": "May outside catering/delivery be brought in?",
+      "captures": []
+    },
+    "alcohol_allowed": {
+      "status": "confirmed_per_source",
+      "detail": "Brochure: 'The Atlanta Historical Society, Inc., retains a liquor license, and by law must provide any liquor, beer, and/or wine used at any function held at the History Center. Alcohol may not be brought onsite.' + 'Bar staff must be supplied by the History Center. Each bar staff is $225.00 for up to four hours of service and $250.00 for a four and a half or five-hour bar. One bartender is required for every sixty people' + 'a maximum of two drinks may be ordered per guest at a time. Shots are not allowed.' Route: venue events office (404-814-4090) + City of Atlanta event permits for 130 West Paces Ferry Rd NW, Atlanta, GA 30305; tax office not stated — verify, never a desk assignment.",
+      "captures": [
+        "captures/discovery/ahc-brochure-pdf.pdf"
+      ],
+      "question": null
+    }
+  },
+  "transit": {
+    "status": "unknown",
+    "detail": "No station named in any capture (AHC private-events page, eventective, brochure).",
+    "question": "Confirm the nearest MARTA station for 130 West Paces Ferry Rd NW.",
+    "captures": [
+      "captures/discovery/ahc-private-events.html"
+    ]
+  },
+  "source_url": "https://www.atlantahistorycenter.com/private-events/",
+  "source_title": "Private Events | Atlanta History Center",
+  "source_title_note": "Recorded from the live capture (2026-12-08).",
+  "accessed_on": "2026-12-09",
+  "candidate_source": {
+    "name": "Atlanta History Center",
+    "source_url": "https://www.atlantahistorycenter.com/private-events/",
+    "additional_sources": [
+      "https://www.eventective.com/atlanta-ga/atlanta-history-center-725554.html",
+      "https://www.atlantahistorycenter.com/app/uploads/2025/01/AHC-Private-Events-Rentals-Brochure-January-2025.pdf (25.4 MB; text extracted at deep-dive)"
+    ],
+    "accessed_on": "2026-12-08",
+    "capture": "captures/discovery/ahc-private-events.html",
+    "capacity_public": "eventective per-space maxima (750 Grand Overlook / 600 Atlanta History Museum / 300 Column Side / 398 / 110 Cox Room); brochure per-room (Draper 60/75/100, McElreath Atrium 100, Woodruff 398 fixed seats, Cox 110, Blair ~7, Grand Overlook 750/500/350/300, Swan House Gardens 300/200, Cyclorama 600/200, Upper Gallery 140/110).",
+    "fit_reason": "33-acre Buckhead campus with published indoor/outdoor venues; the Draper Room (seats ~60) brackets the 50-person target at the brochure's weekday daytime band '$2,500' (60 guests max, MONDAY-FRIDAY) — inside the USD 5,000 soft budget. The eventective band '$7,000 - $13,500 per event' (25-300 people) exceeds it at the published bands."
+  },
+  "sources": [
+    {
+      "url": "https://www.atlantahistorycenter.com/private-events/",
+      "title": "Private Events | Atlanta History Center",
+      "http_code": 200,
+      "accessed_on": "2026-12-08",
+      "capture": "captures/discovery/ahc-private-events.html",
+      "role": "candidate source: 'seven indoor and outdoor venues' (body) vs 'five indoor and outdoor venues' (meta — conflict recorded), 'Buckhead Campus' address block, 'On 33 acres in beautiful Buckhead', museum hours 'open Tuesday–Sunday from 9am–4pm', 'Submit Inquiry' route"
+    },
+    {
+      "url": "https://www.eventective.com/atlanta-ga/atlanta-history-center-725554.html",
+      "title": "Atlanta History Center - Atlanta, GA - Wedding Venue",
+      "http_code": 200,
+      "accessed_on": "2026-12-08",
+      "capture": "captures/discovery/ahc-eventective.html",
+      "role": "additional source: per-space maxima (750/600/300/398/110), 'Venue Pricing 25 - 300 people $7,000 - $13,500 per event', partner-caterer prose, '$65 per person for a 4-hour premium full bar', Saturday/Friday-Sunday facility fees + beverage minimums, 'we allow beverages in the exhibits', amenities (On-Site Catering Service, Wireless Internet/Wi-Fi), phone 404-814-4090"
+    },
+    {
+      "url": "https://www.atlantahistorycenter.com/app/uploads/2025/01/AHC-Private-Events-Rentals-Brochure-January-2025.pdf",
+      "title": "AHC Private Events & Rentals Brochure (PDF, 25.4 MB)",
+      "http_code": 200,
+      "accessed_on": "2026-12-08",
+      "capture": "captures/discovery/ahc-brochure-pdf.pdf",
+      "role": "deep-dive capture (text extracted at deep-dive via pypdf): per-room capacities (Draper 60/75/100, McElreath Atrium 100, Woodruff 398 fixed seats, Cox 110, Blair ~7, Grand Overlook 750/500/350/300, Swan House Gardens 300/200, Cyclorama 600/200, Upper Gallery 140/110) + AV/screen statements (Woodruff '9.25' by 16.5' screen and projector ... $2,000'; Draper 'Two screens and projectors ... $1,000') + rate table (incl. 'EVENT VENUE, DAYTIME ... $2,500') + liquor-license/alcohol terms + bar-staff fees + load-in/breakdown hours"
+    },
+    {
+      "url": "https://nominatim.openstreetmap.org/search?format=jsonv2&limit=3&addressdetails=1&q=130+West+Paces+Ferry+Rd+NW%2C+Atlanta%2C+GA+30305",
+      "title": "Nominatim geocode response (JSON)",
+      "http_code": 200,
+      "accessed_on": "2026-12-09",
+      "capture": "captures/geo/atlanta-history-center-nominatim.json",
+      "role": "coordinate derivation: venue-level pin at the verified address"
+    }
+  ],
+  "needs_human_verify": true,
+  "verification_questions": [
+    "Cost: brochure weekday daytime band '$2,500' (60 guests max, MONDAY-FRIDAY; Cox Room/Boxwood Garden/Woodruff Auditorium/Draper Room) vs eventective '$7,000 - $13,500 per event' (25-300 people) — confirm 2027 rates + which rooms the daytime band covers.",
+    "Capacity: 'seven indoor and outdoor venues' (body) vs 'five' (meta) — conflict recorded; the Draper Room (seats ~60) is the fit room — confirm.",
+    "Transit: nearest MARTA station not named — confirm for 130 West Paces Ferry Rd NW.",
+    "Wi-Fi: no statement — confirm. Recording: permission not stated. Delivery: outside food catering not addressed (alcohol may not be brought onsite per the liquor license).",
+    "Event access hours: museum hours end at 16:00; the brochure's load-in/breakdown terms indicate extended access — confirm the event-access interval."
+  ],
+  "verification_question_kinds": [
+    "cost",
+    "capacity_confirm",
+    "source_conflict",
+    "transit",
+    "wifi",
+    "recording",
+    "catering_delivery",
+    "event_window"
+  ],
+  "access_issues": [],
+  "notes": [
+    "Deep-dive win: the 25.4 MB brochure PDF text was extracted at deep-dive (pypdf) — per-room capacities (Draper 60/75/100, McElreath Atrium 100, Woodruff 398 fixed seats, Cox 110, Blair ~7) + rate bands (incl. the $2,500 weekday daytime band) + liquor-license/alcohol terms resolved.",
+    "The primary capture (ahc-private-events.html) carries 0 <img> tags — photo candidates are taken from the eventective capture (5 HEAD-checked 200 image/jpeg URLs) per the AL2 photo-gap note.",
+    "The eventective capture's own JSON geocode (33.831383/-84.38506) sits ~1.1 km south of the Nominatim venue-level pin — discrepancy recorded.",
+    "No git commands run; memory_bank.md untouched (manager-owned); no cards created; other cities' trees untouched."
+  ]
+}

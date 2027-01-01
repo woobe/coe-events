@@ -1,0 +1,253 @@
+{
+  "record": "run-a-venue-deep-dive/1",
+  "city": "chicago",
+  "task": "t_923d4580",
+  "generated_at": "2026-12-06",
+  "generated_by": "jnr-research",
+  "slug_rule_note": "slug = venue name lowercased, non-alphanumerics to hyphens (Munich precedent, t_f54d3d31). The Munich batch used a country-suffixed city slug ('munich-de'); the Chicago tree uses the plain slug 'chicago' (per research/chicago/2027/candidates.json).",
+  "schema_note": "Follows the Munich precedent structure (research/munich/2027/venues/impact-hub-munich.json) with Chicago/T04 additions: (1) every photo file carries a 'view_kind' derived from filename/alt context — image content NOT visually verified (no vision tooling in this lane; allowlist decisions belong to T09/#217); (2) closed-venue rows are retained with venue_status 'closed'; (3) fused AV+Wi-Fi verification questions are split into separate screen and wifi kinds per ruling #200. All prices are USD — no FX conversion applies; rate evidence dated 2026-12-06.",
+  "event_context": "Decentralized AI Day profile (from T03 candidates.json): 50 attendees; preferred 09:00-21:00, acceptable 09:00-17:00; soft budget USD 5,000; planning year 2027; never recommend a date. No scoring in this lane.",
+  "slug": "mhub",
+  "name": "mHUB",
+  "city_slug": "chicago",
+  "category": "makerspace",
+  "venue_status": "open",
+  "venue_status_note": "Operating event venue: live host-an-event page (mhub.org/host-an-event, HubSpot-hosted) captured 2026-12-06 with room gallery, A/V and Wi-Fi statements and an event-space request form; home and contact pages also captured. No closure signal on any captured page.",
+  "address": "1623 W. Fulton Street, Chicago, IL 60612",
+  "address_note": "ADDRESS CONFLICT RECORDED (per T03 dispositions, not resolved): the host-an-event page states 'mHUB's address is 1623 W. Fulton Street, Chicago, IL, 60612.' while the event-space request form (resources.mhubchicago.com/page/event-space-request) shows '965 W. Chicago Ave., Chicago, IL 60642'. Nominatim resolves 'mHUB' to a dedicated node at 1623 West Fulton Street ('mHUB, 1623, West Fulton Street, Kinzie Industrial Corridor'), and the host-an-event photo alt text references 'mHUB new building at 1623 W. Fulton Street' — the Fulton address is used here as primary, with the Chicago Ave address recorded as the conflicting second source. Both addresses are ~2 miles apart; flag for verification.",
+  "address_verified_from": [
+    "captures/discovery/mhub-host-an-event.html ('mHUB's address is 1623 W. Fulton Street, Chicago, IL, 60612.')",
+    "captures/discovery/mhub-event-space-request.html ('965 W. Chicago Ave., Chicago, IL 60642' — conflicting second source)"
+  ],
+  "capacity_comfortable": 220,
+  "capacity_basis": "seated (main space) — from the event-space request form's capacity fields",
+  "capacity_note": "Event-space request form fields (mhub-host-an-event.html embedded form / request page): room_size '300 Standing' and room_capacity '220 Seated' — the main space. A second room: 'Capacity: 40 seated with partition open or 20 on each side with partition closed'. For a 50-attendee event the main space (220 seated / 300 standing) is ample; the partitioned room (40 seated) is too small alone.",
+  "capacity_public_stated": [
+    {"space": "Main space (request-form fields)", "capacity": "300 Standing / 220 Seated", "capture": "captures/discovery/mhub-host-an-event.html", "locator": "form widget data-hs-cos-field=\"room_size\" = '300 Standing'; data-hs-cos-field=\"room_capacity\" = '220 Seated'"},
+    {"space": "Partitioned room", "capacity": "40 seated with partition open or 20 on each side with partition closed", "capture": "captures/discovery/mhub-host-an-event.html", "locator": "'Capacity: 40 seated with partition open or 20 on each side with partition closed'"}
+  ],
+  "screen_status": "confirmed",
+  "wifi_status": "confirmed",
+  "catering_policy": "catering_prep_area_available",
+  "recording_suitability": "unknown",
+  "technical_facts": {
+    "screen": {
+      "status": "confirmed",
+      "evidence": "Main space: 'Full A/V system with a projector, screen, and five wireless microphones'. Second room: 'Projector, projector screen, and built-in speakers and cameras'. (Split from the fused AV/Wi-Fi question per ruling #200 — the capture states A/V and Wi-Fi as separate amenity lines.)",
+      "captures": ["captures/discovery/mhub-host-an-event.html"]
+    },
+    "wifi": {
+      "status": "confirmed",
+      "evidence": "Amenity lines 'High-speed Wi-Fi' (main space) and 'High-speed WI-FI' (second room).",
+      "captures": ["captures/discovery/mhub-host-an-event.html"]
+    },
+    "recording": {
+      "status": "unknown",
+      "evidence": "No captured page states recording/streaming permission; the main space lists 'built-in speakers and cameras' in one room, which suggests recording hardware may exist, but no policy is published — question raised rather than inferred.",
+      "captures": ["captures/discovery/mhub-host-an-event.html"]
+    },
+    "catering": {
+      "status": "catering_prep_area_available",
+      "evidence": "'Kitchen with catering prep area, two dishwashers, two sinks, and four microwaves' — a catering prep area is published as an amenity. Whether in-house catering is provided or outside caterers must be used is not stated; the 3:6-style 'bring your own' model is not described here. Question raised.",
+      "captures": ["captures/discovery/mhub-host-an-event.html"]
+    }
+  },
+  "estimated_cost_usd": null,
+  "cost_basis": "unknown",
+  "cost_local_amount": null,
+  "cost_local_currency": null,
+  "hourly_rate_usd": null,
+  "estimated_hours": null,
+  "rate_estimate_note": null,
+  "hourly_rate_local": null,
+  "rate_currency": null,
+  "cost_rate_unit": "unknown",
+  "cost_evidence": {
+    "value": null,
+    "status": "No rate published: 'For information on pricing, please submit an [event space request]' (the link target is /request-event-space). Booking is enquiry-based via the event-space request form. cost_unknown question raised.",
+    "capture": "captures/discovery/mhub-host-an-event.html",
+    "quotes": ["For information on pricing, please submit an"]
+  },
+  "booking_url": "https://mhub.org/host-an-event",
+  "booking_path": {
+    "official": {
+      "route": "Event-space request form (mhub.org/request-event-space, linked from host-an-event; the request page resources.mhubchicago.com/page/event-space-request carries 'SETTINGS.EMAIL = team@mhubchicago.com' and phone '(312) 248-8701').",
+      "capture": "captures/discovery/mhub-host-an-event.html",
+      "quotes": ["For information on pricing, please submit an"],
+      "form_capture": "captures/discovery/mhub-event-space-request.html ('SETTINGS.EMAIL = team@mhubchicago.com'; '(312) 248-8701')",
+      "phone": "(312) 248-8701",
+      "email": "team@mhubchicago.com"
+    },
+    "agency": {"route": "None — mHUB rents direct; no booking agency appears on captured pages.", "captures": []}
+  },
+  "opening_hours": "unknown — no opening/access hours published on captured pages",
+  "closing_time": null,
+  "max_booking_hours": null,
+  "event_window_status": "unknown",
+  "event_window_evidence": null,
+  "event_window": {
+    "supports_09_17_day": "unknown — no access hours or booking windows published on captured pages.",
+    "note": "Question for the venue: what are the access hours on a booked event day (preferred 09:00-21:00; acceptable 09:00-17:00)?",
+    "capture": "captures/discovery/mhub-host-an-event.html"
+  },
+  "latitude": 41.8865357,
+  "longitude": -87.6675582,
+  "geo": {
+    "method": "Nominatim geocode of the verified address (1623 W Fulton Street, Chicago, IL 60612 — the host-an-event address, recorded with the 965 W Chicago Ave conflict). Top hit is the dedicated node 'mHUB, 1623, West Fulton Street, Kinzie Industrial Corridor, Near West Side' — building-level pin.",
+    "address_verified_from": "captures/discovery/mhub-host-an-event.html ('mHUB's address is 1623 W. Fulton Street, Chicago, IL, 60612.') — conflict with captures/discovery/mhub-event-space-request.html ('965 W. Chicago Ave., Chicago, IL 60642') recorded above",
+    "nominatim_result": "Successful address query: coworking node 'mHUB, 1623, West Fulton Street, Kinzie Industrial Corridor, Near West Side, Chicago' at 41.8865357, -87.6675582.",
+    "capture": "captures/geo/mhub-nominatim.json",
+    "source_capture": "captures/discovery/mhub-host-an-event.html",
+    "failed_lookups": []
+  },
+  "photos": {
+    "operator_gallery": {
+      "source": "mHUB host-an-event page (mhub.org own-site images; 12 candidates deduped to 8 unique files by base filename + capture).",
+      "count": 8,
+      "files": [
+      {
+            "file": "Seated%20panelists%20on%20mHUB%20event%20stage-edit.jpg",
+            "url": "https://mhub.org/hubfs/Images-Graphics/12-Host%20an%20Event/Main%20Space%20Gallery/Seated%20panelists%20on%20mHUB%20event%20stage-edit.jpg",
+            "http_status": 200,
+            "verified_on": "2026-12-06",
+            "capture": "captures/discovery/mhub-host-an-event.html",
+            "view_kind": "gallery (filename/alt-derived; not visually verified)",
+            "alt": "mHUB-Climate-and-Energy-Demo-Day-2024-RUSHNU-1"
+      },
+      {
+            "file": "mHUB-2nd-Floor-conference-room-space-with-blue-couch.png",
+            "url": "https://mhub.org/hs-fs/hubfs/Web_Pages/12-Host%20an%20Event/mHUB-2nd-Floor-conference-room-space-with-blue-couch.png?width=2000&amp;height=1500&amp;name=mHUB-2nd-Floor-conference-room-space-with-blue-couch.png",
+            "http_status": 200,
+            "verified_on": "2026-12-06",
+            "capture": "captures/discovery/mhub-host-an-event.html",
+            "view_kind": "room (filename/alt-derived; not visually verified)",
+            "alt": "conference-room-small"
+      },
+      {
+            "file": "mHUB-first-floor-classroom.png",
+            "url": "https://mhub.org/hs-fs/hubfs/Web_Pages/12-Host%20an%20Event/mHUB-first-floor-classroom.png?width=2000&amp;height=1500&amp;name=mHUB-first-floor-classroom.png",
+            "http_status": 200,
+            "verified_on": "2026-12-06",
+            "capture": "captures/discovery/mhub-host-an-event.html",
+            "view_kind": "room (filename/alt-derived; not visually verified)",
+            "alt": ""
+      },
+      {
+            "file": "conference-room-large.jpg",
+            "url": "https://mhub.org/hubfs/Web_Pages/12-Host%20an%20Event/conference-room-large.jpg",
+            "http_status": 200,
+            "verified_on": "2026-12-06",
+            "capture": "captures/discovery/mhub-host-an-event.html",
+            "view_kind": "room (filename/alt-derived; not visually verified)",
+            "alt": ""
+      },
+      {
+            "file": "12-host-an-event.png",
+            "url": "https://mhub.org/hubfs/Images-Graphics/12-Host%20an%20Event/12-host-an-event.png",
+            "http_status": 200,
+            "verified_on": "2026-12-06",
+            "capture": "captures/discovery/mhub-host-an-event.html",
+            "view_kind": "event (filename/alt-derived; not visually verified)",
+            "alt": ""
+      },
+      {
+            "file": "4REV2023_SSVC8095_EDITED.jpg",
+            "url": "https://mhub.org/hs-fs/hubfs/Web_Pages/12-Host%20an%20Event/4REV2023_SSVC8095_EDITED.jpg?width=2000&amp;name=4REV2023_SSVC8095_EDITED.jpg",
+            "http_status": 200,
+            "verified_on": "2026-12-06",
+            "capture": "captures/discovery/mhub-host-an-event.html",
+            "view_kind": "event (filename/alt-derived; not visually verified)",
+            "alt": "Seated panelists on mHUB event stage-edit"
+      },
+      {
+            "file": "20231114_130227.jpg",
+            "url": "https://mhub.org/hs-fs/hubfs/Web_Pages/12-Host%20an%20Event/20231114_130227.jpg?width=2000&amp;height=1500&amp;name=20231114_130227.jpg",
+            "http_status": 200,
+            "verified_on": "2026-12-06",
+            "capture": "captures/discovery/mhub-host-an-event.html",
+            "view_kind": "event (filename/alt-derived; not visually verified)",
+            "alt": ""
+      },
+      {
+            "file": "mHUB-Chicago-event-venue-1623-W-Fulton-St.png",
+            "url": "https://mhub.org/hubfs/Web_Pages/12-Host%20an%20Event/mHUB-Chicago-event-venue-1623-W-Fulton-St.png",
+            "http_status": 200,
+            "verified_on": "2026-12-06",
+            "capture": "captures/discovery/mhub-host-an-event.html",
+            "view_kind": "event (filename/alt-derived; not visually verified)",
+            "alt": ""
+      }
+],
+      "rights": "mHUB's own site photography; no image-licence statement in the capture — research reference only.",
+      "captures": ["captures/discovery/mhub-host-an-event.html"],
+      "note": "All candidates returned HTTP 200 on HEAD check (photos-checked/all.tsv, 2026-12-06). Filenames/alt text reference the event stage, 2nd-floor conference room, first-floor classroom, conference-room-large, a 4REV Awards night ('4REV Awards in mHUB new building at 1623 W. Fulton Street in Chicago in March 2023') and the building exterior; image content not visually verified (no vision tooling in this lane). Allowlist decisions belong to T09 (#217) — candidates recorded only."
+    },
+    "wikimedia": "Not used — the operator's own gallery depicts the rooms (rule: Wikimedia only where it depicts the room).",
+    "withheld": []
+  },
+  "food_drink_checks": {
+    "venue_catering": {
+      "status": "catering_prep_area_available",
+      "detail": "'Kitchen with catering prep area, two dishwashers, two sinks, and four microwaves' — catering prep facilities are published. The mHUB page does not state whether in-house catering exists or outside caterers are required/allowed. Question raised.",
+      "capture": "captures/discovery/mhub-host-an-event.html",
+      "quotes": ["Kitchen with catering prep area, two dishwashers, two sinks, and four microwaves"]
+    },
+    "delivery_allowed": {
+      "status": "unknown",
+      "detail": "The catering prep area suggests external catering is feasible, but delivery logistics are not published.",
+      "question": "Are catering deliveries or self-arranged outside caterers allowed, and how does the catering prep area work for them?",
+      "captures": []
+    },
+    "alcohol_allowed": {
+      "status": "unknown_event_licence_question",
+      "detail": "No captured page states whether alcohol may be served at private events (the word does not appear in event content). Alcohol is an event-licence question — never assumed yes. Route: team@mhubchicago.com / (312) 248-8701 / event-space request form.",
+      "capture": "captures/discovery/mhub-event-space-request.html",
+      "question": "May alcohol be served at a privately-organised community event (which drinks, who may serve, what licence applies)?"
+    }
+  },
+  "transit": {
+    "status": "confirmed",
+    "detail": "host-an-event page: 'Located in Chicago's Near West Side at the intersection of Fulton Street and Ashland Avenue, mHUB is a 10–15-minute walk from Fulton Market and one block north of the CTA Pink & Green Line train station.' and 'Green and Pink lines stop at Ashland and Lake just one block south of mHUB. The CTA 9 bus also has a stop right in front of mHUB.' Stations: CTA Pink & Green Line (Ashland/Lake, one block south); CTA 9 bus (stop in front).",
+    "captures": ["captures/discovery/mhub-host-an-event.html"]
+  },
+  "source_url": "https://mhub.org/host-an-event",
+  "source_title": "Host an Event | Corporate Meeting Space in Chicago",
+  "source_title_note": "Recorded from the live capture (2026-12-06).",
+  "accessed_on": "2026-12-06",
+  "candidate_source": {
+    "name": "mHUB",
+    "source_url": "https://mhub.org/host-an-event",
+    "additional_sources": ["https://resources.mhubchicago.com/page/event-space-request"],
+    "accessed_on": "2026-12-06",
+    "capture": "captures/discovery/mhub-host-an-event.html",
+    "capacity_public": "'Capacity: 40 seated with partition open or 20 on each side with partition closed' (one room); event-space request form lists classroom/reception/standing configurations — request-form fields record '300 Standing' (room_size) and '220 Seated' (room_capacity) for the main space",
+    "fit_reason": "Product-development/prototyping hub 'Located near Fulton Market' hosting 'networking events, cocktail receptions, panel conversations, corporate meetings, and more'; community of 'over 270 active and alumni startups and small businesses' (request page); bookable event-space request route."
+  },
+  "sources": [
+    {"url": "https://mhub.org/host-an-event", "title": "Host an Event | Corporate Meeting Space in Chicago", "http_code": 200, "accessed_on": "2026-12-06", "capture": "captures/discovery/mhub-host-an-event.html", "role": "candidate source (discovery capture): address (1623 W. Fulton Street), partitioned-room capacity, A/V + Wi-Fi amenity lines, kitchen/catering-prep line, transit statements (Pink & Green Line, CTA 9), event-type list, pricing enquiry route, room gallery photos"},
+    {"url": "https://resources.mhubchicago.com/page/event-space-request", "title": "mHUB event space request form", "http_code": 200, "accessed_on": "2026-12-06", "capture": "captures/discovery/mhub-event-space-request.html", "role": "request-form fields ('300 Standing' room_size, '220 Seated' room_capacity), conflicting address ('965 W. Chicago Ave., Chicago, IL 60642'), contact (team@mhubchicago.com, (312) 248-8701), community size ('over 270 active and alumni startups and small businesses')"},
+    {"url": "https://mhub.org/", "title": "Innovation Hub for Physical Product Development & HardTech | mHUB", "http_code": 200, "accessed_on": "2026-12-06", "capture": "captures/venues/mhub/mhub-home.html", "role": "venue-phase capture: homepage positioning; no hours/rates"},
+    {"url": "https://mhub.org/contact", "title": "Contact mHUB", "http_code": 200, "accessed_on": "2026-12-06", "capture": "captures/venues/mhub/mhub-contact.html", "role": "venue-phase capture: contact page"},
+    {"url": "https://nominatim.openstreetmap.org/search?format=jsonv2&limit=3&addressdetails=1&q=1623+W+Fulton+St%2C+Chicago%2C+IL+60612", "title": "Nominatim geocode response (JSON)", "http_code": 200, "accessed_on": "2026-12-06", "capture": "captures/geo/mhub-nominatim.json", "role": "coordinate derivation: dedicated mHUB node at the Fulton address (conflict recorded)"}
+  ],
+  "needs_human_verify": true,
+  "verification_questions": [
+    "Address conflict: host-an-event says 1623 W. Fulton Street (60612); the request form says 965 W. Chicago Ave. (60642) — which is the current event venue? (Nominatim carries a dedicated mHUB node at 1623 W Fulton; both recorded, not resolved.)",
+    "Cost: no published rate ('For information on pricing, please submit an [event space request]') — request a written quote for the main space (220 seated / 300 standing) for a 09:00-17:00 day — within the USD 5,000 soft budget?",
+    "Alcohol: may alcohol be served at a privately-organised community event (event-licence question — never assumed)?",
+    "Catering: is there in-house catering, or are outside caterers required/allowed (the catering prep area suggests external catering is feasible)? Are deliveries allowed?",
+    "Recording: are self-run recording/streaming setups permitted (one room lists 'built-in speakers and cameras')?",
+    "Access: what are the event access hours (preferred 09:00-21:00; acceptable 09:00-17:00)?"
+  ],
+  "verification_question_kinds": ["address_conflict", "cost_unknown", "alcohol_licence", "catering_policy", "recording", "availability"],
+  "access_issues": [
+    "The event-space request page (resources.mhubchicago.com) is a HubSpot form page — its <title> is empty in the capture; content cited from the form fields and settings."
+  ],
+  "notes": [
+    "Address conflict (1623 W Fulton vs 965 W Chicago Ave) recorded per T03 dispositions, not resolved; Nominatim carries a dedicated 'mHUB' node at 1623 West Fulton Street.",
+    "Capacity figures '300 Standing' / '220 Seated' come from the request form's room_size/room_capacity widget fields — recorded as printed.",
+    "Screen and Wi-Fi are separate amenity lines in the capture; recorded as separate facts per ruling #200.",
+    "Quotes are recorded as exact substrings of the cited captures.",
+    "No git commands run; memory_bank.md untouched (manager-owned); no cards created; other cities' trees untouched."
+  ]
+}

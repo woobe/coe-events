@@ -1,0 +1,58 @@
+{
+  "budget_usd": 5000.0,
+  "city_name": "Rio de Janeiro",
+  "city_slug": "rio-de-janeiro-br",
+  "country": "Brazil",
+  "currency": "BRL",
+  "timezone": "America/Sao_Paulo",
+  "date_window": "2027-01-01 to 2027-12-31",
+  "event_duration_hours": 8,
+  "metro_radius_km": 50,
+  "metro_radius_note": "50 km metro radius is the convention used by comparable cities in this repo (Austin and Krakow city build records carry metro_radius_km: 50; Paris candidates.json applies a '50 km metro radius' filter). Rio venues within this radius are in scope for later venue cards; this card researches events only.",
+  "target_attendance": 50,
+  "target_date": null,
+  "research_completed_on": "2026-12-11",
+  "workflow_phase": "venue",
+  "currency_assumptions": [
+    "No venue costs are collected in this card (events-only scope); any future cost evidence is stored in BRL as printed by the source. No FX conversion is performed here.",
+    "No date is selected or proposed; the 2027 planning window covers the whole calendar year and Saturday events are preferred; calendar conflicts are contextual evidence only and select no event date."
+  ],
+  "holiday_and_school_context_note": "Read-only reference: plan-event/references/holiday-fragments/latam-br-ar-cl.json (card t_73f99ab2, generated 2026-12-11; re-read 2026-12-11 during RIO R1 verification, session local-7d14a736) carries scope BR (11 national public-holiday rows, 2027-01-01..2028-01-01, all attested rule_derived, including Good Friday 2027-03-26) and scope BR:rio-de-janeiro (state-network school rows: 8 attested rows dated 2027-02-11..2027-12-23, dated_table/derived_complement from Seeduc-RJ; superseding the 0-row SME-RJ state at this card's original access date, when the 2027 calendar was unpublished and the 2026 edition was Resolução SME nº 550/2025). This card did not edit, re-derive or re-verify any holiday date; the holiday layer is merged separately.",
+  "events": [
+    {"event_id": "rio-ev-pain-2027", "event_name": "PA²IN - PDE, Analysis, Artificial Intelligence and Numerics (IMPA)", "start_date": "2027-01-25", "end_date": "2027-01-29", "relevance_class": "ai", "kind": "related", "venue": "IMPA, Jardim Botânico"},
+    {"event_id": "rio-ev-witsa-gai-2027", "event_name": "WITSA Global AI Summit Rio 2027", "start_date": "2027-02-13", "end_date": "2027-02-18", "relevance_class": "ai", "kind": "related", "venue": "conflicted: Marina da Gloria vs Fairmont Rio"},
+    {"event_id": "rio-ev-sbc-2027", "event_name": "SBC Summit Rio 2027", "start_date": "2027-03-02", "end_date": "2027-03-04", "relevance_class": "other", "kind": "major_other", "venue": "Riocentro"},
+    {"event_id": "rio-ev-icaies-2027", "event_name": "ICAIES 2027 (AI for Engineering Systems)", "start_date": "2027-03-05", "end_date": "2027-03-07", "relevance_class": "ai", "kind": "related", "venue": "unpublished (Rio de Janeiro)"},
+    {"event_id": "rio-ev-aicity-2027", "event_name": "AI Cities Summit | Brazil 2027", "start_date": "2027-05-19", "end_date": "2027-05-20", "relevance_class": "ai", "kind": "related", "venue": "Sheraton Grand Rio Hotel & Resort"},
+    {"event_id": "rio-ev-websummit-2027", "event_name": "Web Summit Rio 2027", "start_date": "2027-06-14", "end_date": "2027-06-17", "relevance_class": "ai", "kind": "related", "venue": "Riocentro"},
+    {"event_id": "rio-ev-blockchainrio-2027", "event_name": "Blockchain.RIO 2027", "start_date": "2027-08-10", "end_date": "2027-08-12", "relevance_class": "crypto", "kind": "related", "venue": "ExpoRio, Cidade Nova"},
+    {"event_id": "rio-ev-riw-2027", "event_name": "Rio Innovation Week 2027 (7th edition)", "start_date": "2027-08-24", "end_date": "2027-08-27", "relevance_class": "ai", "kind": "related", "venue": "Píer Mauá"},
+    {"event_id": "rio-ev-carnaval-2027", "event_name": "Carnaval do Rio 2027", "start_date": "2027-01-16", "end_date": "2027-02-13", "relevance_class": "other", "kind": "major_other", "venue": "city-wide (Sambódromo 7-9 + 13 Feb)"},
+    {"event_id": "rio-ev-bienal-2027", "event_name": "Bienal do Livro Rio 2027 (23rd edition)", "start_date": "2027-09-03", "end_date": "2027-09-12", "relevance_class": "other", "kind": "major_other", "venue": "unconfirmed (2025: Riocentro)"}
+  ],
+  "excluded_candidates_count": 11,
+  "conflicts_summary": [
+    "Event-event: WITSA Global AI Summit (13-18 Feb 2027) starts on the same day as the Carnaval Desfile das Campeãs (13 Feb) and sits inside the broader Carnaval window (street Carnival from 16 Jan; parades 7-9 Feb) — stacked February hotel/air demand.",
+    "Event-event: SBC Summit Rio (2-4 Mar) and ICAIES (5-7 Mar) are consecutive weeks in March — sequential load, no direct date overlap.",
+    "Event-event: Blockchain.RIO (10-12 Aug) and Rio Innovation Week (24-27 Aug) both load the August window — no direct date overlap.",
+    "Event-holiday: Bienal do Livro Rio (3-12 Sep 2027) spans national holiday Independence Day, 7 Sep 2027 (BR-PUB-05, attested rule_derived, holiday-fragments/latam-br-ar-cl.json — reference only).",
+    "Internal source conflict: WITSA dates (13-18 Feb vs Assespro-RJ 15-17 Feb) and venue (Marina da Gloria vs Fairmont Rio) differ across organiser pages — carried unresolved with a verification question.",
+    "Internal source nuance: Blockchain.RIO official site prints the full 10-12 Aug window (FIF + Leaders + Main Event) while press/LinkedIn split it (FIF 10 Aug, Main Event 11-12 Aug) — complementary, flagged for confirmation.",
+    "No included event overlaps Labour Day (1 May), Tiradentes (21 Apr), Our Lady of Aparecida (12 Oct), All Souls (2 Nov), Republic Proclamation (15 Nov), Zumbi/Black Consciousness (20 Nov) or Christmas (25 Dec) per the read-only BR holiday rows."
+  ],
+  "gap_disclosure": "See events.json gap_disclosure block (searches, sites fetched, period gaps). Headline gaps: no credible in-scope events found for 1-24 Jan 2027, July 2027, or Oct-Dec 2027; Rock in Rio has NO 2027 edition (biennial, next Sep 2028); SME-RJ 2027 school calendar unpublished (0-row scope in the holiday fragment); April Feira do Livro Rio 2027 dates unconfirmed (site DNS failure at access date).",
+  "open_questions": [
+    "No date is selected or proposed; the event set is date-independent and every event retains its own verification question.",
+    "WITSA 2027 dates/venue conflict must be resolved with the organiser before any travel booking.",
+    "SBC Summit Rio 2027 public admission is not confirmed by the organiser at access date.",
+    "ICAIES 2027 venue is unpublished and its paper deadlines have passed; confirm the edition is running.",
+    "Rio Innovation Week official site was not scrapable at access date; dates rest on the organiser's LinkedIn post plus press coverage — confirm the published 2027 programme.",
+    "Bienal do Livro Rio 2027 venue is unconfirmed (2025 edition: Riocentro).",
+    "Carnaval street-blocos programme and the 2027 federal ponto-facultativo portaria are unpublished at access date (holiday dates not re-derived here).",
+    "This card covers events/calendar only; venues, photos, communities and local requirements for Rio are later cards in the 5-card per-city chain."
+  ],
+  "recommendation": {
+    "rationale": "No date or venue is selected. Ten dated 2027 events are evidenced from live captured sources (7 topic-related: 6 AI + 1 crypto; 3 major travel-impact logistics events), each with source_url, accessed_on, verbatim quoted spans and capture paths; 11 candidates were excluded with one-line reasons. Use the records and their verification questions to choose after organiser confirmations.",
+    "selected_venue": null
+  }
+}

@@ -1,0 +1,152 @@
+{
+ "city_slug": "istanbul-tr",
+ "schema_version": "2.4",
+ "host_scope": "Istanbul — Beşiktaş, Şişli, Kadıköy clusters plus two labelled adjacent-district venues (Sarıyer: Komünite Space; Güngören: AltTab Kuluçka Merkezi).",
+ "declared_gaps": [
+  {
+   "kind": "venue_lane_platforms",
+   "text": "references/venue_platforms.json has 3 active platform entries (giggster: new-york-ny-us; space-cloud: seoul-kr; tagvenue: boston-ma-us, new-york-ny-us) and no TR/Istanbul coverage, so per venue_research_quality.md the lane is web-search + operator sites only. Meetora and TurkeyEvent marketplace/aggregator listings were used as captured web sources with source_support questions where the capture is third-party.",
+   "verified_at": "2026-12-13"
+  },
+  {
+   "kind": "tool_failure",
+   "text": "web_extract probe at card start failed: the configured backend 'ddgs' is search-only (\"DuckDuckGo (ddgs) is a search-only backend and cannot extract URL content\"); per research-bundle-review-rules.md the lane fell back to curl captures and the tool failure is recorded here instead of being debugged mid-card.",
+   "verified_at": "2026-12-13"
+  },
+  {
+   "kind": "blocked_lane",
+   "text": "aitinkerers.org/all_cities — HTTP 403 Cloudflare challenge shell (5,330 bytes, \"Just a moment...\"); r.jina.ai reader fallback captured (reader=r.jina.ai, 75,152 bytes) listing the Istanbul chapter.",
+   "verified_at": "2026-12-13"
+  },
+  {
+   "kind": "blocked_lane",
+   "text": "ihg.com Holiday Inn Istanbul-Kadikoy events page — HTTP 403 (465 bytes) direct; r.jina.ai 403 twice; Wayback snapshot 20260518045310 captured (171,575 bytes) and used.",
+   "verified_at": "2026-12-13"
+  },
+  {
+   "kind": "blocked_lane",
+   "text": "odarama.com Workinton Maçka page — HTTP 403 direct; r.jina.ai 403 twice; Wayback snapshot 20260208235413 captured (852,819 bytes) and used.",
+   "verified_at": "2026-12-13"
+  },
+  {
+   "kind": "blocked_lane",
+   "text": "sanamekan.com Nisbetiye venue page — HTTP 200 JavaScript shell (62,139 bytes, 59-byte text extract); no Wayback snapshot; r.jina.ai 403 twice. Capacity/amenity figures appear only in the search-result description (unconfirmed signal).",
+   "verified_at": "2026-12-13"
+  },
+  {
+   "kind": "blocked_lane",
+   "text": "regus.com/tr/tr/istanbul/meeting-rooms and /kadikoy/meeting-rooms — JavaScript shells (957/961 bytes, 82-byte text extracts); no Wayback snapshot for the /tr/tr/istanbul page; r.jina.ai 403 twice. The Wayback snapshot 20260103183734 of regus.com/en-us/turkey/istanbul/besiktas/meeting-rooms was captured and used for the Beşiktaş record.",
+   "verified_at": "2026-12-13"
+  },
+  {
+   "kind": "blocked_lane",
+   "text": "digitalagesummit.com — HTTP 403 direct (5,210 bytes); r.jina.ai 403; Wayback snapshot 20261002075635 captured (131,888 bytes) but predates the 2027 announcement (prints the 2026 edition at Zorlu PSM and \"2027'de görüşmek üzere!\").",
+   "verified_at": "2026-12-13"
+  },
+  {
+   "kind": "blocked_lane",
+   "text": "conferencealert.com/eventdetail/2806132 (ICGAWAWL 2027) — HTTP 403 (5,300 bytes); no Wayback snapshot; r.jina.ai 403. Excluded from the events file.",
+   "verified_at": "2026-12-13"
+  },
+  {
+   "kind": "blocked_lane",
+   "text": "iaseai.org/our-programs/iaseai27 — 2,359-byte JavaScript shell (text \"IASEAI\"); Wayback snapshot 20261125204104 is a 4,393-byte archive page (6-byte text). Excluded from the events file (city unconfirmed).",
+   "verified_at": "2026-12-13"
+  },
+  {
+   "kind": "blocked_lane",
+   "text": "waset.org/conferences-in-august-2027-in-istanbul/program (ICBC organiser) — HTTP 403 (5,357 bytes) kept as a soft-failure evidence file; the two aggregator captures (conferenceindex, wiredcurrencies) carry the printed dates.",
+   "verified_at": "2026-12-13"
+  },
+  {
+   "kind": "blocked_lane",
+   "text": "hilton.com DoubleTree Moda events page — HTTP 403 (121,973-byte challenge page, no text extract); the TurkeyEvent and Hire Space captures were used instead (source_support questions retained).",
+   "verified_at": "2026-12-13"
+  },
+  {
+   "kind": "blocked_lane",
+   "text": "komunite.co — HTTP 200 but a 114-byte shell (no text); Komünite evidence comes from the luma and clauders captures.",
+   "verified_at": "2026-12-13"
+  },
+  {
+   "kind": "blocked_lane",
+   "text": "eduai.istanbul.edu.tr conference page — 5,230-byte JavaScript shell (49-byte text extract); the announcement is captured via the Okan Üniversitesi repost (okan.edu.tr/duyuru/13980) and the EduAI project page (eduaiproject.eu).",
+   "verified_at": "2026-12-13"
+  },
+  {
+   "kind": "coordinate_gap",
+   "text": "Regus Beşiktaş pin unsourced: Nominatim returned empty results for \"Yüzbaşı Kaya Aldoğan Caddesi No:4, Beşiktaş\", \"Yüzbaşı Kaya Aldoğan Caddesi, Beşiktaş\" and \"Kore Şehitleri Caddesi, Beşiktaş\" (saved captures/geo/regus-besiktas-kore-nominatim.json); latitude/longitude are null and the pin is marked unsourced.",
+   "verified_at": "2026-12-13"
+  },
+  {
+   "kind": "address_gap",
+   "text": "Holiday Inn Istanbul-Kadikoy: no address printed in the Wayback capture; the Nominatim hotel hit resolves to \"Holiday Inn Kadıköy, Poyraz Sokak, Levazım Mahallesi, Beşiktaş\" — a district mismatch with the hotel's own \"Kadikoy\" name, carried as a verification question.",
+   "verified_at": "2026-12-13"
+  },
+  {
+   "kind": "address_gap",
+   "text": "Street addresses not printed in operator captures (district/locality or Nominatim-only): Workinton Maçka, Wen Şişli (\"Halaskargazi\"), Wen Kadıköy, Harmoni İstanbul (\"Kadıköy'ün merkezinde\"), Sanamekan Nisbetiye, Marriott Sisli (embedded JSON \"Abideümi Hurriyet Caddesi No.142\" only), DoubleTree Moda (Nominatim \"31, Albay Faik Sözdener Caddesi\" only), Vesta Marmara (Nominatim \"17, Erenköy Camii Sokağı\" only), Hilton Bomonti (Nominatim \"42, Silahşör Caddesi\" only).",
+   "verified_at": "2026-12-13"
+  },
+  {
+   "kind": "closed_venues",
+   "text": "No closed venues were found among candidates at access date; every captured venue page responded (200/403/JS shell — none printed a closure notice). The closed split is therefore empty and declared here.",
+   "verified_at": "2026-12-13"
+  },
+  {
+   "kind": "event_gap",
+   "text": "Four 2027-dated event leads are excluded for lack of a capture printing their 2027 dates (IBW 2027 TBA; ICGAWAWL 403; IASEAI'27 thin shell, city unconfirmed; Digital Age Tech Summit 2027 blocked, wayback predates the announcement). See events.json excluded_candidates.",
+   "verified_at": "2026-12-13"
+  },
+  {
+   "kind": "photo_gap",
+   "text": "No visual verification in this lane: photo candidates carry filename/alt-derived view kinds only; the allowlist and visual verdicts belong to the photo card (per the T14 ruling).",
+   "verified_at": "2026-12-13"
+  },
+  {
+   "kind": "contact_masking",
+   "text": "Some operator pages obfuscate contacts at capture time: Story Roasters, İ.D.E.A. and Meetora print Cloudflare-obfuscated \"[email protected]\" (NBSP artefact inside the label — do not read as an address). Harmoni prints an unmasked phone \"+905322433272\" — no contact gap there.",
+   "verified_at": "2026-12-13"
+  }
+ ],
+ "coordinate_precision_tiers": {
+  "venue-level (Nominatim POI hit)": [
+   "DoubleTree by Hilton Istanbul - Moda",
+   "Vesta Marmara Yelken Kulübü",
+   "Hilton Istanbul Bomonti Hotel & Conference Center",
+   "Holiday Inn Istanbul - Kadikoy (district mismatch noted)"
+  ],
+  "address-level": [
+   "Umay Mekan Suadiye (housing complex resolved)"
+  ],
+  "street-level (house number not confirmed)": [
+   "Rasyo Creative Community",
+   "Kolektif House — Levent (KoLounge)",
+   "QNBEYOND",
+   "Radisson Blu Hotel Sisli",
+   "Galata Business Center — Pol Center",
+   "Wen Offices — Şişli",
+   "Kamara Ofis — Kadıköy",
+   "Story Roasters Kadıköy",
+   "Komünite Space",
+   "AltTab Kuluçka Merkezi"
+  ],
+  "locality-area (district/quarter centroid)": [
+   "Workinton Maçka Nişantaşı",
+   "Kolektif House — Süzer Plaza (Maçka)",
+   "DC Kozmos",
+   "Istanbul Marriott Hotel Sisli",
+   "Swissôtel The Bosphorus",
+   "Sanamekan Nisbetiye",
+   "Meetora — Abbasaga",
+   "Meetora — Kozyatağı",
+   "Harmoni İstanbul",
+   "İ.D.E.A. Kadıköy",
+   "Wen Offices — Kadıköy"
+  ],
+  "unsourced": [
+   "Regus Beşiktaş (Kore Şehitleri Street + Kanyon)"
+  ]
+ },
+ "photo_selections": "Candidate image lists are embedded per venue in venues.raw.json evidence.photos (status candidate/withheld with reasons); no photo was visually verified in this lane."
+}

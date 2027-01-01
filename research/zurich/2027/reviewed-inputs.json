@@ -1,0 +1,121 @@
+{
+ "schema_version": "city-reviewed-inputs/1",
+ "city_slug": "zurich-ch",
+ "event_context": {
+  "attendance": 50,
+  "duration_hours": 8,
+  "preferred_duration_hours": 12,
+  "soft_budget_usd": 5000.0,
+  "start_local": "09:00"
+ },
+ "local_requirements": {
+  "language": {
+   "claim_id": "zurich-language-1",
+   "type": "language",
+   "check_status": "unknown_no_capture",
+   "checked_on": "2026-12-14",
+   "verified_at": "2026-12-14",
+   "language": "de",
+   "needs_human_verify": true,
+   "value": {
+    "working_language": "unknown (no capture this run)",
+    "observed_rule": "unknown",
+    "state": "unknown",
+    "unknown": "The working language of Zurich community events is not evidenced by any capture in this bundle.",
+    "scope_note": "City-level claim; venue-level pages are in German and English as captured."
+   },
+   "source_title": null,
+   "source_url": null,
+   "source_locator": null,
+   "quote": null,
+   "supplementary_source_title": null,
+   "supplementary_source_url": null,
+   "supplementary_source_locator": null,
+   "supplementary_quote": null,
+   "translation_review": {
+    "decision_bearing_terms": {},
+    "gloss": "n/a",
+    "review": "no quote to review",
+    "reviewed_on": "2026-12-14"
+   },
+   "verification_questions": [
+    "What is the working language convention for Decentralized AI Day Zurich (German, English, both)?"
+   ]
+  },
+  "alcohol": {
+   "claim_id": "zurich-alcohol-1",
+   "type": "alcohol",
+   "check_status": "partial_venue_level",
+   "checked_on": "2026-12-14",
+   "verified_at": "2026-12-14",
+   "language": "de/en",
+   "needs_human_verify": true,
+   "value": {
+    "observed_rule": "City-level licence rule: unknown (no capture this run). Venue-level evidence: Giesserei Oerlikon in-house catering \"includes white and red wines, beer\" (spirits excluded); FLOR Café Bar prints a \"selected range of wines\"; several venues list a bar/kitchen. Per-venue alcohol checks are in food_drink_checks.alcohol_allowed on each venue record.",
+    "licence_route": "unknown — the Zurich/Kanton Zürich event-licence route (Kontrollstelle / gastronomy licence) is not evidenced by a capture in this run.",
+    "state": "venue-level facts captured; city-level rule unknown.",
+    "unknown": "The Kanton Zürich municipal alcohol-licence position for a privately-organised event is not stated in any capture.",
+    "scope_note": "Per-venue alcohol checks are in food_drink_checks.alcohol_allowed on each venue record."
+   },
+   "source_title": "Giesserei Oerlikon / FLOR captures",
+   "source_url": "https://www.eventbutler.ch/en/giesserei-oerlikon-events-catering-restaurant/",
+   "source_locator": "captures/venues/giesserei-oerlikon/eventbutler.html; captures/venues/flor-separee/separee.html",
+   "quote": "Ecco, white and red wines, beer, coffee and mineral water are included. Spirits and soft drinks are excluded.",
+   "supplementary_source_title": null,
+   "supplementary_source_url": null,
+   "supplementary_source_locator": null,
+   "supplementary_quote": null,
+   "translation_review": {
+    "decision_bearing_terms": {
+     "inkl. Verpflegung": "including catering/refreshments"
+    },
+    "gloss": "Venue-level drink lines noted; the city-level licence rule is untranslated because no capture carries it.",
+    "review": "venue-level quotes verified verbatim in the cited captures on 2026-12-14.",
+    "reviewed_on": "2026-12-14"
+   },
+   "verification_questions": [
+    "Which Kanton Zürich authority grants a temporary alcohol-service permit for a community event, and what is the lead time?"
+   ]
+  },
+  "food": {
+   "claim_id": "zurich-food-1",
+   "type": "food",
+   "check_status": "partial_venue_level",
+   "checked_on": "2026-12-14",
+   "verified_at": "2026-12-14",
+   "language": "de/en",
+   "needs_human_verify": true,
+   "value": {
+    "observed_rule": "City-level registration rule: unknown (no capture this run). Venue-level evidence: Swiss Game Hub \"welcome to bring your own food and drinks – catering is available on request\"; memox private bistro per the page description (\"Guests benefit from a private bistro\"); Impact Hub / Zunfthaus in-house kitchens. Per-venue food checks are in food_drink_checks on each venue record.",
+    "competent_office": "unknown — the Kanton Zürich food-business registration route is not evidenced by a capture in this run.",
+    "state": "venue-level facts captured; city-level rule unknown.",
+    "unknown": "The Kanton Zürich food-law registration position is not stated in any capture.",
+    "scope_note": "Per-venue food checks are in food_drink_checks on each venue record."
+   },
+   "source_title": "Swiss Game Hub / memox captures",
+   "source_url": "https://www.swissgamehub.com/meetingrooms",
+   "source_locator": "captures/venues/swiss-game-hub/meetingrooms.html; captures/venues/memox-europaallee/hirespace.html",
+   "quote": "You are welcome to bring your own food and drinks – catering is available on request.",
+   "supplementary_source_title": null,
+   "supplementary_source_url": null,
+   "supplementary_source_locator": null,
+   "supplementary_quote": null,
+   "translation_review": {
+    "decision_bearing_terms": {
+     "Verpflegung": "catering/refreshments"
+    },
+    "gloss": "Venue-level food-policy lines noted; the city-level registration rule is untranslated because no capture carries it.",
+    "review": "venue-level quotes verified verbatim in the cited captures on 2026-12-14.",
+    "reviewed_on": "2026-12-14"
+   },
+   "verification_questions": [
+    "Does a community event with outside catering require registration with the Kanton Zürich food authorities, and who is competent?"
+   ]
+  }
+ },
+ "holiday_layers": {
+  "CH": "national public holidays (federal — Bundesfeiertag 1 August)",
+  "CH:zurich": "school holidays (Stadt Zürich Volksschule)"
+ },
+ "notes": "R1 research inputs. Venue records (62-key) in venues/*.json; lean array in venues.raw.json; shortlist via score_venues.py (venues.shortlist.json). No date recommended."
+}

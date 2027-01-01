@@ -1,0 +1,231 @@
+{
+  "record": "run-a-venue-deep-dive/1",
+  "city": "chicago",
+  "task": "t_923d4580",
+  "generated_at": "2026-12-06",
+  "generated_by": "jnr-research",
+  "slug_rule_note": "slug = venue name lowercased, non-alphanumerics to hyphens (Munich precedent, t_f54d3d31). The Munich batch used a country-suffixed city slug ('munich-de'); the Chicago tree uses the plain slug 'chicago' (per research/chicago/2027/candidates.json).",
+  "schema_note": "Follows the Munich precedent structure (research/munich/2027/venues/impact-hub-munich.json) with Chicago/T04 additions: (1) every photo file carries a 'view_kind' derived from filename/alt context — image content NOT visually verified (no vision tooling in this lane; allowlist decisions belong to T09/#217); (2) closed-venue rows are retained with venue_status 'closed'; (3) fused AV+Wi-Fi verification questions are split into separate screen and wifi kinds per ruling #200. All prices are USD — no FX conversion applies; rate evidence dated 2026-12-06.",
+  "event_context": "Decentralized AI Day profile (from T03 candidates.json): 50 attendees; preferred 09:00-21:00, acceptable 09:00-17:00; soft budget USD 5,000; planning year 2027; never recommend a date. No scoring in this lane.",
+  "slug": "hotel-505-river-north",
+  "name": "Hotel 505 River North",
+  "city_slug": "chicago",
+  "category": "hotel-conference",
+  "venue_status": "open",
+  "venue_status_note": "Operating hotel conference venue: live Cvent venue/meeting-room pages captured 2026-12-06 (Upper Canvas meeting-room page + venue main page) publishing the room list and capacities. No closure signal on any captured page.",
+  "address": "505 North State Street, Chicago",
+  "address_note": "Cvent venue JSON: 'address1\":\"505 North State Street','city\\\":\\\"Chicago'; JSON-LD PostalAddress streetAddress '505 North State Street'; directions text: 'Hotel 505 River North is on the left at 505 North State Street.' Nominatim resolves the same address to a node named 'The Royal Sonesta Chicago River North' — the OSM name for this address differs from the captured venue name; coordinates are address-level (see geo note).",
+  "address_verified_from": [
+    "captures/discovery/hotel-505-upper-canvas.html ('address1\":\"505 North State Street' + 'Hotel 505 River North is on the left at 505 North State Street.')",
+    "captures/venues/hotel-505-river-north/hotel505-cvent-main.html (JSON-LD PostalAddress '505 North State Street')"
+  ],
+  "capacity_comfortable": 50,
+  "capacity_basis": "Upper Canvas Meeting Room capacity 50 — exactly the attendee count; larger rooms (Gallery Ballroom 2,400 sq ft etc.) available if more space is wanted",
+  "capacity_note": "Venue: 'Hotel 505 River North offers 10 meeting spaces with breakouts and can host up to 230 Guests.' (Cvent venue copy). Room data from the captures: Upper Canvas 537 sq. ft. with 'Capacity\\\":50' (discovery page) / 'capacity\\\":40' and 'capacity\\\":20' also present in the venue JSON (other rooms); Upper Canvas Terrace 425 sq ft; Contemporary Room 1,375 sq ft; Contemporary I 675 sq ft; Contemporary II 700 sq ft; Gallery Ballroom 2,400 sq ft. For a 50-attendee event: Upper Canvas (capacity 50) fits exactly; the Gallery Ballroom is the larger option. Per-room numeric capacities beyond Upper Canvas were not all extractable — recorded as partial.",
+  "capacity_public_stated": [
+    {"space": "Venue", "capacity": "10 meeting spaces, up to 230 Guests", "capture": "captures/discovery/hotel-505-upper-canvas.html", "locator": "'Hotel 505 River North offers 10 meeting spaces with breakouts and can host up to 230 Guests.'"},
+    {"space": "Upper Canvas Meeting Room", "capacity": "capacity 50; 537 sq. ft.", "capture": "captures/discovery/hotel-505-upper-canvas.html", "locator": "'Capacity\\\":50' + 'Explore Upper Canvas at Hotel 505 River North, featuring 537 sq. ft. of event sp[ace]' + 'Room size  537 sq. ft.'"},
+    {"space": "Gallery Ballroom", "capacity": "2,400 sq ft (numeric capacity not extracted)", "capture": "captures/venues/hotel-505-river-north/hotel505-cvent-main.html", "locator": "room JSON 'Gallery Ballroom' with 'totalSpace\":{\"imperialValue\":2400'"},
+    {"space": "Contemporary Room", "capacity": "1,375 sq ft (numeric capacity not extracted)", "capture": "captures/venues/hotel-505-river-north/hotel505-cvent-main.html", "locator": "room JSON 'Contemporary Room' with 'totalSpace\":{\"imperialValue\":1375'"}
+  ],
+  "screen_status": "unknown",
+  "wifi_status": "unknown",
+  "catering_policy": "unknown",
+  "recording_suitability": "unknown",
+  "technical_facts": {
+    "screen": {
+      "status": "unknown",
+      "evidence": "No captured page states screens/projectors per room. Verification question raised — split from the Wi-Fi question per ruling #200.",
+      "captures": ["captures/discovery/hotel-505-upper-canvas.html"]
+    },
+    "wifi": {
+      "status": "unknown",
+      "evidence": "No captured page states event Wi-Fi. Verification question raised — split from the screen question per ruling #200.",
+      "captures": ["captures/discovery/hotel-505-upper-canvas.html"]
+    },
+    "recording": {
+      "status": "unknown",
+      "evidence": "No captured page states recording or streaming permission.",
+      "captures": ["captures/discovery/hotel-505-upper-canvas.html"]
+    },
+    "catering": {
+      "status": "unknown",
+      "evidence": "No captured page states a catering policy. Hotel catering is not assumed; verification question raised.",
+      "captures": []
+    }
+  },
+  "estimated_cost_usd": null,
+  "cost_basis": "unknown",
+  "cost_local_amount": null,
+  "cost_local_currency": null,
+  "hourly_rate_usd": null,
+  "estimated_hours": null,
+  "rate_estimate_note": null,
+  "hourly_rate_local": null,
+  "rate_currency": null,
+  "cost_rate_unit": "unknown",
+  "cost_evidence": {
+    "value": null,
+    "status": "No rental rate published on the captured Cvent pages (venue + Upper Canvas room page — checked 2026-12-06); the pages carry enquiry/quote routes. cost_unknown question raised.",
+    "capture": "captures/discovery/hotel-505-upper-canvas.html",
+    "quotes": []
+  },
+  "booking_url": "https://www.cvent.com/venues/chicago/hotel/hotel-505-river-north/venue-b81fdc1d-fd1b-41bb-9e05-61caf428d76e",
+  "booking_path": {
+    "official": {
+      "route": "Cvent venue enquiry route (venue page captured; meeting-room page for Upper Canvas linked from it).",
+      "capture": "captures/discovery/hotel-505-upper-canvas.html",
+      "quotes": []
+    },
+    "agency": {"route": "None — the hotel rents via its Cvent venue page; no third-party agency appears on captured pages.", "captures": []}
+  },
+  "opening_hours": "unknown — no public/access hours for event hires published on captured pages",
+  "closing_time": null,
+  "max_booking_hours": null,
+  "event_window_status": "unknown",
+  "event_window_evidence": null,
+  "event_window": {
+    "supports_09_17_day": "unknown — no event access hours published on captured pages.",
+    "note": "Question for the venue: what are the meeting-room access hours on a booked day (preferred 09:00-21:00; acceptable 09:00-17:00)?",
+    "capture": "captures/discovery/hotel-505-upper-canvas.html"
+  },
+  "latitude": 41.8911493,
+  "longitude": -87.6278016,
+  "geo": {
+    "method": "Nominatim geocode of the verified address (505 North State Street, Chicago). Address verified from the Cvent venue JSON + JSON-LD BEFORE geocoding. Top hit is a hotel node at that address named 'The Royal Sonesta Chicago River North, 505, North State Street, River North' — NAME MISMATCH NOTE: OSM carries the Royal Sonesta name for this address while the captured venue calls itself 'Hotel 505 River North'; the pin is address-level (same building), the naming discrepancy is recorded, not resolved.",
+    "address_verified_from": "captures/discovery/hotel-505-upper-canvas.html ('505 North State Street') + captures/venues/hotel-505-river-north/hotel505-cvent-main.html (JSON-LD streetAddress '505 North State Street')",
+    "nominatim_result": "Successful address query: hotel node 'The Royal Sonesta Chicago River North, 505, North State Street, River North, Near North Side, Chicago' at 41.8911493, -87.6278016 (name mismatch with the captured venue name recorded).",
+    "capture": "captures/geo/hotel-505-river-north-nominatim.json",
+    "source_capture": "captures/discovery/hotel-505-upper-canvas.html",
+    "failed_lookups": []
+  },
+  "photos": {
+    "operator_gallery": {
+      "source": "Cvent venue/meeting-room pages (Hotel 505 River North).",
+      "count": 6,
+      "files": [
+      {
+            "file": "c6c18b3c9dd340cfb451aa6b5332ebfc_large!_!d70624b1614a521e70396526d79fa87c.jpg",
+            "url": "https://images.cvent.com/csn/b81fdc1d-fd1b-41bb-9e05-61caf428d76e/images/c6c18b3c9dd340cfb451aa6b5332ebfc_large!_!d70624b1614a521e70396526d79fa87c.jpg?d=384&amp;f=webp&amp;lossless=false",
+            "http_status": 200,
+            "verified_on": "2026-12-06",
+            "capture": "captures/venues/hotel-505-river-north/hotel505-cvent-main.html",
+            "view_kind": "venue photo (filename-derived; not visually verified)",
+            "alt": ""
+      },
+      {
+            "file": "9f0b7ef8d36c41eca3af348fbf7bac59_large!_!475d2aa5a342e11c5f095a96e4458733.jpg",
+            "url": "https://images.cvent.com/csn/b81fdc1d-fd1b-41bb-9e05-61caf428d76e/images/9f0b7ef8d36c41eca3af348fbf7bac59_large!_!475d2aa5a342e11c5f095a96e4458733.jpg?d=384&amp;f=webp&amp;lossless=false",
+            "http_status": 200,
+            "verified_on": "2026-12-06",
+            "capture": "captures/venues/hotel-505-river-north/hotel505-cvent-main.html",
+            "view_kind": "venue photo (filename-derived; not visually verified)",
+            "alt": ""
+      },
+      {
+            "file": "bc55c5f95b774a478a39a549c3645d05_large!_!2bac1cdf669878f1e97f808b798a217b.jpg",
+            "url": "https://images.cvent.com/csn/b81fdc1d-fd1b-41bb-9e05-61caf428d76e/images/bc55c5f95b774a478a39a549c3645d05_large!_!2bac1cdf669878f1e97f808b798a217b.jpg?d=384&amp;f=webp&amp;lossless=false",
+            "http_status": 200,
+            "verified_on": "2026-12-06",
+            "capture": "captures/venues/hotel-505-river-north/hotel505-cvent-main.html",
+            "view_kind": "venue photo (filename-derived; not visually verified)",
+            "alt": ""
+      },
+      {
+            "file": "1019a84089ea4b45b826aa6e132d1b09_large!_!37cc12a7a552e44601bcf1d6a837565e.jpg",
+            "url": "https://images.cvent.com/csn/b81fdc1d-fd1b-41bb-9e05-61caf428d76e/images/1019a84089ea4b45b826aa6e132d1b09_large!_!37cc12a7a552e44601bcf1d6a837565e.jpg?d=384&amp;f=webp&amp;lossless=false",
+            "http_status": 200,
+            "verified_on": "2026-12-06",
+            "capture": "captures/venues/hotel-505-river-north/hotel505-cvent-main.html",
+            "view_kind": "venue photo (filename-derived; not visually verified)",
+            "alt": ""
+      },
+      {
+            "file": "ce85b13c3c76463bb4462b8e29e32bf6_large!_!455527dca2288c00ff5c3165b3f416c6.jpg",
+            "url": "https://images.cvent.com/csn/b81fdc1d-fd1b-41bb-9e05-61caf428d76e/images/ce85b13c3c76463bb4462b8e29e32bf6_large!_!455527dca2288c00ff5c3165b3f416c6.jpg?d=640&amp;f=webp&amp;lossless=false",
+            "http_status": 200,
+            "verified_on": "2026-12-06",
+            "capture": "captures/venues/hotel-505-river-north/hotel505-cvent-main.html",
+            "view_kind": "room (filename/alt-derived; not visually verified)",
+            "alt": "Meeting room image"
+      },
+      {
+            "file": "dc2e7485eb6a499cb34016221e7af273_large!_!3f905d83ffec9982f29d08fd78b4e2c9.jpg",
+            "url": "https://images.cvent.com/csn/b81fdc1d-fd1b-41bb-9e05-61caf428d76e/images/dc2e7485eb6a499cb34016221e7af273_large!_!3f905d83ffec9982f29d08fd78b4e2c9.jpg?d=640&amp;f=webp&amp;lossless=false",
+            "http_status": 200,
+            "verified_on": "2026-12-06",
+            "capture": "captures/venues/hotel-505-river-north/hotel505-cvent-main.html",
+            "view_kind": "room (filename/alt-derived; not visually verified)",
+            "alt": "Meeting room image"
+      }
+],
+      "rights": "Cvent listing photography; no image-licence statement recorded — research reference only.",
+      "captures": ["captures/discovery/hotel-505-upper-canvas.html", "captures/venues/hotel-505-river-north/hotel505-cvent-main.html"],
+      "note": "All candidates returned HTTP 200 on HEAD check (photos-checked/all.tsv, 2026-12-06). Image content not visually verified (no vision tooling in this lane). Allowlist decisions belong to T09 (#217) — candidates recorded only."
+    },
+    "wikimedia": "Not used — listing photos recorded as candidates; Wikimedia only where it depicts the room (none selected).",
+    "withheld": []
+  },
+  "food_drink_checks": {
+    "venue_catering": {
+      "status": "unknown",
+      "detail": "No captured page states a catering policy. Hotel catering is not assumed.",
+      "question": "Is catering provided through the hotel, and may outside caterers be used?",
+      "captures": []
+    },
+    "delivery_allowed": {
+      "status": "unknown",
+      "detail": "Not stated on any captured page.",
+      "question": "Are catering deliveries or self-arranged outside caterers allowed for a booked event?",
+      "captures": []
+    },
+    "alcohol_allowed": {
+      "status": "unknown_event_licence_question",
+      "detail": "No captured page states whether alcohol may be served at private events. Alcohol is an event-licence question — never assumed yes; a hotel bar is never a yes by default. Route: Cvent venue enquiry.",
+      "capture": "captures/discovery/hotel-505-upper-canvas.html",
+      "question": "May alcohol be served at a privately-organised community event (which drinks, who may serve, what licence applies)?"
+    }
+  },
+  "transit": {
+    "status": "unknown",
+    "detail": "No CTA/Metra station or walking time is published on captured pages. The address is 505 North State Street, Chicago (Nominatim: River North, Near North Side).",
+    "question": "Which CTA station(s) serve 505 North State Street, and what are the walking times from each?",
+    "captures": []
+  },
+  "source_url": "https://www.cvent.com/venues/chicago/hotel/hotel-505-river-north/venue-b81fdc1d-fd1b-41bb-9e05-61caf428d76e/meetingRoom-55c7fbd4-97ce-4f51-8fba-c5ae4bfeda6e",
+  "source_title": "Upper Canvas Meeting Room at Hotel 505 River North | Chicago",
+  "source_title_note": "Recorded from the live capture of the Upper Canvas meeting-room page (2026-12-06).",
+  "accessed_on": "2026-12-06",
+  "candidate_source": {
+    "name": "Hotel 505 River North",
+    "source_url": "https://www.cvent.com/venues/chicago/hotel/hotel-505-river-north/venue-b81fdc1d-fd1b-41bb-9e05-61caf428d76e/meetingRoom-55c7fbd4-97ce-4f51-8fba-c5ae4bfeda6e",
+    "accessed_on": "2026-12-06",
+    "capture": "captures/discovery/hotel-505-upper-canvas.html",
+    "capacity_public": "Upper Canvas Meeting Room: capacity 50 (Cvent meeting-space data), 537 sq ft",
+    "fit_reason": "River North hotel that 'offers 10 meeting spaces with breakouts' (Cvent listing); the Upper Canvas Meeting Room (537 sq ft) lists capacity 50."
+  },
+  "sources": [
+    {"url": "https://www.cvent.com/venues/chicago/hotel/hotel-505-river-north/venue-b81fdc1d-fd1b-41bb-9e05-61caf428d76e/meetingRoom-55c7fbd4-97ce-4f51-8fba-c5ae4bfeda6e", "title": "Upper Canvas Meeting Room at Hotel 505 River North | Chicago", "http_code": 200, "accessed_on": "2026-12-06", "capture": "captures/discovery/hotel-505-upper-canvas.html", "role": "candidate source (discovery capture): venue JSON (address1 '505 North State Street'), '10 meeting spaces with breakouts and can host up to 230 Guests', Upper Canvas 'Capacity\":50' + '537 sq. ft.', directions text"},
+    {"url": "https://www.cvent.com/venues/chicago/hotel/hotel-505-river-north/venue-b81fdc1d-fd1b-41bb-9e05-61caf428d76e", "title": "Hotel 505 River North venue page (Cvent)", "http_code": 200, "accessed_on": "2026-12-06", "capture": "captures/venues/hotel-505-river-north/hotel505-cvent-main.html", "role": "venue-phase capture: room list JSON (Upper Canvas 537, Upper Canvas Terrace 425, Contemporary Room 1,375, Contemporary I 675, Contemporary II 700, Gallery Ballroom 2,400), JSON-LD PostalAddress '505 North State Street', capacity fields (50/40/20)"},
+    {"url": "https://nominatim.openstreetmap.org/search?format=jsonv2&limit=3&addressdetails=1&q=505+N+State+St%2C+Chicago%2C+IL", "title": "Nominatim geocode response (JSON)", "http_code": 200, "accessed_on": "2026-12-06", "capture": "captures/geo/hotel-505-river-north-nominatim.json", "role": "coordinate derivation: address-level hotel node (OSM name 'The Royal Sonesta Chicago River North' — mismatch recorded)"}
+  ],
+  "needs_human_verify": true,
+  "verification_questions": [
+    "Cost: no published rate — request a written quote (Cvent route) for the Upper Canvas (capacity 50) or Gallery Ballroom for a 09:00-17:00 day — within the USD 5,000 soft budget?",
+    "Capacity: Upper Canvas lists capacity 50 (exactly the attendee count) — confirm whether a slightly larger room is advisable; extract per-room numeric capacities for the remaining 9 spaces.",
+    "Alcohol: may alcohol be served at a privately-organised community event (event-licence question — never assumed; a hotel bar is never a yes by default)?",
+    "Catering: is there a catering policy (hotel catering, approved list, outside caterers), and are deliveries allowed?",
+    "Screen/Wi-Fi/recording: what AV (screen/projector), Wi-Fi and recording provisions exist per room? (Fused question split per ruling #200.)",
+    "Access: what are the meeting-room access hours on a booked day (preferred 09:00-21:00; acceptable 09:00-17:00)?",
+    "Venue name: OSM carries 'The Royal Sonesta Chicago River North' for 505 North State Street while the venue calls itself 'Hotel 505 River North' — confirm the current brand/operating name (recorded, not resolved).",
+    "Transit: which CTA station(s) serve 505 North State Street?"
+  ],
+  "verification_question_kinds": ["cost_unknown", "capacity_confirm", "alcohol_licence", "catering_policy", "screen", "wifi", "recording", "availability", "venue_name_conflict", "location"],
+  "access_issues": [],
+  "notes": [
+    "Per-room numeric capacities beyond Upper Canvas (50/40/20 seen) were not all extractable from the cvent JSON — recorded as partial, not inferred.",
+    "The 'Standing capacity' label strings in the cvent bundle are UI translation keys (csn_search_*), not published per-room standing capacities — no standing figures recorded.",
+    "Quotes are recorded as exact substrings of the cited captures (escaped-quote forms preserved as in the raw JSON).",
+    "No git commands run; memory_bank.md untouched (manager-owned); no cards created; other cities' trees untouched."
+  ]
+}

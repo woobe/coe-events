@@ -1,0 +1,299 @@
+{
+  "record": "run-a-venue-deep-dive/1",
+  "city": "atlanta",
+  "task": "t_12516f07",
+  "generated_at": "2026-12-09",
+  "generated_by": "jnr-research",
+  "slug_rule_note": "slug = venue name lowercased, non-alphanumerics to hyphens (Munich precedent, t_f54d3d31; Chicago T04 convention). The Atlanta tree uses the plain city slug 'atlanta' (per research/atlanta/2027/candidates.json). Parenthetical qualifiers and em-dashes inside candidate names are hyphenated into the slug per the same rule.",
+  "schema_note": "Follows the Munich precedent structure with the Chicago T04 / Dubai T14 / Auckland T24 / Mexico T33 additions: (1) every photo file carries a 'view_kind' derived from filename/alt context — image content NOT visually verified (no vision tooling in this lane; allowlist decisions belong to the photo card, per the T14 ruling); (2) closed-venue rows are RETAINED and labelled with venue_status 'closed' per the card's closed-venue rule — never dropped; (3) fused AV+Wi-Fi verification questions are split into separate screen and wifi kinds per ruling #200. All prices are USD — no FX conversion applies (cities.json: Atlanta currency USD); rate evidence dated 2026-12-09. Discovery captures cited from research/atlanta/2027/captures/discovery/ (AL2 read-only input); deep-dive captures from research/atlanta/2027/captures/venues/ and captures/geo/.",
+  "event_context": "Decentralized AI Day profile (from AL2 candidates.json event_context): 50 attendees; preferred 09:00-21:00, acceptable 09:00-17:00 if the venue is strong; soft budget USD 5,000; planning year 2027; never recommend a date. No scoring in this lane.",
+  "slug": "chick-fil-a-college-football-hall-of-fame",
+  "name": "Chick-fil-A College Football Hall of Fame",
+  "city_slug": "atlanta",
+  "category": "museum-event-venue",
+  "venue_status": "open",
+  "venue_status_note": "Operating downtown museum venue: cfbhall.com book-event capture 2026-12-08 (HTTP 200) + cvent + vendry captures. Museum hours 'Closed Tuesdays 10:00 AM – 5:00 PM' are attraction hours.",
+  "address": "250 Marietta St NW, Atlanta, GA",
+  "address_note": "cfbhof capture: 'Address 250 Marietta St.' + 'Atlanta, GA 30313 Phone [404] 880-4800'; cvent capture FAQ: 'The venue is located at 250 Marietta St. NW in Atlanta, Georgia, but train access information is not provided.'; vendry capture: '250 Marietta Street NorthWest, Atlanta, GA' + '250 Marietta St NW, Atlanta, GA 30303, USA Downtown'. ZIP CONFLICT recorded, not resolved: 30313 (venue site + cvent) vs 30303 (vendry).",
+  "address_verified_from": [
+    "captures/discovery/cfbhof-book-event.html ('Address 250 Marietta St.' + 'Atlanta, GA 30313 Phone [404] 880-4800')",
+    "captures/discovery/cfbhof-cvent.html (FAQ '250 Marietta St. NW in Atlanta, Georgia')",
+    "captures/discovery/cfbhof-vendry.html ('250 Marietta Street NorthWest, Atlanta, GA')"
+  ],
+  "capacity_comfortable": 75,
+  "capacity_basis": "Temp Space 'Max Seated: 75' (vendry) + 'Perfect for business meetings, presentations, and small receptions for 75 or less.' (vendry, seatingCapacity 75) — the smallest published room covering 50; Game Day Theater 150 seated (vendry + cvent + book-event 'Theater 150') as an alternative.",
+  "capacity_note": "Vendry per-room: 'Playing Field Max Seated: 1,400 Max Standing: 1,330 The Quad Max Seated: 350 Max Standing: 600 Game Day Theater Max Seated: 150 Hall of Fame Rotunda Max Seated: 200 Max Standing: 300 Temp Space Max Seated: 75' + '# of Spaces 5 Space s Capacity Max Seated: 1400 Max Standing: 1330' (venue-wide). Vendry Playing Field JSON: 'layoutTheaterCapacity\":1400 ...layoutSchoolroomCapacity\":600 ...layoutReceptionCapacity\":1330 ...layoutBanquetCapacity\":900' + combinedSeatingCapacity 1400 / standing 1330. Book-event capture: 'The Playing Field Dynamic Playing Field Theater 800 | Banquet 525 | Reception 800 *for additional guest count please contact' + 'The Rotunda Prestigious Downtown Skyline View Banquet 100 | Reception 150' + 'The Quad Entrance to a Legendary Event Theater 200 | Reception 400' + 'The Theater Dynamic AV Presentations Theater 150' + '50,000 sq ft of event space'. Cvent: 'a 45-yard indoor Playing Field that can accommodate approximately 900 people for a sit-down meal and up to 1,450 people for a reception' + 'the ultra-high-definition theater will be able to accommodate 150 people for corporate meetings and presentations' + 'Standing capacity 1,330 Seating capacity 10,000' (venue-wide; 10,000 unreconciled with room-level maxima — conflict recorded) + 'Total meeting space 28,000 sq.' + 'Meeting rooms 5' + 'Largest room 6,981 sq.' + 'The nearest major airport is 12 miles / 19.3 km away.' CONFLICTS recorded, not resolved: Playing Field book-event 'Theater 800 | Banquet 525 | Reception 800' vs cvent '900 sit-down / 1,450 reception' vs vendry '1,400 seated / 1,330 standing'; Rotunda book-event 'Banquet 100 | Reception 150' vs vendry '200 seated / 300 standing'; Quad book-event 'Theater 200 | Reception 400' vs vendry '350 seated / 600 standing'. Temp Space is a rotating-exhibit space per the vendry description ('a rotating exhibit that showcases artifacts and memorabilia').",
+  "capacity_public_stated": [
+    {
+      "space": "Temp Space (rotating exhibit)",
+      "capacity": "Max Seated: 75; 'Perfect for business meetings, presentations, and small receptions for 75 or less.'",
+      "capture": "captures/discovery/cfbhof-vendry.html",
+      "locator": "'Temp Space Max Seated: 75' + 'seatingCapacity\":75' + 'Perfect for business meetings, presentations, and small receptions for 75 or less.'"
+    },
+    {
+      "space": "Game Day Theater",
+      "capacity": "Max Seated: 150; book-event 'Theater 150'; cvent 'accommodate 150 people for corporate meetings and presentations'",
+      "capture": "captures/discovery/cfbhof-vendry.html",
+      "locator": "'Game Day Theater Max Seated: 150'"
+    },
+    {
+      "space": "Playing Field",
+      "capacity": "Max Seated: 1,400 / Max Standing: 1,330 (vendry) vs book-event 'Theater 800 | Banquet 525 | Reception 800' vs cvent '900 sit-down / 1,450 reception' — conflicts recorded",
+      "capture": "captures/discovery/cfbhof-vendry.html",
+      "locator": "'Playing Field Max Seated: 1,400 Max Standing: 1,330'"
+    },
+    {
+      "space": "Venue-wide",
+      "capacity": "Seating capacity 10,000 (cvent) — unreconciled with room-level maxima; 'Meeting rooms 5'; 'Total meeting space 28,000 sq.'; '50,000 sq ft of event space' (book-event)",
+      "capture": "captures/discovery/cfbhof-cvent.html",
+      "locator": "'Standing capacity 1,330 Seating capacity 10,000' + 'Meeting rooms 5' + 'Total meeting space 28,000 sq.'"
+    }
+  ],
+  "screen_status": "confirmed",
+  "wifi_status": "unknown",
+  "catering_policy": "unknown",
+  "recording_suitability": "unknown",
+  "technical_facts": {
+    "screen": {
+      "status": "confirmed",
+      "evidence": "Book-event capture: 'The Theater Dynamic AV Presentations Theater 150' (Dynamic AV); cvent: 'the ultra-high-definition theater' — theater/AV spaces published. (Split from the fused AV/Wi-Fi question per ruling #200.)",
+      "captures": [
+        "captures/discovery/cfbhof-book-event.html",
+        "captures/discovery/cfbhof-cvent.html"
+      ]
+    },
+    "wifi": {
+      "status": "unknown",
+      "evidence": "cvent FAQ 'Does Venue College Football Hall Of Fame have free Wi-Fi? No Information Available'; cvent amenity list names 'Internet access' (platform list). Question at deep-dive.",
+      "captures": [
+        "captures/discovery/cfbhof-cvent.html"
+      ]
+    },
+    "recording": {
+      "status": "unknown",
+      "evidence": "No captured page states recording or streaming permission.",
+      "captures": [
+        "captures/discovery/cfbhof-book-event.html"
+      ]
+    },
+    "catering": {
+      "status": "unknown",
+      "evidence": "AL2: 'catering not stated in the captured pages (the cvent capture lists \"Catering\" only as a preferred-vendor category)'. cvent amenity list names 'Onsite catering' + 'Alcohol (Preferred vendors)' + 'Alcohol allowed' (platform list). Question at deep-dive.",
+      "captures": [
+        "captures/discovery/cfbhof-cvent.html"
+      ]
+    }
+  },
+  "estimated_cost_usd": null,
+  "cost_basis": "No rental rate in any capture ('Request Pricing' route on vendry; 'Book Now' on the venue site). Question at deep-dive: per-room hire rates.",
+  "cost_local_amount": null,
+  "cost_local_currency": "USD",
+  "hourly_rate_usd": null,
+  "estimated_hours": null,
+  "rate_estimate_note": "No published rate — vendry 'Request Pricing'; venue site 'Book Now' form.",
+  "hourly_rate_local": null,
+  "rate_currency": "USD",
+  "cost_rate_unit": "unknown",
+  "cost_evidence": {
+    "value": null,
+    "status": "No published rate in any capture.",
+    "capture": "captures/discovery/cfbhof-book-event.html",
+    "quotes": []
+  },
+  "booking_url": "https://www.cfbhall.com/book-event/",
+  "booking_path": {
+    "official": {
+      "route": "'404-880-4858 | events@cfbhall.com' + 'Phone [404] 880-4800' + 'Fill out the form below to discover how you can host your special event with us!' + 'Book Now'.",
+      "capture": "captures/discovery/cfbhof-book-event.html",
+      "quotes": [
+        "Fill out the form below to discover how you can host your special event with us!"
+      ],
+      "phone": "404-880-4858",
+      "email": "events@cfbhall.com"
+    },
+    "agency": {
+      "route": "Vendry venue page ('Request Pricing' route).",
+      "captures": [
+        "captures/discovery/cfbhof-vendry.html"
+      ]
+    }
+  },
+  "opening_hours": "Attraction hours (not event access): 'HALL OF FAME HOURS Closed Today Closed Tuesdays 10:00 AM – 5:00 PM Last ticket at 4:30 p.m. *Hours are subject to change. Select spaces may be closed for private events.' (book-event capture). No published event-access interval.",
+  "closing_time": null,
+  "max_booking_hours": null,
+  "event_window_status": "unknown",
+  "event_window_evidence": null,
+  "event_window": {
+    "supports_09_17_day": "unknown — no published interval",
+    "supports_preferred_09_21": "unknown — no published interval",
+    "note": "Museum hours are attraction hours; 'Select spaces may be closed for private events.'",
+    "capture": "captures/discovery/cfbhof-book-event.html"
+  },
+  "latitude": 33.7600839,
+  "longitude": -84.3953962,
+  "geo": {
+    "method": "Nominatim geocode of the verified address (250 Marietta St NW, Atlanta, GA). Address verified from the venue-site capture + cvent FAQ + vendry BEFORE geocoding (zip conflict 30313/30303 recorded). Top hit is the venue-level feature 'College Football Hall of Fame, 250, Marietta Street Northwest' — venue-level pin.",
+    "address_verified_from": "captures/discovery/cfbhof-book-event.html ('250 Marietta St.' / 30313) + cfbhof-cvent.html FAQ + cfbhof-vendry.html (zip conflict 30313 vs 30303 recorded)",
+    "nominatim_result": "Successful query: top hit 'College Football Hall of Fame, 250, Marietta Street Northwest, Atlanta' at 33.7600839, -84.3953962 (venue-level pin).",
+    "capture": "captures/geo/chick-fil-a-college-football-hall-of-fame-nominatim.json",
+    "source_capture": "captures/discovery/cfbhof-book-event.html",
+    "failed_lookups": []
+  },
+  "photos": {
+    "operator_gallery": {
+      "source": "Chick-fil-A College Football Hall of Fame own-site/listing photo candidates (primary discovery capture img tags; HEAD-checked 2026-12-09).",
+      "count": 4,
+      "files": [
+        {
+          "file": "captial_Container_option_c.png",
+          "url": "https://www.cfbhall.com/images/captial_Container_option_c.png",
+          "http_status": 200,
+          "verified_on": "2026-12-09",
+          "capture": "captures/discovery/cfbhof-book-event.html",
+          "view_kind": "venue photo (filename-derived; not visually verified)",
+          "alt": "Capital of College Football"
+        },
+        {
+          "file": "bookevent_rotator1.jpg",
+          "url": "https://www.cfbhall.com/media/tvapt4zt/bookevent_rotator1.jpg?width=1200&amp;format=webp&amp;v=1d9fb96b4279760",
+          "http_status": 200,
+          "verified_on": "2026-12-09",
+          "capture": "captures/discovery/cfbhof-book-event.html",
+          "view_kind": "venue photo (filename-derived; not visually verified)",
+          "alt": "Bookevent Rotator1"
+        },
+        {
+          "file": "bookevent_rotator2.jpg",
+          "url": "https://www.cfbhall.com/media/nzfligqy/bookevent_rotator2.jpg?width=1200&amp;format=webp&amp;v=1d9fb96b90b4510",
+          "http_status": 200,
+          "verified_on": "2026-12-09",
+          "capture": "captures/discovery/cfbhof-book-event.html",
+          "view_kind": "venue photo (filename-derived; not visually verified)",
+          "alt": "Bookevent Rotator2"
+        },
+        {
+          "file": "atltourchamp-70.jpg",
+          "url": "https://www.cfbhall.com/media/n32di4ca/atltourchamp-70.jpg?width=1200&amp;format=webp&amp;v=1d960c4d66a7da0",
+          "http_status": 200,
+          "verified_on": "2026-12-09",
+          "capture": "captures/discovery/cfbhof-book-event.html",
+          "view_kind": "venue photo (filename-derived; not visually verified)",
+          "alt": "Atltourchamp 70"
+        }
+      ],
+      "rights": "Operator/listing photography; no image-licence statement in the capture — research reference only.",
+      "captures": [
+        "captures/discovery/cfbhof-book-event.html"
+      ],
+      "note": "Candidates + view kinds only (filename/alt-derived, NOT visually verified; no vision tooling in this lane). Allowlist + visual verification belong to the photo card, per the T14 ruling."
+    },
+    "wikimedia": "Not used — operator/listing candidates recorded; Wikimedia only where it depicts the room (none selected).",
+    "withheld": []
+  },
+  "food_drink_checks": {
+    "venue_catering": {
+      "status": "unknown",
+      "detail": "Catering not stated in the venue-site capture; cvent amenity list names 'Onsite catering' + 'Alcohol (Preferred vendors)' (platform list). Question at deep-dive: does the venue provide catering or a preferred caterer list?",
+      "captures": [
+        "captures/discovery/cfbhof-cvent.html"
+      ]
+    },
+    "delivery_allowed": {
+      "status": "unknown",
+      "detail": "Not stated in any capture.",
+      "question": "May outside catering/delivery be brought in?",
+      "captures": []
+    },
+    "alcohol_allowed": {
+      "status": "unknown",
+      "detail": "Unknown — event-licence question; never a desk assignment. Route: venue events office + City of Atlanta event permits for the captured address (250 Marietta St NW, Atlanta, GA); the tax office at the address is not stated in any capture — verify, never a desk assignment. cvent amenity list names 'Alcohol allowed' + 'Alcohol (Preferred vendors)' (platform list) — confirm event-service terms.",
+      "captures": [
+        "captures/discovery/cfbhof-cvent.html"
+      ],
+      "question": "Event-licence terms for a community event?"
+    }
+  },
+  "transit": {
+    "status": "unknown",
+    "detail": "cvent capture: 'The venue is located at 250 Marietta St. NW in Atlanta, Georgia, but train access information is not provided.' — explicit unknown. No station named in any capture.",
+    "question": "Confirm the nearest MARTA station for 250 Marietta St NW.",
+    "captures": [
+      "captures/discovery/cfbhof-cvent.html"
+    ]
+  },
+  "source_url": "https://www.cfbhall.com/book-event/",
+  "source_title": "Rent the College Football Hall of Fame | College Football Hall of Fame",
+  "source_title_note": "Recorded from the live capture (2026-12-08).",
+  "accessed_on": "2026-12-09",
+  "candidate_source": {
+    "name": "Chick-fil-A College Football Hall of Fame",
+    "source_url": "https://www.cfbhall.com/book-event/",
+    "additional_sources": [
+      "https://www.cvent.com/venues/atlanta/special-event-venue/college-football-hall-of-fame/venue-85f207fe-3213-4d08-8867-640057934426",
+      "https://thevendry.com/venue/25526/college-football-hall-of-fame-atlanta-ga"
+    ],
+    "accessed_on": "2026-12-08",
+    "capture": "captures/discovery/cfbhof-book-event.html",
+    "capacity_public": "vendry per-room (Playing Field 1,400/1,330; Quad 350/600; Game Day Theater 150; Rotunda 200/300; Temp Space 75); book-event per-space bands; cvent venue-wide 'Standing capacity 1,330 Seating capacity 10,000' (conflict recorded).",
+    "fit_reason": "Downtown museum venue with per-room published capacities that bracket the 50-person target (Temp Space 75 seated; Game Day Theater 150). Zip conflict 30313 vs 30303 recorded, not resolved."
+  },
+  "sources": [
+    {
+      "url": "https://www.cfbhall.com/book-event/",
+      "title": "Rent the College Football Hall of Fame",
+      "http_code": 200,
+      "accessed_on": "2026-12-08",
+      "capture": "captures/discovery/cfbhof-book-event.html",
+      "role": "candidate source: per-space bands (Playing Field/Rotunda/Quad/Theater), '50,000 sq ft of event space', address '250 Marietta St.' + 30313 + phone, '404-880-4858 | events@cfbhall.com', museum hours 'Closed Tuesdays 10:00 AM – 5:00 PM'",
+      "role_extra": null
+    },
+    {
+      "url": "https://www.cvent.com/venues/atlanta/special-event-venue/college-football-hall-of-fame/venue-85f207fe-3213-4d08-8867-640057934426",
+      "title": "College Football Hall Of Fame | Cvent",
+      "http_code": 200,
+      "accessed_on": "2026-12-08",
+      "capture": "captures/discovery/cfbhof-cvent.html",
+      "role": "additional source: '900 sit-down / 1,450 reception' Playing Field, 'theater ... 150 people', 'Standing capacity 1,330 Seating capacity 10,000', 'Meeting rooms 5', 'Total meeting space 28,000 sq.', 'Largest room 6,981 sq.', FAQ address + 'train access information is not provided', Wi-Fi FAQ 'No Information Available', amenity list 'Onsite catering / Alcohol allowed / Alcohol (Preferred vendors) / Internet access'"
+    },
+    {
+      "url": "https://thevendry.com/venue/25526/college-football-hall-of-fame-atlanta-ga",
+      "title": "College Football Hall of Fame (Vendry)",
+      "http_code": 200,
+      "accessed_on": "2026-12-08",
+      "capture": "captures/discovery/cfbhof-vendry.html",
+      "role": "additional source: per-room 'Max Seated/Max Standing' list incl. Temp Space 75 + 'Perfect for business meetings, presentations, and small receptions for 75 or less.' + Playing Field layout JSON + 'Request Pricing' + address '250 Marietta Street NorthWest, Atlanta, GA' + '30303, USA Downtown'"
+    },
+    {
+      "url": "https://nominatim.openstreetmap.org/search?format=jsonv2&limit=3&addressdetails=1&q=250+Marietta+St+NW%2C+Atlanta%2C+GA",
+      "title": "Nominatim geocode response (JSON)",
+      "http_code": 200,
+      "accessed_on": "2026-12-09",
+      "capture": "captures/geo/chick-fil-a-college-football-hall-of-fame-nominatim.json",
+      "role": "coordinate derivation: venue-level pin at the verified address"
+    }
+  ],
+  "needs_human_verify": true,
+  "verification_questions": [
+    "Cost: no published rate — confirm 2027 per-room hire rates (Temp Space 75 / Game Day Theater 150 are the fit candidates).",
+    "Capacity: per-space conflicts (Playing Field 800/525/800 book-event vs 900/1,450 cvent vs 1,400/1,330 vendry; Rotunda 100/150 vs 200/300; Quad 200/400 vs 350/600) + venue-wide 'Seating capacity 10,000' unreconciled — confirm room-level figures.",
+    "Address: zip conflict 30313 (venue site + cvent) vs 30303 (vendry) — confirm the 2027 zip for permits.",
+    "Transit: cvent FAQ 'train access information is not provided' — confirm the nearest MARTA station.",
+    "Catering: does the venue provide catering or a preferred list? Alcohol: event-licence terms (route stated). Wi-Fi: cvent FAQ 'No Information Available'. Recording: permission not stated."
+  ],
+  "verification_question_kinds": [
+    "cost",
+    "capacity_confirm",
+    "address_conflict",
+    "transit",
+    "catering_list",
+    "alcohol_licence_confirm",
+    "wifi",
+    "recording"
+  ],
+  "access_issues": [],
+  "notes": [
+    "Deep-dive win: the vendry per-room list (incl. Temp Space 'Max Seated: 75' + 'small receptions for 75 or less') is captured and carries the smallest room-level figure covering 50; the Playing Field layout JSON (theater 1400/schoolroom 600/reception 1330/banquet 900) is captured.",
+    "The 'Temp Space' is a rotating-exhibit space per the vendry description — confirm its 2027 availability for a corporate day.",
+    "No git commands run; memory_bank.md untouched (manager-owned); no cards created; other cities' trees untouched."
+  ]
+}

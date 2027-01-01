@@ -1,0 +1,247 @@
+{
+  "record": "run-a-venue-deep-dive/1",
+  "city": "dubai",
+  "task": "t_bc6a7bdf",
+  "generated_at": "2026-12-07",
+  "generated_by": "jnr-research",
+  "slug_rule_note": "slug = venue name lowercased, non-alphanumerics to hyphens (Munich precedent, t_f54d3d31).",
+  "schema_note": "Follows the Munich precedent structure (research/munich/2027/venues/impact-hub-munich.json) and the Chicago T04 set (research/chicago/2027/venues/). Deep-dive research record; the authoritative store-schema gate is the later deep-dive->store bridge.",
+  "event_context": {
+    "event": "Decentralized AI Day",
+    "attendance_target": "50 attendees (T13 card)",
+    "time_window": "preferred 09:00-21:00; acceptable 09:00-17:00 (T13 card common research rules)",
+    "soft_budget_usd": 5000,
+    "planning_year": 2027,
+    "date_rule": "never recommend a date (T13 card)",
+    "source": "T13 card body (global card contract + common research rules) and memory_bank.md per-city pipeline"
+  },
+  "slug": "renaissance-business-bay",
+  "name": "Renaissance Business Bay Hotel Dubai",
+  "city_slug": "dubai",
+  "category": "hotel-conference",
+  "venue_status": "open",
+  "venue_status_note": "Open. The hotel's own Marriott events page is captured with a full JSON-LD MeetingRoom list (capacities per room) and an RFP route.",
+  "address": "Al Abraj Street, Marasi Drive, Business Bay, Dubai (JSON-LD streetAddress); phone +971 4-873 3333",
+  "address_note": "District verified from the hotel's own JSON-LD ('Al Abraj Street, Marasi Drive, Business Bay') and the Nominatim hit (مشي القناة / الخليج التجاري labels).",
+  "address_verified_from": [
+    "captures/venues/renaissance-business-bay/events.html (JSON-LD address)"
+  ],
+  "capacity_comfortable": 50,
+  "capacity_basis": "venue_claim — the hotel's own JSON-LD publishes Amwaj Ballroom 1 with cap=50 (1228.2 sq ft), an exact match; its setup table adds \"Theater 50 Schoolroom 50 Conference 36 U-Shape 32 Reception 45 Banquet 40\" for the same room. Larger: Amwaj Ballroom 250 (Theater 200 / Schoolroom 240 / Conference 220 / Reception 250 / Banquet 240); Amwaj Ballroom 2: 130; Marasi: 60; Amwaj 3: 25; Marasi 1-9: 12-20; Marasi 3: 20. FAQ: 13 event rooms.",
+  "capacity_note": "13 event rooms per the venue FAQ; 'Over 1,400 sqm of event space' and 'Event spaces with Natural Daylight overlooking the Dubai Water Canal and the City' (events page).",
+  "capacity_public_stated": [
+    {
+      "space": "Amwaj Ballroom 1",
+      "capacity": "cap=50 (1228.2 sq ft); Theater 50 / Schoolroom 50 / Conference 36 / U-Shape 32 / Reception 45 / Banquet 40",
+      "capture": "captures/venues/renaissance-business-bay/events.html",
+      "locator": "JSON-LD MeetingRoom + setup table"
+    },
+    {
+      "space": "Amwaj Ballroom",
+      "capacity": "250; Theater 200 / Schoolroom 240 / Conference 220 / Reception 250 / Banquet 240",
+      "capture": "captures/venues/renaissance-business-bay/events.html",
+      "locator": "JSON-LD MeetingRoom + setup table"
+    },
+    {
+      "space": "Amwaj Ballroom 2 / 3",
+      "capacity": "130 / 25",
+      "capture": "captures/venues/renaissance-business-bay/events.html",
+      "locator": "JSON-LD MeetingRoom list"
+    },
+    {
+      "space": "Marasi rooms",
+      "capacity": "Marasi 12-20 (x9); Marasi 60; Marasi 3 20",
+      "capture": "captures/venues/renaissance-business-bay/events.html",
+      "locator": "JSON-LD MeetingRoom list"
+    },
+    {
+      "space": "Total",
+      "capacity": "\"13 event rooms\" (FAQ); \"Over 1,400 sqm of event space\"",
+      "capture": "captures/venues/renaissance-business-bay/events.html",
+      "locator": "FAQ + events page body"
+    }
+  ],
+  "screen_status": "confirmed (partial spec) — the hotel's AV list includes \"Film Projector with Screen\", \"LCD Panel\", \"LCD Projector\", \"Overhead Projector\", \"PA System\", \"TV\", \"Videoconferencing\" (events page amenities list); no resolution/spec detail",
+  "wifi_status": "confirmed — the same amenities list includes \"Wireless I[nternet]\" (Wireless Internet)",
+  "catering_policy": "in-house — \"Customized dining experiences by our culinary team are designed to suit every palate.\" (events page); wedding services offered; outside-caterer rules not published",
+  "recording_suitability": "partial — \"Videoconferencing\" and \"Video Camera\" appear in the AV list; recording/streaming policy not stated",
+  "technical_facts": {
+    "screen": {
+      "status": "confirmed_partial",
+      "evidence": "AV list: \"Film Projector with Screen LCD Panel LCD Projector ... Overhead Projector PA System TV Videoconferencing\" (events page).",
+      "captures": [
+        "captures/venues/renaissance-business-bay/events.html"
+      ]
+    },
+    "wifi": {
+      "status": "confirmed",
+      "evidence": "AV/amenities list includes \"Wireless I[nternet]\" (events page).",
+      "captures": [
+        "captures/venues/renaissance-business-bay/events.html"
+      ]
+    },
+    "recording": {
+      "status": "unknown",
+      "evidence": "Videoconferencing/Video Camera in AV list; recording policy not stated.",
+      "captures": [
+        "captures/venues/renaissance-business-bay/events.html"
+      ]
+    },
+    "catering": {
+      "status": "in_house",
+      "evidence": "\"Customized dining experiences by our culinary team are designed to suit every palate.\"",
+      "captures": [
+        "captures/venues/renaissance-business-bay/events.html"
+      ]
+    }
+  },
+  "estimated_cost_usd": null,
+  "cost_basis": "gap — no AED/USD figures on the captured page; quote via the Marriott RFP route (marriott.com/meetings-events/rfp/event-profile.mi, marshaCode for this property per the T13 source URL dxbrb-renaissance-business-bay-hotel-dubai). 1 AED = 0.272294 USD (captures/venues/fx-aed-usd-2026-12-07.json, dated 2026-12-07) for any quote.",
+  "cost_local_amount": null,
+  "cost_local_currency": null,
+  "hourly_rate_usd": null,
+  "estimated_hours": null,
+  "rate_estimate_note": null,
+  "hourly_rate_local": null,
+  "rate_currency": null,
+  "cost_rate_unit": "unknown",
+  "cost_evidence": {
+    "value": null,
+    "status": "No priced terms on the captured page.",
+    "capture": "captures/venues/renaissance-business-bay/events.html",
+    "quotes": []
+  },
+  "booking_url": "https://www.marriott.com/meetings-events/rfp/event-profile.mi?marshaCode=dxbrb",
+  "booking_path": {
+    "official": {
+      "route": "Marriott events page 'click here' RFP route (event-profile.mi) per the venue FAQ; phone +971 4-873 3333.",
+      "capture": "captures/venues/renaissance-business-bay/events.html",
+      "quotes": [
+        "+971 4-873 3333"
+      ]
+    },
+    "agency": {
+      "route": null,
+      "captures": []
+    }
+  },
+  "opening_hours": "Not published in the capture.",
+  "closing_time": null,
+  "max_booking_hours": null,
+  "event_window_status": "unknown",
+  "event_window_evidence": null,
+  "event_window": {
+    "supports_09_17_day": "unknown — no access hours or booking windows published on the captured page.",
+    "note": "Question for the venue: what are the access hours on a booked event day (09:00-21:00 preferred, 09:00-17:00 acceptable)?",
+    "capture": "captures/venues/renaissance-business-bay/events.html"
+  },
+  "latitude": 25.1828443,
+  "longitude": 55.2742813,
+  "geo": {
+    "method": "Nominatim geocode after address verification. q1 'Renaissance Business Bay Hotel, Al Abraj Street, Dubai' NO_HITS; q2 'Renaissance Business Bay Hotel Dubai' hit OSM 'Renaissance Business Bay Hotel, Dubai' — name match, type=hotel.",
+    "address_verified_from": "captures/venues/renaissance-business-bay/events.html (JSON-LD address)",
+    "nominatim_result": "HIT 25.1828443,55.2742813 'Renaissance Business Bay Hotel, Dubai, مشي القناة (English: Marasi Walk), الخليج التجاري (English: Business Bay), دبي' type=hotel",
+    "capture": "captures/geo/renaissance-business-bay-nominatim.json",
+    "source_capture": "captures/venues/renaissance-business-bay/events.html",
+    "failed_lookups": [
+      "q1 NO_HITS (-attempt1.json)"
+    ]
+  },
+  "photos": {
+    "operator_gallery": {
+      "source": null,
+      "count": 0,
+      "files": [],
+      "rights": null,
+      "captures": [],
+      "note": "Saved text carries no image URLs; a gallery capture is needed (photo card #217 decides allowlist)."
+    },
+    "wikimedia": null,
+    "withheld": []
+  },
+  "food_drink_checks": {
+    "venue_catering": {
+      "status": "in_house",
+      "detail": "\"Customized dining experiences by our culinary team are designed to suit every palate.\" (events page).",
+      "capture": "captures/venues/renaissance-business-bay/events.html",
+      "question": "What are the 2027 meeting-package/catering rates for Amwaj Ballroom 1 (50 pax)?"
+    },
+    "delivery_allowed": {
+      "status": "unknown",
+      "detail": "Not stated.",
+      "question": "Are catering deliveries and self-arranged outside caterers allowed for a booked event, and until what time?",
+      "captures": [
+        "captures/venues/renaissance-business-bay/events.html"
+      ]
+    },
+    "alcohol_allowed": {
+      "status": "unknown_event_licence_question",
+      "detail": "No alcohol statement in the capture; the hotel operates bars but a hotel bar is never a yes.",
+      "capture": "captures/venues/renaissance-business-bay/events.html",
+      "question": "May alcohol be served at a privately-organised community event (which drinks, who may serve, what licence)?"
+    }
+  },
+  "transit": {
+    "status": "likely_not_stated_by_venue",
+    "detail": "No metro/station statement in the capture. The hotel sits at Al Abraj Street / Marasi Drive, Business Bay; T13's Dubai Metro Wikipedia capture lists Business Bay station but no distance.",
+    "question": "Which Dubai Metro station do event attendees use for this Business Bay location, what is the walking connection, and what is the last-train time on the event day?",
+    "captures": [
+      "captures/venues/renaissance-business-bay/events.html",
+      "captures/discovery/dubai-metro-wikipedia.html"
+    ]
+  },
+  "source_url": "https://www.marriott.com/en/hotels/dxbrb-renaissance-business-bay-hotel-dubai/events/",
+  "source_title": "Renaissance Business Bay Hotel Dubai — Events (T13 discovery capture)",
+  "source_title_note": null,
+  "accessed_on": "2026-12-07",
+  "candidate_source": {
+    "name": "Renaissance Business Bay Hotel Dubai",
+    "source_url": "https://www.marriott.com/en/hotels/dxbrb-renaissance-business-bay-hotel-dubai/events/",
+    "accessed_on": "2026-12-07",
+    "capture": "captures/venues/renaissance-business-bay/events.html",
+    "capacity_public": "T13 lead; T14 verified the full JSON-LD room list — Amwaj Ballroom 1 cap=50 exact.",
+    "fit_reason": "T13 lead 21 (hotel-conference, Downtown/DIFC-adjacent — Business Bay); deep-dived per the card."
+  },
+  "sources": [
+    {
+      "url": "https://www.marriott.com/en/hotels/dxbrb-renaissance-business-bay-hotel-dubai/events/",
+      "title": "Renaissance Business Bay Hotel Dubai — Events (T13 capture)",
+      "http_code": "200",
+      "accessed_on": "2026-12-07",
+      "capture": "captures/venues/renaissance-business-bay/events.html",
+      "role": "primary: JSON-LD MeetingRoom capacities + setup tables, AV/wireless list, catering line, 13-room FAQ, RFP route"
+    },
+    {
+      "url": "https://nominatim.openstreetmap.org",
+      "title": "Nominatim geo (T14)",
+      "http_code": "200",
+      "accessed_on": "2026-12-07",
+      "capture": "captures/geo/renaissance-business-bay-nominatim.json",
+      "role": "geo pin (name match, type=hotel) + Business Bay district label"
+    }
+  ],
+  "needs_human_verify": true,
+  "verification_questions": [
+    "What are the 2027 rates (meeting package / venue hire) for Amwaj Ballroom 1 at 50 pax?",
+    "What catering minimums/charges apply, and are outside caterers/deliveries allowed?",
+    "May alcohol be served at a privately-organised event (which drinks, who may serve, what licence)?",
+    "What is the screen/projector spec and is Wi-Fi confirmed for the Amwaj rooms?",
+    "May we record/stream our session?",
+    "What event access hours are available on a booked day (09:00-21:00 preferred, 09:00-17:00 acceptable)?",
+    "Which Dubai Metro station do attendees use and what is the walking distance/last train?"
+  ],
+  "verification_question_kinds": [
+    "cost_unknown",
+    "catering_policy",
+    "delivery",
+    "alcohol_licence",
+    "recording",
+    "availability",
+    "location"
+  ],
+  "access_issues": [],
+  "notes": [
+    "Rule #168 glosses: مشي القناة = Marasi Walk; الخليج التجاري = Business Bay. 'Amwaj' (أمواج) = 'waves'; 'Marasi' (مراسي) = 'moorings/anchors' — proper room names.",
+    "The AV list string is truncated in the capture at \"Wireless I[nternet]\" — recorded as-is."
+  ]
+}

@@ -1,0 +1,153 @@
+{
+ "schema_version": "city-reviewed-inputs/1",
+ "city_slug": "amsterdam-nl",
+ "event_context": {
+  "attendance": 50,
+  "duration_hours": 8,
+  "preferred_duration_hours": 12,
+  "soft_budget_usd": 5000.0,
+  "start_local": "09:00",
+  "windows_note": "09:00-21:00 preferred; 09:00-17:00 acceptable if the venue is strong. Scoring window: 8 hours."
+ },
+ "local_requirements": {
+  "language": {
+   "claim_id": "cl-ams-language-english-events",
+   "type": "language",
+   "check_status": "partial",
+   "checked_on": "2026-12-13",
+   "verified_at": "2026-12-13",
+   "language": "nl-NL",
+   "needs_human_verify": true,
+   "value": {
+    "working_language": "English is the working language proposed for this brief (organiser choice, not a finding of legal compulsion).",
+    "observed_rule": "Dutch is the working language of the venues and communities consulted; the captured Amsterdam AI (AAI) Meetup page prints 'All our events are in English and attendance is free but please sign up in advance through Meetup.' No authority page printed an event-specific language requirement for a private event in this run.",
+    "state": "open_question",
+    "unknown": "Whether a specific venue, public-funding arrangement, or accessibility need triggers a language or interpretation requirement. Confirm with the venue and organiser.",
+    "quotes": [
+     {
+      "capture": "captures/communities/meetup_amsterdam_ai.html",
+      "quote": "All our events are in English and attendance is free but please sign up in advance through Meetup."
+     }
+    ]
+   }
+  },
+  "alcohol": {
+   "claim_id": "cl-ams-alcohol-licence-route",
+   "type": "alcohol",
+   "check_status": "partial",
+   "checked_on": "2026-12-13",
+   "verified_at": "2026-12-13",
+   "needs_human_verify": true,
+   "value": {
+    "observed_rule": "Venue-level drink provisions are printed for several venues (A'DAM Press Room 'Direct access to The Bar for breaks and drinks'; Zoku 'Eigen keukentje om eten of drinken te serveren, inclusief een eigen biertap'; IJver Achtersteven 'kan er wel een mobiele tap geplaatst worden'; Veronica Schip quotes 'drank' as a separate line). None of these is an event licence. No legal-level alcohol statement was captured in this run.",
+    "state": "open_question",
+    "unknown": "The licence route for each address (exploitatievergunning / drinking-and-entertainment law position) is not stated in any capture — verify per venue, never a desk assignment.",
+    "quotes": [
+     {
+      "capture": "captures/discovery/adam_events_meeting.html",
+      "quote": "Direct access to The Bar for breaks and drinks"
+     },
+     {
+      "capture": "captures/discovery/zoku_event_space_nl.html",
+      "quote": "Eigen keukentje om eten of drinken te serveren, inclusief een eigen biertap."
+     }
+    ]
+   }
+  },
+  "food": {
+   "claim_id": "cl-ams-food-catering-rules",
+   "type": "food",
+   "check_status": "partial",
+   "checked_on": "2026-12-13",
+   "verified_at": "2026-12-13",
+   "needs_human_verify": true,
+   "value": {
+    "observed_rule": "In-house catering is printed for Pakhuis de Zwijger ('an in-house kitchen providing breakfast, lunch, dinner, and drinks'), IJver ('Inclusief catering en personeel'), Rode Hoed/Felix Meritis/De Nieuwe Liefde (Amerpodia in-house catering), Basecamp Vuurplaats (per-person package includes coffee/tea/fruit and a full-day lunch buffet), Zoku (own kitchenette + catering options) and Highlights of Holland ('We can provide lunch, coffee, tea, drinks, and snacks'). Veronica Schip prints the opposite rule: 'Externe catering is daarom geen optie'. Delivery rules are not printed anywhere in this run.",
+    "state": "open_question",
+    "unknown": "Whether external caterers may deliver, and the approved-list position per venue. Confirm with each operator.",
+    "quotes": [
+     {
+      "capture": "captures/discovery/dezwijger_venue_rental.html",
+      "quote": "Pakhuis de Zwijger has an in-house kitchen providing breakfast, lunch, dinner, and drinks."
+     },
+     {
+      "capture": "captures/discovery/veronica_schip.html",
+      "quote": "Externe catering is daarom geen optie, tenzij het om iets gaat wat wij echt niet kunnen leveren, zoals een specifieke ceremoniële taart."
+     }
+    ]
+   }
+  }
+ },
+ "declared_gaps": [
+  "Café Soleil: the live meeting-room page redirects to trattoriaastoria.nl/?van=soleil (capture kept); the Sauna Room / Waterfront headcounts and the €250-hire figures appear only in the search snippet and are NOT capture-backed — recorded as unknown with a verification question.",
+  "NDSM Loods: capacity figures are venue-wide zone numbers (Noordstrook 6,000 / Underskate 3,000 / Theater 600 / Winterkathedraal 2,500 per the royalelocaties snippet — snippet-only); no small-room headcount is printed, so capacity_comfortable is null with basis unknown. The 'Rolstoeltoegankelijk' claim is snippet-only, not capture-backed in this run.",
+  "Dokzicht: no street address printed on the capture; the pin is a locality-area Nominatim match ('NDSM, Noord, Amsterdam').",
+  "Buro De Pijp: street address (Eerste Jan Steenstraat 72-H) comes from the geocoder match, not the capture; the Spacebase listing card prints only the name, coordinates and 'Vanaf € 4/h'.",
+  "Taalhuis Amsterdam: classroom capacity 40 is below the 50-person target (shortfall declared); prices are inside the captured Verhuurbrochure PDF and were not read in this run — cost recorded as unknown.",
+  "Venu, Kanteen25, Nieuw Dakota and Club Atelier are closed venues kept as labelled closed rows (never ranked as bookable); Venu's '~20 euros/hour' figure is a visitor-review line, not a venue claim.",
+  "Highlights of Holland: street-only address (Spaarndammerstraat, no number); the 'Accessibility' section heading carries no captured body text.",
+  "Amerpodia venues (Rode Hoed, Felix Meritis, De Nieuwe Liefde): 'Accessibility' headings with no captured body text; no Wi-Fi, transit or alcohol statements printed.",
+  "Several venues print no transit station (Rialto, Taalhuis, Stayokay, De Nieuwe Liefde, Basecamp, Zoku, Buro De Pijp, Nieuw Dakota, Club Atelier, Venu, Kanteen25, Spaces Herengracht, IJver, A'DAM events page) — each carries an explicit unknown with a verification question.",
+  "The five mandatory event sources were checked: miragather.com x3 (200 captures; 9 Amsterdam events), aitinkerers.org/all_cities (403 challenge shell on direct fetch — recorded; jina reader fallback captured; chapter page fetched directly 200), luma.com/decentralized_ai_events?period=past (200; owner's 8 past events 2025-2026, none 2027, none Amsterdam-printed). Additional calendar sources captured: createwith.com, foundercal.com, dev.events (client-rendered shell, no dated rows), conferencegrid.com (3 entries, no dates printed), luma.com/AmsterdamStartup, approck.com, founderventures.io.",
+  "Photo lane has not run: operator-gallery inventory with filename/alt-derived view kinds is recorded per venue record; no visual verification, no allowlist verdicts yet.",
+  "No registry writes were made in this run; the NL and NL:amsterdam layers were read from the approved registry verbatim."
+ ],
+ "sources": [
+  {
+   "url": "https://miragather.com",
+   "capture": "captures/calendar/miragather_home.html",
+   "http": 200,
+   "accessed_on": "2026-12-13"
+  },
+  {
+   "url": "https://miragather.com/?tab=side",
+   "capture": "captures/calendar/miragather_side.html",
+   "http": 200,
+   "accessed_on": "2026-12-13"
+  },
+  {
+   "url": "https://miragather.com/ai",
+   "capture": "captures/calendar/miragather_ai.html",
+   "http": 200,
+   "accessed_on": "2026-12-13"
+  },
+  {
+   "url": "https://aitinkerers.org/all_cities",
+   "capture": "captures/calendar/aitinkerers_all_cities.html",
+   "http": 403,
+   "accessed_on": "2026-12-13",
+   "note": "Cloudflare challenge shell; r.jina.ai fallback captured at captures/calendar/aitinkerers_all_cities_jina.txt (200)."
+  },
+  {
+   "url": "https://luma.com/decentralized_ai_events?period=past",
+   "capture": "captures/calendar/luma_decentralized_ai_past.html",
+   "http": 200,
+   "accessed_on": "2026-12-13"
+  },
+  {
+   "url": "https://amsterdam.aitinkerers.org/",
+   "capture": "captures/communities/aitinkerers_amsterdam_home.html",
+   "http": 200,
+   "accessed_on": "2026-12-13"
+  },
+  {
+   "url": "https://open.er-api.com/v6/latest/EUR",
+   "capture": "captures/venues/fx-eur-usd.json",
+   "http": 200,
+   "accessed_on": "2026-12-13",
+   "rate": 1.07961,
+   "time_last_update_utc": "Sun, 13 Dec 2026 00:02:32 +0000"
+  },
+  {
+   "url": "/home/joe/.hermes/skills/plan-event/references/school_holidays.json",
+   "capture": null,
+   "accessed_on": "2026-12-13",
+   "note": "Registry read (rows NL-PUB-01..08, NL-AMS-01..10, NL-COV-01, AMS-COV-01..11); verbatim spans copied into calendar_conflicts.json."
+  }
+ ],
+ "notes": [
+  "Research-only package for the 2027 Amsterdam venue decision. venues.raw.json (24 records) passes validate_schema.py venue with exit 0 (fresh run 2026-12-13); venues.shortlist.json is generated by score_venues.py (exit 0); per-venue deep-dive records live in venues/ and the store-schema bridge in venues-bridged/.",
+  "Coordinate provenance: every pin is read from its saved Nominatim response under captures/geo/ (24 captures + capture_manifest.tsv); no pin is fabricated.",
+  "No store or page changes, no render, no publish, no git, no registry edits, no memory_bank.md updates in this run."
+ ]
+}

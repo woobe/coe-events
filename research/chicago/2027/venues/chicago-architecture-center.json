@@ -1,0 +1,180 @@
+{
+  "record": "run-a-venue-deep-dive/1",
+  "city": "chicago",
+  "task": "t_923d4580",
+  "generated_at": "2026-12-06",
+  "generated_by": "jnr-research",
+  "slug_rule_note": "slug = venue name lowercased, non-alphanumerics to hyphens (Munich precedent, t_f54d3d31). The Munich batch used a country-suffixed city slug ('munich-de'); the Chicago tree uses the plain slug 'chicago' (per research/chicago/2027/candidates.json).",
+  "schema_note": "Follows the Munich precedent structure (research/munich/2027/venues/impact-hub-munich.json) with Chicago/T04 additions: (1) every photo file carries a 'view_kind' derived from filename/alt context — image content NOT visually verified (no vision tooling in this lane; allowlist decisions belong to T09/#217); (2) closed-venue rows are retained with venue_status 'closed'; (3) fused AV+Wi-Fi verification questions are split into separate screen and wifi kinds per ruling #200. All prices are USD — no FX conversion applies; rate evidence dated 2026-12-06.",
+  "event_context": "Decentralized AI Day profile (from T03 candidates.json): 50 attendees; preferred 09:00-21:00, acceptable 09:00-17:00; soft budget USD 5,000; planning year 2027; never recommend a date. No scoring in this lane.",
+  "slug": "chicago-architecture-center",
+  "name": "Chicago Architecture Center",
+  "city_slug": "chicago",
+  "category": "museum-gallery",
+  "venue_status": "open",
+  "venue_status_note": "Operating venue: live venue-rental page (architecture.org/visit-the-center/venue-rental) captured 2026-12-06 with three published rentable spaces, hourly rates and a named contact; a venue-phase re-fetch with a browser user agent (cac-venue-rental-ua.html) confirms the same page content plus JSON-LD hours data. No closure signal on any captured page.",
+  "address": "111 E. Wacker Dr., Chicago, IL",
+  "address_note": "Venue-rental page: 'Centrally located at 111 E. Wacker Dr., the Chicago Architecture Center is truly in the heart of downtown, near the bustling intersection of Michigan Avenue and Wacker Drive.' No ZIP code appears in the capture; Nominatim resolves the address to '111, East Upper Wacker Drive, New East Side, Loop'.",
+  "address_verified_from": [
+    "captures/discovery/cac-venue-rental.html ('Centrally located at 111 E. Wacker Dr.')",
+    "captures/venues/chicago-architecture-center/cac-venue-rental-ua.html (same page, browser-UA re-fetch)"
+  ],
+  "capacity_comfortable": 120,
+  "capacity_basis": "lecture style (Joan & Gary Gand Lecture Hall) — the published room that comfortably covers 50 attendees",
+  "capacity_note": "Three rentable spaces with published capacities: CAC Galleries 'Capacity: 300 (reception style)'; Joan & Gary Gand Lecture Hall 'Capacity: 120 (lecture style)' and 'can seat up to 140 people in various configurations'; ArcelorMittal Design Studio 'Capacity: 36 (classroom style)' (too small for 50). For a 50-attendee event the Gand Lecture Hall (120 lecture / up to 140 seated) is the fit; the Galleries (300 reception) suit a reception format. T03's candidate note said gallery capacities 'may be JS-rendered' and were then unknown — the venue-phase browser-UA capture now carries them (recorded here).",
+  "capacity_public_stated": [
+    {"space": "CAC Galleries", "capacity": "300 (reception style)", "capture": "captures/discovery/cac-venue-rental.html", "locator": "'CAC Galleries ... Capacity: 300 (reception style)'"},
+    {"space": "Joan & Gary Gand Lecture Hall", "capacity": "120 (lecture style); 'can seat up to 140 people in various configurations'", "capture": "captures/discovery/cac-venue-rental.html", "locator": "'Capacity: 120 (lecture style)' and 'The Joan & Gary Gand Lecture Hall can seat up to 140 people in various configurations'"},
+    {"space": "ArcelorMittal Design Studio", "capacity": "36 (classroom style)", "capture": "captures/discovery/cac-venue-rental.html", "locator": "'ArcelorMittal Design Studio ... Capacity: 36 (classroom style)'"},
+    {"space": "CAC Galleries (space size)", "capacity": "'more than 8,000 square feet of vibrant, interactive galleries on two floors'", "capture": "captures/discovery/cac-venue-rental.html", "locator": "'When you rent the CAC galleries, you&#8217;ll have private access to more than 8,000 square feet'"}
+  ],
+  "screen_status": "confirmed",
+  "wifi_status": "unknown",
+  "catering_policy": "unknown",
+  "recording_suitability": "confirmed_for_gand_lecture_hall",
+  "technical_facts": {
+    "screen": {
+      "status": "confirmed",
+      "evidence": "Gand Lecture Hall: 'It contains state-of-the-art audio and visual equipment, including multiple microphones and monitors' — A/V equipment is published for that room (split from the fused AV/Wi-Fi question per ruling #200; a dedicated screen/projector statement is not separately published, so 'confirmed' rests on the published audio-and-visual equipment).",
+      "captures": ["captures/discovery/cac-venue-rental.html"]
+    },
+    "wifi": {
+      "status": "unknown",
+      "evidence": "No captured page states event Wi-Fi. Verification question raised — split from the screen question per ruling #200.",
+      "captures": ["captures/discovery/cac-venue-rental.html"]
+    },
+    "recording": {
+      "status": "confirmed_for_gand_lecture_hall",
+      "evidence": "Gand Lecture Hall: 'offers recording and broadcasting capabilities for live streaming.'",
+      "captures": ["captures/discovery/cac-venue-rental.html"]
+    },
+    "catering": {
+      "status": "unknown",
+      "evidence": "No captured page states a catering policy or in-house catering. Verification question raised.",
+      "captures": ["captures/discovery/cac-venue-rental.html"]
+    }
+  },
+  "estimated_cost_usd": 4800,
+  "cost_basis": "published hourly rate card (captures/discovery/cac-venue-rental.html, accessed 2026-12-06): Joan & Gary Gand Lecture Hall — 'Price: $600 per hour', '2 hour minimum' — 8 hours (09:00-17:00) × $600 = $4,800, within the USD 5,000 soft budget. Alternatives: CAC Galleries '$2,000 per hour' with '3 hour minimum' (300 reception capacity — reception format only, and $6,000 for the 3-hour minimum, above the soft budget for a full day); ArcelorMittal Design Studio '$150 per hour' with '4 hour minimum' (36 classroom — too small for 50). No date recommended.",
+  "cost_local_amount": 4800,
+  "cost_local_currency": "USD",
+  "hourly_rate_usd": 600,
+  "estimated_hours": 8,
+  "rate_estimate_note": "Gand Lecture Hall $600/hr (2-hour minimum); CAC Galleries $2,000/hr (3-hour minimum); ArcelorMittal Design Studio $150/hr (4-hour minimum). All published per-hour rates; operational/catering add-ons not published.",
+  "hourly_rate_local": 600,
+  "rate_currency": "USD",
+  "cost_rate_unit": "hour",
+  "cost_evidence": {
+    "value": "Joan & Gary Gand Lecture Hall: 'Capacity: 120 (lecture style) Hours: Daytime and limited evening availability; 2 hour minimum Price: $600 per hour'. CAC Galleries: 'Capacity: 300 (reception style) Hours: Early mornings and evenings; 3 hour minimum Price: $2,000 per hour'. ArcelorMittal Design Studio: 'Capacity: 36 (classroom style) Hours: Limited daytime availability; 4 hour minimum Price: $150 per hour'.",
+    "capture": "captures/discovery/cac-venue-rental.html",
+    "quotes": ["Price: $600 per hour", "Price: $2,000 per hour", "Price: $150 per hour", "three spaces available to rent at the CAC, seven days a week"]
+  },
+  "booking_url": "https://www.architecture.org/visit-the-center/venue-rental",
+  "booking_path": {
+    "official": {
+      "route": "Named contact on the venue-rental page: 'For more information, contact Anna Ploegman at aploegman@architecture.org or call 312.561.2100, extension 1015.' General inquiries line (venue-phase capture): '312.922.3432' with call-center hours '9 AM - 5 PM'.",
+      "capture": "captures/discovery/cac-venue-rental.html",
+      "quotes": ["contact Anna Ploegman at aploegman@architecture.org or call 312.561.2100, extension 1015."],
+      "phone_capture": "captures/venues/chicago-architecture-center/cac-venue-rental-ua.html ('312.922.3432' General Inquiries; '9 AM - 5 PM' Call center hours)"
+    },
+    "agency": {"route": "None — the CAC rents direct; no booking agency appears on captured pages.", "captures": []}
+  },
+  "opening_hours": "'There are three spaces available to rent at the CAC, seven days a week.' Space-specific windows: 'CAC Galleries are available from 7-9am and 6-10pm Monday, Wednesday and Friday-Sunday.' (venue-phase capture); Gand Lecture Hall 'Daytime and limited evening availability'; Design Studio 'Limited daytime availability'. Full event access hours not published.",
+  "closing_time": null,
+  "max_booking_hours": null,
+  "event_window_status": "unknown",
+  "event_window_evidence": null,
+  "event_window": {
+    "supports_09_17_day": "likely for the Gand Lecture Hall ('Daytime and limited evening availability') but not explicitly stated as a 09:00-17:00 window — no booked-day access hours are published on any captured page.",
+    "note": "Question for the venue: confirm Gand Lecture Hall access hours for a 09:00-17:00 event day (preferred 09:00-21:00; acceptable 09:00-17:00), and whether evening use is possible.",
+    "capture": "captures/discovery/cac-venue-rental.html"
+  },
+  "latitude": 41.8880131,
+  "longitude": -87.6236228,
+  "geo": {
+    "method": "Nominatim geocode of the verified address (111 E. Wacker Dr., Chicago). Address verified from the venue-rental page BEFORE geocoding. Top hit is the museum node 'Chicago Architecture Center, 111, East Upper Wacker Drive, New East Side, Loop' — building-level pin.",
+    "address_verified_from": "captures/discovery/cac-venue-rental.html ('Centrally located at 111 E. Wacker Dr.')",
+    "nominatim_result": "Successful address query: museum node 'Chicago Architecture Center, 111, East Upper Wacker Drive, New East Side, Loop, Chicago' at 41.8880131, -87.6236228.",
+    "capture": "captures/geo/chicago-architecture-center-nominatim.json",
+    "source_capture": "captures/discovery/cac-venue-rental.html",
+    "failed_lookups": []
+  },
+  "photos": {
+    "operator_gallery": {
+      "source": "Chicago Architecture Center venue-rental page (venue-phase browser-UA capture; images served from images.architecture.org, alt text credits 'photo by Michael Courier' on the two labelled shots).",
+      "count": 4,
+      "files": [
+        {"file": "assets%2F...%2F662b0b1011864b4993d64b968987a613", "url": "https://images.architecture.org/api/v1/image/assets%2Fe61abde79d954ddab2b6092044c4b5a1%2F662b0b1011864b4993d64b968987a613", "http_status": 200, "verified_on": "2026-12-06", "capture": "captures/venues/chicago-architecture-center/cac-venue-rental-ua.html", "view_kind": "venue photo (no image description in capture; not visually verified)"},
+        {"file": "assets%2F...%2Fbeeb0cc7405043998efd63dcf6b15b20", "url": "https://images.architecture.org/api/v1/image/assets%2Fe61abde79d954ddab2b6092044c4b5a1%2Fbeeb0cc7405043998efd63dcf6b15b20", "http_status": 200, "verified_on": "2026-12-06", "capture": "captures/venues/chicago-architecture-center/cac-venue-rental-ua.html", "view_kind": "venue photo (no image description in capture; not visually verified)"},
+        {"file": "assets%2F...%2Fdca566643fbe458cb8a4c531fc91bf6f", "url": "https://images.architecture.org/api/v1/image/assets%2Fe61abde79d954ddab2b6092044c4b5a1%2Fdca566643fbe458cb8a4c531fc91bf6f", "http_status": 200, "verified_on": "2026-12-06", "capture": "captures/venues/chicago-architecture-center/cac-venue-rental-ua.html", "view_kind": "lecture-hall (alt 'Lecture Hall, photo by Michael Courier'; not visually verified)"},
+        {"file": "assets%2F...%2Fdce1998bc6c24967beff75d511bf46cf", "url": "https://images.architecture.org/api/v1/image/assets%2Fe61abde79d954ddab2b6092044c4b5a1%2Fdce1998bc6c24967beff75d511bf46cf", "http_status": 200, "verified_on": "2026-12-06", "capture": "captures/venues/chicago-architecture-center/cac-venue-rental-ua.html", "view_kind": "design-studio (alt 'Design Studio, photo by Michael Courier'; not visually verified)"}
+      ],
+      "rights": "Chicago Architecture Center's own site photography (alt credits 'photo by Michael Courier'); no image-licence statement in the capture — research reference only.",
+      "captures": ["captures/venues/chicago-architecture-center/cac-venue-rental-ua.html", "captures/discovery/cac-venue-rental.html"],
+      "note": "All 4 candidates returned HTTP 200 on HEAD check (photos-checked/all.tsv, 2026-12-06). The discovery-phase capture (cac-venue-rental.html) yielded 0 image candidates because its img tags use a wide attribute window; the venue-phase browser-UA capture plus a patched extractor ({0,600}→{0,3000}) recovered the 4 images.architecture.org assets. Image content not visually verified; allowlist decisions belong to T09 (#217) — candidates recorded only."
+    },
+    "wikimedia": "Not used — the operator's own gallery depicts the rooms (rule: Wikimedia only where it depicts the room).",
+    "withheld": []
+  },
+  "food_drink_checks": {
+    "venue_catering": {
+      "status": "unknown",
+      "detail": "No captured page states a catering policy (in-house, approved list, or outside caterers). Verification question raised.",
+      "question": "Is catering provided/approved through the CAC, and may outside caterers be used?",
+      "captures": []
+    },
+    "delivery_allowed": {
+      "status": "unknown",
+      "detail": "Not stated on any captured page.",
+      "question": "Are catering deliveries or self-arranged outside caterers allowed for a booked event?",
+      "captures": []
+    },
+    "alcohol_allowed": {
+      "status": "unknown_event_licence_question",
+      "detail": "No captured page states whether alcohol may be served at private events. Alcohol is an event-licence question — never assumed yes. Route: Anna Ploegman / aploegman@architecture.org / 312.561.2100 ext 1015.",
+      "capture": "captures/discovery/cac-venue-rental.html",
+      "question": "May alcohol be served at a privately-organised community event (which drinks, who may serve, what licence applies)?"
+    }
+  },
+  "transit": {
+    "status": "unknown",
+    "detail": "No CTA/Metra station or walking time is published on either captured page (venue-rental discovery + venue-phase UA re-fetch — checked 2026-12-06). The address is 111 E. Wacker Dr., Chicago (Nominatim: New East Side, Loop). Parking note: 'There are numerous parking options in the area. The closest parking is the Illinois Center Parking Garage at 111 E. Wacker, located under the CAC.'",
+    "question": "Which CTA station(s) serve 111 E. Wacker Dr., and what are the walking times from each?",
+    "captures": []
+  },
+  "source_url": "https://www.architecture.org/visit-the-center/venue-rental",
+  "source_title": "Venue Rental | Chicago Architecture Center",
+  "source_title_note": "Recorded from the live capture (2026-12-06).",
+  "accessed_on": "2026-12-06",
+  "candidate_source": {
+    "name": "Chicago Architecture Center",
+    "source_url": "https://www.architecture.org/visit-the-center/venue-rental",
+    "accessed_on": "2026-12-06",
+    "capture": "captures/discovery/cac-venue-rental.html",
+    "capacity_public": null,
+    "capacity_note": "T03 recorded capacities as not extractable at discovery time ('gallery capacities may be JS-rendered'); the venue-phase browser-UA capture (captures/venues/chicago-architecture-center/cac-venue-rental-ua.html) now carries the published figures recorded in this deep-dive.",
+    "fit_reason": "Riverfront architecture center offering 'stunning riverfront rental spaces for your next meeting, cocktail hour or special event'; 'three spaces available to rent at the CAC, seven days a week'; centrally located at 111 E. Wacker Dr."
+  },
+  "sources": [
+    {"url": "https://www.architecture.org/visit-the-center/venue-rental", "title": "Venue Rental | Chicago Architecture Center", "http_code": 200, "accessed_on": "2026-12-06", "capture": "captures/discovery/cac-venue-rental.html", "role": "candidate source (discovery capture): address, three rentable spaces with capacities/hours/prices, contact (Anna Ploegman, aploegman@architecture.org, 312.561.2100 ext 1015), parking note"},
+    {"url": "https://www.architecture.org/visit-the-center/venue-rental", "title": "Venue Rental | Chicago Architecture Center (browser-UA re-fetch)", "http_code": 200, "accessed_on": "2026-12-06", "capture": "captures/venues/chicago-architecture-center/cac-venue-rental-ua.html", "role": "venue-phase capture: same content plus JSON-LD OpeningHours and call-center data ('312.922.3432' General Inquiries, '9 AM - 5 PM' Call center hours, 'CAC Galleries are available from 7-9am and 6-10pm Monday, Wednesday and Friday-Sunday'), and the 4 room photos"},
+    {"url": "https://nominatim.openstreetmap.org/search?format=jsonv2&limit=3&addressdetails=1&q=111+E+Wacker+Dr%2C+Chicago%2C+IL", "title": "Nominatim geocode response (JSON)", "http_code": 200, "accessed_on": "2026-12-06", "capture": "captures/geo/chicago-architecture-center-nominatim.json", "role": "coordinate derivation: museum node at the verified address"}
+  ],
+  "needs_human_verify": true,
+  "verification_questions": [
+    "Cost: confirm 2027 rates — the captured card is dated accessed 2026-12-06; Gand Lecture Hall at $600/hr × 8h = $4,800 is within the USD 5,000 soft budget, but request a written quote including any operational/catering add-ons.",
+    "Alcohol: may alcohol be served at a privately-organised community event (event-licence question — never assumed)?",
+    "Catering: is there a catering policy/approved-caterer list, and are deliveries allowed?",
+    "Wi-Fi: is event Wi-Fi available in the hired spaces? (Split from the screen question per ruling #200; the screen/A-V status is confirmed from the published Gand Lecture Hall equipment line.)",
+    "Access: confirm Gand Lecture Hall access hours for a 09:00-17:00 event day ('Daytime and limited evening availability' is the only published window).",
+    "Transit: which CTA station(s) serve 111 E. Wacker Dr.?"
+  ],
+  "verification_question_kinds": ["cost", "alcohol_licence", "catering_policy", "wifi", "availability", "location"],
+  "access_issues": [],
+  "notes": [
+    "Capacity/hours/price table is quoted exactly as printed per space; the Galleries' '300 (reception style)' and the Gand Hall's '120 (lecture style)' / 'seat up to 140 people' are different measures — both recorded as printed.",
+    "Recording is confirmed only for the Gand Lecture Hall ('offers recording and broadcasting capabilities for live streaming'); Galleries/Design Studio recording status is unknown.",
+    "Quotes are recorded as exact substrings of the cited captures; where the raw HTML encodes entities the raw form is noted ('&#8217;' for the apostrophe in 'you&#8217;ll').",
+    "No git commands run; memory_bank.md untouched (manager-owned); no cards created; other cities' trees untouched."
+  ]
+}
