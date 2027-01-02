@@ -1,0 +1,47 @@
+Calendar cross-check report (fact #212 — mandatory publish gate)
+Generated: 2027-01-02 01:13 UTC
+Target page: summary/seoul-summary.html | sha256 c7fea192408480315155865beec42f2e1ae86f2f2338c3379e4c343b233fc988 | key seoul | country kr | region asia | bucket east-asia | year 2027 | tabs: south-korea(33 rows), us(17 rows), uk(19 rows), canada(12 rows), germany(21 rows), ireland(16 rows)
+Manifest sha256: d80a8cd805d6d1b210a1cb2fb82e5930bded61a85553810c2b1b5436c80f1335 | reference state sha256: 0d9f9b7ff678867df5393ae143636e817d7710955aafd634682140d3d71fd81c
+Selection: algorithm v1 (bucket map v19), seed e7f542e4195666325cca092aa495ed33 | policy v2 | checker sha256 23377083bf1e0501672268905c2c1224fdec4da4f539d7c27cad1db811eedd3b
+
+Attempt 1 (seeded draw): keys budapest, dubai-ae, mexico-city-mx, singapore, sydney
+  refs: budapest (hu,europe) de0bfa4900fa940f7a0d656f9923fe23e06a697bbb34bc7a7aebf027928c9482; dubai-ae (ae,west-asia) 719000495f6dea291a746e643adf3d1c548f174d711ac15838078feddc7d51b3; mexico-city-mx (mx,north-america) f14ce0f4a281d6c02cb9c54f286ab0b2633d9b920afad9d0506608be88138233; singapore (sg,southeast-asia) 1720b7780453592ab8b38080124502579d01a1cd9e6f564b60381328192af355; sydney (au,oceania) 2cbeb573d5fa152f07b190fcf91d90b4bfee7857c9cbea9b7ab91fd4ed942ac7
+  - canada: 5/5 references identical (12 rows), fingerprint 8420cce8d91a
+  - germany: 5/5 references identical (21 rows), fingerprint 2400f008f5dc
+  - ireland: 5/5 references identical (16 rows), fingerprint a6f0a17d385d
+  - uk: 5/5 references identical (19 rows), fingerprint d0e6eca85d84
+  - us: 5/5 references identical (17 rows), fingerprint fe520a32cc84
+
+Tab: canada (comparison)
+  differences: none
+  verdict: PASS
+
+Tab: germany (comparison)
+  differences: none
+  verdict: PASS
+
+Tab: ireland (comparison)
+  differences: none
+  verdict: PASS
+
+Tab: south-korea (host)
+  no cross-page baseline — internal labelling check only
+  differences: none
+  verdict: PASS
+
+Tab: uk (comparison)
+  differences: none
+  verdict: PASS
+
+Tab: us (comparison)
+  differences: none
+  verdict: PASS
+
+OVERALL (target page): PASS
+
+Verification notes (outside the checker verdict):
+  - Target page sha256 c7fea192408480315155865beec42f2e1ae86f2f2338c3379e4c343b233fc988 matches the card pin; store sha256 ad7afbe8e4d4988b07d1dd63bda96babb83cb3908213ac71c0389bf9706f7337 matches the manifest pin; reference state sha256 0d9f9b7ff678867df5393ae143636e817d7710955aafd634682140d3d71fd81c unchanged.
+  - All five references are approved and non-quarantined in research/calendar-reference-state.json; each approved-evidence page_sha256 equals the report sha and the live page sha.
+  - JSON failed=[]; no host-tab class-convention failure (first calv2-tab button is calv2-tab-south-korea, data-country=south-korea) and no comparison-tab dissent (5/5 references identical on all five comparison tabs).
+  - The checker report emits no image-tag field; measured directly on the pinned page: 80 rendered <img> tags (44 gallery-tile placements / 44 distinct source URLs, matching the 44 accepted personal-v1 photo placements, plus 36 venue-thumb tags).
+  - Approved build: 23 venues, 9 events, 14 communities; holiday scopes KR 21 + KR:seoul 5 rows plus the comparison scopes.

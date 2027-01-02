@@ -1,0 +1,119 @@
+{
+ "city_slug": "seoul-kr",
+ "accessed_on": "2027-01-01",
+ "schema_version": "venue-platform-manifest/1",
+ "sources": [
+  {
+   "slug": "korcham",
+   "name": "대한상공회의소 회의실 대관",
+   "kind": "official_venue",
+   "url": "https://www.korcham.net/nCham/Service/Kcci/appl/RentState.asp",
+   "capture": "captures/venue_korcham_rent.html",
+   "status": "active",
+   "coverage": "3 Jung-gu rooms"
+  },
+  {
+   "slug": "spaceshare",
+   "name": "스페이스쉐어",
+   "kind": "commercial_venue",
+   "url": "https://spaceshare.co.kr/centers/euljiro/pricing.php",
+   "capture": "captures/venue_spaceshare_euljiro_pricing.html",
+   "status": "active",
+   "coverage": "Euljiro and Samsung station room rates and capacities"
+  },
+  {
+   "slug": "coex",
+   "name": "코엑스 BUSINESS",
+   "kind": "official_venue",
+   "url": "https://business.coex.co.kr/post-meeting-notice/2027%eb%85%84%eb%8f%84-%ed%9a%8c%ec%9d%98%ec%8b%a4-%eb%8c%80%ea%b4%80-%ec%8b%a0%ec%b2%ad-%ec%a0%91%ec%88%98-%ec%95%88%eb%82%b4/?var_page=1",
+   "capture": "captures/coex_2027_rental_notice.html",
+   "status": "active",
+   "coverage": "H1 2027 meeting-room rental window; rates pending"
+  },
+  {
+   "slug": "stagematrix",
+   "name": "MATRIX 공연장 정보",
+   "kind": "third_party_venue",
+   "url": "https://stagematrix.site/venues/venue-mucey5no",
+   "capture": "captures/venue_sangsangmadang_matrix.html",
+   "status": "active",
+   "coverage": "Sangsangmadang Live Hall capacity and 2026 official-rate quote"
+  }
+ ],
+ "source_platforms": [
+  {
+   "slug": "nominatim",
+   "url": "https://nominatim.openstreetmap.org/",
+   "captures": [
+    "captures/geo_ddp2.json",
+    "captures/geo_cococ.json",
+    "captures/geo_coex.json",
+    "captures/geo_pangyo.json",
+    "captures/geo_marronnier4.json",
+    "captures/geo_mongsang.json",
+    "captures/geo_nodeul.json",
+    "captures/geo_sangsangmadang.json",
+    "captures/geo_spaceshare_samsung.json",
+    "captures/geo_seonggong.json",
+    "captures/geo_korcham3.json",
+    "captures/geo_euljiro51.json"
+   ]
+  },
+  {
+   "slug": "ecb",
+   "url": "https://www.ecb.europa.eu/stats/eurofxref/eurofxref-daily.xml",
+   "captures": [
+    "captures/fx_ecb_latest.xml"
+   ]
+  }
+ ],
+ "venue_platforms": [
+  {
+   "slug": "korcham",
+   "venue_count": 3
+  },
+  {
+   "slug": "spaceshare",
+   "venue_count": 4
+  },
+  {
+   "slug": "coex",
+   "venue_count": 2
+  },
+  {
+   "slug": "stagematrix",
+   "venue_count": 1
+  }
+ ],
+ "notes": "All 12 distinct coordinate pairs come from saved Nominatim responses with precision tiers in reviewed-inputs.json; 0 coordinate pins unsourced. Four named event/venue platform lanes carry explicit dispositions, including Space Cloud closed with nothing carried.",
+ "platforms": [
+  {
+   "platform_id": "miragather",
+   "source": "https://miragather.com/",
+   "expected_disposition": "excluded_no_dated_2027_seoul_event",
+   "capture": "captures/miragather_root.html",
+   "note": "Homepage, ?tab=side and /ai checked; no organiser-dated April 2027 Seoul event printed."
+  },
+  {
+   "platform_id": "aitinkerers",
+   "source": "https://aitinkerers.org/all_cities",
+   "expected_disposition": "city_directory_no_dated_2027_seoul_event",
+   "capture": "captures/aitinkerers_all_cities.html",
+   "note": "City directory (not a challenge shell); Seoul row links to https://seoul.aitinkerers.org; no dated 2027 event printed."
+  },
+  {
+   "platform_id": "luma_decentralized_ai",
+   "source": "https://www.luma.com/decentralized_ai_events?period=past",
+   "expected_disposition": "excluded_past_events_only",
+   "capture": "captures/luma_decentralized_past.html",
+   "note": "Past-period listing; no organiser-dated April 2027 Seoul event."
+  },
+  {
+   "platform_id": "space_cloud",
+   "source": "https://www.spacecloud.kr/",
+   "expected_disposition": "closed_nothing_carried",
+   "capture": "captures/spacecloud_48685.html",
+   "note": "Four Space Cloud listings checked; exact address withheld until booking (\"자세한 주소는 예약 확정 후\"), so no coordinate-backed room can be carried."
+  }
+ ]
+}

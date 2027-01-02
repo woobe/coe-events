@@ -1,164 +1,126 @@
-# Seoul 2027 — evidence summary (deep refresh, Run A)
+# Evidence summary — Seoul 2027 R1 refresh (2027-01-01)
 
-Prepared by: jnr-research (Kanban t_fadad6d5)
-Research date: **2026-11-28**
-Work root: `/home/joe/repo_dev/coe-events/research/seoul/2027/`
-Prior bundles: `research/seoul/2026-q4/`, `2027-h1/`, `2027-q1/`, `2027-q2/` — read as a lead list only, never edited, never cited as evidence.
+Work root: `~/repo_dev/coe-events`. Target month: April 2027. Brief: 50 people, 09:00-21:00 preferred,
+09:00-17:00 acceptable if the venue is strong, soft budget USD 5,000, calendar 2027 only.
+No date is recommended.
 
-## 1. What is in this package
+## 1. Counts and their source files
 
-- `city_input.json` — city research input, 1 record, no date window, no `target_date`
-- `venues.raw.json` — venue (schema 2.4), **16 records**
-- `venues.shortlist.json` — scorer output, 16 records, byte-identical on re-run
-- `calendar_conflicts.json` — calendar_conflict, **7 records** (bare array)
-- `communities.raw.json` — local_community, **14 records**
-- `captures/` + `INDEX.md` — **74 captured files**, all 74 named in the index, 0 orphans (63 from the first pass plus 1 DDP 운영시간 page and 10 failed geocoding responses during the review fix round)
-- `fx_evidence_2026-11-28.md`, `source_uncertainty_notes.md`, `venue_discovery_log.md`, `community_discovery_log.md`
+- 23 rooms in `venues.raw.json` (16 prior + 7 added; 21 in Seoul, 2 in Pangyo outside Seoul — see `venue_discovery_log.md`).
+- Canonical scorer output `venues.shortlist.json`: 0 eligible, 0 shortlist_ready, 23 lead (md5 `96209c1068b7aba0303ab4a1254bfbe9`).
+  Lead classification is driven primarily by the material `accessibility` verification question (and an explicit
+  `location` question on 13 rooms with no printed station), matching published precedents
+  `research/zagreb/2027/venues.shortlist.json` (0/0/25) and
+  `research/riyadh/2027/venues.shortlist.json` (0/1/25). All 23 remain lead by design.
+- 3 rooms with unknown price and 1 room with unknown capacity in `venues.raw.json`.
+- 12 distinct saved Nominatim geocoder responses source all 23 coordinates; 0 unsourced pins
+  (`reviewed-inputs.json` `venue_coordinates`). Precision tiers by distinct response: 6 building,
+  3 different-POI, 1 road-level street, 1 road segment, 1 park centroid; by room: 12 building,
+  1 shared-complex POI, 6 different-POI, 2 road-level, 1 road segment, 1 park centroid.
+- 14 communities in `communities.raw.json`, 7 holiday conflicts in `calendar_conflicts.json`,
+  11 event rows in `events_2027.json` (9 included organiser-dated: 5 in April 2027 and 4 non-April 2027;
+  2 explicit exclusions), 23 room rows in `photos.raw.json` (3 photo candidates, 20 withheld sourced gaps,
+  4 `view_kinds_needed` per room), 4 platforms in `platform_manifest.json` `platforms[]`
+  (4 `sources`, 2 `source_platforms`, 4 `venue_platforms`).
+- 26 holiday rows (21 `KR` + 5 `KR:seoul`), 3 coverage rows and 5 ledger rows (3 `KR` + 2 `KR:seoul`)
+  copied verbatim into `holiday_2027.json`.
+- 54 distinct HTTP 200 web captures and 117 total files in `captures/` (116 capture files plus `INDEX.md`),
+  48 extracted text files in `captures_src/` (`summary_counts.json`, `fetchlog_all.json`).
 
-Validator exit codes (whole file and per record):
+## 2. Events (one capture per required source)
 
-```
-$ python3 ~/.hermes/skills/plan-event/scripts/validate_schema.py venue research/seoul/2027/venues.raw.json
-PASS: research/seoul/2027/venues.raw.json is valid [venue]                       # exit 0
-$ python3 ~/.hermes/skills/plan-event/scripts/validate_schema.py calendar_conflict research/seoul/2027/calendar_conflicts.json
-PASS: research/seoul/2027/calendar_conflicts.json is valid [calendar_conflict]    # exit 0
-$ python3 ~/.hermes/skills/plan-event/scripts/validate_schema.py local_community research/seoul/2027/communities.raw.json
-PASS: research/seoul/2027/communities.raw.json is valid [local_community]         # exit 0
-per-record venue validation:       16 / 16 passed
-per-record calendar validation:     7 / 7 passed
-per-record community validation:   14 / 14 passed
-```
+Organiser-dated April 2027 events included in `events_2027.json` (5 rows):
 
-## 2. Scorer output — tiers and top five
+- AI EXPO KOREA 2027 — 2027-04-14 to 2027-04-16, COEX Hall A (`captures/aiexpo_kr.html`).
+- World IT Show 2027 — 2027-04-21 to 2027-04-23, COEX (`captures/wis2027_en.html`).
+- Seoul Meta Week 2027 — 2027-04-29 to 2027-04-30, COEX Grand Ballroom (`captures/smw2027_en.html`).
+- The MINT Seoul 2027 — 2027-04-15 to 2027-04-16, COEX (`captures/event_mintseoul2027.html`).
+- Automotive World Korea 2027 — 2027-04-21 to 2027-04-23, Hall D, COEX (`captures/event_awk2027.html`).
 
-```
-$ python3 ~/.hermes/skills/plan-event/scripts/score_venues.py research/seoul/2027/venues.raw.json \
-    --output research/seoul/2027/venues.shortlist.json --budget-usd 5000 --target-attendance 50
-eligible: 0
-shortlist_ready: 12
-lead: 4
-top selectable: DDP 동대문디자인플라자 — 서울-온 화상스튜디오 (Seoul-On Studio, Design Lab 2F) (score 0.8506, tier shortlist_ready)
-```
+Organiser-dated non-April 2027 events included as 2027 context (4 rows, with the dates and venues printed
+in their 2027-01-01 captures and in `calendar_conflicts.json`):
 
-Byte identity and hash:
+- AI Summit Seoul & Expo 2027 — 2027-08-11 to 2027-08-13, COEX Grand Ballroom & Hall B, Seoul
+  (`captures/aisummitseoul_2027.html`, "2027 Aug 11–13 WED – FRI COEX Grand Ballroom & Hall B, Seoul").
+- KES 2027 — 2027-10-12 to 2027-10-15, COEX; 2027-10-20 to 2027-10-22, KINTEX
+  (`captures/kes2027_home.html`, "KES 2027 2027.10.12–15 | COEX 2027.10.20–22 | KINTEX").
+- Korea Build Week 2027 — 2027-08-04 to 2027-08-07, 서울 코엑스
+  (`captures/koreabuild_home.html`, "2027 코리아빌드위크" / "8. 4(수) – 7(토) ㅣ서울 코엑스").
+- Physical AI EXPO KOREA 2027 — 2027-09-09 to 2027-09-11, Songdo Convensia, Incheon
+  (`captures/paiexpo2027_en.html`, "Physical AI EXPO KOREA 2027, September 9 (Thu) – 11 (Sat), 2027 at Songdo Convensia, Incheon").
 
-```
-$ cmp research/seoul/2027/venues.shortlist.json /tmp/sl_fix1.json && echo "shortlist byte-identical"
-shortlist byte-identical
-$ sha256sum research/seoul/2027/venues.shortlist.json
-03b8330536dfb55dfb6dbbcae3ed49f59357ee01bc8b97c81149e96c7c34d583
-```
+Explicit exclusions (2 rows): MiraGather (`captures/miragather_root.html`, plus `miragather_side.html`
+and `miragather_ai.html`), Luma decentralized AI past events (`captures/luma_decentralized_past.html`).
+Required-source check: `aitinkerers.org/all_cities` (`captures/aitinkerers_all_cities.html`) is a real
+city directory, not a challenge shell; its Seoul row links to `https://seoul.aitinkerers.org` and prints no
+dated 2027 event, so no event row is added. The three prior `needs_human_verify` claims in
+`calendar_conflicts.json` (Physical AI EXPO, KES, Korea Build) are resolved in
+`events_2027.json` from their organiser captures with `needs_human_verify: false` and printed
+dates/venues; AI Summit Seoul was already `needs_human_verify: false`, and the three prior
+`needs_human_verify` claims in `calendar_conflicts.json` retain their original quoted lines verbatim.
 
-The hash differs from the first-pass `5425f9e5…` only because the review fix round changed one coordinate pair and the DDP/성공 스페이스 evidence text; every score and tier is identical to the first pass.
+## 3. Venues
 
-Top five (from `venues.shortlist.json`):
+- FX: ECB 2026-12-31 (1 EUR = 1.0585 USD, 1 EUR = 1406.06 KRW; 1 USD = 1328.35144 KRW;
+  1 KRW = 0.0007528128 USD), exact quotes in `fx_evidence_2027-01-01.md`. Every `estimated_cost_usd`
+  in `venues.raw.json` is recomputed from this rate, and every `refreshed_2027_01_01.fx_rate` note
+  states the same arithmetic.
+- Filled price gaps from new captures: KT&G 상상마당 홍대 라이브홀 2,420,000 KRW weekend/holiday
+  10-hour event package (`cost_rate_unit: event`, VAT included, USD 1,821.81) and 185 seated / 400 standing
+  (`captures/venue_sangsangmadang_matrix.html`, cross-checked with `captures/venue_sangsangmadang_bandboom.html`);
+  SpaceShare Samsung 컨퍼런스B룸 900,000 KRW/day (`captures/venue_spaceshare_samsung_rooms.html`).
+- Filled capacity gap: Sangsangmadang Live Hall 185 seated (same capture).
+- COCOC 대강당 capacity reconciled to the refreshed 2027-01-01 capture
+  (`captures/cococ_product_auditorium.html`): "대강당 (최대 160석)" and "고정 좌석 140석과 이동의자 20석이 있으며,
+  최대 160명까지 수용할 수 있습니다" → `capacity_comfortable: 160`. The 2026-11-28 capture printed 170석;
+  the dated conflict is recorded in the room's verification question, `source_title`, `evidence.observed_facts`
+  and `evidence.checks.capacity`.
+- Unresolved (explicitly unknown, no fabricated numbers): COEX CR300 price, COEX Studio 159 price,
+  성공 스페이스 room-hire price, 노들섬 노들라운지 capacity (site unreachable 2027-01-01).
+  See `source_uncertainty_notes.md`.
+- New central-district rooms (7): 3 Korcham rooms (`captures/venue_korcham_rent.html`), 3 SpaceShare
+  Euljiro rooms (`captures/venue_spaceshare_euljiro_pricing.html`), 1 SpaceShare Samsung C room
+  (`captures/venue_spaceshare_samsung_rooms.html`). All 7 carry printed capacity, printed day rate,
+  printed window, and saved geocoder responses (`captures/geo_korcham3.json`, `captures/geo_euljiro51.json`).
+- COEX 2027 availability: official notice (`captures/coex_2027_rental_notice.html`) prints H1 2027
+  (Jan-Jun) all meeting rooms open for application since 2026-07-01 09:00, with 2027 rates pending;
+  `captures/coex_rental_policy_2026.pdf` was also captured and parsed.
+- Wifi, catering, opening hours, event window, accessibility, food delivery and alcohol checks are
+  recorded in one flat `evidence.checks` map on all 23 rooms; unprinted values are `unknown`.
+- Transit: 10 rooms print a station with its source capture in `evidence.checks.transit`
+  (COCOC, Pangyo ×2, KT&G 상상마당, SpaceShare Samsung ×2, Korcham ×3); the other 13 rooms carry an
+  explicit `location` verification question kind and unknown transit.
+- Coordinate precision tiers are recorded per pin in `reviewed-inputs.json` `venue_coordinates`:
+  different-POI responses for `geo_coex.json` (홍대돈부리), `geo_mongsang.json` (라벨르) and
+  `geo_euljiro51.json` (CU 내외빌딩점); road-level `geo_cococ.json`; road-segment `geo_seonggong.json`;
+  park-centroid `geo_marronnier4.json`; shared-complex pin for 노들라운지; building-level for the rest.
 
-```
-0.8506  DDP 서울-온 화상스튜디오 (80)                    USD 1,985.92  shortlist_ready
-0.8453  한국컨퍼런스센터 컨퍼런스룸 A (54)               USD 1,054.76  shortlist_ready
-0.7746  판교 경기창조경제혁신센터 대회의실 (68)          USD   197.77  shortlist_ready
-0.7649  DDP 디자인랩 디자인홀 (110)                     USD 2,439.13  shortlist_ready
-0.6750  COEX 스튜디오 159 (100)                         cost unpublished  shortlist_ready
-```
+## 4. Holiday context
 
-Full tier breakdown:
+- Registry edition `school_holidays-b10b4b74` (sha256 `b10b4b747a74bf65d3a604a73afcf29a5e06499f3071ee82a61c962936b150cb`),
+  ledger revision 2. Exact rows copied verbatim into `holiday_2027.json`: `KR` 21 holiday rows,
+  2 coverage rows, 3 ledger rows; `KR:seoul` 5 school_holiday rows, 1 coverage row, 2 ledger rows
+  (5 ledger rows total).
+- April 2027 has 22 Mon-Fri dates (2027-04-01..2027-04-30); 0 registry rows land on any of them,
+  so 0 named holiday-conflict dates in April 2027 (derived from the copied row dates, not estimated).
 
-- **shortlist_ready (12):** DDP 서울-온 (0.8506), COCOC 컨퍼런스룸 A (0.8453), 판교 대회의실 (0.7746), DDP 디자인홀 (0.7649), COEX Studio 159 (0.6750), 마로니에공원 다목적홀 (0.6464), COCOC 대강당 (0.6150), DDP 잔디사랑방 (0.5855), 스페이스쉐어 컨퍼런스 B룸 (0.5500), 성공 스페이스 (0.5250), 판교 국제회의장 (0.5034), 노들섬 라이브하우스 (0.4126).
-- **lead (4):** COEX 컨퍼런스룸 300 (material capacity question), KT&G 상상마당 라이브홀 (capacity and cost unknown), 노들섬 노들라운지 (no published headcount), 몽상가들 서브 세미나룸 (room/capacity and cost ambiguity).
-- **eligible (0):** expected — every record carries at least one soft verification question, and the scorer reserves `eligible` for fully evidenced venues with no questions.
+## 5. Communities and photos
 
-Tier counts differ from what the raw price list suggests because the scorer treats a material question (capacity, cost basis, location) as a lead even when the price is published: that is why COEX 300, 노들라운지 and 몽상가들 sit in `lead` despite having a published rate.
+- 14 groups in `communities.raw.json`, each with a real group/contact URL and its saved capture
+  (2026-11-28 captures retained; no new 2027 activity claimed without capture); provenance in
+  `community_discovery_log.md`. No generic `luma.com/` or `meetup.com/` root or placeholder record.
+- `photos.raw.json` uses the precedent object shape (`generated_on`, `city_slug`, `note`, `venues[]`)
+  with 23 room rows: 3 official facility pages with inline imagery as photo candidates, 20 withheld
+  rooms with `empty_state_reason` and `photo_gap`, and `view_kinds_needed`
+  (`exterior`, `room_wide`, `screen_wall`, `access_route`) on every room.
 
-## 3. Coordinates audit
+## 6. Canonical checks
 
-```
-venues: 16
-numeric coordinate pairs: 16 / 16
-records with evidence.geo URL: 16 / 16
-latitude range: 37.400339 .. 37.5805083
-longitude range: 126.8856839 .. 127.1048351
-distinct coordinate pairs: 10
-```
-
-Ten points carry sixteen records because DDP has three rooms, COEX two, COCOC two, 노들섬 two and 판교 two. Every pair is a JSON number, never a string, and every pair equals the value in its captured Nominatim response. Fourteen records resolve to a building or POI (DDP ×3, COEX ×2, 판교 ×2, 마로니에공원, 노들섬 ×2, 상상마당, 대화빌딩); two are street-level — COCOC (both rooms) on 강남대로53길, and 성공 스페이스, the one road-segment point (37.5600451, 127.0364011), labelled as such in the record's `evidence.geo_note`, in `captures/INDEX.md` and in `source_uncertainty_notes.md` §2. The ten failed building-level lookups for that address are kept as captures so the label is auditable.
-
-## 4. FX basis and three hand recomputations
-
-Basis (see `fx_evidence_2026-11-28.md`): ECB `eurofxref-daily.xml`, fetched 2026-11-28, reference date printed 2026-11-27 — EUR 1 = USD 1.0957, EUR 1 = KRW 1462.65 → USD 1 = KRW 1334.9001, 1 KRW = USD 0.00074912.
-
-1. DDP 디자인홀, KRW 3,256,000 × 0.00074912 = 2,439.1347 → **USD 2,439.13** (reverse: 2,439.13 / 0.00074912 = 3,255,994 KRW, within 6 KRW).
-2. 판교 대회의실, KRW 264,000 × 0.00074912 = 197.7677 → **USD 197.77** (reverse: 263,999 KRW).
-3. 노들섬 라이브하우스, KRW 4,000,000 × 0.00074912 = 2,996.48 → **USD 2,996.48**.
-4. (rate-estimate cross-check) COCOC 컨퍼런스룸 A, KRW 176,000 = USD 131.84512/h × 8 = 1,054.76096 → **USD 1,054.76**.
-
-All eleven priced records reproduce at two decimals from that single rate; there is no cent-level exception in this bundle.
-
-## 5. Calendar disposition
-
-- **7 rows, all inside calendar year 2027** (2027-04-14 through 2027-10-15). `related` 6, `major_other` 1.
-- `related`: AI EXPO KOREA 2027 (04-14..16, COEX Hall A, `ai`, medium), World IT Show 2027 (04-21..23, COEX, `ai`, medium), Seoul Meta Week 2027 (04-29..30, COEX Grand Ballroom, `ai`, high), AI Summit Seoul & Expo 2027 (08-11..13, COEX, `ai`, high), Physical AI EXPO KOREA 2027 (09-09..11, Songdo Convensia, Incheon, `ai`, low), KES 2027 COEX leg (10-12..15, COEX, `ai`, low).
-- `major_other`: 코리아빌드위크 하반기 (08-04..07, COEX, `other`, `none`) — four-day construction expo at COEX; logistics vocabulary (hotel, transport, venue availability) is in `evidence.observed_facts` and the question is logistics-framed.
-- **Unknown-date notes** (no row, because no organiser page prints a 2027 date): Korea Blockchain Week 2027 (applications open, no dates), UDC / Upbit D Conference 2027 (2026 devoted to a pause, no 2027 edition), Korea Fintech Week 2027, Seoul Fintech Week 2027, Seoul Fashion Week 2027 F/W (the "2027 S/S" edition ran in September 2026), ETH Seoul 2025/2026/2027, and the hackathon lane (only aggregator-dated 2027 listings, no organiser page).
-- **Holidays** come only from the KR registry rows (설날 2027-02-06..08 + substitute 02-09; 추석 2027-09-14..16; 20 rows, edition 2027년 월력요항, 우주항공청공고 제2026-0078호). They inform date context; no calendar row cites a holiday.
-- **Seoul school lane: declared unknown.** `KR:seoul` exists as an ID with no holiday rows and no coverage rows, so no Seoul school-break date is asserted anywhere.
-
-## 6. Community disposition
-
-- **14 records:** 4 `active`, 5 `intermittent`, 5 `dormant`.
-- Active — a dated in-person activity on the group's own page, either in the past 12 months or announced for the near term: 모두의연구소 (MODUCON 2026 printed as '12월 12일(토) 10:00 - 18:00 / 이화여대 ECC'; the same page carries a study session marked 모집완료, '[2회차 마감] RL과 VLA로 만나는 Physical AI - 로봇 프로그래밍 | (11.21)'), PyTorchKR (KVCache Meetup Korea 2026-09-30 at 드림플러스 강남; DeepDive 2026-11-22 at 스페이스쉐어 하모니홀), AI Tinkerers Seoul (next event 2026-12-31), GDG on Campus Dongguk University (2026-05-08).
-- Intermittent: GDG Korea WebTech (1,163 members, no dated 2026 event rendered), 서울 AI 허브, AI Network, 디센터, Hashed.
-- Dormant: GDG Campus Korea (727, newest event 2020), Seoul AI Meetup (318, newest 2025-03-20), SeoulWeb3 (534, newest 2023-04-27), 한국블록체인협회 (2023 notices), ETH Seoul (2024 edition).
-- **No co-host badge anywhere:** `cohost_open` is false on all 14 because no group's own page carries quotable co-host solicitation language. Every record has a public HTTPS contact route; no email address or phone number appears in `contact_info`.
-
-## 7. Which old-run (2026-q4) fields changed after re-verification
-
-The August 2026 bundle is untouched. These are the fields today's live pages contradict, cannot support, or fill in:
-
-1. **DDP — Design Hall cost.** Old: `null` with `cost_basis: unknown`. Today: 3,256,000 KRW per 11-hour day = USD 2,439.13, published in the rental page's 디자인랩 대관료 table; the 10:00-21:00 Design Lab window is printed on the separate DDP 대관정보서비스 facility page (`deep.ddp.or.kr/introduce/c003.do`, captured this round), not on the rental-fee page. This is the single largest evidence gain in the package.
-2. **DDP — Conference Hall (414 m²) dropped.** Old: capacity 0, USD 2,768.66. Today the DDP rooms that can be evidenced at 50-person scale are the Design Hall, the Jandi-sarangbang and the Seoul-On studio; the old "Conference Hall" row has no matching room page in the captured table and was not carried.
-3. **COEX — Conference Room 300 capacity conflict.** Old: 114 persons. Today: the official page gives a 20-300 person range across the 남 3F block and no per-room figure, so the record uses 300 with a `capacity` question naming the old 114; it is a `lead`, not a shortlist row. Old cost `null` is unchanged.
-4. **Nodeul Island — Livehouse price and basis.** Old: USD 4,251.48 from a 2026-08-15 page. Today: KRW 4,000,000 weekend one-performance rate, VAT excluded = USD 2,996.48; the fee table and its `VAT 별도` note are now captured, and the 2026 open-call limit (to 2026-10-31) plus the Art Island project are recorded as an availability question.
-5. **Mongsang Space — tier and cost basis.** Old: `shortlist_ready`, 50 persons, USD 561.20 from a main-hall rate estimate. Today: the main hall is quote-only; the only published rate is the 서브 세미나룸 (55,000 KRW/h weekend), the '최대 70인' line is not tied to a room, and the record is a `lead` at USD 329.61 with material capacity and cost questions.
-6. **KT&G SangSangMadang — unchanged status, sharper evidence.** Old and new are both `lead` with no capacity and no cost; the new record adds the four-step application process, the seven-day review and the absence of any published rate or headroom.
-7. **Calendar — 7 rows to 7 rows, different set.** Old bundle carried 7 Q4-2026 rows; this run carries 7 verified 2027 rows plus six unknown-date notes. Only AI EXPO KOREA and COEX-based events survive in recognisable form, and the whole set is now organiser-dated.
-8. **Communities — 10 records to 14.** Old: 10 Seoul records. New: 14, each with a dated own-page activity claim or an explicit dormant label, and 5 dormant groups are labelled rather than left implied-active.
-9. **Coordinates — added.** Old bundle had `null` latitude/longitude on all six venues (`map_location_unknown`); this run has 16/16 numeric pairs inside the Seoul/Pangyo envelope, each with a captured geocoder response. Fifteen records are building/POI or street-level matches and one, 성공 스페이스, is a captured road-segment point labelled as such rather than presented as door-precise.
-10. **FX basis — moved forward.** Old: ECB 2026-08-15. New: ECB 2026-11-27 (1 KRW = USD 0.00074912), which moves every USD figure independently of price changes.
-11. **New venues not in the old set (11):** DDP 잔디사랑방, DDP 서울-온 화상스튜디오, COCOC 대강당, COCOC 컨퍼런스룸 A, COEX Studio 159, 판교 대회의실, 판교 국제회의장, 마로니에공원 다목적홀, 노들섬 노들라운지, 스페이스쉐어 삼성 컨퍼런스 B룸, 성공 스페이스.
-12. **Old-set venues not carried (1):** DDP Conference Hall (414 m²) — no matching room-level page in the captured table.
-
-## 8. Zero date commitments
-
-Grepped across everything except `captures/`, for the five phrases the card names (written here in hyphenated form so this audit block is not itself a match):
-
-```
-$ for p in recommended-date preferred-date candidate-Saturday target-date we-recommend; do
-    printf '%s: ' "$p"; grep -rIo --exclude-dir=captures -i "${p//-/ }" . | wc -l; done
-recommended-date: 0
-preferred-date: 0
-candidate-Saturday: 0
-target-date: 0
-we-recommend: 0
-```
-
-Before this pass the same five phrases appeared verbatim inside this section, so the grep matched its own audit block; the hyphenated form makes the count a real zero.
-
-`city_input.json` carries `target_date: null` and `date_window: null`; `score_venues.py` was run without `--event-date`; `score_dates.py` was not run. The only "recommend" strings in the bundle are the disclaimers that no date is recommended.
-
-## 9. Evidence discipline notes for the reviewer
-
-- **Facts vs inference** are separated inside every record: `evidence.observed_facts` is page content with the fetch date, `evidence.inference` is my reading. Nothing in `inference` is presented as a source claim.
-- **Rate arithmetic** that is not a printed package is labelled in the record (`estimated_from_rate` with `estimated_hours: 8`, `rate_estimate_note`, and a `final_quote` question): COCOC 컨퍼런스룸 A, 몽상가들 서브 세미나룸, 마로니에공원 다목적홀.
-- **Alcohol** is treated as a licensing question on all 16 records; 몽상가들's "food and alcohol require separate consultation" is recorded as a consultation requirement, not permission.
-- **Korean venue sites are often inquiry-only** and that is recorded rather than guessed: 5 of 16 records have no cost, 2 have no capacity, and 1 has an ambiguous room/price mapping.
-- **Review round 1 fixes (this revision):** 성공 스페이스 coordinates replaced with the captured road-segment point and labelled in three places (record `evidence.geo_note`, `captures/INDEX.md`, `source_uncertainty_notes.md` §2), with all ten failed building lookups kept as captures; the DDP 10:00-21:00 window re-cited to the captured DDP 대관정보서비스 Design Lab page that prints it, and the fee-only rental page no longer cited for hours; the station count in `venue_discovery_log.md` corrected to 6 stated / 10 not stated; the Modulabs over-claim replaced with the activity its captured page prints. Venue count, tiers and scores are unchanged by the fix round.
-- **No store, page, publish or git work was done.** No `city.json`, no `index.html`, no `published-cities.json`, no commit, no sentinel; `research/seoul/2026-q4/`, `2027-h1/`, `2027-q1/` and `2027-q2/` were not modified.
-
-## 10. Open questions for Joe / the reviewer
-
-1. Five venues cannot be priced from their own pages (COEX x2, 상상마당, 스페이스쉐어, 성공 스페이스). Do you want inquiry emails sent now, or should the priced twelve be narrowed first?
-2. DDP and 노들섬 open at 10:00 and 판교 closes at 17:00 — none of the three supports the 09:00-21:00 window in full. Is the 10:00-21:00 or 09:00-17:00 compromise acceptable for those venues?
-3. COEX 컨퍼런스룸 300 carries an unresolved capacity conflict (114 in the old bundle vs a 20-300 range today). Should the office confirm the room before it is considered at all?
-4. The active community set is small (4 active of 14; 5 dormant). The dormant groups are large (727 / 534 / 318 members) but have not published an event in 12+ months — is a reactivation outreach worth trying, or should the 2027 plan rely on Modulabs, PyTorchKR, AI Tinkerers and the GDG campus chapter?
-5. KBW2027, UDC, Korea/Seoul Fintech Week, Seoul Fashion Week F/W and ETH Seoul are all unannounced. Should a spring-2027 calendar re-sweep be scheduled as a follow-up card?
-6. The Seoul school lane is unknown by registry design. Should a Seoul school-authority row be added in the next registry card, or is the school lane out of scope for Seoul?
+- `python3 -B ~/.hermes/skills/plan-event/scripts/validate_schema.py venue venues.raw.json` → PASS, exit 0, 23 rows.
+- `python3 -B ~/.hermes/skills/plan-event/scripts/validate_schema.py community communities.raw.json` → PASS, exit 0, 14 rows.
+- `python3 -B ~/.hermes/skills/plan-event/scripts/validate_schema.py calendar_conflict calendar_conflicts.json` → PASS, exit 0, 7 rows.
+- `python3 -B ~/.hermes/skills/plan-event/scripts/score_venues.py venues.raw.json --output venues.shortlist.json --budget-usd 5000 --target-attendance 50 --event-date 2027-01-01` → exit 0,
+  md5 `96209c1068b7aba0303ab4a1254bfbe9` (0 eligible, 0 shortlist_ready, 23 lead).
+- G-05 `r1_bundle.py` shape checks: `reviewed-inputs.json` schema and declared gaps PASS,
+  `photo-coverage` PASS (23 rooms, 3 candidates, 20 sourced gaps), `listing-join` PASS,
+  `id-join` PASS; `platforms[]` carries 4 dispositions including Space Cloud closed with nothing carried.

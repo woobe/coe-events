@@ -38,4 +38,17 @@ Korea Blockchain Week 2027 dates Seoul · ETH Seoul 2027 hackathon date · AI EX
 - **Contact routes** are public HTTPS pages only — no email addresses, phone numbers or private handles appear in `contact_info`.
 - Communities not carried after review: Seoul iOS Meetup (Apple platforms, not AI/Web3), OWASP Korea (security), GDG Seoul (Meetup page returns 'Group not found'), KryptoSeoul (DNS failure, so no capture), 리벨리온/업스테이지 (companies, not communities), D.CAMP (site 404 at dcamp.kr and front1.kr redirects).
 
-See `evidence_summary.md` §6 for the activity tally and §10 for questions.
+See `evidence_summary.md` §5 for the community tally and `source_uncertainty_notes.md` §7 for community capture provenance.
+
+
+
+## 2027-01-01 refresh note
+
+The 14 groups in `communities.raw.json` were reframed from the prior `local_community` schema to the
+canonical `community` schema for the nine-file bundle (`communities.raw.json` passes the canonical
+`validate_schema.py community` with exit 0). Every record retains a real group/contact URL plus its
+saved 2026-11-28 source capture in `captures/`. No generic `luma.com/` or `meetup.com/` root and no
+placeholder record is used; no new 2027 activity is asserted without a 2027 capture. Provenance,
+activity status, `cohost_open: false` and contact routes are unchanged from the 2026-11-28 log above.
+The calendar/event refresh searched Luma decentralized AI past events and MiraGather and recorded both
+as explicit exclusions in `events_2027.json`, not as community evidence.
